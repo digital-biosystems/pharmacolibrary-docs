@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 5.7, model 4); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="pleconaril" model-id="Pleconaril_Kearns1999_reference" status="needs_review" stale="false" population="children and adolescents" measured-compound="pleconaril" parameterization="apparent" topology="1C"></div>
 
@@ -58,9 +58,9 @@ Kearns GL, Abdel-Rahman SM, James LP, Blowey DL, Marshall JD, Wells TG et al. Si
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 5.7, model 4); x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pleconaril: Cmax 1.27e+03 ng/ml, tmax 4.1 h, tlag 0.75 h, kabs 0.75 1/h, kel 0.16 1/h, CL/F 0.81 liters/h/kg, Vss 4.68 liters/kg, t1/2z 5.7 h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pleconaril: Cmax 1.27e+03 ng/ml, tmax 4.1 h, tlag 0.75 h, kabs 0.75 1/h, kel 0.16 1/h, CL/F 0.81 liters/h/kg, Vss 4.68 liters/kg, t1/2z 5.7 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -146,16 +146,17 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=pleconaril) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.769 (10 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.769 | cross-check contradicted by a second reader: verdict disputed; agreement 0.769 (10 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=pleconaril) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.769 (10 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.769 | cross-check contradicted by a second reader: verdict disputed; agreement 0.769 (10 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | fail | 5.7 | 4.003 | 0.7024 | reported 5.7 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -171,12 +172,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_modelica.zip" download>Pleconaril_Kearns1999_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_modelica.zip" download>Pleconaril_Kearns1999_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_fmi.zip" download>Pleconaril_Kearns1999_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_matlab.zip" download>Pleconaril_Kearns1999_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_matlab_simbio.zip" download>Pleconaril_Kearns1999_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_sbml.zip" download>Pleconaril_Kearns1999_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_cellml.zip" download>Pleconaril_Kearns1999_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_nlmixr2.zip" download>Pleconaril_Kearns1999_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -199,7 +201,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.00468 | m3/kg |
 | input | model | `ka` | 0.0002083 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

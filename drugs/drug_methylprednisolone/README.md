@@ -127,7 +127,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:28 | 0:05 | 12/1/0 | 21/0/0 | 0/0/2 | 4,219/123 | einfracz / qwen3.8-27b | 51 | 4/42 | 49/2 | 0 |
+| 2026-12-08 05:55 | 0:05 | 12/1/0 | 21/0/0 | 0/0/2 | 3,911/100 | einfracz / qwen3.8-27b | 51 | 4/42 | 49/2 | 0 |
 
 ## Coverage
 
@@ -135,6 +135,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 10  ·  **relevant:** 10
 - **records:** 13  ·  extracted 1  ·  needs review 11  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Ayyar_2018_ACoP.pdf` | Vivaswath S. Ayyar et al., Evaluating sex differences in methylpre… (2018) | popPK | 9 |  |  | The study is a pharmacokinetic study of methylprednisolone, but no specific numeric parameter values (CL, V, ka, etc.) are present in the provided evidence. |
+
+<sub>queue written 2026-12-08 05:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -148,6 +158,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Ayyar_2017_ACoP | irrelevant | 4 | 0 | The paper focuses on pharmacodynamic modeling of corticosteroid effects (TAT, glucose, lymphocytes) in rats; while it mentions plasma MPL pharmacokinetics were measured, no specific quantitative PK parameter values (CL, V, etc.) are present in the provided evidence. |
 | PGx | Ayyar_2018 | not_relevant | 0 | 0 | The paper models the pharmacogenomic response (gene/protein expression) to methylprednisolone, but does not report how a specific gene variant or genotype alters the PK or PD parameters of the drug itself. |
 | PGx | Ayyar_2018_2 | not_relevant | 0 | 0 | The paper describes a pharmacodynamic model for methylprednisolone in rats but does not report any gene variant or genotype effects on PK/PD parameters. |
+| popPK | Ayyar_2018_ACoP | irrelevant | 9 | 0 | The study is a pharmacokinetic study of methylprednisolone, but no specific numeric parameter values (CL, V, ka, etc.) are present in the provided evidence. |
 | popPK | Bai_2024 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for tacrolimus, not methylprednisolone (which is only mentioned as a co-administered drug). |
 | popPK | Barth_2004 | relevant | 10 | 2 | The study is a population PK analysis of methylprednisolone in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text, only concentration means. |
 | popPK | Bengtsson_1981 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of vascular smooth muscle contraction and noradrenaline release, not a pharmacokinetic study reporting disposition parameters. |

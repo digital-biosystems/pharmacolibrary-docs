@@ -133,21 +133,22 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.001866 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.001866 |  | non-numeric value |
-| T1_cmax | reference | fail | 0.00081 | 0.001866 | 2.303 | μg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | skipped |  | 0.001866 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.001866 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.001866 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 0.00081 | 0.001866 | 2.303 | reported 809.98 μg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped |  | 0.001866 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 44.3 | 0.001866 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.001866 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 5.591 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 6.25 | 5.591 | 0.8946 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 5.591 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 31.4 | 5.591 | 0.1781 | →SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 6.25 | 5.591 | 0.8946 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.8833 | 5.591 | 6.33 | minutes→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.367 | 5.591 | 4.091 | minutes→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.95 | 5.591 | 5.885 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.5308 | 0.5308 | h→SI vs simulated h |
+| T1_cmax | reference | skipped |  | 0.001866 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 5.591 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 6.25 | 5.591 | 0.8946 | reported 6.25 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 5.591 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 31.4 | 5.591 | 0.1781 | reported 31.4 →SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 6.25 | 5.591 | 0.8946 | reported 6.25 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.8833 | 5.591 | 6.33 | reported 53.0 minutes→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.367 | 5.591 | 4.091 | reported 82.0 minutes→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.95 | 5.591 | 5.885 | reported 57.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.5308 | 0.5308 | reported 1.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

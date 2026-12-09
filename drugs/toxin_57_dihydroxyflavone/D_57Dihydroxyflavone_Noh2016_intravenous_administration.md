@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was refused because caffeine-derived paraxanthine, theobromine, and theophylline are unreachable from the chrysin dose; no offending parameter value is identified.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="5,7-Dihydroxyflavone" model-id="D_57Dihydroxyflavone_Noh2016_intravenous_administration" status="rejected" stale="false" population="male Sprague-Dawley rats" measured-compound="chrysin" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -60,11 +60,11 @@ Noh K, Oh do G, Nepal MR, Jeong KS, Choi Y, Kang MJ et al. Pharmacokinetic Inter
 
 ### Reviewer guidance
 
-**The record was refused because caffeine-derived paraxanthine, theobromine, and theophylline are unreachable from the chrysin dose; no offending parameter value is identified.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-The model includes metabolism links from caffeine to those three metabolites, but no path from the chrysin dose to caffeine is recorded. The links have unknown parameters, and the findings identify no numerical parameter value as the cause. Extracted — 57 dihydroxyflavone: Cmax 1.37e+03 μg/L, tmax 0.1 hr, AUC∞ 276 μg·hr/L, CL 7.4 L/hr/kg, V 0.4 L/kg, t1/2z 0.04 hr.
+Extracted — 57 dihydroxyflavone: Cmax 1.37e+03 μg/L, tmax 0.1 hr, AUC∞ 276 μg·hr/L, CL 7.4 L/hr/kg, V 0.4 L/kg, t1/2z 0.04 hr.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

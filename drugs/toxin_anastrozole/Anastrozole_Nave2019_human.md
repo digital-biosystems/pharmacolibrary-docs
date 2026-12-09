@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 50, model 50); the model does not reproduce the paper's peak concentration (Cmax) (paper 4.36e-07, model 0.999).
+> The model does not reproduce the paper's terminal half-life (paper 50, model 50); the model does not reproduce the paper's peak concentration (Cmax) (paper 4.36e-07, model 0.999) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Anastrozole" model-id="Anastrozole_Nave2019_human" status="needs_review" stale="false" population="healthy menstruating female cynomolgus monkeys and healthy young women" measured-compound="Anastrozole (ATZ)" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,13 +58,13 @@ Nave R. Development of an intravaginal ring delivering simultaneously anastrozol
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 50, model 50); the model does not reproduce the paper's peak concentration (Cmax) (paper 4.36e-07, model 0.999).**
+**The model does not reproduce the paper's terminal half-life (paper 50, model 50); the model does not reproduce the paper's peak concentration (Cmax) (paper 4.36e-07, model 0.999) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is anastrozole's own; they describe Anastrozole (ATZ). Extracted — Anastrozole (ATZ): Cavg 14.1 µg/L, t1/2z 50 h, CL 0.0307 L/min, V 32.4 L.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Anastrozole and levonorgestrel (intravaginal ring), the second reading anastrozole; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -162,16 +162,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 4.36e-07 | 0.9988 | 2.291e+06 | µg/L→SI vs simulated kg/m3 |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | fail | 4.36e-07 | 0.9988 | 2.291e+06 | reported 0.436 µg/L→SI vs simulated kg/m3 |
 | T1_cmin_ss | reference | skipped | 0.34 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | pass | 50 | 50 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 50 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 13 | 50 | 3.846 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 20 | 50 | 2.5 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 40.4 | 50 | 1.238 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 25.6 | 50 | 1.953 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 50 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 50 |  | non-numeric value |
+| T1_t_half_terminal | reference | pass | 50 | 50 | 1 | reported 50.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 50 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 13 | 50 | 3.846 | reported 13.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 20 | 50 | 2.5 | reported 20.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 40.4 | 50 | 1.238 | reported 40.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 25.6 | 50 | 1.953 | reported 25.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 50 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 50 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

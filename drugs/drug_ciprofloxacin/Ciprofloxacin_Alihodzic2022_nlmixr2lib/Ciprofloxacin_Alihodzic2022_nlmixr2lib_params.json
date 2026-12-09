@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 800 mg parenteral (J01MA02)",
+ "model_id": "Ciprofloxacin_Alihodzic2022_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3313415
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.5833333333333335e-06,
+  "F": 1.0,
+  "MM": 0.3313415,
+  "VdPerKg": 0.0010485714285714287,
+  "VdpPerKg": 0.0012514285714285713,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0008,
+  "k12": 1.0777777777777778e-05,
+  "k21": 1.0777777777777778e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662125
+ },
+ "reference_peaks": {
+  "C_central": 0.01029469629247348
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

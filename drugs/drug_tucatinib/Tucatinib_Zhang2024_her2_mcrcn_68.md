@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 16.2, model 6.33); ka use library defaults, not estimates from this paper (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 16.2, model 6.41); ka use library defaults, not estimates from this paper (+2 more).
 
 <div class="pk-model-meta" hidden drug="tucatinib" model-id="Tucatinib_Zhang2024_her2_mcrcn_68" status="needs_review" stale="false" population="healthy participants and patients with HER2+ metastatic breast or colorectal cancer" measured-compound="tucatinib" parameterization="apparent" topology="1C"></div>
 
@@ -60,7 +60,7 @@ Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacoki
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 16.2, model 6.33); ka use library defaults, not estimates from this paper (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 16.2, model 6.41); ka use library defaults, not estimates from this paper (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUCSS, Cmax and Ctrough), so that value has no SI equivalent. Extracted — tucatinib: AUCSS 3.37e+03 ng·h/mL, Cmax 405 ng/mL, Ctrough 197 ng/mL, AUC ratio 2.51, Cmax_ratio 1.95, CL/F 89 L/h, Vss 829 L, t1/2β 23.1 h.
 
@@ -193,7 +193,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=tucatinib) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=tucatinib) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
@@ -201,8 +201,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T1_cmax | reference | skipped | 1.6 | 0.0002376 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.8 | 0.0002376 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.8 | 0.0002376 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 16.2 | 6.329 | 0.3907 | reported 16.2 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 21.3 | 6.329 | 0.2972 | reported 21.3 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 16.2 | 6.408 | 0.3956 | reported 16.2 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 21.3 | 6.408 | 0.3008 | reported 21.3 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -218,12 +218,13 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_modelica.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_modelica.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_fmi.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_matlab.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_matlab_simbio.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_sbml.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_cellml.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_her2_mcrcn_68/Tucatinib_Zhang2024_her2_mcrcn_68_nlmixr2.zip" download>Tucatinib_Zhang2024_her2_mcrcn_68_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -246,7 +247,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.01184 | m3/kg |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

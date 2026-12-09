@@ -54,7 +54,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:35 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,517/81 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 03:39 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,222/81 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -69,14 +69,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tardiveau_2021_PAGE.pdf` | Tardiveau J. et al., A Physiologically Based Pharmacokinetic…, PAGE (2021) | popPK | 8 |  |  | The paper describes a PBPK study for oxytetracycline, but specific PK parameter values (CL, V, etc.) are not listed in the evidence, only the excretion percentage in milk. |
+| `Chandasana_2017_ACoP.pdf` | Hardik Chandasana et al., Population Pharmacokinetics of Oxytetra… (2017) | popPK | 10 |  |  | The paper describes a population PK study of oxytetracycline in fish with a compartmental model, but specific numeric parameter values (CL, V, ka) are not explicitly listed in the text, appearing only as exposure metrics. |
 
-<sub>queue written 2026-12-07 12:35 UTC</sub>
+<sub>queue written 2026-12-08 03:39 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chandasana_2017_ACoP | relevant | 10 | 2 | The paper describes a population PK study of oxytetracycline in fish with a compartmental model, but specific numeric parameter values (CL, V, ka) are not explicitly listed in the text, appearing only as exposure metrics. |
 | popPK | Dubbelboer_2023_PAGE | relevant | 7 | 0 | The paper implements a PBPK model for oxytetracycline in cows but presents no numeric parameter values (CL, V, etc.) in the provided text, stating only that they are the same as the reference model. |
 | popPK | Tardiveau_2021_PAGE | relevant | 8 | 2 | The paper describes a PBPK study for oxytetracycline, but specific PK parameter values (CL, V, etc.) are not listed in the evidence, only the excretion percentage in milk. |
 

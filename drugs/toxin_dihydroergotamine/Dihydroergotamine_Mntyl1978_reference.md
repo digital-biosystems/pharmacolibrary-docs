@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> Dihydroergotamine in beagles was rejected because the abstract-only record lacks fitted kinetic parameters, retaining only summary half-lives and a static excretion percentage.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Mntyl1978_reference" status="rejected" stale="false" population="beagles" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,11 +50,11 @@ Mäntylä R, Kleimola T, Kanto J. The pharmacokinetics of dihydroergotamine in t
 
 ### Reviewer guidance
 
-**Dihydroergotamine in beagles was rejected because the abstract-only record lacks fitted kinetic parameters, retaining only summary half-lives and a static excretion percentage.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The record, derived solely from the abstract, lists t1/2α and t1/2β as observed summary statistics rather than estimated rate constants, failing the requirement for kinetic quantities. Although volume of distribution and clearance fields exist, no fitted values are present to support a mechanistic model, leaving the 2.7% urinary excretion figure as the sole quantified outcome. Extracted — dihydroergotamine: Ae 2.7 % of the 0.5-mg i.v. dose.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydroergotamine: Ae 2.7 % of the 0.5-mg i.v. dose.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

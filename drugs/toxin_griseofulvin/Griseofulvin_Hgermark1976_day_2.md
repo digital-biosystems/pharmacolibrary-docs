@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Griseofulvin&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/&quot;},{&quot;label&quot;:&quot;H\u00e4germark_1976 \u00b7 day_2&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_1&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_2&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_3&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_3.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_4&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_4&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_4.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_5&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_5&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_5.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_6&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_6&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_6.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_7&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_7&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_7.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_8&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_8&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_8.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_9&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_9&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_9.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_final_slope&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_final_slope&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_final_slope.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_SchferKorting1987_reference&quot;,&quot;label&quot;:&quot;Sch\u00e4fer-Korting_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_SchferKorting1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Wei2008_reference&quot;,&quot;label&quot;:&quot;Wei_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Wei2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Griseofulvin_SchferKorting1987_reference&quot;,&quot;label&quot;:&quot;Sch\u00e4fer-Korting_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_SchferKorting1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_1&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_2&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_3&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_4&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_4&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_4.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_5&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_5&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_5.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_6&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_6&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_6.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_7&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_7&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_7.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_8&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_8&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_8.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_day_9&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_day_9&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_day_9.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Hgermark1976_final_slope&quot;,&quot;label&quot;:&quot;H\u00e4germark_1976_final_slope&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Hgermark1976_final_slope.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Griseofulvin_Wei2008_reference&quot;,&quot;label&quot;:&quot;Wei_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_griseofulvin/Griseofulvin_Wei2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Griseofulvin — `Griseofulvin_Hgermark1976_day_2`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Griseofulvin" model-id="Griseofulvin_Hgermark1976_day_2" status="simulated" stale="false" population="healthy volunteers and out-patients treated for onychomycosis" measured-compound="Griseofulvin" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="Griseofulvin" model-id="Griseofulvin_Hgermark1976_day_2" status="needs_review" stale="false" population="healthy volunteers and out-patients treated for onychomycosis" measured-compound="Griseofulvin" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Hägermark O, Berlin A, Wallin I, Boréus LO. Plasma concentrations of griseofulvin in healthy volunteers and out-patients treated for onychomycosis. Acta dermato-venereologica 56(4):289–296 (1976).
@@ -26,6 +28,8 @@ Hägermark O, Berlin A, Wallin I, Boréus LO. Plasma concentrations of griseoful
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="kel_griseofulvin t1_2z_griseofulvin v_griseofulvin"></div>
 
 | label | parameter | value | unit |
@@ -38,7 +42,7 @@ Hägermark O, Berlin A, Wallin I, Boréus LO. Plasma concentrations of griseoful
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,11 +52,13 @@ Hägermark O, Berlin A, Wallin I, Boréus LO. Plasma concentrations of griseoful
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations; x1_cross_check.**
+
+Extracted — griseofulvin: kel 22.8 hours⁻¹, t1/2z 0.0304 hours, V 12.3 L.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on `parameters[subject 1 ke].value`: this record has 22.8, the second reading 33.4; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -134,14 +140,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=Griseofulvin) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Griseofulvin) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.667 (4 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (4 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

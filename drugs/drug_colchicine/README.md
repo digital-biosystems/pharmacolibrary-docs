@@ -20,14 +20,35 @@ Colchicine is an antigout medication primarily used to treat gout, pericarditis,
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| colchicine | parent | 399.443 | C22H25NO6 | DrugBank | [2833](https://pubchem.ncbi.nlm.nih.gov/compound/2833) | Rochdi_1994, Wright_2025 |
+| colchicine | parent | 399.443 | C22H25NO6 | DrugBank | [2833](https://pubchem.ncbi.nlm.nih.gov/compound/2833) | Rochdi_1994, Saleh_2023, Wright_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_ecf, brain_cell_…</sub> | [Saleh_2023_nlmixr2lib_mouse_pbpk](drugs/drug_colchicine/Colchicine_Saleh2023_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 | Saleh (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Wright_2025_nlmixr2lib](drugs/drug_colchicine/Colchicine_Wright2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wright DFB et al., The Influence of Patient Factors on the…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01551-y](https://doi.org/10.1007/s40262-025-01551-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ reference](drugs/drug_colchicine/Colchicine_Wright2025_reference.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Rochdi_1994_reference](drugs/drug_colchicine/Colchicine_Rochdi1994_reference.md) | — | 1-compartment (no model) | 7 | Rochdi M et al., Pharmacokinetics and absolute bioavaila…, European journal of clinica… (1994) | [10.1007/BF00194404](https://doi.org/10.1007/BF00194404) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Wright_2025_reference](drugs/drug_colchicine/Colchicine_Wright2025_reference.md) | — | 1-compartment (no model) | 3 | Wright DFB et al., The Influence of Patient Factors on the…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01551-y](https://doi.org/10.1007/s40262-025-01551-y) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=colchicine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2C8` inhibitor, `CYP2E1` inducer, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TUBB (binder), TUBB (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,13 +62,13 @@ Colchicine is an antigout medication primarily used to treat gout, pericarditis,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:21 | 1:47 | 0/2/0 | 0/0/0 | 0/0/0 | 194,841/8,741 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
+| 2026-10-07 03:21 | 1:47 | 2/2/0 | 0/0/0 | 0/0/0 | 194,841/8,741 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 75 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

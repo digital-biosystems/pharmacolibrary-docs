@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Posaconazole&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/&quot;},{&quot;label&quot;:&quot;Hong_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Posaconazole_Bellmann2017_reference&quot;,&quot;label&quot;:&quot;Bellmann_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bellmann2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Bentley2021_reference&quot;,&quot;label&quot;:&quot;Bentley_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bentley2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Chen2022v2_reference&quot;,&quot;label&quot;:&quot;Chen_2022_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Chen2022v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Dvokov2023_reference&quot;,&quot;label&quot;:&quot;Dvo\u0159\u00e1\u010dkov\u00e1_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Dvokov2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_AbdullahKoolmees2024_adipose&quot;,&quot;label&quot;:&quot;Abdullah-Koolmees_2024_adipose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_adipose.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_AbdullahKoolmees2024_bone&quot;,&quot;label&quot;:&quot;Abdullah-Koolmees_2024_bone&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_bone.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_AbdullahKoolmees2024_gut&quot;,&quot;label&quot;:&quot;Abdullah-Koolmees_2024_gut&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_gut.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Bego2022_reference&quot;,&quot;label&quot;:&quot;Bego_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bego2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Bruno2025_reference&quot;,&quot;label&quot;:&quot;Bruno_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bruno2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Chen2023_reference&quot;,&quot;label&quot;:&quot;Chen_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Chen2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Hong2021_reference&quot;,&quot;label&quot;:&quot;Hong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Hong2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Posaconazole_Kane2023_reference&quot;,&quot;label&quot;:&quot;Kane_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Kane2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_McCann2023_base&quot;,&quot;label&quot;:&quot;McCann_2023_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_McCann2023_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_McCann2023_final&quot;,&quot;label&quot;:&quot;McCann_2023_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_McCann2023_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_McCann2023_reference&quot;,&quot;label&quot;:&quot;McCann_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_McCann2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Shu2024_final_model_estimates&quot;,&quot;label&quot;:&quot;Shu_2024_final_model_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Shu2024_final_model_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Shu2024_median_by_1000_bootstraps&quot;,&quot;label&quot;:&quot;Shu_2024_median_by_1000_bootstraps&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Shu2024_median_by_1000_bootstraps.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Shu2024_reference&quot;,&quot;label&quot;:&quot;Shu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Shu2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Wasmann2020_reference&quot;,&quot;label&quot;:&quot;Wasmann_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Wasmann2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Winchell2024_reference&quot;,&quot;label&quot;:&quot;Winchell_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Winchell2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Posaconazole_Bentley2021_reference&quot;,&quot;label&quot;:&quot;Bentley_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bentley2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Dvokov2023_reference&quot;,&quot;label&quot;:&quot;Dvo\u0159\u00e1\u010dkov\u00e1_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Dvokov2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_AbdullahKoolmees2024_adipose&quot;,&quot;label&quot;:&quot;Abdullah-Koolmees_2024_adipose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_adipose.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_AbdullahKoolmees2024_bone&quot;,&quot;label&quot;:&quot;Abdullah-Koolmees_2024_bone&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_bone.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_AbdullahKoolmees2024_gut&quot;,&quot;label&quot;:&quot;Abdullah-Koolmees_2024_gut&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_gut.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Bego2022_reference&quot;,&quot;label&quot;:&quot;Bego_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bego2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Bruno2025_reference&quot;,&quot;label&quot;:&quot;Bruno_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bruno2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Chen2023_reference&quot;,&quot;label&quot;:&quot;Chen_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Chen2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Kane2023_reference&quot;,&quot;label&quot;:&quot;Kane_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Kane2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_McCann2023_base&quot;,&quot;label&quot;:&quot;McCann_2023_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_McCann2023_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_McCann2023_final&quot;,&quot;label&quot;:&quot;McCann_2023_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_McCann2023_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_McCann2023_reference&quot;,&quot;label&quot;:&quot;McCann_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_McCann2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Shu2024_final_model_estimates&quot;,&quot;label&quot;:&quot;Shu_2024_final_model_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Shu2024_final_model_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Shu2024_median_by_1000_bootstraps&quot;,&quot;label&quot;:&quot;Shu_2024_median_by_1000_bootstraps&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Shu2024_median_by_1000_bootstraps.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Shu2024_reference&quot;,&quot;label&quot;:&quot;Shu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Shu2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Wasmann2020_reference&quot;,&quot;label&quot;:&quot;Wasmann_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Wasmann2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Winchell2024_reference&quot;,&quot;label&quot;:&quot;Winchell_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Winchell2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Bellmann2017_reference&quot;,&quot;label&quot;:&quot;Bellmann_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Bellmann2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Chen2022v2_reference&quot;,&quot;label&quot;:&quot;Chen_2022_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Chen2022v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Posaconazole_Hong2021_reference&quot;,&quot;label&quot;:&quot;Hong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_posaconazole/Posaconazole_Hong2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Posaconazole — `Posaconazole_Hong2021_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was held back because the absorption rate constant for posaconazole defaulted to a library placeholder, as its value was absent from the source.
+> paper_subject_is_other_drug; t0_analyte_identity (+1 more).
 
-<div class="pk-model-meta" hidden drug="Posaconazole" model-id="Posaconazole_Hong2021_reference" status="needs_review" stale="false" population="" measured-compound="posaconazole" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Posaconazole" model-id="Posaconazole_Hong2021_reference" status="rejected" stale="false" population="" measured-compound="posaconazole" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Hong Y, Ishizuka T, Watanabe A, Tachibana M, Lee M, Ishizuka H et al. Model-based assessments of CYP3A-mediated drug-drug interaction risk of milademetan. Clinical and translational science 14(6):2220–2230 (2021).
@@ -29,7 +29,7 @@ Hong Y, Ishizuka T, Watanabe A, Tachibana M, Lee M, Ishizuka H et al. Model-base
 <figure class="pk-models-diagram"><img src="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference.svg" alt="Posaconazole_Hong2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_posaconazole v_f_posaconazole"></div>
 
@@ -42,7 +42,7 @@ Hong Y, Ishizuka T, Watanabe A, Tachibana M, Lee M, Ishizuka H et al. Model-base
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Hong Y, Ishizuka T, Watanabe A, Tachibana M, Lee M, Ishizuka H et al. Model-base
 
 ### Reviewer guidance
 
-**The record was held back because the absorption rate constant for posaconazole defaulted to a library placeholder, as its value was absent from the source.**
+**paper_subject_is_other_drug; t0_analyte_identity (+1 more).**
 
-A one-compartment model for posaconazole uses apparent clearance of 8.5 L/h and volume of 200 L. The model builder left the absorption rate constant and lag time as library defaults, a substitution flagged as unacceptable. Consequently, the absorption profile reflects an arbitrary convention rather than a value fitted to Hong_2021 data. Extracted — posaconazole: CL/F 8.5 L/h, V/F 200 L.
+Extracted — posaconazole: CL/F 8.5 L/h, V/F 200 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -102,13 +102,14 @@ A one-compartment model for posaconazole uses apparent clearance of 8.5 L/h and 
 
 | check | status | expected | obtained | note |
 |---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity | fail | posaconazole (or metabolite) | paper about another drug | paper subject is not posaconazole: the paper is about another drug; this one is a co-medication or covariate: Posaconazole is only a co-administered inhibitor in a DDI study of milademetan; its kinetic parameters are sourced from a cited reference and listed in suppleme |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
 | T3_output_variable | pass | C_central (measured=posaconazole) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -120,62 +121,9 @@ A one-compartment model for posaconazole uses apparent clearance of 8.5 L/h and 
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference_modelica.zip" download>Posaconazole_Hong2021_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference_fmi.zip" download>Posaconazole_Hong2021_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference_matlab.zip" download>Posaconazole_Hong2021_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference_matlab_simbio.zip" download>Posaconazole_Hong2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference_sbml.zip" download>Posaconazole_Hong2021_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Hong2021_reference/Posaconazole_Hong2021_reference_cellml.zip" download>Posaconazole_Hong2021_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.7008 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.0003 | kg |
-| input | model | `Cl` | 2.361e-06 | m3/s |
-| input | model | `VdPerKg` | 0.002857 | m3/kg |
-| input | model | `ka` | 0.0001389 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Hong Y, Ishizuka T, Watanabe A, Tachibana M, Lee M, Ishizuka H et al. Model-based assessments of CYP3A-mediated drug-drug interaction risk of milademetan. Clinical and translational science 14(6):2220–2230 (2021). [doi:10.1111/cts.13082](https://doi.org/10.1111/cts.13082)
-
-**This record:** Pharmacolibrary, model `Posaconazole_Hong2021_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_posaconazole/Posaconazole_Hong2021_reference>
-
-```bibtex
-@misc{pharmacolibrary_PosaconazoleHong2021reference,
-  title  = {{Pharmacolibrary model Posaconazole_Hong2021_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_posaconazole/Posaconazole_Hong2021_reference},
-  note   = {Parameters from doi:10.1111/cts.13082},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record was held back because absorption rate and lag time were unreported in the abstract and defaulted by the model builder.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Pentobarbital" model-id="Pentobarbital_Drayer1982_reference" status="needs_review" stale="false" population="patients with idiopathic systemic lupus erythematosus and normal subjects" measured-compound="Pentobarbital" parameterization="apparent" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Drayer DE, Lorenzo B, Lahita RG, Robbins WC, Reidenberg MM. Microsomal hydroxyla
 
 ### Reviewer guidance
 
-**The record was held back because absorption rate and lag time were unreported in the abstract and defaulted by the model builder.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The source text was abstract-only, meaning reported summary statistics replaced fitted model parameters. The model builder assigned library defaults to the absorption rate constant and lag time because these values were not present in the paper. This invention of absorption parameters was flagged as unacceptable in the review. Extracted — pentobarbital: t1/2z 24 hr, V/F 1.28 l/kg, CL 0.045 l/hr/kg.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pentobarbital: t1/2z 24 hr, V/F 1.28 l/kg, CL 0.045 l/hr/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -124,7 +124,8 @@ The source text was abstract-only, meaning reported summary statistics replaced 
 | T3_output_variable | pass | C_central (measured=Pentobarbital) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

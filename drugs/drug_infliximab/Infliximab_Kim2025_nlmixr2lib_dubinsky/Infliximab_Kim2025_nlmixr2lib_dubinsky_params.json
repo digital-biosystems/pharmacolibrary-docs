@@ -1,0 +1,29 @@
+{
+ "dose_source": "WHO ATC DDD 3.75 mg parenteral (L04AB02)",
+ "model_id": "Infliximab_Kim2025_nlmixr2lib_dubinsky",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.110027777777777e-07,
+  "F": 1.0,
+  "VdPerKg": 4.714285714285714e-05,
+  "VdpPerKg": 1.657142857142857e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3.75e-06,
+  "k12": 9.03936111111111e-10,
+  "k21": 9.03936111111111e-10,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662033
+ },
+ "reference_peaks": {
+  "C_central": 0.001075431401323882
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

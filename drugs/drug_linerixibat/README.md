@@ -15,6 +15,14 @@ Linerixibat is an ileal bile acid transporter inhibitor used to treat cholestati
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q27256749](https://www.wikidata.org/wiki/Q27256749), [Wikipedia](https://en.wikipedia.org/wiki/Linerixibat?oldid=1384221063) (CC BY-SA 4.0) and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| linerixibat | parent | 546.68 | C28H38N2O7S | DrugBank | [53492727](https://pubchem.ncbi.nlm.nih.gov/compound/53492727) | Carreño_2025 |
+
 ## Start here
 
 > **Zamek-Gliszczynski_2021_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy male volunteers. [Run it in the simulator](drugs/drug_linerixibat/Linerixibat_ZamekGliszczynski2021_reference.md?tab=Simulation) · [record](drugs/drug_linerixibat/Linerixibat_ZamekGliszczynski2021_reference.md)
@@ -25,6 +33,7 @@ Linerixibat is an ileal bile acid transporter inhibitor used to treat cholestati
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_kpd, c4</sub> | [Carreño_2025_nlmixr2lib](drugs/drug_linerixibat/Linerixibat_Carreo2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Carreño F et al., Analysis of C4 Concentrations to Predic…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13300](https://doi.org/10.1002/psp4.13300) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Zamek-Gliszczynski_2021_reference](drugs/drug_linerixibat/Linerixibat_ZamekGliszczynski2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Zamek-Gliszczynski MJ et al., Pharmacokinetics and ADME Characterizat…, Drug metabolism and disposi… (2021) | [10.1124/dmd.121.000595](https://doi.org/10.1124/dmd.121.000595) |
 
 ## Pharmacodynamics (PD)
@@ -33,6 +42,14 @@ Linerixibat is an ileal bile acid transporter inhibitor used to treat cholestati
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Carreño_2021_PAGE_MWDI](drugs/drug_linerixibat/pd_Carre_o_2021_PAGE_MWDI.md) | Mean Worst Daily Itch ← linerixibat · indirect response — drug inhibits the production of Mean Worst Daily Itch | — | Fernando Carreño et al., Modelling of Dose-Response-Time Data Us…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Carreño_2025_C4](drugs/drug_linerixibat/pd_Carre_o_2025_C4.md) | C4 ← linerixibat · indirect response — drug stimulates the production of C4 | model (no simulator) | Carreño F et al., Analysis of C4 Concentrations to Predic…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13300](https://doi.org/10.1002/psp4.13300) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=linerixibat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | ileum | `SLC10A2` modulator | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,13 +63,13 @@ Linerixibat is an ileal bile acid transporter inhibitor used to treat cholestati
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:23 | 0:12 | 1/0/0 | 2/0/0 | 0/0/0 | 10,414/1,430 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 12:23 | 0:12 | 2/0/0 | 2/0/0 | 0/0/0 | 10,414/1,430 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

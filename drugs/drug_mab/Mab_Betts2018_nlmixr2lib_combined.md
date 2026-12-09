@@ -4,11 +4,9 @@
 
 # mab — `Mab_Betts2018_nlmixr2lib_combined`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
-
-<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_combined" status="extracted" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_combined" status="accepted_with_caveats" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Betts_2018)
@@ -40,9 +38,13 @@ not matched (stem Betts_2018)
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mab/Mab_Betts2018_nlmixr2lib_combined/Mab_Betts2018_nlmixr2lib_combined_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,7 +52,13 @@ not matched (stem Betts_2018)
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
+
+The base model was simulated, not the covariate effects the record defines.
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -89,6 +97,20 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.0112 L/h | ['nlmixr2lib:model:cl'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 3.16 L | ['nlmixr2lib:model:vc'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.16 L | ['nlmixr2lib:model:vp'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=mab) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_nlmixr2lib_auc | reference | pass | 775.9 | 775.8 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 10 mg and pulse), over the Modelica run |
+| T1_nlmixr2lib_cmax | reference | pass | 3.159 | 3.159 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 10 mg and pulse), over the Modelica run |
 
 <details class="legend">
 <summary>Validation definitions</summary>

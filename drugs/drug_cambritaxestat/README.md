@@ -24,7 +24,7 @@
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [DeCarlo_2026_PAGE_LPA_arm_1](drugs/drug_cambritaxestat/pd_DeCarlo_2026_PAGE_LPA_arm_1.md) | LPA C18:2 ← cambritaxestat · delayed effect through an effect compartment | — | Alessandro De Carlo et al., PK/PD modelling and simulations of camb…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [DeCarlo_2026_PAGE_LPA_arm_2](drugs/drug_cambritaxestat/pd_DeCarlo_2026_PAGE_LPA_arm_2.md) | LPA C18:2 ← cambritaxestat · delayed effect through an effect compartment | — | Alessandro De Carlo et al., PK/PD modelling and simulations of camb…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [DeCarlo_2026_PAGE_LPA_arm_2](drugs/drug_cambritaxestat/pd_DeCarlo_2026_PAGE_LPA_arm_2.md) | LPA C18:2 ← cambritaxestat · delayed effect through an effect compartment | — | Alessandro De Carlo et al., PK/PD modelling and simulations of camb…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

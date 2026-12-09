@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was rejected because apigenin clearance of 130.65 L/min/kg and volume of 224432.7891 L have implausible magnitudes consistent with unit/scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Zhang2024v2_reference" status="rejected" stale="false" population="rats" measured-compound="apigenin" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Zhang X, Zhang Y, Wang N, Liu J, Zhang LT, Zhang ZQ et al. The mysteries of phar
 
 ### Reviewer guidance
 
-**The record was rejected because apigenin clearance of 130.65 L/min/kg and volume of 224432.7891 L have implausible magnitudes consistent with unit/scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The reported apigenin clearance is 130.65 L/min/kg, and its volume of distribution is 224432.7891 L. The volume is reported as derived from clearance and half-life; the finding identifies the magnitudes as consistent with a unit or scale extraction error. Extracted — apigenin: CL 131 L/min/kg, V 2.24e+05 L.
+Extracted — apigenin: CL 131 L/min/kg, V 2.24e+05 L.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

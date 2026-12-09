@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Radium-226&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/&quot;},{&quot;label&quot;:&quot;Arazi_2010 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Radium226_Arazi2010_reference&quot;,&quot;label&quot;:&quot;Arazi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Arazi2010_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Radium226_Donaher2023_reference&quot;,&quot;label&quot;:&quot;Donaher_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Donaher2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Radium226_Donaher2023_reference&quot;,&quot;label&quot;:&quot;Donaher_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Donaher2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Radium226_Arazi2010_reference&quot;,&quot;label&quot;:&quot;Arazi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Arazi2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Radium-226 — `Radium226_Arazi2010_reference`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-<div class="pk-model-meta" hidden drug="Radium-226" model-id="Radium226_Arazi2010_reference" status="curated_candidate" stale="false" population="adults" measured-compound="Lead-212" parameterization="mechanistic" topology="retention"></div>
+> paper_subject_is_other_drug; t0_analyte_identity.
+
+<div class="pk-model-meta" hidden drug="Radium-226" model-id="Radium226_Arazi2010_reference" status="rejected" stale="false" population="adults" measured-compound="Lead-212" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Arazi L, Cooks T, Schmidt M, Keisari Y, Kelson I. The treatment of solid tumors by alpha emitters released from (224)Ra-loaded sources-internal dosimetry analysis. Physics in medicine and biology 55(4):1203–1218 (2010).
@@ -27,6 +29,8 @@ Arazi L, Cooks T, Schmidt M, Keisari Y, Kelson I. The treatment of solid tumors 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_lead_212"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Arazi L, Cooks T, Schmidt M, Keisari Y, Kelson I. The treatment of solid tumors 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,11 +51,11 @@ Arazi L, Cooks T, Schmidt M, Keisari Y, Kelson I. The treatment of solid tumors 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**paper_subject_is_other_drug; t0_analyte_identity.**
 
-None of the extracted parameters is radium 226's own; they describe Lead-212.
+None of the extracted parameters is radium 226's own; they describe Lead-212. Extracted — Lead-212: t1/2z 3.7 days.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -102,13 +106,14 @@ None of the extracted parameters is radium 226's own; they describe Lead-212.
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | radium_226 (or metabolite) | paper about another drug |  | paper subject is not radium_226: the screen says the paper does not model this drug: The paper models the toxicokinetics of the daughter product lead-212 (212Pb) and bismuth-212, while the subject substance radium-226 is not |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=Lead-212) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 88.8 | 88.78 | 0.9998 | days→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 88.8 | 88.78 | 0.9998 | reported 3.7 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -120,58 +125,9 @@ None of the extracted parameters is radium 226's own; they describe Lead-212.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_radium_226/Radium226_Arazi2010_reference/Radium226_Arazi2010_reference_modelica.zip" download>Radium226_Arazi2010_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_radium_226/Radium226_Arazi2010_reference/Radium226_Arazi2010_reference_fmi.zip" download>Radium226_Arazi2010_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_radium_226/Radium226_Arazi2010_reference/Radium226_Arazi2010_reference_matlab.zip" download>Radium226_Arazi2010_reference_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_radium_226/Radium226_Arazi2010_reference/Radium226_Arazi2010_reference_sbml.zip" download>Radium226_Arazi2010_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_radium_226/Radium226_Arazi2010_reference/Radium226_Arazi2010_reference_cellml.zip" download>Radium226_Arazi2010_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.2092 | kg/mol |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 3.197e+05 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Arazi L, Cooks T, Schmidt M, Keisari Y, Kelson I. The treatment of solid tumors by alpha emitters released from (224)Ra-loaded sources-internal dosimetry analysis. Physics in medicine and biology 55(4):1203–1218 (2010). [doi:10.1088/0031-9155/55/4/020](https://doi.org/10.1088/0031-9155/55/4/020)
-
-**This record:** Pharmacolibrary, model `Radium226_Arazi2010_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_radium_226/Radium226_Arazi2010_reference>
-
-```bibtex
-@misc{pharmacolibrary_Radium226Arazi2010reference,
-  title  = {{Pharmacolibrary model Radium226_Arazi2010_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_radium_226/Radium226_Arazi2010_reference},
-  note   = {Parameters from doi:10.1088/0031-9155/55/4/020},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

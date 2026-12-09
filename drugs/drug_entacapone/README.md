@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N04B&quot;,&quot;href&quot;:&quot;atc/N04B.md&quot;},{&quot;label&quot;:&quot;entacapone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Entacapone_Heikkinen2001_reference&quot;,&quot;label&quot;:&quot;Heikkinen_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_entacapone/Entacapone_Heikkinen2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Entacapone_Heikkinen2001_reference&quot;,&quot;label&quot;:&quot;Heikkinen_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_entacapone/Entacapone_Heikkinen2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Karlsson_1996_PAGE_UPDRS&quot;,&quot;label&quot;:&quot;Karlsson_1996_PAGE \u00b7 UPDRS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_entacapone/pd_Karlsson_1996_PAGE_UPDRS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # entacapone
 
@@ -41,6 +41,19 @@ Entacapone is a COMT inhibitor used to treat Parkinson's disease. It is administ
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Forsberg_2002_COMT_inhibition_in_erythrocytes](drugs/drug_entacapone/pd_Forsberg_2002_COMT_inhibition_in_erythrocytes.md) | COMT inhibition in erythrocytes ← entacapone · direct Emax (saturable) effect | — | Forsberg M et al., Pharmacodynamic response of entacapone…, Pharmacology & toxicology (2002) | [10.1034/j.1600-0773.2002.900606.x](https://doi.org/10.1034/j.1600-0773.2002.900606.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Trocóniz_1998_motor_UPDRS](drugs/drug_entacapone/pd_Troc_niz_1998_motor_UPDRS.md) | motor part of the Unified Parkinson's Disease Rating Scale ← levodopa · direct sigmoid Emax (Hill) effect | — | Trocóniz IF et al., Population pharmacodynamic modeling of…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90028-5](https://doi.org/10.1016/S0009-9236(98)90028-5) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Karlsson_1996_PAGE_UPDRS](drugs/drug_entacapone/pd_Karlsson_1996_PAGE_UPDRS.md) | Unified Parkinsonís Disease Rating Scale ← Levodopa · delayed effect through an effect compartment | ▶ model + simulator | Mats O. Karlsson et al., A Population PK/PD Model For The Anti-P…, PAGE (1996) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=entacapone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `COMT` inhibitor, `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `COMT` inhibitor, `UGT1A9` substrate | DrugBank actor |
+| metabolism | liver | `COMT` inhibitor, `CYP2D6` inhibitor, `UGT1A9` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +67,7 @@ Entacapone is a COMT inhibitor used to treat Parkinson's disease. It is administ
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:43 | 0:12 | 1/0/0 | 2/0/0 | 0/0/0 | 6,479/749 | einfracz / qwen3.8-27b | 2 | 1/1 | 1/1 | 0 |
+| 2026-12-08 09:51 | 0:15 | 1/0/0 | 3/0/0 | 0/0/0 | 7,259/2,229 | einfracz / qwen3.8-27b | 2 | 1/1 | 1/1 | 0 |
 
 ## Coverage
 
@@ -62,6 +75,16 @@ Entacapone is a COMT inhibitor used to treat Parkinson's disease. It is administ
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Karlsson_1996_PAGE.pdf` | Mats O. Karlsson et al., A Population PK/PD Model For The Anti-P…, PAGE (1996) | popPK | 8 |  |  | The paper describes a population PK/PD model for entacapone but the specific numeric parameter values are not explicitly listed in the provided text, likely contained in the full paper or figures not included here. |
+
+<sub>queue written 2026-12-08 09:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,6 +95,7 @@ Entacapone is a COMT inhibitor used to treat Parkinson's disease. It is administ
 | popPK | Forsberg_2002 | relevant | 6 | 1 | The study investigates entacapone PK in rats and mentions PK-PD relationships, but the abstract only provides bioavailability (F) and EC50/Emax values, lacking specific CL, V, or half-life parameters. |
 | PGx | Forsberg_2002 | not_relevant | 0 | 0 | The study investigates the impact of different formulations and bioavailability on pharmacodynamics in rats, but it does not report any pharmacogenomic effects or genetic variants influencing PK/PD parameters. |
 | PGx | Heikkinen_2001 | not_relevant | 0 | 0 | The paper describes population pharmacokinetics of entacapone in healthy volunteers using stable isotope labeling but does not report any gene variant or genotype associations. |
+| popPK | Karlsson_1996_PAGE | relevant | 8 | 1 | The paper describes a population PK/PD model for entacapone but the specific numeric parameter values are not explicitly listed in the provided text, likely contained in the full paper or figures not included here. |
 | popPK | LeWitt_2009 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of levodopa (L-dopa) and entacapone is only a co-administered adjunct to extend L-dopa effects; no quantitative PK parameters for entacapone itself are reported. |
 | PGx | LeWitt_2009 | not_relevant | 0 | 0 | The study compares two levodopa formulations (CL-CR vs CLE) without analyzing genetic variants or pharmacogenomic factors. |
 | popPK | Léger_1998 | irrelevant | 1 | 0 | The study measures PK parameters for the tracer [18F]fluorodopa (FDOPA) in the presence of entacapone, not the pharmacokinetic parameters of entacapone itself. |

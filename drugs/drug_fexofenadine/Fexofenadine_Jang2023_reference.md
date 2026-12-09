@@ -152,7 +152,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | C_central (measured=fexofenadine) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.7 (7 of 10 compared fields agree, 3 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.7 | a second reader did not contradict the extraction |
 | T1_cmax | reference | fail | 0.0004502 | 0.0001087 | 0.2414 | reported 450.17 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0005616 | 0.0001087 | 0.1935 | reported 561.64 ng/mL→SI vs simulated kg/m3 |
@@ -161,14 +161,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | fail | 0.0005938 | 0.0001087 | 0.183 | reported 593.83 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0008463 | 0.0001087 | 0.1284 | reported 846.32 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0009303 | 0.0001087 | 0.1168 | reported 930.28 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 2.45 | 2.398 | 0.9786 | reported 2.45 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.52 | 2.398 | 0.9514 | reported 2.52 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.83 | 2.398 | 0.8472 | reported 2.83 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.97 | 2.398 | 1.217 | reported 1.97 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.84 | 2.398 | 1.303 | reported 1.84 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.09 | 2.398 | 1.147 | reported 2.09 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.92 | 2.398 | 0.8211 | reported 2.92 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.38 | 2.398 | 0.7093 | reported 3.38 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.45 | 2.394 | 0.9772 | reported 2.45 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.52 | 2.394 | 0.9501 | reported 2.52 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.83 | 2.394 | 0.846 | reported 2.83 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.97 | 2.394 | 1.215 | reported 1.97 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.84 | 2.394 | 1.301 | reported 1.84 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.09 | 2.394 | 1.146 | reported 2.09 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.92 | 2.394 | 0.8199 | reported 2.92 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.38 | 2.394 | 0.7083 | reported 3.38 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2 | 2.693 | 1.347 | reported 2.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2 | 2.693 | 1.347 | reported 2.0 h→SI vs simulated h |
 | T1_tmax | reference | pass | 2.5 | 2.693 | 1.077 | reported 2.5 h→SI vs simulated h |
@@ -198,6 +198,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fexofenadine/Fexofenadine_Jang2023_reference/Fexofenadine_Jang2023_reference_matlab_simbio.zip" download>Fexofenadine_Jang2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fexofenadine/Fexofenadine_Jang2023_reference/Fexofenadine_Jang2023_reference_sbml.zip" download>Fexofenadine_Jang2023_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fexofenadine/Fexofenadine_Jang2023_reference/Fexofenadine_Jang2023_reference_cellml.zip" download>Fexofenadine_Jang2023_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fexofenadine/Fexofenadine_Jang2023_reference/Fexofenadine_Jang2023_reference_nlmixr2.zip" download>Fexofenadine_Jang2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

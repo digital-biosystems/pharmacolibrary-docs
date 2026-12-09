@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Thiotepa&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/&quot;},{&quot;label&quot;:&quot;de_2004 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiotepa_Kletzel1992_reference&quot;,&quot;label&quot;:&quot;Kletzel_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kletzel1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_de2004_reference&quot;,&quot;label&quot;:&quot;de_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_de2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_adult_malignant_lymphoman_10&quot;,&quot;label&quot;:&quot;Kondo_2019_adult_malignant_lymphoman_10&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain&quot;,&quot;label&quot;:&quot;Kondo_2019_pediatric_solid_tumor_or_pediatric_brain_tumorn_9&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_thiotepa&quot;,&quot;label&quot;:&quot;Kondo_2019_thiotepa&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_thiotepa.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_totaln_19&quot;,&quot;label&quot;:&quot;Kondo_2019_totaln_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Masters1990_reference&quot;,&quot;label&quot;:&quot;Masters_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Masters1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiotepa_Kletzel1992_reference&quot;,&quot;label&quot;:&quot;Kletzel_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kletzel1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_adult_malignant_lymphoman_10&quot;,&quot;label&quot;:&quot;Kondo_2019_adult_malignant_lymphoman_10&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain&quot;,&quot;label&quot;:&quot;Kondo_2019_pediatric_solid_tumor_or_pediatric_brain_tumorn_9&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_thiotepa&quot;,&quot;label&quot;:&quot;Kondo_2019_thiotepa&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_thiotepa.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_totaln_19&quot;,&quot;label&quot;:&quot;Kondo_2019_totaln_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Masters1990_reference&quot;,&quot;label&quot;:&quot;Masters_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Masters1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_de2004_reference&quot;,&quot;label&quot;:&quot;de_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_de2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Thiotepa — `Thiotepa_de2004_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Thiotepa" model-id="Thiotepa_de2004_reference" status="simulated" stale="false" population="patients receiving high-dose chemotherapy" measured-compound="Thiotepa" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="Thiotepa" model-id="Thiotepa_de2004_reference" status="needs_review" stale="false" population="patients receiving high-dose chemotherapy" measured-compound="Thiotepa" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 de Jonge ME, Huitema AD, Rodenhuis S, Beijnen JH. Integrated Population Pharmacokinetic Model of both cyclophosphamide and thiotepa suggesting a mutual drug-drug interaction. Journal of pharmacokinetics and pharmacodynamics 31(2):135-156 (2004).
@@ -27,6 +29,8 @@ de Jonge ME, Huitema AD, Rodenhuis S, Beijnen JH. Integrated Population Pharmaco
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="kel_thiotepa t1_2z_thiotepa"></div>
 
 | label | parameter | value | unit |
@@ -38,7 +42,7 @@ de Jonge ME, Huitema AD, Rodenhuis S, Beijnen JH. Integrated Population Pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +52,13 @@ de Jonge ME, Huitema AD, Rodenhuis S, Beijnen JH. Integrated Population Pharmaco
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — thiotepa: kel 0.0343 hr(-1), t1/2z 20 hr.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Thiotepa (with co-administered cyclophosphamide and carboplatin), the second reading Thiotepa. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -126,14 +130,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=Thiotepa) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Thiotepa) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.833 (5 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | cross-check contradicted by a second reader: verdict disputed; agreement 0.833 (5 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -151,11 +156,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_modelica.zip" download>Thiotepa_de2004_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_fmi.zip" download>Thiotepa_de2004_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_matlab.zip" download>Thiotepa_de2004_reference_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_matlab.zip" download>Thiotepa_de2004_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_sbml.zip" download>Thiotepa_de2004_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_cellml.zip" download>Thiotepa_de2004_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_sbml.zip" download>Thiotepa_de2004_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_cellml.zip" download>Thiotepa_de2004_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_nlmixr2.zip" download>Thiotepa_de2004_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -26,7 +26,28 @@ Selpercatinib is a protein kinase inhibitor used to treat non-small-cell lung ca
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Liu_2025_reference](drugs/drug_selpercatinib/Selpercatinib_Liu2025_reference.md) | — | 1-compartment (no model) | 2 | Liu D et al., Population Pharmacokinetics Modeling of…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70042](https://doi.org/10.1002/psp4.70042) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Liu_2025_nlmixr2lib](drugs/drug_selpercatinib/Selpercatinib_Liu2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Liu D et al., Population Pharmacokinetics Modeling of…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70042](https://doi.org/10.1002/psp4.70042) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_selpercatinib/Selpercatinib_Liu2025_reference.md) | — | 1-compartment (no model) | 2 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=selpercatinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `SLC47A1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate, `SLC47A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: FGFR1 (inhibitor), FGFR2 (inhibitor), FGFR3 (inhibitor), FLT1 (inhibitor), FLT4 (inhibitor), RET (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +61,13 @@ Selpercatinib is a protein kinase inhibitor used to treat non-small-cell lung ca
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 11:08 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 1,581/79 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 11:08 | 0:01 | 2/0/0 | 0/0/0 | 0/0/0 | 1,581/79 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

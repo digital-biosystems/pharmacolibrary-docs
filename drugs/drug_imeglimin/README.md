@@ -21,7 +21,7 @@ Imeglimin is an oral anti-diabetic medication used to treat diabetes mellitus. I
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| imeglimin | parent | 155.205 | C6H13N5 | DrugBank | [24812808](https://pubchem.ncbi.nlm.nih.gov/compound/24812808) | Tomita_2022 |
+| imeglimin | parent | 155.205 | C6H13N5 | DrugBank | [24812808](https://pubchem.ncbi.nlm.nih.gov/compound/24812808) | Huang_2026, Tomita_2022 |
 
 ## Start here
 
@@ -29,11 +29,34 @@ Imeglimin is an oral anti-diabetic medication used to treat diabetes mellitus. I
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tomita_2022 · CL</text><circle cx="503.7" cy="30.0" r="4" fill="#ef6c00"><title>Tomita_2022 · CL: 78.73 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tomita_2022 · CL/F</text><circle cx="478.9" cy="46.0" r="4" fill="#78909c"><title>Tomita_2022 · CL/F: 66.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tomita_2022 · V1</text><circle cx="243.3" cy="30.0" r="4" fill="#78909c"><title>Tomita_2022 · V1: 142 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tomita_2022 · V1</text><circle cx="243.3" cy="46.0" r="4" fill="#ef6c00"><title>Tomita_2022 · V1: 142 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Tomita_2022_reference](drugs/drug_imeglimin/Imeglimin_Tomita2022_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 | Tomita Y et al., Imeglimin population pharmacokinetics a…, Clinical and translational… (2022) | [10.1111/cts.13221](https://doi.org/10.1111/cts.13221) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: time-varying parameters: ka (ka), F (fdepot)</sub> | [↳ nlmixr2lib](drugs/drug_imeglimin/Imeglimin_Tomita2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 7 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_metformin, central_metformin, pe…</sub> | [Huang_2026_nlmixr2lib_metformin](drugs/drug_imeglimin/Imeglimin_Huang2026_nlmixr2lib_metformin.md) | — | nonlinear / manual (no model) | 0 | Huang H et al., Coupled pharmacokinetic model unveils d…, PloS one (2026) | [10.1371/journal.pone.0339052](https://doi.org/10.1371/journal.pone.0339052) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Falcoz_2013_PAGE_FPG](drugs/drug_imeglimin/pd_Falcoz_2013_PAGE_FPG.md) | fasting plasma glucose ← imeglimin · indirect response — drug inhibits the production of fasting plasma glucose | — | C. Falcoz et al., PKPD Modeling of Imeglimin Phase IIa Mo…, PAGE (2013) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=imeglimin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: PRKAA1 (modulator), PRKAB1 (modulator), PRKAG1 (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +70,13 @@ Imeglimin is an oral anti-diabetic medication used to treat diabetes mellitus. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:16 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 1,728/86 | einfracz / qwen3.8-27b | 13 | 2/14 | 13/0 | 0 |
+| 2026-12-07 23:33 | 0:11 | 3/0/0 | 1/0/0 | 0/0/0 | 6,583/1,748 | einfracz / qwen3.8-27b | 13 | 2/14 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 28 matched, 56 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -62,9 +85,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Mezzalana_2021_PAGE.pdf` | Enrica Mezzalana et al., Population pharmacokinetic modelling an…, PAGE (2021) | popPK | 10 |  |  | The paper describes a population PK model for imeglimin in humans but does not provide the specific numeric parameter estimates (CL, V, Q, ka) in the text, likely presenting them as visualized in figures or tables not included in the evidence. |
+| `Falcoz_2013_PAGE.pdf` | C. Falcoz et al., PKPD Modeling of Imeglimin Phase IIa Mo…, PAGE (2013) | popPK | 5 |  |  | The study reports a population PK model for imeglimin, but the specific numeric parameter values are not included in the provided abstract evidence. |
 
-<sub>queue written 2026-12-07 12:16 UTC</sub>
+<sub>queue written 2026-12-07 23:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,6 +104,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Chevalier_2023 | not_relevant | 1 | 0 | The text is a clinical pharmacology review focusing exclusively on pharmacokinetics, absorption mechanisms, and drug-drug interactions, with no mention of pharmacodynamic models, exposure-response relationships, or numeric PD parameters. |
 | popPK | Clémence_2020 | relevant | 5 | 2 | The paper is a comprehensive PK/dosimetry study of imeglimin, but the provided evidence (abstract) only contains qualitative descriptions (e.g., "absorption was good 50%-80%") and lacks specific numeric PK parameters like CL, V, or ka. |
 | popPK | Dubourg_2022 | irrelevant | 0 | 0 | This is a Phase 3 clinical trial focusing on safety and efficacy (HbA1c) with no reporting of pharmacokinetic parameters. |
+| popPK | Falcoz_2013_PAGE | relevant | 5 | 1 | The study reports a population PK model for imeglimin, but the specific numeric parameter values are not included in the provided abstract evidence. |
 | popPK | Fouqueray_2020 | relevant | 6 | 0 | The study is a DDI study for imeglimin in humans, but the abstract only reports comparative changes and PK parameters for the co-administered drugs (metformin/sitagliptin), with no numeric imeglimin parameter values provided in the evidence. |
 | popPK | Fujisawa_2025 | irrelevant | 0 | 0 | This is a retrospective clinical efficacy and safety study reporting HbA1c and adverse events, containing no pharmacokinetic parameters. |
 | popPK | Giruzzi_2021 | irrelevant | 0 | 0 | no_text gate: only 9 chars of text extracted (&lt; 400) |

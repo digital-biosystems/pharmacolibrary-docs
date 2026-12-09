@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Methyldopa&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/&quot;},{&quot;label&quot;:&quot;Adamiak-Giera_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methyldopa_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methyldopa_Campbell1992_reference&quot;,&quot;label&quot;:&quot;Campbell_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Campbell1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_Skerjanec1995_reference&quot;,&quot;label&quot;:&quot;Skerjanec_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Skerjanec1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_van2022_haas_et_al_64&quot;,&quot;label&quot;:&quot;van_2022_haas_et_al_64&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methyldopa_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methyldopa_Campbell1992_reference&quot;,&quot;label&quot;:&quot;Campbell_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Campbell1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_Skerjanec1995_reference&quot;,&quot;label&quot;:&quot;Skerjanec_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Skerjanec1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_van2022_haas_et_al_64&quot;,&quot;label&quot;:&quot;van_2022_haas_et_al_64&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Methyldopa — `Methyldopa_AdamiakGiera2021_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Methyldopa" model-id="Methyldopa_AdamiakGiera2021_reference" status="simulated" stale="false" population="" measured-compound="methyldopa" parameterization="apparent" topology="1C"></div>
+> param_derived: model built from the paper's reported values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="Methyldopa" model-id="Methyldopa_AdamiakGiera2021_reference" status="needs_review" stale="false" population="" measured-compound="methyldopa" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T et al. Pharmacokinetics of Levodopa and 3-O-Methyldopa in Parkinsonian Patients Treated with Levodopa and Ropinirole and in Patients with Motor Complications. Pharmaceutics 13(9):1395 (2021).
@@ -27,6 +29,8 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 <figure class="pk-models-diagram"><img src="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference.svg" alt="Methyldopa_AdamiakGiera2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_methyldopa v_f_methyldopa kabs_methyldopa tlag_methyldopa"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +44,7 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +54,11 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**param_derived: model built from the paper's reported values, not a model the paper fitted.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — methyldopa: CL/F 0.816 L/min, V/F 32.4 L, kabs 0.18 min−1, tlag 9.97 min.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -102,10 +108,11 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 | T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=methyldopa) | central.C | output must be the measured/analyte compartment |
+| T3_output_variable | pass | C_central (measured=methyldopa) | C_central | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -121,13 +128,13 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_modelica.zip" download>Methyldopa_AdamiakGiera2021_reference_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_modelica.zip" download>Methyldopa_AdamiakGiera2021_reference_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_fmi.zip" download>Methyldopa_AdamiakGiera2021_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_matlab.zip" download>Methyldopa_AdamiakGiera2021_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_matlab.zip" download>Methyldopa_AdamiakGiera2021_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_matlab_simbio.zip" download>Methyldopa_AdamiakGiera2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_sbml.zip" download>Methyldopa_AdamiakGiera2021_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_cellml.zip" download>Methyldopa_AdamiakGiera2021_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_sbml.zip" download>Methyldopa_AdamiakGiera2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_cellml.zip" download>Methyldopa_AdamiakGiera2021_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference/Methyldopa_AdamiakGiera2021_reference_nlmixr2.zip" download>Methyldopa_AdamiakGiera2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -149,7 +156,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.0004629 | m3/kg |
 | input | model | `ka` | 0.003 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

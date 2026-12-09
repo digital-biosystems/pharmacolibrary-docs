@@ -25,20 +25,30 @@ Vosoritide is a peptide that treats achondroplasia, a condition that causes shor
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Qi_2024_median](drugs/drug_vosoritide/Vosoritide_Qi2024_median.md) | — | 1-compartment (no model) | 4 (+2 cov.) | Qi Y et al., Development of a Weight-Band Dosing App…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01371-6](https://doi.org/10.1007/s40262-024-01371-6) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: R solve failed: The following parameter(s) ar…</sub> | [Qi_2024_nlmixr2lib](drugs/drug_vosoritide/Vosoritide_Qi2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Qi Y et al., Development of a Weight-Band Dosing App…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01371-6](https://doi.org/10.1007/s40262-024-01371-6) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ median](drugs/drug_vosoritide/Vosoritide_Qi2024_median.md) | — | 1-compartment (no model) | 4 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ typical_value](drugs/drug_vosoritide/Vosoritide_Qi2024_typical_value.md) | — | 1-compartment (no model) | 4 (+2 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_AGV](drugs/drug_vosoritide/pd_Chan_2022_AGV.md) | annualized growth velocity ← vosoritide · direct sigmoid Emax (Hill) effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_CXM](drugs/drug_vosoritide/pd_Chan_2022_CXM.md) | mean CXM ← vosoritide · direct sigmoid Emax (Hill) effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_DBP](drugs/drug_vosoritide/pd_Chan_2022_DBP.md) | maximum decrease from predose diastolic blood pressure ← vosoritide · direct linear effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_HR](drugs/drug_vosoritide/pd_Chan_2022_HR.md) | maximum increase from predose heart rate ← vosoritide · direct linear effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_SBP](drugs/drug_vosoritide/pd_Chan_2022_SBP.md) | maximum decrease from predose systolic blood pressure ← vosoritide · direct linear effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_cGMP](drugs/drug_vosoritide/pd_Chan_2022_cGMP.md) | maximum increase in urine cGMP/Cr ← vosoritide · direct sigmoid Emax (Hill) effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2022_cGMP_2](drugs/drug_vosoritide/pd_Chan_2022_cGMP_2.md) | maximum increase in urine cGMP/Cr ← vosoritide · direct Emax (saturable) effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Chan_2022_AGV](drugs/drug_vosoritide/pd_Chan_2022_AGV.md) | annualized growth velocity ← vosoritide · direct sigmoid Emax (Hill) effect | — | Chan ML et al., Pharmacokinetics and Exposure-Response…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01059-1](https://doi.org/10.1007/s40262-021-01059-1) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vosoritide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: NPR2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,13 +62,13 @@ Vosoritide is a peptide that treats achondroplasia, a condition that causes shor
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:24 | 1:12 | 0/2/0 | 7/0/0 | 0/0/0 | 93,480/11,578 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-10-07 03:24 | 1:12 | 1/2/0 | 7/0/0 | 0/0/0 | 93,480/11,578 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

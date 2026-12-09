@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000684, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.65, model 0.109).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000684, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.65, model 0.651).
 
 <div class="pk-model-meta" hidden drug="Clonidine" model-id="Clonidine_Pflaum2026_dog" status="needs_review" stale="false" population="healthy laboratory beagles" measured-compound="Clonidine" parameterization="mechanistic" topology="retention"></div>
 
@@ -61,7 +61,7 @@ Pflaum K, Albright J, Cox S, Smith J. Pharmacokinetics of Orally Administered Cl
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000684, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.65, model 0.109).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000684, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.65, model 0.651).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — clonidine: Cmax 141 ng/mL, tmax 1.25 h, t1/2z 0.65 h, AUC∞ 269 h·ng/mL, MRT 1.62 h, CL 17 L/h, kabs 0.889 hour−1.
 
@@ -151,10 +151,11 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.000684 | 0.9834 | 1438 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00027 | 0.9834 | 3642 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 0.65 | 0.1094 | 0.1683 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.37 | 0.1094 | 0.2956 | h→SI vs simulated h |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (9 of 9 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_cmax | reference | fail | 0.000684 | 0.9834 | 1438 | reported 684.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00027 | 0.9834 | 3642 | reported 270.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 0.65 | 0.6508 | 1.001 | reported 0.65 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.37 | 0.6508 | 1.759 | reported 0.37 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

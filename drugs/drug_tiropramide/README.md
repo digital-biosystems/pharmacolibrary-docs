@@ -20,13 +20,14 @@ Tiropramide is an antispasmodic drug used to treat functional gastrointestinal d
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tiropramide | parent | 467.643 | C28H41N3O3 | DrugBank | [42262](https://pubchem.ncbi.nlm.nih.gov/compound/42262) | Arigoni_1986 |
+| tiropramide | parent | 467.643 | C28H41N3O3 | DrugBank | [42262](https://pubchem.ncbi.nlm.nih.gov/compound/42262) | Arigoni_1986, Jeong_2020 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Arigoni_1986_reference](drugs/drug_tiropramide/Tiropramide_Arigoni1986_reference.md) | held back | 1-compartment, IV | 5 | Arigoni R et al., Pharmacokinetics of tiropramide after s…, Arzneimittel-Forschung (1986) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Arigoni_1986_reference](drugs/drug_tiropramide/Tiropramide_Arigoni1986_reference.md) | held back | 1-compartment, IV | 5 | Arigoni R et al., Pharmacokinetics of tiropramide after s…, Arzneimittel-Forschung (1986) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1</sub> | [Jeong_2020_nlmixr2lib](drugs/drug_tiropramide/Tiropramide_Jeong2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jeong SH et al., Population Pharmacokinetic Analysis of…, Pharmaceutics (2020) | [10.3390/pharmaceutics12040374](https://doi.org/10.3390/pharmaceutics12040374) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +41,13 @@ Tiropramide is an antispasmodic drug used to treat functional gastrointestinal d
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:19 | 3:03 | 1/0/0 | 0/0/0 | 0/0/0 | 49,176/8,398 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-10-04 13:19 | 3:03 | 2/0/0 | 0/0/0 | 0/0/0 | 49,176/8,398 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

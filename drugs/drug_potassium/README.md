@@ -20,12 +20,13 @@ Potassium is an essential chemical element whose salts are used to treat deficie
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| potassium | parent | 39.0983 | K | DrugBank | — | Youn_2024 |
+| potassium | parent | 39.0983 | K | DrugBank | — | Clegg_2024, Youn_2024 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states gi_k, blood_k, tissue_ecf_k, tissue_ic…</sub> | [Clegg_2024_nlmixr2lib_sodiumzirconiumcyclosilicate](drugs/drug_potassium/Potassium_Clegg2024_nlmixr2lib_sodiumzirconiumcyclosilicate.md) | — | nonlinear / manual (no model) | 0 | Clegg (2024) | — |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Youn_2024_control](drugs/drug_potassium/Potassium_Youn2024_control.md) | — | 1-compartment (no model) | 6 | Youn JH et al., Kinetic Modeling of In Vivo K+ Distribu…, International journal of mo… (2024) | [10.3390/ijms25179664](https://doi.org/10.3390/ijms25179664) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ k_deficient_diet](drugs/drug_potassium/Potassium_Youn2024_k_deficient_diet.md) | — | 1-compartment (no model) | 3 |  |  |
 
@@ -50,6 +51,27 @@ Potassium is an essential chemical element whose salts are used to treat deficie
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=potassium).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| distribution | mammary gland | `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `CYP2C19` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `SLCO1B1` transport, `SLCO1B3` transport | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
+| excretion | kidney | `ABCB1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport, `ABCG2` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: ATP1A1 (regulator), ATP1A1 (substrate), SLC12A1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -62,13 +84,13 @@ Potassium is an essential chemical element whose salts are used to treat deficie
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:01 | 27:48 | 0/2/0 | 0/0/0 | 0/0/9 | 1,821,829/120,967 | einfracz / qwen3.8-27b | 102 | 27/89 | 94/8 | 0 |
+| 2026-10-07 16:01 | 27:48 | 1/2/0 | 0/0/0 | 0/0/9 | 1,821,829/120,967 | einfracz / qwen3.8-27b | 102 | 27/89 | 94/8 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 44002 matched, 460 returned
 - **screened:** 37  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

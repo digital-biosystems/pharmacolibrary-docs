@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="Methyleugenol" model-id="Methyleugenol_Paini2021_safrole_16" status="rejected" stale="false" population="human" measured-compound="Methyleugenol" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -43,9 +43,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has methyleugenol → 1'-hydroxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-sulfooxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-glucuronidymethyleugenol (metabolism), the second reading methyleugenol → 1′-hydroxy-methyleugenol (phase i oxidation); methyleugenol → sulfooxy-methyleugenol (phase ii sulfation); methyleugenol → glucuronide-methyleugenol (phase ii glucuronidation) …; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 

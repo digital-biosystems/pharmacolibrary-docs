@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;trabectedin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trabectedin_Poggesi2019_reference&quot;,&quot;label&quot;:&quot;Poggesi_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trabectedin/Trabectedin_Poggesi2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trabectedin_VanKesteren2000_reference&quot;,&quot;label&quot;:&quot;VanKesteren_2000_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trabectedin/Trabectedin_VanKesteren2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trabectedin_Poggesi2019_reference&quot;,&quot;label&quot;:&quot;Poggesi_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trabectedin/Trabectedin_Poggesi2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hing_2006_PAGE_ANC&quot;,&quot;label&quot;:&quot;Hing_2006_PAGE \u00b7 ANC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trabectedin/pd_Hing_2006_PAGE_ANC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # trabectedin
 
@@ -21,17 +21,17 @@ Trabectedin is an alkylating antineoplastic agent used to treat advanced soft-ti
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| trabectedin | parent | 761.837 | C39H43N3O11S | DrugBank | [108150](https://pubchem.ncbi.nlm.nih.gov/compound/108150) | Perez-Ruixo_2007, Poggesi_2019 |
+| trabectedin (ecteinascidin 743) | parent | 761.837 | C39H43N3O11S | DrugBank | [108150](https://pubchem.ncbi.nlm.nih.gov/compound/108150) | Perez-Ruixo_2007, Poggesi_2019, VanKesteren_2000_PAGE |
 
 ## Start here
 
-> **Poggesi_2019_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> children and adolescent patients with cancer. [Run it in the simulator](drugs/drug_trabectedin/Trabectedin_Poggesi2019_reference.md?tab=Simulation) · [record](drugs/drug_trabectedin/Trabectedin_Poggesi2019_reference.md)
+> **VanKesteren_2000_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> cancer patients. [Run it in the simulator](drugs/drug_trabectedin/Trabectedin_VanKesteren2000_reference.md?tab=Simulation) · [record](drugs/drug_trabectedin/Trabectedin_VanKesteren2000_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Perez-Ruixo_2007 · CL</text><circle cx="364.4" cy="30.0" r="4" fill="#ef6c00"><title>Perez-Ruixo_2007 · CL: 31.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Poggesi_2019 · CL</text><circle cx="386.4" cy="46.0" r="4" fill="#ef6c00"><title>Poggesi_2019 · CL: 36.4 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Perez-Ruixo_2007 · CL</text><circle cx="364.4" cy="30.0" r="4" fill="#ef6c00"><title>Perez-Ruixo_2007 · CL: 31.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Poggesi_2019 · CL</text><circle cx="386.4" cy="46.0" r="4" fill="#ef6c00"><title>Poggesi_2019 · CL: 36.4 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">VanKesteren_2000_PAGE · CL</text><circle cx="454.6" cy="62.0" r="4" fill="#78909c"><title>VanKesteren_2000_PAGE · CL: 57 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Poggesi_2019 · V</text><circle cx="232.2" cy="30.0" r="4" fill="#ef6c00"><title>Poggesi_2019 · V: 13.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">VanKesteren_2000_PAGE · V1</text><circle cx="467.3" cy="46.0" r="4" fill="#78909c"><title>VanKesteren_2000_PAGE · V1: 62 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Trabectedin is an alkylating antineoplastic agent used to treat advanced soft-ti
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [VanKesteren_2000_PAGE_reference](drugs/drug_trabectedin/Trabectedin_VanKesteren2000_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Charlotte van Kesteren et al., Population pharmacokinetics of the nove…, PAGE (2000) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Perez-Ruixo_2007_reference](drugs/drug_trabectedin/Trabectedin_PerezRuixo2007_reference.md) | — | 1-compartment (no model) | 2 | Perez-Ruixo JJ et al., Population pharmacokinetic meta-analysi…, Clinical pharmacokinetics (2007) | [10.2165/00003088-200746100-00005](https://doi.org/10.2165/00003088-200746100-00005) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Poggesi_2019_reference](drugs/drug_trabectedin/Trabectedin_Poggesi2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Poggesi I et al., Population pharmacokinetics of trabecte…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03899-y](https://doi.org/10.1007/s00280-019-03899-y) |
 
@@ -47,6 +48,7 @@ Trabectedin is an alkylating antineoplastic agent used to treat advanced soft-ti
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fetterly_2008_ALT](drugs/drug_trabectedin/pd_Fetterly_2008_ALT.md) | alanine aminotransferase ← trabectedin · indirect response — drug stimulates the loss of alanine aminotransferase | — | Fetterly GJ et al., Semimechanistic pharmacokinetic/pharmac…, Cancer chemotherapy and pha… (2008) | [10.1007/s00280-007-0583-8](https://doi.org/10.1007/s00280-007-0583-8) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Hing_2006_PAGE_ANC](drugs/drug_trabectedin/pd_Hing_2006_PAGE_ANC.md) | absolute neutrophil counts ← trabectedin · indirect response — drug inhibits the production of absolute neutrophil counts | ▶ model + simulator | Hing et al., Population PK/PD Modelling & Simulation…, PAGE (2006) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hing_2008_ANC](drugs/drug_trabectedin/pd_Hing_2008_ANC.md) | absolute neutrophil counts ← trabectedin · disease-progression model | — | Hing J et al., Mechanism-based pharmacokinetic/pharmac…, Clinical pharmacology and t… (2008) | [10.1038/sj.clpt.6100259](https://doi.org/10.1038/sj.clpt.6100259) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Miao_2016_G0_G1](drugs/drug_trabectedin/pd_Miao_2016_G0_G1.md) | Cell number in G0/G1 phase ← trabectedin · inhibition effect | — | Miao X et al., Pharmacodynamic Modeling of Cell Cycle…, Frontiers in pharmacology (2016) | [10.3389/fphar.2016.00421](https://doi.org/10.3389/fphar.2016.00421) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Miao_2016_G0_G1_2](drugs/drug_trabectedin/pd_Miao_2016_G0_G1_2.md) | Cell number in G0/G1 phase ← trabectedin · inhibition effect | — | Miao X et al., Pharmacodynamic Modeling of Cell Cycle…, Frontiers in pharmacology (2016) | [10.3389/fphar.2016.00421](https://doi.org/10.3389/fphar.2016.00421) |
@@ -79,6 +81,27 @@ Trabectedin is an alkylating antineoplastic agent used to treat advanced soft-ti
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=trabectedin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `ABCG2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| distribution | mammary gland | `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` formation | PGx paper |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP2E1` substrate, `CYP3A4` substrate, `CYP3A5` formation | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` formation | DrugBank actor |
+| excretion | kidney | `ABCB1` transport, `ABCC2` transport, `ABCC4` transport | PGx paper |
+| excretion | liver | `ABCB1` transport, `ABCC2` transport, `ABCC3` transport, `ABCC4` transport, `ABCG2` transport | PGx paper |
+| excretion | small intestine | `ABCC3` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: BRCA1 (target), DNA (binder), PTGS1 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -91,25 +114,26 @@ Trabectedin is an alkylating antineoplastic agent used to treat advanced soft-ti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 08:05 | 0:07 | 2/0/0 | 13/0/0 | 0/0/7 | 4,298/184 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-08 09:14 | 0:42 | 3/0/0 | 14/0/0 | 0/0/7 | 18,108/5,474 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 44 matched, 44 returned
-- **screened:** 10  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 11  ·  **relevant:** 4
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `VanKesteren_2000_PAGE.pdf` | Charlotte van Kesteren et al., Population pharmacokinetics of the nove…, PAGE (2000) | popPK | 10 |  |  | The paper reports explicit numeric population pharmacokinetic parameters (CL, V, Q) for ET-743 (trabectedin) in humans. |
 | `Beumer_2007.pdf` | Beumer JH et al., Metabolism of trabectedin (ET-743, Yond…, Cancer chemotherapy and pha… (2007) | pgx | 8 | [10.1007/s00280-006-0342-2](https://doi.org/10.1007/s00280-006-0342-2) | [16988825](https://www.ncbi.nlm.nih.gov/pubmed/16988825) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Leporini_2014.pdf` | Leporini C et al., A comprehensive safety evaluation of tr…, BioDrugs : clinical immunot… (2014) | pgx | 7 | [10.1007/s40259-014-0100-7](https://doi.org/10.1007/s40259-014-0100-7) | [25209722](https://www.ncbi.nlm.nih.gov/pubmed/25209722) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-11-24 08:05 UTC</sub>
+<sub>queue written 2026-12-08 09:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -130,6 +154,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Gallo_2024 | not_relevant | 0 | 0 | The paper studies a crude organic extract from Ciona robusta, not the specific drug trabectedin, and reports no PK/PD modeling or exposure-response relationship for trabectedin. |
 | popPK | Gastaud_2013 | irrelevant | 0 | 0 | The paper is a clinical case report focusing on pharmacogenomics and efficacy (response to treatment), not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Grosso_2012 | relevant | 8 | 2 | The human study evaluates trabectedin clearance in a population-PK model, but numeric parameter values are not readable in the provided evidence and appear to be in Table 5/Fig. 2. |
+| popPK | Hing_2006_PAGE | irrelevant | 0 | 0 | The paper reports population PK/PD parameters for hematological toxicity (neutrophil counts) but does not report quantitative pharmacokinetic disposition parameters (CL, V, ka) for trabectedin itself. |
 | popPK | Hing_2008 | irrelevant | 1 | 1 | The paper describes a PK/PD model for neutropenia toxicity, reporting effect-compartment and PD parameters (like k(e0) and alpha) rather than the actual disposition parameters (clearance, volume) of trabectedin. |
 | PGx | Hing_2008 | not_relevant | 0 | 0 | The study focuses on a general PK/PD model for trabectedin-induced neutropenia and does not report any effects of gene variants, genotypes, or phenotypes. |
 | PGx | Jimeno_2006 | not_relevant | 0 | 0 | This review discusses pharmacogenomic markers of tumor response to trabectedin, not gene-related changes in a trabectedin pharmacokinetic or pharmacodynamic parameter. |
@@ -137,6 +162,8 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Kono_2026 | not_relevant | 0 | 0 | The paper discusses species-specific transcriptomic differences and drug sensitivity mechanisms but does not report specific human gene variants affecting trabectedin pharmacokinetics or pharmacodynamics. |
 | PGx | Larsson_2023 | not_relevant | 0 | 0 | The paper reports tumor drug-response experiments and tumor genomic alterations, but does not relate a genotype or phenotype to a trabectedin PK or PD parameter. |
 | popPK | Laurenty_2013 | irrelevant | 0 | 0 | This is a case report focusing on the mechanism of hepatotoxicity (pharmacogenetics) and does not report quantitative pharmacokinetic parameters like clearance or volume. |
+| popPK | Lavezzi_2015_PAGE | relevant | 8 | 0 | The paper describes a simulation study using a population PK model for trabectedin, but the specific numeric parameter values (CL, V, etc.) are derived from previously published models [4,5] and are not listed in the provided evidence. |
+| PGx | Lavezzi_2015_PAGE | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions involving CYP3A4 inhibitors, not on genetic variants or pharmacogenomic effects. |
 | popPK | Le_2009 | irrelevant | 0 | 0 | This is a bibliographic review of phase II clinical trials focusing on antitumor efficacy, not a pharmacokinetic study reporting quantitative disposition parameters. |
 | PGx | Le_2009 | not_relevant | 0 | 0 | The paper is a bibliographic review of clinical efficacy and does not report any pharmacogenomic effects on PK or PD parameters. |
 | popPK | Leporini_2014 | irrelevant | 2 | 0 | This is a review article summarizing safety and PK profiles but does not provide original quantitative disposition parameters (CL, V, etc.) in the text. |
@@ -173,4 +200,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrabectedin%5D&amp;body=Drug%3A%20trabectedin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trabectedin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 08:04 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 09:13 UTC</sub>

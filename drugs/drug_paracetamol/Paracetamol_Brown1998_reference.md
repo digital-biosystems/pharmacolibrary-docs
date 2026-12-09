@@ -164,12 +164,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | skipped |  | 0.004372 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.004372 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.004372 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | pass | 1.82 | 1.624 | 0.8925 | reported 1.82 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.44 | 1.624 | 1.128 | reported 1.44 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.37 | 1.624 | 1.186 | reported 1.37 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.83 | 1.624 | 0.8876 | reported 1.83 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.75 | 1.624 | 0.9282 | reported 1.75 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.15 | 1.624 | 0.7555 | reported 2.15 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.82 | 1.621 | 0.8905 | reported 1.82 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.44 | 1.621 | 1.125 | reported 1.44 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.37 | 1.621 | 1.183 | reported 1.37 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.83 | 1.621 | 0.8857 | reported 1.83 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.75 | 1.621 | 0.9262 | reported 1.75 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.15 | 1.621 | 0.7539 | reported 2.15 hr→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 0.5411 |  | the transcribed record carries no number for this value |
 
 <details class="legend">

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.80).">human + animal</span>
 
-> The record was rejected because metformin's apparent clearance (3650 mL/min) and apparent volume parameters (fd1: 0.106, fd2: 0.0455) indicate a double correction for bioavailability.
+> C7 apparent-parameter coherence violated (double correction).
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_Jeong2021_estimate_cv_horse" status="rejected" stale="false" population="mouse, rat, rabbit, cat, monkey, minipig, dog, man, and horse" measured-compound="metformin" parameterization="apparent" topology="1C"></div>
 
@@ -57,11 +57,11 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 
 ### Reviewer guidance
 
-**The record was rejected because metformin's apparent clearance (3650 mL/min) and apparent volume parameters (fd1: 0.106, fd2: 0.0455) indicate a double correction for bioavailability.**
+**C7 apparent-parameter coherence violated (double correction).**
 
-The apparent clearance of 3650 mL/min and apparent volume parameters (fd1: 0.106, fd2: 0.0455) suggest a double correction for bioavailability, which was reported as 0.0873. This apparent-parameter incoherence violates the requirement that derived pharmacokinetic parameters maintain consistent scaling relative to their true values. Extracted — 11 dimethylbiguanide: Kp 0.175, Vnorm/F 0.0455, CL 3.65e+03 mL/min, Fab 0.0873, kabs 0.144 h−1, Vss 0.574 L/kg.
+Extracted — 11 dimethylbiguanide: Kp 0.175, Vnorm/F 0.0455, CL 3.65e+03 mL/min, Fab 0.0873, kabs 0.144 h−1, Vss 0.574 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

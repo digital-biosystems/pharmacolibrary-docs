@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not describe the mechanism by which troglitazone affects aP2 mRNA. No EC50 value is provided in the text.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Burris_1999`
 - **model family:** `sigmoid_emax`
 - **driver:** `conc_no_pk`

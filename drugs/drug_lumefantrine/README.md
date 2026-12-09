@@ -108,7 +108,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:20 | 0:01 | 22/3/0 | 10/0/0 | 0/0/0 | 1,322/76 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-08 09:55 | 0:00 | 22/3/0 | 10/0/0 | 0/0/0 | 1,019/54 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -116,16 +116,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 8  ·  **relevant:** 7
 - **records:** 25  ·  extracted 4  ·  needs review 18  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kloprogge_2012_PAGE.pdf` | Frank Kloprogge et al., Population pharmacokinetics of lumefant…, PAGE (2012) | popPK | 10 |  |  | The paper describes a population PK model for lumefantrine in humans, but the evidence provided is a poster abstract that summarizes the model structure without listing specific numeric parameter values (CL, V, etc.). |
-
-<sub>queue written 2026-12-08 01:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -141,6 +131,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Cao_2020 | not_relevant | 0 | 0 | The paper evaluates anti-viral activity and PK predictions but does not investigate gene variants or genotypes. |
 | popPK | Chotsiri_2017_PAGE | relevant | 10 | 4 | The paper describes a population PK model for lumefantrine with specific structural details, but the central quantitative parameter estimates (CL, V, ka) are not explicitly listed in the provided text, appearing instead to be in the full poster/abstract data not fully rendered here. |
 | popPK | Chotsiri_2019_PAGE_2 | relevant | 8 | 3 | The study is a population PK modeling study of lumefantrine in humans, but the specific central parameter values (CL, V, Q, ka) are not explicitly listed in the text provided; only covariate effects (bioavailability changes) and PD parameters (MIC) are reported. |
+| popPK | Ezzet_1996_PAGE_2 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of benflumetol, not lumefantrine. |
 | popPK | Ezzet_1998 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of artemether and benflumetol, not lumefantrine. |
 | PGx | Ezzet_1998 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of artemether and benflumetol, not lumefantrine, and does not report any pharmacogenomic effects. |
 | PGx | Ezzet_2000 | not_relevant | 0 | 0 | The study reports PK/PD data and the impact of food intake on lumefantrine, but it does not investigate or report pharmacogenomic effects (gene variants). |
@@ -153,6 +144,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kyavar_2006 | irrelevant | 0 | 0 | The study is an in vitro pharmacodynamic investigation of artemisinin, chloroquine, and desbutyl-benflumetol in Plasmodium vivax, and contains no data for lumefantrine. |
 | PGx | Kyavar_2006 | not_relevant | 0 | 0 | The paper discusses in vitro interactions of artemisinin, chloroquine, and desbutylbenflumetol in P. vivax, but does not involve lumefantrine or any pharmacogenomic variants. |
 | popPK | Lestini_2023_PAGE | irrelevant | 7 | 0 | While the paper describes a population PK model for lumefantrine, the actual numeric parameter estimates (CL, V, etc.) are not present in the provided text, which summarizes findings qualitatively. |
+| popPK | McGready_2008_PAGE | relevant | 10 | 2 | The paper describes a population PK study of lumefantrine in humans, but the specific numeric parameter estimates (CL, V, Q, ka) are not listed in the provided evidence, only qualitative model descriptions and drug concentration data. |
 | popPK | Müller_2008 | irrelevant | 0 | 0 | The paper is an in-vitro study on Plasmodium falciparum regarding artemisinin and benflumetol derivatives, with no mention of lumefantrine or its pharmacokinetics. |
 | PGx | Müller_2008 | not_relevant | 0 | 0 | The paper investigates drug interaction synergism between artemisinin and monodesbutyl-benflumetol, not the pharmacogenomic effect on lumefantrine. |
 | popPK | Noedl_2001 | irrelevant | 0 | 0 | The study is an in vitro antimalarial activity assay for a metabolite of lumefantrine, not a pharmacokinetic study of lumefantrine. |

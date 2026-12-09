@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "D_11Dimethylbiguanide_Tee2022_reference",
  "molar_masses": {
-  "central.C": 0.129167
+  "C_central": 0.129167
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.14e-05,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662028
+  "C_central": 660.0000000662028
  },
  "reference_peaks": {
-  "central.C": 8.941339820299829e-06
+  "C_central": 8.941339820299829e-06
  },
  "review_status": "needs_review",
  "stop_time": 122400.0,

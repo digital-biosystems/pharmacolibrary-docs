@@ -19,13 +19,20 @@ Tesamorelin is a synthetic growth-hormone-releasing hormone used to treat HIV-as
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tesamorelin | parent | 5005.76 | C216H360N72O63S | PubChem | [56928011](https://pubchem.ncbi.nlm.nih.gov/compound/56928011) | GonzálezSales_2014_ACoP |
+| tesamorelin | parent | 5005.76 | C216H360N72O63S | PubChem | [56928011](https://pubchem.ncbi.nlm.nih.gov/compound/56928011) | GonzálezSales_2014_ACoP, GonzálezSales_2014_PAGE |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="240.0" y1="18" x2="240.0" y2="58" stroke="#ddd"/><text x="240.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="290.0" y1="18" x2="290.0" y2="58" stroke="#ddd"/><text x="290.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="340.0" y1="18" x2="340.0" y2="58" stroke="#ddd"/><text x="340.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="390.0" y1="18" x2="390.0" y2="58" stroke="#ddd"/><text x="390.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="440.0" y1="18" x2="440.0" y2="58" stroke="#ddd"/><text x="440.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="490.0" y1="18" x2="490.0" y2="58" stroke="#ddd"/><text x="490.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">GonzálezSales_2014_ACoP · CL</text><circle cx="237.7" cy="30.0" r="4" fill="#ef6c00"><title>GonzálezSales_2014_ACoP · CL: 0.009 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">GonzálezSales_2014_PAGE · CL</text><circle cx="491.3" cy="46.0" r="4" fill="#ef6c00"><title>GonzálezSales_2014_PAGE · CL: 1060 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'VM (mg/L/day)' 1…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q95 — no SI value to build from</sub> | [GonzálezSales_2014_ACoP_reference](drugs/drug_tesamorelin/Tesamorelin_GonzlezSales2014ACoP_reference.md) | — | 1-compartment (no model) | 8 | Mario González-Sales et al., Population Pharmacokinetic and Pharmaco… (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [GonzálezSales_2014_PAGE_reference](drugs/drug_tesamorelin/Tesamorelin_GonzlezSales2014PAGE_reference.md) | — | 1-compartment (no model) | 2 | Mario González-Sales et al., Population pharmacokinetic analysis of…, PAGE (2014) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -33,6 +40,15 @@ Tesamorelin is a synthetic growth-hormone-releasing hormone used to treat HIV-as
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [GonzálezSales_2014_ACoP_GH](drugs/drug_tesamorelin/pd_Gonz_lezSales_2014_ACoP_GH.md) | growth hormone ← tesamorelin · indirect response — drug stimulates the production of growth hormone | — | Mario González-Sales et al., Population Pharmacokinetic and Pharmaco… (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [GonzálezSales_2014_ACoP_IGF_1](drugs/drug_tesamorelin/pd_Gonz_lezSales_2014_ACoP_IGF_1.md) | insulin-like growth factor ← tesamorelin · indirect response — drug stimulates the production of insulin-like growth factor | — | Mario González-Sales et al., Population Pharmacokinetic and Pharmaco… (2014) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tesamorelin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: GHRHR (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,13 +62,13 @@ Tesamorelin is a synthetic growth-hormone-releasing hormone used to treat HIV-as
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:13 | 4:47 | 1/0/0 | 2/0/0 | 0/0/0 | 61,237/18,347 | einfracz / qwen3.8-27b | 33 | 1/30 | 32/1 | 0 |
+| 2026-12-07 22:55 | 2:34 | 2/0/0 | 2/0/0 | 0/0/0 | 8,969/2,434 | einfracz / qwen3.8-27b | 33 | 1/30 | 32/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5035 matched, 36 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -61,9 +77,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `GonzálezSales_2014_ACoP.pdf` | Mario González-Sales et al., Population Pharmacokinetic and Pharmaco… (2014) | popPK | 10 |  |  | The paper explicitly presents a table of population pharmacokinetic parameter estimates (CL, V, Q, ka) for tesamorelin. |
+| `GonzálezSales_2014_PAGE.pdf` | Mario González-Sales et al., Population pharmacokinetic analysis of…, PAGE (2014) | popPK | 10 |  |  | The abstract explicitly reports numeric values for population clearance (1060 L/h) and volume of distribution (201 L) with variability for tesamorelin. |
 
-<sub>queue written 2026-12-07 20:08 UTC</sub>
+<sub>queue written 2026-12-07 22:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -108,4 +124,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btesamorelin%5D&amp;body=Drug%3A%20tesamorelin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tesamorelin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 20:08 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:52 UTC</sub>

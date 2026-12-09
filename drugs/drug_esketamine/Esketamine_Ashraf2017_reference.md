@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;esketamine&quot;,&quot;href&quot;:&quot;drugs/drug_esketamine/&quot;},{&quot;label&quot;:&quot;Ashraf_2017_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Otto_2025_PAGE_VAS_Feeling_High&quot;,&quot;label&quot;:&quot;Otto_2025_PAGE \u00b7 VAS &#x27;Feeling High&#x27;&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_esketamine/pd_Otto_2025_PAGE_VAS_Feeling_High.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # esketamine — `Esketamine_Ashraf2017_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).
 
-<div class="pk-model-meta" hidden drug="esketamine" model-id="Esketamine_Ashraf2017_reference" status="extracted" stale="false" population="healthy human subjects" measured-compound="S-Ketamine" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="esketamine" model-id="Esketamine_Ashraf2017_reference" status="model_quarantined" stale="false" population="healthy human subjects" measured-compound="S-Ketamine" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Muhammad Waqar Ashraf, Marko A. Peltoniemi, Miia Turpeinen, Pertti J. Neuvonen, Klaus T. Olkkola, Teijo I. Saari. A semi-mechanistic model to characterize the pharmacokinetics of orally administered S-Ketamine in healthy human subjects. PAGE 26 (2017) (2017).
@@ -19,12 +20,14 @@ Muhammad Waqar Ashraf, Marko A. Peltoniemi, Miia Turpeinen, Pertti J. Neuvonen, 
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 6 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="kabs_s_ketamine cl_s_ketamine v1_s_ketamine q_s_ketamine v2_s_ketamine v3_s_ketamine"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +43,7 @@ Muhammad Waqar Ashraf, Marko A. Peltoniemi, Miia Turpeinen, Pertti J. Neuvonen, 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +53,13 @@ Muhammad Waqar Ashraf, Marko A. Peltoniemi, Miia Turpeinen, Pertti J. Neuvonen, 
 
 ### Reviewer guidance
 
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — esketamine: kabs 8.94 hr-1, CL 12.6 L/hr, V1 205 L, Q 33 L/hr, V2 119 L, V3 388 L.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -118,6 +125,17 @@ _All readers agree on the compared fields of this record._
 | C9_phys_window_Q63 | pass | volume within physiological range | 205 L | ['Ashraf_2017_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 119 L | ['Ashraf_2017_PAGE:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | topology_from_parameters: not acceptable; not_a_result: not acceptable; defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (10 of 10 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -138,6 +156,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

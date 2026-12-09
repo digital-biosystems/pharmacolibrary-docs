@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 20 mg oral (L04AE04)",
  "model_id": "Ponesimod_Valenzuela2021_reference",
  "molar_masses": {
-  "central.C": 0.46097000000000005
+  "C_central": 0.46097000000000005
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.5333333333333332e-06,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 23028.45691382766
+  "C_central": 23028.45691382766
  },
  "reference_peaks": {
-  "central.C": 7.209285113448237e-05
+  "C_central": 7.209285113448237e-05
  },
  "stop_time": 604800.0,
  "template": "PK_1C_enteral",

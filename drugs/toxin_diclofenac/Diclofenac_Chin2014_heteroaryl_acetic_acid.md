@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 50, model 1.9).
+> The model does not reproduce the paper's terminal half-life (paper 50, model 1.9); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Diclofenac" model-id="Diclofenac_Chin2014_heteroaryl_acetic_acid" status="needs_review" stale="false" population="Wister female mice" measured-compound="Diclofenac" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Chin HY, Changchien E, Lin MF, Chiang CH, Wang CJ. Concentration of non-steroida
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 50, model 1.9).**
+**The model does not reproduce the paper's terminal half-life (paper 50, model 1.9); t6_deviations.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — diclofenac: t1/2z 1.9 hr, V 10 L.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -123,8 +123,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Diclofenac) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | fail | 50 | 1.902 | 0.038 | hours→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 50 | 1.902 | 0.038 | reported 50.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

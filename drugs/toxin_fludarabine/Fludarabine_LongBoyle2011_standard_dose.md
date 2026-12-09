@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Fludarabine&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/&quot;},{&quot;label&quot;:&quot;Long-Boyle_2011 \u00b7 standard_dose&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fludarabine_Knebel1998_reference&quot;,&quot;label&quot;:&quot;Knebel_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/Fludarabine_Knebel1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fludarabine_Port2006_reference&quot;,&quot;label&quot;:&quot;Port_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/Fludarabine_Port2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fludarabine_sterborg2015_reference&quot;,&quot;label&quot;:&quot;\u00d6sterborg_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/Fludarabine_sterborg2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fludarabine_Knebel1998_reference&quot;,&quot;label&quot;:&quot;Knebel_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/Fludarabine_Knebel1998_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fludarabine_Port2006_reference&quot;,&quot;label&quot;:&quot;Port_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/Fludarabine_Port2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fludarabine_sterborg2015_reference&quot;,&quot;label&quot;:&quot;\u00d6sterborg_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fludarabine/Fludarabine_sterborg2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for fludarabine's clearance and volume of distribution — all 8 extracted parameters describe F-ara-A (2-fluoro-ara-A), not fludarabine; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Fludarabine" model-id="Fludarabine_LongBoyle2011_standard_dose" status="model_quarantined" stale="false" population="adult patients receiving nonmyeloablative hematopoietic cell transplantation, some with mild to moderate renal insufficiency" measured-compound="F-ara-A (fludarabine metabolite, 2-fluoro-ara-A)" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,9 +58,9 @@ Long-Boyle JR, Green KG, Brunstein CG, Cao Q, Rogosheske J, Weisdorf DJ et al. H
 
 ### Reviewer guidance
 
-**No value for fludarabine's clearance and volume of distribution — all 8 extracted parameters describe F-ara-A (2-fluoro-ara-A), not fludarabine; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.**
 
-The model was built, but fludarabine's clearance and volume of distribution had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — F-ara-A (2-fluoro-ara-A): CLR 85.9 mL/min, Cmax 958 ng/mL, Cmin 52 ng/mL, AUC 4.9 ug*hr/mL, V 1.95 L/kg, CL 16 L/hr, t1/2z 8.53 hours, Ctrough 15 ng/mL.
+None of the extracted parameters is fludarabine's own; they describe F-ara-A (2-fluoro-ara-A). Extracted — F-ara-A (2-fluoro-ara-A): CLR 85.9 mL/min, Cmax 958 ng/mL, Cmin 52 ng/mL, AUC 4.9 ug*hr/mL, V 1.95 L/kg, CL 16 L/hr, t1/2z 8.53 hours, Ctrough 15 ng/mL.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which molecule was measured: this record has F-ara-A (fludarabine metabolite, 2-fluoro-ara-A), the second reading F-ara-A; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -160,7 +160,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates |  | skipped |  |  | no covariate effects in record |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; not_a_result: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 65 |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 74.7 |  | no simulated metric for this quantity (single reference sim) |

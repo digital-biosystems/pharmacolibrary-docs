@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The record was rejected because the intercompartmental clearance for BDE-47 was extracted as a rate constant in 1/h instead of a clearance in L/h.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q30 unit 1/h (1 / [time]) vs [length] ** 3 / [time].
 
 <div class="pk-model-meta" hidden drug="Tetrabromodiphenyl ethers" model-id="TetrabromodiphenylEthers_Gayrard2021_reference" status="rejected" stale="false" population="rabbits" measured-compound="2,2′4,4′-tetrabromodiphenyl ether (BDE-47)" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,11 +57,11 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
-**The record was rejected because the intercompartmental clearance for BDE-47 was extracted as a rate constant in 1/h instead of a clearance in L/h.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q30 unit 1/h (1 / [time]) vs [length] ** 3 / [time].**
 
-The intercompartmental clearance is reported with the unit 1/h, which is dimensionally inconsistent with the required [length]**3/[time] (L/h) and could not be converted to SI. This unit error prevents the correct calculation of drug transfer between the central and peripheral compartments. Extracted — tetrabromodiphenyl ethers: V 2.82 L/kg, kel 0.0478 1/h, Q 0.0835 1/h, kabs 0.0199 1/h, Fab 0.949.
+A reported unit could not be converted (Q), so that value has no SI equivalent. Extracted — tetrabromodiphenyl ethers: V 2.82 L/kg, kel 0.0478 1/h, Q 0.0835 1/h, kabs 0.0199 1/h, Fab 0.949.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

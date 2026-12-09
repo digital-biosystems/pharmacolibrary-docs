@@ -124,9 +124,10 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | skipped |  | 2.54 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 2.54 | 2.54 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 25.7 | 2.54 | 0.0988 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | skipped |  | 2.54 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 2.54 | 2.54 | 1 | reported 2.54 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 25.7 | 2.54 | 0.0988 | reported 25.7 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

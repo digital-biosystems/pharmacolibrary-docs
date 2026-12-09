@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;debio 0123&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Debio0123_Dozio2024_reference&quot;,&quot;label&quot;:&quot;Dozio_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_debio_0123/Debio0123_Dozio2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # debio 0123
 
@@ -19,7 +20,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dozio_2024_PAGE_reference](drugs/drug_debio_0123/Debio0123_Dozio2024_reference.md) | — | parent + metabolite (no model) | 3 | Vito Dozio et al., Population PK and exposure-response mod…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Dozio_2024_PAGE_reference](drugs/drug_debio_0123/Debio0123_Dozio2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Vito Dozio et al., Population PK and exposure-response mod…, PAGE (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -33,13 +34,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 05:59 | 0:23 | 1/0/0 | 0/0/0 | 0/0/0 | 13,128/3,830 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 05:59 | 0:23 | 0/1/0 | 0/0/0 | 0/0/0 | 13,128/3,830 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

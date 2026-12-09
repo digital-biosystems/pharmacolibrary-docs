@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Pictilisib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pictilisib_Lu2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Lu_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pictilisib/Pictilisib_Lu2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Pictilisib
 
@@ -14,9 +15,34 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB11663">DrugBank DB11663</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| pictilisib | parent | 513.636 | C23H27N7O3S2 | DrugBank | [17755052](https://pubchem.ncbi.nlm.nih.gov/compound/17755052) | Lu_2017 |
+
+## Start here
+
+> **Lu_2017_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy volunteers, n = 31. [Run it in the simulator](drugs/drug_pictilisib/Pictilisib_Lu2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_pictilisib/Pictilisib_Lu2017_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Lu_2017_nlmixr2lib](drugs/drug_pictilisib/Pictilisib_Lu2017_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 7 | Lu (2017) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pictilisib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: PIK3CG (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +56,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:57 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,177/68 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:57 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,177/68 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

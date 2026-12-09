@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D11A&quot;,&quot;href&quot;:&quot;atc/D11A.md&quot;},{&quot;label&quot;:&quot;dupilumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dupilumab_Kovalenko2020_population_estimates&quot;,&quot;label&quot;:&quot;Kovalenko_2020_population_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dupilumab_Zhang2019_reference&quot;,&quot;label&quot;:&quot;Zhang_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Zhang2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2025_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2025 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2025_FEV1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2017_ACoP_6_TARC&quot;,&quot;label&quot;:&quot;Zhang_2017_ACoP_6 \u00b7 TARC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2017_ACoP_6_TARC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2017_ACoP_7_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2017_ACoP_7 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2017_ACoP_7_FEV1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dupilumab_Kovalenko2020_population_estimates&quot;,&quot;label&quot;:&quot;Kovalenko_2020_population_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dupilumab_Zhang2019_reference&quot;,&quot;label&quot;:&quot;Zhang_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Zhang2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2025_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2025 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2025_FEV1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2017_ACoP_6_TARC&quot;,&quot;label&quot;:&quot;Zhang_2017_ACoP_6 \u00b7 TARC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2017_ACoP_6_TARC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2017_ACoP_7_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2017_ACoP_7 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2017_ACoP_7_FEV1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2018_ACoP_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2018_ACoP \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2018_ACoP_FEV1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # dupilumab
 
@@ -65,6 +65,7 @@ Dupilumab is a monoclonal antibody used to treat allergic conditions such as ato
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Qian_2021_PAGE_NC](drugs/drug_dupilumab/pd_Qian_2021_PAGE_NC.md) | Nasal Congestion (NC) Score ← dupilumab · indirect response — drug inhibits the production of Nasal Congestion (NC) Score | model (no simulator) | Zhicheng Qian et al., Semi-mechanistic Population Pharmacokin…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhang_2017_ACoP_6_TARC](drugs/drug_dupilumab/pd_Zhang_2017_ACoP_6_TARC.md) | Thymus and Activation-Regulated Chemokine ← dupilumab · indirect response — drug inhibits the production of Thymus and Activation-Regulated Chemokine | ▶ model + simulator | Li Zhang et al., Population Pharmacokinetic and Pharmaco… (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhang_2017_ACoP_7_FEV1](drugs/drug_dupilumab/pd_Zhang_2017_ACoP_7_FEV1.md) | Forced Expiratory Volume in 1 Second ← dupilumab · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Li Zhang et al., Exposure–Response Analysis of Dupilumab… (2017) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhang_2018_ACoP_FEV1](drugs/drug_dupilumab/pd_Zhang_2018_ACoP_FEV1.md) | Pre-bronchodilator Forced Expiratory Volume in 1 Second ← dupilumab · direct Emax (saturable) effect | ▶ model + simulator | Li Zhang et al., Semi-mechanistic Pharmacokinetic/Pharma… (2018) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Briggs_2023_IGA](drugs/drug_dupilumab/pd_Briggs_2023_IGA.md) | Investigator’s Global Assessment (IGA) ← dupilumab · indirect response — drug inhibits the production of Investigator’s Global Assessment (IGA) | model (no simulator) | Briggs E et al., Integrated Exposure-Response of Dupilum…, Pharmaceutical research (2023) | [10.1007/s11095-023-03616-8](https://doi.org/10.1007/s11095-023-03616-8) |
 
 ## ADME sites
@@ -90,7 +91,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:56 | 0:12 | 21/2/0 | 7/1/0 | 0/0/0 | 5,227/1,486 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-08 05:32 | 0:12 | 21/2/0 | 8/1/0 | 0/0/0 | 6,681/1,396 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -98,16 +99,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 23  ·  extracted 2  ·  needs review 19  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kovalenko_2017_ACoP_2.pdf` | Pavel Kovalenko et al., Population Pharmacokinetic Analysis of… (2017) | popPK | 10 |  |  | The evidence explicitly lists quantitative population PK parameters (Vc, ke, kcp, kpc, F, Vm, Km, ka, MTT) for dupilumab in healthy volunteers and patients. |
-
-<sub>queue written 2026-12-08 02:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -123,6 +114,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Meng_2017_PAGE_2 | relevant | 5 | 0 | The paper performs PK/PD modeling using dupilumab exposure (AUC) but reports no quantitative disposition parameters (CL, V, t1/2, ka) in the provided text; the PK model itself is not detailed with numeric values in this excerpt. |
 | popPK | Qian_2021_PAGE | irrelevant | 2 | 0 | The study is a pharmacodynamic (PD) modeling analysis that uses pre-estimated PK parameters from a separate published model to drive the effect on nasal congestion scores, and it does not report original quantitative disposition parameters (CL, V, Q, ka, half-life) for dupilumab in the evidence provided. |
 | popPK | Takechi_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of nemolizumab; dupilumab is only a comparator in an efficacy meta-analysis, not the subject of the PK modeling. |
+| popPK | Zhang_2018_ACoP | irrelevant | 2 | 2 | This is a PK/PD study focused on FEV1 response, reporting Emax/EC50 values but lacking specific quantitative PK disposition parameters like clearance (CL) or volume of distribution (V) for dupilumab. |
 | popPK | Zhang_2025 | relevant | 4 | 1 | The paper describes a population PK/PD model for dupilumab but focuses on PD endpoints (FEV1) and references prior studies for PK parameter values, which are not explicitly provided in the evidence. |
 
 

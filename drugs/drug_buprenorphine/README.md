@@ -63,6 +63,7 @@ Buprenorphine is an opioid analgesic and drug used in additive disorders to trea
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_naloxone, transit1_naloxone, tra…</sub> | [Yang_2024_nlmixr2lib_naloxone](drugs/drug_buprenorphine/Buprenorphine_Yang2024_nlmixr2lib_naloxone.md) | — | nonlinear / manual (no model) | 0 | Yang TE et al., Mechanistic pharmacokinetic-pharmacodyn…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13215](https://doi.org/10.1002/psp4.13215) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q331 — no SI value to build from</sub> | [Yassen_2007_reference](drugs/drug_buprenorphine/Buprenorphine_Yassen2007_reference.md) | — | 1-compartment (no model) | 5 | Yassen A et al., Mechanism-based PK/PD modeling of the r…, Clinical pharmacology and t… (2007) | [10.1038/sj.clpt.6100025](https://doi.org/10.1038/sj.clpt.6100025) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Castro-Cuellar_2023_reference](drugs/drug_buprenorphine/Buprenorphine_CastroCuellar2023_reference.md) | — | 1-compartment (no model) | 0 | Castro-Cuellar G et al., Pharmacokinetics of intra-articular bup…, Journal of veterinary pharm… (2023) | [10.1111/jvp.13119](https://doi.org/10.1111/jvp.13119) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [McDougall_2018_ACoP_3_reference](drugs/drug_buprenorphine/Buprenorphine_McDougall2018_reference.md) | — | 1-compartment (no model) | 0 | David McDougall et al., A population pharmacokinetic model of b… (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Ng_2015_1000_bootstrap_replicates](drugs/drug_buprenorphine/Buprenorphine_Ng2015_1000_bootstrap_replicates.md) | — | 1-compartment (no model) | 6 | Ng CM et al., Population Pharmacokinetic Model of Sub…, Pharmacotherapy (2015) | [10.1002/phar.1610](https://doi.org/10.1002/phar.1610) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ original_data_set](drugs/drug_buprenorphine/Buprenorphine_Ng2015_original_data_set.md) | — | 1-compartment (no model) | 6 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Santiago_2023_PAGE_reference](drugs/drug_buprenorphine/Buprenorphine_Santiago2023_reference.md) | — | general linear (no model) | 1 | Darlene Santiago et al., A Pharmacometric approach for opioid us…, PAGE (2023) | — |
@@ -146,13 +147,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:42 | 0:01 | 20/4/0 | 12/2/0 | 1/0/14 | 1,241/87 | einfracz / qwen3.8-27b | 49 | 47/4 | 26/23 | 1 |
+| 2026-12-08 05:10 | 0:22 | 20/5/0 | 12/2/0 | 1/0/14 | 7,039/2,942 | einfracz / qwen3.8-27b | 49 | 47/4 | 26/23 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 588 matched, 71 returned
-- **screened:** 11  ·  **relevant:** 10
-- **records:** 24  ·  extracted 0  ·  needs review 20  ·  rejected 4  ·  stale 0
+- **screened:** 12  ·  **relevant:** 11
+- **records:** 25  ·  extracted 0  ·  needs review 20  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -161,9 +162,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Polak_2017_ACoP.pdf` | Sebastian Polak et al., Towards Virtual Exposure Assessment of… (2017) | popPK | 9 |  |  | The paper presents a physiologically based pharmacokinetic (PBPK) model for buprenorphine, but the specific quantitative parameter values are not explicitly listed in the text, only referenced as being in figures (Figure 1) and the Simcyp Simulator. |
+| `McDougall_2018_ACoP_3.pdf` | David McDougall et al., A population pharmacokinetic model of b… (2018) | popPK | 10 |  |  | The abstract provides quantitative population PK parameters (CL/F, Vc/F, variability) for a buprenorphine model in humans. |
 
-<sub>queue written 2026-12-08 02:42 UTC</sub>
+<sub>queue written 2026-12-08 05:10 UTC</sub>
 
 ## Screened and excluded
 
@@ -223,6 +224,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Walsh_2024 | irrelevant | 0 | 0 | The study is a PK/PD analysis focusing on the relationship between buprenorphine plasma concentrations and efficacy endpoints (drug liking, withdrawal), reporting no quantitative disposition parameters (CL, V, ka, half-life) for buprenorphine. |
 | popPK | Yang_2024 | irrelevant | 2 | 0 | The study focuses on naloxone PK and opioid PD simulations, using buprenorphine PK parameters from external literature rather than reporting original quantitative buprenorphine PK parameters. |
 | PD | Yang_2024 | not_relevant | 2 | 1 | The paper develops a population PK model for naloxone and uses published/literature-based mechanistic PD models for buprenorphine (not estimated in this study) to simulate exposure-response, rather than reporting a new population PD model for buprenorphine. |
+| popPK | Zane_2018_ACoP | irrelevant | 2 | 0 | The study uses a published PK/PD model for simulation but does not report original quantitative PK parameter values (CL, V, etc.) for buprenorphine in the text provided. |
 | PGx | unknown_2016 | not_relevant | 0 | 0 | The paper explicitly states that buprenorphine potency is independent of CYP2D6 activity and does not report any pharmacogenomic effects on buprenorphine PK/PD. |
 | PGx | van_2021 | not_relevant | 1 | 0 | The paper reviews PK/PD in neonates and mentions that pharmacogenetics are clarified for morphine, but does not report specific pharmacogenomic effects on buprenorphine PK or PD parameters. |
 
@@ -231,4 +233,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbuprenorphine%5D&amp;body=Drug%3A%20buprenorphine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_buprenorphine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 08:08 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:10 UTC</sub>

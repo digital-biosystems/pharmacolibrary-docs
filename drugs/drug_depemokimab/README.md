@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03D&quot;,&quot;href&quot;:&quot;atc/R03D.md&quot;},{&quot;label&quot;:&quot;depemokimab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Barcel_2023_PAGE_blood_eosinophil_count&quot;,&quot;label&quot;:&quot;Barcel\u00f3_2023_PAGE \u00b7 blood eosinophil count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_depemokimab/pd_Barcel_2023_PAGE_blood_eosinophil_count.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # depemokimab
 
@@ -17,15 +18,27 @@ Depemokimab is a monoclonal antibody that treats asthma and nasal polyps. It is 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zecchin_2022_PAGE_reference](drugs/drug_depemokimab/Depemokimab_Zecchin2022_reference.md) | — | general linear (no model) | 4 | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states blood_eosinophils</sub> | [Thorsted_2026_nlmixr2lib](drugs/drug_depemokimab/Depemokimab_Thorsted2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Thorsted (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_param_coverage</sub> | [Zecchin_2022_PAGE_reference](drugs/drug_depemokimab/Depemokimab_Zecchin2022_reference.md) | model (no simulator) | 1-compartment general linear | 4 | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states blood_eosinophils</sub> | [Zecchin_2026_nlmixr2lib](drugs/drug_depemokimab/Depemokimab_Zecchin2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Zecchin C et al., Straight to Phase III: Model-Informed A…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70183](https://doi.org/10.1002/cpt.70183) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_dose_time](drugs/drug_depemokimab/Depemokimab_Zecchin2026_nlmixr2lib_dose_time.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Barceló_2023_PAGE_blood_eosinophil_count](drugs/drug_depemokimab/pd_Barcel_2023_PAGE_blood_eosinophil_count.md) | blood eosinophil count ← depemokimab · indirect response — drug inhibits the production of blood eosinophil count | — | Catalina Barceló et al., Use of informative prior distributions…, PAGE (2023) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tanneau_2025_PAGE_BEC](drugs/drug_depemokimab/pd_Tanneau_2025_PAGE_BEC.md) | blood eosinophil count ← depemokimab · indirect response — drug inhibits the production of blood eosinophil count | — | Lénaïg Tanneau et al., Assessment of Phase 1 pharmacokinetic-p…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zecchin_2022_PAGE_EOS](drugs/drug_depemokimab/pd_Zecchin_2022_PAGE_EOS.md) | blood eosinophils ← depemokimab · indirect response — drug inhibits the production of blood eosinophils | — | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Barceló_2023_PAGE_blood_eosinophil_count](drugs/drug_depemokimab/pd_Barcel_2023_PAGE_blood_eosinophil_count.md) | blood eosinophil count ← depemokimab · indirect response — drug inhibits the production of blood eosinophil count | ▶ model + simulator | Catalina Barceló et al., Use of informative prior distributions…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Tanneau_2025_PAGE_BEC](drugs/drug_depemokimab/pd_Tanneau_2025_PAGE_BEC.md) | blood eosinophil count ← depemokimab · indirect response — drug inhibits the production of blood eosinophil count | model (no simulator) | Lénaïg Tanneau et al., Assessment of Phase 1 pharmacokinetic-p…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Zecchin_2022_PAGE_EOS](drugs/drug_depemokimab/pd_Zecchin_2022_PAGE_EOS.md) | blood eosinophils ← depemokimab · indirect response — drug inhibits the production of blood eosinophils | model (no simulator) | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=depemokimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL5 (binder), IL5 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +52,13 @@ Depemokimab is a monoclonal antibody that treats asthma and nasal polyps. It is 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:19 | 0:50 | 1/0/0 | 3/0/0 | 0/0/0 | 18,343/8,948 | einfracz / qwen3.8-27b | 3 | 0/1 | 3/0 | 0 |
+| 2026-12-07 10:19 | 0:50 | 4/0/0 | 3/0/0 | 0/0/0 | 18,343/8,948 | einfracz / qwen3.8-27b | 3 | 0/1 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

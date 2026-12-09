@@ -28,7 +28,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanWart_2017_ACoP_reference](drugs/drug_n_acetylmannosamine/NAcetylmannosamine_VanWart2017_reference.md) | held back | 1-compartment, oral | 2 | Scott Van Wart et al., Semi-Mechanistic Pharmacokinetic Model… (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [VanWart_2017_ACoP_reference](drugs/drug_n_acetylmannosamine/NAcetylmannosamine_VanWart2017_reference.md) | held back | 1-compartment, oral | 2 | Scott Van Wart et al., Semi-Mechanistic Pharmacokinetic Model… (2017) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states precursor1, central_neu5ac</sub> | [VanWart_2021_nlmixr2lib](drugs/drug_n_acetylmannosamine/NAcetylmannosamine_VanWart2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | VanWart (2021) | — |
 
 <details class="legend">
@@ -49,7 +49,7 @@
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

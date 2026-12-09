@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;ethionamide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethionamide_AlShaer2020_reference&quot;,&quot;label&quot;:&quot;Al-Shaer_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethionamide_Zhu2002_reference&quot;,&quot;label&quot;:&quot;Zhu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethionamide/Ethionamide_Zhu2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethionamide_Nyberg2018_reference&quot;,&quot;label&quot;:&quot;Nyberg_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethionamide/Ethionamide_Nyberg2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethionamide_AlShaer2020_reference&quot;,&quot;label&quot;:&quot;Al-Shaer_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethionamide_Zhu2002_reference&quot;,&quot;label&quot;:&quot;Zhu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethionamide/Ethionamide_Zhu2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ethionamide
 
@@ -26,7 +26,7 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 ## Start here
 
-> **Al-Shaer_2020_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and patients with MDR-TB. [Run it in the simulator](drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference.md?tab=Simulation) · [record](drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference.md)
+> **Nyberg_2018_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> South African children with tuberculosis. [Run it in the simulator](drugs/drug_ethionamide/Ethionamide_Nyberg2018_reference.md?tab=Simulation) · [record](drugs/drug_ethionamide/Ethionamide_Nyberg2018_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,7 +40,7 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nyberg_2018_PAGE_reference](drugs/drug_ethionamide/Ethionamide_Nyberg2018_reference.md) | — | 1-compartment (no model) | 4 | Henrik Bjugård Nyberg et al., A pediatric population pharmacokinetic…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Nyberg_2018_PAGE_reference](drugs/drug_ethionamide/Ethionamide_Nyberg2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Henrik Bjugård Nyberg et al., A pediatric population pharmacokinetic…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Al-Shaer_2020_reference](drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Al-Shaer MH et al., Ethionamide Population Pharmacokinetic…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.00713-20](https://doi.org/10.1128/AAC.00713-20) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Zhu_2002_reference](drugs/drug_ethionamide/Ethionamide_Zhu2002_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Zhu M et al., Population pharmacokinetics of ethionam…, Tuberculosis (Edinburgh, Sc… (2002) | [10.1054/tube.2002.0330](https://doi.org/10.1054/tube.2002.0330) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Auclair_2001_reference](drugs/drug_ethionamide/Ethionamide_Auclair2001_reference.md) | — | 1-compartment (no model) | 3 | Auclair B et al., Pharmacokinetics of ethionamide adminis…, Antimicrobial agents and ch… (2001) | [10.1128/AAC.45.3.810-814.2001](https://doi.org/10.1128/AAC.45.3.810-814.2001) |
@@ -67,6 +67,18 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ethionamide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: FMO2 (formation), NFE2L2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

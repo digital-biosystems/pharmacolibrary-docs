@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 16.2, model 8.88).
+> The model does not reproduce the paper's terminal half-life (paper 16.2, model 8.92).
 
 <div class="pk-model-meta" hidden drug="tucatinib" model-id="Tucatinib_Zhang2024_final_population_pk_model_estimate_rse" status="needs_review" stale="false" population="healthy participants and patients with HER2+ metastatic breast or colorectal cancer" measured-compound="tucatinib" parameterization="apparent" topology="2C"></div>
 
@@ -58,7 +58,7 @@ Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacoki
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 16.2, model 8.88).**
+**The model does not reproduce the paper's terminal half-life (paper 16.2, model 8.92).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — tucatinib: CL/F 112 L/h, V1/F 125 L, Q/F 89.9 L/h, V2/F 635 L, kabs 0.424 1/h, tlag 0.392 h.
 
@@ -180,7 +180,7 @@ _All readers agree on the compared fields of this record._
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=tucatinib) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=tucatinib) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
@@ -188,8 +188,8 @@ _All readers agree on the compared fields of this record._
 | T1_cmax | reference | skipped | 1.6 | 0.0004006 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.8 | 0.0004006 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.8 | 0.0004006 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 16.2 | 8.877 | 0.548 | reported 16.2 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 21.3 | 8.877 | 0.4168 | reported 21.3 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 16.2 | 8.918 | 0.5505 | reported 16.2 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 21.3 | 8.918 | 0.4187 | reported 21.3 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -211,6 +211,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_matlab_simbio.zip" download>Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_sbml.zip" download>Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_cellml.zip" download>Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tucatinib/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_nlmixr2.zip" download>Tucatinib_Zhang2024_final_population_pk_model_estimate_rse_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -236,7 +237,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `k21` | 2.497e-05 | m3/s |
 | input | model | `ka` | 0.0001178 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

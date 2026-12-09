@@ -50,7 +50,7 @@ Ketharanathan N, Lili A, de Vries JMP, Wildschut ED, de Hoog M, Koch BCP et al. 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -105,6 +105,7 @@ Ketharanathan N, Lili A, de Vries JMP, Wildschut ED, de Hoog M, Koch BCP et al. 
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

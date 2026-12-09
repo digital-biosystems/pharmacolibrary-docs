@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The renal excretion rate for 2-phenoxyethanol uses mass-per-time units incompatible with its mass definition, and its fractional excretion unit could not be converted.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q91 unit µg/h ([mass] / [time]) vs [mass].
 
 <div class="pk-model-meta" hidden drug="2-Phenoxyethanol" model-id="D_2Phenoxyethanol_Eckert2025_reference" status="rejected" stale="false" population="healthy adults" measured-compound="2-Phenoxyethanol" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Eckert E, Jäger T, Leibold E, Bader M, Göen T, Hiller J. Dermal penetration of
 
 ### Reviewer guidance
 
-**The renal excretion rate for 2-phenoxyethanol uses mass-per-time units incompatible with its mass definition, and its fractional excretion unit could not be converted.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q91 unit µg/h ([mass] / [time]) vs [mass].**
 
-The parameter for amount excreted (Ae) is reported with units of mass per time (µg/h) but is defined as a cumulative mass, creating a dimensional conflict. The fractional excretion parameter (fe) is recorded with the unit '24 h, %', which could not be converted to a dimensionless fraction. This lack of convertible units prevented the model from being constructed. Extracted — 2 phenoxyethanol: Cmax 11.7 µg/L, tmax 1.6 h, t1/2z 1.5 h, Ae 8.1 µg/h, fe 0.09 24 h, %.
+A reported unit could not be converted (Ae  and fe), so that value has no SI equivalent. Extracted — 2 phenoxyethanol: Cmax 11.7 µg/L, tmax 1.6 h, t1/2z 1.5 h, Ae 8.1 µg/h, fe 0.09 24 h, %.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02K&quot;,&quot;href&quot;:&quot;atc/C02K.md&quot;},{&quot;label&quot;:&quot;macitentan&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Macitentan_Bartolucci2021_reference&quot;,&quot;label&quot;:&quot;Bartolucci_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_macitentan/Macitentan_Bartolucci2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Macitentan_Bartolucci2021_reference&quot;,&quot;label&quot;:&quot;Bartolucci_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_macitentan/Macitentan_Bartolucci2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bartolucci_2023_PAGE_NT_proBNP&quot;,&quot;label&quot;:&quot;Bartolucci_2023_PAGE \u00b7 NT-proBNP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_macitentan/pd_Bartolucci_2023_PAGE_NT_proBNP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # macitentan
 
@@ -34,8 +34,8 @@ Macitentan is an endothelin receptor antagonist used to treat pulmonary arterial
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bartolucci_2023_PAGE_NT_proBNP](drugs/drug_macitentan/pd_Bartolucci_2023_PAGE_NT_proBNP.md) | NT-proBNP ← macitentan AUC0-24h,ss · direct linear effect | — | Roberta Bartolucci et al., Exposure-Response Analysis of the Macit…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Liu_2020_SBP](drugs/drug_macitentan/pd_Liu_2020_SBP.md) | SBP ← macitentan · indirect response — drug inhibits the production of SBP | — | Liu HC et al., PK/PD modeling based on NO-ET homeostas…, Acta pharmacologica Sinica (2020) | [10.1038/s41401-019-0331-8](https://doi.org/10.1038/s41401-019-0331-8) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bartolucci_2023_PAGE_NT_proBNP](drugs/drug_macitentan/pd_Bartolucci_2023_PAGE_NT_proBNP.md) | NT-proBNP ← macitentan AUC0-24h,ss · direct linear effect | ▶ model + simulator | Roberta Bartolucci et al., Exposure-Response Analysis of the Macit…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Bartolucci_2023_PAGE_WHO_FC](drugs/drug_macitentan/pd_Bartolucci_2023_PAGE_WHO_FC.md) | WHO FC ← macitentan AUC0-24h,ss · categorical (graded) response model | — | Roberta Bartolucci et al., Exposure-Response Analysis of the Macit…, PAGE (2023) | — |
 
 ## Pharmacogenomics (PGx)
@@ -51,6 +51,20 @@ Macitentan is an endothelin receptor antagonist used to treat pulmonary arterial
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=macitentan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C8` metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: EDNRA (target), EDNRB (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

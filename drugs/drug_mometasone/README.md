@@ -26,7 +26,8 @@ Mometasone is a potent topical corticosteroid used to treat nasal inflammation, 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Bartels_2021_reference](drugs/drug_mometasone/Mometasone_Bartels2021_reference.md) | — | 1-compartment (no model) | 3 (+4 cov.) | Bartels C et al., Population Pharmacokinetic Analysis of…, European journal of drug me… (2021) | [10.1007/s13318-021-00689-x](https://doi.org/10.1007/s13318-021-00689-x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Bartels_2021_nlmixr2lib](drugs/drug_mometasone/Mometasone_Bartels2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bartels C et al., Population Pharmacokinetic Analysis of…, European journal of drug me… (2021) | [10.1007/s13318-021-00689-x](https://doi.org/10.1007/s13318-021-00689-x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_mometasone/Mometasone_Bartels2021_reference.md) | — | 1-compartment (no model) | 3 (+4 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -35,13 +36,25 @@ Mometasone is a potent topical corticosteroid used to treat nasal inflammation, 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Dirks_2008_AP_1](drugs/drug_mometasone/pd_Dirks_2008_AP_1.md) | SEAP expression (AP-1 mediated transrepression) ← mometasone furoate · direct sigmoid Emax (Hill) effect | — | Dirks NL et al., Transrepression and transactivation pot…, Die Pharmazie (2008) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Dirks_2008_GRE](drugs/drug_mometasone/pd_Dirks_2008_GRE.md) | SEAP expression (GRE mediated transactivation) ← mometasone furoate · direct sigmoid Emax (Hill) effect | — | Dirks NL et al., Transrepression and transactivation pot…, Die Pharmazie (2008) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Dirks_2008_NF_jB](drugs/drug_mometasone/pd_Dirks_2008_NF_jB.md) | SEAP expression (NF-jB mediated transrepression) ← mometasone furoate · direct sigmoid Emax (Hill) effect | — | Dirks NL et al., Transrepression and transactivation pot…, Die Pharmazie (2008) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Llanos-Paez_2023_FEV1](drugs/drug_mometasone/pd_Llanos_Paez_2023_FEV1.md) | FEV1 ← mometasone · direct Emax (saturable) effect | — | Llanos-Paez C et al., Joint longitudinal model-based meta-ana…, Journal of pharmacokinetics… (2023) | [10.1007/s10928-023-09853-z](https://doi.org/10.1007/s10928-023-09853-z) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rath_2022_VCA](drugs/drug_mometasone/pd_Rath_2022_VCA.md) | skin blanching responses ← mometasone furoate · direct Emax (saturable) effect | — | Rath S et al., Application of Emax model to assess the…, Basic & clinical pharmacolo… (2022) | [10.1111/bcpt.13759](https://doi.org/10.1111/bcpt.13759) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tapfumaneyi_2022_skin_blanching](drugs/drug_mometasone/pd_Tapfumaneyi_2022_skin_blanching.md) | skin blanching ← mometasone furoate · direct Emax (saturable) effect | — | Tapfumaneyi P et al., Fitting Pharmacodynamic Data to the Ema…, Molecular pharmaceutics (2022) | [10.1021/acs.molpharmaceut.2c00254](https://doi.org/10.1021/acs.molpharmaceut.2c00254) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tayab_2007_urinary_cortisol_creatinine](drugs/drug_mometasone/pd_Tayab_2007_urinary_cortisol_creatinine.md) | urinary cortisol/creatinine ← mometasone furoate · direct Emax (saturable) effect | — | Tayab ZR et al., Pharmacokinetic/pharmacodynamic evaluat…, British journal of clinical… (2007) | [10.1111/j.1365-2125.2007.02919.x](https://doi.org/10.1111/j.1365-2125.2007.02919.x) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhang_2002_constitutive_human_eosinophil_apoptosis](drugs/drug_mometasone/pd_Zhang_2002_constitutive_human_eosinophil_apoptosis.md) | constitutive human eosinophil apoptosis ← mometasone · direct Emax (saturable) effect | — | Zhang X et al., Divergent effect of mometasone on human…, Life sciences (2002) | [10.1016/s0024-3205(02)01921-5](https://doi.org/10.1016/s0024-3205(02)01921-5) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhang_2002_human_neutrophil_apoptosis](drugs/drug_mometasone/pd_Zhang_2002_human_neutrophil_apoptosis.md) | human neutrophil apoptosis ← mometasone · direct Emax (saturable) effect | — | Zhang X et al., Divergent effect of mometasone on human…, Life sciences (2002) | [10.1016/s0024-3205(02)01921-5](https://doi.org/10.1016/s0024-3205(02)01921-5) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zvidzayi_2021_AUEC](drugs/drug_mometasone/pd_Zvidzayi_2021_AUEC.md) | skin blanching response ← mometasone furoate · direct Emax (saturable) effect | — | Zvidzayi M et al., A Novel Approach to Assess the Potency…, Pharmaceutics (2021) | [10.3390/pharmaceutics13091456](https://doi.org/10.3390/pharmaceutics13091456) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Llanos-Paez_2023_FEV1](drugs/drug_mometasone/pd_Llanos_Paez_2023_FEV1.md) | FEV1 ← mometasone · direct Emax (saturable) effect | — | Llanos-Paez C et al., Joint longitudinal model-based meta-ana…, Journal of pharmacokinetics… (2023) | [10.1007/s10928-023-09853-z](https://doi.org/10.1007/s10928-023-09853-z) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhang_2002_constitutive_human_eosinophil_apoptosis](drugs/drug_mometasone/pd_Zhang_2002_constitutive_human_eosinophil_apoptosis.md) | constitutive human eosinophil apoptosis ← mometasone · direct Emax (saturable) effect | — | Zhang X et al., Divergent effect of mometasone on human…, Life sciences (2002) | [10.1016/s0024-3205(02)01921-5](https://doi.org/10.1016/s0024-3205(02)01921-5) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhang_2002_human_neutrophil_apoptosis](drugs/drug_mometasone/pd_Zhang_2002_human_neutrophil_apoptosis.md) | human neutrophil apoptosis ← mometasone · direct Emax (saturable) effect | — | Zhang X et al., Divergent effect of mometasone on human…, Life sciences (2002) | [10.1016/s0024-3205(02)01921-5](https://doi.org/10.1016/s0024-3205(02)01921-5) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Zvidzayi_2021_AUEC](drugs/drug_mometasone/pd_Zvidzayi_2021_AUEC.md) | skin blanching response ← mometasone furoate · direct Emax (saturable) effect | — | Zvidzayi M et al., A Novel Approach to Assess the Potency…, Pharmaceutics (2021) | [10.3390/pharmaceutics13091456](https://doi.org/10.3390/pharmaceutics13091456) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mometasone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` inducer | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP3A4` inducer/substrate, `CYP3A5` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer | DrugBank actor |
+
+<sub>Actors without a tissue in the table: NR3C1 (target), PGR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +68,13 @@ Mometasone is a potent topical corticosteroid used to treat nasal inflammation, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 00:54 | 25:09 | 0/1/0 | 10/0/0 | 0/0/0 | 540,573/29,530 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 1/8 | 13/0 | 0 |
+| 2026-12-08 03:29 | 0:03 | 1/1/0 | 10/0/0 | 0/0/0 | 3,755/101 | einfracz / qwen3.8-27b | 13 | 1/8 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 97 matched, 61 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -77,6 +90,7 @@ Mometasone is a potent topical corticosteroid used to treat nasal inflammation, 
 | popPK | Dirks_2008 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transcriptional potency (EC50 for gene expression) in cell lines, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | PGx | García-Martín_2013 | not_relevant | 2 | 1 | The paper is a general review of drug metabolism in allergic diseases and mentions mometasone only in the context of potential metabolic interactions or pre-systemic metabolism, without reporting specific pharmacogenomic effects on its PK/PD parameters. |
 | popPK | Hochhaus_2008 | irrelevant | 2 | 1 | This is a review article that summarizes pharmacokinetic properties (bioavailability, AUC) but does not report original quantitative compartmental parameters (CL, V, ka) or a population PK model. |
+| popPK | Jajamovich_2017_ACoP | irrelevant | 2 | 0 | The paper is an in silico modeling study where the specific PK parameter values are explicitly noted as "data not shown" or derived from external literature, with no numeric PK values provided in the text. |
 | popPK | Kagoshima_2001 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of gene transcription and histone acetylation, reporting no pharmacokinetic parameters for mometasone. |
 | popPK | Lax_2022 | irrelevant | 0 | 0 | This is a clinical review of topical corticosteroid strategies for eczema and does not report pharmacokinetic parameters for mometasone. |
 | popPK | Llanos-Paez_2023 | irrelevant | 0 | 0 | The paper is a model-based meta-analysis of FEV1 and exacerbation rates in COPD, not a pharmacokinetic study, and mometasone is only listed as a comparator drug with efficacy parameters. |

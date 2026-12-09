@@ -34,6 +34,25 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sulfasalazine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCC2` substrate, `ABCG2` inhibitor/substrate, `SLCO2B1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `NAT2` metabolism, `SLC10A1` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `NAT2` metabolism | PGx paper |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCC2` substrate | DrugBank actor |
+| excretion | liver | `ABCC2` substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACAT1 (inhibitor), ALOX5 (inhibitor), BCRP (transport), CHUK (inhibitor), IKBKB (inhibitor), NFKB1 (inhibitor), NFKB2 (inhibitor), PLA2G1B (target), PPARG (target), PTGS1 (inhibitor), PTGS2 (inhibitor), REL (activator), RELA (activator), RELB (activator), SLC46A1 (inhibitor), SLC7A11 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -46,7 +65,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 20:16 | 7:19 | 0/0/0 | 0/0/0 | 0/0/4 | 221,139/10,194 | ollama / qwen3.8:27b-mtp-q8_0 | 30 | 10/41 | 22/0 | 0 |
+| 2026-12-08 04:48 | 0:03 | 0/0/0 | 0/0/0 | 0/0/4 | 4,002/113 | einfracz / qwen3.8-27b | 30 | 10/41 | 22/0 | 0 |
 
 ## Coverage
 
@@ -57,11 +76,10 @@ _not available_
 
 ## Full-text requests
 
-_23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yamasaki_2008.pdf` | Yamasaki Y et al., Pharmacogenetic characterization of sul…, Clinical pharmacology and t… (2008) | popPK | 10 | [10.1038/sj.clpt.6100459](https://doi.org/10.1038/sj.clpt.6100459) | [18167504](https://pubmed.ncbi.nlm.nih.gov/18167504) | The study reports population PK modeling of sulfasalazine in humans, but specific numeric parameter values (CL, V, ka) are not listed in the provided text, only AUC summary statistics. |
 | `Kang_2024.pdf` | Kang MJ et al., Interactions of bosutinib with drug tra…, Biomedicine & pharmacothera… (2024) | pd | 5 | [10.1016/j.biopha.2024.117114](https://doi.org/10.1016/j.biopha.2024.117114) | [39053425](https://www.ncbi.nlm.nih.gov/pubmed/39053425) | metadata signals extractable PD data (IC50) |
 | `Sáfár_2021.pdf` | Sáfár Z et al., Inhibition of ABCG2/BCRP-mediated trans…, European journal of pharmac… (2021) | pd | 5 | [10.1016/j.ejps.2020.105593](https://doi.org/10.1016/j.ejps.2020.105593) | [33059043](https://www.ncbi.nlm.nih.gov/pubmed/33059043) | metadata signals extractable PD data (IC50) |
 | `Taniguchi_2019.pdf` | Taniguchi T et al., Pharmacological Evaluation of Dotinurad…, The Journal of pharmacology… (2019) | pd | 5 | [10.1124/jpet.119.259341](https://doi.org/10.1124/jpet.119.259341) | [31371478](https://www.ncbi.nlm.nih.gov/pubmed/31371478) | metadata signals extractable PD data (IC50) |
@@ -85,7 +103,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Pierik_2006.pdf` | Pierik M et al., Pharmacogenetics in inflammatory bowel…, World journal of gastroente… (2006) | pgx | 5 | [10.3748/wjg.v12.i23.3657](https://doi.org/10.3748/wjg.v12.i23.3657) | [16773681](https://www.ncbi.nlm.nih.gov/pubmed/16773681) | metadata signals extractable PGX data (TPMT) |
 | `Sabbagh_1997.pdf` | Sabbagh N et al., NAT2 genotyping and efficacy of sulfasa…, Pharmacogenetics (1997) | pgx | 5 | [10.1097/00008571-199704000-00006](https://doi.org/10.1097/00008571-199704000-00006) | [9170150](https://www.ncbi.nlm.nih.gov/pubmed/9170150) | metadata signals extractable PGX data (NAT2) |
 
-<sub>queue written 2026-10-04 20:11 UTC</sub>
+<sub>queue written 2026-12-08 04:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -105,6 +123,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Bastida_2018 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for tocilizumab, not sulfasalazine. |
 | PD | Bastida_2018 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) analysis for tocilizumab, not sulfasalazine, and contains no pharmacodynamic (PD) or exposure-response modeling. |
 | popPK | Bayram_2008 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of enzyme inhibition (carbonic anhydrase) and does not report any pharmacokinetic disposition parameters for sulfasalazine. |
+| popPK | Bergstrand_2009_PAGE | irrelevant | 2 | 0 | Sulfasalazine is used solely as a diagnostic probe/co-administered marker for the sulfapyridine metabolite in a dog study, and no quantitative PK parameters for sulfasalazine itself are reported in the evidence. |
 | popPK | Brand_2011 | irrelevant | 0 | 0 | The study focuses on the interaction of hesperetin glucuronides with ABC transporters in vitro, using sulfasalazine only as a reference activator, and does not report pharmacokinetic parameters for sulfasalazine. |
 | PD | Brand_2011 | not_relevant | 0 | 0 | The paper studies hesperetin glucuronides as substrates/inhibitors of ABC transporters; sulfasalazine is only mentioned as a reference activator for BCRP ATPase activity, not as the subject of a PD or exposure-response analysis. |
 | popPK | Brinsi_2025 | irrelevant | 0 | 0 | The study is a pharmacological investigation of dill fruit extract in a rat model of ulcerative colitis where sulfasalazine is used only as a positive control, and no pharmacokinetic parameters are reported. |

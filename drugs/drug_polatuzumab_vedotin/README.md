@@ -26,7 +26,7 @@ This medication is an antibody-drug conjugate used to treat diffuse large B-cell
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, cumhaz</sub> | [Lu_2017_nlmixr2lib_neuropathy](drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Lu2017_nlmixr2lib_neuropathy.md) | — | nonlinear / manual (no model) | 0 | Lu (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, cumhaz</sub> | [Lu_2017_nlmixr2lib_neuropathy](drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Lu2017_nlmixr2lib_neuropathy.md) | — | nonlinear / manual (no model) | 0 | Lu (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17 — no SI value to build from</sub> | [Shemesh_2020_g_chp_pola_1_4_mg_kg](drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Shemesh2020_g_chp_pola_1_4_mg_kg.md) | — | 1-compartment (no model) | 4 | Shemesh CS et al., Pharmacokinetics of polatuzumab vedotin…, Cancer chemotherapy and pha… (2020) | [10.1007/s00280-020-04054-8](https://doi.org/10.1007/s00280-020-04054-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17 — no SI value to build from</sub> | [↳ g_chp_pola_1_8_mg_kg](drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Shemesh2020_g_chp_pola_1_8_mg_kg.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17 — no SI value to build from</sub> | [↳ r_chp_pola_1_8_mg_kg](drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Shemesh2020_r_chp_pola_1_8_mg_kg.md) | — | 1-compartment (no model) | 4 |  |  |
@@ -85,14 +85,24 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:34 | 0:10 | 4/17/0 | 1/0/0 | 0/0/0 | 5,068/1,227 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 03:41 | 0:00 | 4/17/0 | 1/0/0 | 0/0/0 | 1,663/87 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 21  ·  extracted 0  ·  needs review 4  ·  rejected 17  ·  stale 1
+- **records:** 21  ·  extracted 0  ·  needs review 4  ·  rejected 17  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Lu_2017_ACoP.pdf` | Dan Lu et al., Integrated Three-Analyte Population Pha… (2017) | popPK | 10 |  |  | This is a population PK study for polatuzumab vedotin in humans, but the specific numeric parameter estimates (e.g., typical values for CL, V) are not listed in the abstract text, only the covariate effect powers and percentages are provided. |
+
+<sub>queue written 2026-12-08 03:41 UTC</sub>
 
 ## Screened and excluded
 
@@ -100,6 +110,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 |---|---|---|---|---|---|
 | popPK | Liao_2023 | relevant | 8 | 4 | The paper reports population PK parameters (clearance, volume of distribution) and exposure metrics (AUC, Cmax) for polatuzumab vedotin, but specific numeric values for CL and V are not explicitly listed in the text, only percentages of variability and relative differences. |
 | popPK | Liao_2024 | irrelevant | 2 | 0 | The paper is a review of clinical pharmacology strategies and does not report original quantitative PK parameter values in the provided text. |
+| popPK | Lu_2017_ACoP | relevant | 10 | 3 | This is a population PK study for polatuzumab vedotin in humans, but the specific numeric parameter estimates (e.g., typical values for CL, V) are not listed in the abstract text, only the covariate effect powers and percentages are provided. |
 
 
 </details>

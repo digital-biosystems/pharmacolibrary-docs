@@ -39,7 +39,19 @@ Dexamfetamine is a central nervous system stimulant used to treat attention defi
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Adhikari_2018_ACoP_DA](drugs/drug_dexamfetamine/pd_Adhikari_2018_ACoP_DA.md) | dopamine ← d-amphetamine · indirect response — drug stimulates the production of dopamine | — | Saugat Adhikari et al., Development of a translational model to… (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [van_2019_DA](drugs/drug_dexamfetamine/pd_van_2019_DA.md) | extracellular striatal dopamine biomarker turnover ← d-amphetamine (brain extracellular fluid) | — | van Gaalen MM et al., Development of a Semimechanistic Pharma…, The Journal of pharmacology… (2019) | [10.1124/jpet.118.254508](https://doi.org/10.1124/jpet.118.254508) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dexamfetamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (inducer), ADRA1A (inhibitor), ADRA1B (target), SLC18A2 (inducer), SLC6A2 (negative modulator), SLC6A3 (negative modulator), SLC6A3 (unknown), TAAR1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +65,7 @@ Dexamfetamine is a central nervous system stimulant used to treat attention defi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:51 | 0:06 | 1/1/0 | 1/0/0 | 0/0/0 | 5,545/168 | einfracz / qwen3.8-27b | 4 | 0/4 | 3/1 | 0 |
+| 2026-12-08 05:24 | 0:10 | 1/1/0 | 2/0/0 | 0/0/0 | 6,640/1,228 | einfracz / qwen3.8-27b | 4 | 0/4 | 3/1 | 0 |
 
 ## Coverage
 
@@ -62,10 +74,21 @@ Dexamfetamine is a central nervous system stimulant used to treat attention defi
 - **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Adhikari_2018_ACoP.pdf` | Saugat Adhikari et al., Development of a translational model to… (2018) | popPK | 10 |  |  | The paper describes a mechanistic PK/PD model for d-amphetamine in rats and non-human primates, but no specific numeric parameter values (CL, V, etc.) are provided in the extracted evidence, only the abstract and a table for an unrelated drug (docetaxel). |
+
+<sub>queue written 2026-12-08 05:24 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Adhikari_2018_ACoP | relevant | 10 | 0 | The paper describes a mechanistic PK/PD model for d-amphetamine in rats and non-human primates, but no specific numeric parameter values (CL, V, etc.) are provided in the extracted evidence, only the abstract and a table for an unrelated drug (docetaxel). |
 | popPK | Aljabasini_2025 | irrelevant | 0 | 0 | This is a zebrafish toxicity study of MDPV; dextroamphetamine is only a reference compound for PPI validation, and no PK disposition parameters (CL, V, ka, half-life) for dexamfetamine are reported. |
 | popPK | Aumann_2025 | irrelevant | 0 | 0 | PET/behavioral study using dexamfetamine as a pharmacological challenge probe; no PK parameters (CL, V, ka, half-life) reported. |
 | popPK | Fudala_1990 | irrelevant | 0 | 0 | The paper is a behavioral study on conditioned place aversion in rats and does not report any pharmacokinetic parameters for dexamphetamine. |

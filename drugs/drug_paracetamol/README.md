@@ -217,7 +217,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:31 | 0:02 | 48/34/0 | 18/0/0 | 1/0/15 | 1,160/72 | einfracz / qwen3.8-27b | 96 | 60/31 | 27/69 | 1 |
+| 2026-12-08 06:08 | 0:03 | 48/34/0 | 18/0/0 | 1/0/15 | 1,221/83 | einfracz / qwen3.8-27b | 96 | 60/31 | 27/69 | 1 |
 
 ## Coverage
 
@@ -258,6 +258,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Baarslag_2017 | irrelevant | 0 | 0 | This is a narrative review of pain management challenges in neonates and does not present original quantitative population PK parameter estimates for paracetamol. |
 | popPK | Barsch_2021 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of propacetamol and its metabolite on glycine receptors in oocytes, with no population pharmacokinetic parameters for paracetamol. |
 | PGx | Belle_2000 | not_relevant | 1 | 0 | The paper characterizes enzyme kinetics for the metabolite (phenacetin) and identifies CYP1A2, but does not report a specific genetic variant (genotype) effect on paracetamol pharmacokinetics or pharmacodynamics. |
+| popPK | Bergstrand_2009_PAGE | irrelevant | 3 | 0 | Paracetamol is used as a marker for gastric emptying in dogs, and no quantitative PK parameter values (CL, V, etc.) are reported in the text. |
 | PGx | Bianchi_2014 | not_relevant | 0 | 0 | The paper is a survey on clinical practice for osteoarthritis and contains no data on pharmacogenomics or PK/PD parameters. |
 | popPK | Bizzotto_2016_PAGE | relevant | 5 | 0 | The study develops a PK model for paracetamol, but the specific numeric parameter values (CL, V, etc.) are described as taken from literature and are not explicitly listed in the provided text. |
 | PGx | Bock_1993 | not_relevant | 3 | 5 | The paper investigates paracetamol glucuronidation kinetics using recombinant enzymes and compares human/rat orthologs, but it does not report on how specific genetic variants/polymorphisms in a human population alter PK or PD parameters (i.e., no pharmacogenomic effect). |
@@ -279,6 +280,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Chiew_2023 | irrelevant | 0 | 0 | no_text gate: only 150 chars of text extracted (&lt; 400) |
 | PGx | Chitrangi_2017 | not_relevant | 0 | 0 | The paper describes an in vitro cell model for drug metabolism and toxicity but does not report any genetic variants or genotypes affecting paracetamol's PK/PD parameters. |
 | popPK | Chryssafidis_2022 | relevant | 7 | 0 | The paper models paracetamol pharmacokinetics, but the specific numeric parameter estimates are not present in the provided evidence. |
+| popPK | Claassen_2011_PAGE | irrelevant | 5 | 0 | The paper is a PBPK model validation study that reports qualitative success in predicting plasma concentrations but does not provide specific numeric quantitative PK parameter values (e.g., CL, V, ka) in the evidence. |
 | popPK | Clements_1976 | relevant | 10 | 4 | Study reports compartmental PK parameters (half-life, Vd, rate constants) for paracetamol in humans, but specific numeric values for most parameters (CL, V, Q, ka) are referenced in Table 1 which is not fully legible/provided in the evidence, though half-life means are in text. |
 | PGx | Coelho_2023 | not_relevant | 0 | 0 | The study is an animal model (mice) describing the temporal progression of toxicity and does not report any association between human genetic variants and pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Cook_2019 | not_relevant | 0 | 0 | The study investigates pharmacodynamic inhibition of SULTs by an NSAID (mefenamic acid) in a single subject, not the effect of a genetic variant on paracetamol PK/PD parameters. |
@@ -296,6 +298,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Eaton_1995 | not_relevant | 2 | 1 | The paper is a review of CYP1A2 in carcinogenesis and mentions acetaminophen only as an example of a substrate, without reporting specific gene-variant effects on its PK/PD parameters. |
 | popPK | Fatima_2020 | irrelevant | 0 | 0 | The study is an ecotoxicity assessment of paracetamol on cyanobacteria (Nostoc muscorum), not a pharmacokinetic study, and reports no disposition parameters for humans or animals. |
 | PGx | Feierman_2000 | not_relevant | 0 | 0 | The paper investigates a drug-drug interaction (paracetamol inhibiting fentanyl metabolism) in vitro, but does not report a pharmacogenomic effect (gene variant) on paracetamol's PK or PD parameters. |
+| popPK | Feng_2018_ACoP | irrelevant | 2 | 0 | The study describes a clinical trial simulation and IVIVC model development but reports no quantitative PK parameters (CL, V, t1/2) for paracetamol, with numeric values likely restricted to the simulation context or not provided in the abstract. |
 | popPK | Fort_1992 | irrelevant | 0 | 0 | The study is an in vitro developmental toxicity assay (FETAX) in Xenopus embryos, not a pharmacokinetic study, and reports no PK parameters (CL, V, ka, etc.) for paracetamol. |
 | popPK | Foster_2017 | irrelevant | 0 | 0 | The study focuses on thermoregulatory responses (hypothermia) to paracetamol and does not report any pharmacokinetic parameters such as clearance, volume of distribution, or half-life. |
 | popPK | Fraczkiewicz_2025_PAGE | irrelevant | 2 | 0 | Paracetamol is used solely as a probe drug to deconvolve gastric emptying in a PBPK context, and no specific quantitative PK parameters (e.g., CL, V, ka) for paracetamol are reported in the evidence. |
@@ -320,6 +323,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Kearns_1993 | not_relevant | 0 | 0 | The paper reports altered pharmacokinetics of paracetamol in cystic fibrosis patients due to a disease phenotype, not due to a specific gene variant or genotype. |
 | PGx | Kiang_2005 | not_relevant | 3 | 1 | This review discusses UGT-mediated drug-drug interactions and mentions genetic polymorphism of UGTs in general, but does not report a specific pharmacogenomic effect (gene variant changing PK/PD) for paracetamol. |
 | PD | Klotz_1983 | not_relevant | 1 | 0 | The text is a qualitative review of drug interactions (PK and PD) without reporting any numeric PD parameters or concentration-effect relationships for paracetamol. |
+| popPK | Krekels_2010_PAGE | relevant | 10 | 3 | Study reports population PK modeling of paracetamol in neonates but specific numeric parameter values (CL, V, Q) are not present in the abstract or evidence provided. |
 | PGx | Lauterburg_1985 | not_relevant | 0 | 0 | The text is a general review of drug metabolism and hepatotoxicity that mentions paracetamol only in a broad context of reactive metabolites and poor metabolizers, providing no specific data on gene variants affecting paracetamol pharmacokinetics. |
 | PGx | Lehmann_2000 | not_relevant | 0 | 0 | The paper is a theoretical hypothesis regarding the acetaminophen-warfarin interaction and mentions no genetic variants affecting acetaminophen PK/PD. |
 | popPK | Lemmerhirt_2015 | irrelevant | 0 | 0 | The study focuses on the oxidation potentials and channel opening activity of flupirtine analogues; paracetamol is only mentioned in passing as a comparative example for oxidative metabolism, and no PK parameters for paracetamol are reported. |
@@ -384,6 +388,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Steinbrecht_2020 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study on CYP1A2 overexpression in cell lines, not a pharmacokinetic study reporting disposition parameters for paracetamol. |
 | PGx | Steinbrecht_2020 | not_relevant | 0 | 0 | The study evaluates stable overexpression of CYP1A2 in HepG2 cells, reporting in vitro phenacetin conversion and aflatoxin B1 sensitivity, but does not investigate a genetic variant in a human population that alters the PK/PD of paracetamol. |
 | PGx | Stephens_2014 | not_relevant | 1 | 1 | The paper is a qualitative review of mechanisms for drug-induced liver injury and mentions genetic variations in the context of acetaminophen toxicity mechanisms, but it does not report specific pharmacokinetic or pharmacodynamic parameter changes driven by defined genotypes. |
+| popPK | Strougo_2011_PAGE | irrelevant | 1 | 0 | This is a methodological simulation study comparing scaling approaches (PBPK vs. allometry) using paracetamol as a test case, not a primary study reporting new quantitative disposition parameters (CL, V, etc.) for paracetamol. |
 | popPK | Surma_2021 | irrelevant | 0 | 0 | This is a bioremediation study on bacterial degradation kinetics, not a pharmacokinetic study of paracetamol disposition in a biological subject. |
 | PGx | Tang_2024 | not_relevant | 0 | 0 | The study investigates the effect of saikosaponins on CYP enzymes in cells, not the impact of a human gene variant on paracetamol pharmacokinetics or pharmacodynamics. |
 | popPK | Temrikar_2023 | irrelevant | 0 | 0 | The study investigates the efficacy and pharmacokinetics of spectinamide 1599 against mycobacteria, not paracetamol. |
@@ -398,6 +403,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Tredger_1995 | not_relevant | 4 | 5 | The paper reports pharmacokinetic differences in a single patient compared to volunteers, suggesting potential pharmacogenetic causes, but it is a single case study without genotype analysis or statistical modeling of a population genetic effect. |
 | popPK | Vaddady_2019 | irrelevant | 0 | 0 | The study focuses on the PK/PD of spectinamide antibiotics for tuberculosis, not paracetamol. |
 | PD | Vaddady_2019 | not_relevant | 0 | 0 | The paper discusses spectinamide antibiotics (1445 and 1599) for tuberculosis, not paracetamol. |
+| popPK | Vajjah_2010_PAGE | irrelevant | 3 | 0 | This is a methodology paper focused on study design (T-optimality) using simulated data; it reports design metrics (power) and simulated Vmax/Km rather than measured pharmacokinetic parameters from an actual study. |
 | PD | Venkataramanan_1989 | not_relevant | 1 | 0 | The text is a general review stating that paracetamol metabolism is normal in transplant patients but provides no numeric PD parameters, concentration-effect data, or dose-response analysis. |
 | PGx | Villeneuve_2004 | not_relevant | 1 | 0 | The paper reviews CYP450 enzymes in the context of liver disease pathogenesis and general drug metabolism impairment, but does not report a specific pharmacogenomic variant effect on paracetamol PK/PD. |
 | PD | Walker_2014 | not_relevant | 1 | 0 | The paper is a general review of neonatal pain management and mentions paracetamol dosing but does not report specific numeric pharmacodynamic parameters or exposure-response relationships. |

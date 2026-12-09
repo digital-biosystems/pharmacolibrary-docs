@@ -24,7 +24,8 @@ Fulvestrant is a selective estrogen receptor degrader used to treat advanced bre
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Chigutsa_2026_TS](drugs/drug_fulvestrant/pd_Chigutsa_2026_TS.md) | Tumor size ← abemaciclib + fulvestrant · disease-progression model | — | Chigutsa E et al., Longitudinal Tumor Size and Survival Mo…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70212](https://doi.org/10.1002/cpt.70212) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Chigutsa_2026_TS](drugs/drug_fulvestrant/pd_Chigutsa_2026_TS.md) | Tumor size ← abemaciclib + fulvestrant · disease-progression model | — | Chigutsa E et al., Longitudinal Tumor Size and Survival Mo…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70212](https://doi.org/10.1002/cpt.70212) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Mody_2018_ACoP_tumor_volume](drugs/drug_fulvestrant/pd_Mody_2018_ACoP_tumor_volume.md) | tumor volume ← fulvestrant · inhibition effect | — | Vidhi Mody et al., Developing a Pharmacokinetic and Pharma… (2018) | — |
 
 ## ADME sites
 
@@ -51,7 +52,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:07 | 0:00 | 0/1/0 | 1/0/0 | 0/0/0 | 2,610/38 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-08 05:38 | 0:12 | 0/1/0 | 2/0/0 | 0/0/0 | 6,560/1,490 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
@@ -62,15 +63,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Daripelli_2026.pdf` | Daripelli S et al., Model-based steady state pharmacokineti…, Xenobiotica; the fate of fo… (2026) | popPK | 9 | [10.1080/00498254.2026.2637031](https://doi.org/10.1080/00498254.2026.2637031) | [41744318](https://pubmed.ncbi.nlm.nih.gov/41744318) | The study reports population PK parameters (clearance, volume) for fulvestrant in mice, but the specific numeric values are not present in the provided evidence. |
-| `Robertson_2004.pdf` | Robertson JF et al., Pharmacokinetic profile of intramuscula…, Clinical pharmacokinetics (2004) | popPK | 8 | [10.2165/00003088-200443080-00003](https://doi.org/10.2165/00003088-200443080-00003) | [15170367](https://pubmed.ncbi.nlm.nih.gov/15170367) | The paper reports quantitative pharmacokinetic parameters (AUC, Cmax, Cmin, tmax, trough concentrations) and describes a two-compartment model for fulvestrant in humans. |
-| `McCormack_2008.pdf` | McCormack P et al., Pharmacokinetic profile of the fulvestr…, Clinical breast cancer (2008) | popPK | 7 | [10.3816/CBC.2008.n.040](https://doi.org/10.3816/CBC.2008.n.040) | [18757262](https://pubmed.ncbi.nlm.nih.gov/18757262) | The study describes a population PK model for fulvestrant, but the only quantitative value provided in the text is the maximum plasma concentration (Cmax), while clearance and volume parameters are not explicitly listed in the evidence. |
+| `Mody_2018_ACoP.pdf` | Vidhi Mody et al., Developing a Pharmacokinetic and Pharma… (2018) | popPK | 7 |  |  | The paper is a preclinical study modeling fulvestrant PK in mice using a one-compartment model, but specific numeric parameter values (CL, V) are not explicitly listed in the evidence provided. |
 
-<sub>queue written 2026-10-06 22:15 UTC</sub>
+<sub>queue written 2026-12-08 05:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,6 +88,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Long_2004 | irrelevant | 0 | 0 | The paper is a preclinical efficacy study in mice measuring tumor growth responses to various endocrine therapies, not a pharmacokinetic study reporting disposition parameters for fulvestrant. |
 | popPK | Lu_2021 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of ribociclib, with fulvestrant mentioned only as a concomitant drug in the covariate analysis. |
 | popPK | McCormack_2008 | relevant | 7 | 1 | The study describes a population PK model for fulvestrant, but the only quantitative value provided in the text is the maximum plasma concentration (Cmax), while clearance and volume parameters are not explicitly listed in the evidence. |
+| popPK | Mody_2018_ACoP | relevant | 7 | 2 | The paper is a preclinical study modeling fulvestrant PK in mice using a one-compartment model, but specific numeric parameter values (CL, V) are not explicitly listed in the evidence provided. |
 | popPK | Ruamyod_2017 | irrelevant | 0 | 0 | The study investigates the electrophysiological effects of testosterone on human coronary artery endothelial cells, using fulvestrant only as a negative control antagonist, not as the subject drug for pharmacokinetic analysis. |
 | popPK | Slaby_2024 | irrelevant | 0 | 0 | The study is an in vitro receptor bioassay evaluating endocrine disrupting chemicals and does not report pharmacokinetic parameters (CL, V, ka) for fulvestrant. |
 | popPK | Tan_2013 | irrelevant | 0 | 0 | This is a clinical efficacy meta-analysis of a drug combination, reporting no pharmacokinetic parameters for fulvestrant. |

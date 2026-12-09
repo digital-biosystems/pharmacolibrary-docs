@@ -30,6 +30,28 @@ Galantamine is an acetylcholinesterase inhibitor used to treat Alzheimer's disea
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Piotrovsky_2003_reference](drugs/drug_galantamine/Galantamine_Piotrovsky2003_reference.md) | — | 1-compartment (no model) | 2 | Piotrovsky V et al., Galantamine population pharmacokinetics…, Journal of clinical pharmac… (2003) | — |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Tjollyn_2016_PAGE_reference](drugs/drug_galantamine/Galantamine_Tjollyn2016_reference.md) | — | 1-compartment (no model) | 1 | H. T’jollyn et al., Pharmacokinetics of galantamine in plas…, PAGE (2016) | — |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=galantamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | blood | `BCHE` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `BCHE` inhibitor, `CYP2D6` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+| — | blood | `ACHE` inhibitor | DrugBank actor |
+| — | neuromuscular junction | `ACHE` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRNA7 (allosteric modulator), Muscle nicotinic acetylcholine receptor (allosteric modulator).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -42,7 +64,7 @@ Galantamine is an acetylcholinesterase inhibitor used to treat Alzheimer's disea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:59 | 0:27 | 0/3/0 | 0/0/0 | 0/0/0 | 11,091/3,431 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-08 06:08 | 0:00 | 0/3/0 | 0/0/0 | 0/0/0 | 1,076/78 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
@@ -57,9 +79,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tjollyn_2016_PAGE.pdf` | H. T’jollyn et al., Pharmacokinetics of galantamine in plas…, PAGE (2016) | popPK | 10 |  |  | Study reports population PK model parameters for galantamine in rabbits, including specific numeric ranges for bioavailability and absorption rate constants. |
+| `Rossenu_2007_PAGE.pdf` | Stefaan Rossenu et al., A mixture distribution approach to IVIV…, PAGE (2007) | popPK | 8 |  |  | The paper describes a population PK/IVIVC model for galantamine, but it is a methodology poster abstract that does not report specific numeric parameter estimates (CL, V, Q, ka) in the provided text. |
 
-<sub>queue written 2026-12-07 18:59 UTC</sub>
+<sub>queue written 2026-12-08 06:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -77,6 +99,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Le_2023 | irrelevant | 0 | 0 | Phytochemistry/antiviral study of Amaryllidaceae alkaloids; galantamine only mentioned as a related alkaloid, no PK parameters. |
 | popPK | Le_2024 | irrelevant | 0 | 0 | A mini-review of anti-SARS-CoV-2 activity of Amaryllidaceae alkaloids with no PK parameters for galantamine. |
 | popPK | Ndongo_2021 | irrelevant | 0 | 0 | In-vitro acetylcholinesterase inhibition assay; galantamine is only a test compound with EC50 values, no PK parameters. |
+| popPK | Rossenu_2007_PAGE | relevant | 8 | 1 | The paper describes a population PK/IVIVC model for galantamine, but it is a methodology poster abstract that does not report specific numeric parameter estimates (CL, V, Q, ka) in the provided text. |
 | popPK | Rossenu_2008 | irrelevant | 3 | 1 | An IVIVC modelling paper for galantamine formulations; no PK disposition parameters (CL, V, etc.) reported, and any values would be in figures/supplements not provided. |
 | popPK | Seca_2014 | irrelevant | 0 | 0 | This is a synthetic chemistry/antioxidant/AChE-inhibition study; galantamine appears only as a comparator (IC50) with no PK parameters. |
 | popPK | Silva_2023 | irrelevant | 0 | 0 | In-vitro anticholinesterase medicinal chemistry study; galantamine is only a comparator, no PK parameters reported. |

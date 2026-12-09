@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> The model is quarantined because no clearance value was extracted from the paper, forcing the use of an arbitrary placeholder.
+> No value for diclofenac's clearance; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Diclofenac" model-id="Diclofenac_Kim2021_female" status="model_quarantined" stale="false" population="Yucatan minipigs" measured-compound="Diclofenac" parameterization="mechanistic" topology="1C"></div>
 
@@ -63,11 +63,11 @@ Kim HS, Kang GH, Yang MJ, Ahn HJ, Han SC, Hwang JH. Toxicity of diclofenac sodiu
 
 ### Reviewer guidance
 
-**The model is quarantined because no clearance value was extracted from the paper, forcing the use of an arbitrary placeholder.**
+**No value for diclofenac's clearance; t6_deviations.**
 
-Although the record lists a clearance of 59.154 mL/hr/kg, the review notes that the model builder left this parameter defaulted, implying the listed value was not a fitted estimate or was inconsistent with the extraction process. This substitution meant a generic placeholder stood in for the true pharmacokinetic parameter. The model was held back to avoid publishing results relying on an invented clearance value for diclofenac. Extracted — Diclofenac sodium salt: kel 0.16 1/hr, t1/2z 4.74 hr, tmax 2 hr, Cmax 2.71e+04 ng/mL, AUClast 1.7e+05 hr*ng/mL, AUC∞ 1.76e+05 hr*ng/mL, CL 59.2 mL/hr/kg, Vss 400 mL/kg; diclofenac: V 10 L.
+The model was built, but diclofenac's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — Diclofenac sodium salt: kel 0.16 1/hr, t1/2z 4.74 hr, tmax 2 hr, Cmax 2.71e+04 ng/mL, AUClast 1.7e+05 hr*ng/mL, AUC∞ 1.76e+05 hr*ng/mL, CL 59.2 mL/hr/kg, Vss 400 mL/kg; diclofenac: V 10 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -140,6 +140,7 @@ Although the record lists a clearance of 59.154 mL/hr/kg, the review notes that 
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 1.076e+04 |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped | 2.989e+04 |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped | 4.744e+04 |  | no simulated metric for this quantity (single reference sim) |

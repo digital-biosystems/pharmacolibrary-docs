@@ -149,8 +149,8 @@ _All readers agree on the compared fields of this record._
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (10 of 10 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_cmax | reference | fail | 0.000256 | 0.0003444 | 1.345 | reported 256.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.073e-06 | 0.0003444 | 321 | reported 1.073 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 15.4 | 15.48 | 1.006 | reported 15.4 hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 44.88 | 15.48 | 0.345 | reported 1.87 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.4 | 15.45 | 1.003 | reported 15.4 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 44.88 | 15.45 | 0.3443 | reported 1.87 days→SI vs simulated h |
 | T1_tmax | reference | fail | 4 | 5.964 | 1.491 | reported 4.0 hours→SI vs simulated h |
 | T1_tmax | reference | pass | 6 | 5.964 | 0.994 | reported 6.0 hours→SI vs simulated h |
 
@@ -174,6 +174,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lonafarnib/Lonafarnib_Canini2017_reference/Lonafarnib_Canini2017_reference_matlab_simbio.zip" download>Lonafarnib_Canini2017_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lonafarnib/Lonafarnib_Canini2017_reference/Lonafarnib_Canini2017_reference_sbml.zip" download>Lonafarnib_Canini2017_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lonafarnib/Lonafarnib_Canini2017_reference/Lonafarnib_Canini2017_reference_cellml.zip" download>Lonafarnib_Canini2017_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

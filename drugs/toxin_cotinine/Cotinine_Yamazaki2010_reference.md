@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The cotinine model was rejected because absorption rate and lag time defaulted, and the topology mismatched the measured metabolite output.
+> Ka use library defaults, not estimates from this paper; t3_output_variable (+2 more).
 
 <div class="pk-model-meta" hidden drug="Cotinine" model-id="Cotinine_Yamazaki2010_reference" status="rejected" stale="false" population="Rats and Humans" measured-compound="Cotinine" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -63,11 +63,11 @@ Yamazaki H, Horiuchi K, Takano R, Nagano T, Shimizu M, Kitajima M et al. Human b
 
 ### Reviewer guidance
 
-**The cotinine model was rejected because absorption rate and lag time defaulted, and the topology mismatched the measured metabolite output.**
+**Ka use library defaults, not estimates from this paper; t3_output_variable (+2 more).**
 
-Absorption parameters ka and Tlag used library defaults rather than estimates from the paper. The model topology did not match the expected parent-metabolite structure, and the output variable was incorrect for the measured compound. Extracted — cotinine: Kp 0.04, CLm/F 0.208 L/h, CLR 0.00421 L/h, fu 0.743 -, Vm/F 0.451 L, VH 0.0085 L, QH 0.853 L/h.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — cotinine: Kp 0.04, CLm/F 0.208 L/h, CLR 0.00421 L/h, fu 0.743 -, Vm/F 0.451 L, VH 0.0085 L, QH 0.853 L/h.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -143,6 +143,7 @@ Absorption parameters ka and Tlag used library defaults rather than estimates fr
 | T3_param_coverage | skipped |  |  | no structural disposition parameters in record |
 | T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

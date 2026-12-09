@@ -1,0 +1,29 @@
+{
+ "dose_source": "library default",
+ "model_id": "Azd4144_King2026_reference",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.1805555555555556e-06,
+  "F": 1.0,
+  "VdPerKg": 0.0005,
+  "VdpPerKg": 0.0008757142857142858,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.5583333333333335e-06,
+  "k21": 2.5583333333333335e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662086
+ },
+ "reference_peaks": {
+  "C_central": 0.0002768010922145379
+ },
+ "stop_time": 104400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

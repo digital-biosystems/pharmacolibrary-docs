@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The hexane extract of A. mexicana inhibited the radial mycelial growth of Fusarium oxysporum in a concentration-dependent manner, with an EC50 of 34,274 mg L−1 determined via probit analysis. The paper does not specify the mechanistic model (e.g., Emax parameters or rate constants) beyond the dose-response relationship.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Hernández-Soto_2025`
 - **model family:** `emax`
 - **driver:** `not_resolved`

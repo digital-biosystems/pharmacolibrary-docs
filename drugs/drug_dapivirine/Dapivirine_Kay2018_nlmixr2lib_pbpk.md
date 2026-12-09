@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states vaginal_lumen, ion_vaginal_lumen, vaginal_epithelium, ion_vaginal_epithelium, vaginal_stroma, ion_vaginal_stroma, vaginal_stroma_blood, venous … (+1 more).
 
 <div class="pk-model-meta" hidden drug="dapivirine" model-id="Dapivirine_Kay2018_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="dapivirine" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -43,7 +43,13 @@ _No resolved parameters._
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states vaginal_lumen, ion_vaginal_lumen, vaginal_epithelium, ion_vaginal_epithelium, vaginal_stroma, ion_vaginal_stroma, vaginal_stroma_blood, venous … (+1 more).**
+
+No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ## Departures & gaps
 

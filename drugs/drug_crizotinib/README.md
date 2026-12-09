@@ -82,7 +82,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:44 | 0:01 | 5/0/0 | 4/0/0 | 0/0/0 | 2,020/139 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-08 05:15 | 0:02 | 5/0/0 | 4/0/0 | 0/0/0 | 3,995/114 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -112,6 +112,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper describes PBPK modeling for brain/CSF distribution of TKIs including crizotinib, but does not report pharmacogenomic effects (gene variants) on PK/PD parameters. |
 | popPK | Sato_2018 | irrelevant | 0 | 0 | The study focuses on in-vitro transporter interactions (OATP uptake/IC50) and does not report in-vivo pharmacokinetic parameters (CL, V, t1/2, etc.) for crizotinib. |
 | PGx | Sato_2018 | not_relevant | 0 | 0 | The study describes drug-drug interactions (OATP-mediated inhibition/uptake of crizotinib and gefitinib) in in vitro systems, not genetic variants affecting the drug's PK or PD. |
+| popPK | Taneja_2018_ACoP | irrelevant | 0 | 0 | The paper reports in vitro toxicity parameters (IC50s) and QST model outputs for Drug-Induced Liver Injury, but does not report quantitative pharmacokinetic disposition parameters (CL, V, etc.) for crizotinib. |
 | popPK | Wanika_2024 | irrelevant | 2 | 3 | This is an in vitro cell-line model, and only a few parameter values are readable while the full estimates are in an unprovided table. |
 | popPK | Xu_2015 | relevant | 8 | 2 | Study reports NCA PK parameters for crizotinib, but specific numeric values (CL, V, t1/2) are not provided in the evidence, only relative changes in AUC. |
 | PGx | Xu_2015 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (CYP3A modulation) rather than pharmacogenomic (genetic) effects on pharmacokinetics. |

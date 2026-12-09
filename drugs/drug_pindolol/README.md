@@ -14,9 +14,19 @@ Pindolol is a non-selective beta blocker used to treat hypertension, angina pect
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q418101](https://www.wikidata.org/wiki/Q418101), [Wikipedia](https://en.wikipedia.org/wiki/Pindolol?oldid=1378610870) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| pindolol | parent | 248.321 | C14H20N2O2 | DrugBank | [4828](https://pubchem.ncbi.nlm.nih.gov/compound/4828) | Snowden_2018 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states adipose, bone, brain, gut, heart, kidn…</sub> | [Snowden_2018_nlmixr2lib_chemotaxis_qsp](drugs/drug_pindolol/Pindolol_Snowden2018_nlmixr2lib_chemotaxis_qsp.md) | — | nonlinear / manual (no model) | 0 | Snowden (2018) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -24,6 +34,21 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Baker_2014_cAMP](drugs/drug_pindolol/pd_Baker_2014_cAMP.md) | 3 H-cAMP accumulation ← pindolol · stimulation effect | — | Baker JG et al., Identification of key residues in trans…, Molecular pharmacology (2014) | [10.1124/mol.114.091587](https://doi.org/10.1124/mol.114.091587) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Klug_1994_dysmorphogenesis](drugs/drug_pindolol/pd_Klug_1994_dysmorphogenesis.md) | dysmorphogenesis ← pindolol · stimulation effect | — | Klug S et al., Toxicity of beta-blockers in a rat whol…, Archives of toxicology (1994) | [10.1007/s002040050085](https://doi.org/10.1007/s002040050085) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pindolol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ORM1` binder | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (partial agonist), ADRB2 (partial agonist), ADRB3 (target), HTR1A (target), HTR1B (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,27 +62,22 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:37 | 4:36 | 0/0/0 | 0/2/0 | 0/0/0 | 169,982/4,675 | ollama / qwen3.8:27b-mtp-q8_0 | 20 | 7/3 | 9/0 | 0 |
+| 2026-12-08 04:38 | 0:01 | 1/0/0 | 0/2/0 | 0/0/0 | 1,581/79 | einfracz / qwen3.8-27b | 20 | 7/3 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 259 matched, 88 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chau_1977.pdf` | Chau NP et al., Pindolol availability in hypertensive p…, Clinical pharmacology and t… (1977) | popPK | 10 | [10.1002/cpt1977225part1505](https://doi.org/10.1002/cpt1977225part1505) | [913016](https://pubmed.ncbi.nlm.nih.gov/913016) | The study reports a two-compartment PK model for pindolol in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Gonçalves_2002.pdf` | Gonçalves PV et al., Enantioselectivity in the steady-state…, Chirality (2002) | popPK | 10 | [10.1002/chir.10124](https://doi.org/10.1002/chir.10124) | [12125040](https://pubmed.ncbi.nlm.nih.gov/12125040) | The study reports quantitative pharmacokinetic parameters (AUC, Cl, Vd/f, Cl/f) for pindolol enantiomers in humans. |
-| `Schwarz_1982.pdf` | Schwarz HJ, Pharmacokinetics of pindolol in humans…, American heart journal (1982) | popPK | 10 | [10.1016/0002-8703(82)90126-0](https://doi.org/10.1016/0002-8703(82)90126-0) | [7102525](https://pubmed.ncbi.nlm.nih.gov/7102525) | The paper describes a PK study of pindolol in humans and animals with a 3-compartment model, but specific numeric values for CL, V, or ka are not present in the provided abstract text. |
-| `Balant_1981.pdf` | Balant L et al., Simultaneous tubular excretion and reab…, European journal of clinica… (1981) | popPK | 9 | [10.1007/BF00609590](https://doi.org/10.1007/BF00609590) | [7333348](https://pubmed.ncbi.nlm.nih.gov/7333348) | The study reports pindolol PK parameters in humans, but only half-lives are explicitly provided in the text; clearance and volume values are described as derived from models without specific numeric values listed in the evidence. |
-| `Ohnhaus_1976.pdf` | Ohnhaus EE et al., [Comparative study on the elimination o…, Schweizerische medizinische… (1976) | popPK | 9 |  | [1013699](https://pubmed.ncbi.nlm.nih.gov/1013699) | The study reports pharmacokinetic parameters for pindolol in humans, but the specific numeric values are not present in the provided evidence text. |
-| `Kiger_1976.pdf` | Kiger JL et al., The effect of food and clopamide on the…, International journal of cl… (1976) | popPK | 8 |  | [780287](https://pubmed.ncbi.nlm.nih.gov/780287) | The study reports a one-compartment PK model for pindolol in humans, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided evidence text. |
+| `Cheung_2009_PAGE.pdf` | S.Y. Amy Cheung et al., Development of a closed loop whole body…, PAGE (2009) | popPK | 9 |  |  | The paper reports a PBPK model for pindolol in rats with tissue partition coefficients and permeability values, but standard disposition parameters like CL and V are not explicitly tabulated for pindolol in the provided evidence. |
 | `Gross_1994.pdf` | Gross AS et al., Interaction of the stereoisomers of bas…, The Journal of pharmacology… (1994) | pd | 5 |  | [8138920](https://www.ncbi.nlm.nih.gov/pubmed/8138920) | metadata signals extractable PD data (IC50) |
 | `Unsworth_1992.pdf` | Unsworth CD et al., Regulation of the 5-hydroxytryptamine1B…, Molecular pharmacology (1992) | pd | 5 |  | [1328846](https://www.ncbi.nlm.nih.gov/pubmed/1328846) | metadata signals extractable PD data (EC50) |
 | `Chevalier_1989.pdf` | Chevalier B et al., Beta-adrenergic system is modified in c…, Journal of cardiovascular p… (1989) | pd | 4 | [10.1097/00005344-198903000-00009](https://doi.org/10.1097/00005344-198903000-00009) | [2471887](https://www.ncbi.nlm.nih.gov/pubmed/2471887) | metadata signals extractable PD data (EC50) |
@@ -79,7 +99,7 @@ _26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Stupack_1999.pdf` | Stupack DG et al., Heterogeneity among beta-adrenoreceptor…, Canadian journal of physiol… (1999) | pd | 4 |  | [10537226](https://www.ncbi.nlm.nih.gov/pubmed/10537226) | metadata signals extractable PD data (IC50) |
 | `Yukawa_1990.pdf` | Yukawa T et al., Beta 2-adrenergic receptors on eosinoph…, The American review of resp… (1990) | pd | 4 | [10.1164/ajrccm/141.6.1446](https://doi.org/10.1164/ajrccm/141.6.1446) | [2161627](https://www.ncbi.nlm.nih.gov/pubmed/2161627) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-10-07 00:35 UTC</sub>
+<sub>queue written 2026-12-08 04:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,6 +114,7 @@ _26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Boddeke_1992 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of 5-HT1A receptor interactions, not a pharmacokinetic study of pindolol. |
 | PD | Boddeke_1992 | not_relevant | 3 | 2 | The paper reports pindolol as a silent antagonist with comparable KB values across cell lines, but it is a qualitative pharmacological characterization in a cellular model, not a PK/PD or exposure-response analysis with extractable numeric PD parameters for the drug in a physiological context. |
 | popPK | Chau_1977 | relevant | 10 | 0 | The study reports a two-compartment PK model for pindolol in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
+| popPK | Cheung_2009_PAGE | relevant | 9 | 4 | The paper reports a PBPK model for pindolol in rats with tissue partition coefficients and permeability values, but standard disposition parameters like CL and V are not explicitly tabulated for pindolol in the provided evidence. |
 | popPK | Chevalier_1989 | irrelevant | 0 | 0 | no_text gate: only 124 chars of text extracted (&lt; 400) |
 | PD | Chevalier_1989 | not_relevant | 0 | 0 | The paper focuses on physiological and biochemical changes in the beta-adrenergic system in rats with cardiac overload and does not report a pharmacodynamic or exposure-response analysis for pindolol. |
 | PD | Chidlow_2001 | not_relevant | 2 | 1 | The paper studies flesinoxan, not pindolol; pindolol is only mentioned as a 5-HT1A antagonist used in a mechanism-of-action experiment without reporting specific PD parameters for pindolol itself. |

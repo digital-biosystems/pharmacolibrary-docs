@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because the intracellular conversion rate constant for rosuvastatin has a concentration unit (µM), conflicting with the required first-order rate dimension of inverse time.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q350 unit μM ([length]) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Bae2018_reference" status="rejected" stale="false" population="Healthy Korean subjects" measured-compound="Rosuvastatin" parameterization="apparent" topology="1C"></div>
 
@@ -57,11 +57,11 @@ Bae SH, Park WS, Han S, Park GJ, Lee J, Hong T et al. Physiologically-based phar
 
 ### Reviewer guidance
 
-**The record was rejected because the intracellular conversion rate constant for rosuvastatin has a concentration unit (µM), conflicting with the required first-order rate dimension of inverse time.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q350 unit μM ([length]) vs 1 / [time].**
 
-The parameter for intracellular conversion/activation of rosuvastatin is defined by the model meaning as a first-order rate constant, which requires an inverse time dimension. However, the extracted value of 0.005 retains the micromolar unit from the source paper, creating a dimension mismatch. Consequently, the parameter could not be converted to an SI-compatible format, leading to the model's rejection. Extracted — rosuvastatin: MW 515 g/mol, fu 0.005, fu_tissue 0.013, FR 0.72, kabs 0.68 h⁻¹, CL/F 25.2 L/h, kic 0.005 μM.
+A reported unit could not be converted (kic), so that value has no SI equivalent. Extracted — rosuvastatin: MW 515 g/mol, fu 0.005, fu_tissue 0.013, FR 0.72, kabs 0.68 h⁻¹, CL/F 25.2 L/h, kic 0.005 μM.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

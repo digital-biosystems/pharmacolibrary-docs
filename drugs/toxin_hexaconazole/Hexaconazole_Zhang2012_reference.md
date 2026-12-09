@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The intrinsic metabolic clearance value for (+)-hexaconazole lacks a valid rate unit, using comparative text instead of a quantity.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Hexaconazole" model-id="Hexaconazole_Zhang2012_reference" status="rejected" stale="false" population="rat hepatic microsomes" measured-compound="Hexaconazole" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -51,13 +51,13 @@ Zhang P, Dang Z, Shen Z, Zhu W, Xu X, Liu D et al. Enantioselective degradation 
 
 ### Reviewer guidance
 
-**The intrinsic metabolic clearance value for (+)-hexaconazole lacks a valid rate unit, using comparative text instead of a quantity.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c8 unreachable/orphan compartment or unlinked metabolite.**
 
-The record lists a clearance of 1.12 with the unit "times than that of (-)-hexaconazole," which is not a kinetic unit. The review rejected the record for lacking a valid kinetic quantity and for an unreachable compartment structure. The second reader disputed the enantiomer links, arguing they were not valid model connections. Extracted — hexaconazole: CLint 1.12 times than that of (-)-hexaconazole.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — hexaconazole: CLint 1.12 times than that of (-)-hexaconazole.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has hexaconazole → (-)-hexaconazole (enantiomer); hexaconazole → (+)-hexaconazole (enantiomer), the second reading none. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg parenteral (J02AX04)",
+ "model_id": "Caspofungin_Xu2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 1.0933309999999998
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.444444444444445e-08,
+  "F": 1.0,
+  "MM": 1.0933309999999998,
+  "VdPerKg": 3.1714285714285715e-05,
+  "VdpPerKg": 2.3285714285714284e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 2.8055555555555556e-07,
+  "k21": 2.8055555555555556e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662027
+ },
+ "reference_peaks": {
+  "C_central": 0.02156040166852945
+ },
+ "stop_time": 144000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

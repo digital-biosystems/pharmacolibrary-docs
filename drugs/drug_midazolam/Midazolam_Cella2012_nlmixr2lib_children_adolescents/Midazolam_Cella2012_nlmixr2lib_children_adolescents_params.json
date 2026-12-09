@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg parenteral (N05CD08)",
+ "model_id": "Midazolam_Cella2012_nlmixr2lib_children_adolescents",
+ "molar_masses": {
+  "C_central": 0.325767
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.1666666666666667e-06,
+  "F": 1.0,
+  "MM": 0.325767,
+  "VdPerKg": 0.0008078571428571428,
+  "VdpPerKg": 0.0006616214285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "k12": 1.75e-06,
+  "k21": 1.75e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662111
+ },
+ "reference_peaks": {
+  "C_central": 0.0002584701725856465
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

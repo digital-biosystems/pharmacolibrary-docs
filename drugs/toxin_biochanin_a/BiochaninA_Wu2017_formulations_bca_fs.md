@@ -124,8 +124,8 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.000171 | 0.99 | 5789 | reported 0.171 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.000785 | 0.99 | 1261 | reported 0.785 mg/L→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 0.987 | 1.201 | 1.217 | reported 0.987 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.078 | 1.201 | 1.114 | reported 1.078 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.987 | 1.079 | 1.093 | reported 0.987 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.078 | 1.079 | 1.001 | reported 1.078 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.458 | 0.0481 | 0.105 | reported 0.458 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | reported 2.4 h→SI vs simulated h |
 

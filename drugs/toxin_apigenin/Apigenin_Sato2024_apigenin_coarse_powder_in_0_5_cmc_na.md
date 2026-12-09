@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Apigenin’s apparent clearance of 330.3 L/hr/kg and bioavailability-adjusted volume of 7067.6 L/kg were rejected as implausibly large.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Sato2024_apigenin_coarse_powder_in_0_5_cmc_na" status="rejected" stale="false" population="rats" measured-compound="Apigenin" parameterization="apparent" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Sato VH, Sato H, Sangfuang M, Nontakham J, Junyaprasert VB, Teeranachaideekul V 
 
 ### Reviewer guidance
 
-**Apigenin’s apparent clearance of 330.3 L/hr/kg and bioavailability-adjusted volume of 7067.6 L/kg were rejected as implausibly large.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record reports those clearance and volume values as outside the physiological window, with a unit or scale extraction error noted. A reported unit could not be converted to SI, leaving the corresponding parameter without an SI value; the record does not identify which parameter. Extracted — apigenin: Cmax 6.7 ng/mL, tmax 0.9 hr, AUCt 88.1 µg ⋅hr/L, AUC∞ 161 µg ⋅hr/L, kel 0.0498 hr−1, t1/2z 15 hr, CLnorm/F 330 L/hr/kg, V/F 7.07e+03 L/kg, … (+1).
+A reported unit could not be converted (Frel), so that value has no SI equivalent. Extracted — apigenin: Cmax 6.7 ng/mL, tmax 0.9 hr, AUCt 88.1 µg ⋅hr/L, AUC∞ 161 µg ⋅hr/L, kel 0.0498 hr−1, t1/2z 15 hr, CLnorm/F 330 L/hr/kg, V/F 7.07e+03 L/kg, … (+1).
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

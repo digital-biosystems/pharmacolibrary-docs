@@ -170,7 +170,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.002669 | 0.0005605 | 0.21 | reported 2669.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 3.97e-07 | 0.0005605 | 1412 | reported 0.397 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | fail | 0.3 | 1.466 | 4.887 | reported 0.3 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 0.3 | 1.294 | 4.312 | reported 0.3 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 1.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1.5 | 0.1833 | 0.1222 | reported 1.5 h→SI vs simulated h |
 

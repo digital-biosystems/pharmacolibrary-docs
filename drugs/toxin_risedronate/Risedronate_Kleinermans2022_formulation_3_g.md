@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Record lacks kinetic parameters, containing only urinary excretion fraction 0.032 and fed-fasted ratio 0.20.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Risedronate" model-id="Risedronate_Kleinermans2022_formulation_3_g" status="rejected" stale="false" population="Healthy male and female participants" measured-compound="Risedronic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Kleinermans D, Joyson A, Wray H. An open-label randomized study of the relative 
 
 ### Reviewer guidance
 
-**Record lacks kinetic parameters, containing only urinary excretion fraction 0.032 and fed-fasted ratio 0.20.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The dataset comprises static exposure statistics rather than a pharmacokinetic model structure, featuring no elimination half-life, clearance, or volume of distribution. The reported values represent a urinary excretion fraction of 0.032 and a fed-versus-fasted AUC ratio of 0.20, which cannot support compartmental model construction. Extracted — risedronate: Ae 0.032, AUC ratio 0.2.
+Extracted — risedronate: Ae 0.032, AUC ratio 0.2.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The elimination half-life for BDE 47 in female mice is a midpoint of a range rather than a specific value, and the model relies on abstract statistics instead of a fitted fit.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Tetrabromodiphenyl ethers" model-id="TetrabromodiphenylEthers_Staskal2005_reference" status="needs_review" stale="false" population="female C57BL/6 mice" measured-compound="BDE 47 (2,2&#39;,4,4&#39;-Tetrabromodiphenyl ether)" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,11 +52,11 @@ Staskal DF, Diliberto JJ, DeVito MJ, Birnbaum LS. Toxicokinetics of BDE 47 in fe
 
 ### Reviewer guidance
 
-**The elimination half-life for BDE 47 in female mice is a midpoint of a range rather than a specific value, and the model relies on abstract statistics instead of a fitted fit.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The terminal elimination half-life for BDE 47 is recorded as 2 days, representing the midpoint of a range printed in the source, rather than a precise fitted parameter. Because the record was constructed solely from the abstract, these reported summary statistics substitute for a fully fitted pharmacokinetic model. Consequently, the specific parameter uncertainty from the range and the lack of raw data fitting necessitate further review before publication. Extracted — BDE 47 (2,2',4,4'-Tetrabromodiphenyl ether): t1/2α 1.5 days, t1/2z 2 days.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is tetrabromodiphenyl ethers's own; they describe BDE 47 (2,2',4,4'-Tetrabromodiphenyl ether). Extracted — BDE 47 (2,2',4,4'-Tetrabromodiphenyl ether): t1/2α 1.5 days, t1/2z 2 days.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

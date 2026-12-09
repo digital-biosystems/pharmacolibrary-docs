@@ -20,7 +20,7 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| rifabutin | parent | 847.005 | C46H62N4O11 | DrugBank | [6323490](https://pubchem.ncbi.nlm.nih.gov/compound/6323490) | Gatti_1998, Semere_2024 |
+| rifabutin | parent | 847.005 | C46H62N4O11 | DrugBank | [6323490](https://pubchem.ncbi.nlm.nih.gov/compound/6323490) | Chang_2023_2, Gatti_1998, Hennig_2016_2, Semere_2024 |
 | 25-desacetyl-rifabutin | metabolite | — (mass units only) | — | — | — | — |
 | 25-O-desacetyl rifabutin | metabolite | — (mass units only) | — | — | — | — |
 | des-rifabutin | metabolite | 805 | — | the paper | — | Semere_2024 |
@@ -29,8 +29,11 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl)</sub> | [Chang_2023_2_nlmixr2lib_mouse](drugs/drug_rifabutin/Rifabutin_Chang2023v2_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 | Chang YS et al., Using Dynamic Oral Dosing of Rifapentin…, Antimicrobial agents and ch… (2023) | [10.1128/aac.00481-23](https://doi.org/10.1128/aac.00481-23) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27, Q63, Q64 — no SI value to buil…</sub> | [Gatti_1998_reference](drugs/drug_rifabutin/Rifabutin_Gatti1998_reference.md) | — | 2-compartment (no model) | 5 | Gatti G et al., Population pharmacokinetics of rifabuti…, Antimicrobial agents and ch… (1998) | [10.1128/AAC.42.8.2017](https://doi.org/10.1128/AAC.42.8.2017) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Semere_2024_reference](drugs/drug_rifabutin/Rifabutin_Semere2024_reference.md) | — | parent + metabolite (no model) | 1 | Semere Gebreyesus M et al., Population pharmacokinetics of rifabuti…, Antimicrobial agents and ch… (2024) | [10.1128/aac.00354-24](https://doi.org/10.1128/aac.00354-24) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_desacetylrbn, peripheral1_desa…</sub> | [Hennig_2016_2_nlmixr2lib](drugs/drug_rifabutin/Rifabutin_Hennig2016v2_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hennig S et al., Effect of SLCO1B1 Polymorphisms on Rifa…, Antimicrobial agents and ch… (2016) | [10.1128/AAC.01195-15](https://doi.org/10.1128/AAC.01195-15) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_desacetylrbn, peripheral1_desa…</sub> | [Semere_2024_nlmixr2lib](drugs/drug_rifabutin/Rifabutin_Semere2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Semere Gebreyesus M et al., Population pharmacokinetics of rifabuti…, Antimicrobial agents and ch… (2024) | [10.1128/aac.00354-24](https://doi.org/10.1128/aac.00354-24) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_rifabutin/Rifabutin_Semere2024_reference.md) | — | parent + metabolite (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hennig_2016_reference](drugs/drug_rifabutin/Rifabutin_Hennig2016_reference.md) | — | parent + metabolite (no model) | 0 | Hennig S et al., Population pharmacokinetic drug-drug in…, The Journal of antimicrobia… (2016) | [10.1093/jac/dkv470](https://doi.org/10.1093/jac/dkv470) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Li_1996_reference](drugs/drug_rifabutin/Rifabutin_Li1996_reference.md) | — | 1-compartment (no model) | 0 | Li RC et al., A model based assessment of redistribut…, Biopharmaceutics & drug dis… (1996) | [10.1002/(SICI)1099-081X(199604)17:3&lt;223::AID-BDD954&gt;3.0.CO;2-S](https://doi.org/10.1002/(SICI)1099-081X(199604)17:3&lt;223::AID-BDD954&gt;3.0.CO;2-S) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [SemereGebreyesus_2023_PAGE_reference](drugs/drug_rifabutin/Rifabutin_SemereGebreyesus2023_reference.md) | — | parent + metabolite (no model) | 0 | Manna Semere Gebreyesus et al., Population pharmacokinetics of rifabuti…, PAGE (2023) | — |
@@ -39,8 +42,8 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Chang_2023_CFU_lung](drugs/drug_rifabutin/pd_Chang_2023_CFU_lung.md) | M. tuberculosis lung burden ← rifabutin · direct linear effect | — | Chang YS et al., Using dynamic oral dosing of rifapentin…, bioRxiv : the preprint serv… (2023) | [10.1101/2023.04.12.536604](https://doi.org/10.1101/2023.04.12.536604) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Chang_2023_2_CFU_lung](drugs/drug_rifabutin/pd_Chang_2023_2_CFU_lung.md) | M. tuberculosis lung burden ← rifabutin · direct linear effect | — | Chang YS et al., Using Dynamic Oral Dosing of Rifapentin…, Antimicrobial agents and ch… (2023) | [10.1128/aac.00481-23](https://doi.org/10.1128/aac.00481-23) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Chang_2023_CFU_lung](drugs/drug_rifabutin/pd_Chang_2023_CFU_lung.md) | M. tuberculosis lung burden ← rifabutin · direct linear effect | — | Chang YS et al., Using dynamic oral dosing of rifapentin…, bioRxiv : the preprint serv… (2023) | [10.1101/2023.04.12.536604](https://doi.org/10.1101/2023.04.12.536604) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Chang_2023_2_CFU_lung](drugs/drug_rifabutin/pd_Chang_2023_2_CFU_lung.md) | M. tuberculosis lung burden ← rifabutin · direct linear effect | — | Chang YS et al., Using Dynamic Oral Dosing of Rifapentin…, Antimicrobial agents and ch… (2023) | [10.1128/aac.00481-23](https://doi.org/10.1128/aac.00481-23) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Nilles_2023_ABCB1_mRNA](drugs/drug_rifabutin/pd_Nilles_2023_ABCB1_mRNA.md) | ABCB1 mRNA expression ← rifabutin · stimulation effect | — | Nilles J et al., Comprehensive in vitro analysis evaluat…, Archives of toxicology (2023) | [10.1007/s00204-023-03531-2](https://doi.org/10.1007/s00204-023-03531-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Nilles_2023_CYP3A4_activity](drugs/drug_rifabutin/pd_Nilles_2023_CYP3A4_activity.md) | CYP3A4 activity ← rifabutin · stimulation effect | — | Nilles J et al., Comprehensive in vitro analysis evaluat…, Archives of toxicology (2023) | [10.1007/s00204-023-03531-2](https://doi.org/10.1007/s00204-023-03531-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Nilles_2023_CYP3A4_inhibition](drugs/drug_rifabutin/pd_Nilles_2023_CYP3A4_inhibition.md) | CYP3A4 inhibition ← rifabutin · direct sigmoid Emax (Hill) effect | — | Nilles J et al., Comprehensive in vitro analysis evaluat…, Archives of toxicology (2023) | [10.1007/s00204-023-03531-2](https://doi.org/10.1007/s00204-023-03531-2) |
@@ -48,6 +51,24 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Nilles_2023_PXR](drugs/drug_rifabutin/pd_Nilles_2023_PXR.md) | PXR activity ← rifabutin · direct sigmoid Emax (Hill) effect | — | Nilles J et al., Comprehensive in vitro analysis evaluat…, Archives of toxicology (2023) | [10.1007/s00204-023-03531-2](https://doi.org/10.1007/s00204-023-03531-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Nilles_2023_Pgp_activity](drugs/drug_rifabutin/pd_Nilles_2023_Pgp_activity.md) | Pgp activity ← rifabutin · direct sigmoid Emax (Hill) effect | — | Nilles J et al., Comprehensive in vitro analysis evaluat…, Archives of toxicology (2023) | [10.1007/s00204-023-03531-2](https://doi.org/10.1007/s00204-023-03531-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Nilles_2023_Pgp_inhibition](drugs/drug_rifabutin/pd_Nilles_2023_Pgp_inhibition.md) | Pgp inhibition ← rifabutin · direct sigmoid Emax (Hill) effect | — | Nilles J et al., Comprehensive in vitro analysis evaluat…, Archives of toxicology (2023) | [10.1007/s00204-023-03531-2](https://doi.org/10.1007/s00204-023-03531-2) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rifabutin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer | DrugBank actor |
+| distribution | testis | `ABCB1` inducer | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C19` inducer, `CYP2C8` inducer, `CYP2C9` inducer, `CYP3A4` inducer/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer | DrugBank actor |
+| excretion | liver | `ABCB1` inducer | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HSP90AA1 (other/unknown), HSP90B1 (other/unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,13 +82,13 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:42 | 0:00 | 2/3/0 | 9/0/0 | 0/0/0 | 2,049/72 | einfracz / qwen3.8-27b | 31 | 4/31 | 31/0 | 0 |
+| 2026-12-07 12:42 | 0:00 | 5/3/0 | 9/0/0 | 0/0/0 | 2,049/72 | einfracz / qwen3.8-27b | 31 | 4/31 | 31/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 259 matched, 104 returned
 - **screened:** 7  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

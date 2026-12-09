@@ -79,7 +79,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:13 | 0:14 | 3/4/0 | 11/0/0 | 0/0/0 | 6,718/1,341 | einfracz / qwen3.8-27b | 10 | 1/8 | 10/0 | 0 |
+| 2026-12-08 10:00 | 0:03 | 3/4/0 | 11/0/0 | 0/0/0 | 3,573/298 | einfracz / qwen3.8-27b | 10 | 1/8 | 10/0 | 0 |
 
 ## Coverage
 
@@ -137,6 +137,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Onali_1985 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic pharmacology study characterizing dopamine receptors in rat striatum, not a pharmacokinetic study of apomorphine. |
 | popPK | Patel_1995 | irrelevant | 0 | 0 | This is an in-vitro electrophysiology study measuring dopamine release in rat brain slices, reporting receptor binding affinities (EC50) rather than pharmacokinetic disposition parameters. |
 | popPK | Pich_1986 | irrelevant | 0 | 0 | The study is a behavioral pharmacology experiment in rats examining anxiety models, with no pharmacokinetic parameters (CL, V, etc.) reported for apomorphine or any other drug. |
+| popPK | Rietbrock_1995_PAGE | irrelevant | 0 | 0 | The study investigates the PK/PD of levodopa with apomorphine as a co-administered modifier, not the pharmacokinetic parameters of apomorphine itself. |
 | PGx | Rodrigues-Junior_2022 | not_relevant | 0 | 0 | The paper focuses on the in vitro anticancer effects of apomorphine derivatives on glioblastoma cells and does not report any pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters in human subjects. |
 | popPK | Ross_2016_ACoP | irrelevant | 1 | 0 | The paper describes a PK/PD model for self-administration behavior in rats but does not report quantitative disposition parameters (CL, V, etc.) for apomorphine. |
 | PGx | Salminen_2015 | not_relevant | 0 | 0 | The paper reports on time-dependent inhibition of CYP2C19 by isoquinoline alkaloids (including apomorphine) in vitro, but it does not report on pharmacogenomic effects (gene variants) or changes in pharmacokinetic parameters in humans. |

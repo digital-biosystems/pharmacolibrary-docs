@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A03F&quot;,&quot;href&quot;:&quot;atc/A03F.md&quot;},{&quot;label&quot;:&quot;cisapride&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cisapride_Preechagoon1999_reference&quot;,&quot;label&quot;:&quot;Preechagoon_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cisapride/Cisapride_Preechagoon1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cisapride_LeGuellec2003_reference&quot;,&quot;label&quot;:&quot;LeGuellec_2003_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cisapride/Cisapride_LeGuellec2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cisapride_Preechagoon1999_reference&quot;,&quot;label&quot;:&quot;Preechagoon_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cisapride/Cisapride_Preechagoon1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # cisapride
 
@@ -21,18 +21,25 @@ Cisapride is a gastroprokinetic drug used to treat constipation, gastroesophagea
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cisapride | parent | 465.945 | C23H29ClFN3O4 | DrugBank | [6917698](https://pubchem.ncbi.nlm.nih.gov/compound/6917698) | Michiels_1987, Preechagoon_1999 |
+| cisapride | parent | 465.945 | C23H29ClFN3O4 | DrugBank | [6917698](https://pubchem.ncbi.nlm.nih.gov/compound/6917698) | LeGuellec_2003_PAGE, Michiels_1987, Preechagoon_1999 |
 
 ## Start here
 
-> **Preechagoon_1999_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> young infants with gastro-oesophageal reflux disease. [Run it in the simulator](drugs/drug_cisapride/Cisapride_Preechagoon1999_reference.md?tab=Simulation) · [record](drugs/drug_cisapride/Cisapride_Preechagoon1999_reference.md)
+> **LeGuellec_2003_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> preterm and term neonates. [Run it in the simulator](drugs/drug_cisapride/Cisapride_LeGuellec2003_reference.md?tab=Simulation) · [record](drugs/drug_cisapride/Cisapride_LeGuellec2003_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">LeGuellec_2003_PAGE · CL</text><circle cx="381.3" cy="30.0" r="4" fill="#78909c"><title>LeGuellec_2003_PAGE · CL: 1.24 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Preechagoon_1999 · CL/F</text><circle cx="317.9" cy="46.0" r="4" fill="#ef6c00"><title>Preechagoon_1999 · CL/F: 0.538 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">LeGuellec_2003_PAGE · V</text><circle cx="268.0" cy="30.0" r="4" fill="#78909c"><title>LeGuellec_2003_PAGE · V: 16.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Preechagoon_1999 · V/F</text><circle cx="309.2" cy="46.0" r="4" fill="#ef6c00"><title>Preechagoon_1999 · V/F: 21.9 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [LeGuellec_2003_PAGE_reference](drugs/drug_cisapride/Cisapride_LeGuellec2003_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | C. Le Guellec et al., Population pharmacokinetics of cisaprid…, PAGE (2003) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Preechagoon_1999_reference](drugs/drug_cisapride/Cisapride_Preechagoon1999_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Preechagoon Y et al., Population pharmacokinetics of enterall…, British journal of clinical… (1999) | [10.1046/j.1365-2125.1999.00068.x](https://doi.org/10.1046/j.1365-2125.1999.00068.x) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Michiels_1987_reference](drugs/drug_cisapride/Cisapride_Michiels1987_reference.md) | — | 1-compartment (no model) | 3 | Michiels M et al., Pharmacokinetics and tissue distributio…, Arzneimittel-Forschung (1987) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Odoul_2002_reference](drugs/drug_cisapride/Cisapride_Odoul2002_reference.md) | — | 1-compartment (no model) | 0 | Odoul F et al., Population pharmacokinetics of cisaprid…, European journal of clinica… (2002) | [10.1007/s00228-002-0504-z](https://doi.org/10.1007/s00228-002-0504-z) |
@@ -44,6 +51,19 @@ Cisapride is a gastroprokinetic drug used to treat constipation, gastroesophagea
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span> | [Kim_2016_Kv](drugs/drug_cisapride/pd_Kim_2016_Kv.md) | Kv current amplitude ← cisapride · direct sigmoid Emax (Hill) effect | — | Kim HW et al., Cisapride, a selective serotonin 5-HT4-…, Biochemical and biophysical… (2016) | [10.1016/j.bbrc.2016.08.140](https://doi.org/10.1016/j.bbrc.2016.08.140) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Nolan_2006_RT](drugs/drug_cisapride/pd_Nolan_2006_RT.md) | RT interval ← cisapride · direct sigmoid Emax (Hill) effect | — | Nolan ER et al., A novel predictive pharmacokinetic/phar…, Journal of pharmacological… (2006) | [10.1016/j.vascn.2005.02.003](https://doi.org/10.1016/j.vascn.2005.02.003) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Webster_2001_MAPD](drugs/drug_cisapride/pd_Webster_2001_MAPD.md) | monophasic action potential duration ← cisapride · direct Emax (saturable) effect | — | Webster R et al., Pharmacokinetic/pharmacodynamic assessm…, Xenobiotica; the fate of fo… (2001) | [10.1080/00498250110054632](https://doi.org/10.1080/00498250110054632) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cisapride).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2A6` substrate, `CYP2B6` substrate, `CYP2C19` inhibitor/substrate, `CYP2C8` substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR2A (target), HTR3A (target), HTR4 (target), KCNH2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,24 +77,22 @@ Cisapride is a gastroprokinetic drug used to treat constipation, gastroesophagea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:47 | 7:40 | 1/2/0 | 3/0/0 | 0/0/0 | 128,253/19,291 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 2/2 | 4/0 | 0 |
+| 2026-12-08 07:58 | 0:23 | 2/2/0 | 3/0/0 | 0/0/0 | 7,938/3,449 | einfracz / qwen3.8-27b | 4 | 2/2 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 128 matched, 57 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Michiels_1987.pdf` | Michiels M et al., Pharmacokinetics and tissue distributio…, Arzneimittel-Forschung (1987) | popPK | 10 |  | [3435588](https://pubmed.ncbi.nlm.nih.gov/3435588) | The abstract provides specific quantitative pharmacokinetic parameters (clearance, volume of distribution, bioavailability, half-life) for cisapride in rats, rabbits, and dogs. |
-| `Odoul_2002.pdf` | Odoul F et al., Population pharmacokinetics of cisaprid…, European journal of clinica… (2002) | popPK | 10 | [10.1007/s00228-002-0504-z](https://doi.org/10.1007/s00228-002-0504-z) | [12451427](https://pubmed.ncbi.nlm.nih.gov/12451427) | The paper reports a population pharmacokinetic model for cisapride in neonates with explicit numeric values for V/F and CL/F in the abstract. |
-| `Preechagoon_1999.pdf` | Preechagoon Y et al., Population pharmacokinetics of enterall…, British journal of clinical… (1999) | popPK | 10 | [10.1046/j.1365-2125.1999.00068.x](https://doi.org/10.1046/j.1365-2125.1999.00068.x) | [10594470](https://pubmed.ncbi.nlm.nih.gov/10594470) | The paper reports a population pharmacokinetic model for cisapride in infants with explicit numeric values for CL/F, V/F, and Ka. |
+| `LeGuellec_2003_PAGE.pdf` | C. Le Guellec et al., Population pharmacokinetics of cisaprid…, PAGE (2003) | popPK | 10 |  |  | The paper is a population PK study of cisapride in humans (neonates) reporting quantitative mean population parameters for clearance and volume, with covariate analyses included. |
 | `Corsi_1991.pdf` | Corsi M et al., Pharmacological analysis of 5-hydroxytr…, British journal of pharmaco… (1991) | pd | 4 | [10.1111/j.1476-5381.1991.tb12494.x](https://doi.org/10.1111/j.1476-5381.1991.tb12494.x) | [1797331](https://www.ncbi.nlm.nih.gov/pubmed/1797331) | metadata signals extractable PD data (EC50) |
 | `Desta_2002.pdf` | Desta Z et al., The gastroprokinetic and antiemetic dru…, Drug metabolism and disposi… (2002) | pgx | 8 | [10.1124/dmd.30.3.336](https://doi.org/10.1124/dmd.30.3.336) | [11854155](https://www.ncbi.nlm.nih.gov/pubmed/11854155) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 | `Ereshefsky_2000.pdf` | Ereshefsky L et al., Review of the pharmacokinetics, pharmac…, Depression and anxiety (2000) | pgx | 8 | [10.1002/1520-6394(2000)12:1+&lt;30::aid-da4&gt;3.0.co;2-g](https://doi.org/10.1002/1520-6394(2000)12:1+<30::aid-da4>3.0.co;2-g) | [11098412](https://www.ncbi.nlm.nih.gov/pubmed/11098412) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
@@ -89,7 +107,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Mushiroda_2000.pdf` | Mushiroda T et al., The involvement of flavin-containing mo…, Drug metabolism and disposi… (2000) | pgx | 7 |  | [10997945](https://www.ncbi.nlm.nih.gov/pubmed/10997945) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Simard_2001.pdf` | Simard C et al., Study of the drug-drug interaction betw…, European journal of clinica… (2001) | pgx | 7 | [10.1007/s002280100298](https://doi.org/10.1007/s002280100298) | [11497338](https://www.ncbi.nlm.nih.gov/pubmed/11497338) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-04 13:41 UTC</sub>
+<sub>queue written 2026-12-08 07:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +127,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Desta_2002 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of metoclopramide, not cisapride. |
 | popPK | Dresser_2000 | irrelevant | 0 | 0 | The paper is a review of CYP3A4 drug interactions and mentions cisapride only as a substrate associated with QT prolongation, without reporting any quantitative pharmacokinetic parameters. |
 | PD | Dresser_2000 | not_relevant | 1 | 0 | The text is a general review of CYP3A4 drug interactions and mentions cisapride only in the context of QT prolongation risks, without providing any specific pharmacokinetic data, concentration-effect curves, or numeric PD parameters. |
+| popPK | Dubois_2010_PAGE | irrelevant | 2 | 0 | The study uses cisapride as one of three probe compounds for PK/PD modeling of QT prolongation, but no quantitative cisapride PK parameter values are reported in the evidence. |
 | popPK | Dubois_2016 | irrelevant | 2 | 0 | Cisapride is used as a comparator/probe compound in a PK-PD study focused on QT prolongation and hERG binding, not as the subject of a disposition parameter analysis. |
 | PGx | Ereshefsky_2000 | not_relevant | 0 | 0 | The paper focuses on venlafaxine pharmacokinetics and only mentions cisapride as an example of a drug with high CYP3A4 interaction potential, without reporting any pharmacogenomic effects on cisapride's PK or PD parameters. |
 | PGx | Flockhart_2000 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions (CYP3A inhibitors) for cisapride, not pharmacogenomic effects of gene variants on its PK/PD. |
@@ -141,4 +160,4 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcisapride%5D&amp;body=Drug%3A%20cisapride%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cisapride%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 13:41 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 07:57 UTC</sub>

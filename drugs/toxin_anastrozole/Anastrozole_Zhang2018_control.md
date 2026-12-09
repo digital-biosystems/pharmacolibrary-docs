@@ -142,17 +142,18 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9959 |  | non-numeric value |
-| T1_cmax | reference | fail | 5.674e-05 | 0.9959 | 1.755e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 8.326e-05 | 0.9959 | 1.196e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped |  | 10.8 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 10.8 | 10.8 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 14.29 | 10.8 | 0.7557 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.3677 | 10.8 | 29.37 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.5253 | 10.8 | 20.56 | min→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1443 |  | non-numeric value |
-| T1_tmax | reference | fail | 1.95 | 0.1443 | 0.074 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.03 | 0.1443 | 0.1401 | h→SI vs simulated h |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_cmax | reference | skipped |  | 0.9959 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 5.674e-05 | 0.9959 | 1.755e+04 | reported 56.74 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 8.326e-05 | 0.9959 | 1.196e+04 | reported 83.26 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | skipped |  | 10.8 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 10.8 | 10.8 | 0.9999 | reported 10.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 14.29 | 10.8 | 0.7557 | reported 14.29 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.3677 | 10.8 | 29.37 | reported 22.06 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.5253 | 10.8 | 20.56 | reported 31.52 min→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1443 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1.95 | 0.1443 | 0.074 | reported 1.95 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.03 | 0.1443 | 0.1401 | reported 1.03 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

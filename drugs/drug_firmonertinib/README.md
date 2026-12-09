@@ -21,6 +21,7 @@ Firmonertinib is an epidermal growth factor receptor antagonist used to treat no
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| firmonertinib | parent | 568.605 | C28H31F3N8O2 | DrugBank | — | Zou_2022 |
 | furmonertinib | parent | 568.605 | C28H31F3N8O2 | DrugBank | — | Zou_2022 |
 | AST5902 | metabolite | 554.577 | C27H29F3N8O2 | PubChem | [146405881](https://pubchem.ncbi.nlm.nih.gov/compound/146405881) | Zou_2022 |
 
@@ -34,7 +35,8 @@ Firmonertinib is an epidermal growth factor receptor antagonist used to treat no
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zou_2022_reference](drugs/drug_firmonertinib/Firmonertinib_Zou2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 9 (+3 cov.) | Zou HX et al., Effect of autoinduction and food on the…, Acta pharmacologica Sinica (2022) | [10.1038/s41401-021-00798-y](https://doi.org/10.1038/s41401-021-00798-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, central_ast5902, p…</sub> | [Zou_2022_nlmixr2lib](drugs/drug_firmonertinib/Firmonertinib_Zou2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Zou HX et al., Effect of autoinduction and food on the…, Acta pharmacologica Sinica (2022) | [10.1038/s41401-021-00798-y](https://doi.org/10.1038/s41401-021-00798-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ reference](drugs/drug_firmonertinib/Firmonertinib_Zou2022_reference.md) | ▶ model + simulator | 2-compartment, oral | 9 (+3 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -54,13 +56,13 @@ Firmonertinib is an epidermal growth factor receptor antagonist used to treat no
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:11 | 0:04 | 1/0/0 | 1/0/0 | 0/0/0 | 4,447/153 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-11-23 21:11 | 0:04 | 2/0/0 | 1/0/0 | 0/0/0 | 4,447/153 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

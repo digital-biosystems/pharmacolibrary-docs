@@ -21,7 +21,7 @@ It is taken by mouth in the form of tablets or liquid-filled capsules. The medic
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| modafinil | parent | 273.35 | C15H15NO2S | DrugBank | [4236](https://pubchem.ncbi.nlm.nih.gov/compound/4236) | Tao_2010, Wu_2012 |
+| modafinil | parent | 273.35 | C15H15NO2S | DrugBank | [4236](https://pubchem.ncbi.nlm.nih.gov/compound/4236) | Darwish_2012, Tao_2010, Wu_2012 |
 | modafinil acid | metabolite | 274.334 | C15H14O3S | PubChem | [3085267](https://pubchem.ncbi.nlm.nih.gov/compound/3085267) | Wu_2012 |
 | modafinil sulfone | metabolite | — (mass units only) | — | — | — | — |
 | R-modafinil acid | metabolite | — (mass units only) | — | — | — | — |
@@ -43,8 +43,10 @@ It is taken by mouth in the form of tablets or liquid-filled capsules. The medic
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Tao_2010_reference](drugs/drug_modafinil/Modafinil_Tao2010_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Tao G et al., Population pharmacokinetics of modafini…, Therapeutic drug monitoring (2010) | [10.1097/FTD.0b013e3181cf27d3](https://doi.org/10.1097/FTD.0b013e3181cf27d3) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates TCLOCK</sub> | [Darwish_2012_nlmixr2lib](drugs/drug_modafinil/Modafinil_Darwish2012_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Darwish M et al., Armodafinil and modafinil in patients w…, Journal of clinical pharmac… (2012) | [10.1177/0091270011417825](https://doi.org/10.1177/0091270011417825) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q18 — no SI value to build from</sub> | [Willavize_2017_reference](drugs/drug_modafinil/Modafinil_Willavize2017_reference.md) | — | general linear (no model) | 5 | Willavize S et al., Population Pharmacokinetic Modeling of…, Journal of clinical pharmac… (2017) | [10.1002/jcph.800](https://doi.org/10.1002/jcph.800) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per…</sub><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Wu_2012_base](drugs/drug_modafinil/Modafinil_Wu2012_base.md) | ▶ model + simulator | 2-compartment, oral | 6 | Wu KH et al., Population pharmacokinetics of modafini…, Acta pharmacologica Sinica (2012) | [10.1038/aps.2012.124](https://doi.org/10.1038/aps.2012.124) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_mfa</sub> | [Wu_2012_nlmixr2lib](drugs/drug_modafinil/Modafinil_Wu2012_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wu KH et al., Population pharmacokinetics of modafini…, Acta pharmacologica Sinica (2012) | [10.1038/aps.2012.124](https://doi.org/10.1038/aps.2012.124) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per…</sub><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [↳ base](drugs/drug_modafinil/Modafinil_Wu2012_base.md) | ▶ model + simulator | 2-compartment, oral | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [↳ final](drugs/drug_modafinil/Modafinil_Wu2012_final.md) | ▶ model + simulator | 2-compartment, oral | 7 |  |  |
 
 ## Pharmacodynamics (PD)
@@ -52,6 +54,21 @@ It is taken by mouth in the form of tablets or liquid-filled capsules. The medic
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Darwish_2012_MSLT](drugs/drug_modafinil/pd_Darwish_2012_MSLT.md) | Multiple Sleep Latency Test (MSLT) times ← modafinil · direct Emax (saturable) effect | — | Darwish M et al., Armodafinil and modafinil in patients w…, Journal of clinical pharmac… (2012) | [10.1177/0091270011417825](https://doi.org/10.1177/0091270011417825) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=modafinil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inducer | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inducer/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer, `CYP2B6` inducer/inhibitor, `CYP2C19` inhibitor, `CYP2C9` inducer/inhibitor, `CYP2D6` inducer, `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA1B (partial agonist), SLC6A3 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,13 +82,13 @@ It is taken by mouth in the form of tablets or liquid-filled capsules. The medic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:40 | 0:02 | 2/2/0 | 1/0/0 | 0/0/0 | 5,256/182 | einfracz / qwen3.8-27b | 3 | 2/1 | 2/1 | 0 |
+| 2026-12-07 16:40 | 0:02 | 4/2/0 | 1/0/0 | 0/0/0 | 5,256/182 | einfracz / qwen3.8-27b | 3 | 2/1 | 2/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 6  ·  extracted 1  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

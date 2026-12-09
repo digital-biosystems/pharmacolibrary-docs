@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Idarubicin_Kuhlmann2001_reference",
  "molar_masses": {
-  "central.C": 0.4974939
+  "C_central": 0.4974939
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 4.5e-07,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.000000066203
+  "C_central": 660.000000066203
  },
  "reference_peaks": {
-  "central.C": 0.0007907960956141777
+  "C_central": 0.0007907960956141777
  },
  "stop_time": 97200.0,
  "template": "PK_1C",

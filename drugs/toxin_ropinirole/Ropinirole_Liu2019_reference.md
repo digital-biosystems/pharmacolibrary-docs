@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Ropinirole&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/&quot;},{&quot;label&quot;:&quot;Liu_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ropinirole_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Liu2019_reference&quot;,&quot;label&quot;:&quot;Liu_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Liu2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2b11&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2c21&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2d15&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Shill2009_reference&quot;,&quot;label&quot;:&quot;Shill_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Shill2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2c21&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2d15&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Liu2019_reference&quot;,&quot;label&quot;:&quot;Liu_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Liu2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ropinirole_Shill2009_reference&quot;,&quot;label&quot;:&quot;Shill_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Shill2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2b11&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Ropinirole — `Ropinirole_Liu2019_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Ropinirole" model-id="Ropinirole_Liu2019_reference" status="simulated" stale="false" population="female subjects with prolactinomas" measured-compound="Ropinirole" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Ropinirole" model-id="Ropinirole_Liu2019_reference" status="needs_review" stale="false" population="female subjects with prolactinomas" measured-compound="Ropinirole" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Liu S, Hu C, Peters J, Tsang A, Cremers S, Bies R et al. Pharmacokinetics and pharmacodynamics of ropinirole in patients with prolactinomas. British journal of clinical pharmacology 85(2):366–376 (2019).
@@ -25,6 +27,8 @@ Liu S, Hu C, Peters J, Tsang A, Cremers S, Bies R et al. Pharmacokinetics and ph
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="tmax_ropinirole t1_2z_ropinirole kabs_ropinirole tlag_ropinirole"></div>
 
 | label | parameter | value | unit |
@@ -38,7 +42,7 @@ Liu S, Hu C, Peters J, Tsang A, Cremers S, Bies R et al. Pharmacokinetics and ph
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,11 +52,11 @@ Liu S, Hu C, Peters J, Tsang A, Cremers S, Bies R et al. Pharmacokinetics and ph
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ropinirole: tmax 4.4 h, t1/2z 5.8 h, kabs 0.18 min−1, tlag 9.97 min.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -114,7 +118,8 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_output_variable | pass | retainedFraction (measured=Ropinirole) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

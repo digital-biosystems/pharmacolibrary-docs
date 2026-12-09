@@ -3,7 +3,7 @@
  "model_id": "D_2223DihydroavermectinB1a_Kim2025_formulations_h",
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 25077.35470941884
+  "C_central": 25077.35470941884
  },
  "reference_peaks": {
-  "central.C": 6.597539778195311e-06
+  "C_central": 6.597539778195311e-06
  },
  "review_status": "needs_review",
  "stop_time": 158400.0,

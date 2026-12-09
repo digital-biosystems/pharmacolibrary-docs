@@ -6,15 +6,15 @@
  ],
  "parameters": {
   "E0": 0.0,
-  "EC50": 9.45e-07,
+  "EC50": 9.5e-13,
   "Emax": -0.167,
-  "exposure_per_s": 1e-06,
+  "exposure_per_s": 1e-12,
   "gamma": 1.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "9.449999999999997e-07": -0.0835
+  "9.499999999999998e-13": -0.0835
  },
  "stop_time": 9.5,
  "subtitle": "diastolic blood pressure (DBP) against moxonidine concentration",
@@ -24,8 +24,8 @@
  "units": {
   "EC50": {
    "display_only": false,
-   "display_unit": "microgram/L",
-   "factor": 9.999999999999997e-07,
+   "display_unit": "pg/L",
+   "factor": 9.999999999999998e-13,
    "si_unit": "kg/m3"
   },
   "Emax": {
@@ -36,17 +36,17 @@
   },
   "exposure": {
    "display_only": false,
-   "display_unit": "microgram/L",
-   "factor": 9.999999999999997e-07,
+   "display_unit": "pg/L",
+   "factor": 9.999999999999998e-13,
    "si_unit": "kg/m3"
   },
-  "response_unit": ""
+  "response_unit": "mmHg"
  },
  "x_axis": {
-  "display_unit": "microgram/L",
-  "factor": 9.999999999999997e-07,
+  "display_unit": "pg/L",
+  "factor": 9.999999999999998e-13,
   "label": "moxonidine concentration",
-  "per_s": 1e-06,
+  "per_s": 1e-12,
   "variable": "exposure"
  },
  "y_axis": {

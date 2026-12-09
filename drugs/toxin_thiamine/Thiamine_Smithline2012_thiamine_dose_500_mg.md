@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The Thiamine AUC value of 612 nmol/L×hours failed unit conversion, causing a mass versus amount dimension mismatch that prevented structural parameter assignment.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nmol/Liter × hours ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Smithline2012_thiamine_dose_500_mg" status="rejected" stale="false" population="healthy subjects" measured-compound="Thiamine" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ Smithline HA, Donnino M, Greenblatt DJ. Pharmacokinetics of high-dose oral thiam
 
 ### Reviewer guidance
 
-**The Thiamine AUC value of 612 nmol/L×hours failed unit conversion, causing a mass versus amount dimension mismatch that prevented structural parameter assignment.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nmol/Liter × hours ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The reported Thiamine AUC of 612 nmol/L×hours uses a molar concentration unit that could not be converted to SI mass units. This resulted in a dimension conflict where the parameter retained an amount per volume dimension instead of the required mass per volume dimension. Consequently, the model could not properly link the concentration data to the mass-based compartmental structure, leading to rejection. Extracted — thiamine: AUC 612 nmol/Liter × hours, t1/2z 4.78 hrs.
+A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — thiamine: AUC 612 nmol/Liter × hours, t1/2z 4.78 hrs.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;tildrakizumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tildrakizumab_Jauslin2019_reference&quot;,&quot;label&quot;:&quot;Jauslin_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tildrakizumab_Jauslin2018_reference&quot;,&quot;label&quot;:&quot;Jauslin_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tildrakizumab_Jauslin2019_reference&quot;,&quot;label&quot;:&quot;Jauslin_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # tildrakizumab
 
@@ -16,13 +16,13 @@ Tildrakizumab is a monoclonal antibody used to treat moderate-to-severe plaque p
 
 ## Start here
 
-> **Jauslin_2019_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and subjects with psoriasis. [Run it in the simulator](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md?tab=Simulation) · [record](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md)
+> **Jauslin_2018_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and subjects with psoriasis. [Run it in the simulator](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2018_reference.md?tab=Simulation) · [record](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2018_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jauslin_2018_PAGE · CL</text><circle cx="233.7" cy="30.0" r="4" fill="#78909c"><title>Jauslin_2018_PAGE · CL: 0.01333 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jauslin_2019 · CL</text><circle cx="233.7" cy="46.0" r="4" fill="#ef6c00"><title>Jauslin_2019 · CL: 0.01333 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jauslin_2018_PAGE · V</text><circle cx="201.7" cy="30.0" r="4" fill="#78909c"><title>Jauslin_2018_PAGE · V: 10.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jauslin_2019 · V</text><circle cx="201.7" cy="46.0" r="4" fill="#ef6c00"><title>Jauslin_2019 · V: 10.8 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jauslin_2018_PAGE · CL</text><circle cx="233.7" cy="30.0" r="4" fill="#ef6c00"><title>Jauslin_2018_PAGE · CL: 0.01333 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jauslin_2019 · CL</text><circle cx="233.7" cy="46.0" r="4" fill="#ef6c00"><title>Jauslin_2019 · CL: 0.01333 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jauslin_2018_PAGE · V</text><circle cx="201.7" cy="30.0" r="4" fill="#ef6c00"><title>Jauslin_2018_PAGE · V: 10.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jauslin_2019 · V</text><circle cx="201.7" cy="46.0" r="4" fill="#ef6c00"><title>Jauslin_2019 · V: 10.8 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -30,7 +30,7 @@ Tildrakizumab is a monoclonal antibody used to treat moderate-to-severe plaque p
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jauslin_2018_PAGE_reference](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2018_reference.md) | — | 1-compartment (no model) | 4 | Petra Jauslin et al., Population Pharmacokinetic Analysis of…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Jauslin_2018_PAGE_reference](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Petra Jauslin et al., Population Pharmacokinetic Analysis of…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Jauslin_2019_reference](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Jauslin P et al., Population-Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00743-7](https://doi.org/10.1007/s40262-019-00743-7) |
 
 ## Pharmacodynamics (PD)
@@ -39,6 +39,15 @@ Tildrakizumab is a monoclonal antibody used to treat moderate-to-severe plaque p
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kerbusch_2020_PASI](drugs/drug_tildrakizumab/pd_Kerbusch_2020_PASI.md) | PASI ← tildrakizumab · direct Emax (saturable) effect | — | Kerbusch T et al., Exposure-response characterisation of t…, British journal of clinical… (2020) | [10.1111/bcp.14280](https://doi.org/10.1111/bcp.14280) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kerbusch_2020_PASI_2](drugs/drug_tildrakizumab/pd_Kerbusch_2020_PASI_2.md) | PASI change ← tildrakizumab · inhibition effect | — | Kerbusch T et al., Exposure-response characterisation of t…, British journal of clinical… (2020) | [10.1111/bcp.14280](https://doi.org/10.1111/bcp.14280) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tildrakizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CYP4A11 (inducer), IL12B (target), IL23A (modulator), IL37 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +67,7 @@ Tildrakizumab is a monoclonal antibody used to treat moderate-to-severe plaque p
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

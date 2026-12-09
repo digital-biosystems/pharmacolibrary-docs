@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 14000 mg parenteral (J01CA12)",
+ "model_id": "Piperacillin_Bulitta2007_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.517555
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.2712222222222225e-06,
+  "F": 1.0,
+  "MM": 0.517555,
+  "VdPerKg": 0.0001058112857142857,
+  "VdpPerKg": 5.0867857142857145e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.014,
+  "k12": 3.705444444444445e-06,
+  "k21": 3.705444444444445e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662077
+ },
+ "reference_peaks": {
+  "C_central": 1.482582124083842
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

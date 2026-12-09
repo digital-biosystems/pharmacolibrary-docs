@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model's tmax of 2.61 hours diverges from the paper's 55.1 hours due to an unreported absorption rate constant (ka).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 55.1, model 2.61); ka use library defaults, not estimates from this paper (+1 more).
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Mian2020_observed_data_19_fetal" status="needs_review" stale="false" population="term pregnant women and term fetuses" measured-compound="Acetaminophen" parameterization="apparent" topology="1C"></div>
 
@@ -57,13 +57,13 @@ Mian P, Allegaert K, Conings S, Annaert P, Tibboel D, Pfister M et al. Integrati
 
 ### Reviewer guidance
 
-**The model's tmax of 2.61 hours diverges from the paper's 55.1 hours due to an unreported absorption rate constant (ka).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 55.1, model 2.61); ka use library defaults, not estimates from this paper (+1 more).**
 
-The simulated time to peak concentration (2.61 h) is drastically lower than the reported value (55.1 h). This discrepancy arises because the absorption rate constant (ka) was not extracted from the source and instead left at library defaults. Consequently, the model uses an invented first-order absorption mechanism that does not match the paper's observed pharmacokinetics. Extracted — acetaminophen: AUC∞ 44 mg h/L, Cmax 9.3 mg/L, CL/F 0.35 L/h/kg, V/F 1.04 L/kg, tlag 5.3 min.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — acetaminophen: AUC∞ 44 mg h/L, Cmax 9.3 mg/L, CL/F 0.35 L/h/kg, V/F 1.04 L/kg, tlag 5.3 min.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 1200 mg parenteral (J05AH01)",
  "model_id": "Zanamivir_Zuo2020_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.3323098
+  "C_central": 0.3323098
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.4322e-06,
@@ -22,10 +22,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662113
+  "C_central": 660.0000000662113
  },
  "reference_peaks": {
-  "central.C": 0.09137307882685544
+  "C_central": 0.09137307882685544
  },
  "stop_time": 86400.0,
  "template": "PK_2C",

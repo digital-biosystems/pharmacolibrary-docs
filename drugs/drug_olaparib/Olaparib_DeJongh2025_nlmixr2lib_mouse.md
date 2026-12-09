@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_AZD7648_MGKGD.
 
 <div class="pk-model-meta" hidden drug="olaparib" model-id="Olaparib_DeJongh2025_nlmixr2lib_mouse" status="needs_review" stale="false" population="SCID and Nude mice" measured-compound="olaparib" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -51,9 +51,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_AZD7648_MGKGD.**
+
+No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has AZD7648, olaparib, the second reading olaparib; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ## Departures & gaps
 

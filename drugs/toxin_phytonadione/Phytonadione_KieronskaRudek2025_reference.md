@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Phytonadione&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/&quot;},{&quot;label&quot;:&quot;Kieronska-Rudek_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phytonadione_Hindley2023_reference&quot;,&quot;label&quot;:&quot;Hindley_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Hindley2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_KieronskaRudek2025_reference&quot;,&quot;label&quot;:&quot;Kieronska-Rudek_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_KieronskaRudek2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phytonadione_Mi2020_reference&quot;,&quot;label&quot;:&quot;Mi_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Mi2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_Park1984v2_reference&quot;,&quot;label&quot;:&quot;Park_1984_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Park1984v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_Wilson1984_reference&quot;,&quot;label&quot;:&quot;Wilson_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Wilson1984_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_Pereira2005_reference&quot;,&quot;label&quot;:&quot;Pereira_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Pereira2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phytonadione_Mi2020_reference&quot;,&quot;label&quot;:&quot;Mi_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Mi2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_Park1984v2_reference&quot;,&quot;label&quot;:&quot;Park_1984_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Park1984v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_Hindley2023_reference&quot;,&quot;label&quot;:&quot;Hindley_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Hindley2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_KieronskaRudek2025_reference&quot;,&quot;label&quot;:&quot;Kieronska-Rudek_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_KieronskaRudek2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phytonadione_Pereira2005_reference&quot;,&quot;label&quot;:&quot;Pereira_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Pereira2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phytonadione_Wilson1984_reference&quot;,&quot;label&quot;:&quot;Wilson_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phytonadione/Phytonadione_Wilson1984_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Phytonadione — `Phytonadione_KieronskaRudek2025_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-<div class="pk-model-meta" hidden drug="Phytonadione" model-id="Phytonadione_KieronskaRudek2025_reference" status="simulated" stale="false" population="8-week-old and 12-14-week-old male C57BL/6J mice" measured-compound="phylloquinone (PK)" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Phytonadione" model-id="Phytonadione_KieronskaRudek2025_reference" status="needs_review" stale="false" population="8-week-old and 12-14-week-old male C57BL/6J mice" measured-compound="phylloquinone (PK)" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Kieronska-Rudek A, Kij A, Bar A, Sternak M, Paterek A, Rolski F et al. Rapid Replenishment of Phylloquinone in the Plasma and Liver Using Hyaluronan-Based Nanocapsules Reverses Endothelial Dysfunction in Mice. Nanotechnology, science and applications 18:245–262 (2025).
@@ -29,6 +31,8 @@ Kieronska-Rudek A, Kij A, Bar A, Sternak M, Paterek A, Rolski F et al. Rapid Rep
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_phylloquinone_pk kabs_phylloquinone_pk cl_phylloquinone_pk"></div>
 
 | label | parameter | value | unit |
@@ -41,7 +45,7 @@ Kieronska-Rudek A, Kij A, Bar A, Sternak M, Paterek A, Rolski F et al. Rapid Rep
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,13 +55,13 @@ Kieronska-Rudek A, Kij A, Bar A, Sternak M, Paterek A, Rolski F et al. Rapid Rep
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-None of the extracted parameters is phytonadione's own; they describe phylloquinone (PK).
+None of the extracted parameters is phytonadione's own; they describe phylloquinone (PK). Extracted — phylloquinone (PK): t1/2z 4 h, kabs 38 h−1, CL 3.3 L/hr.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has phylloquinone (vitamin K1, PK), the second reading Phytonadione (phylloquinone); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -165,9 +169,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=phylloquinone (PK)) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9973 | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9973 | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

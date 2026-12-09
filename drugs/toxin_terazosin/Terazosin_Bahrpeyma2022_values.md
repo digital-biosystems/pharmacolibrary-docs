@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Terazosin&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/&quot;},{&quot;label&quot;:&quot;Bahrpeyma_2022 \u00b7 values&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terazosin_Kang2001_reference&quot;,&quot;label&quot;:&quot;Kang_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Kang2001_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terazosin_Somberg1991_reference&quot;,&quot;label&quot;:&quot;Somberg_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Somberg1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terazosin_Bahrpeyma2022_values&quot;,&quot;label&quot;:&quot;Bahrpeyma_2022_values&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Bahrpeyma2022_values.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Terazosin_Jungers1986_reference&quot;,&quot;label&quot;:&quot;Jungers_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Jungers1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terazosin_Bahrpeyma2022_values&quot;,&quot;label&quot;:&quot;Bahrpeyma_2022_values&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Bahrpeyma2022_values.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Terazosin_Jungers1986_reference&quot;,&quot;label&quot;:&quot;Jungers_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Jungers1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terazosin_Kang2001_reference&quot;,&quot;label&quot;:&quot;Kang_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Kang2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terazosin_Somberg1991_reference&quot;,&quot;label&quot;:&quot;Somberg_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terazosin/Terazosin_Somberg1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.1, model 1.51).
+> The model does not reproduce the paper's terminal half-life (paper 0.1, model 1.5).
 
 <div class="pk-model-meta" hidden drug="Terazosin" model-id="Terazosin_Bahrpeyma2022_values" status="needs_review" stale="false" population="isolated porcine retinal pigment epithelium/choroid melanin particles, porcive eye melanosomes and re-pigmented ARPE-19 cells (in vitro)" measured-compound="Terazosin" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,7 +55,7 @@ Bahrpeyma S, Reinisalo M, Hellinen L, Auriola S, Del Amo EM, Urtti A. Mechanisms
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.1, model 1.51).**
+**The model does not reproduce the paper's terminal half-life (paper 0.1, model 1.5).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — terazosin: t1/2z 1.5 h.
 
@@ -153,7 +153,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | fail | 0.1 | 1.507 | 15.07 | min→SI vs simulated h |
+| X1_cross_check |  | pass |  | verdict partial; agreement 0.5 (4 of 8 compared fields agree, 4 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | a second reader did not contradict the extraction |
+| T1_t_half_terminal | reference | fail | 0.1 | 1.501 | 15.01 | reported 6.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

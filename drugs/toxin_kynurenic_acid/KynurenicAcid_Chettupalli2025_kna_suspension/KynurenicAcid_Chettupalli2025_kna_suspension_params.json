@@ -1,0 +1,35 @@
+{
+ "dose_source": "paper",
+ "model_id": "KynurenicAcid_Chettupalli2025_kna_suspension",
+ "molar_masses": {
+  "central.C": 0.18916999999999998
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  175.0
+ ],
+ "parameters": {
+  "Cl": 1.5674e-05,
+  "F": 1.0,
+  "MM": 0.18916999999999998,
+  "VdPerKg": 1.6810814285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.000175,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662122
+ },
+ "reference_peaks": {
+  "central.C": 0.01860193557230243
+ },
+ "review_status": "needs_review",
+ "stop_time": 345600.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

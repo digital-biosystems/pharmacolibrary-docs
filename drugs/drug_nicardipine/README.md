@@ -21,7 +21,7 @@ Nicardipine is a dihydropyridine calcium channel blocker used to treat angina, h
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| nicardipine | parent | 479.525 | C26H29N3O6 | DrugBank | [4474](https://pubchem.ncbi.nlm.nih.gov/compound/4474) | Guerret_1989, Modi_1993, Sadan_2023, Sadan_2024 |
+| nicardipine | parent | 479.525 | C26H29N3O6 | DrugBank | [4474](https://pubchem.ncbi.nlm.nih.gov/compound/4474) | Guerret_1989, Menon_2007_PAGE, Modi_1993, Sadan_2023, Sadan_2024 |
 | nicardipine metabolite | metabolite | — (mass units only) | — | — | — | — |
 
 ## Start here
@@ -32,7 +32,7 @@ Nicardipine is a dihydropyridine calcium channel blocker used to treat angina, h
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Guerret_1989 · CL</text><circle cx="428.4" cy="30.0" r="4" fill="#ef6c00"><title>Guerret_1989 · CL: 48 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Modi_1993 · CL ·/kg</text><circle cx="473.1" cy="46.0" r="4" fill="#ef6c00"><title>Modi_1993 · CL ·/kg: 64.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Modi_1993 · V ·/kg</text><circle cx="289.6" cy="30.0" r="4" fill="#ef6c00"><title>Modi_1993 · V ·/kg: 19.25 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Guerret_1989 · V ·/kg</text><circle cx="485.8" cy="46.0" r="4" fill="#ef6c00"><title>Guerret_1989 · V ·/kg: 70 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Menon_2007_PAGE · CL</text><circle cx="320.5" cy="30.0" r="4" fill="#ef6c00"><title>Menon_2007_PAGE · CL: 23.6 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Guerret_1989 · CL</text><circle cx="428.4" cy="46.0" r="4" fill="#ef6c00"><title>Guerret_1989 · CL: 48 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Modi_1993 · CL ·/kg</text><circle cx="473.1" cy="62.0" r="4" fill="#ef6c00"><title>Modi_1993 · CL ·/kg: 64.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Modi_1993 · V ·/kg</text><circle cx="456.5" cy="30.0" r="4" fill="#ef6c00"><title>Modi_1993 · V ·/kg: 19.25 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Guerret_1989 · V ·/kg</text><circle cx="521.9" cy="46.0" r="4" fill="#ef6c00"><title>Guerret_1989 · V ·/kg: 70 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Menon_2007_PAGE · V1</text><circle cx="229.9" cy="62.0" r="4" fill="#ef6c00"><title>Menon_2007_PAGE · V1: 0.22 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -41,6 +41,7 @@ Nicardipine is a dihydropyridine calcium channel blocker used to treat angina, h
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Guerret_1989_reference](drugs/drug_nicardipine/Nicardipine_Guerret1989_reference.md) | — | 1-compartment (no model) | 2 | Guerret M et al., Simultaneous study of the pharmacokinet…, European journal of clinica… (1989) | [10.1007/BF00558504](https://doi.org/10.1007/BF00558504) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub> | [Menon_2007_PAGE_reference](drugs/drug_nicardipine/Nicardipine_Menon2007_reference.md) | — | 2-compartment (no model) | 4 | Divya Menon et al., Pharmacokinetics / Pharmacodynamics of…, PAGE (2007) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Modi_1993_reference](drugs/drug_nicardipine/Nicardipine_Modi1993_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Modi NB et al., Application of a system analysis approa…, Journal of pharmaceutical s… (1993) | [10.1002/jps.2600820707](https://doi.org/10.1002/jps.2600820707) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Sadan_2023_reference](drugs/drug_nicardipine/Nicardipine_Sadan2023_reference.md) | — | 2-compartment (no model) | 5 | Sadan O et al., Cerebrospinal Fluid Pharmacokinetics of…, medRxiv : the preprint serv… (2023) | [10.1101/2023.10.17.23297116](https://doi.org/10.1101/2023.10.17.23297116) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Sadan_2024_reference](drugs/drug_nicardipine/Nicardipine_Sadan2024_reference.md) | — | 2-compartment (no model) | 5 | Sadan O et al., Cerebrospinal Fluid Pharmacokinetics of…, Journal of clinical pharmac… (2024) | [10.1002/jcph.2488](https://doi.org/10.1002/jcph.2488) |
@@ -52,6 +53,27 @@ Nicardipine is a dihydropyridine calcium channel blocker used to treat angina, h
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kim_2019_active_tension](drugs/drug_nicardipine/pd_Kim_2019_active_tension.md) | active tension ← nicardipine · direct sigmoid Emax (Hill) effect | — | Kim DJ et al., The relaxant effect of nicardipine on t…, Anesthesia and pain medicine (2019) | [10.17085/apm.2019.14.4.429](https://doi.org/10.17085/apm.2019.14.4.429) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kim_2019_frequency_of_contraction](drugs/drug_nicardipine/pd_Kim_2019_frequency_of_contraction.md) | frequency of contraction ← nicardipine · direct sigmoid Emax (Hill) effect | — | Kim DJ et al., The relaxant effect of nicardipine on t…, Anesthesia and pain medicine (2019) | [10.17085/apm.2019.14.4.429](https://doi.org/10.17085/apm.2019.14.4.429) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Menon_2007_PAGE_MAP](drugs/drug_nicardipine/pd_Menon_2007_PAGE_MAP.md) | mean arterial blood pressure ← Nicardipine · inhibition effect | — | Divya Menon et al., Pharmacokinetics / Pharmacodynamics of…, PAGE (2007) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=nicardipine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C19` inhibitor, `CYP2C8` inhibitor/substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP2E1` substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `SLCO1B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA1D (target), CACNA1C (inhibitor), CACNA1D (inhibitor), CACNA1G (inhibitor), CACNA1H (inhibitor), CACNA1I (inhibitor), CACNA2D1 (inhibitor), CACNB2 (inhibitor), CACNG1 (inhibitor), CALM1 (other/unknown), CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target), PDE1A (inhibitor), PDE1B (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,24 +87,22 @@ Nicardipine is a dihydropyridine calcium channel blocker used to treat angina, h
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:16 | 2:32 | 2/3/0 | 2/0/0 | 0/0/0 | 51,380/12,452 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
+| 2026-12-08 06:26 | 0:29 | 3/3/0 | 3/0/0 | 0/0/0 | 12,415/3,707 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 183 matched, 60 returned
-- **screened:** 15  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 16  ·  **relevant:** 6
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Guerret_1989.pdf` | Guerret M et al., Simultaneous study of the pharmacokinet…, European journal of clinica… (1989) | popPK | 10 | [10.1007/BF00558504](https://doi.org/10.1007/BF00558504) | [2598970](https://pubmed.ncbi.nlm.nih.gov/2598970) | The abstract explicitly reports quantitative PK parameters (clearance, volume of distribution, half-life) for nicardipine in humans. |
-| `Modi_1993.pdf` | Modi NB et al., Application of a system analysis approa…, Journal of pharmaceutical s… (1993) | popPK | 10 | [10.1002/jps.2600820707](https://doi.org/10.1002/jps.2600820707) | [8360844](https://pubmed.ncbi.nlm.nih.gov/8360844) | The abstract explicitly reports quantitative population PK parameters (clearance, volume of distribution, mean residence time) for nicardipine in healthy males. |
-| `Silke_1986.pdf` | Silke B et al., Pharmacokinetic, haemodynamic and radio…, European journal of clinica… (1986) | popPK | 8 | [10.1007/BF00615954](https://doi.org/10.1007/BF00615954) | [3709609](https://pubmed.ncbi.nlm.nih.gov/3709609) | The study reports quantitative plasma clearance values (5-12 ml/min/kg) for nicardipine in humans, though it notes that limited data precluded formal compartmental analysis. |
+| `Menon_2007_PAGE.pdf` | Divya Menon et al., Pharmacokinetics / Pharmacodynamics of…, PAGE (2007) | popPK | 10 |  |  | The paper is a population PK study of nicardipine in humans and explicitly reports quantitative parameter values (CL, V1, Q, V2) in the results section. |
 | `Huber_1998.pdf` | Huber TB et al., Catecholamines modulate podocyte functi…, Journal of the American Soc… (1998) | pd | 5 | [10.1681/ASN.V93335](https://doi.org/10.1681/ASN.V93335) | [9513895](https://www.ncbi.nlm.nih.gov/pubmed/9513895) | metadata signals extractable PD data (EC50) |
 | `Nielsen-Kudsk_1987.pdf` | Nielsen-Kudsk F et al., A comparative study of the pharmacodyna…, Pharmacology & toxicology (1987) | pd | 5 | [10.1111/j.1600-0773.1987.tb01732.x](https://doi.org/10.1111/j.1600-0773.1987.tb01732.x) | [3588513](https://www.ncbi.nlm.nih.gov/pubmed/3588513) | metadata signals extractable PD data (Emax) |
 | `Candenas_1992.pdf` | Candenas ML et al., Effect of epithelium removal and of enk…, European journal of pharmac… (1992) | pd | 4 | [10.1016/0014-2999(92)90418-4](https://doi.org/10.1016/0014-2999(92)90418-4) | [1377128](https://www.ncbi.nlm.nih.gov/pubmed/1377128) | metadata signals extractable PD data (Emax) |
@@ -93,7 +113,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Piao_2008.pdf` | Piao YJ et al., Effects of morin on the pharmacokinetic…, The Journal of pharmacy and… (2008) | pgx | 7 | [10.1211/jpp.60.5.0008](https://doi.org/10.1211/jpp.60.5.0008) | [18416939](https://www.ncbi.nlm.nih.gov/pubmed/18416939) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 | `Rougée_2017.pdf` | Rougée LRA et al., The Impact of the Hepatocyte-to-Plasma…, Drug metabolism and disposi… (2017) | pgx | 7 | [10.1124/dmd.117.076331](https://doi.org/10.1124/dmd.117.076331) | [28679672](https://www.ncbi.nlm.nih.gov/pubmed/28679672) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 
-<sub>queue written 2026-10-13 13:13 UTC</sub>
+<sub>queue written 2026-12-08 06:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -161,4 +181,4 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicardipine%5D&amp;body=Drug%3A%20nicardipine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicardipine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-13 13:14 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:25 UTC</sub>

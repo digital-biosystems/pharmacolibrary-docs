@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> The record is rejected because the two-compartment model for beauvericin contains an unreachable peripheral compartment, preventing any path from the administered dose.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Beauvericin" model-id="Beauvericin_Fraeyman2017_reference" status="rejected" stale="false" population="" measured-compound="beauvericin" parameterization="mechanistic" topology="2C"></div>
 
@@ -53,11 +53,11 @@ Fraeyman S, Croubels S, Devreese M, Antonissen G. Emerging Fusarium and Alternar
 
 ### Reviewer guidance
 
-**The record is rejected because the two-compartment model for beauvericin contains an unreachable peripheral compartment, preventing any path from the administered dose.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Although parameters for the central and peripheral volumes of distribution are populated for beauvericin, the check for connectivity failed due to an unreachable or orphan compartment in the two-compartment topology. This structural defect means the peripheral compartment defined by V2 lacks a path from the dose site, rendering the model physiologically incoherent despite the presence of clearance and volume estimates. Extracted — beauvericin: CL 6.6 L/h/kg, V1 0.57 L/kg, V2 0.69 L/kg.
+Extracted — beauvericin: CL 6.6 L/h/kg, V1 0.57 L/kg, V2 0.69 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

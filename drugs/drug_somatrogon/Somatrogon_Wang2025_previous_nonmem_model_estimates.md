@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H01A&quot;,&quot;href&quot;:&quot;atc/H01A.md&quot;},{&quot;label&quot;:&quot;somatrogon&quot;,&quot;href&quot;:&quot;drugs/drug_somatrogon/&quot;},{&quot;label&quot;:&quot;Wang_2025 \u00b7 previous_nonmem_model_estimates&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Somatrogon_Wang2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_somatrogon/Somatrogon_Wang2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -288,33 +289,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_modelica.zip" download>Somatrogon_Wang2025_previous_nonmem_model_estimates_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_fmi.zip" download>Somatrogon_Wang2025_previous_nonmem_model_estimates_fmi.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_matlab.zip" download>Somatrogon_Wang2025_previous_nonmem_model_estimates_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_matlab_simbio.zip" download>Somatrogon_Wang2025_previous_nonmem_model_estimates_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_sbml.zip" download>Somatrogon_Wang2025_previous_nonmem_model_estimates_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_cellml.zip" download>Somatrogon_Wang2025_previous_nonmem_model_estimates_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Wang Y, Pei X, Niu T, Korth-Bradley J, Fostvedt L. Implementing a Bayesian approach using Stan with Torsten: Population pharmacokinetics analysis of somatrogon. CPT: pharmacometrics & systems pharmacology 14(2):351–364 (2025). [doi:10.1002/psp4.13279](https://doi.org/10.1002/psp4.13279)
-
-**This record:** Pharmacolibrary, model `Somatrogon_Wang2025_previous_nonmem_model_estimates`. <https://pharmacolibrary.github.io/#/drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates>
-
-```bibtex
-@misc{pharmacolibrary_SomatrogonWang2025previousnonmemmodelestimates,
-  title  = {{Pharmacolibrary model Somatrogon_Wang2025_previous_nonmem_model_estimates}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates},
-  note   = {Parameters from doi:10.1002/psp4.13279},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

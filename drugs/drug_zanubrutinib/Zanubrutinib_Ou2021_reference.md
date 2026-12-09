@@ -164,8 +164,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T1_cmax | reference | skipped |  | 3.203e-05 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 26.8 | 3.203e-05 |  | unresolved concentration unit (exp '% higher', sim 'kg/m3') |
 | T1_cmin_ss | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped |  | 9.892 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | fail | 3.44 | 9.892 | 2.876 | reported 3.44 hours→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 9.968 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 3.44 | 9.968 | 2.898 | reported 3.44 hours→SI vs simulated h |
 | T1_tmax | reference | fail | 2 | 1.103 | 0.5517 | reported 2.0 hours→SI vs simulated h |
 
 <details class="legend">
@@ -186,8 +186,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_fmi.zip" download>Zanubrutinib_Ou2021_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_matlab.zip" download>Zanubrutinib_Ou2021_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_matlab_simbio.zip" download>Zanubrutinib_Ou2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_sbml.zip" download>Zanubrutinib_Ou2021_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_sbml.zip" download>Zanubrutinib_Ou2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_cellml.zip" download>Zanubrutinib_Ou2021_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_nlmixr2.zip" download>Zanubrutinib_Ou2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

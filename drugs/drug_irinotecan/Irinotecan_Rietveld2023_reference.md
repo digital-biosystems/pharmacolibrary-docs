@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;irinotecan&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/&quot;},{&quot;label&quot;:&quot;Rietveld_2023_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Irinotecan_Mercier2001_reference&quot;,&quot;label&quot;:&quot;Mercier_2001_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/Irinotecan_Mercier2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Minichmayr_2019_PAGE_ANC&quot;,&quot;label&quot;:&quot;Minichmayr_2019_PAGE \u00b7 ANC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/pd_Minichmayr_2019_PAGE_ANC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhu_2023_PDTO_volume&quot;,&quot;label&quot;:&quot;Zhu_2023 \u00b7 PDTO volume&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/pd_Zhu_2023_PDTO_volume.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'metabolic rate' 0.0845 L ≠ Q370.
 
 <div class="pk-model-meta" hidden drug="irinotecan" model-id="Irinotecan_Rietveld2023_reference" status="needs_review" stale="false" population="patients with peritoneal metastases from colorectal origin" measured-compound="irinotecan" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -49,9 +50,13 @@ P. C. S. Rietveld, S.D.T. Sassen, N.A.D Guchelaar, J.W.A. Burger, R. H. J. Mathi
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'metabolic rate' 0.0845 L ≠ Q370.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — irinotecan: kabs 0.695 h-1, CL 32.5 L/h, V 183 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[metabolic rate].parameter_id`: this record has Q370, the second reading Q305. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

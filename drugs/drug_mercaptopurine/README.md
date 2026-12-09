@@ -85,7 +85,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:18 | 0:01 | 3/3/0 | 1/0/0 | 0/0/1 | 2,607/30 | einfracz / qwen3.8-27b | 19 | 2/5 | 7/0 | 0 |
+| 2026-12-08 05:55 | 0:00 | 3/3/0 | 1/0/0 | 0/0/1 | 1,283/90 | einfracz / qwen3.8-27b | 19 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
@@ -100,15 +100,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ogungbenro_2014_PAGE.pdf` | Kayode Ogungbenro et al., A physiologically based pharmacokinetic…, PAGE (2014) | popPK | 8 |  |  | The paper describes a PBPK model for mercaptopurine in humans, but the specific numeric parameter values (clearance, volumes, etc.) are not listed in the evidence provided, only qualitative model performance and relative concentration changes are described. |
+| `Bartolucci_2018_ACoP.pdf` | Roberta Bartolucci et al., Whole-body PBPK model for a translation… (2018) | popPK | 5 |  |  | The paper describes a PBPK model for Azathioprine and 6-MP in rats/humans, but no specific quantitative PK parameter values (CL, V, ka, etc.) are provided in the evidence, only a mention that 7 parameters were estimated. |
 
-<sub>queue written 2026-12-07 22:18 UTC</sub>
+<sub>queue written 2026-12-08 05:55 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Arun_2024 | relevant | 10 | 0 | The paper describes a population pharmacokinetic (PopPK) model study for mercaptopurine, but no specific numeric parameter values (CL, V, etc.) are provided in the extracted evidence, only qualitative findings (47% higher bioavailability) and simulation results. |
+| popPK | Bartolucci_2018_ACoP | irrelevant | 5 | 1 | The paper describes a PBPK model for Azathioprine and 6-MP in rats/humans, but no specific quantitative PK parameter values (CL, V, ka, etc.) are provided in the evidence, only a mention that 7 parameters were estimated. |
 | popPK | Canal_1998 | irrelevant | 1 | 0 | The paper is a general review on dose individualization strategies that only briefly mentions mercaptopurine pharmacogenetics without providing any specific quantitative PK parameter values for the drug. |
 | popPK | Covell_1985 | relevant | 9 | 0 | The paper describes a compartmental pharmacokinetic model for 6-mercaptopurine in monkeys, but no specific numeric parameter values are provided in the evidence text. |
 | popPK | Gebhard_2023 | relevant | 8 | 4 | The study models 6-mercaptopurine PK/PD in humans and reports specific numeric values for ka, ke, and bioavailability in the text, though full volume/parameter tables are in supplementary material. |

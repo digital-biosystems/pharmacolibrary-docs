@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="Linalyl acetate" model-id="LinalylAcetate_Mondal2023_reference" status="needs_review" stale="false" population="human liver" measured-compound="Linalyl acetate" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -51,9 +51,13 @@ Mondal G, Dale OR, Wang YH, Khan SI, Khan IA, Yates CR. In Vitro Metabolism and 
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — linalyl acetate: t1/2z 19.9 min, CL 31.3 mL·min−1·kg−1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has linalyl acetate → linalool (metabolism), the second reading none. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

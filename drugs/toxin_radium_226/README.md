@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Radium-226&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Radium226_Arazi2010_reference&quot;,&quot;label&quot;:&quot;Arazi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Arazi2010_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Radium226_Donaher2023_reference&quot;,&quot;label&quot;:&quot;Donaher_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Donaher2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Radium226_Donaher2023_reference&quot;,&quot;label&quot;:&quot;Donaher_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Donaher2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Radium226_Arazi2010_reference&quot;,&quot;label&quot;:&quot;Arazi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_radium_226/Radium226_Arazi2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Radium-226
 
@@ -37,7 +37,7 @@ Chemical compound.
 
 ## Start here
 
-> **Arazi_2010_reference** — <span class="pk-badge pk-badge--green">Reproduces paper</span> adults. [Run it in the simulator](drugs/toxin_radium_226/Radium226_Arazi2010_reference.md?tab=Simulation) · [record](drugs/toxin_radium_226/Radium226_Arazi2010_reference.md)
+> **Donaher_2023_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> Geukensia demissa. [Run it in the simulator](drugs/toxin_radium_226/Radium226_Donaher2023_reference.md?tab=Simulation) · [record](drugs/toxin_radium_226/Radium226_Donaher2023_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,8 +45,8 @@ Chemical compound.
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Arazi_2010_reference](drugs/toxin_radium_226/Radium226_Arazi2010_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Arazi L et al., The treatment of solid tumors by alpha…, Physics in medicine and bio… (2010) | [10.1088/0031-9155/55/4/020](https://doi.org/10.1088/0031-9155/55/4/020) |
 | <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Donaher_2023_reference](drugs/toxin_radium_226/Radium226_Donaher2023_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Donaher SE et al., Tissue-Specific Toxicokinetics of Aqueo…, Environmental science & tec… (2023) | [10.1021/acs.est.2c09421](https://doi.org/10.1021/acs.est.2c09421) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Arazi_2010_reference](drugs/toxin_radium_226/Radium226_Arazi2010_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Arazi L et al., The treatment of solid tumors by alpha…, Physics in medicine and bio… (2010) | [10.1088/0031-9155/55/4/020](https://doi.org/10.1088/0031-9155/55/4/020) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: split column '01-165' is a table statistic/structure column, not a study popula…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Keane_1988_01_165](drugs/toxin_radium_226/Radium226_Keane1988_01_165.md) | — | 1-compartment (no model) | 2 | Keane AT et al., Postmenopausal loss of Ra acquired in a…, Health physics (1988) | [10.1097/00004032-198805000-00003](https://doi.org/10.1097/00004032-198805000-00003) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: split column '03-402' is a table statistic/structure column, not a study popula…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ 03_402](drugs/toxin_radium_226/Radium226_Keane1988_03_402.md) | — | retention function (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: split column '03-404' is a table statistic/structure column, not a study popula…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ 03_404](drugs/toxin_radium_226/Radium226_Keane1988_03_404.md) | — | 1-compartment (no model) | 3 |  |  |
@@ -104,13 +104,13 @@ Chemical compound.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-09 11:50 | 42:57 | 2/37/0 | 2/0/0 | 0/0/0 | 1,348,734/101,212 | einfracz / qwen3.8-27b | 83 | 46/15 | 20/63 | 0 |
+| 2026-11-09 11:50 | 42:57 | 1/38/0 | 2/0/0 | 0/0/0 | 1,348,734/101,212 | einfracz / qwen3.8-27b | 83 | 46/15 | 20/63 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 154 matched, 140 returned
 - **screened:** 18  ·  **relevant:** 13
-- **records:** 39  ·  extracted 2  ·  needs review 0  ·  rejected 37  ·  stale 0
+- **records:** 39  ·  extracted 1  ·  needs review 0  ·  rejected 38  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

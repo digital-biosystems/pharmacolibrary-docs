@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
 
-> Relative bioavailability was conflated with AUC, triggering a parameter identification dispute.
+> T6_deviations; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Chlorpheniramine" model-id="Chlorpheniramine_AlasPineda2025_horse" status="needs_review" stale="false" population="humans and animal models (rats, rabbits, horses, dogs, humans)" measured-compound="Chlorpheniramine maleate" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,13 +56,13 @@ Alas-Pineda C, Pavón-Varela DJ, Gaitán-Zambrano K, Ferrer G. Relevant pharmaco
 
 ### Reviewer guidance
 
-**Relative bioavailability was conflated with AUC, triggering a parameter identification dispute.**
+**T6_deviations; x1_cross_check.**
 
-The parameter labeled 'AUC (ng-h/mL) or F (%)' holds the value 273 in percent, defining relative bioavailability rather than area under the curve. A second reader disputed this identification, leading to a disagreement on the parameter code. Consequently, the cross-check agreement dropped to 0.889, resulting in a needs_review verdict. Extracted — chlorpheniramine: Cmax 65 ng/mL, tmax 1.2 h, Frel 273 %, t1/2z 2.12 h.
+Extracted — chlorpheniramine: Cmax 65 ng/mL, tmax 1.2 h, Frel 273 %, t1/2z 2.12 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc (ng-h/ml) or f].parameter_id`: this record has Q87, the second reading Q40. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -142,7 +142,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Chlorpheniramine maleate) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | cross-check contradicted by a second reader: verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | pass | 2.6 | 2.121 | 0.8159 | reported 2.6 h→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 2.6 | 2.121 | 0.8159 | reported 2.6 h→SI vs simulated h |

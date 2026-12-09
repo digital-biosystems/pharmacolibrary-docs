@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 300 mg oral (J05AF05)",
+ "model_id": "Lamivudine_Bouazza2010_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.229256
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.694444444444444e-06,
+  "F": 1.0,
+  "MM": 0.229256,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00044,
+  "VdpPerKg": 0.0008371428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "k12": 1.2444444444444445e-06,
+  "k21": 1.2444444444444445e-06,
+  "ka": 0.00019722222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5551.238949663961
+ },
+ "reference_peaks": {
+  "C_central": 0.003639328294872026
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -40,8 +40,8 @@ Cisatracurium is a peripheral muscle relaxant used to relax skeletal muscles dur
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Liu_2012_reference](drugs/drug_cisatracurium/Cisatracurium_Liu2012_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Liu X et al., The pharmacokinetics and pharmacodynami…, British journal of clinical… (2012) | [10.1111/j.1365-2125.2011.04149.x](https://doi.org/10.1111/j.1365-2125.2011.04149.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Dahaba_2013_reference](drugs/drug_cisatracurium/Cisatracurium_Dahaba2013_reference.md) | held back | 1-compartment, IV | 4 | Dahaba AA et al., Influence of acute normovolemic hemodil…, Minerva anestesiologica (2013) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Tran_1998_reference](drugs/drug_cisatracurium/Cisatracurium_Tran1998_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Tran TV et al., Pharmacokinetics and pharmacodynamics o…, Anesthesia and analgesia (1998) | [10.1097/00000539-199811000-00034](https://doi.org/10.1097/00000539-199811000-00034) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Dahaba_2013_reference](drugs/drug_cisatracurium/Cisatracurium_Dahaba2013_reference.md) | held back | 1-compartment, IV | 4 | Dahaba AA et al., Influence of acute normovolemic hemodil…, Minerva anestesiologica (2013) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub> | [Tran_1998_reference](drugs/drug_cisatracurium/Cisatracurium_Tran1998_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Tran TV et al., Pharmacokinetics and pharmacodynamics o…, Anesthesia and analgesia (1998) | [10.1097/00000539-199811000-00034](https://doi.org/10.1097/00000539-199811000-00034) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Boyd_1996_reference](drugs/drug_cisatracurium/Cisatracurium_Boyd1996_reference.md) | — | general linear (no model) | 2 | Boyd AH et al., Comparison of the pharmacodynamics and…, British journal of anaesthe… (1996) | [10.1093/bja/76.3.382](https://doi.org/10.1093/bja/76.3.382) |
 | <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chen_2009_reference](drugs/drug_cisatracurium/Cisatracurium_Chen2009_reference.md) | — | 1-compartment (no model) | 0 | Chen C et al., Studies on the pharmacokinetics of cisa…, Journal of veterinary pharm… (2009) | [10.1111/j.1365-2885.2009.01078.x](https://doi.org/10.1111/j.1365-2885.2009.01078.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Huang_2020_ar](drugs/drug_cisatracurium/Cisatracurium_Huang2020_ar.md) | — | 2-compartment (no model) | 6 | Huang X et al., Abnormal cisatracurium pharmacodynamics…, BMC anesthesiology (2020) | [10.1186/s12871-020-0935-z](https://doi.org/10.1186/s12871-020-0935-z) |
@@ -63,6 +63,23 @@ Cisatracurium is a peripheral muscle relaxant used to relax skeletal muscles dur
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Liu_2012_neuromuscular_block](drugs/drug_cisatracurium/pd_Liu_2012_neuromuscular_block.md) | neuromuscular block ← cisatracurium · delayed effect through an effect compartment | — | Liu X et al., The pharmacokinetics and pharmacodynami…, British journal of clinical… (2012) | [10.1111/j.1365-2125.2011.04149.x](https://doi.org/10.1111/j.1365-2125.2011.04149.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Liu_2017_TOF](drugs/drug_cisatracurium/pd_Liu_2017_TOF.md) | degree of neuromuscular block ← cisatracurium · delayed effect through an effect compartment | — | Liu J et al., Altered pharmacodynamics and pharmacoki…, British journal of clinical… (2017) | [10.1111/bcp.13121](https://doi.org/10.1111/bcp.13121) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wu_2016_neuromuscular_block](drugs/drug_cisatracurium/pd_Wu_2016_neuromuscular_block.md) | neuromuscular block ← cisatracurium · delayed effect through an effect compartment | — | Wu Z et al., Altered Cisatracurium Pharmacokinetics…, Drug metabolism and disposi… (2016) | [10.1124/dmd.115.067405](https://doi.org/10.1124/dmd.115.067405) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cisatracurium).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | blood | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CHRM2 (target), CHRNA1 (target), CHRNA10 (target), CHRNA2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

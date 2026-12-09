@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit L/h ([length] ** 3 / [time]) vs [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite (+1 more).
 
 <div class="pk-model-meta" hidden drug="daratumumab" model-id="Daratumumab_Li2021_reference" status="rejected" stale="false" population="adults with multiple myeloma" measured-compound="daratumumab" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -51,9 +51,13 @@ Xia Li, Carlos Pérez Ruixo, Honghui Zhou, Juan Jose Perez Ruixo, Anne-gaëlle D
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit L/h ([length] ** 3 / [time]) vs [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite (+1 more).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — daratumumab: CL 0.0051 L/h, V1 3.76 L, Q 0.0329 L/h, V2 3.31 L/h, kint 0.092 h−1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has daratumumab → cd38 (binding), the second reading none. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

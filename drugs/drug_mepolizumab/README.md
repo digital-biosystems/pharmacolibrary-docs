@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03D&quot;,&quot;href&quot;:&quot;atc/R03D.md&quot;},{&quot;label&quot;:&quot;mepolizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mepolizumab_Haguet2026_reference&quot;,&quot;label&quot;:&quot;Haguet_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mepolizumab/Mepolizumab_Haguet2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # mepolizumab
 
@@ -13,12 +14,28 @@ Mepolizumab is a humanized monoclonal antibody prescribed for severe eosinophili
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q3306175](https://www.wikidata.org/wiki/Q3306175), [Wikipedia](https://en.wikipedia.org/wiki/Mepolizumab?oldid=1378528586) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Haguet_2026_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults. [Run it in the simulator](drugs/drug_mepolizumab/Mepolizumab_Haguet2026_reference.md?tab=Simulation) · [record](drugs/drug_mepolizumab/Mepolizumab_Haguet2026_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Haguet_2026_PAGE_reference](drugs/drug_mepolizumab/Mepolizumab_Haguet2026_reference.md) | — | 2-compartment (no model) | 5 | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [Cao_2013_nlmixr2lib](drugs/drug_mepolizumab/Mepolizumab_Cao2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Cao (2013) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Haguet_2026_PAGE_reference](drugs/drug_mepolizumab/Mepolizumab_Haguet2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Smith_2011_reference](drugs/drug_mepolizumab/Mepolizumab_Smith2011_reference.md) | — | 1-compartment (no model) | 0 | Smith DA et al., Pharmacokinetics and pharmacodynamics o…, Clinical pharmacokinetics (2011) | [10.2165/11584340-000000000-00000](https://doi.org/10.2165/11584340-000000000-00000) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mepolizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL5 (regulator), IL5 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -32,13 +49,13 @@ Mepolizumab is a humanized monoclonal antibody prescribed for severe eosinophili
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:24 | 0:43 | 1/1/0 | 0/0/0 | 0/0/0 | 13,625/5,893 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 00:24 | 0:43 | 2/1/0 | 0/0/0 | 0/0/0 | 13,625/5,893 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Amanin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amanin_Lee2022_reference&quot;,&quot;label&quot;:&quot;Lee_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amanin/Amanin_Lee2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amanin_Lee2022_reference&quot;,&quot;label&quot;:&quot;Lee_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amanin/Amanin_Lee2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Amanin
 
@@ -33,7 +33,7 @@ Amanin is one of a group of at least eight Amatoxins found in several genera of 
 
 ## Start here
 
-> **Lee_2022_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> rats. [Run it in the simulator](drugs/toxin_amanin/Amanin_Lee2022_reference.md?tab=Simulation) · [record](drugs/toxin_amanin/Amanin_Lee2022_reference.md)
+> **Lee_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> rats. [Run it in the simulator](drugs/toxin_amanin/Amanin_Lee2022_reference.md?tab=Simulation) · [record](drugs/toxin_amanin/Amanin_Lee2022_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -41,7 +41,7 @@ Amanin is one of a group of at least eight Amatoxins found in several genera of 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.70).">rat</span> | [Lee_2022_reference](drugs/toxin_amanin/Amanin_Lee2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Lee J et al., Investigation of In Vitro and In Vivo M…, Molecules (Basel, Switzerla… (2022) | [10.3390/molecules27238612](https://doi.org/10.3390/molecules27238612) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.70).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Lee_2022_reference](drugs/toxin_amanin/Amanin_Lee2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Lee J et al., Investigation of In Vitro and In Vivo M…, Molecules (Basel, Switzerla… (2022) | [10.3390/molecules27238612](https://doi.org/10.3390/molecules27238612) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.70).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ human](drugs/toxin_amanin/Amanin_Lee2022_human.md) | — | retention function (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.70).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ rat](drugs/toxin_amanin/Amanin_Lee2022_rat.md) | — | retention function (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Park_2021_reference](drugs/toxin_amanin/Amanin_Park2021_reference.md) | — | 1-compartment (no model) | 1 | Park R et al., Pharmacokinetics of α-amanitin in mice…, Journal of toxicology and e… (2021) | [10.1080/15287394.2021.1944942](https://doi.org/10.1080/15287394.2021.1944942) |
@@ -64,7 +64,7 @@ Amanin is one of a group of at least eight Amatoxins found in several genera of 
 
 - **PubMed hits:** 18 matched, 18 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

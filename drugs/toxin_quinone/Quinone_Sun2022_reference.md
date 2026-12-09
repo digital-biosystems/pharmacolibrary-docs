@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Quinone&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/&quot;},{&quot;label&quot;:&quot;Sun_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Quinone's CL/F of 473.47 L/h/kg and V/F of 1667.14 L/kg are physiologically implausible, indicating a unit or scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Quinone" model-id="Quinone_Sun2022_reference" status="rejected" stale="false" population="Sprague-Dawley rats" measured-compound="quinone" parameterization="apparent" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Sun Q, Hong Y, Yang Z, He P, Chen C, Wang J et al. An Efficient UPLC-MS/MS Metho
 
 ### Reviewer guidance
 
-**Quinone's CL/F of 473.47 L/h/kg and V/F of 1667.14 L/kg are physiologically implausible, indicating a unit or scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The reported quinone CL/F is 473.47 L/h/kg and V/F is 1667.14 L/kg. These values vastly exceed physiological limits for clearance and volume of distribution, signaling a likely magnitude or unit error in the extracted data. Extracted — quinone: CL/F 473 L/h/kg, V/F 1.67e+03 L/kg.
+Extracted — quinone: CL/F 473 L/h/kg, V/F 1.67e+03 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

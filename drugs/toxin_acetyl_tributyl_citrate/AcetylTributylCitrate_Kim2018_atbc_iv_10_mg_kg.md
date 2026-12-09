@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 0.4, model 0.183); the model does not reproduce the paper's terminal half-life (paper 0.23, model 0.476).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.4, model 0.183); the model does not reproduce the paper's terminal half-life (paper 0.23, model 0.735).
 
 <div class="pk-model-meta" hidden drug="Acetyl tributyl citrate" model-id="AcetylTributylCitrate_Kim2018_atbc_iv_10_mg_kg" status="needs_review" stale="false" population="male Sprague-Dawley rats" measured-compound="Acetyl tributyl citrate" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,7 +59,7 @@ Kim H, Choi MS, Ji YS, Kim IS, Kim GB, Bae IY et al. Pharmacokinetic Properties 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 0.4, model 0.183); the model does not reproduce the paper's terminal half-life (paper 0.23, model 0.476).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.4, model 0.183); the model does not reproduce the paper's terminal half-life (paper 0.23, model 0.735).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — acetyl tributyl citrate: t1/2α 0.02 h, t1/2β 0.58 h, AUC 201 ng·h/mL, V 80.4 L/kg, CL 75.7 L/h/kg.
 
@@ -123,14 +123,15 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_t_half_beta | reference | skipped |  | 0.4764 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 0.23 | 0.4764 | 2.071 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.21 | 0.4764 | 2.268 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.27 | 0.4764 | 1.764 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.64 | 0.4764 | 0.7444 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.26 | 0.4764 | 1.832 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.37 | 0.4764 | 1.288 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.4 | 0.1833 | 0.4583 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | skipped |  | 0.7353 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.23 | 0.7353 | 3.197 | reported 0.23 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.21 | 0.7353 | 3.501 | reported 0.21 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.27 | 0.7353 | 2.723 | reported 0.27 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.64 | 0.7353 | 1.149 | reported 0.64 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.26 | 0.7353 | 2.828 | reported 0.26 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.37 | 0.7353 | 1.987 | reported 0.37 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.4 | 0.1833 | 0.4583 | reported 0.4 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

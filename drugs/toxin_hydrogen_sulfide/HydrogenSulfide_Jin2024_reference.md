@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">mouse</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.03, model 1.25).
+> The model does not reproduce the paper's terminal half-life (paper 1.03, model 1.03); t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="Hydrogen sulfide" model-id="HydrogenSulfide_Jin2024_reference" status="needs_review" stale="false" population="mice dosed orally with JZ-HND" measured-compound="hydrogen sulfide (H2S) / hydronidone (HND)" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,13 +54,13 @@ Jin H, Ma J, Xu B, Xu S, Hu T, Jin X et al. Thio-ProTide strategy: A novel H2S d
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.03, model 1.25).**
+**The model does not reproduce the paper's terminal half-life (paper 1.03, model 1.03); t6_deviations (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is hydrogen sulfide's own; they describe hydrogen sulfide (H2S) / hydronidone (HND). Extracted — hydrogen sulfide (H2S) / hydronidone (HND): kel 0.0113 min−1, t1/2z 61.6 min.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has JZ-HND (H2S donor–drug conjugate), the second reading JZ-HND; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -148,20 +148,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=hydrogen sulfide (H2S) / hydronidone (HND)) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 1.027 | 1.249 | 1.216 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.6483 | 1.249 | 1.926 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.87 | 1.249 | 1.435 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.045 | 1.249 | 1.195 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 1.249 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 0.6483 | 1.249 | 1.926 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.052 | 1.249 | 1.187 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.6383 | 1.249 | 1.956 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.6367 | 1.249 | 1.961 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.212 | 1.249 | 0.5645 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.848 | 1.249 | 0.6755 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.2 | 1.249 | 0.5675 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.3 | 1.249 | 0.5428 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | pass | 1.027 | 1.027 | 1.001 | reported 61.6 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.6483 | 1.027 | 1.585 | reported 38.9 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.87 | 1.027 | 1.181 | reported 52.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.045 | 1.027 | 0.9831 | reported 62.7 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 1.027 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.6483 | 1.027 | 1.585 | reported 38.9 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.052 | 1.027 | 0.9768 | reported 63.1 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.6383 | 1.027 | 1.609 | reported 38.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.6367 | 1.027 | 1.614 | reported 38.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.212 | 1.027 | 0.4645 | reported 132.7 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.848 | 1.027 | 0.5558 | reported 110.9 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.2 | 1.027 | 0.467 | reported 2.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.3 | 1.027 | 0.4467 | reported 2.3 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

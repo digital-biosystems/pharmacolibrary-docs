@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;lemborexant&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lemborexant_Lalovic2019_reference&quot;,&quot;label&quot;:&quot;Lalovic_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lemborexant/Lemborexant_Lalovic2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # lemborexant
 
@@ -22,9 +23,15 @@ Lemborexant is an orexin receptor antagonist used to treat insomnia. It is given
 |---|---|---|---|---|---|---|
 | lemborexant | parent | 410.425 | C22H20F2N4O2 | DrugBank | [56944144](https://pubchem.ncbi.nlm.nih.gov/compound/56944144) | Lalovic_2019_PAGE, Lalovic_2020 |
 
+## Start here
+
+> **Lalovic_2019_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy adults, elderly, and subjects with primary insomnia. [Run it in the simulator](drugs/drug_lemborexant/Lemborexant_Lalovic2019_reference.md?tab=Simulation) · [record](drugs/drug_lemborexant/Lemborexant_Lalovic2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lalovic_2019_PAGE · CL/F</text><circle cx="314.6" cy="30.0" r="4" fill="#78909c"><title>Lalovic_2019_PAGE · CL/F: 22.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lalovic_2020 · CL/F</text><circle cx="314.6" cy="46.0" r="4" fill="#ef6c00"><title>Lalovic_2020 · CL/F: 22.7 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lalovic_2019_PAGE · CL/F</text><circle cx="314.6" cy="30.0" r="4" fill="#ef6c00"><title>Lalovic_2019_PAGE · CL/F: 22.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lalovic_2020 · CL/F</text><circle cx="314.6" cy="46.0" r="4" fill="#ef6c00"><title>Lalovic_2020 · CL/F: 22.7 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -32,8 +39,35 @@ Lemborexant is an orexin receptor antagonist used to treat insomnia. It is given
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lalovic_2019_PAGE_reference](drugs/drug_lemborexant/Lemborexant_Lalovic2019_reference.md) | — | 1-compartment (no model) | 8 | Bojan Lalovic et al., Population Pharmacokinetics of Lemborex…, PAGE (2019) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Lalovic_2020_reference](drugs/drug_lemborexant/Lemborexant_Lalovic2020_reference.md) | held back | 3-compartment, oral | 8 (+3 cov.) | Lalovic B et al., Population Pharmacokinetics and Exposur…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1683](https://doi.org/10.1002/jcph.1683) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Lalovic_2019_PAGE_reference](drugs/drug_lemborexant/Lemborexant_Lalovic2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 8 | Bojan Lalovic et al., Population Pharmacokinetics of Lemborex…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Lalovic_2020_nlmixr2lib](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lalovic B et al., Population Pharmacokinetics and Exposur…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1683](https://doi.org/10.1002/jcph.1683) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_headache](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib_headache.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_influenza](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib_influenza.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_nasopharyngitis](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib_nasopharyngitis.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_somnolence](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib_somnolence.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_urti](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib_urti.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_uti](drugs/drug_lemborexant/Lemborexant_Lalovic2020_nlmixr2lib_uti.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [↳ reference](drugs/drug_lemborexant/Lemborexant_Lalovic2020_reference.md) | held back | 3-compartment, oral | 8 (+3 cov.) |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lemborexant).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HCRTR1 (target), HCRTR2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +81,13 @@ Lemborexant is an orexin receptor antagonist used to treat insomnia. It is given
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:45 | 0:46 | 2/0/0 | 0/0/0 | 0/0/0 | 18,715/6,055 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 14:45 | 0:46 | 9/0/0 | 0/0/0 | 0/0/0 | 18,715/6,055 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 9  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

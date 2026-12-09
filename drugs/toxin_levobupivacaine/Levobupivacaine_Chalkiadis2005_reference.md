@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The record was held back because bioavailability (F) and lag time (Tlag) were not extracted, leading to the use of unsupported library default values.
+> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="Levobupivacaine" model-id="Levobupivacaine_Chalkiadis2005_reference" status="needs_review" stale="false" population="infants less than 3 months of age" measured-compound="Levobupivacaine" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,11 +59,11 @@ Chalkiadis GA, Anderson BJ, Tay M, Bjorksten A, Kelly JJ. Pharmacokinetics of le
 
 ### Reviewer guidance
 
-**The record was held back because bioavailability (F) and lag time (Tlag) were not extracted, leading to the use of unsupported library default values.**
+**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).**
 
-The model for levobupivacaine in infants relies on abstract-derived summary statistics rather than fitted parameters. Bioavailability (F) and lag time (Tlag) were not reported in the source and were substituted with library placeholders, which is deemed not acceptable. Additionally, the defined covariate effects were never simulated; only the reference individual was modeled. Extracted — levobupivacaine: CL 12.8 litre h(-1) 70 kg(-1), V 202 litre 70 kg(-1), t1/2ka 0.323 h 70 kg(-1), tmax 0.82 h, kabs 0.18 /min.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levobupivacaine: CL 12.8 litre h(-1) 70 kg(-1), V 202 litre 70 kg(-1), t1/2ka 0.323 h 70 kg(-1), tmax 0.82 h, kabs 0.18 /min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -137,6 +137,7 @@ The model for levobupivacaine in infants relies on abstract-derived summary stat
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

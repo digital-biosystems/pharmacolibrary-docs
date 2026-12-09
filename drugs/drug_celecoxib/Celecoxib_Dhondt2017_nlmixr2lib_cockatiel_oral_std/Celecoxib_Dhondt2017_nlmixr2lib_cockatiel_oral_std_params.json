@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 200 mg oral (M01AH01)",
+ "model_id": "Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_std",
+ "molar_masses": {
+  "C_central": 0.381372
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.083333333333334e-07,
+  "F": 1.0,
+  "MM": 0.381372,
+  "Tlag": 0.0,
+  "VdPerKg": 8.385714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "ka": 7.500000000000001e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 11657.36905659623
+ },
+ "reference_peaks": {
+  "C_central": 0.01056932093988546
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Apramycin&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Apramycin_Sou2019_reference&quot;,&quot;label&quot;:&quot;Sou_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_apramycin/Apramycin_Sou2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Apramycin_HernndezLozano2023PAGE_reference&quot;,&quot;label&quot;:&quot;Hern\u00e1ndezLozano_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_apramycin/Apramycin_HernndezLozano2023PAGE_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Apramycin
 
@@ -22,11 +23,17 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| apramycin | parent | 539.577 | C21H41N5O11 | DrugBank | [3081545](https://pubchem.ncbi.nlm.nih.gov/compound/3081545) | HernándezLozano_2023_PAGE, Sou_2019_PAGE |
+| apramycin | parent | 539.577 | C21H41N5O11 | DrugBank | [3081545](https://pubchem.ncbi.nlm.nih.gov/compound/3081545) | HernandezLozano_2025, HernándezLozano_2023_PAGE, Sou_2019_PAGE |
+
+## Start here
+
+> **Sou_2019_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> preclinical animals (mouse, rat, guinea pig, dog). [Run it in the simulator](drugs/drug_apramycin/Apramycin_Sou2019_reference.md?tab=Simulation) · [record](drugs/drug_apramycin/Apramycin_Sou2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sou_2019_PAGE · CL</text><circle cx="499.7" cy="30.0" r="4" fill="#78909c"><title>Sou_2019_PAGE · CL: 7.67 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">HernándezLozano_2023_PAGE · CL ·/k</text><circle cx="515.3" cy="46.0" r="4" fill="#78909c"><title>HernándezLozano_2023_PAGE · CL ·/kg: 8.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">HernándezLozano_2023_PAGE · V ·/kg</text><circle cx="318.4" cy="30.0" r="4" fill="#78909c"><title>HernándezLozano_2023_PAGE · V ·/kg: 5.42 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sou_2019_PAGE · V</text><circle cx="422.1" cy="46.0" r="4" fill="#78909c"><title>Sou_2019_PAGE · V: 21.2 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sou_2019_PAGE · CL</text><circle cx="499.7" cy="30.0" r="4" fill="#78909c"><title>Sou_2019_PAGE · CL: 7.67 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">HernándezLozano_2023_PAGE · CL ·/k</text><circle cx="515.3" cy="46.0" r="4" fill="#ef6c00"><title>HernándezLozano_2023_PAGE · CL ·/kg: 8.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">HernándezLozano_2023_PAGE · V ·/kg</text><circle cx="318.4" cy="30.0" r="4" fill="#ef6c00"><title>HernándezLozano_2023_PAGE · V ·/kg: 5.42 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sou_2019_PAGE · V</text><circle cx="422.1" cy="46.0" r="4" fill="#78909c"><title>Sou_2019_PAGE · V: 21.2 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -34,8 +41,11 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [HernándezLozano_2023_PAGE_reference](drugs/drug_apramycin/Apramycin_HernndezLozano2023PAGE_reference.md) | — | 1-compartment (no model) | 3 | Irene Hernández-Lozano et al., Translational pharmacokinetic-pharmacod…, PAGE (2023) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sou_2019_PAGE_reference](drugs/drug_apramycin/Apramycin_Sou2019_reference.md) | — | 1-compartment (no model) | 2 | Tomás Sou et al., Translational PK and PKPD modelling for…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Sou_2019_PAGE_reference](drugs/drug_apramycin/Apramycin_Sou2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Tomás Sou et al., Translational PK and PKPD modelling for…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states peripheral3, urine, bact_s1k, bact_d1k…</sub> | [HernandezLozano_2025_nlmixr2lib_human](drugs/drug_apramycin/Apramycin_HernandezLozano2025_nlmixr2lib_human.md) | — | nonlinear / manual (no model) | 0 | HernandezLozano (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states apramycin, bact_s1, bact_d1, bact_s2,…</sub> | [↳ nlmixr2lib_invitro](drugs/drug_apramycin/Apramycin_HernandezLozano2025_nlmixr2lib_invitro.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact_s1k, bact_d1k, bact_s2k, bact_d2k…</sub> | [↳ nlmixr2lib_mouse](drugs/drug_apramycin/Apramycin_HernandezLozano2025_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [HernándezLozano_2023_PAGE_reference](drugs/drug_apramycin/Apramycin_HernndezLozano2023PAGE_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Irene Hernández-Lozano et al., Translational pharmacokinetic-pharmacod…, PAGE (2023) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -56,13 +66,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:37 | 0:22 | 2/0/0 | 2/0/0 | 0/0/0 | 11,513/2,333 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 13:37 | 0:22 | 5/0/0 | 2/0/0 | 0/0/0 | 11,513/2,333 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 10 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

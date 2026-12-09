@@ -26,7 +26,19 @@ Gemifloxacin is a fluoroquinolone antibiotic used to treat urinary tract infecti
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Landersdorfer_2009_reference](drugs/drug_gemifloxacin/Gemifloxacin_Landersdorfer2009_reference.md) | — | 1-compartment (no model) | 1 | Landersdorfer CB et al., Competitive inhibition of renal tubular…, Antimicrobial agents and ch… (2009) | [10.1128/AAC.01200-08](https://doi.org/10.1128/AAC.01200-08) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Landersdorfer_2009_nlmixr2lib](drugs/drug_gemifloxacin/Gemifloxacin_Landersdorfer2009_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Landersdorfer CB et al., Competitive inhibition of renal tubular…, Antimicrobial agents and ch… (2009) | [10.1128/AAC.01200-08](https://doi.org/10.1128/AAC.01200-08) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ reference](drugs/drug_gemifloxacin/Gemifloxacin_Landersdorfer2009_reference.md) | — | 1-compartment (no model) | 1 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gemifloxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,29 +52,28 @@ Gemifloxacin is a fluoroquinolone antibiotic used to treat urinary tract infecti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:42 | 2:12 | 0/1/0 | 0/0/0 | 0/0/0 | 23,466/4,538 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-08 06:52 | 0:02 | 1/1/0 | 0/0/0 | 0/0/0 | 1,460/86 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 17 returned
 - **screened:** 3  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Landersdorfer_2009.pdf` | Landersdorfer CB et al., Competitive inhibition of renal tubular…, Antimicrobial agents and ch… (2009) | popPK | 9 | [10.1128/AAC.01200-08](https://doi.org/10.1128/AAC.01200-08) | [19564368](https://pubmed.ncbi.nlm.nih.gov/19564368) | The study reports quantitative PK parameters for gemifloxacin in humans, including nonrenal clearance values (25.2 and 21.0 L/h) and renal elimination kinetic parameters (Km, Vmax). |
-| `Roy_2010.pdf` | Roy B et al., Convulsant activity and pharmacokinetic…, Journal of pharmaceutical s… (2010) | popPK | 6 | [10.1002/jps.21888](https://doi.org/10.1002/jps.21888) | [19670296](https://pubmed.ncbi.nlm.nih.gov/19670296) | The study models the pharmacokinetics of gemifloxacin in rats, but the specific numeric parameter values are not present in the provided text. |
+| `Landersdorfer_2006_PAGE.pdf` | Landersdorfer et al., New Insights into the Most Commonly Stu…, PAGE (2006) | popPK | 9 |  |  | The study reports population PK parameters and clearance ratios for gemifloxacin in humans, but absolute numeric values for CL, V, or ka are not explicitly listed in the text, appearing primarily as geometric mean ratios and referencing a separate re-analysis of CIP data. |
 | `Blondeau_2004.pdf` | Blondeau JM et al., The role of PK/PD parameters to avoid s…, Journal of chemotherapy (Fl… (2004) | pd | 5 | [10.1080/1120009x.2004.11782371](https://doi.org/10.1080/1120009x.2004.11782371) | [15334827](https://www.ncbi.nlm.nih.gov/pubmed/15334827) | metadata signals extractable PD data (PK/PD) |
 | `Owens_2005.pdf` | Owens RC et al., Assessment of pharmacokinetic-pharmacod…, Diagnostic microbiology and… (2005) | pd | 5 | [10.1016/j.diagmicrobio.2004.08.019](https://doi.org/10.1016/j.diagmicrobio.2004.08.019) | [15629228](https://www.ncbi.nlm.nih.gov/pubmed/15629228) | metadata signals extractable PD data (PK-PD) |
 | `unknown_2012.pdf` | unknown, Retraction. Roy B, Bose A, Bhaumik U, D…, Journal of pharmaceutical s… (2012) | pd | 5 | [10.1002/jps.23012](https://doi.org/10.1002/jps.23012) | [22319775](https://www.ncbi.nlm.nih.gov/pubmed/22319775) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Allen_2004.pdf` | Allen GP et al., In vitro activities of mutant preventio…, International journal of an… (2004) | pd | 4 | [10.1016/j.ijantimicag.2004.03.011](https://doi.org/10.1016/j.ijantimicag.2004.03.011) | [15288314](https://www.ncbi.nlm.nih.gov/pubmed/15288314) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-10-13 12:40 UTC</sub>
+<sub>queue written 2026-12-08 06:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -73,6 +84,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Blondeau_2004 | irrelevant | 0 | 0 | The paper is a review of the mutant prevention concentration (MPC) concept and in vitro resistance data, not a pharmacokinetic study reporting quantitative disposition parameters for gemifloxacin. |
 | PGx | Garrison_2003 | not_relevant | 0 | 1 | The paper describes the in vitro effects of bacterial genetic mutations on antibiotic activity (bactericidal rates/log reductions) rather than a human pharmacogenomic effect on a pharmacokinetic or pharmacodynamic parameter of gemifloxacin. |
 | PGx | Hekmatpour_2026 | not_relevant | 0 | 0 | The paper studies bacterial resistance mechanisms (mutations in M. tuberculosis) rather than human pharmacogenomics. |
+| popPK | Landersdorfer_2006_PAGE | relevant | 9 | 3 | The study reports population PK parameters and clearance ratios for gemifloxacin in humans, but absolute numeric values for CL, V, or ka are not explicitly listed in the text, appearing primarily as geometric mean ratios and referencing a separate re-analysis of CIP data. |
 | popPK | MacGowan_2001 | irrelevant | 1 | 0 | The study is an in vitro pharmacodynamic investigation that uses simulated human PK data to test antibacterial effects, rather than reporting original quantitative disposition parameters or a PK model for gemifloxacin. |
 | popPK | Nagy_2015 | irrelevant | 0 | 0 | The paper studies the mechanism of action of omecamtiv mecarbil in rat muscle cells and does not involve gemifloxacin or pharmacokinetic parameters. |
 | popPK | Noreddin_2007 | irrelevant | 1 | 0 | This is a pharmacodynamic simulation study that uses PK parameters from external sources but does not report original quantitative PK parameter values (CL, V, Q) for gemifloxacin. |

@@ -1,7 +1,8 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C03C&quot;,&quot;href&quot;:&quot;atc/C03C.md&quot;},{&quot;label&quot;:&quot;torasemide&quot;,&quot;href&quot;:&quot;drugs/drug_torasemide/&quot;},{&quot;label&quot;:&quot;Paulin_2016 \u00b7 PD diuresis&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Torasemide_Jeong2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jeong_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_torasemide/Torasemide_Jeong2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# diuresis — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+# diuresis — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -17,7 +18,7 @@
 
 **As extracted:** Torasemide excretion rate in urine drives diuresis: indirect response — drug inhibits the loss of diuresis.
 
-**Model:** No model was generated from this record.
+**Model:** Model available in **Models**; browser simulation unavailable.
 
 > The model describes torasemide's inhibition of diuresis as a proportional indirect response, where the driver is the torasemide excretion rate in urine (μg/kg/h). The paper does not provide full text to confirm the specific mechanism beyond the record's indication of inhibition, but the record specifies an Imax of 0.984 and a TERU50 of 1.45 μg/kg/h.
 >
@@ -45,6 +46,42 @@ Paulin A et al., A pharmacokinetic/pharmacodynamic model…, Journal of veterina
 </details>
 
 
+## Exposure-response model
+
+`Torasemide_Paulin2016_PD_diuresis` — turnover (indirect response type II), `response = E0/(1 - Emax*frac)`
+
+| parameter | value (paper units) | SI |
+|---|---|---|
+| E0 | 1 | — |
+| Emax | 0.984 | — |
+| EC50 | 1.45 μg/kg/h | 4.028e-13 1/s |
+| gamma | 1 | — |
+
+Closed-form check points (response, SI): `at_0` = 1, `at_EC50` = 1.969, `at_inf` = 62.5
+
+Deviations:
+
+- `defaulted_parameters` — E0, gamma
+- `pd_binding_e0_relative_baseline` — no drug-free baseline reported; E0 = 1, so the response is a fraction of the baseline
+
+## Review
+
+Verdict <span class="pk-badge pk-badge--orange">Needs review</span> · route to `scholar`
+
+| check | status | note |
+|---|---|---|
+| `T0_driver` | pass | driver is the drug, a synonym or one of its metabolites (or unnamed) |
+| `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
+| `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
+| `T2_direction` | pass | the response rises, as IDR-II predicts |
+| `T3_plausibility` | pass | EC50, gamma, Imax and baseline in range |
+| `T4_defaults` | fail | a core parameter took a library default: E0 |
+
+Advisory:
+
+- defaulted: E0 — a row the paper has and the record lacks
+
+
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `ollama:qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
@@ -70,13 +107,38 @@ Primary extraction: `ollama:qwen3.8:27b-mtp-q8_0`; retained regardless of cross-
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_torasemide/Torasemide_Paulin2016_PD_diuresis/Torasemide_Paulin2016_PD_diuresis_modelica.zip" download>Torasemide_Paulin2016_PD_diuresis_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_torasemide/Torasemide_Paulin2016_PD_diuresis/Torasemide_Paulin2016_PD_diuresis_matlab.zip" download>Torasemide_Paulin2016_PD_diuresis_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_torasemide/Torasemide_Paulin2016_PD_diuresis/Torasemide_Paulin2016_PD_diuresis_sbml.zip" download>Torasemide_Paulin2016_PD_diuresis_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_torasemide/Torasemide_Paulin2016_PD_diuresis/Torasemide_Paulin2016_PD_diuresis_cellml.zip" download>Torasemide_Paulin2016_PD_diuresis_cellml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+</div></div>
+
+## How to cite
+
+**This record:** Pharmacolibrary, model `Torasemide_Paulin2016_PD_diuresis`. <https://pharmacolibrary.github.io/#/drugs/drug_torasemide/pd_Paulin_2016_diuresis>
+
+```bibtex
+@misc{pharmacolibrary_TorasemidePaulin2016PDdiuresis,
+  title  = {{Pharmacolibrary model Torasemide_Paulin2016_PD_diuresis}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_torasemide/pd_Paulin_2016_diuresis},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+_Browser simulation unavailable: this PD model family has no browser template yet. The **Models** tab provides the model in Modelica, SBML, CellML and MATLAB._
 
 <div class="pk-tab-end"></div>
 

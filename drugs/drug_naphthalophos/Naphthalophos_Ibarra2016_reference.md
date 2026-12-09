@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="naphthalophos" model-id="Naphthalophos_Ibarra2016_reference" status="rejected" stale="false" population="lambs" measured-compound="naphthalophos" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Ibarra M, Suarez G, Salada S, Martínez I, Montero J, Vázquez M et al. Pharmaco
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has naphthalophos, the second reading unknown. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

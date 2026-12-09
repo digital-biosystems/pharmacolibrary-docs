@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zidovudine&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/&quot;},{&quot;label&quot;:&quot;Fauchet_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Tang_2026_AZT&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_DP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-DP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_DP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_MP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-MP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_MP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_TP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-TP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_TP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zidovudine&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/&quot;},{&quot;label&quot;:&quot;Fauchet_2013_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Tang_2026_AZT&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_DP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-DP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_DP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_MP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-MP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_MP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_TP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-TP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_TP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,23 +7,22 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> T3_output_variable; t3_topology_template (+1 more).
+> Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).
 
-<div class="pk-model-meta" hidden drug="zidovudine" model-id="Zidovudine_Fauchet2013_reference" status="rejected" stale="false" population="HIV-1-infected children" measured-compound="zidovudine" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="zidovudine" model-id="Zidovudine_Fauchet2013_reference" status="rejected" stale="false" population="HIV-1 infected children" measured-compound="zidovudine" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
-Fauchet F, Treluyer JM, Frange P, Urien S, Foissac F, Bouazza N et al. Population pharmacokinetics study of recommended zidovudine doses in HIV-1-infected children. Antimicrobial agents and chemotherapy 57(10):4801–4808 (2013).
-  ·  DOI: [10.1128/AAC.00911-13](https://doi.org/10.1128/AAC.00911-13)
+Floris Fauchet, Jean-Marc Tréluyer, Saïk Urien, Déborah Hirt. Population pharmacokinetics of Zidovudine and its metabolite in HIV-1 infected children: Evaluation doses recommended. PAGE 22 (2013) (2013).
 
 ## Population and dosing
 
-**Population:** HIV-1-infected children · condition HIV-1 infection · age group mixed.
+**Population:** HIV-1 infected children · condition HIV-1 infection · age group mixed · n = 247.
 
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference/Zidovudine_Fauchet2013_reference.svg" alt="Zidovudine_Fauchet2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -31,21 +30,20 @@ Fauchet F, Treluyer JM, Frange P, Urien S, Foissac F, Bouazza N et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_zidovudine cl_zidovudine v_f_zidovudine kfm_3_azido_3_deoxy_5_glucuronylthymidine kel_3_azido_3_deoxy_5_glucuronylthymidine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_zidovudine v_f_zidovudine clfm_g_zdv kel_g_zdv"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| absorption rate | kabs | 2.86 | h(-1) |
-| apparent elimination clearance | CL | 89.7 | liters · h(-1) |
-| apparent volume of distribution | V/F | 229 | liters |
-| metabolic formation rate constant | kfm | 12.6 | h(-1) |
-| elimination rate constant of G-ZDV | kel | 2.27 | h(-1) |
+| the apparent elimination clearance | CL | 89.7 | liters h-1 |
+| the apparent volume of distribution | V/F | 229 | liters |
+| the apparent metabolic clearance | CLfm | 12.6 | L/h |
+| the elimination rate constant of G-ZDV | kel | 2.27 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference/Zidovudine_Fauchet2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.545), qwen3.8-27b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.889). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,11 +53,11 @@ Fauchet F, Treluyer JM, Frange P, Urien S, Foissac F, Bouazza N et al. Populatio
 
 ### Reviewer guidance
 
-**T3_output_variable; t3_topology_template (+1 more).**
+**Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — zidovudine: kabs 2.86 h(-1), CL 89.7 liters · h(-1), V/F 229 liters; 3*-azido-3*-deoxy-5*-glucuronylthymidine: kfm 12.6 h(-1), kel 2.27 h(-1).
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — zidovudine: CL 89.7 liters h-1, V/F 229 liters; G-ZDV: CLfm 12.6 L/h, kel 2.27 h-1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has zidovudine → 3*-azido-3*-deoxy-5*-glucuronylthymidine (metabolism), the second reading zidovudine → g-zdv (metabolism); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[the apparent elimination clearance].parameter_id`: this record has Q22, the second reading Q27. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -67,11 +65,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| absorption rate | `Q49` · kabs | 2.86 | h(-1) | 0.0007944 | 1/s | 1/h | exact (1) | Fauchet_2013:abstract, Fauchet_2013:abstract |
-| apparent elimination clearance | `Q22` · CL | 89.7 | liters · h(-1) | 2.492e-05 | m3/s | l/h | llm_confirmed (0.6) | Fauchet_2013:abstract, Fauchet_2013:abstract |
-| apparent volume of distribution | `Q76` · V/F | 229 | liters | 0.229 | m3 | l | exact (1) | Fauchet_2013:abstract, Fauchet_2013:abstract |
-| metabolic formation rate constant | `Q305` · kfm | 12.6 | h(-1) | 0.0035 | 1/s | 1/h | exact (1) | Fauchet_2013:abstract, Fauchet_2013:abstract |
-| elimination rate constant of G-ZDV | `Q47` · kel | 2.27 | h(-1) | 0.0006306 | 1/s | 1/h | exact (1) | Fauchet_2013:abstract, Fauchet_2013:abstract |
+| the apparent elimination clearance | `Q22` · CL | 89.7 | liters h-1 | 2.492e-05 | m3/s | l/h | llm_confirmed (0.6) | Fauchet_2013_PAGE:abstract |
+| the apparent volume of distribution | `Q76` · V/F | 229 | liters | 0.229 | m3 | l | llm_confirmed (0.6) | Fauchet_2013_PAGE:abstract |
+| the apparent metabolic clearance | `Q370` · CLfm | 12.6 | L/h | 3.5e-06 | m3/s | L/h | llm_confirmed (0.6) | Fauchet_2013_PAGE:abstract |
+| the elimination rate constant of G-ZDV | `Q47` · kel | 2.27 | h-1 | 0.0006306 | 1/s | 1/h | exact (1) | Fauchet_2013_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,49 +78,38 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 ## Departures & gaps
 
 **Deviations:**
-- `defaulted_parameters`: ['Tlag']
+- `defaulted_parameters`: ['ka', 'Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `invented_absorption`: ka defaulted — not reported in source
+- `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
 
 **Interpretation flags:**
+- unit_dimension_unknown: 'h-1.liters-1' (CLfm)
+- implicit units: 'the apparent metabolic clearance' → L/h (from the popPK convention: 'The parameter is an apparent metabolic clearance (CLfm). In population PK, clearance parameters are conventionally expre')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=zidovudine
+- edge zidovudine → G-ZDV: 'Kfm' (Q305) relinked to Q370, the formation parameter the metabolite carries
 - template fit: none — noncompartmental model — not a compartmental parent–metabolite model
-- row roles (LLM): model_class=noncompartmental; 5/5 row label(s) assigned, 10 linked by role; re-tagged zidovudine→parent ×6, zidovudine→3*-azido-3*-deoxy-5*-glucuronylthymidine ×4
-- molar mass: no plausible PubChem entry for '3*-azido-3*-deoxy-5*-glucuronylthymidine' ("3'-azido-3'-deoxy-5'-glucuronylthymidine") — left in mass units
-- molar mass: none found for '3*-azido-3*-deoxy-5*-glucuronylthymidine' — its concentrations stay mass-only
+- row roles (LLM): model_class=noncompartmental; 4/4 row label(s) assigned, 4 linked by role; re-tagged zidovudine→parent ×2, zidovudine→G-ZDV ×2
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
-- engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
+- engineer: parent → metabolite not buildable on PK_3M_9C (formation of AR-C124910XX is not quantified (no CLfm, fm, kfm)) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Fauchet_2013_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Fauchet_2013_PAGE_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.545 (6/11 fields) | 5 |
-| `qwen3.8-27b` | not confirmed | 0.5 (6/12 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.889 (8/9 fields) | 1 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['zidovudine', '3*-azido-3*-deoxy-5*-glucuronylthymidine', 'metabolism']] | [['zidovudine', 'g-zdv', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[elimination rate constant of g-zdv]` | 2.27 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[elimination rate constant of g-zdv]` |  | 2.27 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[metabolic formation rate constant]` | 12.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[metabolic formation rate constant]` |  | 12.6 | only_one_extracted |
-| `qwen3.8-27b` | `model.links` | [['zidovudine', 'g-zdv (3′-azido-3′-deoxy-5′-glucuronylthymidine)', 'metabolism']] | [['zidovudine', 'g-zdv', 'metabolism']] | mismatch |
-| `qwen3.8-27b` | `parameters[apparent elimination clearance].parameter_id` | Q22 | Q27 | mismatch |
-| `qwen3.8-27b` | `parameters[elimination rate constant of g-zdv]` |  | 2.27 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[elimination rate constant of g-zdv]` | 2.27 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[metabolic formation rate constant]` |  | 12.6 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[metabolic formation rate constant]` | 12.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[the apparent elimination clearance].parameter_id` | Q22 | Q27 | mismatch |
 
 </details>
 
@@ -137,18 +123,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
-| C5_dimension_Q305 | pass | 1 / [time] |  | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fauchet_2013_PAGE:abstract'] |
+| C5_dimension_Q370 | pass | [length] ** 3 / [time] |  | ['Fauchet_2013_PAGE:abstract'] |
+| C5_dimension_Q47 | pass | 1 / [time] |  | ['Fauchet_2013_PAGE:abstract'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Fauchet_2013_PAGE:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 89.7 L/h | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 229 L | ['Fauchet_2013:abstract', 'Fauchet_2013:abstract'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 89.7 L/h | ['Fauchet_2013_PAGE:abstract'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 229 L | ['Fauchet_2013_PAGE:abstract'] |
 
 **Reviewer per-scenario checks:**
 
@@ -157,12 +142,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | fail | Metabolite_C (measured=zidovudine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
+| T3_output_variable | fail | Metabolite_C (measured=zidovudine) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.545 (6 of 11 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.545 | cross-check contradicted by a second reader: verdict disputed; agreement 0.545 (6 of 11 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | cross-check contradicted by a second reader: verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -180,7 +164,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 600 mg, single dose, first-order absorption (ka 2.86 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 600 mg oral (J05AF01) (defined daily dose)._
+**Administration: oral** — 600 mg, single dose, first-order absorption (ka 0.5 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 600 mg oral (J05AF01) (defined daily dose)._
 
 <dbs-fmusim paramsurl="drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference/Zidovudine_Fauchet2013_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference/Zidovudine_Fauchet2013_reference_sim_controls.json"></dbs-fmusim>
 
@@ -189,5 +173,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzidovudine%5D%20Zidovudine_Fauchet2013_reference&amp;body=Drug%3A%20zidovudine%0ARecord%3A%20Zidovudine_Fauchet2013_reference%0APaper%3A%20Fauchet_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zidovudine%2FZidovudine_Fauchet2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-24 06:47 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzidovudine%5D%20Zidovudine_Fauchet2013_reference&amp;body=Drug%3A%20zidovudine%0ARecord%3A%20Zidovudine_Fauchet2013_reference%0APaper%3A%20Fauchet_2013_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zidovudine%2FZidovudine_Fauchet2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-08 00:17 UTC</sub>

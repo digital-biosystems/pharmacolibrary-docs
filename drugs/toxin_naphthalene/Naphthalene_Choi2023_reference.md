@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Naphthalene's terminal half-life of 2 h was imputed as a range midpoint from abstract-only summary statistics instead of fitted data.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Naphthalene" model-id="Naphthalene_Choi2023_reference" status="needs_review" stale="false" population="eight healthy adults" measured-compound="Naphthalene" parameterization="mechanistic" topology="retention"></div>
 
@@ -49,11 +49,11 @@ Choi JW, Kim M, Song G, Kho Y, Choi K, Shin MY et al. Toxicokinetic analyses of 
 
 ### Reviewer guidance
 
-**Naphthalene's terminal half-life of 2 h was imputed as a range midpoint from abstract-only summary statistics instead of fitted data.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The model was reconstructed solely from abstract-level summary statistics rather than individual patient data or fitted curves. The terminal half-life (2 h) was extracted as the midpoint of a printed range, lacking a point estimate from formal fitting. Additionally, metabolite compartments for hydroxylated derivatives of co-administered PAHs (Fluorene, Phenanthrene, Pyrene) are orphaned, having no formation path from Naphthalene. Extracted — naphthalene: t1/2z 2 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — naphthalene: t1/2z 2 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

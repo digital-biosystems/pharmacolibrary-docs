@@ -5,11 +5,11 @@
 
 # nivolumab — `Nivolumab_Tohi2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:30 UTC (Needs review), but the paper was screened again on 2026-10-07 17:35 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
+> nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Tohi2023_nlmixr2lib" status="needs_review" stale="true" population="Japanese patients with nonsmall cell lung cancer" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Tohi2023_nlmixr2lib" status="needs_review" stale="false" population="Japanese patients with nonsmall cell lung cancer" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Tohi M, Irie K, Mizuno T, Okuyoshi H, Hirabatake M, Ikesue H et al. Population Pharmacokinetics of Nivolumab in Japanese Patients with Nonsmall Cell Lung Cancer. Therapeutic drug monitoring 45(1):110–116 (2023).
@@ -46,7 +46,7 @@ Tohi M, Irie K, Mizuno T, Okuyoshi H, Hirabatake M, Ikesue H et al. Population P
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.895). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.895). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;act-539313&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Act539313_Ahmed2023_reference&quot;,&quot;label&quot;:&quot;Ahmed_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_act_539313/Act539313_Ahmed2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # act-539313
 
@@ -15,11 +16,17 @@
 |---|---|---|---|---|---|---|
 | act_539313 (ACT-539313) | metabolite | 429.484 | C23H23N7O2 | PubChem | [71566267](https://pubchem.ncbi.nlm.nih.gov/compound/71566267) | Ahmed_2023_PAGE |
 
+## Start here
+
+> **Ahmed_2023_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy and obese adults, n = 157. [Run it in the simulator](drugs/drug_act_539313/Act539313_Ahmed2023_reference.md?tab=Simulation) · [record](drugs/drug_act_539313/Act539313_Ahmed2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ahmed_2023_PAGE_reference](drugs/drug_act_539313/Act539313_Ahmed2023_reference.md) | — | 2-compartment (no model) | 7 | Khalid Ahmed et al., Modeling of the Pharmacokinetics of the…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Ahmed_2023_PAGE_reference](drugs/drug_act_539313/Act539313_Ahmed2023_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 | Khalid Ahmed et al., Modeling of the Pharmacokinetics of the…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,7 +46,7 @@
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

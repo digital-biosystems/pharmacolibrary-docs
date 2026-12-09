@@ -46,7 +46,7 @@ Peter G, Romeis P, Borbe HO, Büker KM, Riethmüller-Winzen H. Tolerability and 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
@@ -122,6 +122,7 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

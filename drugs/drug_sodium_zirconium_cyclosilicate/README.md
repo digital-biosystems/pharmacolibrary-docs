@@ -14,15 +14,37 @@ Sodium zirconium cyclosilicate is a potassium binder used to treat high blood po
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q17091153](https://www.wikidata.org/wiki/Q17091153), [Wikipedia](https://en.wikipedia.org/wiki/Sodium_zirconium_cyclosilicate?oldid=1357607501) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| sodium zirconium cyclosilicate | parent | 365.452 | Na2O9Si3Zr | DrugBank | — | Penland_2024 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_kpd, serum_k</sub> | [Penland_2024_nlmixr2lib](drugs/drug_sodium_zirconium_cyclosilicate/SodiumZirconiumCyclosilicate_Penland2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Penland RC et al., Population Pharmacodynamic Dose-Respons…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01360-9](https://doi.org/10.1007/s40262-024-01360-9) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Penland_2024_serum_K](drugs/drug_sodium_zirconium_cyclosilicate/pd_Penland_2024_serum_K.md) | serum potassium concentration ← sodium zirconium cyclosilicate (virtual exposure) · indirect response — drug inhibits the production of serum potassium concentration | — | Penland RC et al., Population Pharmacodynamic Dose-Respons…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01360-9](https://doi.org/10.1007/s40262-024-01360-9) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Penland_2024_serum_K](drugs/drug_sodium_zirconium_cyclosilicate/pd_Penland_2024_serum_K.md) | serum potassium concentration ← sodium zirconium cyclosilicate (virtual exposure) · indirect response — drug inhibits the production of serum potassium concentration | — | Penland RC et al., Population Pharmacodynamic Dose-Respons…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01360-9](https://doi.org/10.1007/s40262-024-01360-9) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sodium_zirconium_cyclosilicate).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: Potassium (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +58,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:40 | 0:27 | 0/0/0 | 1/0/0 | 0/0/0 | 21,882/902 | ollama / glm-5.3-flash | 2 | 0/2 | 2/0 | 0 |
+| 2026-10-07 19:40 | 0:27 | 1/0/0 | 1/0/0 | 0/0/0 | 21,882/902 | ollama / glm-5.3-flash | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -57,4 +79,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_zirconium_cyclosilicate%5D&amp;body=Drug%3A%20sodium_zirconium_cyclosilicate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_zirconium_cyclosilicate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 19:40 UTC</sub>

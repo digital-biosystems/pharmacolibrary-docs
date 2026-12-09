@@ -20,24 +20,41 @@ Sevoflurane is a halogenated general anesthetic used to induce and maintain unco
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sevoflurane | parent | 200.055 | C4H3F7O | DrugBank | [5206](https://pubchem.ncbi.nlm.nih.gov/compound/5206) | Morse_2024_PAGE |
+| sevoflurane | parent | 200.055 | C4H3F7O | DrugBank | [5206](https://pubchem.ncbi.nlm.nih.gov/compound/5206) | Morse_2024_PAGE, Shin_2014 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Morse_2024_PAGE_reference](drugs/drug_sevoflurane/Sevoflurane_Morse2024_reference.md) | — | 2-compartment (no model) | 9 | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Shin_2014_nlmixr2lib](drugs/drug_sevoflurane/Sevoflurane_Shin2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Shin (2014) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Morse_2024_PAGE_BIS](drugs/drug_sevoflurane/pd_Morse_2024_PAGE_BIS.md) | bispectral index ← sevoflurane · direct sigmoid Emax (Hill) effect | — | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Morse_2024_PAGE_BIS](drugs/drug_sevoflurane/pd_Morse_2024_PAGE_BIS.md) | bispectral index ← sevoflurane · direct sigmoid Emax (Hill) effect | — | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Goel_2019_intravenous_cannulation_attempt_and_movement](drugs/drug_sevoflurane/pd_Goel_2019_intravenous_cannulation_attempt_and_movement.md) | intravenous cannulation attempt and movement ← sevoflurane · categorical (graded) response model | — | Goel N et al., Sevoflurane EC50 for intravenous cannul…, Acta anaesthesiologica Scan… (2019) | [10.1111/aas.13363](https://doi.org/10.1111/aas.13363) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Han_2010_QTc](drugs/drug_sevoflurane/pd_Han_2010_QTc.md) | QTc ← sevoflurane · delayed effect through an effect compartment | — | Han DW et al., Modeling the effect of sevoflurane on c…, Anesthesiology (2010) | [10.1097/ALN.0b013e3181f26d34](https://doi.org/10.1097/ALN.0b013e3181f26d34) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kang_2021_TV](drugs/drug_sevoflurane/pd_Kang_2021_TV.md) | tidal volume ← sevoflurane · direct sigmoid Emax (Hill) effect | — | Kang P et al., A pharmacodynamic model of tidal volume…, Journal of pharmacokinetics… (2021) | [10.1007/s10928-020-09729-6](https://doi.org/10.1007/s10928-020-09729-6) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kreuer_2009_BIS](drugs/drug_sevoflurane/pd_Kreuer_2009_BIS.md) | Bispectral index ← sevoflurane · direct sigmoid Emax (Hill) effect | — | Kreuer S et al., Comparative pharmacodynamic modeling of…, Journal of clinical monitor… (2009) | [10.1007/s10877-009-9196-6](https://doi.org/10.1007/s10877-009-9196-6) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kreuer_2009_Narcotrend](drugs/drug_sevoflurane/pd_Kreuer_2009_Narcotrend.md) | Narcotrend index ← sevoflurane · direct sigmoid Emax (Hill) effect | — | Kreuer S et al., Comparative pharmacodynamic modeling of…, Journal of clinical monitor… (2009) | [10.1007/s10877-009-9196-6](https://doi.org/10.1007/s10877-009-9196-6) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sevoflurane).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2A6` substrate, `CYP2B6` substrate, `CYP2E1` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ATP2C1 (inhibitor), CCDC51 (activator), GABRA1 (target), GLRA1 (target), GRIA1 (target), MT-ND1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,13 +68,13 @@ Sevoflurane is a halogenated general anesthetic used to induce and maintain unco
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 07:06 | 3:25 | 1/0/0 | 2/4/0 | 0/0/0 | 35,270/56,859 | einfracz / qwen3.8-27b | 15 | 3/3 | 6/0 | 0 |
+| 2026-12-07 07:06 | 3:25 | 2/0/0 | 2/4/0 | 0/0/0 | 35,270/56,859 | einfracz / qwen3.8-27b | 15 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 178 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

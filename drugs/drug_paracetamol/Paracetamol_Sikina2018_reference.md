@@ -160,14 +160,14 @@ _All readers agree on the compared fields of this record._
 | T1_cmax | reference | skipped | 6 | 0.0008499 |  | unresolved concentration unit (exp 'n', sim 'kg/m3') |
 | T1_t_half_terminal | reference | fail | 0.96 | 2.118 | 2.206 | reported 0.96 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 1.81 | 2.118 | 1.17 | reported 1.81 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.21 | 2.118 | 0.6599 | reported 3.21 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.21 | 2.118 | 0.6598 | reported 3.21 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 1.81 | 2.118 | 1.17 | reported 1.81 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 0.87 | 2.118 | 2.435 | reported 0.87 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 1.78 | 2.118 | 1.19 | reported 1.78 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 4.01 | 2.118 | 0.5282 | reported 4.01 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.21 | 2.118 | 0.6599 | reported 3.21 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.21 | 2.118 | 0.6598 | reported 3.21 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 1.12 | 2.118 | 1.891 | reported 1.12 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.41 | 2.118 | 0.6212 | reported 3.41 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.41 | 2.118 | 0.6211 | reported 3.41 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 10.69 | 2.118 | 0.1981 | reported 10.69 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 5 | 2.118 |  | unresolved time unit 'n' |
 | T1_tmax | reference | fail | 0.86 | 1.131 | 1.315 | reported 0.86 hr→SI vs simulated h |

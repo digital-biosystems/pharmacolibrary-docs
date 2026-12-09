@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;irinotecan&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/&quot;},{&quot;label&quot;:&quot;Shinha_2020 \u00b7 nlmixr2lib_invitro&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Irinotecan_Mercier2001_reference&quot;,&quot;label&quot;:&quot;Mercier_2001_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/Irinotecan_Mercier2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Minichmayr_2019_PAGE_ANC&quot;,&quot;label&quot;:&quot;Minichmayr_2019_PAGE \u00b7 ANC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/pd_Minichmayr_2019_PAGE_ANC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhu_2023_PDTO_volume&quot;,&quot;label&quot;:&quot;Zhu_2023 \u00b7 PDTO volume&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_irinotecan/pd_Zhu_2023_PDTO_volume.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_sn38, auc_sn38.
 
 <div class="pk-model-meta" hidden drug="irinotecan" model-id="Irinotecan_Shinha2020_nlmixr2lib_invitro" status="needs_review" stale="false" population="" measured-compound="irinotecan" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -43,7 +44,13 @@ _No resolved parameters._
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_sn38, auc_sn38.**
+
+No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ## Departures & gaps
 

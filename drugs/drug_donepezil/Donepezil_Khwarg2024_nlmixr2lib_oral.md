@@ -185,8 +185,8 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 | T1_cmax | reference | skipped |  | 1.273e-05 |  | the transcribed record carries no number for this value |
 | T1_nlmixr2lib_auc | reference | pass | 0.1566 | 0.1565 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 7.5 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.01273 | 0.01273 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 7.5 mg and pulse), over the Modelica run |
-| T1_t_half_beta | reference | skipped |  | 35.15 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | skipped |  | 35.15 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 36.53 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 36.53 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 2.255 |  | the transcribed record carries no number for this value |
 
 <details class="legend">

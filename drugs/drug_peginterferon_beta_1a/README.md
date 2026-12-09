@@ -17,17 +17,17 @@ Peginterferon beta-1a is an immunostimulant used to treat multiple sclerosis. It
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hu_2017_nlmixr2lib](drugs/drug_peginterferon_beta_1a/PeginterferonBeta1a_Hu2017_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Hu X et al., Population-Based Pharmacokinetic and Ex…, Journal of clinical pharmac… (2017) | [10.1002/jcph.883](https://doi.org/10.1002/jcph.883) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="no"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hu_2017_nlmixr2lib](drugs/drug_peginterferon_beta_1a/PeginterferonBeta1a_Hu2017_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Hu X et al., Population-Based Pharmacokinetic and Ex…, Journal of clinical pharmac… (2017) | [10.1002/jcph.883](https://doi.org/10.1002/jcph.883) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2014_PAGE_Gd_Enhanced_lesion_count_high_activity_subpopulation](drugs/drug_peginterferon_beta_1a/pd_Hang_2014_PAGE_Gd_Enhanced_lesion_count_high_activity_subpop.md) | Gd-Enhanced lesion count ← PEGIFN · direct log-linear effect | — | Yaming Hang et al., Pharmacokinetic and Pharmacodynamic Ana…, PAGE (2014) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2014_PAGE_Gd_Enhanced_lesion_count_low_activity_subpopulation](drugs/drug_peginterferon_beta_1a/pd_Hang_2014_PAGE_Gd_Enhanced_lesion_count_low_activity_subpopu.md) | Gd-Enhanced lesion count ← PEGIFN · direct log-linear effect | — | Yaming Hang et al., Pharmacokinetic and Pharmacodynamic Ana…, PAGE (2014) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2016_Gd_lesion_count](drugs/drug_peginterferon_beta_1a/pd_Hang_2016_Gd_lesion_count.md) | Gd-enhanced lesion count ← peginterferon_beta_1a · direct linear effect | — | Hang Y et al., Analysis of peginterferon β-1a exposure…, Journal of pharmacokinetics… (2016) | [10.1007/s10928-016-9477-x](https://doi.org/10.1007/s10928-016-9477-x) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2016_T2_lesion_count](drugs/drug_peginterferon_beta_1a/pd_Hang_2016_T2_lesion_count.md) | new or newly enlarged T2 hyperintense lesions ← peginterferon_beta_1a · direct linear effect | — | Hang Y et al., Analysis of peginterferon β-1a exposure…, Journal of pharmacokinetics… (2016) | [10.1007/s10928-016-9477-x](https://doi.org/10.1007/s10928-016-9477-x) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Hang_2016_Gd_lesion_count](drugs/drug_peginterferon_beta_1a/pd_Hang_2016_Gd_lesion_count.md) | Gd-enhanced lesion count ← peginterferon_beta_1a · direct linear effect | — | Hang Y et al., Analysis of peginterferon β-1a exposure…, Journal of pharmacokinetics… (2016) | [10.1007/s10928-016-9477-x](https://doi.org/10.1007/s10928-016-9477-x) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Hang_2016_T2_lesion_count](drugs/drug_peginterferon_beta_1a/pd_Hang_2016_T2_lesion_count.md) | new or newly enlarged T2 hyperintense lesions ← peginterferon_beta_1a · direct linear effect | — | Hang Y et al., Analysis of peginterferon β-1a exposure…, Journal of pharmacokinetics… (2016) | [10.1007/s10928-016-9477-x](https://doi.org/10.1007/s10928-016-9477-x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hu_2015_PAGE_ARR](drugs/drug_peginterferon_beta_1a/pd_Hu_2015_PAGE_ARR.md) | annualized relapse rate (ARR) ← peginterferon_beta_1a · direct linear effect | — | Xiao Hu et al., Exposure-Response Analysis of Peginterf…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Hang_2014_PAGE_Gd_Enhanced_lesion_count_low_activity_subpopulation](drugs/drug_peginterferon_beta_1a/pd_Hang_2014_PAGE_Gd_Enhanced_lesion_count_low_activity_subpopu.md) | Gd-Enhanced lesion count ← PEGIFN · direct log-linear effect | — | Yaming Hang et al., Pharmacokinetic and Pharmacodynamic Ana…, PAGE (2014) | — |
 
 ## ADME sites
 
@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:10 | 0:01 | 1/0/0 | 5/0/0 | 0/0/0 | 4,149/121 | einfracz / qwen3.8-27b | 4 | 0/3 | 4/0 | 0 |
+| 2026-12-08 01:10 | 0:01 | 1/0/0 | 4/1/0 | 0/0/0 | 4,149/121 | einfracz / qwen3.8-27b | 4 | 0/3 | 4/0 | 0 |
 
 ## Coverage
 

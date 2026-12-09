@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 3, model 0.183).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 3, model 0.183); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Anastrozole" model-id="Anastrozole_Yates1996_reference" status="needs_review" stale="false" population="healthy post-menopausal female volunteers" measured-compound="Anastrozole (ZD1033)" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,13 +54,13 @@ Yates RA, Dowsett M, Fisher GV, Selen A, Wyld PJ. Arimidex (ZD1033): a selective
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 3, model 0.183).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 3, model 0.183); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is anastrozole's own; they describe Anastrozole (ZD1033). Extracted — Anastrozole (ZD1033): t1/2α 50.7 h, t1/2z 45.4 h, CL 0.0307 L/min, V 32.4 L.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Anastrozole (ZD1033), the second reading Anastrozole; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -152,13 +152,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 5.97 | 0.9989 |  | unresolved concentration unit (exp 'ng ml-1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 13.7 | 0.9989 |  | unresolved concentration unit (exp "ng ml-'", sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 50.7 | 50.7 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 45.4 | 50.7 | 1.117 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3 | 0.1833 | 0.0611 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3 | 0.1833 | 0.0611 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.1833 | 0.0917 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 50.7 | 50.7 | 1 | reported 50.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 45.4 | 50.7 | 1.117 | reported 45.4 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3 | 0.1833 | 0.0611 | reported 3.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3 | 0.1833 | 0.0611 | reported 3.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.1833 | 0.0917 | reported 2.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -42,6 +42,7 @@ Bivalirudin is a direct thrombin inhibitor used to treat unstable angina. It is 
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zhang_2012_nlmixr2lib](drugs/drug_bivalirudin/Bivalirudin_Zhang2012_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Zhang DM et al., Population pharmacokinetics and pharmac…, Acta pharmacologica Sinica (2012) | [10.1038/aps.2012.37](https://doi.org/10.1038/aps.2012.37) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_bivalirudin/Bivalirudin_Zhang2012_reference.md) | — | 2-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Liu_2016_ACoP_reference](drugs/drug_bivalirudin/Bivalirudin_Liu2016_reference.md) | — | 2-compartment (no model) | 3 | Wenfang Liu et al., Population Pharmacokinetics and Pharmac… (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wang_2018_ACoP_3_reference](drugs/drug_bivalirudin/Bivalirudin_Wang2018_reference.md) | — | 1-compartment (no model) | 0 | Kai Wang et al., Population Pharmacokinetics of Bivaliru… (2018) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -72,13 +73,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:25 | 0:39 | 2/1/0 | 2/0/0 | 0/0/0 | 17,941/6,209 | einfracz / qwen3.8-27b | 1 | 0/0 | 1/0 | 0 |
+| 2026-12-08 05:09 | 0:30 | 2/2/0 | 2/0/0 | 0/0/0 | 6,443/4,189 | einfracz / qwen3.8-27b | 1 | 0/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 3  ·  extracted 1  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -87,9 +88,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Liu_2016_ACoP.pdf` | Wenfang Liu et al., Population Pharmacokinetics and Pharmac… (2016) | popPK | 10 |  |  | The abstract explicitly reports quantitative population PK parameters (CL, V1, V2) for bivalirudin in human subjects. |
+| `Wang_2018_ACoP_3.pdf` | Kai Wang et al., Population Pharmacokinetics of Bivaliru… (2018) | popPK | 10 |  |  | The paper reports a population PK model for bivalirudin in humans with explicit numeric values for clearance and volume of distribution in the abstract. |
 
-<sub>queue written 2026-12-08 00:25 UTC</sub>
+<sub>queue written 2026-12-08 05:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,4 +104,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbivalirudin%5D&amp;body=Drug%3A%20bivalirudin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bivalirudin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-08 00:25 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:09 UTC</sub>

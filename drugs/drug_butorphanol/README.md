@@ -51,6 +51,25 @@ Butorphanol is a synthetic morphinan opioid analgesic used to treat pain and mig
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=butorphanol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport | PGx paper |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: OPRD1 (target), OPRK1 (target), OPRM1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -63,7 +82,7 @@ Butorphanol is a synthetic morphinan opioid analgesic used to treat pain and mig
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:55 | 1:59 | 0/4/0 | 2/0/0 | 0/0/1 | 191,593/11,212 | einfracz / qwen3.8-27b | 9 | 4/5 | 8/1 | 0 |
+| 2026-12-08 08:57 | 0:01 | 0/4/0 | 2/0/0 | 0/0/1 | 1,189/71 | einfracz / qwen3.8-27b | 9 | 4/5 | 8/1 | 0 |
 
 ## Coverage
 
@@ -74,16 +93,13 @@ Butorphanol is a synthetic morphinan opioid analgesic used to treat pain and mig
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Portnoy_1992.pdf` | Portnoy LG et al., Pharmacokinetics of butorphanol tartrat…, American journal of veterin… (1992) | popPK | 10 |  | [1586025](https://pubmed.ncbi.nlm.nih.gov/1586025) | The study reports quantitative pharmacokinetic parameters (half-life) for butorphanol in rabbits. |
-| `Riggs_2008.pdf` | Riggs SM et al., Pharmacokinetics of butorphanol tartrat…, American journal of veterin… (2008) | popPK | 10 | [10.2460/ajvr.69.5.596](https://doi.org/10.2460/ajvr.69.5.596) | [18447789](https://pubmed.ncbi.nlm.nih.gov/18447789) | The study reports quantitative pharmacokinetic parameters (half-life, bioavailability, model types) for butorphanol in birds, with values present in the abstract. |
-| `Singh_2011.pdf` | Singh PM et al., Pharmacokinetics of butorphanol in broi…, The Veterinary record (2011) | popPK | 10 | [10.1136/vr.d1191](https://doi.org/10.1136/vr.d1191) | [21628341](https://pubmed.ncbi.nlm.nih.gov/21628341) | The paper reports quantitative pharmacokinetic parameters (clearance, volume, half-life, rate constants) for butorphanol in broiler chickens with all numeric values present in the abstract. |
-| `Groenendaal_2008.pdf` | Groenendaal D et al., Pharmacokinetic/pharmacodynamic modelli…, European journal of pharmac… (2008) | popPK | 5 | [10.1016/j.ejps.2008.03.003](https://doi.org/10.1016/j.ejps.2008.03.003) | [18467078](https://pubmed.ncbi.nlm.nih.gov/18467078) | The study reports population PK/PD parameters (biophase distribution rate constants k1e and keo) for butorphanol, though it focuses on the PD effect (EEG) rather than traditional disposition parameters like CL or V. |
+| `Garrido_2000_PAGE.pdf` | M.J. Garrido et al., Population Pharmacokinetics of the Low-…, PAGE (2000) | popPK | 10 |  |  | The study reports a population PK model for butorphanol in rats but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided text. |
 
-<sub>queue written 2026-10-07 04:53 UTC</sub>
+<sub>queue written 2026-12-08 08:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,6 +110,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Best_2024 | irrelevant | 0 | 0 | The study evaluates sedation scores and butorphanol is a co-administered sedative, not the subject of a pharmacokinetic analysis. |
 | PGx | Cook_2000 | not_relevant | 0 | 0 | The paper investigates sex differences in opioid sensitivity, not the effect of a specific gene variant/genotype on the pharmacokinetics or pharmacodynamics of butorphanol. |
 | popPK | Emmerson_1996 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of opioid receptor binding and G-protein activation in C6 glioma cells, reporting binding affinities and functional EC50s rather than pharmacokinetic disposition parameters for butorphanol. |
+| popPK | Garrido_2000_PAGE | irrelevant | 10 | 0 | The study reports a population PK model for butorphanol in rats but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided text. |
 | popPK | Gittel_2021 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of l-methadone, with butorphanol used only as a sedative agent for induction and not as the subject of PK analysis. |
 | popPK | Grechko_2017 | irrelevant | 0 | 0 | The study assesses pharmacodynamic effects (respiratory depression, GI transit) rather than pharmacokinetic parameters (CL, Vd, half-life). |
 | popPK | Groenendaal_2005 | irrelevant | 1 | 0 | The paper describes the development of an analytical method for quantifying butorphanol but does not report any pharmacokinetic parameters. |

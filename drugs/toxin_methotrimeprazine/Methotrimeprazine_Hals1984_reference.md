@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Methotrimeprazine&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/&quot;},{&quot;label&quot;:&quot;Hals_1984 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methotrimeprazine_Bagli1995_reference&quot;,&quot;label&quot;:&quot;Bagli_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Bagli1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Dahl1976_reference&quot;,&quot;label&quot;:&quot;Dahl_1976_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Dahl1976_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Hals1982_reference&quot;,&quot;label&quot;:&quot;Hals_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Hals1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_ter2003_reference&quot;,&quot;label&quot;:&quot;ter_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methotrimeprazine_Bagli1995_reference&quot;,&quot;label&quot;:&quot;Bagli_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Bagli1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Dahl1976_reference&quot;,&quot;label&quot;:&quot;Dahl_1976_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Dahl1976_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Hals1982_reference&quot;,&quot;label&quot;:&quot;Hals_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Hals1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_ter2003_reference&quot;,&quot;label&quot;:&quot;ter_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Nortriptyline is an orphan metabolite formed from Amitriptyline, an unmeasured molecule, while Levomepromazine metabolites lack elimination pathways.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Methotrimeprazine" model-id="Methotrimeprazine_Hals1984_reference" status="rejected" stale="false" population="two poisoned patients" measured-compound="Levomepromazine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -53,11 +53,11 @@ Hals PA, Jacobsen D. Resin haemoperfusion in levomepromazine poisoning: evaluati
 
 ### Reviewer guidance
 
-**Nortriptyline is an orphan metabolite formed from Amitriptyline, an unmeasured molecule, while Levomepromazine metabolites lack elimination pathways.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-The record defines Nortriptyline as a metabolite of Amitriptyline, but Amitriptyline is not a modeled parent compound, leaving Nortriptyline unreachable from the dose. The model targets Levomepromazine, yet its metabolites, N-desmethyl-levomepromazine and Levomepromazine sulphoxide, have no clearance parameters defined in the structure. Additionally, the model relies on abstract-only data, meaning reported summary statistics serve as placeholders for a fitted pharmacokinetic model. Extracted — methotrimeprazine: CL_HD 114 ml/min; N-desmethyl-levomepromazine: CL 123 ml/min; Levomepromazine sulphoxide: CL 151 ml/min; Amitriptyline: CL 183 ml/min; Nortriptyline: CL 183 ml/min.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — methotrimeprazine: CL_HD 114 ml/min; N-desmethyl-levomepromazine: CL 123 ml/min; Levomepromazine sulphoxide: CL 151 ml/min; Amitriptyline: CL 183 ml/min; Nortriptyline: CL 183 ml/min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

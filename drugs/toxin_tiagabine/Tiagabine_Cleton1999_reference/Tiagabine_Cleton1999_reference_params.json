@@ -3,7 +3,7 @@
  "model_id": "Tiagabine_Cleton1999_reference",
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 0.00012016666666666667,
@@ -15,10 +15,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662066
+  "C_central": 660.0000000662066
  },
  "reference_peaks": {
-  "central.C": 6.043533557513577e-05
+  "C_central": 6.043533557513577e-05
  },
  "review_status": "needs_review",
  "stop_time": 86400.0,

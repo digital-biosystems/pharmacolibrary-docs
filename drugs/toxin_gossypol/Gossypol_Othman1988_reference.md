@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was held back because the terminal elimination rate constant of 0.05 hr-1 contradicts the stated half-life of 11.44 hr.
+> parameter(s) whose unit cannot belong to their code left out: 'apparent half-life' 101.91 hr-1 ≠ Q57.
 
 <div class="pk-model-meta" hidden drug="(-)-Gossypol" model-id="Gossypol_Othman1988_reference" status="needs_review" stale="false" population="male Sprague-Dawley rats" measured-compound="racemic gossypol" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,13 +57,13 @@ Othman MA, Abou-Donia MB. Pharmacokinetic profile of (+/-)-gossypol in male Spra
 
 ### Reviewer guidance
 
-**The record was held back because the terminal elimination rate constant of 0.05 hr-1 contradicts the stated half-life of 11.44 hr.**
+**parameter(s) whose unit cannot belong to their code left out: 'apparent half-life' 101.91 hr-1 ≠ Q57.**
 
-The reported half-life of 11.44 hr is not consistent with the extracted terminal elimination rate constant of 0.05 hr-1. This internal inconsistency prevented the system from validating the parameter unit against the pharmacokinetic definition. Additionally, the record relies solely on abstract data, so the summary statistics do not represent a fully fitted compartmental model. Extracted — gossypol: t1/2z 11.4 hr, kel 0.05 hr-1, CL 0.16 liter/hr/kg, V 0.05 liter/kg, AUC 63.1 mg.hr/liter.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gossypol: t1/2z 11.4 hr, kel 0.05 hr-1, CL 0.16 liter/hr/kg, V 0.05 liter/kg, AUC 63.1 mg.hr/liter.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has racemic gossypol, the second reading (+/-)-gossypol; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

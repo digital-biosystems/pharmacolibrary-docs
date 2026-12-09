@@ -17,7 +17,9 @@ Human fibrinogen is a blood component and haemostatic agent used to treat bleedi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fibrinogen, thrombin, lumped</sub> | [Gulati_2014_nlmixr2lib_brownsnakevenom](drugs/drug_fibrinogen_human/FibrinogenHuman_Gulati2014_nlmixr2lib_brownsnakevenom.md) | — | nonlinear / manual (no model) | 0 | Gulati (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Khayat_2023_reference](drugs/drug_fibrinogen_human/FibrinogenHuman_Khayat2023_reference.md) | — | 1-compartment (no model) | 2 | Khayat CD et al., Pharmacokinetics, efficacy and safety o…, Blood coagulation & fibrino… (2023) | [10.1097/MBC.0000000000001182](https://doi.org/10.1097/MBC.0000000000001182) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Bellon_2020_nlmixr2lib](drugs/drug_fibrinogen_human/FibrinogenHuman_Bellon2020_nlmixr2lib.md) | — | 1-compartment (no model) | 2 | Bellon (2020) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +33,13 @@ Human fibrinogen is a blood component and haemostatic agent used to treat bleedi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 19:22 | 21:02 | 1/0/0 | 0/0/0 | 0/0/0 | 511,439/43,110 | ollama / qwen3.8:27b-mtp-q8_0 | 21 | 1/28 | 20/1 | 0 |
+| 2026-10-05 19:22 | 21:02 | 2/1/0 | 0/0/0 | 0/0/0 | 511,439/43,110 | ollama / qwen3.8:27b-mtp-q8_0 | 21 | 1/28 | 20/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1207 matched, 51 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

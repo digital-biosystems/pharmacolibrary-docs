@@ -12,6 +12,14 @@
  "paper_doses_mg": [
   0.01
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Morse_2025:other_prose",
+    "value_si": 2e-07
+   }
+  ]
+ },
  "parameters": {
   "Cl": 2.1611111111111114e-06,
   "F": 0.9,

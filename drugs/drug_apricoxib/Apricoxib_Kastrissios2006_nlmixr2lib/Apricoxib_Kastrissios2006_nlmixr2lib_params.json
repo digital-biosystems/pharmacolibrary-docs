@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Apricoxib_Kastrissios2006_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.35644
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.3109833333333333e-05,
+  "F": 1.0,
+  "MM": 0.35644,
+  "Tlag": 849.5999999999999,
+  "VdPerKg": 0.0023714285714285716,
+  "VdpPerKg": 0.0069,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.0833333333333333e-05,
+  "k21": 2.0833333333333333e-05,
+  "ka": 0.00015055555555555558,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 7422.400422959641
+ },
+ "reference_peaks": {
+  "C_central": 0.0001957539717996083
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

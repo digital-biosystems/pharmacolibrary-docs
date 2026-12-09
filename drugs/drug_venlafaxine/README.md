@@ -120,7 +120,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:09 | 0:02 | 3/0/0 | 4/0/0 | 0/0/28 | 2,540/30 | einfracz / qwen3.8-27b | 30 | 2/25 | 23/0 | 0 |
+| 2026-12-08 02:59 | 0:02 | 3/0/0 | 4/0/0 | 0/0/28 | 4,260/104 | einfracz / qwen3.8-27b | 30 | 2/25 | 23/0 | 0 |
 
 ## Coverage
 
@@ -131,10 +131,11 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Vajjah_2011_PAGE.pdf` | Venkata Pavan Kumar Vajjah et al., Effect of decontamination on the pharma…, PAGE (2011) | popPK | 9 |  |  | The paper reports a compartmental PK model for venlafaxine in humans, but only relative changes (e.g., % increase in clearance) are provided in the text, lacking absolute quantitative parameter values. |
 | `Abbas_2022.pdf` | Abbas R et al., Lack of an Effect of Supratherapeutic D…, Clinical pharmacology in dr… (2022) | pd | 5 | [10.1002/cpdd.989](https://doi.org/10.1002/cpdd.989) | [34242472](https://www.ncbi.nlm.nih.gov/pubmed/34242472) | metadata signals extractable PD data (exposure-response) |
 | `Ahmed_2019.pdf` | Ahmed AT et al., Pharmacokinetic-Pharmacodynamic interac…, Journal of affective disord… (2019) | pd | 5 | [10.1016/j.jad.2018.12.021](https://doi.org/10.1016/j.jad.2018.12.021) | [30578947](https://www.ncbi.nlm.nih.gov/pubmed/30578947) | metadata signals extractable PD data (PK-PD) |
 | `Mégarbane_2007.pdf` | Mégarbane B et al., Pharmacokinetic/pharmacodynamic modelli…, Intensive care medicine (2007) | pd | 5 | [10.1007/s00134-006-0419-8](https://doi.org/10.1007/s00134-006-0419-8) | [17102961](https://www.ncbi.nlm.nih.gov/pubmed/17102961) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -157,7 +158,7 @@ _21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Marshe_2017.pdf` | Marshe VS et al., Norepinephrine Transporter Gene Variant…, The American journal of psy… (2017) | pgx | 5 | [10.1176/appi.ajp.2016.16050617](https://doi.org/10.1176/appi.ajp.2016.16050617) | [28068779](https://www.ncbi.nlm.nih.gov/pubmed/28068779) | metadata signals extractable PGX data (SLC6A2) |
 | `Montané_2018.pdf` | Montané Jaime LK et al., Impact of CYP2D6 on venlafaxine metabol…, Pharmacogenomics (2018) | pgx | 5 | [10.2217/pgs-2017-0142](https://doi.org/10.2217/pgs-2017-0142) | [29327975](https://www.ncbi.nlm.nih.gov/pubmed/29327975) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-12-07 15:32 UTC</sub>
+<sub>queue written 2026-12-08 02:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -273,6 +274,7 @@ _21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Thase_2011 | irrelevant | 0 | 0 | The paper is a clinical efficacy trial focusing on depression remission rates and does not report any pharmacokinetic parameters for venlafaxine. |
 | popPK | Thase_2017 | irrelevant | 0 | 0 | The study is a meta-analysis of clinical efficacy outcomes for major depressive disorder and does not report pharmacokinetic parameters or disposition models for venlafaxine. |
 | PD | Troy_1995 | not_relevant | 1 | 0 | The study reports only a qualitative comparison of psychometric test means between treatment groups to assess drug interaction, without modeling a concentration-effect or dose-response relationship or providing numeric PD parameters like Emax or EC50. |
+| popPK | Vajjah_2011_PAGE | relevant | 9 | 2 | The paper reports a compartmental PK model for venlafaxine in humans, but only relative changes (e.g., % increase in clearance) are provided in the text, lacking absolute quantitative parameter values. |
 | popPK | Wang_2020 | irrelevant | 0 | 0 | no_text gate: only 120 chars of text extracted (&lt; 400) |
 | PD | Wang_2020 | not_relevant | 0 | 0 | The paper focuses on the toxicological effect of venlafaxine on algae and the mitigation by cyclodextrin, not on pharmacodynamic modeling or exposure-response relationships in a biological system relevant to drug PD. |
 | popPK | Yan_2026 | irrelevant | 0 | 0 | The paper reports population pharmacokinetic parameters for mirtazapine, not venlafaxine (which is only mentioned as a potential concomitant medication). |

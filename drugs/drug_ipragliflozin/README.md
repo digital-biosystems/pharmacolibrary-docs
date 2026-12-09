@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A10B&quot;,&quot;href&quot;:&quot;atc/A10B.md&quot;},{&quot;label&quot;:&quot;ipragliflozin&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ipragliflozin_Saito2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Saito_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Toyoshima_2020_renal_glucose_clearance&quot;,&quot;label&quot;:&quot;Toyoshima_2020 \u00b7 renal glucose clearance&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ipragliflozin/pd_Toyoshima_2020_renal_glucose_clearance.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ipragliflozin
 
@@ -22,19 +23,41 @@ Ipragliflozin is a sodium-glucose co-transporter 2 inhibitor used to treat type 
 |---|---|---|---|---|---|---|
 | ipragliflozin | parent | 404.45 | C21H21FO5S | DrugBank | [10453870](https://pubchem.ncbi.nlm.nih.gov/compound/10453870) | Saito_2019 |
 
+## Start here
+
+> **Saito_2019_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Type 2 diabetes mellitus; normal renal function to moderate renal impairment (eGFR &gt;= 30 mL/min/1.73 m^2), n = 673. [Run it in the simulator](drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Saito_2019 · CL/F</text><circle cx="360.9" cy="30.0" r="4" fill="#ef6c00"><title>Saito_2019 · CL/F: 9.47 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Saito_2019 · CL/F</text><circle cx="421.4" cy="46.0" r="4" fill="#66bb6a"><title>Saito_2019 · CL/F: 21 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Saito_2019_reference](drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_reference.md) | — | 1-compartment (no model) | 2 | Saito M et al., Pharmacokinetic and pharmacodynamic mod…, British journal of clinical… (2019) | [10.1111/bcp.13972](https://doi.org/10.1111/bcp.13972) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Saito_2019_nlmixr2lib](drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Saito M et al., Pharmacokinetic and pharmacodynamic mod…, British journal of clinical… (2019) | [10.1111/bcp.13972](https://doi.org/10.1111/bcp.13972) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_uge](drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_nlmixr2lib_uge.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_reference.md) | — | 1-compartment (no model) | 2 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Demin_2014_SGLT2_inhibition_level](drugs/drug_ipragliflozin/pd_Demin_2014_SGLT2_inhibition_level.md) | Inhibition of glucose reabsorption mediated by SGLT2 ← ipragliflozin · direct sigmoid Emax (Hill) effect | — | Demin O et al., Analysis of the efficacy of SGLT2 inhib…, Frontiers in pharmacology (2014) | [10.3389/fphar.2014.00218](https://doi.org/10.3389/fphar.2014.00218) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Toyoshima_2020_renal_glucose_clearance](drugs/drug_ipragliflozin/pd_Toyoshima_2020_renal_glucose_clearance.md) | renal glucose clearance ← ipragliflozin · direct Emax (saturable) effect | — | Toyoshima J et al., Comparison of the Pharmacokinetic and P…, Clinical therapeutics (2020) | [10.1016/j.clinthera.2020.07.009](https://doi.org/10.1016/j.clinthera.2020.07.009) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Saito_2019_UGE24h](drugs/drug_ipragliflozin/pd_Saito_2019_UGE24h.md) | change from baseline in UGE for 24 hours biomarker turnover ← ipragliflozin | — | Saito M et al., Pharmacokinetic and pharmacodynamic mod…, British journal of clinical… (2019) | [10.1111/bcp.13972](https://doi.org/10.1111/bcp.13972) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Toyoshima_2020_renal_glucose_clearance](drugs/drug_ipragliflozin/pd_Toyoshima_2020_renal_glucose_clearance.md) | renal glucose clearance ← ipragliflozin · direct Emax (saturable) effect | ▶ model + simulator | Toyoshima J et al., Comparison of the Pharmacokinetic and P…, Clinical therapeutics (2020) | [10.1016/j.clinthera.2020.07.009](https://doi.org/10.1016/j.clinthera.2020.07.009) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ipragliflozin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| — | kidney | `SLC5A2` modulator | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +71,13 @@ Ipragliflozin is a sodium-glucose co-transporter 2 inhibitor used to treat type 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:21 | 1:00 | 1/0/0 | 3/0/0 | 0/0/0 | 116,815/4,860 | einfracz / qwen3.8-27b | 7 | 2/5 | 6/1 | 0 |
+| 2026-10-07 21:21 | 1:00 | 3/0/0 | 3/0/0 | 0/0/0 | 116,815/4,860 | einfracz / qwen3.8-27b | 7 | 2/5 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 42 matched, 40 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

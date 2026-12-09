@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;trastuzumab&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/&quot;},{&quot;label&quot;:&quot;Chen_2019 \u00b7 nlmixr2lib_pf05280014&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trastuzumab_Chen2019_nlmixr2lib_pf05280014&quot;,&quot;label&quot;:&quot;Chen_2019_nlmixr2lib_pf05280014&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Chen2019_nlmixr2lib_pf05280014.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Trastuzumab_Chen2019_nlmixr2lib_reference&quot;,&quot;label&quot;:&quot;Chen_2019_nlmixr2lib_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Chen2019_nlmixr2lib_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trastuzumab_Verma2025_rat&quot;,&quot;label&quot;:&quot;Verma_2025_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Verma2025_rat.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vaidya_2017_ACoP_cell_viability&quot;,&quot;label&quot;:&quot;Vaidya_2017_ACoP \u00b7 cell viability&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/pd_Vaidya_2017_ACoP_cell_viability.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trastuzumab_Charoin2004_reference&quot;,&quot;label&quot;:&quot;Charoin_2004_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Charoin2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trastuzumab_Chen2019_nlmixr2lib_pf05280014&quot;,&quot;label&quot;:&quot;Chen_2019_nlmixr2lib_pf05280014&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Chen2019_nlmixr2lib_pf05280014.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Trastuzumab_Chen2019_nlmixr2lib_reference&quot;,&quot;label&quot;:&quot;Chen_2019_nlmixr2lib_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Chen2019_nlmixr2lib_reference.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trastuzumab_Verma2025_rat&quot;,&quot;label&quot;:&quot;Verma_2025_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/Trastuzumab_Verma2025_rat.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vaidya_2017_ACoP_cell_viability&quot;,&quot;label&quot;:&quot;Vaidya_2017_ACoP \u00b7 cell viability&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trastuzumab/pd_Vaidya_2017_ACoP_cell_viability.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # trastuzumab — `Trastuzumab_Chen2019_nlmixr2lib_pf05280014`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
-
-<div class="pk-model-meta" hidden drug="trastuzumab" model-id="Trastuzumab_Chen2019_nlmixr2lib_pf05280014" status="extracted" stale="false" population="" measured-compound="trastuzumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="trastuzumab" model-id="Trastuzumab_Chen2019_nlmixr2lib_pf05280014" status="accepted_with_caveats" stale="false" population="" measured-compound="trastuzumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Chen_2019)
@@ -43,9 +41,13 @@ not matched (stem Chen_2019)
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab/Trastuzumab_Chen2019_nlmixr2lib_pf05280014/Trastuzumab_Chen2019_nlmixr2lib_pf05280014_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +55,13 @@ not matched (stem Chen_2019)
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
+
+The base model was simulated, not the covariate effects the record defines.
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -92,6 +100,20 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.0104 L/h | ['nlmixr2lib:model:cl'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 3.15 L | ['nlmixr2lib:model:vc'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 5.55 L | ['nlmixr2lib:model:vp'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=trastuzumab) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_nlmixr2lib_auc | reference | pass | 2051 | 2051 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 28.6 mg and pulse), over the Modelica run |
+| T1_nlmixr2lib_cmax | reference | pass | 9.072 | 9.072 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 28.6 mg and pulse), over the Modelica run |
 
 <details class="legend">
 <summary>Validation definitions</summary>

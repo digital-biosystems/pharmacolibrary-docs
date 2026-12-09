@@ -5,11 +5,11 @@
 
 # ofloxacin — `Ofloxacin_Chigutsa2012_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:30 UTC (Needs review), but the paper was screened again on , so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. nonlinear topology; nlmixr2lib_structure_unsupported: depot without a first-order ka.
+> nonlinear topology; nlmixr2lib_structure_unsupported: depot without a first-order ka.
 
-<div class="pk-model-meta" hidden drug="ofloxacin" model-id="Ofloxacin_Chigutsa2012_nlmixr2lib" status="needs_review" stale="true" population="" measured-compound="ofloxacin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="ofloxacin" model-id="Ofloxacin_Chigutsa2012_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ofloxacin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Chigutsa_2012)
@@ -46,7 +46,7 @@ not matched (stem Chigutsa_2012)
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

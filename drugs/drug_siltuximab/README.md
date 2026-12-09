@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;siltuximab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Siltuximab_Nikanjam2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Nikanjam_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # siltuximab
 
@@ -13,15 +14,35 @@ It is given by intravenous injection. It is authorised in the European Union for
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q3960572](https://www.wikidata.org/wiki/Q3960572), [Wikipedia](https://en.wikipedia.org/wiki/Siltuximab?oldid=1337881200) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Nikanjam_2019_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled cohort: healthy volunteers (T08, n=141) plus oncology and plasma-cell-disorder patients across renal cell carcinoma (T01), non-Hodgkin's lymphoma / multiple myeloma / Castleman's disease (T03), multicentric Castleman's disease (MCD2001), MGUS / smoldering and active multiple myeloma (SMM1001), n = 460. [Run it in the simulator](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Nikanjam_2019_nlmixr2lib](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Nikanjam M et al., Population pharmacokinetics of siltuxim…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03939-7](https://doi.org/10.1007/s00280-019-03939-7) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [Cao_2013_nlmixr2lib](drugs/drug_siltuximab/Siltuximab_Cao2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Cao (2013) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Puchalski_2010_CRP](drugs/drug_siltuximab/pd_Puchalski_2010_CRP.md) | C-reactive protein ← siltuximab · indirect response — drug inhibits the production of C-reactive protein | — | Puchalski T et al., Pharmacokinetic and pharmacodynamic mod…, Clinical cancer research :… (2010) | [10.1158/1078-0432.CCR-09-2581](https://doi.org/10.1158/1078-0432.CCR-09-2581) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=siltuximab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP3A4` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer | DrugBank actor |
+
+<sub>Actors without a tissue in the table: IL6 (antibody), IL6 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,13 +56,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:03 | 0:01 | 0/0/0 | 0/1/0 | 0/0/0 | 3,746/114 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 20:03 | 0:01 | 2/0/0 | 0/1/0 | 0/0/0 | 3,746/114 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -60,4 +81,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsiltuximab%5D&amp;body=Drug%3A%20siltuximab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_siltuximab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 00:33 UTC</sub>

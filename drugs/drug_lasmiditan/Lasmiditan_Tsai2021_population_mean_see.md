@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 4, model 5.14); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 4, model 5.23); the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="lasmiditan" model-id="Lasmiditan_Tsai2021_population_mean_see" status="needs_review" stale="false" population="pediatric patients with migraine" measured-compound="lasmiditan" parameterization="apparent" topology="1C"></div>
 
@@ -63,7 +63,7 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 4, model 5.14); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 4, model 5.23); the covariate scenarios were not simulated (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — lasmiditan: kabs 0.295 1/h, CL/F 107 L/h, V2/F 127 L, Q/F 21.2 L/h, V3/F 172 L, MTT 0.436 h.
 
@@ -172,10 +172,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=lasmiditan) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_t_half_beta | reference | fail | 4 | 5.141 | 1.285 | reported 4.0 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 4 | 5.141 | 1.285 | reported 4.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4 | 5.226 | 1.307 | reported 4.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4 | 5.226 | 1.307 | reported 4.0 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 1.876 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 1.876 |  | the transcribed record carries no number for this value |
 

@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Umeclidinium_Mehta2020_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.428596
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.891e-05,
+  "F": 1.0,
+  "MM": 0.428596,
+  "Tlag": 0.0,
+  "VdPerKg": 0.015714285714285715,
+  "VdpPerKg": 0.23142857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 0.00023722222222222222,
+  "k21": 0.00023722222222222222,
+  "ka": 0.005166666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1052.751921590715
+ },
+ "reference_peaks": {
+  "C_central": 7.65540224806134e-05
+ },
+ "stop_time": 100800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Copper&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/&quot;},{&quot;label&quot;:&quot;Guo_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copper_Amatya2023_reference&quot;,&quot;label&quot;:&quot;Amatya_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Amatya2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Copper_Lindauer2026_reference&quot;,&quot;label&quot;:&quot;Lindauer_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Lindauer2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copper_Amatya2023_reference&quot;,&quot;label&quot;:&quot;Amatya_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Amatya2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Copper_Lindauer2026_reference&quot;,&quot;label&quot;:&quot;Lindauer_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Lindauer2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The record lacks essential pharmacokinetic parameters like half-life, clearance, or volume for copper in marine medaka, retaining only excretion amount and clearance ratio.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Copper" model-id="Copper_Guo2016_reference" status="rejected" stale="false" population="marine medaka (Oryzias melastigma)" measured-compound="Copper" parameterization="mechanistic" topology="1C"></div>
 
@@ -45,11 +45,9 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The record lacks essential pharmacokinetic parameters like half-life, clearance, or volume for copper in marine medaka, retaining only excretion amount and clearance ratio.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted model structure contains only the amount excreted unchanged and the extraction ratio, missing fundamental kinetic quantities such as half-life, rate constants, or volume of distribution. Because the source is an exposure or outcome study rather than a dedicated pharmacokinetic analysis, these necessary parameters for a compartmental model are absent.
-
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 

@@ -132,13 +132,14 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | skipped |  | 8.932e-06 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.63 | 1.6 | 0.9817 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 1.63 | 1.6 | 0.9817 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 1.63 | 1.6 | 0.9817 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.48 | 0.1833 | 0.3819 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.25 | 0.1833 | 0.7333 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.48 | 0.1833 | 0.3819 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 8.932e-06 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.63 | 1.579 | 0.9688 | reported 1.63 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 1.63 | 1.579 | 0.9688 | reported 1.63 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 1.63 | 1.579 | 0.9688 | reported 1.63 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.48 | 0.1833 | 0.3819 | reported 0.48 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.25 | 0.1833 | 0.7333 | reported 0.25 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.48 | 0.1833 | 0.3819 | reported 0.48 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

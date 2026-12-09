@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Norethindrone&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/&quot;},{&quot;label&quot;:&quot;Sang_1991 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Norethindrone_Atrio2014_reference&quot;,&quot;label&quot;:&quot;Atrio_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Atrio2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Sang1991_reference&quot;,&quot;label&quot;:&quot;Sang_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Sang1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Norethindrone_Arkenau2022_ne&quot;,&quot;label&quot;:&quot;Arkenau_2022_ne&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Arkenau2022_ne.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Lukes2023_net&quot;,&quot;label&quot;:&quot;Lukes_2023_net&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Lukes2023_net.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Ravinder1997_reference&quot;,&quot;label&quot;:&quot;Ravinder_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Ravinder1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Norethindrone_Atrio2014_reference&quot;,&quot;label&quot;:&quot;Atrio_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Atrio2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Arkenau2022_ne&quot;,&quot;label&quot;:&quot;Arkenau_2022_ne&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Arkenau2022_ne.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Lukes2023_net&quot;,&quot;label&quot;:&quot;Lukes_2023_net&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Lukes2023_net.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Ravinder1997_reference&quot;,&quot;label&quot;:&quot;Ravinder_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Ravinder1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Sang1991_reference&quot;,&quot;label&quot;:&quot;Sang_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Sang1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Norethindrone — `Norethindrone_Sang1991_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Norethindrone" model-id="Norethindrone_Sang1991_reference" status="simulated" stale="false" population="healthy fertile Chinese women" measured-compound="norethindrone" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="Norethindrone" model-id="Norethindrone_Sang1991_reference" status="needs_review" stale="false" population="healthy fertile Chinese women" measured-compound="norethindrone" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Sang GW, Liu XH, Shao QX, Ge JL, Mao SM, Lu FY. [Pharmacokinetics of norethindrone enanthate 200 mg after intramuscular injection in 25 Chinese women]. Zhongguo yao li xue bao = Acta pharmacologica Sinica 12(2):184–187 (1991).
@@ -26,6 +28,8 @@ Sang GW, Liu XH, Shao QX, Ge JL, Mao SM, Lu FY. [Pharmacokinetics of norethindro
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_norethindrone"></div>
 
 | label | parameter | value | unit |
@@ -36,7 +40,7 @@ Sang GW, Liu XH, Shao QX, Ge JL, Mao SM, Lu FY. [Pharmacokinetics of norethindro
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,13 +50,13 @@ Sang GW, Liu XH, Shao QX, Ge JL, Mao SM, Lu FY. [Pharmacokinetics of norethindro
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — norethindrone: t1/2z 14.8 d.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which molecule was measured: this record has norethindrone, the second reading Norethindrone enanthate; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -124,14 +128,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=norethindrone) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=norethindrone) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.5 (3 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (3 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

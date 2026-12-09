@@ -22,9 +22,20 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Germani_2018_ACoP_daily_seizure_counts](drugs/drug_padsevonil/pd_Germani_2018_ACoP_daily_seizure_counts.md) | daily seizure counts ← padsevonil · direct Emax (saturable) effect | — | Massimiliano Germani et al., Exposure–response population analysis o… (2018) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Germani_2018_ACoP_treatment_emergent_AEs](drugs/drug_padsevonil/pd_Germani_2018_ACoP_treatment_emergent_AEs.md) | treatment emergent AEs ← padsevonil · categorical (graded) response model | — | Massimiliano Germani et al., Exposure–response population analysis o… (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lacroix_2018_PAGE_AE](drugs/drug_padsevonil/pd_Lacroix_2018_PAGE_AE.md) | adverse events ← padsevonil · categorical (graded) response model | — | Brigitte D. Lacroix et al., A quantitative framework integrating ex…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lacroix_2018_PAGE_SV2A_RO](drugs/drug_padsevonil/pd_Lacroix_2018_PAGE_SV2A_RO.md) | SV2A receptor occupancy ← padsevonil · direct Emax (saturable) effect | — | Brigitte D. Lacroix et al., A quantitative framework integrating ex…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lacroix_2018_PAGE_seizure_reduction](drugs/drug_padsevonil/pd_Lacroix_2018_PAGE_seizure_reduction.md) | seizure count ← padsevonil · categorical (graded) response model | — | Brigitte D. Lacroix et al., A quantitative framework integrating ex…, PAGE (2018) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=padsevonil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: SV2A (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +49,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:47 | 0:30 | 0/0/0 | 3/0/0 | 0/0/0 | 7,278/3,160 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 06:07 | 0:18 | 0/0/0 | 5/0/0 | 0/0/0 | 6,206/2,222 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -53,14 +64,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lacroix_2018_PAGE.pdf` | Brigitte D. Lacroix et al., A quantitative framework integrating ex…, PAGE (2018) | popPK | 8 |  |  | The paper describes a population PK model (2-compartment, first-order absorption) for padsevonil in humans, but specific numeric values for CL, V, and Q are not provided in the abstract text, appearing only as qualitative descriptions or context for PKPD modeling. |
+| `Germani_2018_ACoP.pdf` | Massimiliano Germani et al., Exposure–response population analysis o… (2018) | popPK | 7 |  |  | The paper describes a population PK model for padsevonil in humans, but the specific quantitative PK parameters (CL, V, etc.) are not provided in the abstract; only pharmacodynamic parameters (EC50) and qualitative model details are present. |
 
-<sub>queue written 2026-12-07 16:47 UTC</sub>
+<sub>queue written 2026-12-08 06:07 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Germani_2018_ACoP | relevant | 7 | 1 | The paper describes a population PK model for padsevonil in humans, but the specific quantitative PK parameters (CL, V, etc.) are not provided in the abstract; only pharmacodynamic parameters (EC50) and qualitative model details are present. |
 | popPK | Lacroix_2018_PAGE | relevant | 8 | 2 | The paper describes a population PK model (2-compartment, first-order absorption) for padsevonil in humans, but specific numeric values for CL, V, and Q are not provided in the abstract text, appearing only as qualitative descriptions or context for PKPD modeling. |
 
 

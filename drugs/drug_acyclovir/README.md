@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Acyclovir&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acyclovir_Maximova2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Maximova_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acyclovir/Acyclovir_Maximova2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Acyclovir_Zeng2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zeng_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acyclovir/Acyclovir_Zeng2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Acyclovir
 
@@ -18,9 +19,47 @@ Acyclovir was granted FDA approval on 29 March 1982.[L7318]
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB00787">DrugBank DB00787</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| acyclovir | parent | 225.205 | C8H11N5O3 | DrugBank | [2022](https://pubchem.ncbi.nlm.nih.gov/compound/2022) | Maximova_2022, Zeng_2009 |
+
+## Start here
+
+> **Maximova_2022_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Children with haematological malignancies undergoing allogeneic HSCT or high-intensity chemotherapy, receiving IV acyclovir for HSV/VZV prophylaxis (n = 94) or treatment (n = 26)., n = 120. [Run it in the simulator](drugs/drug_acyclovir/Acyclovir_Maximova2022_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_acyclovir/Acyclovir_Maximova2022_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zeng_2009 · CL</text><circle cx="382.6" cy="30.0" r="4" fill="#66bb6a"><title>Zeng_2009 · CL: 3.55 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Maximova_2022 · CL</text><circle cx="466.9" cy="46.0" r="4" fill="#66bb6a"><title>Maximova_2022 · CL: 6.184 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zeng_2009 · V1</text><circle cx="341.7" cy="30.0" r="4" fill="#66bb6a"><title>Zeng_2009 · V1: 7.36 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Maximova_2022 · V1</text><circle cx="413.5" cy="46.0" r="4" fill="#66bb6a"><title>Maximova_2022 · V1: 18.94 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Maximova_2022_nlmixr2lib](drugs/drug_acyclovir/Acyclovir_Maximova2022_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Maximova (2022) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zeng_2009_nlmixr2lib](drugs/drug_acyclovir/Acyclovir_Zeng2009_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 4 | Zeng (2009) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=acyclovir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | ileum | `SLC10A2` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `SLC22A1` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A6` inhibitor/substrate, `SLC22A8` inhibitor/substrate, `SLC47A1` substrate, `SLC47A2` substrate | DrugBank actor |
+| excretion | liver | `SLC47A1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADSS1 (substrate), CKB (substrate), GUK1 (substrate), NME1 (substrate), PCK2 (substrate), PGK1 (substrate), PKLR (substrate), SUCLA2 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -34,13 +73,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:22 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,261/68 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 13:22 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 1,261/68 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

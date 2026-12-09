@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Finasteride&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/&quot;},{&quot;label&quot;:&quot;Carlin_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Finasteride_Carlin1997_reference&quot;,&quot;label&quot;:&quot;Carlin_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Carlin1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Finasteride_Li2024_reference&quot;,&quot;label&quot;:&quot;Li_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Li2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Lundahl2011_reference&quot;,&quot;label&quot;:&quot;Lundahl_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Lundahl2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_VillapalosGarca2023_reference&quot;,&quot;label&quot;:&quot;Villapalos-Garc\u00eda_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_VillapalosGarca2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Mady2017_fin&quot;,&quot;label&quot;:&quot;Mady_2017_fin&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Mady2017_fin.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Mady2017_fin_dm_cyd&quot;,&quot;label&quot;:&quot;Mady_2017_fin_dm_cyd&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Mady2017_fin_dm_cyd.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Steiner1996_reference&quot;,&quot;label&quot;:&quot;Steiner_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Steiner1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Finasteride_Carlin1997_reference&quot;,&quot;label&quot;:&quot;Carlin_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Carlin1997_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Finasteride_Li2024_reference&quot;,&quot;label&quot;:&quot;Li_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Li2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Lundahl2011_reference&quot;,&quot;label&quot;:&quot;Lundahl_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Lundahl2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Mady2017_fin&quot;,&quot;label&quot;:&quot;Mady_2017_fin&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Mady2017_fin.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Mady2017_fin_dm_cyd&quot;,&quot;label&quot;:&quot;Mady_2017_fin_dm_cyd&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Mady2017_fin_dm_cyd.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_Steiner1996_reference&quot;,&quot;label&quot;:&quot;Steiner_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_Steiner1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Finasteride_VillapalosGarca2023_reference&quot;,&quot;label&quot;:&quot;Villapalos-Garc\u00eda_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_finasteride/Finasteride_VillapalosGarca2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Finasteride — `Finasteride_Carlin1997_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-<div class="pk-model-meta" hidden drug="Finasteride" model-id="Finasteride_Carlin1997_reference" status="simulated" stale="false" population="male beagle dogs" measured-compound="Finasteride" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Finasteride" model-id="Finasteride_Carlin1997_reference" status="curated_candidate" stale="false" population="male beagle dogs" measured-compound="Finasteride" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Carlin JR, Christofalo P, Arison BH, Ellsworth RE, Rosegay A, Miller RR et al. Disposition and metabolism of finasteride in dogs. Drug metabolism and disposition: the biological fate of chemicals 25(1):100–109 (1997).
@@ -40,7 +40,7 @@ Carlin JR, Christofalo P, Arison BH, Ellsworth RE, Rosegay A, Miller RR et al. D
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.727). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.727). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,7 +50,7 @@ Carlin JR, Christofalo P, Arison BH, Ellsworth RE, Rosegay A, Miller RR et al. D
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
@@ -144,14 +144,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=Finasteride) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Finasteride) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 3.4 | 3.4 | 0.9999 | reported 3.4 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,13 +169,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_modelica.zip" download>Finasteride_Carlin1997_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_modelica.zip" download>Finasteride_Carlin1997_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_fmi.zip" download>Finasteride_Carlin1997_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_matlab.zip" download>Finasteride_Carlin1997_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_matlab.zip" download>Finasteride_Carlin1997_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_sbml.zip" download>Finasteride_Carlin1997_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_cellml.zip" download>Finasteride_Carlin1997_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_sbml.zip" download>Finasteride_Carlin1997_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_cellml.zip" download>Finasteride_Carlin1997_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_finasteride/Finasteride_Carlin1997_reference/Finasteride_Carlin1997_reference_nlmixr2.zip" download>Finasteride_Carlin1997_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

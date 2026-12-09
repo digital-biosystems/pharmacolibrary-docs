@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="lutetium (177Lu) oxodotreotide" model-id="Lutetium177luOxodotreotide_Lambert2022_reference" status="rejected" stale="false" population="patients with gastroenteropancreatic neuroendocrine tumors" measured-compound="lutetium_177lu_oxodotreotide" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Marie Lambert, Lawrence O. Dierickx, Séverine Brillouet, Frédéric Courbon, Et
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has -34, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

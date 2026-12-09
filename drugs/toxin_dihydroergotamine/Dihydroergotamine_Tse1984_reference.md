@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> Record refused as abstract-only; terminal half-life 9.9 h conflicts with 16.9 h, and retention function lacks A1, A2.
+> a value printed only as a range — the record carries its midpoint; disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Tse1984_reference" status="needs_review" stale="false" population="man and rabbits" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Tse FL, Jaffe JM. Interspecies similarities in the disposition of 3H-dihydroergo
 
 ### Reviewer guidance
 
-**Record refused as abstract-only; terminal half-life 9.9 h conflicts with 16.9 h, and retention function lacks A1, A2.**
+**a value printed only as a range — the record carries its midpoint; disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.**
 
-The model was built from abstract data, so summary statistics replaced fitted parameters. The record lists a terminal half-life of 9.9 hours alongside a beta half-life of 16.9 hours for dihydroergotamine, creating an internal inconsistency. Furthermore, the retention function is incomplete because coefficients A1 and A2 are missing, preventing proper characterization of the disposition phase. Extracted — dihydroergotamine: t1/2α 2.9 h, t1/2β 16.9 h, t1/2z 9.9 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydroergotamine: t1/2α 2.9 h, t1/2β 16.9 h, t1/2z 9.9 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

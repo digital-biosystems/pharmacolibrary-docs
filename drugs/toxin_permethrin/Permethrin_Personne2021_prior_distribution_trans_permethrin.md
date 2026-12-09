@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Record rejected because clearance was labeled renal but defined as liver metabolism, lacking kinetic quantities.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Personne2021_prior_distribution_trans_permethrin" status="rejected" stale="false" population="Pregnant Sprague-Dawley rats" measured-compound="cis-" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,13 +56,13 @@ Personne S, Brochot C, Marcelo P, Corona A, Desmots S, Robidel F et al. Evaluati
 
 ### Reviewer guidance
 
-**Record rejected because clearance was labeled renal but defined as liver metabolism, lacking kinetic quantities.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The parameter CLR is recorded as 24.30 mL/min for cis- with a meaning explicitly stating it is the renal portion of total clearance. This conflicts with the verbatim label 'Liver metabolism (CLLiv)' and the fact that fecal excretion is separately defined as 0.85. The review also notes the absence of half-life, volume, or rate constants, characterizing the source as an exposure/outcome paper rather than a kinetic fit. Extracted — cis-: fe 0.85 KFec, CLR 24.3 mL/min.
+A reported unit could not be converted (fe), so that value has no SI equivalent. None of the extracted parameters is permethrin's own; they describe cis-. Extracted — cis-: fe 0.85 KFec, CLR 24.3 mL/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cis-, the second reading Permethrin; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

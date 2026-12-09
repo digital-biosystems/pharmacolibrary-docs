@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01E&quot;,&quot;href&quot;:&quot;atc/C01E.md&quot;},{&quot;label&quot;:&quot;mavacamten&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mavacamten_Chang2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chang_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacamten/Mavacamten_Chang2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # mavacamten
 
@@ -20,13 +21,24 @@ Mavacamten is a cardiac myosin inhibitor used to treat obstructive hypertrophic 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mavacamten | parent | 273.336 | C15H19N3O2 | DrugBank | — | Chang_2024 |
+| mavacamten | parent | 273.336 | C15H19N3O2 | DrugBank | — | Chang_2024, Merali_2024, Wu_2025 |
+
+## Start here
+
+> **Chang_2024_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> 192 healthy adults, 54 adults with nonobstructive hypertrophic cardiomyopathy and 251 adults with obstructive hypertrophic cardiomyopathy, n = 497. [Run it in the simulator](drugs/drug_mavacamten/Mavacamten_Chang2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_mavacamten/Mavacamten_Chang2024_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Chang_2024_reference](drugs/drug_mavacamten/Mavacamten_Chang2024_reference.md) | — | 1-compartment (no model) | 1 | Chang P et al., Characterization of mavacamten pharmaco…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13197](https://doi.org/10.1002/psp4.13197) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Chang_2024_nlmixr2lib](drugs/drug_mavacamten/Mavacamten_Chang2024_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 7 | Chang P et al., Characterization of mavacamten pharmaco…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13197](https://doi.org/10.1002/psp4.13197) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ reference](drugs/drug_mavacamten/Mavacamten_Chang2024_reference.md) | — | 1-compartment (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Merali_2024_nlmixr2lib_lvef](drugs/drug_mavacamten/Mavacamten_Merali2024_nlmixr2lib_lvef.md) | — | nonlinear / manual (no model) | 0 | Merali S et al., Recommendation of mavacamten posology b…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13138](https://doi.org/10.1002/psp4.13138) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_lvot_gradient_valsalva](drugs/drug_mavacamten/Mavacamten_Merali2024_nlmixr2lib_lvot_gradient_valsalva.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Wu_2025_nlmixr2lib_lvef](drugs/drug_mavacamten/Mavacamten_Wu2025_nlmixr2lib_lvef.md) | — | nonlinear / manual (no model) | 0 | Wu X et al., Model-Informed Recommendation of Mavaca…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13312](https://doi.org/10.1002/psp4.13312) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_lvot_gradient_valsalva](drugs/drug_mavacamten/Mavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Merali_2025_reference](drugs/drug_mavacamten/Mavacamten_Merali2025_reference.md) | — | 1-compartment (no model) | 0 | Merali S et al., Exposure-Response Modeling and Simulati…, Journal of clinical pharmac… (2025) | [10.1002/jcph.70072](https://doi.org/10.1002/jcph.70072) |
 
 ## Pharmacodynamics (PD)
@@ -35,6 +47,22 @@ Mavacamten is a cardiac myosin inhibitor used to treat obstructive hypertrophic 
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Baliouze_2025_PAGE_LVEF](drugs/drug_mavacamten/pd_Baliouze_2025_PAGE_LVEF.md) | left ventricular ejection fraction ← mavacamten · stimulation effect | — | Asma Baliouze et al., Population Pharmacokinetic and Exposure…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Baliouze_2025_PAGE_VLVOTg](drugs/drug_mavacamten/pd_Baliouze_2025_PAGE_VLVOTg.md) | Valsalva left ventricular outflow tract gradient ← mavacamten · inhibition effect | — | Asma Baliouze et al., Population Pharmacokinetic and Exposure…, PAGE (2025) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mavacamten).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` unknown | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C19` inducer/substrate, `CYP2C8` substrate, `CYP2C9` inducer/substrate, `CYP2D6` unknown, `CYP3A4` inducer/substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: MYH7 (inhibitory allosteric modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +76,13 @@ Mavacamten is a cardiac myosin inhibitor used to treat obstructive hypertrophic 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:47 | 0:10 | 0/2/0 | 2/0/0 | 0/0/0 | 9,605/1,876 | einfracz / qwen3.8-27b | 5 | 4/1 | 4/0 | 0 |
+| 2026-12-07 02:47 | 0:10 | 5/2/0 | 2/0/0 | 0/0/0 | 9,605/1,876 | einfracz / qwen3.8-27b | 5 | 4/1 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 3  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 7  ·  extracted 1  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

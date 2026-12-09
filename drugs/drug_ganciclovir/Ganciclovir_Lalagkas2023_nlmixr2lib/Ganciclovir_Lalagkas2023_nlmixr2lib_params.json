@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg oral (J05AB06)",
+ "model_id": "Ganciclovir_Lalagkas2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.25523060000000003
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.9249999999999998e-06,
+  "F": 0.699,
+  "MM": 0.25523060000000003,
+  "Tlag": 1191.6000000000001,
+  "VdPerKg": 0.0006157142857142857,
+  "VdpPerKg": 0.0031285714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 2.563888888888889e-06,
+  "k21": 2.563888888888889e-06,
+  "ka": 0.00021277777777777777,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8249.804328734113
+ },
+ "reference_peaks": {
+  "C_central": 0.02469449899783723
+ },
+ "stop_time": 93600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

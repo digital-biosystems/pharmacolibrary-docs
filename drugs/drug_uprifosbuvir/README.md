@@ -14,9 +14,19 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB15206">DrugBank DB15206</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| uprifosbuvir | parent | 545.91 | C22H29ClN3O9P | DrugBank | — | vandenBerg_2021 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, gut, gut_m6, liver, uxp, centr…</sub> | [vandenBerg_2021_nlmixr2lib_pbpk](drugs/drug_uprifosbuvir/Uprifosbuvir_vandenBerg2021_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | vandenBerg (2021) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -36,13 +46,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:22 | 0:13 | 0/0/0 | 1/0/0 | 0/0/0 | 7,045/1,501 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 17:22 | 0:13 | 1/0/0 | 1/0/0 | 0/0/0 | 7,045/1,501 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

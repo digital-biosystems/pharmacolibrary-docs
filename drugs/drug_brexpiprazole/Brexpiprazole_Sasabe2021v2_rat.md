@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;brexpiprazole&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/&quot;},{&quot;label&quot;:&quot;Sasabe_2021_2 \u00b7 rat&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brexpiprazole_Mauri2018_reference&quot;,&quot;label&quot;:&quot;Mauri_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Mauri2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Sasabe2021v2_monkey&quot;,&quot;label&quot;:&quot;Sasabe_2021_2_monkey&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_monkey.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Sasabe2021v2_rat&quot;,&quot;label&quot;:&quot;Sasabe_2021_2_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Brexpiprazole_Wong2021_reference&quot;,&quot;label&quot;:&quot;Wong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Wong2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Bruno2022_extensive_metabolizer&quot;,&quot;label&quot;:&quot;Bruno_2022_extensive_metabolizer&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Bruno2022_extensive_metabolizer.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Bruno2022_poor_metabolizer&quot;,&quot;label&quot;:&quot;Bruno_2022_poor_metabolizer&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Bruno2022_poor_metabolizer.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Frederiksen2023v3_reference&quot;,&quot;label&quot;:&quot;Frederiksen_2023_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Frederiksen2023v3_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Wang2023_reference&quot;,&quot;label&quot;:&quot;Wang_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Wang2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wang_2024_PANSS&quot;,&quot;label&quot;:&quot;Wang_2024 \u00b7 PANSS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/pd_Wang_2024_PANSS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wong_2021_D2_D3_receptor_occupancy_in_the_caudate_nucleus&quot;,&quot;label&quot;:&quot;Wong_2021 \u00b7 D2/D3 receptor occupancy in the caudate nucleus&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/pd_Wong_2021_D2_D3_receptor_occupancy_in_the_caudate_nucleus.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wong_2021_D2_D3_receptor_occupancy_in_the_putamen&quot;,&quot;label&quot;:&quot;Wong_2021 \u00b7 D2/D3 receptor occupancy in the putamen&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/pd_Wong_2021_D2_D3_receptor_occupancy_in_the_putamen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brexpiprazole_Bruno2022_extensive_metabolizer&quot;,&quot;label&quot;:&quot;Bruno_2022_extensive_metabolizer&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Bruno2022_extensive_metabolizer.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Bruno2022_poor_metabolizer&quot;,&quot;label&quot;:&quot;Bruno_2022_poor_metabolizer&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Bruno2022_poor_metabolizer.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Frederiksen2023v3_reference&quot;,&quot;label&quot;:&quot;Frederiksen_2023_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Frederiksen2023v3_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Mauri2018_reference&quot;,&quot;label&quot;:&quot;Mauri_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Mauri2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Wang2023_reference&quot;,&quot;label&quot;:&quot;Wang_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Wang2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Wong2021_reference&quot;,&quot;label&quot;:&quot;Wong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Wong2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Sasabe2021v2_monkey&quot;,&quot;label&quot;:&quot;Sasabe_2021_2_monkey&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_monkey.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brexpiprazole_Sasabe2021v2_rat&quot;,&quot;label&quot;:&quot;Sasabe_2021_2_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Wang_2024_PANSS&quot;,&quot;label&quot;:&quot;Wang_2024 \u00b7 PANSS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/pd_Wang_2024_PANSS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wong_2021_D2_D3_receptor_occupancy_in_the_caudate_nucleus&quot;,&quot;label&quot;:&quot;Wong_2021 \u00b7 D2/D3 receptor occupancy in the caudate nucleus&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/pd_Wong_2021_D2_D3_receptor_occupancy_in_the_caudate_nucleus.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wong_2021_D2_D3_receptor_occupancy_in_the_putamen&quot;,&quot;label&quot;:&quot;Wong_2021 \u00b7 D2/D3 receptor occupancy in the putamen&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_brexpiprazole/pd_Wong_2021_D2_D3_receptor_occupancy_in_the_putamen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # brexpiprazole — `Brexpiprazole_Sasabe2021v2_rat`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> This record was reviewed on 2026-12-03 09:05 UTC (Rejected), but the paper was screened again on 2026-11-20 11:17 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's terminal half-life (paper 3.6, model 0.849) (+3 more).
 
-<div class="pk-model-meta" hidden drug="brexpiprazole" model-id="Brexpiprazole_Sasabe2021v2_rat" status="extracted" stale="true" population="rats, monkeys, and humans" measured-compound="brexpiprazole" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="brexpiprazole" model-id="Brexpiprazole_Sasabe2021v2_rat" status="rejected" stale="false" population="rats, monkeys, and humans" measured-compound="brexpiprazole" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Sasabe H, Koga T, Furukawa M, Matsunaga M, Kaneko Y, Koyama N et al. Pharmacokinetics and metabolism of brexpiprazole, a novel serotonin-dopamine activity modulator and its main metabolite in rat, monkey and human. Xenobiotica; the fate of foreign compounds in biological systems 51(5):590–604 (2021).
@@ -33,6 +33,8 @@ Sasabe H, Koga T, Furukawa M, Matsunaga M, Kaneko Y, Koyama N et al. Pharmacokin
 <figure class="pk-models-diagram"><img src="drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat/Brexpiprazole_Sasabe2021v2_rat.svg" alt="Brexpiprazole_Sasabe2021v2_rat diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cmax_brexpiprazole tmax_brexpiprazole auc_brexpiprazole t1_2z_brexpiprazole cl_brexpiprazole v_brexpiprazole cmax_ratio_brexpiprazole auc_ratio_brexpiprazole"></div>
 
 | label | parameter | value | unit |
@@ -50,7 +52,7 @@ Sasabe H, Koga T, Furukawa M, Matsunaga M, Kaneko Y, Koyama N et al. Pharmacokin
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.917). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.917). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +62,7 @@ Sasabe H, Koga T, Furukawa M, Matsunaga M, Kaneko Y, Koyama N et al. Pharmacokin
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's terminal half-life (paper 3.6, model 0.517) (+3 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's terminal half-life (paper 3.6, model 0.849) (+3 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — brexpiprazole: Cmax 10.2 ng/mL, tmax 2 hour, AUC∞ 58.6 ng·h/mL, t1/2z 2.9 hour, CL 2.32 L/h/kg, V 2.81 L/kg, Cmax_ratio 0.325, AUC ratio 0.27.
 
@@ -100,7 +102,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - molar mass: none found for 'DM-3411' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- row roles (LLM): model_class=noncompartmental; 8/8 row label(s) assigned, 4 linked by role
 - engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
@@ -170,12 +171,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | fail | 0.0001862 | 4.75e-05 | 0.2551 | reported 186.2 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.000154 | 4.75e-05 | 0.3084 | reported 154.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.775 | 4.75e-05 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_terminal | reference | fail | 3.6 | 0.5168 | 0.1435 | reported 3.6 hour→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.9 | 0.5168 | 0.1325 | reported 3.9 hour→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.7 | 0.5168 | 0.1397 | reported 3.7 hour→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.6 | 0.5168 | 0.1435 | reported 3.6 hour→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.4 | 0.5168 | 0.0698 | reported 7.4 hour→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 8 | 0.5168 | 0.0646 | reported 8.0 hour→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.6 | 0.8492 | 0.2359 | reported 3.6 hour→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.9 | 0.8492 | 0.2177 | reported 3.9 hour→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.7 | 0.8492 | 0.2295 | reported 3.7 hour→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.6 | 0.8492 | 0.2359 | reported 3.6 hour→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.4 | 0.8492 | 0.1148 | reported 7.4 hour→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8 | 0.8492 | 0.1062 | reported 8.0 hour→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 1.0 hour→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 1.0 hour→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 1.0 hour→SI vs simulated h |
@@ -193,23 +194,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
+**Administration: intravenous** — 7 mg infusion over 10 min, single dose. Doses in the paper: 7, 70, 210, 2100 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat/Brexpiprazole_Sasabe2021v2_rat_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat/Brexpiprazole_Sasabe2021v2_rat_sim_controls.json"></dbs-fmusim>
 

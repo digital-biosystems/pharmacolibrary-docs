@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Sodium perchlorate&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/&quot;},{&quot;label&quot;:&quot;Yu_2002 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Sodium perchlorate — `SodiumPerchlorate_Yu2002_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Sodium perchlorate" model-id="SodiumPerchlorate_Yu2002_reference" status="simulated" stale="false" population="male Sprague-Dawley rats" measured-compound="Perchlorate" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Sodium perchlorate" model-id="SodiumPerchlorate_Yu2002_reference" status="needs_review" stale="false" population="male Sprague-Dawley rats" measured-compound="Perchlorate" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Yu KO, Narayanan L, Mattie DR, Godfrey RJ, Todd PN, Sterner TR et al. The pharmacokinetics of perchlorate and its effect on the hypothalamus-pituitary-thyroid axis in the male rat. Toxicology and applied pharmacology 182(2):148–159 (2002).
@@ -29,6 +31,8 @@ Yu KO, Narayanan L, Mattie DR, Godfrey RJ, Todd PN, Sterner TR et al. The pharma
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_perchlorate"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Yu KO, Narayanan L, Mattie DR, Godfrey RJ, Todd PN, Sterner TR et al. The pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,11 +53,11 @@ Yu KO, Narayanan L, Mattie DR, Godfrey RJ, Todd PN, Sterner TR et al. The pharma
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is sodium perchlorate's own; they describe Perchlorate.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is sodium perchlorate's own; they describe Perchlorate. Extracted — Perchlorate: t1/2z 32 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -111,7 +115,8 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_output_variable | pass | retainedFraction (measured=Perchlorate) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -21,25 +21,35 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tamoxifen | parent | 371.515 | C26H29NO | DrugBank | [2733526](https://pubchem.ncbi.nlm.nih.gov/compound/2733526) | Dilli_2022, Li_2014, Mueller-Schoell_2020, Puszkiel_2019_PAGE, Puszkiel_2021, ter_2014 |
+| tamoxifen | parent | 371.515 | C26H29NO | DrugBank | [2733526](https://pubchem.ncbi.nlm.nih.gov/compound/2733526) | Dahmane_2013_PAGE, Dilli_2022, Li_2014, Mueller-Schoell_2020, Nakamura_2018, Puszkiel_2019_PAGE, Puszkiel_2021, ter_2014 |
 | 3-hydroxymorphinan | metabolite | 243.35 | C16H21NO | PubChem | [519103](https://pubchem.ncbi.nlm.nih.gov/compound/519103) | ter_2014 |
 | 3-methoxymorphinan | metabolite | 257.377 | C17H23NO | PubChem | [5484286](https://pubchem.ncbi.nlm.nih.gov/compound/5484286) | ter_2014 |
 | 4'-hydroxytamoxifen | metabolite | 387.5 | C26H29NO2 | PubChem | [5284643](https://pubchem.ncbi.nlm.nih.gov/compound/5284643) | Puszkiel_2021 |
-| 4-hydroxytamoxifen | metabolite | 387.5 | C26H29NO2 | PubChem | [449459](https://pubchem.ncbi.nlm.nih.gov/compound/449459) | Puszkiel_2021 |
+| 4-hydroxytamoxifen | metabolite | 387.5 | C26H29NO2 | PubChem | [449459](https://pubchem.ncbi.nlm.nih.gov/compound/449459) | Dahmane_2013_PAGE, Puszkiel_2021 |
 | dextrorphan | metabolite | 257.377 | C17H23NO | PubChem | [5360697](https://pubchem.ncbi.nlm.nih.gov/compound/5360697) | ter_2014 |
-| endoxifen | metabolite | 373.496 | C25H27NO2 | PubChem | [10090750](https://pubchem.ncbi.nlm.nih.gov/compound/10090750) | Dilli_2022, Mueller-Schoell_2020, Puszkiel_2021, ter_2014 |
-| N-desmethyltamoxifen | metabolite | 357.5 | C25H27NO | PubChem | [6378383](https://pubchem.ncbi.nlm.nih.gov/compound/6378383) | Dilli_2022, Puszkiel_2021 |
+| endoxifen | metabolite | 373.496 | C25H27NO2 | PubChem | [10090750](https://pubchem.ncbi.nlm.nih.gov/compound/10090750) | Dahmane_2013_PAGE, Dilli_2022, Mueller-Schoell_2020, Puszkiel_2021, ter_2014 |
+| N-desmethyltamoxifen | metabolite | 357.5 | C25H27NO | PubChem | [6378383](https://pubchem.ncbi.nlm.nih.gov/compound/6378383) | Dahmane_2013_PAGE, Dilli_2022, Puszkiel_2021 |
 | noxytamoxifen | metabolite | 387.5 | C26H29NO2 | PubChem | [3033895](https://pubchem.ncbi.nlm.nih.gov/compound/3033895) | Puszkiel_2021 |
 | total endoxifen | metabolite | — (mass units only) | — | — | — | — |
 | Z'-endoxytamoxifen | metabolite | — (mass units only) | — | — | — | — |
 | Z-endoxifen | metabolite | — (mass units only) | — | — | — | — |
 | Z4'-endoxifen | metabolite | — (mass units only) | — | — | — | — |
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dahmane_2013_PAGE · V/F</text><circle cx="373.1" cy="30.0" r="4" fill="#ef6c00"><title>Dahmane_2013_PAGE · V/F: 1113 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dilli_2022 · V1</text><circle cx="343.4" cy="46.0" r="4" fill="#ef6c00"><title>Dilli_2022 · V1: 753 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Dahmane_2013_PAGE_reference](drugs/drug_tamoxifen/Tamoxifen_Dahmane2013_reference.md) | model (no simulator) | 1-compartment general linear | 5 | E. Dahmane et al., Population Pharmacokinetics of Tamoxife…, PAGE (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Dilli_2022_reference](drugs/drug_tamoxifen/Tamoxifen_Dilli2022_reference.md) | — | general linear (no model) | 1 (+1 cov.) | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states muscle, skin, adipose, serosa, liver1,…</sub> | [Nakamura_2018_nlmixr2lib_pbpk](drugs/drug_tamoxifen/Tamoxifen_Nakamura2018_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Nakamura (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_endox</sub> | [ter_2014_nlmixr2lib](drugs/drug_tamoxifen/Tamoxifen_ter2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | ter Heine R et al., Population pharmacokinetic modelling to…, British journal of clinical… (2014) | [10.1111/bcp.12388](https://doi.org/10.1111/bcp.12388) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_tamoxifen/Tamoxifen_ter2014_reference.md) | — | general linear (no model) | 11 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Centanni_2024_reference](drugs/drug_tamoxifen/Tamoxifen_Centanni2024_reference.md) | — | 1-compartment (no model) | 0 | Centanni M et al., Pharmacogenetic Testing or Therapeutic…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01382-3](https://doi.org/10.1007/s40262-024-01382-3) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Klima_2023_PAGE_reference](drugs/drug_tamoxifen/Tamoxifen_Klima2023_reference.md) | — | parent + metabolite (no model) | 0 | Fenja Klima et al., Separating out multi-analyte endoxifen…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Klima_2024_PAGE_reference](drugs/drug_tamoxifen/Tamoxifen_Klima2024_reference.md) | — | general linear (no model) | 0 | Fenja Klima et al., Quantifying the impact of CYP2D6 allele…, PAGE (2024) | — |
@@ -53,7 +63,6 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ value_1](drugs/drug_tamoxifen/Tamoxifen_Puszkiel2021_value_1.md) | — | general linear (no model) | 0 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ value_2](drugs/drug_tamoxifen/Tamoxifen_Puszkiel2021_value_2.md) | — | general linear (no model) | 0 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Yuan_2017_reference](drugs/drug_tamoxifen/Tamoxifen_Yuan2017_reference.md) | — | parent + metabolite (no model) | 0 | Yuan S et al., A Pharmacokinetic-Pharmacodynamic Model…, Drug metabolism letters (2017) | [10.2174/1872312811666170815160751](https://doi.org/10.2174/1872312811666170815160751) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [ter_2014_reference](drugs/drug_tamoxifen/Tamoxifen_ter2014_reference.md) | — | general linear (no model) | 11 | ter Heine R et al., Population pharmacokinetic modelling to…, British journal of clinical… (2014) | [10.1111/bcp.12388](https://doi.org/10.1111/bcp.12388) |
 
 ## Pharmacodynamics (PD)
 
@@ -83,6 +92,10 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | formation | [Ahmed_2019](drugs/drug_tamoxifen/pgx_Ahmed_2019_CYP2D6_Q100.md) | Ahmed JH et al., CYP2D6 Genotype Predicts Plasma Concent…, Cancers (2019) | [10.3390/cancers11091353](https://doi.org/10.3390/cancers11091353) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | formation | [Blancas_2025](drugs/drug_tamoxifen/pgx_Blancas_2025_CYP2D6_Q100.md) | Blancas I et al., Influence of CYP2D6 polymorphisms on ta…, Clinical & translational on… (2025) | [10.1007/s12094-025-03908-y](https://doi.org/10.1007/s12094-025-03908-y) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | formation | [Cronin-Fenton_2018](drugs/drug_tamoxifen/pgx_Cronin_Fenton_2018_CYP2D6_Q100.md) | Cronin-Fenton DP et al., Tamoxifen and CYP2D6: A Controversy in…, Advances in pharmacology (S… (2018) | [10.1016/bs.apha.2018.03.001](https://doi.org/10.1016/bs.apha.2018.03.001) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Dahmane_2014_PAGE](drugs/drug_tamoxifen/pgx_Dahmane_2014_PAGE_CYP2C19_Q100.md) | E. Dahmane et al., Population Pharmacokinetics of Tamoxife…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C9** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Dahmane_2014_PAGE](drugs/drug_tamoxifen/pgx_Dahmane_2014_PAGE_CYP2C9_Q100.md) | E. Dahmane et al., Population Pharmacokinetics of Tamoxife…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Dahmane_2014_PAGE](drugs/drug_tamoxifen/pgx_Dahmane_2014_PAGE_CYP2D6_Q100.md) | E. Dahmane et al., Population Pharmacokinetics of Tamoxife…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Dickschen_2012_PAGE](drugs/drug_tamoxifen/pgx_Dickschen_2012_PAGE_CYP2D6_Q100.md) | Kristin Dickschen et al., Evaluation of CYP2D6 Phenotype-Guided T…, PAGE (2012) | — |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2B6** | `Q22` · CL | metabolism | [Dilli_2022](drugs/drug_tamoxifen/pgx_Dilli_2022_CYP2B6_Q22.md) | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q22` · CL | metabolism | [Dilli_2022](drugs/drug_tamoxifen/pgx_Dilli_2022_CYP2C19_Q22.md) | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q22` · CL | metabolism | [Dilli_2022](drugs/drug_tamoxifen/pgx_Dilli_2022_CYP2D6_Q22.md) | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
@@ -642,6 +655,34 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tamoxifen).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/inhibitor/substrate/transport, `ABCC2` substrate/transport, `ABCG2` substrate | DrugBank actor |
+| distribution | blood | `ALB` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/inhibitor/substrate/transport, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/inhibitor/substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/inhibitor/substrate/transport, `ABCG2` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` formation/inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` metabolism/substrate, `CYP4F2` metabolism, `UGT2B7` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CES1` inhibitor, `CYP1A2` substrate, `CYP2A6` substrate, `CYP2B6` inhibitor/metabolism/substrate, `CYP2C19` metabolism/substrate, `CYP2C8` inhibitor, `CYP2C9` inhibitor/metabolism/substrate, `CYP2D6` formation/inhibitor/substrate, `CYP2E1` substrate, `CYP3A4` inducer/inhibitor/metabolism/substrate, `CYP3A5` metabolism/substrate, `CYP3A7` substrate, `CYP4F2` metabolism, `FMO3` substrate, `SULT1A1` metabolism/substrate, `SULT1E1` substrate, `UGT1A4` metabolism, `UGT2B15` metabolism, `UGT2B17` metabolism/substrate, `UGT2B7` metabolism/substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate, `CYP1B1` inhibitor/substrate | DrugBank actor |
+| metabolism | skin | `CYP1B1` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` inducer/inhibitor/metabolism/substrate, `CYP3A5` metabolism/substrate, `SULT1A1` metabolism/substrate, `UGT2B17` metabolism/substrate, `UGT2B7` metabolism/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/inhibitor/substrate/transport, `ABCC2` substrate/transport | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/inhibitor/substrate/transport, `ABCB11` inhibitor, `ABCC2` substrate/transport, `ABCG2` substrate | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor/metabolism | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor/metabolism | DrugBank actor |
+| — | prostate gland | `AR` target | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor/metabolism | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCA1 (substrate), BRCA (target), CBR3 (metabolism), CYP3A (formation), EBP (inhibitor), ESR1 (target), ESR2 (target), ESRRG (binder), FCGR3A (target), FMO1 (substrate), KCNH2 (inhibitor), MAPK8 (modulator), NR1I2 (target), PRKCA (inhibitor), SERPINA7 (inducer), SHBG (inducer), SULT1A2 (metabolism), SULT2A1 (substrate), UGT1A10 (substrate), VKORC1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -654,14 +695,24 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:47 | 0:22 | 1/14/0 | 12/0/0 | 4/0/70 | 2,215/127 | einfracz / qwen3.8-27b | 114 | 69/39 | 47/67 | 0 |
+| 2026-12-08 08:54 | 0:04 | 4/14/0 | 12/0/0 | 4/0/74 | 2,639/30 | einfracz / qwen3.8-27b | 114 | 69/39 | 47/67 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2357 matched, 301 returned
-- **screened:** 40  ·  **relevant:** 9
-- **records:** 15  ·  extracted 0  ·  needs review 1  ·  rejected 14  ·  stale 0
+- **screened:** 41  ·  **relevant:** 10
+- **records:** 18  ·  extracted 0  ·  needs review 4  ·  rejected 14  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Dickschen_2011_PAGE.pdf` | Kristin Dickschen et al., Pharmacogenomics of Tamoxifen In Female…, PAGE (2011) | popPK | 8 |  |  | The paper describes a PBPK model for tamoxifen and its metabolites, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+
+<sub>queue written 2026-12-08 02:56 UTC</sub>
 
 ## Screened and excluded
 
@@ -711,6 +762,8 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 | popPK | Cuppoletti_2007 | irrelevant | 0 | 0 | The paper is a mechanistic study of unoprostone on ion channels in cell lines where tamoxifen is only mentioned as a chelator to block chloride currents. |
 | popPK | Córdova-Espíritu_2026 | irrelevant | 0 | 0 | The study focuses on acetogenins from Annona muricata, not tamoxifen, and provides no pharmacokinetic parameters for the target drug. |
 | popPK | Dada_2025 | irrelevant | 0 | 0 | The study focuses on the medicinal chemistry of tamoxifen analogs for antiviral activity against Ebola virus and does not report pharmacokinetic parameters. |
+| PGx | Dahmane_2013_PAGE | not_relevant | 5 | 2 | The paper reports population PK parameters and mentions testing genetic polymorphisms as covariates, but the provided text does not contain the results, effect sizes, or statistical significance of the genetic influence on PK parameters. |
+| popPK | Dahmane_2014_PAGE | relevant | 10 | 2 | The paper reports a population PK model for tamoxifen and metabolites in humans, but the specific numeric parameter estimates (CL, V, Q, ka values) are not present in the abstract text, only variability percentages and covariate effects. |
 | PGx | Damkier_2017 | not_relevant | 0 | 0 | The study assesses the clinical association between CYP2C19 genotype and breast cancer recurrence, not the pharmacokinetic or pharmacodynamic parameters (e.g., plasma concentrations, receptor binding) of tamoxifen. |
 | popPK | Darvari_2004 | irrelevant | 0 | 0 | This is an in-vitro study measuring P-glycoprotein efflux modulation of doxorubicin by tamoxifen, not the pharmacokinetic disposition parameters (CL, V, half-life) of tamoxifen itself. |
 | popPK | DeVriesSchultink_2018_PAGE | relevant | 7 | 0 | The study discusses the pharmacokinetics of tamoxifen and its metabolite endoxifen in humans but relies on a previously published PK model; no new numeric PK parameter values (CL, V, Q, ka) are provided in the evidence, only concentration targets and target attainment percentages. |
@@ -722,6 +775,9 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 | popPK | Dick_2001 | irrelevant | 0 | 0 | The study investigates the electrophysiological mechanism of tamoxifen on BK channels in vitro and does not report pharmacokinetic parameters such as clearance or volume. |
 | popPK | Dick_2002 | irrelevant | 0 | 0 | The paper describes an in-vitro mechanistic study of ion channel activation by ICI 182,780 and mentions tamoxifen only as a background comparator for non-genomic mechanisms, containing no pharmacokinetic parameters. |
 | popPK | Dick_2002_2 | irrelevant | 0 | 0 | This is an in-vitro electrophysiology study investigating the mechanism of action of a tamoxifen analog on potassium channels, containing no pharmacokinetic parameters. |
+| popPK | Dickschen_2011_PAGE | relevant | 8 | 1 | The paper describes a PBPK model for tamoxifen and its metabolites, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| popPK | Dickschen_2012_PAGE | irrelevant | 1 | 0 | This is a PBPK modeling simulation study for tamoxifen, but it does not report quantitative PK parameter values (CL, V, Q, ka) in the evidence, only describing simulation outcomes for endoxifen levels. |
+| PGx | Dickschen_2012_PAGE | not_relevant | 8 | 4 | The study uses a PBPK model to simulate PK parameters (endoxifen concentrations) rather than reporting fitted effects from observed data. |
 | PGx | Dietel_1989 | not_relevant | 0 | 0 | The paper investigates the effect of dosing regimen (continuous vs intermittent) on cell proliferation in vitro, not the effect of genetic variants on PK or PD parameters. |
 | popPK | Dilli_2022 | irrelevant | 5 | 10 | This is a systematic review that summarizes findings from five separate primary studies; while it reports quantitative parameter values in Table 3, it is not a primary pharmacokinetic study with original data collection. |
 | PD | Dilli_2022 | not_relevant | 0 | 0 | The paper is a systematic review of population pharmacokinetic (PopPK) models only, with no pharmacodynamic (PD) or exposure-response modeling or parameters reported. |
@@ -785,6 +841,8 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 | PD | Kelly_2010_2 | not_relevant | 0 | 0 | The text is a review summary for anastrozole and does not contain any specific pharmacodynamic data, exposure-response analysis, or numeric PD parameters for tamoxifen. |
 | PD | Kerr_2022 | not_relevant | 0 | 0 | The paper is a systematic review of mortality outcomes and does not report pharmacokinetic or pharmacodynamic modeling, concentration-effect relationships, or numeric PD parameters for tamoxifen. |
 | PGx | Klima_2024_PAGE | not_relevant | 0 | 0 |  |
+| popPK | KloppSchulze_2015_PAGE | irrelevant | 5 | 1 | This is an in silico simulation study comparing two existing models without presenting original, quantitative parameter values (CL, V, etc.) for extraction in the text; values are only referenced from external publications. |
+| PGx | KloppSchulze_2015_PAGE | not_relevant | 3 | 5 | The study compares two in silico PK models of tamoxifen and endoxifen using covariates, but it does not report a new quantitative effect size or specific findings regarding a gene variant (such as CYP2D6 or CYP3A4) directly causing a change in PK parameters. |
 | popPK | KloppSchulze_2016_PAGE | irrelevant | 2 | 0 | The study consists solely of computer simulations comparing two existing models and does not report original quantitative PK parameter values (like CL or V) measured from data in the evidence. |
 | PGx | KloppSchulze_2016_PAGE | not_relevant | 2 | 0 | The paper explores structural model differences and simulation hypotheses (bioavailability, adherence, steady-state assumption) rather than reporting observed pharmacogenomic effect sizes. |
 | popPK | KloppSchulze_2017_PAGE | relevant | 9 | 2 | The study reports a population PK model for tamoxifen, but specific numeric parameter values (CL, V, etc.) are not listed in the provided text, only percentage changes relative to covariates. |
@@ -917,4 +975,4 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btamoxifen%5D&amp;body=Drug%3A%20tamoxifen%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tamoxifen%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 17:07 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 00:06 UTC</sub>

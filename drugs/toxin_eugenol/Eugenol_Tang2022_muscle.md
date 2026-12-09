@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Eugenol&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/&quot;},{&quot;label&quot;:&quot;Tang_2022 \u00b7 muscle&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eugenol_Farias2025_reference&quot;,&quot;label&quot;:&quot;Farias_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Farias2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eugenol_Gunette20072_reference&quot;,&quot;label&quot;:&quot;Gu\u00e9nette_2007_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Gunette20072_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eugenol_Cui2019_reference&quot;,&quot;label&quot;:&quot;Cui_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Cui2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eugenol_Zhao2017_reference&quot;,&quot;label&quot;:&quot;Zhao_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Zhao2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eugenol_Cui2019_reference&quot;,&quot;label&quot;:&quot;Cui_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Cui2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eugenol_Farias2025_reference&quot;,&quot;label&quot;:&quot;Farias_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Farias2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eugenol_Gunette20072_reference&quot;,&quot;label&quot;:&quot;Gu\u00e9nette_2007_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Gunette20072_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eugenol_Zhao2017_reference&quot;,&quot;label&quot;:&quot;Zhao_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eugenol/Eugenol_Zhao2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> Eugenol terminal half-life (47.6 h) and elimination rate constant (0.53 k) were rejected because their units could not be converted to SI.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μg/kg ([mass]) vs [mass] / [length] ** 3; Q47 unit k ([mass] * [length] ** 2 / [time] ** 2 / [temperature]) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Eugenol" model-id="Eugenol_Tang2022_muscle" status="rejected" stale="false" population="Pacific white shrimp (Litopenaeus vannamei)" measured-compound="Eugenol" parameterization="apparent" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Tang Y, Zhang H, Yang G, Fang C, Kong C, Tian L et al. Pharmacokinetics studies 
 
 ### Reviewer guidance
 
-**Eugenol terminal half-life (47.6 h) and elimination rate constant (0.53 k) were rejected because their units could not be converted to SI.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μg/kg ([mass]) vs [mass] / [length] ** 3; Q47 unit k ([mass] * [length] ** 2 / [time] ** 2 / [temperature]) vs 1 / [time].**
 
-The recorded unit for the elimination rate constant is 'k', which is not a standard time-based dimension and could not be resolved to SI. Although the half-life is listed with valid hours, the inability to process the rate constant’s unit prevented validation of the model’s structural parameters. Extracted — eugenol: Cmax 7.62e+03 μg/kg, tmax 1 h, t1/2z 47.6 h, AUCt 1.1e+04 ug/L*h, AUC∞ 2.22e+04 ug/L*h, MRT 42.6 h, V/F 929 L/kg, CL/F 13.5 L/h/kg, … (+1).
+A reported unit could not be converted (Cmax and kel), so that value has no SI equivalent. Extracted — eugenol: Cmax 7.62e+03 μg/kg, tmax 1 h, t1/2z 47.6 h, AUCt 1.1e+04 ug/L*h, AUC∞ 2.22e+04 ug/L*h, MRT 42.6 h, V/F 929 L/kg, CL/F 13.5 L/h/kg, … (+1).
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

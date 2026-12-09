@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1500 mg parenteral (J01XA04)",
+ "model_id": "Dalbavancin_Giacometti2025_nlmixr2lib_nlme",
+ "molar_masses": {
+  "C_central": 1.81671
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.0194444444444445e-08,
+  "F": 1.0,
+  "MM": 1.81671,
+  "VdPerKg": 9.028571428571428e-05,
+  "VdpPerKg": 0.0001985714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0015,
+  "k12": 7.777777777777777e-09,
+  "k21": 7.777777777777777e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662051
+ },
+ "reference_peaks": {
+  "C_central": 0.2371394180087539
+ },
+ "stop_time": 2419200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

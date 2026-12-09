@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Bromocriptine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromocriptine_del1986_reference&quot;,&quot;label&quot;:&quot;del_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromocriptine_Sinkey2026_reference&quot;,&quot;label&quot;:&quot;Sinkey_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromocriptine_Sinkey2026_reference&quot;,&quot;label&quot;:&quot;Sinkey_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromocriptine_del1986_reference&quot;,&quot;label&quot;:&quot;del_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Bromocriptine
 
@@ -32,7 +32,7 @@ Bromocriptine mesylate is a semisynthetic ergot alkaloid derivative with potent 
 
 ## Start here
 
-> **del_1986_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy volunteers, n = 16. [Run it in the simulator](drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md?tab=Simulation) · [record](drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md)
+> **Sinkey_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy postpartum participants, n = 9. [Run it in the simulator](drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md?tab=Simulation) · [record](drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,8 +40,8 @@ Bromocriptine mesylate is a semisynthetic ergot alkaloid derivative with potent 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [del_1986_reference](drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | del Pozo E et al., Pharmacokinetics of a long-acting bromo…, European journal of clinica… (1986) | [10.1007/BF00635902](https://doi.org/10.1007/BF00635902) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub><br><sub>blocking: T1_tmax</sub> | [Sinkey_2026_reference](drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Sinkey R et al., Pharmacokinetics of oral bromocriptine…, Pregnancy (Hoboken, N.J.) (2026) | [10.1002/pmf2.70199](https://doi.org/10.1002/pmf2.70199) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [del_1986_reference](drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | del Pozo E et al., Pharmacokinetics of a long-acting bromo…, European journal of clinica… (1986) | [10.1007/BF00635902](https://doi.org/10.1007/BF00635902) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Billups_2010_reference](drugs/toxin_bromocriptine/Bromocriptine_Billups2010_reference.md) | — | 1-compartment (no model) | 0 | Billups J et al., Simultaneous RP-HPLC-DAD quantification…, Biomedical chromatography :… (2010) | [10.1002/bmc.1349](https://doi.org/10.1002/bmc.1349) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Friis_1979_reference](drugs/toxin_bromocriptine/Bromocriptine_Friis1979_reference.md) | — | 1-compartment (no model) | 0 | Friis ML et al., Transfer of bromocriptine across the bl…, Acta neurologica Scandinavi… (1979) | [10.1111/j.1600-0404.1979.tb02915.x](https://doi.org/10.1111/j.1600-0404.1979.tb02915.x) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Markey_1979_reference](drugs/toxin_bromocriptine/Bromocriptine_Markey1979_reference.md) | — | 1-compartment (no model) | 0 | Markey SP et al., Distribution and excretion in the rat a…, The Journal of pharmacology… (1979) | — |
@@ -95,7 +95,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 - **PubMed hits:** 411 matched, 197 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

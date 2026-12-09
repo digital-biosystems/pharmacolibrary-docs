@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="ibrutinib" model-id="Ibrutinib_Marostica2013_reference" status="needs_review" stale="false" population="adults with B-cell malignancies" measured-compound="ibrutinib" parameterization="apparent" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Eleonora Marostica, Juthamas Sukbuntherng, David Loury, Jan de Jong, Xavier Woot
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ibrutinib: CL/F 1e+03 L/h, t1/2z 16 hours.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

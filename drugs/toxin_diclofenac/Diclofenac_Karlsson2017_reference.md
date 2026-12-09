@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> Diclofenac uptake rate is rejected because its reported unit L kg-1 d-1 mismatches the required 1/time dimension and lacks a valid conversion factor.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q349 unit L kg -1 d -1 ([length] ** 3 / [time]) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Diclofenac" model-id="Diclofenac_Karlsson2017_reference" status="rejected" stale="false" population="oligochaete Lumbriculus variegatus" measured-compound="Diclofenac" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Karlsson MV, Carter LJ, Agatz A, Boxall ABA. Novel Approach for Characterizing p
 
 ### Reviewer guidance
 
-**Diclofenac uptake rate is rejected because its reported unit L kg-1 d-1 mismatches the required 1/time dimension and lacks a valid conversion factor.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q349 unit L kg -1 d -1 ([length] ** 3 / [time]) vs 1 / [time].**
 
-The parameter kuptake, representing a first-order influx rate, was assigned units of L kg-1 d-1, which conflicts with the strict 1/time dimensionality required for rate constants. The specific reported unit could not be translated into standard SI units, leaving the parameter without a compatible numerical value for the model. Extracted — diclofenac: kuptake 1.78e+04 L kg -1 d -1, V 10 L.
+A reported unit could not be converted (kuptake), so that value has no SI equivalent. Extracted — diclofenac: kuptake 1.78e+04 L kg -1 d -1, V 10 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

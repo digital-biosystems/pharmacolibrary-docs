@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The clearance parameter for (+/-)-gossypol was excluded because its unit, 1.84 l/h per kg, does not match the expected standard unit.
+> parameter(s) whose unit cannot belong to their code left out: 'The total plasma clearance (Cl), volume of distribution (Vd), and AUCplasma after a single intravenous injection' 1.84 l/h per kg ≠ Q61.
 
 <div class="pk-model-meta" hidden drug="(-)-Gossypol" model-id="Gossypol_AbouDonia1989_reference" status="needs_review" stale="false" population="male Fischer-344 rats and male B6C3F mice" measured-compound="(" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,13 +53,13 @@ Abou-Donia MB, Othman MA, Obih P. Interspecies comparison of pharmacokinetic pro
 
 ### Reviewer guidance
 
-**The clearance parameter for (+/-)-gossypol was excluded because its unit, 1.84 l/h per kg, does not match the expected standard unit.**
+**parameter(s) whose unit cannot belong to their code left out: 'The total plasma clearance (Cl), volume of distribution (Vd), and AUCplasma after a single intravenous injection' 1.84 l/h per kg ≠ Q61.**
 
-The record was built from the abstract only, so summary statistics like a clearance of 1.84 l/h per kg stand in for a fitted model. The extraction process failed to convert this specific volume-based unit to the required SI standard, causing the parameter to be left out. A second reader identified this mismatch along with discrepancies in the half-life and AUC values, confirming the record is incomplete. Extracted — gossypol: t1/2z 9.1 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gossypol: t1/2z 9.1 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has (+/-)-gossypol, the second reading (+/‑)-gossypol; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

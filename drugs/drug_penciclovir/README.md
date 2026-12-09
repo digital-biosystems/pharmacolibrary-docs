@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D06B&quot;,&quot;href&quot;:&quot;atc/D06B.md&quot;},{&quot;label&quot;:&quot;penciclovir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Penciclovir_Ogungbenro2009_reference&quot;,&quot;label&quot;:&quot;Ogungbenro_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Penciclovir_Ogungbenro2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ogungbenro_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Penciclovir_Ogungbenro2009_reference&quot;,&quot;label&quot;:&quot;Ogungbenro_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # penciclovir
 
@@ -25,15 +25,22 @@ Penciclovir is a nucleoside analogue antiviral used to treat herpes simplex infe
 
 ## Start here
 
-> **Ogungbenro_2009_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults and children. [Run it in the simulator](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_reference.md?tab=Simulation) · [record](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_reference.md)
+> **Ogungbenro_2009_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled adult and paediatric cohorts across six clinical trials supplied by Novartis: (1) single ascending oral dose in healthy adults, (2) IV-oral bioavailability crossover in healthy adults, (3) single oral dose in adults with renal impairment, (4) single IV infusion in immunocompromised paediatric, n = 69. [Run it in the simulator](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">100</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ogungbenro_2009 · CL</text><circle cx="253.1" cy="30.0" r="4" fill="#66bb6a"><title>Ogungbenro_2009 · CL: 34.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ogungbenro_2009 · CL ·/kg</text><circle cx="462.9" cy="46.0" r="4" fill="#ef6c00"><title>Ogungbenro_2009 · CL ·/kg: 2184 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">100</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ogungbenro_2009 · V ·/kg</text><circle cx="512.5" cy="30.0" r="4" fill="#ef6c00"><title>Ogungbenro_2009 · V ·/kg: 5817 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ogungbenro_2009 · V1</text><circle cx="243.2" cy="46.0" r="4" fill="#66bb6a"><title>Ogungbenro_2009 · V1: 28.6 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Ogungbenro_2009_reference](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Ogungbenro K et al., Population pharmacokinetics and optimal…, British journal of clinical… (2009) | [10.1111/j.1365-2125.2009.03479.x](https://doi.org/10.1111/j.1365-2125.2009.03479.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Ogungbenro_2009_nlmixr2lib](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 7 | Ogungbenro K et al., Population pharmacokinetics and optimal…, British journal of clinical… (2009) | [10.1111/j.1365-2125.2009.03479.x](https://doi.org/10.1111/j.1365-2125.2009.03479.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ reference](drugs/drug_penciclovir/Penciclovir_Ogungbenro2009_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 |  |  |
 | <span class="pk-rf" hidden data-species="other animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Griffioen_2024_reference](drugs/drug_penciclovir/Penciclovir_Griffioen2024_reference.md) | — | 1-compartment (no model) | 4 | Griffioen JA et al., Penciclovir pharmacokinetics after oral…, American journal of veterin… (2024) | [10.2460/ajvr.24.02.0039](https://doi.org/10.2460/ajvr.24.02.0039) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Schenkel_2013_reference](drugs/drug_penciclovir/Penciclovir_Schenkel2013_reference.md) | — | 1-compartment (no model) | 0 | Schenkel F et al., Intraocular penetration of penciclovir…, The Journal of antimicrobia… (2013) | [10.1093/jac/dkt064](https://doi.org/10.1093/jac/dkt064) |
 
@@ -42,6 +49,17 @@ Penciclovir is a nucleoside analogue antiviral used to treat herpes simplex infe
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhao_2021_Gluc](drugs/drug_penciclovir/pd_Zhao_2021_Gluc.md) | Gluc activity biomarker turnover ← Penciclovir | — | Zhao J et al., A cell-based assay to discover inhibito…, Antiviral research (2021) | [10.1016/j.antiviral.2021.105078](https://doi.org/10.1016/j.antiviral.2021.105078) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=penciclovir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: TK (inducer), TK1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,26 +73,14 @@ Penciclovir is a nucleoside analogue antiviral used to treat herpes simplex infe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:47 | 1:49 | 1/2/0 | 1/0/0 | 0/0/0 | 196,385/9,073 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-08 04:38 | 0:00 | 2/2/0 | 1/0/0 | 0/0/0 | 1,384/76 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 14 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Griffioen_2024.pdf` | Griffioen JA et al., Penciclovir pharmacokinetics after oral…, American journal of veterin… (2024) | popPK | 10 | [10.2460/ajvr.24.02.0039](https://doi.org/10.2460/ajvr.24.02.0039) | [38684186](https://pubmed.ncbi.nlm.nih.gov/38684186) | The study reports quantitative PK parameters (tmax, AUC, Cmax, absorption t1/2) for penciclovir in African elephants. |
-| `Ogungbenro_2009.pdf` | Ogungbenro K et al., Population pharmacokinetics and optimal…, British journal of clinical… (2009) | popPK | 10 | [10.1111/j.1365-2125.2009.03479.x](https://doi.org/10.1111/j.1365-2125.2009.03479.x) | [19843058](https://pubmed.ncbi.nlm.nih.gov/19843058) | The study reports a population pharmacokinetic model for penciclovir with explicit numeric values for clearance (CL) and steady-state volume of distribution (Vss). |
-| `Blumer_2010.pdf` | Blumer J et al., Single-dose pharmacokinetics of famcicl…, Antimicrobial agents and ch… (2010) | popPK | 7 | [10.1128/AAC.01508-09](https://doi.org/10.1128/AAC.01508-09) | [20160046](https://pubmed.ncbi.nlm.nih.gov/20160046) | Reports exposure metrics (AUC) and implies a population PK analysis for penciclovir (metabolite of famciclovir), but specific clearance/volume values are not present in the provided text. |
-
-<sub>queue written 2026-10-07 21:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +90,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Blumer_2010 | relevant | 7 | 2 | Reports exposure metrics (AUC) and implies a population PK analysis for penciclovir (metabolite of famciclovir), but specific clearance/volume values are not present in the provided text. |
 | popPK | Hasegawa_1995 | irrelevant | 0 | 0 | The paper describes in vitro antiviral activity (plaque reduction assays) and resistance mechanisms, containing no pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Lloyd_2022 | irrelevant | 0 | 0 | The paper studies the antiviral compound USC-373 (a cidofovir prodrug) and mentions penciclovir only as background context for VZV treatment; it contains no pharmacokinetic data for penciclovir. |
+| popPK | Looby_2009_PAGE | irrelevant | 1 | 0 | This is a conference abstract describing a study design for Famciclovir (the prodrug) in children; it contains no quantitative PK parameter values (CL, V, etc.) for penciclovir. |
 | popPK | Luo_2020 | irrelevant | 0 | 0 | The study focuses on the antiviral efficacy of baicalein against HSV-1 in vitro and in mice, with penciclovir mentioned only as background/comparator without any pharmacokinetic data. |
 | popPK | Mohammed_2019 | irrelevant | 0 | 0 | The paper is a medicinal chemistry study on the synthesis and in vitro antiviral activity of tricyclic penciclovir derivatives, containing no pharmacokinetic data. |
 | popPK | Neyts_1997 | irrelevant | 0 | 0 | The study reports in-vitro antiviral susceptibility (EC50) values for penciclovir against HHV-8, not pharmacokinetic disposition parameters. |

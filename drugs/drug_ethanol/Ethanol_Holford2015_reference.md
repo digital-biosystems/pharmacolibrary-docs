@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Km has no unit.
 
 <div class="pk-model-meta" hidden drug="ethanol" model-id="Ethanol_Holford2015_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="ethanol" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Nick Holford, Yu Jiang, Daryl J. Murry, Timothy L. Brown, Gary Milavetz. The Inf
 
 ### Reviewer guidance
 
+**Km has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ethanol: V 38.6 L/70kg NFM, Vmax 15.8 g/h/70kg TBW, Km 62.5 mg/L blood, CL 0.13 L/h/70kg TBW, kabs 8.83 1/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of zero-order input to gut: this record has none, the second reading 0.301. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

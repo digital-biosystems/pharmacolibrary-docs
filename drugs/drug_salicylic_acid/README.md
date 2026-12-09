@@ -50,6 +50,20 @@ Salicylic acid is a topical agent used to treat conditions such as acne, warts, 
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Koh_2025_TXB2](drugs/drug_salicylic_acid/pd_Koh_2025_TXB2.md) | thromboxane B2 ← acetylsalicylic acid · indirect response — drug inhibits the production of thromboxane B2 | model (no simulator) | Koh J et al., Population Pharmacokinetic and Pharmaco…, Drug design, development an… (2025) | [10.2147/DDDT.S533428](https://doi.org/10.2147/DDDT.S533428) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=salicylic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLCO2B1` substrate | DrugBank actor |
+| distribution | blood | `ALB` other/unknown | DrugBank actor |
+| metabolism | kidney | `SLC22A7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C9` substrate, `SLC22A7` substrate, `SLCO2B1` substrate | DrugBank actor |
+| excretion | kidney | `SLC22A6` inhibitor, `SLC22A8` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AKR1C1 (inhibitor), CA1 (inhibitor), CA12 (inhibitor), CA2 (inhibitor), CA4 (inhibitor), CA6 (inhibitor), PTGS1 (inhibitor), PTGS2 (inhibitor), SLC16A1 (substrate), SLC22A10 (inhibitor), SLC22A11 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -62,7 +76,7 @@ Salicylic acid is a topical agent used to treat conditions such as acne, warts, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:02 | 0:01 | 2/1/0 | 1/0/0 | 0/0/0 | 2,767/28 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
+| 2026-12-08 02:54 | 0:01 | 2/1/0 | 1/0/0 | 0/0/0 | 1,986/136 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
@@ -71,22 +85,15 @@ Salicylic acid is a topical agent used to treat conditions such as acne, warts, 
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Dings_2016_PAGE.pdf` | Christiane Dings et al., Pharmacokinetic and Pharmacodynamic Mod…, PAGE (2016) | popPK | 9 |  |  | The paper describes a PK model for salicylic acid (a major metabolite of ASA) and is relevant, but the evidence contains no numeric parameter values, only model structures and qualitative results. |
-
-<sub>queue written 2026-12-07 19:42 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Caldas_2023 | irrelevant | 0 | 0 | The study is an environmental toxicology assessment measuring acute and chronic toxicity (EC50, fecundity) in a cladoceran, not a pharmacokinetic study reporting disposition parameters for salicylic acid. |
 | popPK | Cuesta-Gragera_2015 | irrelevant | 0 | 0 | The study focuses on acetylsalicylic acid (ASA), not salicylic acid, and does not report quantitative PK parameters for salicylic acid. |
+| popPK | CuestaGragera_2011_PAGE | irrelevant | 1 | 0 | The paper is a simulation study for acetylsalicylic acid (ASA), which is a different drug than salicylic acid, and no numeric parameters for salicylic acid are reported. |
+| PGx | CuestaGragera_2011_PAGE | not_relevant | 0 | 0 | The paper simulates bioequivalence trials to select an analyte (parent vs. metabolite) for quality control and does not involve any genetic variants or pharmacogenomic factors. |
+| popPK | CuestaGragera_2014_PAGE | irrelevant | 4 | 0 | The study focuses on a simulation model for acetylsalicylic acid (ASA) and its metabolites, referencing bibliographic parameters that are not provided in the evidence, rather than reporting new quantitative PK values for salicylic acid. |
 | popPK | Dings_2016_PAGE | relevant | 9 | 2 | The paper describes a PK model for salicylic acid (a major metabolite of ASA) and is relevant, but the evidence contains no numeric parameter values, only model structures and qualitative results. |
 | popPK | Dubovská_1995 | relevant | 9 | 2 | The study reports compartmental pharmacokinetic modeling for salicylic acid in humans, but the specific numeric parameter values are not present in the provided abstract text. |
 | popPK | Han_2023 | irrelevant | 0 | 0 | The study investigates plant physiology and signal transduction in Salvia miltiorrhiza, not the pharmacokinetics of salicylic acid as a drug. |

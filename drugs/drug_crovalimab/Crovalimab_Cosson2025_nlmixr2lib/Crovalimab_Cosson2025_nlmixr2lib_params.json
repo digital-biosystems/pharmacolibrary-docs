@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Crovalimab_Cosson2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.155083333333334e-10,
+  "F": 0.83,
+  "Tlag": 0.0,
+  "VdPerKg": 4.6142857142857145e-05,
+  "VdpPerKg": 3.314285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.9444444444444442e-09,
+  "k21": 1.9444444444444442e-09,
+  "ka": 1.4583333333333335e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1076277.354709419
+ },
+ "reference_peaks": {
+  "C_central": 0.01297412270063269
+ },
+ "stop_time": 14515200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The salmeterol record was rejected for unit mismatches in dose-normalized parameters, a half-life labeled as clearance, and an unconvertible clearance unit.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q174 unit pg/mL/µg (1 / [length] ** 3) vs [mass] / [length] ** 3; Q189 unit h*pg/mL/µg ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q57 unit L/h ([length] ** 3 / [time]) vs [time].
 
 <div class="pk-model-meta" hidden drug="Salmeterol" model-id="Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g" status="rejected" stale="false" population="10 healthy male subjects" measured-compound="Salmeterol" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Sunwoo J, Rhee SJ, Lee S, Lee SW, Jung J, Son H et al. Pharmacokinetic character
 
 ### Reviewer guidance
 
-**The salmeterol record was rejected for unit mismatches in dose-normalized parameters, a half-life labeled as clearance, and an unconvertible clearance unit.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q174 unit pg/mL/µg (1 / [length] ** 3) vs [mass] / [length] ** 3; Q189 unit h*pg/mL/µg ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q57 unit L/h ([length] ** 3 / [time]) vs [time].**
 
-Dose-normalized Cmax and AUC lack the required mass dimension, while the terminal half-life of 9.29 is assigned the unit of clearance (L/h). The reported clearance of 381.80 L/h could not be converted to standard SI units, rendering its value unusable for modeling. Extracted — salmeterol: Cmax 247 pg/mL, Cmax/dose 0.32 pg/mL/µg, AUClast 1.77e+03 h*pg/mL, AUC/dose 2.36 h*pg/mL/µg, AUC∞ 2.04e+03 h*pg/mL, t1/2z 9.29 L/h, CL/F 382 L/h, AUCt 6.19 h*pg/mL.
+A reported unit could not be converted (Cmax/dose, AUC/dose and t1/2z), so that value has no SI equivalent. Extracted — salmeterol: Cmax 247 pg/mL, Cmax/dose 0.32 pg/mL/µg, AUClast 1.77e+03 h*pg/mL, AUC/dose 2.36 h*pg/mL/µg, AUC∞ 2.04e+03 h*pg/mL, t1/2z 9.29 L/h, CL/F 382 L/h, AUCt 6.19 h*pg/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

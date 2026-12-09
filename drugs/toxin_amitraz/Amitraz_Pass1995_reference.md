@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The record for amitraz and its metabolite relies on abstract-only summary statistics and carries a midpoint value for a printed half-life range.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Amitraz" model-id="Amitraz_Pass1995_reference" status="needs_review" stale="false" population="ponies and sheep" measured-compound="Amitraz" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,13 +54,13 @@ Pass MA, Mogg TD. Pharmacokinetics and metabolism of amitraz in ponies and sheep
 
 ### Reviewer guidance
 
-**The record for amitraz and its metabolite relies on abstract-only summary statistics and carries a midpoint value for a printed half-life range.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The model parameters for the metabolite and amitraz in sheep are derived from abstract statistics rather than fitted data, substituting for a complete pharmacokinetic model. A parameter value was recorded as the midpoint of a range printed in the source text. Additionally, the record lacks disposition half-lives for amitraz in ponies, which the second reader identified as 2 and 39 minutes. Extracted — BTS27271: t1/2z 4.4 min; amitraz: t1/2z 20.5 min.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — BTS27271: t1/2z 4.4 min; amitraz: t1/2z 20.5 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Amitraz, BTS27271, the second reading Amitraz; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -162,7 +162,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_amitraz/Amitraz_Pass1995_reference/Amitraz_Pass1995_reference_sbml.zip" download>Amitraz_Pass1995_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_amitraz/Amitraz_Pass1995_reference/Amitraz_Pass1995_reference_cellml.zip" download>Amitraz_Pass1995_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_amitraz/Amitraz_Pass1995_reference/Amitraz_Pass1995_reference_nlmixr2.zip" download>Amitraz_Pass1995_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

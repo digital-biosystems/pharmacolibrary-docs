@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;alpha-Amanitin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AlphaAmanitin_Lee2022_reference&quot;,&quot;label&quot;:&quot;Lee_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AlphaAmanitin_Lee2022_reference&quot;,&quot;label&quot;:&quot;Lee_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # alpha-Amanitin
 
@@ -32,7 +32,7 @@ alpha-Amanitin or α-amanitin is a cyclic peptide of eight amino acids. It is po
 
 ## Start here
 
-> **Lee_2022_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> rats. [Run it in the simulator](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md?tab=Simulation) · [record](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md)
+> **Lee_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> rats. [Run it in the simulator](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md?tab=Simulation) · [record](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,7 +40,7 @@ alpha-Amanitin or α-amanitin is a cyclic peptide of eight amino acids. It is po
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">rat</span> | [Lee_2022_reference](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Lee J et al., Investigation of In Vitro and In Vivo M…, Molecules (Basel, Switzerla… (2022) | [10.3390/molecules27238612](https://doi.org/10.3390/molecules27238612) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Lee_2022_reference](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Lee J et al., Investigation of In Vitro and In Vivo M…, Molecules (Basel, Switzerla… (2022) | [10.3390/molecules27238612](https://doi.org/10.3390/molecules27238612) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ human](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_human.md) | — | retention function (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ rat](drugs/toxin_alpha_amanitin/AlphaAmanitin_Lee2022_rat.md) | — | retention function (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: a value printed only as a range — the record carries its midpoint</sub><br><sub>blocking: disposition incomplete — retention function missing A1, A2 — TK_Retention canno…</sub> | [Yang_2024_reference](drugs/toxin_alpha_amanitin/AlphaAmanitin_Yang2024_reference.md) | held back | retention, 2 pools | 3 | Yang S et al., Toxicokinetics of α- and β-amanitin in…, Toxicon : official journal… (2024) | [10.1016/j.toxicon.2024.107839](https://doi.org/10.1016/j.toxicon.2024.107839) |
@@ -66,7 +66,7 @@ alpha-Amanitin or α-amanitin is a cyclic peptide of eight amino acids. It is po
 
 - **PubMed hits:** 67 matched, 67 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 7  ·  extracted 1  ·  needs review 1  ·  rejected 5  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

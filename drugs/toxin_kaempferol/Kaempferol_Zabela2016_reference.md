@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The kaempferol half-life of 3.36 min is a midpoint of a reported range, and the record relies on abstract-only summary statistics rather than a fitted model.
 
 <div class="pk-model-meta" hidden drug="Kaempferol" model-id="Kaempferol_Zabela2016_reference" status="needs_review" stale="false" population="rats" measured-compound="Kaempferol" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Zabela V, Sampath C, Oufir M, Moradi-Afrapoli F, Butterweck V, Hamburger M. Phar
 
 ### Reviewer guidance
 
+**The kaempferol half-life of 3.36 min is a midpoint of a reported range, and the record relies on abstract-only summary statistics rather than a fitted model.**
+
+The parameter 'half-life' is recorded as 3.36 min, which is the midpoint of a value printed only as a range in the source. The record was built from the abstract alone, so reported summary statistics stood in for a fitted model. A second reader agreed that no clearance value was present in this record. Extracted — kaempferol: t1/2z 3.36 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clearance: this record has none, the second reading none. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

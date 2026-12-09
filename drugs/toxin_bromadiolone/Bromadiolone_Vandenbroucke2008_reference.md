@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Bromadiolone&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/&quot;},{&quot;label&quot;:&quot;Vandenbroucke_2008 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_liver.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Jiang2020_reference&quot;,&quot;label&quot;:&quot;Jiang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Jiang2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Liao2026_reference&quot;,&quot;label&quot;:&quot;Liao_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Liao2026_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Vandenbroucke2008_reference&quot;,&quot;label&quot;:&quot;Vandenbroucke_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_plasma&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_warfarin_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_warfarin_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_warfarin_liver.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Lo2008_reference&quot;,&quot;label&quot;:&quot;Lo_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Lo2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Seljetun2020_reference&quot;,&quot;label&quot;:&quot;Seljetun_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Seljetun2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_liver.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Jiang2020_reference&quot;,&quot;label&quot;:&quot;Jiang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Jiang2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_plasma&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_warfarin_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_warfarin_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_warfarin_liver.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Liao2026_reference&quot;,&quot;label&quot;:&quot;Liao_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Liao2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Lo2008_reference&quot;,&quot;label&quot;:&quot;Lo_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Lo2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Seljetun2020_reference&quot;,&quot;label&quot;:&quot;Seljetun_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Seljetun2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Vandenbroucke2008_reference&quot;,&quot;label&quot;:&quot;Vandenbroucke_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Bromadiolone — `Bromadiolone_Vandenbroucke2008_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-<div class="pk-model-meta" hidden drug="Bromadiolone" model-id="Bromadiolone_Vandenbroucke2008_reference" status="simulated" stale="false" population="mice" measured-compound="Bromadiolone" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Bromadiolone" model-id="Bromadiolone_Vandenbroucke2008_reference" status="needs_review" stale="false" population="mice" measured-compound="Bromadiolone" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Vandenbroucke V, Bousquet-Melou A, De Backer P, Croubels S. Pharmacokinetics of eight anticoagulant rodenticides in mice after single oral administration. Journal of veterinary pharmacology and therapeutics 31(5):437–445 (2008).
@@ -27,6 +29,8 @@ Vandenbroucke V, Bousquet-Melou A, De Backer P, Croubels S. Pharmacokinetics of 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_bromadiolone v_bromadiolone"></div>
 
 | label | parameter | value | unit |
@@ -38,7 +42,7 @@ Vandenbroucke V, Bousquet-Melou A, De Backer P, Croubels S. Pharmacokinetics of 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +52,13 @@ Vandenbroucke V, Bousquet-Melou A, De Backer P, Croubels S. Pharmacokinetics of 
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — bromadiolone: t1/2z 0.52 days, V 140 mL/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of coumatetralyl, a first-generation product, had a plasma elimination half-life of: this record has none, the second reading 0.52; it also differs on 1 more field. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -138,7 +142,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable | pass | retainedFraction (measured=Bromadiolone) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict partial; agreement 0.667 (4 of 6 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | a second reader did not contradict the extraction |
 
 <details class="legend">
@@ -161,7 +165,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference/Bromadiolone_Vandenbroucke2008_reference_sbml.zip" download>Bromadiolone_Vandenbroucke2008_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference/Bromadiolone_Vandenbroucke2008_reference_cellml.zip" download>Bromadiolone_Vandenbroucke2008_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference/Bromadiolone_Vandenbroucke2008_reference_nlmixr2.zip" download>Bromadiolone_Vandenbroucke2008_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

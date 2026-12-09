@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 303, model 64.7); f use library defaults, not estimates from this paper (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 303, model 65.5); f use library defaults, not estimates from this paper (+2 more).
 
 <div class="pk-model-meta" hidden drug="ribavirin" model-id="Ribavirin_Wade2006_reference" status="needs_review" stale="false" population="patients with hepatitis C virus" measured-compound="ribavirin" parameterization="mechanistic" topology="2C"></div>
 
@@ -61,7 +61,7 @@ Wade JR, Snoeck E, Duff F, Lamb M, Jorga K. Pharmacokinetics of ribavirin in pat
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 303, model 64.7); f use library defaults, not estimates from this paper (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 303, model 65.5); f use library defaults, not estimates from this paper (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — ribavirin: CL 19.8 l h-1, V1 472 l, Q 34.4 l h-1, V2 4.91e+03 l, Q3 97.7 l h-1, V3 871 l, Fab 1 fasting and standard meal, D1 0.498 h, … (+1).
 
@@ -182,7 +182,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_t_half_terminal | reference | fail | 303 | 64.68 | 0.2135 | reported 303.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 303 | 65.46 | 0.216 | reported 303.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -197,17 +197,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_modelica.zip" download>Ribavirin_Wade2006_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_fmi.zip" download>Ribavirin_Wade2006_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_matlab.zip" download>Ribavirin_Wade2006_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_matlab_simbio.zip" download>Ribavirin_Wade2006_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_sbml.zip" download>Ribavirin_Wade2006_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_cellml.zip" download>Ribavirin_Wade2006_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_nlmixr2.zip" download>Ribavirin_Wade2006_reference_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_modelica.zip" download>Ribavirin_Wade2006_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_fmi.zip" download>Ribavirin_Wade2006_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_matlab.zip" download>Ribavirin_Wade2006_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_matlab_simbio.zip" download>Ribavirin_Wade2006_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_sbml.zip" download>Ribavirin_Wade2006_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_cellml.zip" download>Ribavirin_Wade2006_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_nlmixr2.zip" download>Ribavirin_Wade2006_reference_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

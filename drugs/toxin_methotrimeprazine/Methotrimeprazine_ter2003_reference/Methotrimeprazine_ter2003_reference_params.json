@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 300 mg oral (N05AA02)",
  "model_id": "Methotrimeprazine_ter2003_reference",
  "molar_masses": {
-  "central.C": 0.328474
+  "C_central": 0.328474
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 5.26278414869588e-07,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 7851.73783294173
+  "C_central": 7851.73783294173
  },
  "reference_peaks": {
-  "central.C": 0.02797817227060665
+  "C_central": 0.02797817227060665
  },
  "review_status": "needs_review",
  "stop_time": 86400.0,

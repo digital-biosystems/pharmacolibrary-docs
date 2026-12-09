@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record is rejected because the sole parameter, a brain-to-blood partition coefficient of 2, lacks essential kinetic data like clearance or volume.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="N-Butyl-Benzenesulfonamide" model-id="NButylBenzenesulfonamide_Kumar2007_reference" status="rejected" stale="false" population="rats" measured-compound="N-Butyl-Benzenesulfonamide" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,11 +51,11 @@ Kumar G, Smith QR, Hokari M, Parepally J, Duncan MW. Brain uptake, pharmacokinet
 
 ### Reviewer guidance
 
-**The record is rejected because the sole parameter, a brain-to-blood partition coefficient of 2, lacks essential kinetic data like clearance or volume.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model relies exclusively on an abstract where reported summary statistics replaced fitted kinetic parameters. Consequently, critical quantities such as clearance, volume of distribution, and rate constants are missing. The only retained value is a tissue-to-plasma partition coefficient, which alone cannot characterize pharmacokinetics. Extracted — n butyl benzenesulfonamide: Kp 2.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — n butyl benzenesulfonamide: Kp 2.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

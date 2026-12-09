@@ -20,13 +20,14 @@ Domperidone is a dopamine antagonist that works as an antiemetic and prokinetic 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| domperidone | parent | 425.911 | C22H24ClN5O2 | DrugBank | [3151](https://pubchem.ncbi.nlm.nih.gov/compound/3151) | Dailly_2008 |
+| domperidone | parent | 425.911 | C22H24ClN5O2 | DrugBank | [3151](https://pubchem.ncbi.nlm.nih.gov/compound/3151) | Dailly_2008, Mishra_2012_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Dailly_2008_reference](drugs/drug_domperidone/Domperidone_Dailly2008_reference.md) | — | 1-compartment (no model) | 3 | Dailly E et al., Population pharmacokinetics of domperid…, European journal of clinica… (2008) | [10.1007/s00228-008-0535-1](https://doi.org/10.1007/s00228-008-0535-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Mishra_2012_PAGE_reference](drugs/drug_domperidone/Domperidone_Mishra2012_reference.md) | — | 1-compartment (no model) | 4 | H Mishra et al., Model-Based Prediction of Domperidone a…, PAGE (2012) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -47,6 +48,25 @@ Domperidone is a dopamine antagonist that works as an antiemetic and prokinetic 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=domperidone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` substrate/transport | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` substrate, `CYP2C8` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate/transport | DrugBank actor |
+| excretion | liver | `ABCB1` substrate/transport | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DRD2 (target), DRD3 (target), HTR2A (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -59,27 +79,22 @@ Domperidone is a dopamine antagonist that works as an antiemetic and prokinetic 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:52 | 4:16 | 0/1/0 | 1/0/0 | 0/0/1 | 66,021/8,936 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 3/5 | 8/0 | 0 |
+| 2026-12-08 06:07 | 0:00 | 0/2/0 | 1/0/0 | 0/0/1 | 1,500/74 | einfracz / qwen3.8-27b | 8 | 3/5 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 82 matched, 60 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dailly_2008.pdf` | Dailly E et al., Population pharmacokinetics of domperid…, European journal of clinica… (2008) | popPK | 10 | [10.1007/s00228-008-0535-1](https://doi.org/10.1007/s00228-008-0535-1) | [18685840](https://pubmed.ncbi.nlm.nih.gov/18685840) | The paper reports a population pharmacokinetic model for domperidone with explicit numeric values for clearance, volume of distribution, and absorption rate constant in the abstract. |
-| `Heykants_1981.pdf` | Heykants J et al., On the pharmacokinetics of domperidone…, European journal of drug me… (1981) | popPK | 10 | [10.1007/BF03189516](https://doi.org/10.1007/BF03189516) | [7250152](https://pubmed.ncbi.nlm.nih.gov/7250152) | The study reports quantitative PK parameters for domperidone in humans, but specific numeric values for clearance, volume, or rate constants are not present in the provided abstract text. |
-| `Heykants_1981_2.pdf` | Heykants J et al., On the pharmacokinetics of domperidone…, European journal of drug me… (1981) | popPK | 9 | [10.1007/BF03189513](https://doi.org/10.1007/BF03189513) | [7250149](https://pubmed.ncbi.nlm.nih.gov/7250149) | The study reports quantitative PK parameters (half-lives, model type) for domperidone in rats and dogs, but specific values for clearance, volume, or ka are not fully detailed in the provided abstract text. |
-| `Wu_2002.pdf` | Wu MS et al., Determination of domperidone in human p…, Acta pharmacologica Sinica (2002) | popPK | 9 |  | [11918857](https://pubmed.ncbi.nlm.nih.gov/11918857) | The study reports quantitative pharmacokinetic parameters (Tmax, Cmax, T1/2) for domperidone in humans, though clearance and volume values are not explicitly listed in the provided text. |
-| `Bose_2013.pdf` | Bose A et al., Convolution and validation of in vitro-…, European journal of drug me… (2013) | popPK | 8 | [10.1007/s13318-012-0116-7](https://doi.org/10.1007/s13318-012-0116-7) | [23264125](https://pubmed.ncbi.nlm.nih.gov/23264125) | The study reports pharmacokinetic parameters (absorption rate constant, AUC, Cmax) for domperidone, but the specific numeric values are not present in the provided evidence text. |
-| `Devandla_2015.pdf` | Devandla A et al., Effect of rifampicin pretreatment on th…, Drug metabolism and persona… (2015) | popPK | 8 | [10.1515/dmpt-2015-0004](https://doi.org/10.1515/dmpt-2015-0004) | [26353177](https://pubmed.ncbi.nlm.nih.gov/26353177) | The study reports quantitative PK parameters (Cmax, AUC, MRT, t1/2) for domperidone in humans, but specific numeric values are not explicitly listed in the provided abstract text, only percentage changes. |
+| `Fenneteau_2007_PAGE.pdf` | Frederique Fenneteau et al., A Physiologically Based Pharmacokinetic…, PAGE (2007) | popPK | 9 |  |  | The study reports quantitative PK data (Cmax, AUC) and develops a PBPK model for domperidone in mice, but specific numeric parameter values are not listed in the provided abstract text. |
 | `Corsi_1991.pdf` | Corsi M et al., Pharmacological analysis of 5-hydroxytr…, British journal of pharmaco… (1991) | pd | 4 | [10.1111/j.1476-5381.1991.tb12494.x](https://doi.org/10.1111/j.1476-5381.1991.tb12494.x) | [1797331](https://www.ncbi.nlm.nih.gov/pubmed/1797331) | metadata signals extractable PD data (EC50) |
 | `Etchegoyen_1986.pdf` | Etchegoyen GS et al., Binding and effects of catecholestrogen…, European journal of pharmac… (1986) | pd | 4 | [10.1016/0014-2999(86)90329-8](https://doi.org/10.1016/0014-2999(86)90329-8) | [3021471](https://www.ncbi.nlm.nih.gov/pubmed/3021471) | metadata signals extractable PD data (EC50) |
 | `Kan_2025.pdf` | Kan JY et al., Darunavir inhibits dengue virus replica…, Biochemical pharmacology (2025) | pd | 4 | [10.1016/j.bcp.2025.116839](https://doi.org/10.1016/j.bcp.2025.116839) | [40024350](https://www.ncbi.nlm.nih.gov/pubmed/40024350) | metadata signals extractable PD data (EC50) |
@@ -98,7 +113,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Essa_2012.pdf` | Essa EA et al., Preparation and characterization of dom…, Pakistan journal of pharmac… (2012) | pgx | 5 |  | [23009995](https://www.ncbi.nlm.nih.gov/pubmed/23009995) | metadata signals extractable PGX data (CYP3A4) |
 | `Parkman_2011.pdf` | Parkman HP et al., Domperidone treatment for gastroparesis…, Digestive diseases and scie… (2011) | pgx | 5 | [10.1007/s10620-010-1472-2](https://doi.org/10.1007/s10620-010-1472-2) | [21063774](https://www.ncbi.nlm.nih.gov/pubmed/21063774) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-10-04 13:48 UTC</sub>
+<sub>queue written 2026-12-08 06:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -118,6 +133,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Essa_2012 | not_relevant | 0 | 0 | The paper focuses on formulation development (solid dispersions) to improve dissolution and bioavailability, not on pharmacogenomic effects of gene variants on PK/PD parameters. |
 | popPK | Etchegoyen_1986 | irrelevant | 0 | 0 | no_text gate: only 161 chars of text extracted (&lt; 400) |
 | PD | Etchegoyen_1986 | not_relevant | 0 | 0 | The paper focuses on catecholestrogens and receptor binding in guinea-pig membranes, with no mention of domperidone or its pharmacodynamics. |
+| popPK | Fenneteau_2007_PAGE | relevant | 9 | 2 | The study reports quantitative PK data (Cmax, AUC) and develops a PBPK model for domperidone in mice, but specific numeric parameter values are not listed in the provided abstract text. |
 | popPK | Heykants_1981 | relevant | 10 | 2 | The study reports quantitative PK parameters for domperidone in humans, but specific numeric values for clearance, volume, or rate constants are not present in the provided abstract text. |
 | popPK | Heykants_1981_2 | relevant | 9 | 3 | The study reports quantitative PK parameters (half-lives, model type) for domperidone in rats and dogs, but specific values for clearance, volume, or ka are not fully detailed in the provided abstract text. |
 | PGx | Ioannou_2016 | not_relevant | 0 | 0 | The study is a survey of prescribing practices and drug interactions, not a pharmacogenomic study investigating the effect of genetic variants on domperidone PK/PD. |
@@ -162,4 +178,4 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdomperidone%5D&amp;body=Drug%3A%20domperidone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_domperidone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 13:48 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 01:02 UTC</sub>

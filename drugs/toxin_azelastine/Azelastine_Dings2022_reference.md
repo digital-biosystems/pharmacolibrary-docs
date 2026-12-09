@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Terminal half-life reported as a rate constant, absorption lag as 6.51 days, and volume of distribution as 0.28 mL, causing rejection due to dimensional and physiological implausibility.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q89 unit day−1 (1 / [time]) vs [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Azelastine" model-id="Azelastine_Dings2022_reference" status="rejected" stale="false" population="adults" measured-compound="Azelastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Dings C, Meiser P, Holzer F, Flegel M, Selzer D, Nagy E et al. Pharmacometric Mo
 
 ### Reviewer guidance
 
-**Terminal half-life reported as a rate constant, absorption lag as 6.51 days, and volume of distribution as 0.28 mL, causing rejection due to dimensional and physiological implausibility.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q89 unit day−1 (1 / [time]) vs [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The terminal half-life was assigned a rate constant value of 1.92 day⁻¹, contradicting its definition as a time duration. The absorption lag time of 6.51 days is physiologically improbable for an orally administered drug. The volume of distribution was extracted as 0.28 mL, an unphysiologically small magnitude indicating a unit or scale error. One parameter's reported unit could not be converted to standard SI units, leaving it undefined. Extracted — azelastine: kel 49.9 day−1, tlag 6.51 days, t1/2γ 1.92 day−1, V 0.28 mL, kabs 100 h−1.
+A reported unit could not be converted (t1/2γ and equation variable), so that value has no SI equivalent. Extracted — azelastine: kel 49.9 day−1, tlag 6.51 days, t1/2γ 1.92 day−1, V 0.28 mL, kabs 100 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

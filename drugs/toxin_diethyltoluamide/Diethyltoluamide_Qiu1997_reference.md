@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Household toxins&quot;,&quot;href&quot;:&quot;toxins/HOUS.md&quot;},{&quot;label&quot;:&quot;Diethyltoluamide&quot;,&quot;href&quot;:&quot;drugs/toxin_diethyltoluamide/&quot;},{&quot;label&quot;:&quot;Qiu_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Diethyltoluamide_Qiu1997_reference&quot;,&quot;label&quot;:&quot;Qiu_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Diethyltoluamide_Qiu1997_reference&quot;,&quot;label&quot;:&quot;Qiu_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Diethyltoluamide — `Diethyltoluamide_Qiu1997_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-<div class="pk-model-meta" hidden drug="Diethyltoluamide" model-id="Diethyltoluamide_Qiu1997_reference" status="simulated" stale="false" population="beagle dogs" measured-compound="Diethyltoluamide" parameterization="mechanistic" topology="1C"></div>
+> The model does not reproduce the paper's terminal half-life (paper 2.56, model 1.61).
+
+<div class="pk-model-meta" hidden drug="Diethyltoluamide" model-id="Diethyltoluamide_Qiu1997_reference" status="needs_review" stale="false" population="beagle dogs" measured-compound="Diethyltoluamide" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Qiu H, Jun HW, Tao J. Pharmacokinetics of insect repellent N,N-diethyl-m-toluamide in beagle dogs following intravenous and topical routes of administration. Journal of pharmaceutical sciences 86(4):514–516 (1997).
@@ -29,6 +31,8 @@ Qiu H, Jun HW, Tao J. Pharmacokinetics of insect repellent N,N-diethyl-m-toluami
 <figure class="pk-models-diagram"><img src="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference.svg" alt="Diethyltoluamide_Qiu1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_diethyltoluamide vss_diethyltoluamide cl_diethyltoluamide mrt_diethyltoluamide mat_diethyltoluamide"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +47,7 @@ Qiu H, Jun HW, Tao J. Pharmacokinetics of insect repellent N,N-diethyl-m-toluami
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +57,9 @@ Qiu H, Jun HW, Tao J. Pharmacokinetics of insect repellent N,N-diethyl-m-toluami
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**The model does not reproduce the paper's terminal half-life (paper 2.56, model 1.61).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — diethyltoluamide: t1/2z 2.56 h, Vss 6.21 L/kg, CL 2.66 L/h/kg, MRT 2.34 h, MAT 2.05 h.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -118,14 +122,16 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=Diethyltoluamide) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Diethyltoluamide) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 2.56 | 1.606 | 0.6275 | reported 2.56 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -141,13 +147,13 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_modelica.zip" download>Diethyltoluamide_Qiu1997_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_modelica.zip" download>Diethyltoluamide_Qiu1997_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_fmi.zip" download>Diethyltoluamide_Qiu1997_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_matlab.zip" download>Diethyltoluamide_Qiu1997_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_matlab.zip" download>Diethyltoluamide_Qiu1997_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_matlab_simbio.zip" download>Diethyltoluamide_Qiu1997_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_sbml.zip" download>Diethyltoluamide_Qiu1997_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_cellml.zip" download>Diethyltoluamide_Qiu1997_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_sbml.zip" download>Diethyltoluamide_Qiu1997_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_cellml.zip" download>Diethyltoluamide_Qiu1997_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_diethyltoluamide/Diethyltoluamide_Qiu1997_reference/Diethyltoluamide_Qiu1997_reference_nlmixr2.zip" download>Diethyltoluamide_Qiu1997_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -167,7 +173,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 5.172e-05 | m3/s |
 | input | model | `VdPerKg` | 0.00621 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

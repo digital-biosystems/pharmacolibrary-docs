@@ -21,7 +21,7 @@ Doravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| doravirine | parent | 425.749 | C17H11ClF3N5O3 | DrugBank | [58460047](https://pubchem.ncbi.nlm.nih.gov/compound/58460047) | Thoueille_2024 |
+| doravirine | parent | 425.749 | C17H11ClF3N5O3 | DrugBank | [58460047](https://pubchem.ncbi.nlm.nih.gov/compound/58460047) | Bukkems_2022, Thoueille_2024, Vaddady_2020 |
 
 ## Start here
 
@@ -33,7 +33,10 @@ Doravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states maternal_reservoir, maternal_placenta,…</sub> | [Bukkems_2022_nlmixr2lib_placentaperfusion](drugs/drug_doravirine/Doravirine_Bukkems2022_nlmixr2lib_placentaperfusion.md) | — | nonlinear / manual (no model) | 0 | Bukkems (2022) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states maternal_reservoir, maternal_placenta,…</sub> | [↳ nlmixr2lib_placentaperfusion_closedopen](drugs/drug_doravirine/Doravirine_Bukkems2022_nlmixr2lib_placentaperfusion_closedop.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_cmax</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Thoueille_2024_reference](drugs/drug_doravirine/Doravirine_Thoueille2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 (+1 cov.) | Thoueille P et al., Population pharmacokinetic analysis of…, British journal of clinical… (2024) | [10.1111/bcp.15975](https://doi.org/10.1111/bcp.15975) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_DORAVI…</sub> | [Vaddady_2020_nlmixr2lib](drugs/drug_doravirine/Doravirine_Vaddady2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Vaddady P et al., Population Pharmacokinetic and Pharmaco…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.00590-20](https://doi.org/10.1128/AAC.00590-20) |
 
 ## Pharmacodynamics (PD)
 
@@ -41,6 +44,18 @@ Doravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Yee_2019_proportion_of_individuals_achieving_50_copies_ml](drugs/drug_doravirine/pd_Yee_2019_proportion_of_individuals_achieving_50_copies_ml.md) | proportion of individuals achieving &lt;50 copies/ml ← doravirine · categorical (graded) response model | — | Yee KL et al., Population Pharmacokinetics of Doraviri…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.02502-18](https://doi.org/10.1128/AAC.02502-18) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Yee_2019_virologic_failure](drugs/drug_doravirine/pd_Yee_2019_virologic_failure.md) | virologic failure ← doravirine · categorical (graded) response model | — | Yee KL et al., Population Pharmacokinetics of Doraviri…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.02502-18](https://doi.org/10.1128/AAC.02502-18) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=doravirine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +69,13 @@ Doravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:00 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 1,805/84 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
+| 2026-12-07 12:00 | 0:00 | 4/0/0 | 2/0/0 | 0/0/0 | 1,805/84 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 11 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

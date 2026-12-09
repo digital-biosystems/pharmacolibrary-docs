@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 150 mg oral (L01EB02)",
+ "model_id": "Erlotinib_Takeda2020_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3934357
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.583333333333333e-07,
+  "F": 1.0,
+  "MM": 0.3934357,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00019142857142857142,
+  "VdpPerKg": 0.006514285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00015,
+  "k12": 2.2083333333333335e-06,
+  "k21": 2.2083333333333335e-06,
+  "ka": 4.5833333333333334e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 9415.713320126963
+ },
+ "reference_peaks": {
+  "C_central": 0.00151546390984719
+ },
+ "stop_time": 122400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

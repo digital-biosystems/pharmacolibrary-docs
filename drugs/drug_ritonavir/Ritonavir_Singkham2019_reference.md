@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;ritonavir&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/&quot;},{&quot;label&quot;:&quot;Singkham_2019_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ritonavir_Chen2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Chen2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Dumond2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dumond_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Dumond2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Kappelhoff2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kappelhoff_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Kappelhoff2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_MartinSuarez2009_reference&quot;,&quot;label&quot;:&quot;MartinSuarez_2009_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_MartinSuarez2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Tsirizani2024_reference&quot;,&quot;label&quot;:&quot;Tsirizani_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Tsirizani2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chupradit_2022_PAGE_CL_F&quot;,&quot;label&quot;:&quot;Chupradit_2022_PAGE \u00b7 CL/F&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/pd_Chupradit_2022_PAGE_CL_F.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ritonavir — `Ritonavir_Singkham2019_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
 
-<div class="pk-model-meta" hidden drug="ritonavir" model-id="Ritonavir_Singkham2019_reference" status="extracted" stale="false" population="Thai adult HIV-infected patients" measured-compound="atazanavir" parameterization="apparent" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="ritonavir" model-id="Ritonavir_Singkham2019_reference" status="needs_review" stale="false" population="Thai adult HIV-infected patients" measured-compound="atazanavir" parameterization="apparent" topology="general_linear"></div>
 
 ## Citation
 Noppaket Singkham, Richard C Brundage, Angela K Birnbaum, Anchalee Avihingsanon, Narukjaporn Thammajaruk, Kiat Ruxrungtham et al. Pharmacogenetics-Based Population Pharmacokinetic Analysis for Dosing Optimization of Ritonavir-Boosted Atazanavir in Thai adult HIV-Infected Patients. PAGE 28 (2019) (2019).
@@ -21,12 +22,14 @@ Noppaket Singkham, Richard C Brundage, Angela K Birnbaum, Anchalee Avihingsanon,
 
 ## Model
 
-**Structure:** general linear; no model was built for this record.  
+**Structure:** 1-compartment general linear model (non-mammillary edges) — template `PK_General_Linear`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 3 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_atazanavir v_f_atazanavir kabs_atazanavir"></div>
 
 | label | parameter | value | unit |
@@ -37,9 +40,13 @@ Noppaket Singkham, Richard C Brundage, Angela K Birnbaum, Anchalee Avihingsanon,
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +56,13 @@ Noppaket Singkham, Richard C Brundage, Angela K Birnbaum, Anchalee Avihingsanon,
 
 ### Reviewer guidance
 
+**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+
+The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is ritonavir's own; they describe atazanavir. Extracted — atazanavir: CL/F 7.39 L/h, V/F 76 L, kabs 1.64 h–1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has atazanavir, ritonavir, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -73,6 +84,10 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | Ctrough | Q37 | exact |
 
 ## Departures & gaps
+
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
 - covariate cyp3a5 for CL/F from footnote/prose kept as documentation only (['Singkham_2019_PAGE:abstract'])
@@ -136,6 +151,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C9_phys_window_Q27 | pass | clearance within physiological range | 7.39 L/h | ['Singkham_2019_PAGE:abstract'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 76 L | ['Singkham_2019_PAGE:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=atazanavir) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.333 (3 of 9 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (3 of 9 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -150,19 +178,36 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_modelica.zip" download>Ritonavir_Singkham2019_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_matlab.zip" download>Ritonavir_Singkham2019_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_matlab_simbio.zip" download>Ritonavir_Singkham2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_sbml.zip" download>Ritonavir_Singkham2019_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_cellml.zip" download>Ritonavir_Singkham2019_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ritonavir/Ritonavir_Singkham2019_reference/Ritonavir_Singkham2019_reference_nlmixr2.zip" download>Ritonavir_Singkham2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
+
+## How to cite
+
+**Source paper** (the parameters are its): Noppaket Singkham, Richard C Brundage, Angela K Birnbaum, Anchalee Avihingsanon, Narukjaporn Thammajaruk, Kiat Ruxrungtham et al. Pharmacogenetics-Based Population Pharmacokinetic Analysis for Dosing Optimization of Ritonavir-Boosted Atazanavir in Thai adult HIV-Infected Patients. PAGE 28 (2019) (2019).
+
+**This record:** Pharmacolibrary, model `Ritonavir_Singkham2019_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_ritonavir/Ritonavir_Singkham2019_reference>
+
+```bibtex
+@misc{pharmacolibrary_RitonavirSingkham2019reference,
+  title  = {{Pharmacolibrary model Ritonavir_Singkham2019_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_ritonavir/Ritonavir_Singkham2019_reference},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+_Browser simulation unavailable: no shared WebAssembly template. The **Models** tab provides the record-specific FMI archive._
 
 <div class="pk-tab-end"></div>
 

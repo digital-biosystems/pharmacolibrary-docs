@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G04B&quot;,&quot;href&quot;:&quot;atc/G04B.md&quot;},{&quot;label&quot;:&quot;mirabegron&quot;,&quot;href&quot;:&quot;drugs/drug_mirabegron/&quot;},{&quot;label&quot;:&quot;RiberaArmengol_2022_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mirabegron_RiberaArmengol2023_reference&quot;,&quot;label&quot;:&quot;RiberaArmengol_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q95 unit h-1 (1 / [time]) vs [time].
 
 <div class="pk-model-meta" hidden drug="mirabegron" model-id="Mirabegron_RiberaArmengol2022_reference" status="rejected" stale="false" population="patients receiving oral mirabegron (spinal cord injury, pediatric, healthy)" measured-compound="mirabegron" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +53,13 @@ Mar Ribera Armengol, Michael J. Chappell. A perspective on the kinetics of the o
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q95 unit h-1 (1 / [time]) vs [time].**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — mirabegron: t1/2ka 0.75 h-1, λ2 2.26 h-1, A3 0.88 h-1, kcomp 0.25 h-1, kel 0.095 h-1, V 3.5 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[ka1].parameter_id`: this record has Q95, the second reading Q49; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

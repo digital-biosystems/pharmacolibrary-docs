@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit L/h ([length] ** 3 / [time]) vs [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="daratumumab" model-id="Daratumumab_Dosne2022_reference" status="rejected" stale="false" population="adults with relapsed or refractory multiple myeloma" measured-compound="daratumumab" parameterization="mechanistic" topology="2C"></div>
 
@@ -55,9 +55,13 @@ Anne-Gaelle Dosne, Xia Li, Man Melody Luo, Ivo Nnane, Tobias Kampfenkel, Robin C
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit L/h ([length] ** 3 / [time]) vs [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — daratumumab: CL 0.00432 L/h, V1 4.36 L, V2 2.8 L/h, Q 0.00814 L/h, kabs 0.012 h-1, Vmax 1.47 mg/h, kexcr 0.000282 h-1, Km 3.81 μg/mL, … (+1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of kdes: this record has 0.000282, the second reading none. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

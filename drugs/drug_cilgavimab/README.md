@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J06B&quot;,&quot;href&quot;:&quot;atc/J06B.md&quot;},{&quot;label&quot;:&quot;Cilgavimab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cilgavimab_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cilgavimab_Clegg2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Clegg_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/Cilgavimab_Clegg2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cilgavimab_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Cilgavimab
 
@@ -16,14 +16,23 @@ Cilgavimab is an antiviral monoclonal antibody used to treat certain viral infec
 
 ## Start here
 
-> **Li_2025_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md?tab=Simulation) · [record](drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md)
+> **Clegg_2024_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> Mixed prophylaxis and treatment populations: healthy adults (three phase I studies and one Chinese phase II study), adults at increased risk of inadequate response to COVID-19 vaccination or of SARS-CoV-2 exposure (PROVENT), adults exposed to SARS-CoV-2 within 8 days (STORM CHASER), and outpatients, n = 4940. [Run it in the simulator](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Clegg_2024 · CL</text><circle cx="306.4" cy="30.0" r="4" fill="#ef6c00"><title>Clegg_2024 · CL: 0.00215 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Li_2025 · CL/F</text><circle cx="304.3" cy="46.0" r="4" fill="#ef6c00"><title>Li_2025 · CL/F: 0.002121 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2025 · V</text><circle cx="418.6" cy="30.0" r="4" fill="#ef6c00"><title>Li_2025 · V: 4.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Clegg_2024 · V1</text><circle cx="381.3" cy="46.0" r="4" fill="#ef6c00"><title>Clegg_2024 · V1: 3.52 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_nlmixr2lib_auc</sub> | [Clegg_2024_nlmixr2lib](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Clegg LE et al., Accelerating therapeutics development d…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01587-23](https://doi.org/10.1128/aac.01587-23) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ azd7442](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_azd7442.md) | — | 1-compartment (no model) | 2 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ cilgavimab](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_cilgavimab.md) | — | 1-compartment (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Li_2025_reference](drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Li N et al., Safety, Tolerability, and Pharmacokinet…, Clinical pharmacology in dr… (2025) | [10.1002/cpdd.1583](https://doi.org/10.1002/cpdd.1583) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Bender_2025_tixagevimab_cilgavimab_im_placebo](drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo.md) | — | general linear (no model) | 3 | Bender Ignacio RA et al., Tixagevimab/cilgavimab or placebo for C…, iScience (2025) | [10.1016/j.isci.2025.111938](https://doi.org/10.1016/j.isci.2025.111938) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ tixagevimab_cilgavimab_im_t_c_im](drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_t_c_im.md) | — | general linear (no model) | 0 |  |  |
@@ -31,8 +40,6 @@ Cilgavimab is an antiviral monoclonal antibody used to treat certain viral infec
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ tixagevimab_cilgavimab_iv_placebo](drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_iv_placebo.md) | — | general linear (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ tixagevimab_cilgavimab_iv_t_c_iv](drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_iv_t_c_iv.md) | — | general linear (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ tixagevimab_cilgavimab_iv_total](drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_iv_total.md) | — | general linear (no model) | 0 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Clegg_2024_azd7442](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_azd7442.md) | — | 1-compartment (no model) | 2 | Clegg LE et al., Accelerating therapeutics development d…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01587-23](https://doi.org/10.1128/aac.01587-23) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ cilgavimab](drugs/drug_cilgavimab/Cilgavimab_Clegg2024_cilgavimab.md) | — | 1-compartment (no model) | 2 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -41,6 +48,15 @@ Cilgavimab is an antiviral monoclonal antibody used to treat certain viral infec
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gidari_2024_inhibition_20A_EU1](drugs/drug_cilgavimab/pd_Gidari_2024_inhibition_20A_EU1.md) | viral inhibition (plaque reduction, % of inhibition) — 20A.EU1 strain ← tixagevimab/cilgavimab · direct sigmoid Emax (Hill) effect | — | Gidari A et al., Tixagevimab/Cilgavimab: Still a Valid P…, Viruses (2024) | [10.3390/v16030354](https://doi.org/10.3390/v16030354) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gidari_2024_inhibition_EG_5](drugs/drug_cilgavimab/pd_Gidari_2024_inhibition_EG_5.md) | viral inhibition (plaque reduction, % of inhibition) — EG.5 strain ← tixagevimab/cilgavimab · direct sigmoid Emax (Hill) effect | — | Gidari A et al., Tixagevimab/Cilgavimab: Still a Valid P…, Viruses (2024) | [10.3390/v16030354](https://doi.org/10.3390/v16030354) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Stadler_2023_efficacy](drugs/drug_cilgavimab/pd_Stadler_2023_efficacy.md) | Protection from symptomatic COVID-19 infection ← cilgavimab/tixagevimab (total antibody concentration as fold of in vitro IC50) · direct sigmoid Emax (Hill) effect | — | Stadler E et al., Monoclonal antibody levels and protecti…, Nature communications (2023) | [10.1038/s41467-023-40204-1](https://doi.org/10.1038/s41467-023-40204-1) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cilgavimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +70,13 @@ Cilgavimab is an antiviral monoclonal antibody used to treat certain viral infec
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 05:54 | 0:01 | 1/8/0 | 2/1/0 | 0/0/0 | 3,580/30 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
+| 2026-12-07 05:54 | 0:01 | 2/8/0 | 2/1/0 | 0/0/0 | 3,580/30 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 51 matched, 44 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 9  ·  extracted 0  ·  needs review 1  ·  rejected 8  ·  stale 0
+- **records:** 10  ·  extracted 0  ·  needs review 2  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

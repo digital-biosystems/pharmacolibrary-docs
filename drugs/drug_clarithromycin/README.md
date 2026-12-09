@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;clarithromycin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Singh_2025_RLU&quot;,&quot;label&quot;:&quot;Singh_2025 \u00b7 RLU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clarithromycin/pd_Singh_2025_RLU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clarithromycin_Shah2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Shah_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clarithromycin/Clarithromycin_Shah2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Singh_2025_RLU&quot;,&quot;label&quot;:&quot;Singh_2025 \u00b7 RLU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clarithromycin/pd_Singh_2025_RLU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # clarithromycin
 
@@ -21,13 +21,27 @@ Clarithromycin is a macrolide antibiotic used to treat infections such as pneumo
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| clarithromycin | parent | 747.953 | C38H69NO13 | DrugBank | [84029](https://pubchem.ncbi.nlm.nih.gov/compound/84029) | Shah_2025 |
+| clarithromycin | parent | 747.953 | C38H69NO13 | DrugBank | [84029](https://pubchem.ncbi.nlm.nih.gov/compound/84029) | Abduljalil_2009, Shah_2025 |
+
+## Start here
+
+> **Shah_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Critical illness requiring intensive care. Infection sources were chest (14), ear/nose/throat (2), skin (1), central nervous system (1), gastrointestinal (1) and unknown (1); participants could have more than one source. Median APACHE II 20 points (IQR 16-23, range 0-28), n = 19. [Run it in the simulator](drugs/drug_clarithromycin/Clarithromycin_Shah2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_clarithromycin/Clarithromycin_Shah2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Shah_2025 · CL</text><circle cx="509.3" cy="30.0" r="4" fill="#66bb6a"><title>Shah_2025 · CL: 8.17 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Shah_2025 · CL ·/kg</text><circle cx="509.3" cy="46.0" r="4" fill="#ef6c00"><title>Shah_2025 · CL ·/kg: 8.17 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Shah_2025 · V ·/kg</text><circle cx="333.5" cy="30.0" r="4" fill="#ef6c00"><title>Shah_2025 · V ·/kg: 25.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Shah_2025 · V1</text><circle cx="333.5" cy="46.0" r="4" fill="#66bb6a"><title>Shah_2025 · V1: 25.7 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Shah_2025_reference](drugs/drug_clarithromycin/Clarithromycin_Shah2025_reference.md) | held back | 2-compartment, IV | 3 | Shah RV et al., Intravenous Clarithromycin in Criticall…, Antibiotics (Basel, Switzer… (2025) | [10.3390/antibiotics14060559](https://doi.org/10.3390/antibiotics14060559) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Shah_2025_nlmixr2lib](drugs/drug_clarithromycin/Clarithromycin_Shah2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Shah RV et al., Intravenous Clarithromycin in Criticall…, Antibiotics (Basel, Switzer… (2025) | [10.3390/antibiotics14060559](https://doi.org/10.3390/antibiotics14060559) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [↳ reference](drugs/drug_clarithromycin/Clarithromycin_Shah2025_reference.md) | held back | 2-compartment, IV | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, central_ohcla</sub> | [Abduljalil_2009_nlmixr2lib](drugs/drug_clarithromycin/Clarithromycin_Abduljalil2009_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Abduljalil K et al., Modeling the autoinhibition of clarithr…, Antimicrobial agents and ch… (2009) | [10.1128/AAC.01193-08](https://doi.org/10.1128/AAC.01193-08) |
 
 ## Pharmacodynamics (PD)
 
@@ -37,6 +51,24 @@ Clarithromycin is a macrolide antibiotic used to treat infections such as pneumo
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Villani_2023_PAGE_bacterial_growth](drugs/drug_clarithromycin/pd_Villani_2023_PAGE_bacterial_growth.md) | bacterial growth ← clarithromycin · disease-progression model | — | Umberto Villani et al., Model-based rationale for the in vitro…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Villani_2023_PAGE_bacterial_killing](drugs/drug_clarithromycin/pd_Villani_2023_PAGE_bacterial_killing.md) | bacterial killing ← clarithromycin · direct sigmoid Emax (Hill) effect | — | Umberto Villani et al., Model-based rationale for the in vitro…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Zhang_2023_rGr](drugs/drug_clarithromycin/pd_Zhang_2023_rGr.md) | cell growth rate ← clarithromycin · direct sigmoid Emax (Hill) effect | — | Zhang Q et al., The influence of pH and dissolved organ…, The Science of the total en… (2023) | [10.1016/j.scitotenv.2023.166781](https://doi.org/10.1016/j.scitotenv.2023.166781) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=clarithromycin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate, `SLC22A7` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `SLC22A7` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: KCNH2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +82,13 @@ Clarithromycin is a macrolide antibiotic used to treat infections such as pneumo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:40 | 0:00 | 1/0/0 | 4/0/0 | 0/0/0 | 1,163/67 | einfracz / qwen3.8-27b | 20 | 4/16 | 19/1 | 0 |
+| 2026-12-08 05:14 | 0:01 | 3/0/0 | 4/0/0 | 0/0/0 | 2,668/30 | einfracz / qwen3.8-27b | 20 | 4/16 | 19/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 714 matched, 75 returned
 - **screened:** 15  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -87,7 +119,7 @@ _21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Zambon_2007.pdf` | Zambon CF et al., Clarithromycin resistance, tumor necros…, Journal of gastrointestinal… (2007) | pgx | 5 | [10.1007/s11605-007-0246-4](https://doi.org/10.1007/s11605-007-0246-4) | [17846855](https://www.ncbi.nlm.nih.gov/pubmed/17846855) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-12-07 17:40 UTC</sub>
+<sub>queue written 2026-12-07 22:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -136,6 +168,9 @@ _21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Methaneethorn_2014 | relevant | 8 | 0 | The paper describes a compartmental PK model for clarithromycin (parent-metabolite) in humans, but no numeric parameter values are provided in the evidence. |
 | PGx | Methaneethorn_2014 | not_relevant | 0 | 0 | The paper models a drug-drug interaction between simvastatin and clarithromycin, not a pharmacogenomic effect of a gene variant on clarithromycin's PK/PD. |
 | PGx | Miyamoto_2016 | not_relevant | 0 | 0 | The paper analyzes H. pylori genotypes associated with clarithromycin resistance, not human pharmacogenomic variants affecting drug PK/PD. |
+| popPK | Moj_2014_PAGE | irrelevant | 2 | 0 | This is a conference poster abstract describing a PBPK model development without providing any specific quantitative PK parameter values (e.g., clearance, volume, half-life) in the text. |
+| popPK | Moj_2015_PAGE | relevant | 7 | 3 | The paper reports quantitative PK parameters (AUC, Cmax, half-life) for clarithromycin in a PBPK modeling study, but the specific numeric values are described only as percentage increases relative to a reference rather than absolute values, and no input PK parameters are provided. |
+| popPK | Musther_2015_PAGE | irrelevant | 1 | 0 | This is a PBPK modeling validation poster focusing on sampling site predictions (Cmax) rather than reporting specific disposition parameter values (CL, V) for clarithromycin. |
 | PGx | Nakade_2008 | not_relevant | 0 | 0 | The study examines a drug-drug interaction (clarithromycin inhibiting pranlukast metabolism) in a general population, not a pharmacogenomic effect of a gene variant on clarithromycin's PK/PD. |
 | PGx | Ngeyvijit_2023 | not_relevant | 0 | 0 | The paper describes a drug-drug interaction (clarithromycin inhibiting colchicine metabolism) rather than a pharmacogenomic effect of a gene variant on clarithromycin's PK/PD. |
 | popPK | Ngo_2022_PAGE | irrelevant | 0 | 0 | The study focuses on the PBPK model for tegoprazan, with clarithromycin used only as a co-administered CYP3A4 inhibitor to predict drug-drug interactions, not as the subject drug for PK parameter estimation. |

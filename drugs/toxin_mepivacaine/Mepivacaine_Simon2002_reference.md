@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Mepivacaine&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/&quot;},{&quot;label&quot;:&quot;Simon_2002 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mepivacaine_Burm1997_reference&quot;,&quot;label&quot;:&quot;Burm_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Burm1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Copeland2008_reference&quot;,&quot;label&quot;:&quot;Copeland_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Duan2017_reference&quot;,&quot;label&quot;:&quot;Duan_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Duan2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Mather1991_reference&quot;,&quot;label&quot;:&quot;Mather_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Mather1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Simon2002_reference&quot;,&quot;label&quot;:&quot;Simon_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mepivacaine_Burm1997_reference&quot;,&quot;label&quot;:&quot;Burm_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Burm1997_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Copeland2008_reference&quot;,&quot;label&quot;:&quot;Copeland_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Duan2017_reference&quot;,&quot;label&quot;:&quot;Duan_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Duan2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Mather1991_reference&quot;,&quot;label&quot;:&quot;Mather_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Mather1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Simon2002_reference&quot;,&quot;label&quot;:&quot;Simon_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax).
+> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Mepivacaine" model-id="Mepivacaine_Simon2002_reference" status="needs_review" stale="false" population="patients undergoing axillary brachial plexus anaesthesia" measured-compound="Mepivacaine" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,11 +58,11 @@ Simon MA, Vree TB, Gielen MJ, Booij LH, Lagerwerf AJ. Similar motor block effect
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax).**
+**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUCt, AUC and Cmax), so that value has no SI equivalent. None of the extracted parameters is mepivacaine's own; they describe MEGX and Lidocaine. Extracted — MEGX: AUCt 2.22 mg h L^-1, AUC 0.67 mg h L^-1, AUC ratio 13; Lidocaine: t1/2ka 0.7 h, t1/2β 2.36 h, MRT 5.32 h, tmax 2.31 h, Cmax 0.32 mg L^-1.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -161,8 +161,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Mepivacaine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9954 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9954 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 2.87 | 0.9954 |  | unresolved concentration unit (exp 'mg l -1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.32 | 0.9954 |  | unresolved concentration unit (exp 'mg l -1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.89 | 0.9954 |  | unresolved concentration unit (exp 'mg l -1', sim 'kg/m3') |
@@ -178,39 +179,39 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T1_t_half_alpha | reference | skipped | 9.95 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 23.9 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 0.63 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped |  | 2.361 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 2.361 |  | non-numeric value |
-| T1_t_half_beta | reference | fail | 0.06667 | 2.361 | 35.41 | min→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 2.86 | 2.361 | 0.8255 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 2.86 | 2.361 | 0.8255 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 4.78 | 2.361 | 0.4939 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 2.86 | 2.361 | 0.8255 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 4.78 | 2.361 | 0.4939 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.361 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 0.14 | 2.361 | 16.86 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.7 | 2.361 | 3.373 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.78 | 2.361 | 0.4939 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.14 | 2.361 | 16.86 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.064 | 2.361 | 36.89 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.7 | 2.361 | 3.373 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.2 | 2.361 | 1.967 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.79 | 2.361 | 2.988 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.36 | 2.361 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.48 | 2.361 | 1.595 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.48 | 2.361 | 0.3643 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.9 | 2.361 | 0.8141 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.8 | 2.361 | 0.4918 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.43 | 0.0481 | 0.1119 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.31 | 0.0481 | 0.0208 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.41 | 0.0481 | 0.1173 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.43 | 0.0481 | 0.1119 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.41 | 0.0481 | 0.1173 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.31 | 0.0481 | 0.0208 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3.19 | 0.0481 | 0.0151 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.86 | 0.0481 | 0.0259 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.43 | 0.0481 | 0.1119 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.41 | 0.0481 | 0.1173 | h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 2.361 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 2.361 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 0.06667 | 2.361 | 35.41 | reported 4.0 min→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.86 | 2.361 | 0.8255 | reported 2.86 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.86 | 2.361 | 0.8255 | reported 2.86 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4.78 | 2.361 | 0.4939 | reported 4.78 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.86 | 2.361 | 0.8255 | reported 2.86 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4.78 | 2.361 | 0.4939 | reported 4.78 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.361 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.14 | 2.361 | 16.86 | reported 0.14 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.7 | 2.361 | 3.373 | reported 0.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.78 | 2.361 | 0.4939 | reported 4.78 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.14 | 2.361 | 16.86 | reported 0.14 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.064 | 2.361 | 36.89 | reported 0.064 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.7 | 2.361 | 3.373 | reported 0.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.2 | 2.361 | 1.967 | reported 1.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.79 | 2.361 | 2.988 | reported 0.79 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.36 | 2.361 | 1 | reported 2.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.48 | 2.361 | 1.595 | reported 1.48 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.48 | 2.361 | 0.3643 | reported 6.48 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.9 | 2.361 | 0.8141 | reported 2.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.8 | 2.361 | 0.4918 | reported 4.8 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.43 | 0.0481 | 0.1119 | reported 0.43 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.31 | 0.0481 | 0.0208 | reported 2.31 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.41 | 0.0481 | 0.1173 | reported 0.41 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.43 | 0.0481 | 0.1119 | reported 0.43 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.41 | 0.0481 | 0.1173 | reported 0.41 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.31 | 0.0481 | 0.0208 | reported 2.31 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3.19 | 0.0481 | 0.0151 | reported 3.19 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.86 | 0.0481 | 0.0259 | reported 1.86 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.43 | 0.0481 | 0.1119 | reported 0.43 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.41 | 0.0481 | 0.1173 | reported 0.41 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -226,13 +227,13 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_modelica.zip" download>Mepivacaine_Simon2002_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_modelica.zip" download>Mepivacaine_Simon2002_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_fmi.zip" download>Mepivacaine_Simon2002_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_matlab.zip" download>Mepivacaine_Simon2002_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_matlab.zip" download>Mepivacaine_Simon2002_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_sbml.zip" download>Mepivacaine_Simon2002_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_cellml.zip" download>Mepivacaine_Simon2002_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_sbml.zip" download>Mepivacaine_Simon2002_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_cellml.zip" download>Mepivacaine_Simon2002_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference/Mepivacaine_Simon2002_reference_nlmixr2.zip" download>Mepivacaine_Simon2002_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

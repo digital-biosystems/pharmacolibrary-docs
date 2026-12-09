@@ -123,12 +123,13 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9976 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 9.29 | 5.29 | 0.5694 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 5.29 | 5.29 | 1 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.05411 |  | non-numeric value |
-| T1_tmax | reference | fail | 1.98 | 0.05411 | 0.0273 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3.86 | 0.05411 | 0.014 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9976 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 9.29 | 5.29 | 0.5694 | reported 9.29 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 5.29 | 5.29 | 1 | reported 5.29 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.05411 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1.98 | 0.05411 | 0.0273 | reported 1.98 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3.86 | 0.05411 | 0.014 | reported 3.86 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

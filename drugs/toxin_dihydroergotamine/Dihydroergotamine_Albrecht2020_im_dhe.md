@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Percent values for AUC metrics were incorrectly mapped to concentration-time parameters, creating a dimensional mismatch with the required mass-time-length units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit % (dimensionless) vs [mass] * [time] / [length] ** 3; Q17 unit % (dimensionless) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Albrecht2020_im_dhe" status="rejected" stale="false" population="Healthy Adult Subjects" measured-compound="Dihydroergotamine" parameterization="apparent" topology="1C"></div>
 
@@ -57,11 +57,11 @@ Albrecht D, Iwashima M, Dillon D, Harris S, Levy J. A Phase 1, Randomized, Open-
 
 ### Reviewer guidance
 
-**Percent values for AUC metrics were incorrectly mapped to concentration-time parameters, creating a dimensional mismatch with the required mass-time-length units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit % (dimensionless) vs [mass] * [time] / [length] ** 3; Q17 unit % (dimensionless) vs [mass] * [time] / [length] ** 3.**
 
-The record lists 19% and 16% as the values for AUC0-2h and AUC0-inf respectively, despite these parameters requiring concentration-time area units. The source data labels indicate these percentages represent the coefficient of variation rather than the actual exposure values. Consequently, the model cannot convert these dimensionless percentages into the necessary physical units for simulation. Extracted — dihydroergotamine: Cmax 3.37e+03 pg/mL, AUCt 1.36e+03 h*pg/mL, AUC 19 %, AUC∞ 16 %, t1/2z 11 h, CL/F 75 L/h, V/F 1.2e+03 L.
+A reported unit could not be converted (AUCt, AUC and AUC∞), so that value has no SI equivalent. Extracted — dihydroergotamine: Cmax 3.37e+03 pg/mL, AUCt 1.36e+03 h*pg/mL, AUC 19 %, AUC∞ 16 %, t1/2z 11 h, CL/F 75 L/h, V/F 1.2e+03 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

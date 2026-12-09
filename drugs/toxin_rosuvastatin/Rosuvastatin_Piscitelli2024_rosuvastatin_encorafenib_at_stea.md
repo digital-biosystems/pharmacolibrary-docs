@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record stores the midpoint 3.97 L/h for rosuvastatin clearance instead of the reported range, compromising parameter accuracy for the N=12 population.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Piscitelli2024_rosuvastatin_encorafenib_at_stea" status="needs_review" stale="false" population="evaluable PK population (N=12)" measured-compound="Rosuvastatin" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ Piscitelli J, Reddy MB, Wollenberg L, Del Frari L, Gong J, Wood L et al. Clinica
 
 ### Reviewer guidance
 
-**The record stores the midpoint 3.97 L/h for rosuvastatin clearance instead of the reported range, compromising parameter accuracy for the N=12 population.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The clearance parameter for rosuvastatin is recorded as 3.97 L/h, which is flagged as a midpoint derived from a range printed in the paper rather than a specific fitted value. This substitution obscures the true variability or uncertainty reported in the source literature for this population pharmacokinetic study. Extracted — rosuvastatin: t1/2z 2.5 h, CL 3.97 L/h, V 24.7 L, kabs 2.09 h−1.
+Extracted — rosuvastatin: t1/2z 2.5 h, CL 3.97 L/h, V 24.7 L, kabs 2.09 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

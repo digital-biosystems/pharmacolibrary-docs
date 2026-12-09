@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Nordiazepam&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/&quot;},{&quot;label&quot;:&quot;Wang_2022 \u00b7 og&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nordiazepam_Greenblatt1988_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Greenblatt1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Malgorn2004_reference&quot;,&quot;label&quot;:&quot;Malgorn_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Malgorn2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Norman1981_reference&quot;,&quot;label&quot;:&quot;Norman_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Norman1981_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Wang2022_nordiazepam&quot;,&quot;label&quot;:&quot;Wang_2022_nordiazepam&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Wang2022_nordiazepam.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Wang2022_og&quot;,&quot;label&quot;:&quot;Wang_2022_og&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Wang2022_og.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Nordiazepam_Wilensky1978_reference&quot;,&quot;label&quot;:&quot;Wilensky_1978_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Wilensky1978_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nordiazepam_Greenblatt1988_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Greenblatt1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Malgorn2004_reference&quot;,&quot;label&quot;:&quot;Malgorn_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Malgorn2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Norman1981_reference&quot;,&quot;label&quot;:&quot;Norman_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Norman1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Wang2022_nordiazepam&quot;,&quot;label&quot;:&quot;Wang_2022_nordiazepam&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Wang2022_nordiazepam.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nordiazepam_Wang2022_og&quot;,&quot;label&quot;:&quot;Wang_2022_og&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Wang2022_og.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Nordiazepam_Wilensky1978_reference&quot;,&quot;label&quot;:&quot;Wilensky_1978_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nordiazepam/Nordiazepam_Wilensky1978_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 120, model 536); the model does not reproduce the paper's time of the peak (tmax).
+> The model does not reproduce the paper's terminal half-life (paper 120, model 536); the model does not reproduce the paper's time of the peak (tmax) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Nordiazepam" model-id="Nordiazepam_Wang2022_og" status="needs_review" stale="false" population="healthy Chinese adult volunteers" measured-compound="nordiazepam" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,13 +56,13 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 120, model 536); the model does not reproduce the paper's time of the peak (tmax).**
+**The model does not reproduce the paper's terminal half-life (paper 120, model 536); the model does not reproduce the paper's time of the peak (tmax) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — nordiazepam: AUCt 1.66e+04 µg/L*h, t1/2z 536 h, tmax 166 h, Cmax 102 µg/L.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which molecule was measured: this record has nordiazepam, the second reading diazepam. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -147,14 +147,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9999 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 536.4 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 119.6 | 536.4 | 4.486 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 310.6 | 536.4 | 1.727 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 200.2 | 536.4 | 2.68 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 536.4 | 536.4 | 1 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | fail | 11 | 0.1833 | 0.0167 | h→SI vs simulated h |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.875 (7 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | cross-check contradicted by a second reader: verdict disputed; agreement 0.875 (7 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.9999 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 536.4 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 119.6 | 536.4 | 4.486 | reported 119.58 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 310.6 | 536.4 | 1.727 | reported 310.58 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 200.2 | 536.4 | 2.68 | reported 200.17 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 536.4 | 536.4 | 1 | reported 536.44 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 11 | 0.1833 | 0.0167 | reported 11.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

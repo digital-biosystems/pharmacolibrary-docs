@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;asparaginase&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/&quot;},{&quot;label&quot;:&quot;Sassen_2017 \u00b7 median&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Asparaginase_Borghorst2012_reference&quot;,&quot;label&quot;:&quot;Borghorst_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Borghorst2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Asparaginase_Sassen2017_estimate&quot;,&quot;label&quot;:&quot;Sassen_2017_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Sassen2017_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Asparaginase_Sassen2017_median&quot;,&quot;label&quot;:&quot;Sassen_2017_median&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Sassen2017_median.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Hoeben_2026_TV&quot;,&quot;label&quot;:&quot;Hoeben_2026 \u00b7 TV&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/pd_Hoeben_2026_TV.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Asparaginase_Borghorst2012_reference&quot;,&quot;label&quot;:&quot;Borghorst_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Borghorst2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Asparaginase_Sassen2017_estimate&quot;,&quot;label&quot;:&quot;Sassen_2017_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Sassen2017_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Asparaginase_Sassen2017_median&quot;,&quot;label&quot;:&quot;Sassen_2017_median&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Sassen2017_median.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Asparaginase_Vller2016PAGE_reference&quot;,&quot;label&quot;:&quot;V\u00f6ller_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/Asparaginase_Vller2016PAGE_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hoeben_2026_TV&quot;,&quot;label&quot;:&quot;Hoeben_2026 \u00b7 TV&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_asparaginase/pd_Hoeben_2026_TV.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 19.6, model 10).
+> The model does not reproduce the paper's terminal half-life (paper 19.6, model 10.1).
 
 <div class="pk-model-meta" hidden drug="asparaginase" model-id="Asparaginase_Sassen2017_median" status="needs_review" stale="false" population="pediatric acute lymphoblastic leukemia patients" measured-compound="Erwinia asparaginase" parameterization="mechanistic" topology="2C"></div>
 
@@ -56,7 +56,7 @@ Sassen SD, Mathôt RA, Pieters R, Kloos RQ, de Haas V, Kaspers GJ et al. Populat
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 19.6, model 10).**
+**The model does not reproduce the paper's terminal half-life (paper 19.6, model 10.1).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is asparaginase's own; they describe Erwinia asparaginase. Extracted — Erwinia asparaginase: CL 0.42 L/h/70kg, V1 3.3 L/70kg, Q 0.13 L/h/70kg, V2 2.7 L/70kg.
 
@@ -145,12 +145,12 @@ _All readers agree on the compared fields of this record._
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_t_half_alpha | reference | skipped | 3.5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | fail | 19.6 | 10.02 | 0.5114 | reported 19.6 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 19.6 | 10.02 | 0.5114 | reported 19.6 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 3.5 | 10.02 | 2.864 | reported 3.5 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 19.6 | 10.02 | 0.5114 | reported 19.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.4 | 10.02 | 1.566 | reported 6.4 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.5 | 10.02 | 1.337 | reported 7.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 19.6 | 10.09 | 0.5149 | reported 19.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 19.6 | 10.09 | 0.5149 | reported 19.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 3.5 | 10.09 | 2.883 | reported 3.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 19.6 | 10.09 | 0.5149 | reported 19.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.4 | 10.09 | 1.577 | reported 6.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.5 | 10.09 | 1.346 | reported 7.5 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -168,10 +168,11 @@ _All readers agree on the compared fields of this record._
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_modelica.zip" download>Asparaginase_Sassen2017_median_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_fmi.zip" download>Asparaginase_Sassen2017_median_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_matlab.zip" download>Asparaginase_Sassen2017_median_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_matlab.zip" download>Asparaginase_Sassen2017_median_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_matlab_simbio.zip" download>Asparaginase_Sassen2017_median_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_sbml.zip" download>Asparaginase_Sassen2017_median_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_sbml.zip" download>Asparaginase_Sassen2017_median_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_cellml.zip" download>Asparaginase_Sassen2017_median_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

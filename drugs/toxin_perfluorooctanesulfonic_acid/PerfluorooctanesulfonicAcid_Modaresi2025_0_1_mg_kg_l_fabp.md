@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pollutants&quot;,&quot;href&quot;:&quot;toxins/POLL.md&quot;},{&quot;label&quot;:&quot;Perfluorooctanesulfonic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/&quot;},{&quot;label&quot;:&quot;Modaresi_2025 \u00b7 0_1_mg_kg_l_fabp&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PerfluorooctanesulfonicAcid_Vaccari2024_reference&quot;,&quot;label&quot;:&quot;Vaccari_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Vaccari2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorooctanesulfonicAcid_Inauen2026_sheep&quot;,&quot;label&quot;:&quot;Inauen_2026_sheep&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Inauen2026_sheep.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorooctanesulfonicAcid_Niu2026_reference&quot;,&quot;label&quot;:&quot;Niu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Niu2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PerfluorooctanesulfonicAcid_Inauen2026_sheep&quot;,&quot;label&quot;:&quot;Inauen_2026_sheep&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Inauen2026_sheep.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorooctanesulfonicAcid_Niu2026_reference&quot;,&quot;label&quot;:&quot;Niu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Niu2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorooctanesulfonicAcid_Vaccari2024_reference&quot;,&quot;label&quot;:&quot;Vaccari_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Vaccari2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The perfluorooctanesulfonic acid volume of distribution parameter is listed as 560 mL/kg/day, a unit dimension mismatch for a volume.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q76 unit mL/kg/day ([length] ** 3 / [time]) vs [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Perfluorooctanesulfonic acid" model-id="PerfluorooctanesulfonicAcid_Modaresi2025_0_1_mg_kg_l_fabp" status="rejected" stale="false" population="wild-type and FABP knockout mice" measured-compound="Perfluorooctanesulfonic acid (PFOS)" parameterization="apparent" topology="1C"></div>
 
@@ -58,13 +58,13 @@ Modaresi SMS, Becanova J, Vojta S, Ryu S, Kaye EM, Agudelo J et al. Liver and In
 
 ### Reviewer guidance
 
-**The perfluorooctanesulfonic acid volume of distribution parameter is listed as 560 mL/kg/day, a unit dimension mismatch for a volume.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q76 unit mL/kg/day ([length] ** 3 / [time]) vs [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The extracted value of 560 mL/kg/day for the volume of distribution carries a time denominator, which is dimensionally incorrect for a volume parameter. Additionally, the clearance and volume values are outside the physiological window, suggesting an extraction or scale error. The record was rejected due to these dimensional and magnitude inconsistencies. Extracted — perfluorooctanesulfonic acid: t1/2z 72 day, tmax 4 day, Cmax 0.24 µg/mL, AUC 21 µg/mL x day, V/F 560 mL/kg/day, CL/F 5.7 mL/kg/day.
+Extracted — perfluorooctanesulfonic acid: t1/2z 72 day, tmax 4 day, Cmax 0.24 µg/mL, AUC 21 µg/mL x day, V/F 560 mL/kg/day, CL/F 5.7 mL/kg/day.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Perfluorooctanesulfonic acid (PFOS), the second reading Perfluorooctanesulfonic acid; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

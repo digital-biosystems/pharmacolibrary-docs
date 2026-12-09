@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;binimetinib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Binimetinib_Ptermann2024PAGE_reference&quot;,&quot;label&quot;:&quot;P\u00e9termann_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_binimetinib/Binimetinib_Ptermann2024PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Binimetinib_Ptermann2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;P\u00e9termann_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_binimetinib/Binimetinib_Ptermann2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # binimetinib
 
@@ -20,13 +21,47 @@ Binimetinib is a selective protein kinase inhibitor used as an anticancer agent 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| binimetinib | parent | 441.233 | C17H15BrF2N4O3 | DrugBank | [10288191](https://pubchem.ncbi.nlm.nih.gov/compound/10288191) | Pétermann_2024_PAGE |
+| binimetinib | parent | 441.233 | C17H15BrF2N4O3 | DrugBank | [10288191](https://pubchem.ncbi.nlm.nih.gov/compound/10288191) | Pétermann_2024_PAGE, Pétermann_2026 |
+
+## Start here
+
+> **Pétermann_2026_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Unresectable or metastatic melanoma with a BRAF V600E or V600K mutation, treated with encorafenib plus binimetinib in routine care., n = 69. [Run it in the simulator](drugs/drug_binimetinib/Binimetinib_Ptermann2026_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_binimetinib/Binimetinib_Ptermann2026_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · CL</text><circle cx="319.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · CL: 23.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Pétermann_2026 · CL/F</text><circle cx="316.6" cy="46.0" r="4" fill="#2e7d32"><title>Pétermann_2026 · CL/F: 23 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · V</text><circle cx="383.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · V: 127 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Pétermann_2026 · V1/F</text><circle cx="285.2" cy="46.0" r="4" fill="#2e7d32"><title>Pétermann_2026 · V1/F: 35 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pétermann_2024_PAGE_reference](drugs/drug_binimetinib/Binimetinib_Ptermann2024PAGE_reference.md) | — | 1-compartment (no model) | 5 | Yuan J. Pétermann et al., Population pharmacokinetic model of enc…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Pétermann_2024_PAGE_reference](drugs/drug_binimetinib/Binimetinib_Ptermann2024PAGE_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Yuan J. Pétermann et al., Population pharmacokinetic model of enc…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Pétermann_2026_nlmixr2lib](drugs/drug_binimetinib/Binimetinib_Ptermann2026_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Pétermann YJ et al., Population pharmacokinetics of encorafe…, Cancer chemotherapy and pha… (2026) | [10.1007/s00280-026-04876-y](https://doi.org/10.1007/s00280-026-04876-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wollenberg_2018_ACoP_reference](drugs/drug_binimetinib/Binimetinib_Wollenberg2018_reference.md) | — | 1-compartment (no model) | 0 | Lance Wollenberg et al., Development of a Population Pharmacokin… (2018) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=binimetinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C19` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: MAP2K1 (inhibitor), MAP2K2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +75,13 @@ Binimetinib is a selective protein kinase inhibitor used as an anticancer agent 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:43 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,504/79 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 05:09 | 2:04 | 2/1/0 | 0/0/0 | 0/0/0 | 13,179/36,183 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 3  ·  extracted 2  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -55,9 +90,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `DelFrari_2019_PAGE.pdf` | Del Frari L. et al., Population modelling and simulations of…, PAGE (2019) | popPK | 10 |  |  | The paper describes a population PK model for binimetinib in humans, but the extracted evidence contains only relative comparisons (e.g., "half the value") rather than specific numeric parameter values (CL, V, etc.). |
+| `Wollenberg_2018_ACoP.pdf` | Lance Wollenberg et al., Development of a Population Pharmacokin… (2018) | popPK | 10 |  |  | The paper explicitly reports the final population PK model equations for binimetinib with specific numeric values for CL/F and V/F covariates in the text. |
 
-<sub>queue written 2026-12-07 13:43 UTC</sub>
+<sub>queue written 2026-12-08 05:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,4 +113,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbinimetinib%5D&amp;body=Drug%3A%20binimetinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_binimetinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 05:44 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:07 UTC</sub>

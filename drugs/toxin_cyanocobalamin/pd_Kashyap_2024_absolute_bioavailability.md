@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Cyanocobalamin&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/&quot;},{&quot;label&quot;:&quot;Kashyap_2024 \u00b7 PD absolute bioavailability&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kashyap_2024_absolute_bioavailability&quot;,&quot;label&quot;:&quot;Kashyap_2024 \u00b7 absolute bioavailability&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/pd_Kashyap_2024_absolute_bioavailability.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # absolute bioavailability — PD  <span class="pk-badge pk-badge--orange">Needs review</span>
@@ -16,7 +16,7 @@
 
 **As extracted:** Cyanocobalamin (the dose) drives absolute bioavailability (in µg): direct linear effect.
 
-**Model:** Model available in **Models**; browser simulation unavailable.
+**Model:** Model and browser simulation available in **Models** and **Simulation**.
 
 > A piecewise linear model describes absolute bioavailability (µg) as a function of oral cyanocobalamin dose (µg), where the mechanism consists of an initial active absorption phase up to a break-point and a subsequent passive absorption phase. The model defines a break-point at 2.56 µg dose (maximum bioavailability 1.2 µg), with a slope of 0.43 and intercept of 0.097 below the break-point, and a slope of 0.01 and intercept of 1.163 above the break-point.
 >
@@ -87,15 +87,32 @@ Advisory:
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_modelica.zip" download>Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_modelica.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_matlab.zip" download>Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_matlab.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_fmi.zip" download>Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_fmi.zip</a> <span class="pk-size">(4.6 kB)</span><br><a href="models/fmu/PD_LinearSweep.fmu" download>PD_LinearSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_matlab.zip" download>Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_sbml.zip" download>Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_cellml.zip" download>Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_LinearSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | model | `E0` | 0 |  |
+| input | model | `exposure_per_s` | 1e-09 |  |
+| input | model | `slope` | 4.3e+08 |  |
+| output | concentration | `response` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacodynamic.LinearSweep`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
 ## How to cite
 
@@ -113,7 +130,9 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: this PD model family has no browser template yet. The **Models** tab provides the model in Modelica, SBML, CellML and MATLAB._
+<dbs-fmusim paramsurl="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_params.json" metaurl="assets/fmu/PD_LinearSweep.vr.json" wasmurl="assets/fmu/PD_LinearSweep.js" controlsurl="drugs/toxin_cyanocobalamin/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability/Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PD_LinearSweep` · parameters `Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_params.json` · controls `Cyanocobalamin_Kashyap2024_PD_absolute_bioavailability_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

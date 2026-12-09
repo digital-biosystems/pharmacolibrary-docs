@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record was held back because absorption rate (ka) and lag time (Tlag) for 1,1-dimethylbiguanide were set to library defaults rather than extracted from the source.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_Lee2025_reference" status="needs_review" stale="false" population="" measured-compound="11_dimethylbiguanide" parameterization="apparent" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Lee S, Chae S, Kwon M, Shim WS, Lee KT, Yim SV et al. Pharmacokinetic and Pharma
 
 ### Reviewer guidance
 
-**The record was held back because absorption rate (ka) and lag time (Tlag) for 1,1-dimethylbiguanide were set to library defaults rather than extracted from the source.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The source text provided no explicit estimates for ka or Tlag, forcing the model to rely on placeholder values. These defaulted parameters affect the simulated concentration-time profile but are not supported by the published data for 1,1-dimethylbiguanide, rendering the model structure unsupported by the reference. Extracted — 11 dimethylbiguanide: CL/F 99.8 L/h, V/F 530 L.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — 11 dimethylbiguanide: CL/F 99.8 L/h, V/F 530 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -105,10 +105,11 @@ The source text provided no explicit estimates for ka or Tlag, forcing the model
 | T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=11_dimethylbiguanide) | central.C | output must be the measured/analyte compartment |
+| T3_output_variable | pass | C_central (measured=11_dimethylbiguanide) | C_central | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -124,13 +125,13 @@ The source text provided no explicit estimates for ka or Tlag, forcing the model
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_modelica.zip" download>D_11Dimethylbiguanide_Lee2025_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_modelica.zip" download>D_11Dimethylbiguanide_Lee2025_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_fmi.zip" download>D_11Dimethylbiguanide_Lee2025_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_matlab.zip" download>D_11Dimethylbiguanide_Lee2025_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_matlab.zip" download>D_11Dimethylbiguanide_Lee2025_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_matlab_simbio.zip" download>D_11Dimethylbiguanide_Lee2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_sbml.zip" download>D_11Dimethylbiguanide_Lee2025_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_cellml.zip" download>D_11Dimethylbiguanide_Lee2025_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_sbml.zip" download>D_11Dimethylbiguanide_Lee2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_cellml.zip" download>D_11Dimethylbiguanide_Lee2025_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Lee2025_reference/D_11Dimethylbiguanide_Lee2025_reference_nlmixr2.zip" download>D_11Dimethylbiguanide_Lee2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -152,7 +153,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.007569 | m3/kg |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

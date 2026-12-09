@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Copper&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/&quot;},{&quot;label&quot;:&quot;Lindauer_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copper_Amatya2023_reference&quot;,&quot;label&quot;:&quot;Amatya_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Amatya2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Copper_Lindauer2026_reference&quot;,&quot;label&quot;:&quot;Lindauer_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Lindauer2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copper_Amatya2023_reference&quot;,&quot;label&quot;:&quot;Amatya_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Amatya2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Copper_Lindauer2026_reference&quot;,&quot;label&quot;:&quot;Lindauer_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Lindauer2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Copper — `Copper_Lindauer2026_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.10).">human + animal</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.10).">human + animal</span>
 
-<div class="pk-model-meta" hidden drug="Copper" model-id="Copper_Lindauer2026_reference" status="simulated" stale="false" population="healthy subjects, heterozygous carriers, and WD patients (simulated virtual subjects)" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Copper" model-id="Copper_Lindauer2026_reference" status="needs_review" stale="false" population="healthy subjects, heterozygous carriers, and WD patients (simulated virtual subjects)" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Lindauer A, Benichou B, González Aseguinolaza G, Combal JP. From Radiocopper to Cold Copper: Mechanistic Modeling and Simulation to Define Clinical Response Criteria and Biomarkers for VTX-801 in Wilson Disease. CPT: pharmacometrics & systems pharmacology 15(1):e70153 (2026).
@@ -27,6 +29,8 @@ Lindauer A, Benichou B, González Aseguinolaza G, Combal JP. From Radiocopper to
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="kabs_copper k14_copper kel_copper kuptake_copper kint_copper kmet_copper kfm_copper kic_copper kout_peripheral_copper kexcr_copper equation_variable_copper 1_copper fab_copper"></div>
 
 | label | parameter | value | unit | RSE% |
@@ -49,7 +53,7 @@ Lindauer A, Benichou B, González Aseguinolaza G, Combal JP. From Radiocopper to
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.10).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.10).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +63,11 @@ Lindauer A, Benichou B, González Aseguinolaza G, Combal JP. From Radiocopper to
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — copper: kabs 6 day−1, k14 169 day−1, kel 4.9 day−1, kuptake 5.26 day−1, kint 0.711 day−1, kmet 1.34e+03 day−1, kfm 29.7 day−1, kic 0.38 day−1, … (+4).
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -162,7 +168,8 @@ Lindauer A, Benichou B, González Aseguinolaza G, Combal JP. From Radiocopper to
 | T3_output_variable | pass | retainedFraction (measured=Copper) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

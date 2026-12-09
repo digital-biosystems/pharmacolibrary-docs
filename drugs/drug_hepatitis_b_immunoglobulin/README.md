@@ -39,7 +39,7 @@ Hepatitis B immunoglobulin is a specific immunoglobulin used to prevent hepatiti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:06 | 0:20 | 1/1/0 | 0/0/0 | 0/0/0 | 8,242/2,229 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 21:05 | 0:01 | 1/1/0 | 0/0/0 | 0/0/0 | 3,833/97 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -54,9 +54,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Wahl_1983.pdf` | Wahl M et al., Recovery and turnover rate of hepatitis…, Developments in biological… (1983) | popPK | 10 |  | [6653889](https://pubmed.ncbi.nlm.nih.gov/6653889) | The study reports quantitative disposition parameters (half-life, recovery rate) for hepatitis B immunoglobulin in humans, and the numeric values are present in the text. |
+| `Filmann_2015_PAGE.pdf` | N Filmann et al., Modeling the PK/PD of hepatitis B immun…, PAGE (2015) | popPK | 9 |  |  | The paper describes a PK/PD model for hepatitis B immunoglobulin in humans, but specific numeric parameter values are not present in the provided abstract or evidence. |
 
-<sub>queue written 2026-11-24 00:05 UTC</sub>
+<sub>queue written 2026-12-07 21:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -64,6 +64,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Anley_2023 | irrelevant | 0 | 0 | This is an epidemiological compartmental model of HBV vertical transmission; HBIG is only an intervention with assumed efficacy, no PK parameters (CL, V, half-life) for hepatitis_b_immunoglobulin are reported. |
 | popPK | Bierhoff_2019 | irrelevant | 0 | 0 | This is a systematic review of tenofovir pharmacokinetics; hepatitis B immunoglobulin is only mentioned as a co-intervention, with no HBIG PK parameters reported. |
+| popPK | Filmann_2015_PAGE | relevant | 9 | 0 | The paper describes a PK/PD model for hepatitis B immunoglobulin in humans, but specific numeric parameter values are not present in the provided abstract or evidence. |
 | PGx | Wahl_1983 | not_relevant | 0 | 0 | The paper reports standard pharmacokinetic parameters (recovery rate, half-life) in healthy volunteers but contains no data on gene variants, genotypes, or pharmacogenomic effects. |
 
 

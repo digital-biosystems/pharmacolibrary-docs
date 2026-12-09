@@ -50,6 +50,27 @@ Anastrozole is an aromatase inhibitor indicated for the treatment of breast canc
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=anastrozole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2C8` inhibitor/substrate, `CYP2C9` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` substrate, `UGT1A3` substrate, `UGT1A4` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ALPPL2 (transport), CSMD1 (target), SLC38A7 (transport).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -62,7 +83,7 @@ Anastrozole is an aromatase inhibitor indicated for the treatment of breast canc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:17 | 0:48 | 1/1/0 | 1/0/0 | 0/0/3 | 28,858/5,493 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-08 00:38 | 0:01 | 1/1/0 | 1/0/0 | 0/0/3 | 1,166/88 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
@@ -77,7 +98,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Agbo_2013_ACoP.pdf` | Felix Agbo, Population Pharmacokinetics Modeling of… (2013) | popPK | 10 |  |  | The paper reports a population PK model for anastrozole with all quantitative parameters (CL, V, Q, ka, IIV) clearly listed in Table 1 within the evidence. |
+| `Noh_2012_PAGE.pdf` | Yook-Hwan Noh et al., Bioequivalence evaluation using populat…, PAGE (2012) | popPK | 8 |  |  | The study is a bioequivalence evaluation using population PK modeling for anastrozole in humans, but no specific numeric disposition parameters (CL, V, Ka, etc.) are reported in the provided text, only geometric mean ratios and confidence intervals for AUC/Cmax. |
 | `Lu_2021.pdf` | Lu Y et al., Ribociclib Population Pharmacokinetics…, Journal of clinical pharmac… (2021) | pd | 5 | [10.1002/jcph.1856](https://doi.org/10.1002/jcph.1856) | [33713359](https://www.ncbi.nlm.nih.gov/pubmed/33713359) | metadata signals extractable PD data (PK/PD) |
 | `Abubakar_2014.pdf` | Abubakar MB et al., The influence of genetic polymorphisms…, Pharmacogenetics and genomi… (2014) | pgx | 8 | [10.1097/FPC.0000000000000092](https://doi.org/10.1097/FPC.0000000000000092) | [25203739](https://www.ncbi.nlm.nih.gov/pubmed/25203739) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 | `Gervasini_2017.pdf` | Gervasini G et al., Polymorphisms in ABCB1 and CYP19A1 gene…, British journal of clinical… (2017) | pgx | 8 | [10.1111/bcp.13130](https://doi.org/10.1111/bcp.13130) | [27747906](https://www.ncbi.nlm.nih.gov/pubmed/27747906) | metadata signals extractable PGX data (ABCB1, PK/PD-context) |
@@ -89,7 +110,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Rae_2012.pdf` | Rae JM et al., CYP2D6 and UGT2B7 genotype and risk of…, Journal of the National Can… (2012) | pgx | 5 | [10.1093/jnci/djs126](https://doi.org/10.1093/jnci/djs126) | [22395643](https://www.ncbi.nlm.nih.gov/pubmed/22395643) | metadata signals extractable PGX data (CYP2D6) |
 | `Rutherford_2023.pdf` | Rutherford DV et al., Effects of CYP3A4 and CYP2C9 genotype o…, Pharmacogenomics (2023) | pgx | 5 | [10.2217/pgs-2023-0097](https://doi.org/10.2217/pgs-2023-0097) | [37615099](https://www.ncbi.nlm.nih.gov/pubmed/37615099) | metadata signals extractable PGX data (CYP3A4) |
 
-<sub>queue written 2026-12-07 16:16 UTC</sub>
+<sub>queue written 2026-12-08 00:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +133,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Minhas_2026 | irrelevant | 0 | 0 | The paper is a clinical trial of anastrozole in pulmonary arterial hypertension focusing on physical activity outcomes, not pharmacokinetics, and contains no PK parameter values. |
 | PGx | Muhammad_2016 | not_relevant | 2 | 1 | This is a general review of metabolism and toxicity of breast cancer drugs; it mentions interindividual variation and pharmacogenetics only in a broad context without reporting specific quantitative genotype-phenotype associations for anastrozole PK/PD parameters. |
 | PGx | Niravath_2018 | not_relevant | 2 | 0 | The paper reports an association between VDR genotype and the incidence of arthralgia (adverse event) and IL-1beta levels, but does not report pharmacokinetic (PK) or direct pharmacodynamic (PD) parameters (e.g., estradiol levels, drug concentration) of anastrozole. |
+| popPK | Noh_2012_PAGE | irrelevant | 8 | 0 | The study is a bioequivalence evaluation using population PK modeling for anastrozole in humans, but no specific numeric disposition parameters (CL, V, Ka, etc.) are reported in the provided text, only geometric mean ratios and confidence intervals for AUC/Cmax. |
 | popPK | Park_2017 | irrelevant | 0 | 0 | The paper is a simulation study of treatment efficacy (survival hazard ratios) and does not report pharmacokinetic parameters for anastrozole. |
 | PGx | Park_2017 | not_relevant | 1 | 10 | The paper models the treatment effect (efficacy/DFS) of aromatase inhibitors compared to tamoxifen based on CYP2D6 genotype, which is a pharmacodynamic outcome regarding disease response, not a change in the pharmacokinetic or pharmacodynamic parameters of anastrozole itself (like exposure or target inhibition). |
 | PGx | Rae_2012 | not_relevant | 0 | 0 | The paper focuses on tamoxifen, not anastrozole. |

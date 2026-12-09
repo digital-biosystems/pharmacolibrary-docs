@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg oral (L01EA04)",
+ "model_id": "Bosutinib_Wu2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.530446
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.0805555555555557e-05,
+  "F": 0.331,
+  "MM": 0.530446,
+  "Tlag": 1681.2,
+  "VdPerKg": 0.015857142857142858,
+  "VdpPerKg": 0.028,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "k12": 1.038888888888889e-05,
+  "k21": 1.038888888888889e-05,
+  "ka": 0.00010166666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 19738.67735470942
+ },
+ "reference_peaks": {
+  "C_central": 7.325805683431436e-05
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

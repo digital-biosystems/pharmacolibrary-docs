@@ -18,7 +18,30 @@
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Garonzik_2012_PAGE_reference](drugs/drug_dovitinib/Dovitinib_Garonzik2012_reference.md) | — | 1-compartment (no model) | 0 | Samira Garonzik et al., Development of PK/PD Models to describe…, PAGE (2012) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dovitinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inducer/inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inducer/inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inducer/inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inducer/inhibitor | DrugBank actor |
+| metabolism | kidney | `UGT2B7` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer, `CYP2C19` inhibitor, `CYP3A4` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `SLCO2B1` inhibitor, `UGT1A3` inhibitor, `UGT2B7` inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer, `CYP3A4` inhibitor, `UGT2B7` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCC3` unknown, `ABCG2` inducer/inhibitor | DrugBank actor |
+| excretion | small intestine | `ABCC3` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: FGFR3 (inhibitor), NR1I2 (suppressor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -32,13 +55,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:36 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,493/81 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 01:06 | 0:44 | 0/1/0 | 0/0/0 | 0/0/0 | 16,425/6,365 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 6 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -47,9 +70,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Garonzik_2013_ACoP.pdf` | Samira Garonzik et al., Development of a Population PK Model to… (2013) | popPK | 10 |  |  | The paper describes a quantitative population PK model for dovitinib in humans, but specific numeric parameter estimates (CL, V, etc.) are not provided in the text, likely residing in Figure 1 or supplementary data not included. |
+| `Garonzik_2012_PAGE.pdf` | Samira Garonzik et al., Development of PK/PD Models to describe…, PAGE (2012) | popPK | 10 |  |  | The abstract reports specific quantitative population pharmacokinetic parameters, including median total clearance values on Day 1 and at steady state, for dovitinib in humans. |
 
-<sub>queue written 2026-12-07 16:36 UTC</sub>
+<sub>queue written 2026-12-08 01:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -62,4 +85,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdovitinib%5D&amp;body=Drug%3A%20dovitinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dovitinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 01:06 UTC</sub>

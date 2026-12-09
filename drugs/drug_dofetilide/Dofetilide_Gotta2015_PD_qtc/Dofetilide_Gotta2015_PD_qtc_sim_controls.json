@@ -1,15 +1,5 @@
 [
  {
-  "key": "E0",
-  "label": "Baseline E0",
-  "unit": "ms",
-  "scale": 1000.0,
-  "min": 0.2,
-  "max": 3,
-  "step": 0.05,
-  "mult": true
- },
- {
   "key": "Emax",
   "label": "Effect term Emax",
   "unit": "ms",
@@ -23,7 +13,7 @@
   "key": "EC50",
   "label": "Potency EC50",
   "unit": "nM",
-  "scale": 1.0,
+  "scale": 1000000.0,
   "min": 0.1,
   "max": 10,
   "step": 0.1,
@@ -43,9 +33,9 @@
   "label": "Dofetilide concentration range",
   "unit": "nM",
   "scale": 1.0,
-  "min": 9.5,
-  "max": 475.0,
-  "step": 0.95,
+  "min": 4.2,
+  "max": 210.0,
+  "step": 0.42,
   "sim": true
  }
 ]

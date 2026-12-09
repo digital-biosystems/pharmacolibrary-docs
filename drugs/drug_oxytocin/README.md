@@ -40,7 +40,24 @@ Oxytocin is a peptide hormone used to stimulate uterine contractions for childbi
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Monks_2023_reference](drugs/drug_oxytocin/Oxytocin_Monks2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Monks DT et al., A study of the pharmacokinetics and pha…, Anaesthesia (2023) | [10.1111/anae.16109](https://doi.org/10.1111/anae.16109) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [De_1995_reference](drugs/drug_oxytocin/Oxytocin_De1995_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | De Groot AN et al., Bioavailability and pharmacokinetics of…, The Journal of pharmacy and… (1995) | [10.1111/j.2042-7158.1995.tb06716.x](https://doi.org/10.1111/j.2042-7158.1995.tb06716.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Nielsen_2017_reference](drugs/drug_oxytocin/Oxytocin_Nielsen2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Nielsen EI et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2017) | [10.1002/jcph.961](https://doi.org/10.1002/jcph.961) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub> | [Nielsen_2017_reference](drugs/drug_oxytocin/Oxytocin_Nielsen2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Nielsen EI et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2017) | [10.1002/jcph.961](https://doi.org/10.1002/jcph.961) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=oxytocin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | placenta | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | testis | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: AGER (binder), AVPR1A (target), AVPR1B (target), AVPR2 (target), LNPEP (substrate), OXT (binder), OXTR (target), PREP (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

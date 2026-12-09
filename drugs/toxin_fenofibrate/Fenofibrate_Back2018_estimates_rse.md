@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The transit rate constant for fenofibric acid is recorded with time units instead of inverse time, preventing valid unit conversion and leading to rejection.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q306 unit hr ([time]) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Fenofibrate" model-id="Fenofibrate_Back2018_estimates_rse" status="rejected" stale="false" population="healthy volunteers" measured-compound="Fenofibric acid" parameterization="apparent" topology="retention"></div>
 
@@ -59,11 +59,11 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 
 ### Reviewer guidance
 
-**The transit rate constant for fenofibric acid is recorded with time units instead of inverse time, preventing valid unit conversion and leading to rejection.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q306 unit hr ([time]) vs 1 / [time].**
 
-The parameter ktr, defined as a first-order transit rate constant, is listed with the value 0.617 and the unit hr. This time dimension contradicts the required inverse time dimension for a rate constant. The unit hour could not be converted to standard units, so the parameter lacked a valid converted value for model construction. Extracted — fenofibrate: kabs 0.0412 hr−1, kfm 0.198 hr− 1, V1/F 12.9 L, kel 0.00971 hr−1, E 0.0239 L, MTT 6.94 hr, ktr 0.617 hr.
+A reported unit could not be converted (E and ktr), so that value has no SI equivalent. Extracted — fenofibrate: kabs 0.0412 hr−1, kfm 0.198 hr− 1, V1/F 12.9 L, kel 0.00971 hr−1, E 0.0239 L, MTT 6.94 hr, ktr 0.617 hr.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

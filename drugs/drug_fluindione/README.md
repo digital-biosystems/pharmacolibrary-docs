@@ -22,9 +22,23 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mentre_1996_PAGE_FII](drugs/drug_fluindione/pd_Mentre_1996_PAGE_FII.md) | FII ← fluindione · indirect response — drug inhibits the production of FII | — | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mentre_1996_PAGE_FIX](drugs/drug_fluindione/pd_Mentre_1996_PAGE_FIX.md) | FIX ← fluindione · indirect response — drug inhibits the production of FIX | — | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mentre_1996_PAGE_FVII](drugs/drug_fluindione/pd_Mentre_1996_PAGE_FVII.md) | FVII ← fluindione · indirect response — drug inhibits the production of FVII | — | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mentre_1996_PAGE_FX](drugs/drug_fluindione/pd_Mentre_1996_PAGE_FX.md) | FX ← fluindione · indirect response — drug inhibits the production of FX | — | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mentre_1996_PAGE_INR](drugs/drug_fluindione/pd_Mentre_1996_PAGE_INR.md) | INR ← fluindione · indirect response — drug inhibits the production of INR | — | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mentre_1996_PAGE_PCA](drugs/drug_fluindione/pd_Mentre_1996_PAGE_PCA.md) | Prothrombin Complex Activity ← fluindione · indirect response — drug inhibits the production of Prothrombin Complex Activity | — | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Comets_1998_INR](drugs/drug_fluindione/pd_Comets_1998_INR.md) | International Normalized Ratio ← fluindione · indirect response — drug inhibits the loss of International Normalized Ratio | — | Comets E et al., Modeling INR data to predict maintenanc…, Therapeutic drug monitoring (1998) | [10.1097/00007691-199812000-00009](https://doi.org/10.1097/00007691-199812000-00009) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Comets_2012_2_INR](drugs/drug_fluindione/pd_Comets_2012_2_INR.md) | international normalized ratio ← fluindione · indirect response — drug inhibits the production of international normalized ratio | — | Comets E et al., Pharmacokinetic and pharmacodynamic var…, Clinical pharmacology and t… (2012) | [10.1038/clpt.2011.309](https://doi.org/10.1038/clpt.2011.309) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Verstuyft_2012_2_INR](drugs/drug_fluindione/pd_Verstuyft_2012_2_INR.md) | international normalized ratio ← fluindione · indirect response — drug inhibits the loss of international normalized ratio | — | Verstuyft C et al., A pharmacokinetic-pharmacodynamic model…, Clinical pharmacokinetics (2012) | [10.2165/11595560-000000000-00000](https://doi.org/10.2165/11595560-000000000-00000) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fluindione).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP2C9` substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +52,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 15:55 | 0:56 | 0/0/0 | 0/3/0 | 0/0/0 | 20,128/1,803 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 2/0 | 2/0 | 0 |
+| 2026-12-08 09:51 | 0:15 | 0/0/0 | 6/3/0 | 0/0/0 | 6,552/2,958 | einfracz / qwen3.8-27b | 9 | 2/0 | 2/0 | 0 |
 
 ## Coverage
 
@@ -49,18 +63,15 @@ _not available_
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Comets_2012_2.pdf` | Comets E et al., Pharmacokinetic and pharmacodynamic var…, Clinical pharmacology and t… (2012) | popPK | 10 | [10.1038/clpt.2011.309](https://doi.org/10.1038/clpt.2011.309) | [22472992](https://pubmed.ncbi.nlm.nih.gov/22472992) | The paper describes a population PK study of fluindione in humans, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided evidence text. |
-| `Verstuyft_2012_2.pdf` | Verstuyft C et al., A pharmacokinetic-pharmacodynamic model…, Clinical pharmacokinetics (2012) | popPK | 10 | [10.2165/11595560-000000000-00000](https://doi.org/10.2165/11595560-000000000-00000) | [22149257](https://pubmed.ncbi.nlm.nih.gov/22149257) | The paper describes a population PK/PD model for fluindione in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Mentré_1998_2.pdf` | Mentré F et al., Population pharmacokinetic-pharmacodyna…, Clinical pharmacology and t… (1998) | popPK | 9 | [10.1016/S0009-9236(98)90122-9](https://doi.org/10.1016/S0009-9236(98)90122-9) | [9465843](https://pubmed.ncbi.nlm.nih.gov/9465843) | The study is a population PK/PD analysis of fluindione in humans, but the specific numeric PK parameter values (CL, V, Q) are not listed in the provided abstract, only the half-life and PD IC50 values. |
-| `Comets_1998.pdf` | Comets E et al., Modeling INR data to predict maintenanc…, Therapeutic drug monitoring (1998) | popPK | 8 | [10.1097/00007691-199812000-00009](https://doi.org/10.1097/00007691-199812000-00009) | [9853979](https://pubmed.ncbi.nlm.nih.gov/9853979) | The study models fluindione pharmacokinetics and estimates population characteristics, but the specific numeric parameter values are not present in the provided abstract or text. |
+| `Mentre_1996_PAGE.pdf` | Mentre F. et al., Population Pharmacokinetics/ Pharmacody…, PAGE (1996) | popPK | 8 |  |  | The paper describes a population PK/PD study of fluindione but provides no actual numeric parameter values (CL, V, etc.) in the evidence provided, only the model structure. |
 | `Konecki_2024.pdf` | Konecki C et al., Population pharmacokinetics of unfracti…, Biomedicine & pharmacothera… (2024) | pd | 5 | [10.1016/j.biopha.2024.117700](https://doi.org/10.1016/j.biopha.2024.117700) | [39571244](https://www.ncbi.nlm.nih.gov/pubmed/39571244) | metadata signals extractable PD data (PK-PD) |
 | `Moreau_2012.pdf` | Moreau C et al., Vitamin K antagonists in children with…, Blood (2012) | pgx | 5 | [10.1182/blood-2011-07-365502](https://doi.org/10.1182/blood-2011-07-365502) | [22130800](https://www.ncbi.nlm.nih.gov/pubmed/22130800) | metadata signals extractable PGX data (VKORC1) |
 
-<sub>queue written 2026-10-05 15:54 UTC</sub>
+<sub>queue written 2026-12-08 09:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -75,6 +86,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Konecki_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of unfractionated heparin, with fluindione mentioned only as a covariate for baseline activated clotting time. |
 | PD | Konecki_2024 | not_relevant | 0 | 0 | The paper reports a PK/PD model for unfractionated heparin, not fluindione; fluindione is only mentioned as a covariate affecting baseline ACT. |
 | PGx | Lamoureux_2017 | not_relevant | 0 | 0 | The paper is a general review of pharmacogenetics in cardiovascular diseases and does not report specific data or effects for fluindione. |
+| popPK | Mentre_1996_PAGE | irrelevant | 8 | 0 | The paper describes a population PK/PD study of fluindione but provides no actual numeric parameter values (CL, V, etc.) in the evidence provided, only the model structure. |
 | popPK | Mentré_1998_2 | relevant | 9 | 2 | The study is a population PK/PD analysis of fluindione in humans, but the specific numeric PK parameter values (CL, V, Q) are not listed in the provided abstract, only the half-life and PD IC50 values. |
 | PGx | Militaru_2015 | not_relevant | 2 | 0 | The paper discusses fluindione only to classify it as an indandione metabolized by CYP2C9, but all reported pharmacogenomic data (dose reductions, INR times) are specific to warfarin and acenocoumarol, not fluindione. |
 | PD | Moreau_2012 | not_relevant | 3 | 2 | The paper reports a dose-requirement model (covariates predicting maintenance dose) rather than a pharmacodynamic exposure-response or concentration-effect relationship with numeric PD parameters like Emax or EC50. |

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The hexane extract of A. mexicana inhibits the radial mycelial growth (% GI) of fungi such as M. fructicola via a direct Emax model described as a proportional inhibition. The paper reports an EC50 of 317,146 mg L−1 and an EC90 of 400,796 mg L−1 for the hexanic extract against M. fructicola, but does not specify mechanistic parameters like Imax or rate constants.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Hernández-Soto_2025`
 - **model family:** `emax`
 - **driver:** `not_resolved`

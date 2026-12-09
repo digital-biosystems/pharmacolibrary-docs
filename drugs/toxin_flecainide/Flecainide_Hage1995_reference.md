@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Flecainide&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/&quot;},{&quot;label&quot;:&quot;Hage_1995 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flecainide_Braun1987_reference&quot;,&quot;label&quot;:&quot;Braun_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Braun1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_Hertrampf1991_reference&quot;,&quot;label&quot;:&quot;Hertrampf_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Hertrampf1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_McQuinn1988_reference&quot;,&quot;label&quot;:&quot;McQuinn_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_McQuinn1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_Perry1989_reference&quot;,&quot;label&quot;:&quot;Perry_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Perry1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_Till1989_reference&quot;,&quot;label&quot;:&quot;Till_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Till1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flecainide_Hertrampf1991_reference&quot;,&quot;label&quot;:&quot;Hertrampf_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Hertrampf1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_McQuinn1988_reference&quot;,&quot;label&quot;:&quot;McQuinn_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_McQuinn1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_Till1989_reference&quot;,&quot;label&quot;:&quot;Till_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Till1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_Braun1987_reference&quot;,&quot;label&quot;:&quot;Braun_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Braun1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flecainide_Perry1989_reference&quot;,&quot;label&quot;:&quot;Perry_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flecainide/Flecainide_Perry1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The flecainide record was rejected because it lacks kinetic parameters like clearance or volume, relying only on abstract summary statistics for bioavailability and absorption time.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Flecainide" model-id="Flecainide_Hage1995_reference" status="rejected" stale="false" population="6 subjects" measured-compound="Flecainide" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,11 +50,11 @@ Hage K, Bühl K, Fischer C, Knebel NG. Estimation of the absolute bioavailabilit
 
 ### Reviewer guidance
 
-**The flecainide record was rejected because it lacks kinetic parameters like clearance or volume, relying only on abstract summary statistics for bioavailability and absorption time.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model contains only absolute bioavailability (79.9%) and mean absorption time (93.2 h) for flecainide. It explicitly lacks half-life, rate constants, volume, or clearance values necessary for a pharmacokinetic model. The record was built from the paper's abstract alone, meaning these reported statistics substituted for fitted structural parameters. Extracted — flecainide: Fab 79.9, MAT 93.2 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — flecainide: Fab 79.9, MAT 93.2 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

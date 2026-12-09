@@ -1,0 +1,55 @@
+{
+ "dose_source": "library default",
+ "model_id": "Samidorphan_Sun2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.37044900000000003
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Sun_2021:discussion_prose",
+    "value_si": 0.59
+   },
+   {
+    "source": "Sun_2021:discussion_prose",
+    "value_si": 1.46
+   },
+   {
+    "source": "Sun_2021:discussion_prose",
+    "value_si": 0.52
+   },
+   {
+    "source": "Sun_2021:discussion_prose",
+    "value_si": 1.49
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 9.833333333333333e-06,
+  "F": 1.0,
+  "MM": 0.37044900000000003,
+  "Tlag": 1162.8,
+  "VdPerKg": 0.004242857142857143,
+  "VdpPerKg": 0.0017714285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.361111111111111e-06,
+  "k21": 3.361111111111111e-06,
+  "ka": 0.0018361111111111113,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3637.901192695726
+ },
+ "reference_peaks": {
+  "C_central": 0.000306780922453068
+ },
+ "stop_time": 108000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

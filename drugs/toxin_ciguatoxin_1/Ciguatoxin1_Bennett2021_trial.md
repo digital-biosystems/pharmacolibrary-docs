@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 2.33e+03, model 2).
+> The model does not reproduce the paper's terminal half-life (paper 2.33e+03, model 2); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Ciguatoxin 1" model-id="Ciguatoxin1_Bennett2021_trial" status="needs_review" stale="false" population="Lagodon rhomboides" measured-compound="Ciguatoxin 1" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,11 +51,11 @@ Bennett CT, Robertson A. Depuration Kinetics and Growth Dilution of Caribbean Ci
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 2.33e+03, model 2).**
+**The model does not reproduce the paper's terminal half-life (paper 2.33e+03, model 2); t6_deviations.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — ciguatoxin 1: t1/2β 2 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -120,13 +120,14 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Ciguatoxin 1) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | fail | 2328 | 2.002 | 0.0009 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1800 | 2.002 | 0.0011 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3432 | 2.002 | 0.0006 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3552 | 2.002 | 0.0006 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3432 | 2.002 | 0.0006 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3768 | 2.002 | 0.0005 | d→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 2328 | 2.002 | 0.0009 | reported 97.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1800 | 2.002 | 0.0011 | reported 75.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3432 | 2.002 | 0.0006 | reported 143.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3552 | 2.002 | 0.0006 | reported 148.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3432 | 2.002 | 0.0006 | reported 143.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3768 | 2.002 | 0.0005 | reported 157.0 d→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -144,11 +145,11 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_modelica.zip" download>Ciguatoxin1_Bennett2021_trial_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_fmi.zip" download>Ciguatoxin1_Bennett2021_trial_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_matlab.zip" download>Ciguatoxin1_Bennett2021_trial_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_matlab.zip" download>Ciguatoxin1_Bennett2021_trial_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_sbml.zip" download>Ciguatoxin1_Bennett2021_trial_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_cellml.zip" download>Ciguatoxin1_Bennett2021_trial_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_sbml.zip" download>Ciguatoxin1_Bennett2021_trial_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_cellml.zip" download>Ciguatoxin1_Bennett2021_trial_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_trial/Ciguatoxin1_Bennett2021_trial_nlmixr2.zip" download>Ciguatoxin1_Bennett2021_trial_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

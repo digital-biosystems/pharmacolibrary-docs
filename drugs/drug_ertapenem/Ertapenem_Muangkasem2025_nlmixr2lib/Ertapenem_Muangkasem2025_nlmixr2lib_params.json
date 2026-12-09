@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1000 mg parenteral (J01DH03)",
+ "model_id": "Ertapenem_Muangkasem2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.47551499999999997
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.305555555555555e-07,
+  "F": 1.0,
+  "MM": 0.47551499999999997,
+  "VdPerKg": 0.00015142857142857143,
+  "VdpPerKg": 6.057142857142858e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "k12": 3.4222222222222224e-06,
+  "k21": 3.4222222222222224e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662055
+ },
+ "reference_peaks": {
+  "C_central": 0.08524234827581251
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

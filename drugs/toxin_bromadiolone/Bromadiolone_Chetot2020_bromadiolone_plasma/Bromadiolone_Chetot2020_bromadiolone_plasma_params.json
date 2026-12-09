@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Bromadiolone_Chetot2020_bromadiolone_plasma",
  "molar_masses": {
-  "central.C": 0.5274
+  "C_central": 0.5274
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -26,10 +26,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 15409.8836468822
+  "C_central": 15409.8836468822
  },
  "reference_peaks": {
-  "central.C": 0.0004858455757714447
+  "C_central": 0.0004858455757714447
  },
  "review_status": "needs_review",
  "stop_time": 4233600.0,

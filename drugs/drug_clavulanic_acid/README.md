@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Clavulanic acid&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ClavulanicAcid_Zhang2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clavulanic_acid/ClavulanicAcid_Zhang2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Clavulanic acid
 
@@ -46,11 +47,17 @@ It should be noted that it is only to be administered in infections that are con
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| clavulanic_acid (clavulanic acid) | metabolite | 199.161 | C8H9NO5 | DrugBank | [5280980](https://pubchem.ncbi.nlm.nih.gov/compound/5280980) | Cristea_2019_PAGE, Schouwenburg_2023_PAGE, VanDyk_2024_PAGE |
+| clavulanic_acid (clavulanic acid) | metabolite | 199.161 | C8H9NO5 | DrugBank | [5280980](https://pubchem.ncbi.nlm.nih.gov/compound/5280980) | Cristea_2019_PAGE, Schouwenburg_2023_PAGE, Schouwenburg_2025, VanDyk_2024_PAGE, Zhang_2023 |
+
+## Start here
+
+> **Zhang_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> simulated adults; the source population PK analysis was conducted in critically ill patients, n = 10000. [Run it in the simulator](drugs/drug_clavulanic_acid/ClavulanicAcid_Zhang2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_clavulanic_acid/ClavulanicAcid_Zhang2023_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">VanDyk_2024_PAGE · CL</text><circle cx="361.6" cy="30.0" r="4" fill="#ef6c00"><title>VanDyk_2024_PAGE · CL: 9.56 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Schouwenburg_2023_PAGE · CL ·/kg</text><circle cx="390.6" cy="46.0" r="4" fill="#ef6c00"><title>Schouwenburg_2023_PAGE · CL ·/kg: 14 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhang_2023 · CL</text><circle cx="335.7" cy="30.0" r="4" fill="#66bb6a"><title>Zhang_2023 · CL: 6.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">VanDyk_2024_PAGE · CL</text><circle cx="361.6" cy="46.0" r="4" fill="#ef6c00"><title>VanDyk_2024_PAGE · CL: 9.56 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Schouwenburg_2023_PAGE · CL ·/kg</text><circle cx="390.6" cy="62.0" r="4" fill="#ef6c00"><title>Schouwenburg_2023_PAGE · CL ·/kg: 14 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Schouwenburg_2023_PAGE · V</text><circle cx="273.5" cy="30.0" r="4" fill="#ef6c00"><title>Schouwenburg_2023_PAGE · V: 0.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhang_2023 · V1</text><circle cx="519.1" cy="46.0" r="4" fill="#66bb6a"><title>Zhang_2023 · V1: 7.6 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -58,9 +65,24 @@ It should be noted that it is only to be administered in infections that are con
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zhang_2023_nlmixr2lib](drugs/drug_clavulanic_acid/ClavulanicAcid_Zhang2023_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Zhang (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub> | [Schouwenburg_2023_PAGE_reference](drugs/drug_clavulanic_acid/ClavulanicAcid_Schouwenburg2023_reference.md) | — | 1-compartment (no model) | 3 | Stef Schouwenburg et al., A pooled population pharmacokinetic stu…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PNA</sub> | [Schouwenburg_2025_nlmixr2lib](drugs/drug_clavulanic_acid/ClavulanicAcid_Schouwenburg2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Schouwenburg S et al., A Pooled Population Pharmacokinetic Stu…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3423](https://doi.org/10.1002/cpt.3423) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [VanDyk_2024_PAGE_reference](drugs/drug_clavulanic_acid/ClavulanicAcid_VanDyk2024_reference.md) | — | 1-compartment (no model) | 1 | Jennie van Dyk et al., Oral amoxicillin/clavulanate in paediat…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Cristea_2019_PAGE_reference](drugs/drug_clavulanic_acid/ClavulanicAcid_Cristea2019_reference.md) | — | 1-compartment (no model) | 1 | S Cristea et al., Untangling maturation functions for kid…, PAGE (2019) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=clavulanic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: Bacterial beta-lactamase enzymes (inhibitor), SLC5A1 (inducer).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -74,29 +96,20 @@ It should be noted that it is only to be administered in infections that are con
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:54 | 0:52 | 2/1/0 | 0/0/0 | 0/0/0 | 16,496/5,441 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 20:51 | 0:02 | 4/1/0 | 0/0/0 | 0/0/0 | 1,204/84 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 132 matched, 10 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Cristea_2019_PAGE.pdf` | S Cristea et al., Untangling maturation functions for kid…, PAGE (2019) | popPK | 6 |  |  | The study uses clavulanic acid as a probe drug to characterize renal clearance mechanisms, reporting qualitative findings that CL is 2-fold higher than expected from GFR, but specific numeric PK parameter values (CL, V, etc.) are derived from an external reference (De Cock et al.) or PBPK equations rather than being explicitly listed in the text. |
-
-<sub>queue written 2026-12-07 13:53 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | FrancesFernandez_2015_PAGE | irrelevant | 3 | 2 | The study is an in situ perfusion experiment in rats focusing on intestinal absorption mechanisms and permeability coefficients, not a study reporting systemic population PK parameters (CL, V, half-life) for the drug, and no numeric values are provided in the text. |
 | popPK | VanOs_2025_PAGE | irrelevant | 4 | 0 | The study uses a cited population PK model for amoxicillin-clavulanate as a comparator/agent in a workflow, but provides no original quantitative PK parameter values for clavulanic acid itself in the text. |
 
 

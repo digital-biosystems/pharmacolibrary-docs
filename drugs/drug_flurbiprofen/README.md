@@ -86,7 +86,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:16 | 0:02 | 5/5/0 | 7/0/0 | 0/0/0 | 2,860/153 | einfracz / qwen3.8-27b | 23 | 3/6 | 9/0 | 0 |
+| 2026-12-08 04:22 | 0:01 | 5/5/0 | 7/0/0 | 0/0/0 | 1,209/87 | einfracz / qwen3.8-27b | 23 | 3/6 | 9/0 | 0 |
 
 ## Coverage
 
@@ -94,6 +94,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 8  ·  **relevant:** 8
 - **records:** 10  ·  extracted 0  ·  needs review 5  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Välitalo_2009_PAGE.pdf` | P Välitalo et al., CSF and Plasma Pharmacokinetics of Flur…, PAGE (2009) | popPK | 9 |  |  | The study models flurbiprofen PK in children using NONMEM and reports specific parameter values (uptake factor, unbound fraction, bioavailability) in the text, but central disposition parameters like CL and V are not explicitly listed with numeric values in the provided evidence. |
+
+<sub>queue written 2026-12-08 04:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -110,6 +120,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Suri_1997 | relevant | 10 | 0 | The study reports quantitative PK parameters for flurbiprofen enantiomers, but the specific numeric values are not included in the provided abstract or evidence snippet. |
 | popPK | Tanaka_2016 | relevant | 8 | 2 | The study is a PK/PD modeling analysis for flurbiprofen, but specific quantitative parameter values (CL, V, etc.) are derived from literature sources and are not explicitly listed in the provided evidence text. |
 | popPK | VandeKreeke_2024_PAGE | irrelevant | 1 | 0 | The study is a PBPK simulation of CYP450 probe drugs where flurbiprofen is a comparator, and no original experimental PK parameter values (CL, V, ka) are reported in the text. |
+| popPK | Välitalo_2009_PAGE | relevant | 9 | 4 | The study models flurbiprofen PK in children using NONMEM and reports specific parameter values (uptake factor, unbound fraction, bioavailability) in the text, but central disposition parameters like CL and V are not explicitly listed with numeric values in the provided evidence. |
 | popPK | Wagner_1991 | irrelevant | 5 | 0 | The paper is a methodological study that applies a new estimation technique to flurbiprofen data, but the specific quantitative parameter values are not present in the provided evidence (abstract only). |
 | popPK | Wright_1997 | irrelevant | 0 | 0 | The study focuses on the toxicokinetics of indomethacin in rats, with flurbiprofen mentioned only as a comparator for previous observations. |
 | popPK | Zhou_2024 | relevant | 7 | 1 | The study is a population pharmacokinetic study of flurbiprofen in humans, but the specific quantitative parameter values are not listed in the provided text or tables. |

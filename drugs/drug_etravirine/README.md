@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;etravirine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Etravirine_Lubomirov2013_reference&quot;,&quot;label&quot;:&quot;Lubomirov_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_etravirine/Etravirine_Lubomirov2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Etravirine_Lubomirov2013_reference&quot;,&quot;label&quot;:&quot;Lubomirov_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_etravirine/Etravirine_Lubomirov2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Etravirine_Green2015_reference&quot;,&quot;label&quot;:&quot;Green_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_etravirine/Etravirine_Green2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # etravirine
 
@@ -21,7 +21,7 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| etravirine | parent | 435.277 | C20H15BrN6O | DrugBank | [193962](https://pubchem.ncbi.nlm.nih.gov/compound/193962) | Green_2017, Kakuda_2010, Lubomirov_2013, Ter_2010 |
+| etravirine | parent | 435.277 | C20H15BrN6O | DrugBank | [193962](https://pubchem.ncbi.nlm.nih.gov/compound/193962) | Green_2015_PAGE, Green_2017, Kakuda_2010, Lubomirov_2013, Ter_2010 |
 
 ## Start here
 
@@ -29,11 +29,18 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lubomirov_2013 · CL</text><circle cx="404.5" cy="30.0" r="4" fill="#78909c"><title>Lubomirov_2013 · CL: 41 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Green_2015_PAGE · CL/F</text><circle cx="407.0" cy="46.0" r="4" fill="#ef6c00"><title>Green_2015_PAGE · CL/F: 41.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lubomirov_2013 · V</text><circle cx="386.4" cy="30.0" r="4" fill="#78909c"><title>Lubomirov_2013 · V: 1325 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Green_2015_PAGE · V/F</text><circle cx="362.8" cy="46.0" r="4" fill="#ef6c00"><title>Green_2015_PAGE · V/F: 972 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Lubomirov_2013_reference](drugs/drug_etravirine/Etravirine_Lubomirov2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Lubomirov R et al., Pharmacogenetics-based population pharm…, Pharmacogenetics and genomi… (2013) | [10.1097/FPC.0b013e32835ade82](https://doi.org/10.1097/FPC.0b013e32835ade82) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T6_deviations</sub> | [Green_2015_PAGE_reference](drugs/drug_etravirine/Etravirine_Green2015_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bruce Green et al., Impact of Concomitant Antiretrovirals,…, PAGE (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Berton_2023_PAGE_reference](drugs/drug_etravirine/Etravirine_Berton2023_reference.md) | — | 1-compartment (no model) | 0 | Mattia Berton et al., Physiologically based pharmacokinetic m…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Green_2017_reference](drugs/drug_etravirine/Etravirine_Green2017_reference.md) | — | 1-compartment (no model) | 5 | Green B et al., Evaluation of Concomitant Antiretrovira…, Clinical pharmacokinetics (2017) | [10.1007/s40262-016-0454-8](https://doi.org/10.1007/s40262-016-0454-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kakuda_2010_reference](drugs/drug_etravirine/Etravirine_Kakuda2010_reference.md) | — | 1-compartment (no model) | 2 | Kakuda TN et al., Pharmacokinetics and pharmacodynamics o…, Clinical pharmacology and t… (2010) | [10.1038/clpt.2010.181](https://doi.org/10.1038/clpt.2010.181) |
@@ -53,6 +60,8 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | status | gene | affects | mechanism | detail | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange" title="the extraction is incomplete or inconsistent.">needs review</span> | **CYP2C19** | `Q27` · CL/F | metabolism | [Green_2015_PAGE](drugs/drug_etravirine/pgx_Green_2015_PAGE_CYP2C19_Q27.md) | Bruce Green et al., Impact of Concomitant Antiretrovirals,…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--orange" title="the extraction is incomplete or inconsistent.">needs review</span> | **CYP2C9** | `Q27` · CL/F | metabolism | [Green_2015_PAGE](drugs/drug_etravirine/pgx_Green_2015_PAGE_CYP2C9_Q27.md) | Bruce Green et al., Impact of Concomitant Antiretrovirals,…, PAGE (2015) | — |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP3A5** | `Q36` · Cmin | metabolism | [Belkhir_2016](drugs/drug_etravirine/pgx_Belkhir_2016_CYP3A5_Q36.md) | Belkhir L et al., Interaction between Darunavir and Etrav…, PloS one (2016) | [10.1371/journal.pone.0165631](https://doi.org/10.1371/journal.pone.0165631) |
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
@@ -61,6 +70,26 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=etravirine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| absorption | stomach | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `CYP2C19` inhibitor/metabolism/substrate, `CYP2C9` inhibitor/metabolism/substrate, `CYP3A4` inducer/substrate, `CYP3A5` metabolism | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` metabolism | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCB4 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -74,14 +103,24 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:14 | 0:12 | 1/6/0 | 3/0/0 | 0/0/1 | 9,717/1,438 | einfracz / qwen3.8-27b | 47 | 9/33 | 46/1 | 0 |
+| 2026-12-07 21:01 | 0:50 | 2/6/0 | 3/0/0 | 2/0/1 | 20,284/5,282 | einfracz / qwen3.8-27b | 47 | 9/33 | 46/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 307 matched, 171 returned
-- **screened:** 12  ·  **relevant:** 10
-- **records:** 7  ·  extracted 1  ·  needs review 0  ·  rejected 6  ·  stale 0
+- **screened:** 13  ·  **relevant:** 11
+- **records:** 8  ·  extracted 1  ·  needs review 1  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Green_2015_PAGE.pdf` | Bruce Green et al., Impact of Concomitant Antiretrovirals,…, PAGE (2015) | popPK | 10 |  |  | The paper reports a population PK model for etravirine in humans with explicit numeric values for CL/F, V/F, Ka, and ALAG1 in the text. |
+
+<sub>queue written 2026-12-07 21:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -299,4 +338,4 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Betravirine%5D&amp;body=Drug%3A%20etravirine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_etravirine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 08:45 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 21:00 UTC</sub>

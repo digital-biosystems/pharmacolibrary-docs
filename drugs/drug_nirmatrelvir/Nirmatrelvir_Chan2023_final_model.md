@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00175); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00175); the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="Nirmatrelvir" model-id="Nirmatrelvir_Chan2023_final_model" status="needs_review" stale="false" population="adults and adolescents with/without COVID-19" measured-compound="nirmatrelvir" parameterization="apparent" topology="1C"></div>
 
@@ -69,7 +69,7 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00175); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00175); the covariate scenarios were not simulated (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (CLnorm/F), so that value has no SI equivalent. Extracted — nirmatrelvir: CL 9.09 L/h, V2 56.9 L, Q 1.28 L/h, V3 12.8 L, kabs 0.873 1/h, CLnorm/F 70.1 ml/min/1.73 m2, E -0.379, V/F 39 L.
 
@@ -200,7 +200,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=nirmatrelvir) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.01594 | 0.001748 | 0.1097 | reported 15940.0 ng/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.01 | 0.001748 | 0.1748 | reported 10000.0 ng/ml→SI vs simulated kg/m3 |

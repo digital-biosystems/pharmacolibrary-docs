@@ -20,7 +20,7 @@ Enoxacin is a fluoroquinolone antibiotic used to treat urinary tract infections 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| enoxacin | parent | 320.319 | C15H17FN4O3 | DrugBank | [3229](https://pubchem.ncbi.nlm.nih.gov/compound/3229) | Marchbanks_1990, Naber_1989 |
+| enoxacin | parent | 320.319 | C15H17FN4O3 | DrugBank | [3229](https://pubchem.ncbi.nlm.nih.gov/compound/3229) | Marchbanks_1990, Naber_1989, Qin_2026 |
 
 ## popPK records
 
@@ -28,6 +28,7 @@ Enoxacin is a fluoroquinolone antibiotic used to treat urinary tract infections 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q27 — no SI value to build from</sub> | [Marchbanks_1990_reference](drugs/drug_enoxacin/Enoxacin_Marchbanks1990_reference.md) | — | 1-compartment (no model) | 2 | Marchbanks CR et al., Pharmacokinetics and bioavailability of…, Antimicrobial agents and ch… (1990) | [10.1128/AAC.34.10.1966](https://doi.org/10.1128/AAC.34.10.1966) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Naber_1989_reference](drugs/drug_enoxacin/Enoxacin_Naber1989_reference.md) | — | 1-compartment (no model) | 5 | Naber KG et al., [Enoxacin concentration in seminal flui…, Infection 17 Suppl (1989) | [10.1007/BF01643634](https://doi.org/10.1007/BF01643634) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: R solve failed: argument is of length zero</sub> | [Qin_2026_nlmixr2lib](drugs/drug_enoxacin/Enoxacin_Qin2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Qin (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -39,6 +40,17 @@ Enoxacin is a fluoroquinolone antibiotic used to treat urinary tract infections 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Scroggs_2020_SARS_CoV_2_titer](drugs/drug_enoxacin/pd_Scroggs_2020_SARS_CoV_2_titer.md) | SARS-CoV-2 viral titer ← enoxacin · direct sigmoid Emax (Hill) effect | — | Scroggs SLP et al., Fluoroquinolone Antibiotics Exhibit Low…, Viruses (2020) | [10.3390/v13010008](https://doi.org/10.3390/v13010008) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Scroggs_2020_SARS_CoV_2_titer_2](drugs/drug_enoxacin/pd_Scroggs_2020_SARS_CoV_2_titer_2.md) | SARS-CoV-2 viral titer ← enoxacin · direct sigmoid Emax (Hill) effect | — | Scroggs SLP et al., Fluoroquinolone Antibiotics Exhibit Low…, Viruses (2020) | [10.3390/v13010008](https://doi.org/10.3390/v13010008) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Scroggs_2020_Viability](drugs/drug_enoxacin/pd_Scroggs_2020_Viability.md) | Cellular viability ← enoxacin · direct sigmoid Emax (Hill) effect | — | Scroggs SLP et al., Fluoroquinolone Antibiotics Exhibit Low…, Viruses (2020) | [10.3390/v13010008](https://doi.org/10.3390/v13010008) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=enoxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TOP2A (inhibitor), TOP2B (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,13 +64,13 @@ Enoxacin is a fluoroquinolone antibiotic used to treat urinary tract infections 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 11:21 | 5:29 | 2/0/0 | 6/0/0 | 0/0/0 | 86,070/16,229 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 2/4 | 6/0 | 0 |
+| 2026-10-13 11:21 | 5:29 | 3/0/0 | 6/0/0 | 0/0/0 | 86,070/16,229 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 15 matched, 14 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

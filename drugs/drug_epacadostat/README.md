@@ -25,6 +25,15 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Shi_2017_KYN](drugs/drug_epacadostat/pd_Shi_2017_KYN.md) | kynurenine ← epacadostat · indirect response — drug stimulates the production of kynurenine | — | Shi JG et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2017) | [10.1002/jcph.855](https://doi.org/10.1002/jcph.855) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Shi_2017_TRP](drugs/drug_epacadostat/pd_Shi_2017_TRP.md) | tryptophan ← epacadostat · indirect response — drug inhibits the production of tryptophan | — | Shi JG et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2017) | [10.1002/jcph.855](https://doi.org/10.1002/jcph.855) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=epacadostat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IDO1 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -37,7 +46,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 20:43 | 0:07 | 0/0/0 | 2/0/0 | 0/0/0 | 4,804/809 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:33 | 0:00 | 0/0/0 | 2/0/0 | 0/0/0 | 1,181/97 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -46,21 +55,13 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Shi_2017.pdf` | Shi JG et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2017) | popPK | 10 | [10.1002/jcph.855](https://doi.org/10.1002/jcph.855) | [27990653](https://pubmed.ncbi.nlm.nih.gov/27990653) | The paper describes a population PK model for epacadostat in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-
-<sub>queue written 2026-10-06 20:43 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Boer_2016 | not_relevant | 0 | 0 | The paper characterizes the metabolic pathways of epacadostat (UGT1A9, P450s, gut microbiota) but does not report on gene variants/genotypes/phenotypes affecting PK or PD parameters. |
+| popPK | Gong_2018_ACoP | relevant | 8 | 2 | The paper describes a PBPK model for epacadostat and provides prediction accuracy metrics (AUC/Cmax ratios, fold differences), but does not list the specific numeric PK parameters (CL, V, etc.) in the evidence provided. |
+| popPK | Gong_2018_ACoP_4 | irrelevant | 3 | 0 | The paper describes the *application* of a PBPK model to predict pediatric doses based on adult data, but it does not report the underlying quantitative PK parameter values (CL, V, etc.) for epacadostat; the specific model parameters are not provided in the abstract or text, only the predicted mg/kg doses. |
 | popPK | Liu_2020 | irrelevant | 0 | 0 | The paper is a medicinal chemistry study focusing on the discovery of new IDO1 inhibitors, not the pharmacokinetics of epacadostat. |
 | popPK | Shi_2017 | relevant | 10 | 2 | The paper describes a population PK model for epacadostat in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 

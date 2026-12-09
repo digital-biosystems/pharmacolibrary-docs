@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record associates linoleic acid with the inhibition of low-grade prostate cancer, a time-to-event response, but the paper does not provide the full text to define the specific mechanism or link the drug concentration to the measured response. Consequently, no potency, rate constants, or specific effect parameters are available in the provided excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Brasky_2013`
 - **model family:** `tte`
 - **driver:** `not_resolved`

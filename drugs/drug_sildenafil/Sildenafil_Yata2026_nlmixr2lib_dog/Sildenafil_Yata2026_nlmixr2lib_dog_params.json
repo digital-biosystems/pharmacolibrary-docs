@@ -1,0 +1,40 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (G04BE03)",
+ "model_id": "Sildenafil_Yata2026_nlmixr2lib_dog",
+ "molar_masses": {
+  "C_central": 0.474576
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Yata_2026:results_prose",
+    "value_si": 0.000258
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.8806666666666667e-05,
+  "F": 1.0,
+  "MM": 0.474576,
+  "Tlag": 0.0,
+  "VdPerKg": 0.004030000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "ka": 0.0001722222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 9349.899799599198
+ },
+ "reference_peaks": {
+  "C_central": 9.731276464019442e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

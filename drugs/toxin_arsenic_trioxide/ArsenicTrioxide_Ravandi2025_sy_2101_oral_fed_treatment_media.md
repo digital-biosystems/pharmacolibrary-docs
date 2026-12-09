@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> A second reader disagreed on eight fields, including As(III) clearance, Cmax, and AUC values, reducing cross-reader agreement to 0.286.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Ravandi2025_sy_2101_oral_fed_treatment_media" status="needs_review" stale="false" population="patients with acute promyelocytic leukemia" measured-compound="As(III)" parameterization="mechanistic" topology="1C"></div>
 
@@ -62,13 +62,13 @@ Ravandi F, Rangaraju S, Kantarjian H, Garcia-Manero G, Yilmaz M, Baker K et al. 
 
 ### Reviewer guidance
 
-**A second reader disagreed on eight fields, including As(III) clearance, Cmax, and AUC values, reducing cross-reader agreement to 0.286.**
+**cross_check_disputed; x1_cross_check.**
 
-The cross-check found that only 4 of 14 compared fields matched between the primary and secondary readers. Significant numerical discrepancies occurred for key pharmacokinetic parameters, such as Cmax (21.60 vs 32.70 ng/mL) and AUC0-inf (391.51 vs 324.20 ng/mL•h). Additionally, the readers assigned conflicting definitions to the clearance parameter, with the second reader suggesting an alternative identifier. Extracted — arsenic trioxide: CL 38.3 L/h, V 1.23e+03 L, t1/2z 22.4 h, Cmax 21.6 ng/mL, tmax 4.98 h, Ct 0.8 ng/mL, AUClast 356 ng/mL•h, AUC∞ 392 ng/mL•h.
+Extracted — arsenic trioxide: CL 38.3 L/h, V 1.23e+03 L, t1/2z 22.4 h, Cmax 21.6 ng/mL, tmax 4.98 h, Ct 0.8 ng/mL, AUClast 356 ng/mL•h, AUC∞ 392 ng/mL•h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

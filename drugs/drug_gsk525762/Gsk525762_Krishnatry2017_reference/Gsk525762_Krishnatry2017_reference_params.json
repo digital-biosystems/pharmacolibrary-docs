@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Gsk525762_Krishnatry2017_reference",
+ "molar_masses": {
+  "C_central": 0.42390100000000003
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.5833333333333335e-06,
+  "F": 0.9,
+  "MM": 0.42390100000000003,
+  "Tlag": 540.0,
+  "VdPerKg": 0.0008757142857142858,
+  "VdpPerKg": 0.00027142857142857144,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.1944444444444446e-07,
+  "k21": 4.1944444444444446e-07,
+  "ka": 0.0008333333333333333,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4236.858631300479
+ },
+ "reference_peaks": {
+  "C_central": 0.001181977381602307
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

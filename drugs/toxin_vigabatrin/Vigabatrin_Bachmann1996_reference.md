@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Vigabatrin&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/&quot;},{&quot;label&quot;:&quot;Bachmann_1996 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vigabatrin_Bachmann1996_reference&quot;,&quot;label&quot;:&quot;Bachmann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Bachmann1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Vigabatrin_Jacob2016_reference&quot;,&quot;label&quot;:&quot;Jacob_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Jacob2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Ounissi2019_reference&quot;,&quot;label&quot;:&quot;Ounissi_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Ounissi2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Rey1992_reference&quot;,&quot;label&quot;:&quot;Rey_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Rey1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_r_vgb_in_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_r_vgb_in_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_r_vgb_in_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_reference&quot;,&quot;label&quot;:&quot;Zheng_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vigabatrin_Bachmann1996_reference&quot;,&quot;label&quot;:&quot;Bachmann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Bachmann1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Vigabatrin_Jacob2016_reference&quot;,&quot;label&quot;:&quot;Jacob_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Jacob2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Ounissi2019_reference&quot;,&quot;label&quot;:&quot;Ounissi_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Ounissi2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Rey1992_reference&quot;,&quot;label&quot;:&quot;Rey_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Rey1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_r_vgb_in_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_r_vgb_in_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_r_vgb_in_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_reference&quot;,&quot;label&quot;:&quot;Zheng_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Vigabatrin — `Vigabatrin_Bachmann1996_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Vigabatrin" model-id="Vigabatrin_Bachmann1996_reference" status="simulated" stale="false" population="epileptic patient with severe renal failure" measured-compound="Vigabatrin" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Vigabatrin" model-id="Vigabatrin_Bachmann1996_reference" status="needs_review" stale="false" population="epileptic patient with severe renal failure" measured-compound="Vigabatrin" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Bachmann D, Ritz R, Wad N, Haefeli WE. Vigabatrin dosing during haemodialysis. Seizure 5(3):239–242 (1996).
@@ -25,6 +27,8 @@ Bachmann D, Ritz R, Wad N, Haefeli WE. Vigabatrin dosing during haemodialysis. S
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_vigabatrin cl_vigabatrin v_vigabatrin"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Bachmann D, Ritz R, Wad N, Haefeli WE. Vigabatrin dosing during haemodialysis. S
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,11 +51,11 @@ Bachmann D, Ritz R, Wad N, Haefeli WE. Vigabatrin dosing during haemodialysis. S
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vigabatrin: t1/2z 41 hours, CL 60 ml/min, V 77 l/kg.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -110,7 +114,8 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_output_variable | pass | retainedFraction (measured=Vigabatrin) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

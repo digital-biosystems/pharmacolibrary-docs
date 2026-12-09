@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 16, model 14.1); the covariate scenarios were not simulated.
+> The model does not reproduce the paper's terminal half-life (paper 16, model 14.3); the covariate scenarios were not simulated.
 
 <div class="pk-model-meta" hidden drug="asenapine" model-id="Asenapine_Dogterom2018_nlmixr2lib" status="needs_review" stale="false" population="pediatric patients with schizophrenia or bipolar I disorder" measured-compound="asenapine" parameterization="apparent" topology="2C"></div>
 
@@ -63,7 +63,7 @@ Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 16, model 14.1); the covariate scenarios were not simulated.**
+**The model does not reproduce the paper's terminal half-life (paper 16, model 14.3); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — asenapine: CL/F 296 L/h, V1/F 2.74e+03 L, Q/F 120 L/h, V2/F 2.49e+03 L, kabs 2.98 1/h.
 
@@ -170,9 +170,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T1_cmax | reference | skipped |  | 3.111e-05 |  | the transcribed record carries no number for this value |
 | T1_nlmixr2lib_auc | reference | pass | 0.284 | 0.284 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.03111 | 0.03111 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | pass | 16 | 14.11 | 0.8816 | reported 16.0 hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 32 | 14.11 | 0.4408 | reported 32.0 hours→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 14.11 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 16 | 14.32 | 0.8949 | reported 16.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 32 | 14.32 | 0.4474 | reported 32.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 14.32 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 1.158 |  | the transcribed record carries no number for this value |
 
 <details class="legend">

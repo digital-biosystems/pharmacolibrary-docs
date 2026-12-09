@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record fails because the disposition parameters lack required initial amounts A1 and A2, preventing retention function assembly from the abstract-only summary statistics.
+> disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Polonium-210" model-id="Polonium210_Rf2015_reference" status="needs_review" stale="false" population="five male volunteers" measured-compound="Polonium" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,11 +52,11 @@ Rääf CL, Holstein H, Holm E, Roos P. Hair as an indicator of the body content 
 
 ### Reviewer guidance
 
-**The record fails because the disposition parameters lack required initial amounts A1 and A2, preventing retention function assembly from the abstract-only summary statistics.**
+**disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.**
 
-The disposition model requires initial amounts A1 and A2 to define the retention function, but these parameters are absent from the extracted data. Additionally, the record derives parameters solely from summary statistics in the paper abstract rather than a fitted population model. Although terminal half-life and elimination rate parameters are listed, the incomplete disposition structure blocks model construction. Extracted — Polonium: t1/2α 16 d, t1/2γ 93 d.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is polonium 210's own; they describe Polonium. Extracted — Polonium: t1/2α 16 d, t1/2γ 93 d.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

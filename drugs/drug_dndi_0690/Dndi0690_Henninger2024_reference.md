@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract; parameter(s) whose unit cannot belong to their code left out: 'maximum elimination rate (Vmax/F)' 108.59 L/hr ≠ Q32.
 
 <div class="pk-model-meta" hidden drug="dndi-0690" model-id="Dndi0690_Henninger2024_reference" status="needs_review" stale="false" population="L. major infected BALB/c mice" measured-compound="DNDI-0690" parameterization="apparent" topology="2C"></div>
 
@@ -55,9 +55,13 @@ Rasmus Henninger, Katrien Van Bocxlaer, Wietse Schouten, Jadel Müller Kratz, Th
 
 ### Reviewer guidance
 
+**C9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract; parameter(s) whose unit cannot belong to their code left out: 'maximum elimination rate (Vmax/F)' 108.59 L/hr ≠ Q32.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dndi 0690: kabs 2.46 hr-1, V 0.0028 L, Km 13.2 mg/L, λ2 0.4 hr-1, tlag 3.32 hr, CL 0.002 L/hr, V/F 0.015 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate constant: this record has 2.46, the second reading none; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -169,6 +173,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

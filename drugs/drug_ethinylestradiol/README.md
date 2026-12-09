@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G03A&quot;,&quot;href&quot;:&quot;atc/G03A.md&quot;},{&quot;label&quot;:&quot;ethinylestradiol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethinylestradiol_Trujillode2014_reference&quot;,&quot;label&quot;:&quot;Trujillo-de_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethinylestradiol/Ethinylestradiol_Trujillode2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethinylestradiol_Ezuruike2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ezuruike_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethinylestradiol/Ethinylestradiol_Ezuruike2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethinylestradiol_Reif2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Reif_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethinylestradiol_Trujillode2014_reference&quot;,&quot;label&quot;:&quot;Trujillo-de_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ethinylestradiol/Ethinylestradiol_Trujillode2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ethinylestradiol
 
@@ -21,26 +21,56 @@ Ethinylestradiol is a synthetic estrogen used in contraceptives, hormone therapy
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ethinylestradiol | parent | 296.403 | C20H24O2 | DrugBank | [5991](https://pubchem.ncbi.nlm.nih.gov/compound/5991) | Reif_2013 |
+| ethinylestradiol | parent | 296.403 | C20H24O2 | DrugBank | [5991](https://pubchem.ncbi.nlm.nih.gov/compound/5991) | Ezuruike_2018, Reif_2013, Stanczyk_2022 |
 
 ## Start here
 
-> **Trujillo-de_2014_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_ethinylestradiol/Ethinylestradiol_Trujillode2014_reference.md?tab=Simulation) · [record](drugs/drug_ethinylestradiol/Ethinylestradiol_Trujillode2014_reference.md)
+> **Reif_2013_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> healthy young women using combined oral contraception, n = 1109. [Run it in the simulator](drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Trujillo-de_2014 · CL</text><circle cx="347.0" cy="30.0" r="4" fill="#ef6c00"><title>Trujillo-de_2014 · CL: 7.89 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ezuruike_2018 · CL</text><circle cx="379.2" cy="46.0" r="4" fill="#66bb6a"><title>Ezuruike_2018 · CL: 12.06 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Reif_2013 · CL/F</text><circle cx="435.5" cy="62.0" r="4" fill="#66bb6a"><title>Reif_2013 · CL/F: 25.3 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Trujillo-de_2014 · V</text><circle cx="454.2" cy="30.0" r="4" fill="#ef6c00"><title>Trujillo-de_2014 · V: 323.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ezuruike_2018 · V1</text><circle cx="339.2" cy="46.0" r="4" fill="#66bb6a"><title>Ezuruike_2018 · V1: 71.24 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Reif_2013 · V1/F</text><circle cx="256.2" cy="62.0" r="4" fill="#66bb6a"><title>Reif_2013 · V1/F: 23.9 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Ezuruike_2018_nlmixr2lib](drugs/drug_ethinylestradiol/Ethinylestradiol_Ezuruike2018_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Ezuruike (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Reif_2013_nlmixr2lib](drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, oral | 8 | Reif S et al., Characterisation of the pharmacokinetic…, The journal of family plann… (2013) | [10.1136/jfprhc-2012-100397](https://doi.org/10.1136/jfprhc-2012-100397) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [↳ reference](drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_reference.md) | — | 1-compartment (no model) | 9 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Stanczyk_2022_nlmixr2lib](drugs/drug_ethinylestradiol/Ethinylestradiol_Stanczyk2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Stanczyk (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Trujillo-de_2014_reference](drugs/drug_ethinylestradiol/Ethinylestradiol_Trujillode2014_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Trujillo-de Santiago G et al., Mathematical modeling of the release of…, Iranian journal of pharmace… (2014) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [Reif_2013_reference](drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_reference.md) | — | 1-compartment (no model) | 9 | Reif S et al., Characterisation of the pharmacokinetic…, The journal of family plann… (2013) | [10.1136/jfprhc-2012-100397](https://doi.org/10.1136/jfprhc-2012-100397) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span> | [Rose_2002_Vtg](drugs/drug_ethinylestradiol/pd_Rose_2002_Vtg.md) | vitellogenin (Vtg) ← 17alpha-ethinylestradiol · categorical (graded) response model | — | Rose J et al., Vitellogenin induction by 17beta-estrad…, Comparative biochemistry an… (2002) | [10.1016/s1532-0456(02)00035-2](https://doi.org/10.1016/s1532-0456(02)00035-2) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ethinylestradiol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCC2` inducer/inhibitor, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | brain | `COMT` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate, `CYP3A5` substrate, `UGT1A9` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `COMT` substrate, `CYP1A2` substrate, `CYP2C19` inhibitor, `CYP2C8` inhibitor/substrate, `CYP2C9` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `SLC10A1` inhibitor, `SULT1E1` substrate, `UGT1A1` inducer/substrate, `UGT1A3` unknown, `UGT1A4` substrate, `UGT1A9` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` inducer/substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC2` inducer/inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCB11` inhibitor, `ABCC2` inducer/inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ESR1 (target), NR1I2 (target), SHBG (binder), SULT1A3 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +84,13 @@ Ethinylestradiol is a synthetic estrogen used in contraceptives, hormone therapy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:13 | 0:00 | 1/1/0 | 1/0/0 | 0/0/0 | 1,733/82 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-08 05:26 | 0:01 | 4/1/0 | 1/0/0 | 0/0/0 | 1,286/103 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 35 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 5  ·  extracted 2  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -69,14 +99,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Encinas_2019_PAGE.pdf` | Esther Encinas et al., Use of modeling and simulation methods…, PAGE (2019) | popPK | 6 |  |  | The paper describes a population PK/IVIVC model for ethinylestradiol and etonogestrel in a vaginal ring, but the specific numeric parameter estimates are not provided in the text, only qualitative statements of estimation quality. |
+| `Becker_2008_PAGE.pdf` | C. Becker et al., Whole-Body Physiologically-based Pharma…, PAGE (2008) | popPK | 10 |  |  | The paper describes a whole-body physiologically-based pharmacokinetic (WB-PBPK) model for ethinylestradiol (EE) and reports that it matched experimental data, but the specific numeric disposition parameters (clearance, volume, etc.) are not explicitly listed in the text, likely residing in the referenced validation studies or figures. |
 
-<sub>queue written 2026-12-07 14:13 UTC</sub>
+<sub>queue written 2026-12-08 05:26 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Becker_2008_PAGE | relevant | 10 | 2 | The paper describes a whole-body physiologically-based pharmacokinetic (WB-PBPK) model for ethinylestradiol (EE) and reports that it matched experimental data, but the specific numeric disposition parameters (clearance, volume, etc.) are not explicitly listed in the text, likely residing in the referenced validation studies or figures. |
 | popPK | Cvetkovic_2003 | irrelevant | 0 | 0 | The paper is a review of lopinavir/ritonavir, and ethinylestradiol is mentioned only as a contraindicated interacting drug, with no pharmacokinetic parameters reported for it. |
 | popPK | DiazDeLeonOrtega_2026_PAGE | irrelevant | 1 | 0 | Ethinylestradiol is used only as a simulated comparator in a PBPK model to predict drug-drug interactions, with no original disposition parameters (CL, V, etc.) reported. |
 | popPK | Duft_2007 | irrelevant | 0 | 0 | The paper is an ecotoxicological review of endocrine effects (imposex, reproduction) in snails, not a pharmacokinetic study, and provides no PK parameters for ethinylestradiol. |

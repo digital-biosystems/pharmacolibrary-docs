@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The thiamine record was rejected because it lacks kinetic parameters like half-life or clearance, providing only excretion amounts.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Davis1984_reference" status="rejected" stale="false" population="healthy laboratory workers" measured-compound="Thiamin" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Davis RE, Icke GC, Thom J, Riley WJ. Intestinal absorption of thiamin in man com
 
 ### Reviewer guidance
 
-**The thiamine record was rejected because it lacks kinetic parameters like half-life or clearance, providing only excretion amounts.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model contains a single parameter representing 1013.4 µg of thiamine excreted in urine, bile, or feces. No elimination rate constants, volumes of distribution, or clearance values were extracted from the study. The review identified this as an exposure or outcome paper rather than a kinetic model fitting. Extracted — thiamine: Ae 1.01e+03 µg.
+Extracted — thiamine: Ae 1.01e+03 µg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

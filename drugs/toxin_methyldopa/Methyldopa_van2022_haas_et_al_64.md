@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Methyldopa&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/&quot;},{&quot;label&quot;:&quot;van_2022 \u00b7 haas_et_al_64&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methyldopa_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_Campbell1992_reference&quot;,&quot;label&quot;:&quot;Campbell_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Campbell1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_Skerjanec1995_reference&quot;,&quot;label&quot;:&quot;Skerjanec_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Skerjanec1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_van2022_haas_et_al_64&quot;,&quot;label&quot;:&quot;van_2022_haas_et_al_64&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methyldopa_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_Campbell1992_reference&quot;,&quot;label&quot;:&quot;Campbell_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Campbell1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_Skerjanec1995_reference&quot;,&quot;label&quot;:&quot;Skerjanec_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_Skerjanec1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyldopa_van2022_haas_et_al_64&quot;,&quot;label&quot;:&quot;van_2022_haas_et_al_64&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -132,15 +132,16 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.000178 | 0.9935 | 5582 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.7 | 1.684 | 0.9904 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 5.8 | 1.684 | 0.2903 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000178 | 0.9935 | 5582 | reported 178.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.7 | 1.681 | 0.989 | reported 1.7 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5.8 | 1.681 | 0.2899 | reported 5.8 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -156,13 +157,13 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_modelica.zip" download>Methyldopa_van2022_haas_et_al_64_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_modelica.zip" download>Methyldopa_van2022_haas_et_al_64_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_fmi.zip" download>Methyldopa_van2022_haas_et_al_64_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_matlab.zip" download>Methyldopa_van2022_haas_et_al_64_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_matlab.zip" download>Methyldopa_van2022_haas_et_al_64_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_sbml.zip" download>Methyldopa_van2022_haas_et_al_64_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_cellml.zip" download>Methyldopa_van2022_haas_et_al_64_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_sbml.zip" download>Methyldopa_van2022_haas_et_al_64_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_cellml.zip" download>Methyldopa_van2022_haas_et_al_64_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_methyldopa/Methyldopa_van2022_haas_et_al_64/Methyldopa_van2022_haas_et_al_64_nlmixr2.zip" download>Methyldopa_van2022_haas_et_al_64_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model for salbutamol was rejected because the peripheral volume and clearance values are physiologically implausible and the compartment is unreachable.
+> C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Marques2024v2_female" status="rejected" stale="false" population="virtual patients and clinical trial patients (asthma)" measured-compound="Salbutamol" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,13 +54,13 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 
 ### Reviewer guidance
 
-**The model for salbutamol was rejected because the peripheral volume and clearance values are physiologically implausible and the compartment is unreachable.**
+**C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The extracted peripheral volume of distribution is 0.00500 mL and total clearance is 5.07 mL/h, which fall outside physiological limits. Additionally, the model structure contains an unreachable compartment, meaning there is no path from the dose to this part of the system. Extracted — salbutamol: kabs 0.0061 h−1, CL 5.07 mL/h, V2 0.005 mL, V 0.81 l/kg.
+Extracted — salbutamol: kabs 0.0061 h−1, CL 5.07 mL/h, V2 0.005 mL, V 0.81 l/kg.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

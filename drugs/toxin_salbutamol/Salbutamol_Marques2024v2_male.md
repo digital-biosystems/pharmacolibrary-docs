@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Salbutamol's total clearance (7.37 mL/h) and peripheral volume (0.300 mL) are physiologically implausible, and the structure contains an orphan compartment.
+> C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Marques2024v2_male" status="rejected" stale="false" population="virtual patients and clinical trial patients (asthma)" measured-compound="Salbutamol" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,13 +54,13 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 
 ### Reviewer guidance
 
-**Salbutamol's total clearance (7.37 mL/h) and peripheral volume (0.300 mL) are physiologically implausible, and the structure contains an orphan compartment.**
+**C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The extracted clearance value of 7.37 mL/h is orders of magnitude lower than expected for this drug, indicating a unit or scale error. The peripheral volume of 0.300 mL is similarly implausibly small for a systemic distribution parameter. Additionally, the one-compartment structure flagged an unreachable compartment, meaning part of the model has no path from the dose. Extracted — salbutamol: kabs 0.0089 h−1, CL 7.37 mL/h, V2 0.3 mL, V 0.81 l/kg.
+Extracted — salbutamol: kabs 0.0089 h−1, CL 7.37 mL/h, V2 0.3 mL, V 0.81 l/kg.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

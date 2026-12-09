@@ -129,18 +129,19 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | fail | 0.000454 | 8.305e-05 | 0.1829 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4.16e-05 | 8.305e-05 | 1.996 | ng/mL→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000454 | 8.305e-05 | 0.1829 | reported 454.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.16e-05 | 8.305e-05 | 1.996 | reported 41.6 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 1 | 8.305e-05 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 5.1 | 2.851 | 0.5591 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 5.9 | 2.851 | 0.4833 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.851 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 2.851 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 5 | 2.851 | 0.5703 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.851 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 2.851 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 2.851 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 2.851 |  | non-numeric value |
+| T1_t_half_beta | reference | fail | 5.1 | 2.851 | 0.5591 | reported 5.1 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5.9 | 2.851 | 0.4833 | reported 5.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.851 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.851 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 5 | 2.851 | 0.5703 | reported 5.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.851 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.851 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.851 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.851 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

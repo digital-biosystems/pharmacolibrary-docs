@@ -39,9 +39,26 @@ It is administered by inhalation, orally, or subcutaneously, with specific indic
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lima_2004_glucose](drugs/drug_terbutaline/pd_Lima_2004_glucose.md) | glucose ← terbutaline · indirect response — drug stimulates the production of glucose | — | Lima JJ et al., Modeling the metabolic effects of terbu…, Clinical pharmacology and t… (2004) | [10.1016/j.clpt.2004.03.006](https://doi.org/10.1016/j.clpt.2004.03.006) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lima_2004_insulin](drugs/drug_terbutaline/pd_Lima_2004_insulin.md) | insulin ← terbutaline · indirect response — drug stimulates the production of insulin | — | Lima JJ et al., Modeling the metabolic effects of terbu…, Clinical pharmacology and t… (2004) | [10.1016/j.clpt.2004.03.006](https://doi.org/10.1016/j.clpt.2004.03.006) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lima_2004_plasma_potassium](drugs/drug_terbutaline/pd_Lima_2004_plasma_potassium.md) | plasma potassium ← terbutaline · indirect response — drug inhibits the production of plasma potassium | — | Lima JJ et al., Modeling the metabolic effects of terbu…, Clinical pharmacology and t… (2004) | [10.1016/j.clpt.2004.03.006](https://doi.org/10.1016/j.clpt.2004.03.006) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ma_2009_PAGE_FEV1](drugs/drug_terbutaline/pd_Ma_2009_PAGE_FEV1.md) | FEV1 ← terbutaline · disease-progression model | — | Guangli Ma et al., Quantifying Lung Function Progression i…, PAGE (2009) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oosterhuis_1986_FEV1](drugs/drug_terbutaline/pd_Oosterhuis_1986_FEV1.md) | forced expiratory volume in 1 second ← terbutaline · delayed effect through an effect compartment | — | Oosterhuis B et al., Pharmacokinetic-pharmacodynamic modelin…, Clinical pharmacology and t… (1986) | [10.1038/clpt.1986.208](https://doi.org/10.1038/clpt.1986.208) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oosterhuis_1986_Raw](drugs/drug_terbutaline/pd_Oosterhuis_1986_Raw.md) | airway resistance ← terbutaline · delayed effect through an effect compartment | — | Oosterhuis B et al., Pharmacokinetic-pharmacodynamic modelin…, Clinical pharmacology and t… (1986) | [10.1038/clpt.1986.208](https://doi.org/10.1038/clpt.1986.208) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oosterhuis_1986_sGaw](drugs/drug_terbutaline/pd_Oosterhuis_1986_sGaw.md) | specific airway conductance ← terbutaline · delayed effect through an effect compartment | — | Oosterhuis B et al., Pharmacokinetic-pharmacodynamic modelin…, Clinical pharmacology and t… (1986) | [10.1038/clpt.1986.208](https://doi.org/10.1038/clpt.1986.208) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=terbutaline).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A5` substrate | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` substrate | DrugBank actor |
+| metabolism | blood | `BCHE` inhibitor | DrugBank actor |
+| metabolism | liver | `BCHE` inhibitor, `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A2` substrate, `SLC22A5` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target), ADRB3 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +72,7 @@ It is administered by inhalation, orally, or subcutaneously, with specific indic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:50 | 0:06 | 0/3/0 | 8/0/0 | 0/0/0 | 4,091/168 | einfracz / qwen3.8-27b | 28 | 0/28 | 28/0 | 0 |
+| 2026-12-08 04:50 | 0:08 | 0/3/0 | 9/0/0 | 0/0/0 | 4,870/844 | einfracz / qwen3.8-27b | 28 | 0/28 | 28/0 | 0 |
 
 ## Coverage
 

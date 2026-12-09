@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record lacks thiamine-specific clearance, volume, and absorption parameters; all extracted values describe thiamine monophosphate, causing model quarantine.
+> No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time — all 5 extracted parameters describe thiamine monophosphate, not thiamine; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Sheng2021_sad_600_mg" status="model_quarantined" stale="false" population="healthy subjects" measured-compound="thiamine" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Sheng L, Cao W, Lin P, Chen W, Xu H, Zhong C et al. Safety, Tolerability and Pha
 
 ### Reviewer guidance
 
-**The record lacks thiamine-specific clearance, volume, and absorption parameters; all extracted values describe thiamine monophosphate, causing model quarantine.**
+**No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time — all 5 extracted parameters describe thiamine monophosphate, not thiamine; t6_deviations.**
 
-Although the model targets thiamine, the reported pharmacokinetic parameters (clearance 35.4 L/h, volume 324 L, Cmax 2607 ng/mL) explicitly correspond to thiamine monophosphate. Consequently, the thiamine-specific absorption rate constant, lag time, clearance, and volume of distribution were not estimated and remained at library defaults. The model was quarantined to prevent publication with placeholder values instead of patient-specific estimates for the target analyte. Extracted — thiamine monophosphate: Cmax 2.61e+03 ng/mL, tmax 1.5 h, t1/2z 6.3 h, CL/F 35.4 L/h, V/F 324 L.
+The model was built, but thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — thiamine monophosphate: Cmax 2.61e+03 ng/mL, tmax 1.5 h, t1/2z 6.3 h, CL/F 35.4 L/h, V/F 324 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -138,6 +138,7 @@ Although the model targets thiamine, the reported pharmacokinetic parameters (cl
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |

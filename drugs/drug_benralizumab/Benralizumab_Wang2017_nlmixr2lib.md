@@ -154,8 +154,8 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 3519 | 3519 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 5.954 | 5.954 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
-| T1_t_half_beta | reference | pass | 432 | 334.4 | 0.7741 | reported 18.0 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 44 | 334.4 | 7.601 | reported 44.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 432 | 334.4 | 0.774 | reported 18.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 44 | 334.4 | 7.599 | reported 44.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

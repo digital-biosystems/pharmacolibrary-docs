@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Tenofovir_Jullien2005_reference",
+ "molar_masses": {
+  "C_central": 0.28721230000000003
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.5250000000000004e-05,
+  "F": 1.0,
+  "MM": 0.28721230000000003,
+  "Tlag": 0.0,
+  "VdPerKg": 0.007628571428571429,
+  "VdpPerKg": 0.021857142857142856,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4e-05,
+  "k21": 4e-05,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8484.168336673347
+ },
+ "reference_peaks": {
+  "C_central": 7.523158410367183e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

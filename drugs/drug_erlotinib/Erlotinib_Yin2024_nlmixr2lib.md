@@ -1,14 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;erlotinib&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/&quot;},{&quot;label&quot;:&quot;Yin_2024 \u00b7 nlmixr2lib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Erlotinib_Cardoso2018_reference&quot;,&quot;label&quot;:&quot;Cardoso_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Cardoso2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erlotinib_Takeda2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takeda_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Takeda2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erlotinib_Yin2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yin_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # erlotinib — `Erlotinib_Yin2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
-
-<div class="pk-model-meta" hidden drug="erlotinib" model-id="Erlotinib_Yin2024_nlmixr2lib" status="extracted" stale="false" population="" measured-compound="erlotinib" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="erlotinib" model-id="Erlotinib_Yin2024_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="erlotinib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Yin_2024)
@@ -23,10 +22,12 @@ not matched (stem Yin_2024)
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 7 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib.svg" alt="Erlotinib_Yin2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 <div class="pk-prov-rows" hidden data-keys="cl_erlotinib v1_erlotinib q_erlotinib v2_erlotinib kabs_erlotinib tlag_erlotinib fab_erlotinib"></div>
@@ -45,7 +46,7 @@ not matched (stem Yin_2024)
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +54,11 @@ not matched (stem Yin_2024)
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Reproduces paper: every check that could be run on this record passed.**
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -98,6 +103,20 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C9_phys_window_Q63 | pass | volume within physiological range | 142 L | ['nlmixr2lib:model:vc'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.42e+03 L | ['nlmixr2lib:model:vp'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=erlotinib) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_nlmixr2lib_auc | reference | pass | 32.04 | 32.03 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 150 mg and pulse), over the Modelica run |
+| T1_nlmixr2lib_cmax | reference | pass | 0.9742 | 0.9742 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 150 mg and pulse), over the Modelica run |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -112,20 +131,66 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_modelica.zip" download>Erlotinib_Yin2024_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_fmi.zip" download>Erlotinib_Yin2024_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_matlab.zip" download>Erlotinib_Yin2024_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_matlab_simbio.zip" download>Erlotinib_Yin2024_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_sbml.zip" download>Erlotinib_Yin2024_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_cellml.zip" download>Erlotinib_Yin2024_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_nlmixr2.zip" download>Erlotinib_Yin2024_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.3934 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 1440 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.00015 | kg |
+| input | model | `Cl` | 1.139e-06 | m3/s |
+| input | model | `VdPerKg` | 0.002029 | m3/kg |
+| input | model | `VdpPerKg` | 0.03457 | m3/kg |
+| input | model | `k12` | 1.522e-07 | m3/s |
+| input | model | `k21` | 1.522e-07 | m3/s |
+| input | model | `ka` | 0.0004472 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**This record:** Pharmacolibrary, model `Erlotinib_Yin2024_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib>
+
+```bibtex
+@misc{pharmacolibrary_ErlotinibYin2024nlmixr2lib,
+  title  = {{Pharmacolibrary model Erlotinib_Yin2024_nlmixr2lib}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 150 mg, single dose, first-order absorption (ka 1.61 /h, lag 24 min, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 150 mg oral (L01EB02) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib/Erlotinib_Yin2024_nlmixr2lib_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Erlotinib_Yin2024_nlmixr2lib_params.json` · controls `Erlotinib_Yin2024_nlmixr2lib_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

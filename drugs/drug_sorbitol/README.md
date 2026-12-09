@@ -35,6 +35,14 @@ Sorbitol is a sugar alcohol used as an osmotically acting laxative to treat cons
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [Takada_2017_inward_current](drugs/drug_sorbitol/pd_Takada_2017_inward_current.md) | inward current biomarker turnover ← sorbitol | — | Takada T et al., A mannitol/sorbitol receptor stimulates…, PloS one (2017) | [10.1371/journal.pone.0186420](https://doi.org/10.1371/journal.pone.0186420) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sorbitol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -47,7 +55,7 @@ Sorbitol is a sugar alcohol used as an osmotically acting laxative to treat cons
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 17:31 | 16:13 | 0/2/0 | 1/0/0 | 0/0/0 | 345,279/43,467 | ollama / qwen3.8:27b-mtp-q8_0 | 22 | 5/17 | 22/0 | 0 |
+| 2026-12-08 09:57 | 0:00 | 0/2/0 | 1/0/0 | 0/0/0 | 861/79 | einfracz / qwen3.8-27b | 22 | 5/17 | 22/0 | 0 |
 
 ## Coverage
 
@@ -58,11 +66,10 @@ Sorbitol is a sugar alcohol used as an osmotically acting laxative to treat cons
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Molino_1986.pdf` | Molino G et al., Sorbitol clearance: a parameter reflect…, Research communications in… (1986) | popPK | 10 |  | [3715193](https://pubmed.ncbi.nlm.nih.gov/3715193) | The study reports quantitative pharmacokinetic parameters (clearance, two-compartment model fit) for sorbitol in rats, with specific numeric values provided in the text. |
 | `van_1995.pdf` | van Griensven JM et al., Tolrestat pharmacokinetic and pharmacod…, Clinical pharmacology and t… (1995) | pd | 5 | [10.1016/0009-9236(95)90019-5](https://doi.org/10.1016/0009-9236(95)90019-5) | [8529328](https://www.ncbi.nlm.nih.gov/pubmed/8529328) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Dias_2022.pdf` | Dias CJ et al., Carvacrol reduces blood pressure, arter…, European journal of pharmac… (2022) | pd | 4 | [10.1016/j.ejphar.2021.174717](https://doi.org/10.1016/j.ejphar.2021.174717) | [34953800](https://www.ncbi.nlm.nih.gov/pubmed/34953800) | metadata signals extractable PD data (Emax) |
 | `Lomba_2023.pdf` | Lomba L et al., Ecotoxicological study of glucose:choli…, Environmental science and p… (2023) | pd | 4 | [10.1007/s11356-023-25538-z](https://doi.org/10.1007/s11356-023-25538-z) | [36717413](https://www.ncbi.nlm.nih.gov/pubmed/36717413) | metadata signals extractable PD data (EC50) |
@@ -70,7 +77,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Chalon_2003.pdf` | Chalon SA et al., Effect of hepatic impairment on the pha…, Clinical pharmacology and t… (2003) | pgx | 8 | [10.1067/mcp.2003.25](https://doi.org/10.1067/mcp.2003.25) | [12621383](https://www.ncbi.nlm.nih.gov/pubmed/12621383) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 | `Zeeh_1996.pdf` | Zeeh J et al., Influence of age, frailty and liver fun…, European journal of clinica… (1996) | pgx | 7 | [10.1007/BF00203783](https://doi.org/10.1007/BF00203783) | [8866634](https://www.ncbi.nlm.nih.gov/pubmed/8866634) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 
-<sub>queue written 2026-10-04 17:16 UTC</sub>
+<sub>queue written 2026-12-08 09:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -117,6 +124,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Salehi_2021 | irrelevant | 0 | 0 | The paper is a microbiology study on carotenoid production by Dietzia maris, where sorbitol is used only as a carbon source, not as a subject drug for pharmacokinetic analysis. |
 | PD | Salehi_2021 | not_relevant | 0 | 0 | The paper is a microbiology study on carotenoid production in Dietzia maris; sorbitol is used as a carbon source, not as a drug, and no pharmacodynamic exposure-response relationship is reported. |
 | PGx | Schlicker_2019 | not_relevant | 0 | 0 | The paper investigates the biosynthesis of erythritol and the roles of ADH1 and SORD, not the pharmacokinetics or pharmacodynamics of sorbitol. |
+| popPK | Schoemaker_1996_PAGE | irrelevant | 3 | 0 | The paper uses sorbitol as a probe to measure liver blood flow and mentions a NONMEM model, but no quantitative PK parameter values (CL, V, Q, etc.) for sorbitol are provided in the evidence. |
 | PGx | Shen_2025 | not_relevant | 0 | 0 | The paper describes the in vitro biosynthesis of sorbitol using engineered enzymes, not the pharmacokinetics or pharmacodynamics of sorbitol in humans or the effect of human gene variants on sorbitol metabolism. |
 | PGx | Stintzing_2009 | not_relevant | 0 | 0 | The paper investigates liver function tests (including sorbitol clearance) in response to antiviral therapy for Hepatitis C, but does not report any pharmacogenomic effects (gene variants) on sorbitol pharmacokinetics or pharmacodynamics. |
 | popPK | Takada_2017 | irrelevant | 0 | 0 | The paper is a mechanistic study on insect gustatory receptors (TcGr20) responding to sorbitol, not a pharmacokinetic study of sorbitol disposition. |

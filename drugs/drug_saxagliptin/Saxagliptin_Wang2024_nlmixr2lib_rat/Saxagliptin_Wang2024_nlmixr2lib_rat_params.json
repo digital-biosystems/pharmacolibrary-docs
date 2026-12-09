@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 5 mg oral (A10BH03)",
+ "model_id": "Saxagliptin_Wang2024_nlmixr2lib_rat",
+ "molar_masses": {
+  "C_central": 0.31541
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.016111111111112e-07,
+  "F": 1.0,
+  "MM": 0.31541,
+  "Tlag": 0.0,
+  "VdPerKg": 3.2960571428571436e-05,
+  "VdpPerKg": 0.0002627614285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-06,
+  "k12": 4.747333333333333e-06,
+  "k21": 4.747333333333333e-06,
+  "ka": 0.0027505833333333336,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 839.1619984061117
+ },
+ "reference_peaks": {
+  "C_central": 0.0007920158156247026
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

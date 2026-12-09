@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Sodium perchlorate&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/&quot;},{&quot;label&quot;:&quot;Crump_2005 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record lacks essential kinetic parameters like clearance or volume for sodium perchlorate, and contains a non-convertible unit (mg/day) for a binding capacity parameter.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Sodium perchlorate" model-id="SodiumPerchlorate_Crump2005_reference" status="rejected" stale="false" population="clinical study of volunteers exposed to perchlorate" measured-compound="perchlorate" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Crump KS, Gibbs JP. Benchmark calculations for perchlorate from three human coho
 
 ### Reviewer guidance
 
-**The record lacks essential kinetic parameters like clearance or volume for sodium perchlorate, and contains a non-convertible unit (mg/day) for a binding capacity parameter.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model for sodium perchlorate is missing standard pharmacokinetic parameters such as half-life, rate constants, volume, or clearance, characterizing it as an exposure/outcome paper rather than a kinetic model. Additionally, the parameter Bmax (0.05) uses the unit mg/day, which is not convertible to SI units in the review system. Extracted — sodium perchlorate: Q 0.025 L/h, Bmax 0.05 mg/day.
+A reported unit could not be converted (Bmax), so that value has no SI equivalent. Extracted — sodium perchlorate: Q 0.025 L/h, Bmax 0.05 mg/day.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

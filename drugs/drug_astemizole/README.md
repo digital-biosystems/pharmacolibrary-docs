@@ -57,7 +57,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:36 | 1:45 | 0/0/0 | 1/0/0 | 0/0/0 | 70,531/1,592 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-08 05:05 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 3,778/107 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -72,9 +72,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Back_2015.pdf` | Back HM et al., Development of QTc prolongation model i…, Xenobiotica; the fate of fo… (2015) | popPK | 10 | [10.3109/00498254.2014.991366](https://doi.org/10.3109/00498254.2014.991366) | [25475996](https://pubmed.ncbi.nlm.nih.gov/25475996) | The paper reports specific quantitative PK parameters (ka, Vc, Vm, kel) for astemizole in the context of a PK/PD model. |
+| `Nakamura_2018_ACoP.pdf` | Mikiko Nakamura et al., A quantitative systems pharmacological… (2018) | popPK | 8 |  |  | The study describes a PBPK model for astemizole but the specific quantitative PK parameter values (CL, V, etc.) are not listed in the provided abstract text, only mentioned as being simulated or estimated in the model. |
 
-<sub>queue written 2026-10-07 22:35 UTC</sub>
+<sub>queue written 2026-12-08 05:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +86,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dresser_2000 | irrelevant | 0 | 0 | The paper is a review of CYP3A4 drug interactions and does not report original quantitative pharmacokinetic parameters for astemizole. |
 | popPK | Guo_2002 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology paper where astemizole is used only as a pharmacological antagonist to block histamine receptors, not as the subject of pharmacokinetic analysis. |
 | popPK | Hamid_2004 | irrelevant | 0 | 0 | The study is an in-vitro cytotoxicity assay comparison and does not report pharmacokinetic parameters for astemizole. |
+| popPK | Nakamura_2018_ACoP | relevant | 8 | 2 | The study describes a PBPK model for astemizole but the specific quantitative PK parameter values (CL, V, etc.) are not listed in the provided abstract text, only mentioned as being simulated or estimated in the model. |
 | popPK | Shin_2006 | irrelevant | 0 | 0 | The study investigates the electrophysiological effects of brompheniramine, not the pharmacokinetics of astemizole. |
 | popPK | Sugiyama_1997 | irrelevant | 2 | 0 | The study is a mechanistic cardiotoxicity assessment in dogs that mentions a two-compartment pattern but does not report quantitative PK parameters (CL, V, ka, etc.) for astemizole. |
 | popPK | Yu_2014 | irrelevant | 0 | 0 | The study is an in-vitro radioligand binding assay investigating allosteric modulation of the hERG channel, not a pharmacokinetic study of astemizole disposition. |

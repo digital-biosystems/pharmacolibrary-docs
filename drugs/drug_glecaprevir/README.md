@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Glecaprevir&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Glecaprevir_Thakre2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Thakre_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glecaprevir/Glecaprevir_Thakre2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Glecaprevir
 
@@ -22,12 +23,18 @@ Glecaprevir is a direct-acting antiviral drug used to treat chronic hepatitis C.
 |---|---|---|---|---|---|---|
 | glecaprevir (glecaprevir and pibrentasvir) | parent | 838.87 | C38H46F4N6O9S | DrugBank | [66828839](https://pubchem.ncbi.nlm.nih.gov/compound/66828839) | Thakre_2026 |
 
+## Start here
+
+> **Thakre_2026_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Chronic hepatitis C virus infection, genotypes 1-4 in the analysed patients (GT1 75.4%, GT2 4.0%, GT3 16.7%, GT4 4.0%); no cirrhosis; 3 patients (2.4%) HCV-HIV coinfected; 89.7% treatment naive., n = 126. [Run it in the simulator](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Thakre_2026_nlmixr2lib](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Thakre N et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [↳ reference](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_reference.md) | held back | 1-compartment, oral | 7 (+3 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Thakre_2026_nlmixr2lib](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Thakre N et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [↳ reference](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_reference.md) | held back | 2-compartment, oral | 7 (+3 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jonas_2020_reference](drugs/drug_glecaprevir/Glecaprevir_Jonas2020_reference.md) | — | 1-compartment (no model) | 0 | Jonas MM et al., Pharmacokinetics, Safety, and Efficacy…, Hepatology (Baltimore, Md.) (2020) | [10.1002/hep.30840](https://doi.org/10.1002/hep.30840) |
 
 ## Pharmacodynamics (PD)

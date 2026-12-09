@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Tusamitamab ravtansine" model-id="TusamitamabRavtansine_Pouzin2022_reference" status="rejected" stale="false" population="patients with advanced solid tumors" measured-compound="tusamitamab ravtansine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -47,9 +47,13 @@ Clemence Pouzin, Michel Tod, Nathalie Fagniez, Laurent Nguyen. Modelling approac
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tusamitamab ravtansine: CL 0.587 L/d.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tusamitamab ravtansine → naked antibody (deconjugation); tusamitamab ravtansine → dm4 (deconjugation); dm4 → medm4 (metabolism), the second reading tusamitamab ravtansine → naked antibody (metabolism); tusamitamab ravtansine → dm4 (metabolism); dm4 → medm4 (metabolism). That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

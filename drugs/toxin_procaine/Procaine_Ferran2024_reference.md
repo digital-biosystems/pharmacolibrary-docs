@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Procaine&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/&quot;},{&quot;label&quot;:&quot;Ferran_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Procaine_Uboh2000_reference&quot;,&quot;label&quot;:&quot;Uboh_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Uboh2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Procaine_Seifen1979_reference&quot;,&quot;label&quot;:&quot;Seifen_1979_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Seifen1979_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Procaine_Seifen1979_reference&quot;,&quot;label&quot;:&quot;Seifen_1979_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Seifen1979_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Procaine_Uboh2000_reference&quot;,&quot;label&quot;:&quot;Uboh_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Uboh2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The two-compartment model for procaine contains an unreachable or orphan compartment, indicating a topological error that prevented validation.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Procaine" model-id="Procaine_Ferran2024_reference" status="rejected" stale="false" population="" measured-compound="procaine" parameterization="mechanistic" topology="2C"></div>
 
@@ -54,11 +54,11 @@ Ferran AA, Roques BB, Chapuis L, Kuroda T, Lacroix MZ, Toutain PL et al. Predict
 
 ### Reviewer guidance
 
-**The two-compartment model for procaine contains an unreachable or orphan compartment, indicating a topological error that prevented validation.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-The record specifies a two-compartment structure with central and peripheral volumes but fails a topology check for an unreachable compartment. This structural inconsistency means the model's compartment connectivity is invalid despite the reported clearance and distribution parameters. Extracted — procaine: CL 0.49 L/h/kg, V1 0.096 L/kg, V2 0.071 L/kg, kabs 0.035 1/h.
+Extracted — procaine: CL 0.49 L/h/kg, V1 0.096 L/kg, V2 0.071 L/kg, kabs 0.035 1/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

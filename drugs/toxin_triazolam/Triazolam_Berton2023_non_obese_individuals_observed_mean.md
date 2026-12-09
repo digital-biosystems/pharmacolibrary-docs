@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was refused because the standard deviation fields for triazolam's Cmax and half-life were incorrectly converted into structural parameters with conflicting time-squared and mass/volume units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit S.D. ([time] ** 2) vs [mass] / [length] ** 3; Q57 unit S.D. ([time] ** 2) vs [time].
 
 <div class="pk-model-meta" hidden drug="Triazolam" model-id="Triazolam_Berton2023_non_obese_individuals_observed_mean" status="rejected" stale="false" population="Obese individuals (BMI &gt;= 30 kg/m2) and non-obese individuals" measured-compound="Triazolam" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Berton M, Bettonte S, Stader F, Battegay M, Marzolini C. Physiologically Based P
 
 ### Reviewer guidance
 
-**The record was refused because the standard deviation fields for triazolam's Cmax and half-life were incorrectly converted into structural parameters with conflicting time-squared and mass/volume units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit S.D. ([time] ** 2) vs [mass] / [length] ** 3; Q57 unit S.D. ([time] ** 2) vs [time].**
 
-A unit conversion limitation misinterpreted standard deviation labels as structural quantities, generating a clearance-like parameter with conflicting dimensions and a volume-like parameter with time-squared units for triazolam. These dimensional mismatches render the model physically inconsistent. Additionally, unexplained large covariate factors for CYP2D6 and CYP2C9 are included without supporting variance or structural context. Extracted — triazolam: Cmax 15.4 S.D., t1/2z 560 S.D..
+A reported unit could not be converted (Cmax and t1/2z), so that value has no SI equivalent. Extracted — triazolam: Cmax 15.4 S.D., t1/2z 560 S.D..
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

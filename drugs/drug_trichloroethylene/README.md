@@ -20,7 +20,7 @@ Trichloroethylene is a halogenated hydrocarbon used as a volatile anesthetic for
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| trichloroethylene | parent | 131.388 | C2HCl3 | DrugBank | — | Kim_2009 |
+| trichloroethylene | parent | 131.388 | C2HCl3 | DrugBank | — | Chiu_2014, Dobrev_2002, Kim_2009, Penney_2025 |
 | dichloroacetic acid | metabolite | — (mass units only) | — | — | — | — |
 | S-(1,2-dichlorovinyl)-L-cysteine | metabolite | — (mass units only) | — | — | — | — |
 | S-(1,2-dichlorovinyl)glutathione | metabolite | — (mass units only) | — | — | — | — |
@@ -30,6 +30,9 @@ Trichloroethylene is a halogenated hydrocarbon used as a volatile anesthetic for
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states AStom, ADuod, ABld, ARap, ASlw, AFat,…</sub> | [Chiu_2014_nlmixr2lib_mouse_pbpk](drugs/drug_trichloroethylene/Trichloroethylene_Chiu2014_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 | Chiu (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states a_fat_tce, a_rapid_tce, a_slow_tce, a_…</sub> | [Dobrev_2002_nlmixr2lib_perc_mc_pbpk](drugs/drug_trichloroethylene/Trichloroethylene_Dobrev2002_nlmixr2lib_perc_mc_pbpk.md) | — | nonlinear / manual (no model) | 0 | Dobrev (2002) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target_cd3_central, drug_cd3_central,…</sub> | [Penney_2025_nlmixr2lib_tmdd_qsp](drugs/drug_trichloroethylene/Trichloroethylene_Penney2025_nlmixr2lib_tmdd_qsp.md) | — | nonlinear / manual (no model) | 0 | Penney (2025) | — |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [DSouza_1985_reference](drugs/drug_trichloroethylene/Trichloroethylene_DSouza1985_reference.md) | — | 1-compartment (no model) | 0 | D'Souza RW et al., Oral and intravenous trichloroethylene…, Journal of toxicology and e… (1985) | [10.1080/15287398509530688](https://doi.org/10.1080/15287398509530688) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kim_2009_reference](drugs/drug_trichloroethylene/Trichloroethylene_Kim2009_reference.md) | — | general linear (no model) | 3 | Kim S et al., Pharmacokinetic analysis of trichloroet…, Toxicology and applied phar… (2009) | [10.1016/j.taap.2009.04.019](https://doi.org/10.1016/j.taap.2009.04.019) |
 
@@ -51,13 +54,13 @@ Trichloroethylene is a halogenated hydrocarbon used as a volatile anesthetic for
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 05:10 | 5:45 | 0/2/0 | 1/0/0 | 0/0/0 | 102,571/7,277 | einfracz / qwen3.8-27b | 7 | 4/3 | 6/1 | 0 |
+| 2026-10-07 05:10 | 5:45 | 3/2/0 | 1/0/0 | 0/0/0 | 102,571/7,277 | einfracz / qwen3.8-27b | 7 | 4/3 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 71 matched, 54 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

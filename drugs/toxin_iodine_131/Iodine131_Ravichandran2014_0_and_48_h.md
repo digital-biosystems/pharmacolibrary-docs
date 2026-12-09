@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Iodine-131&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/&quot;},{&quot;label&quot;:&quot;Ravichandran_2014 \u00b7 0_and_48_h&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iodine131_Kelly2017_reference&quot;,&quot;label&quot;:&quot;Kelly_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Kelly2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ly2023_reference&quot;,&quot;label&quot;:&quot;Ly_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ly2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_24_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_24_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_24_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_48_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_48_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_48_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_72_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_72_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_72_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2010_reference&quot;,&quot;label&quot;:&quot;Ravichandran_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iodine131_Kelly2017_reference&quot;,&quot;label&quot;:&quot;Kelly_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Kelly2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_72_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_72_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_72_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ly2023_reference&quot;,&quot;label&quot;:&quot;Ly_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ly2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2010_reference&quot;,&quot;label&quot;:&quot;Ravichandran_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_24_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_24_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_24_h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_48_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_48_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_48_h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Iodine-131 — `Iodine131_Ravichandran2014_0_and_48_h`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Iodine-131" model-id="Iodine131_Ravichandran2014_0_and_48_h" status="simulated" stale="false" population="patients treated with RA131I for differentiated thyroid cancer" measured-compound="Iodine-131" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Iodine-131" model-id="Iodine131_Ravichandran2014_0_and_48_h" status="needs_review" stale="false" population="patients treated with RA131I for differentiated thyroid cancer" measured-compound="Iodine-131" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Ravichandran R, Al Saadi A, Al Balushi N. Radioactive body burden measurements in (131)iodine therapy for differentiated thyroid cancer: effect of recombinant thyroid stimulating hormone in whole body (131)iodine clearance. World journal of nuclear medicine 13(1):56–61 (2014).
@@ -25,6 +27,8 @@ Ravichandran R, Al Saadi A, Al Balushi N. Radioactive body burden measurements i
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_iodine_131 kabs_iodine_131"></div>
 
 | label | parameter | value | unit |
@@ -36,7 +40,7 @@ Ravichandran R, Al Saadi A, Al Balushi N. Radioactive body burden measurements i
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,9 +50,11 @@ Ravichandran R, Al Saadi A, Al Balushi N. Radioactive body burden measurements i
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — iodine 131: t1/2z 12.3 h, kabs 3.39 h−1.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -105,10 +111,11 @@ Ravichandran R, Al Saadi A, Al Balushi N. Radioactive body burden measurements i
 | T3_output_variable |  | pass | retainedFraction (measured=Iodine-131) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | skipped |  | 12.34 | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 12.34 | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 12.34 | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | skipped |  | 12.34 | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 12.34 | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 12.34 | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

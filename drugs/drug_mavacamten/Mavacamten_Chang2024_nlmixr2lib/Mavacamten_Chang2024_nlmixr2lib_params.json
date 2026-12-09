@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 5 mg oral (C01EB24)",
+ "model_id": "Mavacamten_Chang2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.273336
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.538888888888889e-07,
+  "F": 1.0,
+  "MM": 0.273336,
+  "Tlag": 691.2,
+  "VdPerKg": 9.471428571428571e-05,
+  "VdpPerKg": 0.0036,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-06,
+  "k12": 4.527777777777778e-06,
+  "k21": 4.527777777777778e-06,
+  "ka": 8.361111111111111e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4674.949899799599
+ },
+ "reference_peaks": {
+  "C_central": 6.751749691771856e-05
+ },
+ "stop_time": 129600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

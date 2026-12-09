@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> The vinblastine model was rejected because observed and simulated AUC parameters have non-SI units (nM × h) that could not be converted to standard pharmacokinetic units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3; Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_bone_marrow" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**The vinblastine model was rejected because observed and simulated AUC parameters have non-SI units (nM × h) that could not be converted to standard pharmacokinetic units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3; Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.**
 
-The record lists observed AUCt (2983) and simulated AUC (3194) for vinblastine with units of nM × h. The review flagged a dimension mismatch because these concentration-time units cannot be converted to the required SI mass-based units for the model parameters. Consequently, the parameters remained unprocessed due to the missing unit conversion. Extracted — vinblastine: AUCt 2.98e+03 nM × h, AUC 3.19e+03 nM × h, t1/2z 2.77 h, V 13.4 L/kg.
+A reported unit could not be converted (AUCt and AUC), so that value has no SI equivalent. Extracted — vinblastine: AUCt 2.98e+03 nM × h, AUC 3.19e+03 nM × h, t1/2z 2.77 h, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

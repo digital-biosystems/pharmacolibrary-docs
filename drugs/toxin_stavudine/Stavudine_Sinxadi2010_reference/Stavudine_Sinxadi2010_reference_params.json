@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Stavudine_Sinxadi2010_reference",
  "molar_masses": {
-  "central.C": 0.224216
+  "C_central": 0.224216
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -26,10 +26,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 6925.851703406814
+  "C_central": 6925.851703406814
  },
  "reference_peaks": {
-  "central.C": 1.266535846368801e-05
+  "C_central": 1.266535846368801e-05
  },
  "stop_time": 1728000.0,
  "template": "PK_1C_enteral",

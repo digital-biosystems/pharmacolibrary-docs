@@ -25,7 +25,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:33 | 0:03 | 1/0/0 | 0/0/0 | 0/0/0 | 3,825/101 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:46 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 3,761/118 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -38,6 +38,7 @@
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Musuamba_2008_PAGE_2 | relevant | 3 | 1 | The paper describes a population PK model for piperacillin/tazobactam in humans, but no quantitative parameter values (CL, V, etc.) are reported in the provided abstract evidence, likely residing in the full text or tables not included here. |
 | popPK | Thibault_2015_ACoP | irrelevant | 3 | 0 | This is a simulation study that does not report original quantitative PK parameter estimates (CL, V) for piperacillin-tazobactam, but rather simulates dosing using published data. |
 
 

@@ -41,7 +41,7 @@ Isepamicin is an aminoglycoside antibiotic used to treat bacterial infections. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:35 | 6:09 | 2/0/0 | 0/0/0 | 0/0/0 | 29,594/34,037 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 10:07 | 0:01 | 2/0/0 | 0/0/0 | 0/0/0 | 1,058/84 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -52,19 +52,14 @@ Isepamicin is an aminoglycoside antibiotic used to treat bacterial infections. I
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Barr_1995.pdf` | Barr WH et al., Pharmacokinetics of isepamicin, Journal of chemotherapy (Fl… (1995) | popPK | 10 |  | [8622111](https://pubmed.ncbi.nlm.nih.gov/8622111) | The text provides specific quantitative PK parameters (CL, Vss, half-lives) and a compartmental model description for isepamicin in humans. |
-| `Tod_1996.pdf` | Tod M et al., Population pharmacokinetic study of ise…, Antimicrobial agents and ch… (1996) | popPK | 10 | [10.1128/AAC.40.4.983](https://doi.org/10.1128/AAC.40.4.983) | [8849264](https://pubmed.ncbi.nlm.nih.gov/8849264) | Study reports population PK for isepamicin with covariates, but specific mean numeric values for CL, V, etc., are not explicitly listed in the provided text (only relative changes and simulation ranges). |
-| `Tod_1999.pdf` | Tod M et al., Isepamicin in intensive care unit patie…, The Journal of antimicrobia… (1999) | popPK | 10 | [10.1093/jac/44.1.99](https://doi.org/10.1093/jac/44.1.99) | [10459816](https://pubmed.ncbi.nlm.nih.gov/10459816) | The study describes a population PK model and reports peak levels and model structure, but the specific numeric parameter estimates (CL, V, Q, etc.) are not present in the provided abstract text. |
-| `Uematsu_1993.pdf` | Uematsu T, Population pharmacokinetic analysis of…, International journal of cl… (1993) | popPK | 10 |  | [8314363](https://pubmed.ncbi.nlm.nih.gov/8314363) | The paper describes a population PK model for isepamicin in humans, but the specific numeric parameter values (CL, V, Q) are not present in the provided abstract text. |
-| `Yombi_2005.pdf` | Yombi JC et al., Key pharmacokinetic parameters of isepa…, Journal of chemotherapy (Fl… (2005) | popPK | 10 | [10.1179/joc.2005.17.5.521](https://doi.org/10.1179/joc.2005.17.5.521) | [16323441](https://pubmed.ncbi.nlm.nih.gov/16323441) | The abstract provides explicit numeric values for volume of distribution (Vd), clearance, Cmax, and AUC for isepamicin in human patients. |
-| `Fauvelle_2001.pdf` | Fauvelle F et al., Comparison of two methods to obtain a d…, Fundamental & clinical phar… (2001) | popPK | 8 | [10.1046/j.1472-8206.2001.00020.x](https://doi.org/10.1046/j.1472-8206.2001.00020.x) | [11468025](https://pubmed.ncbi.nlm.nih.gov/11468025) | The study reports quantitative disposition parameters (volume of distribution) for isepamicin in humans, though specific clearance values are not explicitly listed in the evidence. |
+| `Tod_1995_PAGE_2.pdf` | M. Tod et al., A Population Pharmacokinetic Study of I…, PAGE (1995) | popPK | 10 |  |  | The paper is a population PK study for isepamicin in humans, but the abstract provides only relative changes (percentages) and ranges rather than absolute quantitative parameter values (e.g., specific CL or Vc values in L/h or L). |
 | `Okubo_2002.pdf` | Okubo T et al., [Antibacterial activities and PK/PD par…, The Japanese journal of ant… (2002) | pd | 5 |  | [12532635](https://www.ncbi.nlm.nih.gov/pubmed/12532635) | metadata signals extractable PD data (PK/PD) |
 
-<sub>queue written 2026-10-07 11:30 UTC</sub>
+<sub>queue written 2026-12-08 10:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -73,6 +68,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Blaser_1991 | irrelevant | 0 | 0 | This is an in-vitro efficacy study simulating PK profiles rather than a study measuring pharmacokinetic disposition parameters for isepamicin. |
 | PGx | Mainardi_1994 | not_relevant | 0 | 0 | The paper reports bacterial resistance mechanisms and animal model efficacy, not human pharmacogenomic effects on isepamicin PK/PD. |
 | popPK | Okubo_2002 | irrelevant | 2 | 0 | The study is primarily antibacterial activity (MICs) with PK/PD indices (Cmax/MIC, AUC/MIC) used for efficacy estimation, but it does not report underlying quantitative PK disposition parameters (CL, V, ka, t1/2) for isepamicin, and the specific numeric PK values are not present in the provided text. |
+| popPK | Tod_1995_PAGE_2 | relevant | 10 | 4 | The paper is a population PK study for isepamicin in humans, but the abstract provides only relative changes (percentages) and ranges rather than absolute quantitative parameter values (e.g., specific CL or Vc values in L/h or L). |
 | popPK | Tod_1996 | relevant | 10 | 4 | Study reports population PK for isepamicin with covariates, but specific mean numeric values for CL, V, etc., are not explicitly listed in the provided text (only relative changes and simulation ranges). |
 | popPK | Tod_1999 | relevant | 10 | 1 | The study describes a population PK model and reports peak levels and model structure, but the specific numeric parameter estimates (CL, V, Q, etc.) are not present in the provided abstract text. |
 | popPK | Uematsu_1993 | relevant | 10 | 2 | The paper describes a population PK model for isepamicin in humans, but the specific numeric parameter values (CL, V, Q) are not present in the provided abstract text. |

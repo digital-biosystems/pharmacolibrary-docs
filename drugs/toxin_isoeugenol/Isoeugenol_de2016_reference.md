@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The isoeugenol model was refused because the Vmax parameter lacks a unit, and no elimination volume was extracted to support the clearance value.
 
 <div class="pk-model-meta" hidden drug="Isoeugenol" model-id="Isoeugenol_de2016_reference" status="needs_review" stale="false" population="cryopreserved human hepatocytes" measured-compound="Isoeugenol" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ de Sousa G, Teng S, Salle-Siri R, Pery A, Rahmani R. Prediction of the metabolic
 
 ### Reviewer guidance
 
+**The isoeugenol model was refused because the Vmax parameter lacks a unit, and no elimination volume was extracted to support the clearance value.**
+
+The record lists Vmax as 4.14 with no accompanying unit, preventing conversion to SI units for the kinetic model. The disposition profile is incomplete, containing only clearance without a volume, which would force reliance on library defaults. A second reader also noted a discrepancy in the Michaelis constant, reporting 259 where the record holds null. Extracted — isoeugenol: Vmax 4.14 nmol/min/10⁶cell.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of vmax/km: this record has none, the second reading 259. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

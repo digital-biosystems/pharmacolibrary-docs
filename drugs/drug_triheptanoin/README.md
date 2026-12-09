@@ -21,6 +21,7 @@ Triheptanoin is a lipid-based medication indicated for treating long-chain fatty
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| triheptanoin | parent | 428.61 | C24H44O6 | DrugBank | [69286](https://pubchem.ncbi.nlm.nih.gov/compound/69286) | Lee_2022 |
 | heptanoate | metabolite | — (mass units only) | — | — | — | — |
 | trihexanoin | metabolite | 428.61 | — | the paper | — | Lee_2022 |
 
@@ -34,7 +35,17 @@ Triheptanoin is a lipid-based medication indicated for treating long-chain fatty
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Lee_2022_reference](drugs/drug_triheptanoin/Triheptanoin_Lee2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Lee SK et al., Population Pharmacokinetics of Heptanoa…, Clinical pharmacology in dr… (2022) | [10.1002/cpdd.1145](https://doi.org/10.1002/cpdd.1145) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Lee_2022_nlmixr2lib](drugs/drug_triheptanoin/Triheptanoin_Lee2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lee SK et al., Population Pharmacokinetics of Heptanoa…, Clinical pharmacology in dr… (2022) | [10.1002/cpdd.1145](https://doi.org/10.1002/cpdd.1145) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ reference](drugs/drug_triheptanoin/Triheptanoin_Lee2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=triheptanoin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +59,13 @@ Triheptanoin is a lipid-based medication indicated for treating long-chain fatty
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:59 | 3:02 | 1/0/0 | 0/0/0 | 0/0/0 | 119,697/40,781 | einfracz / qwen3.8-27b | 6 | 1/5 | 4/2 | 0 |
+| 2026-10-07 17:59 | 3:02 | 2/0/0 | 0/0/0 | 0/0/0 | 119,697/40,781 | einfracz / qwen3.8-27b | 6 | 1/5 | 4/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 7 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

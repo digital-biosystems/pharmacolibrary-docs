@@ -182,7 +182,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:37 | 0:02 | 8/0/0 | 2/0/0 | 53/0/31 | 2,607/32 | einfracz / qwen3.8-27b | 91 | 66/14 | 31/60 | 0 |
+| 2026-12-08 05:05 | 0:02 | 8/0/0 | 2/0/0 | 53/0/31 | 1,283/84 | einfracz / qwen3.8-27b | 91 | 66/14 | 31/60 | 0 |
 
 ## Coverage
 
@@ -197,9 +197,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Piana_2017_PAGE.pdf` | C. Piana et al., A model-based approach to extrapolate d…, PAGE (2017) | popPK | 8 |  |  | The study reports quantitative PK parameters (CL/F, IIV for CL/F and Ka) for 6-mercaptopurine, the active metabolite of azathioprine, in a rat population model. |
+| `Bartolucci_2018_ACoP.pdf` | Roberta Bartolucci et al., Whole-body PBPK model for a translation… (2018) | popPK | 8 |  |  | The paper describes a PBPK model for azathioprine and its metabolite 6MP, but the specific numeric parameter values (clearance, volume, etc.) are not provided in the evidence, as it is an abstract summarizing the work. |
 
-<sub>queue written 2026-12-07 17:36 UTC</sub>
+<sub>queue written 2026-12-08 05:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -220,6 +220,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Baltazar_2025 | irrelevant | 0 | 0 | The paper is a clinical case report regarding Porphyria Cutanea Tarda and does not report any pharmacokinetic parameters for azathioprine. |
 | PGx | Bardek_2007 | not_relevant | 5 | 2 | The text identifies TPMT as an important enzyme for dosing but does not report specific data on how a variant changes a PK/PD parameter. |
 | popPK | Barnett_1978 | irrelevant | 0 | 0 | The paper is a clinical outcome study focusing on long-term survival rates, not a pharmacokinetic study reporting quantitative disposition parameters for azathioprine. |
+| popPK | Bartolucci_2018_ACoP | relevant | 8 | 0 | The paper describes a PBPK model for azathioprine and its metabolite 6MP, but the specific numeric parameter values (clearance, volume, etc.) are not provided in the evidence, as it is an abstract summarizing the work. |
 | popPK | Bartolucci_2018_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for azathioprine in rats and humans, but the specific numeric parameter values estimated in the study are not listed in the provided evidence. |
 | PD | Bayoumy_2020 | not_relevant | 2 | 1 | The paper is a comprehensive review of thioguanine that qualitatively discusses pharmacodynamic features and dose-dependent toxicity (e.g., NRH &gt;40 mg/day) but does not report specific numeric PD parameters (Emax, EC50) or extractable concentration-effect curves for azathioprine. |
 | popPK | Ben-Horin_2018 | relevant | 4 | 8 | The study reports quantitative elimination half-lives for 6-TGN (an active metabolite of azathioprine) in humans, but provides only first-order elimination constants and half-lives rather than a full compartmental model with volume of distribution or total body clearance. |

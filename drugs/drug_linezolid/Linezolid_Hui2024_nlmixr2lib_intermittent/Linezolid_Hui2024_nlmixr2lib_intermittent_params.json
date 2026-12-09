@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1200 mg parenteral (J01XX08)",
+ "model_id": "Linezolid_Hui2024_nlmixr2lib_intermittent",
+ "molar_masses": {
+  "C_central": 0.3373461
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.4888888888888888e-06,
+  "F": 1.0,
+  "MM": 0.3373461,
+  "VdPerKg": 0.0005855714285714287,
+  "VdpPerKg": 0.00034300000000000004,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0012,
+  "k12": 5.044444444444444e-06,
+  "k21": 5.044444444444444e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662143
+ },
+ "reference_peaks": {
+  "C_central": 0.02796114283674141
+ },
+ "stop_time": 97200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

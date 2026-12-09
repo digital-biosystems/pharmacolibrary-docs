@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Mesaconitine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mesaconitine_Yang2021_reference&quot;,&quot;label&quot;:&quot;Yang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mesaconitine_Yang2021_reference&quot;,&quot;label&quot;:&quot;Yang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Mesaconitine
 
@@ -30,23 +30,17 @@ Mesaconitine is one of the Aconitum sp. alkaloids. It stimulates β-adrenoceptor
 
 ## Start here
 
-> **Yang_2021_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> review reference. [Run it in the simulator](drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md?tab=Simulation) · [record](drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md)
+> **Yang_2021_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md?tab=Simulation) · [record](drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Oshima_2026 · CL</text><circle cx="262.7" cy="30.0" r="4" fill="#78909c"><title>Oshima_2026 · CL: 4.2 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2021 · CL/F ·/kg</text><circle cx="511.3" cy="46.0" r="4" fill="#78909c"><title>Yang_2021 · CL/F ·/kg: 567 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Oshima_2026 · V ·/kg</text><circle cx="216.4" cy="30.0" r="4" fill="#78909c"><title>Oshima_2026 · V ·/kg: 119 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2021 · V/F ·/kg</text><circle cx="292.3" cy="46.0" r="4" fill="#78909c"><title>Yang_2021 · V/F ·/kg: 196 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oshima_2026_reference](drugs/toxin_mesaconitine/Mesaconitine_Oshima2026_reference.md) | held back | 2-compartment, IV | 3 | Oshima Y et al., Charcoal hemoperfusion for aconite pois…, The Journal of toxicologica… (2026) | [10.2131/jts.51.413](https://doi.org/10.2131/jts.51.413) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yang_2021_reference](drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Yang J et al., Pharmacokinetics of 10-Hydroxy Mesaconi…, Journal of analytical metho… (2021) | [10.1155/2021/6640184](https://doi.org/10.1155/2021/6640184) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Yang_2021_reference](drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Yang J et al., Pharmacokinetics of 10-Hydroxy Mesaconi…, Journal of analytical metho… (2021) | [10.1155/2021/6640184](https://doi.org/10.1155/2021/6640184) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Li_2017_reference](drugs/toxin_mesaconitine/Mesaconitine_Li2017_reference.md) | — | 1-compartment (no model) | 0 | Li Y et al., The Effects of Rheum palmatum L. on the…, European journal of drug me… (2017) | [10.1007/s13318-016-0356-z](https://doi.org/10.1007/s13318-016-0356-z) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Oshima_2026_reference](drugs/toxin_mesaconitine/Mesaconitine_Oshima2026_reference.md) | held back | 2-compartment, IV | 3 | Oshima Y et al., Charcoal hemoperfusion for aconite pois…, The Journal of toxicologica… (2026) | [10.2131/jts.51.413](https://doi.org/10.2131/jts.51.413) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,13 +54,13 @@ Mesaconitine is one of the Aconitum sp. alkaloids. It stimulates β-adrenoceptor
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:03 | 16:42 | 2/1/0 | 0/0/0 | 0/0/0 | 480,698/45,186 | einfracz / qwen3.8-27b | 9 | 1/6 | 9/0 | 0 |
+| 2026-12-08 00:03 | 16:42 | 1/2/0 | 0/0/0 | 0/0/0 | 480,698/45,186 | einfracz / qwen3.8-27b | 9 | 1/6 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 64 matched, 59 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 3  ·  extracted 2  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

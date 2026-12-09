@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.36, model 2.35); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183).
+> The model does not reproduce the paper's terminal half-life (paper 1.36, model 0.572); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183).
 
 <div class="pk-model-meta" hidden drug="Aflatoxin G" model-id="AflatoxinG_Rejeb2020_reference" status="needs_review" stale="false" population="broiler chickens" measured-compound="AFG1" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,7 +59,7 @@ Rejeb R, Baere S, Devreese M, Ducatelle R, Croubels S, Ayed MH et al. Calcinatio
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.36, model 2.35); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183).**
+**The model does not reproduce the paper's terminal half-life (paper 1.36, model 0.572); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is aflatoxin g's own; they describe AFG1. Extracted — AFG1: t1/2z 1.36 h, V 22.5 L/kg, CL 28.5 L/h/kg.
 
@@ -135,14 +135,15 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | skipped |  | 5.719e-06 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 5.719e-06 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 2.348 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 1.36 | 2.348 | 1.727 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.36 | 2.348 | 1.727 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 0.1833 | 0.3667 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 5.719e-06 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 5.719e-06 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 0.5719 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 1.36 | 0.5719 | 0.4205 | reported 1.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.36 | 0.5719 | 0.4205 | reported 1.36 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.1833 | 0.3667 | reported 0.5 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

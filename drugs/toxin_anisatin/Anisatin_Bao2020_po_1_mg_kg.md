@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> Anisatin’s absorption-rate constant (ka) was not reported and was defaulted, so the record was held for review without a paper-supported estimate.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Anisatin" model-id="Anisatin_Bao2020_po_1_mg_kg" status="needs_review" stale="false" population="mice" measured-compound="Anisatin" parameterization="apparent" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Bao X, Jiang X, Ma J, Wang X, Zhou Q. Bioavailability and Pharmacokinetics of An
 
 ### Reviewer guidance
 
-**Anisatin’s absorption-rate constant (ka) was not reported and was defaulted, so the record was held for review without a paper-supported estimate.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-Ka uses library defaults, not estimates from this paper; these values affect the simulated profile but are unsupported by the paper. Tlag was also defaulted, and the model assumed F=1 and Fm=1 with no molar correction, despite the record reporting absolute bioavailability of 22.6. The model used first-order depot input, consistent with extravascular dosing. Extracted — anisatin: AUC 362 ng/mL·h, MRT 2.5 h, t1/2z 5.1 h, CL/F 2.5 l/h/kg, V/F 18.1 l/kg, Cmax 127 ng/ml, Fab 22.6.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — anisatin: AUC 362 ng/mL·h, MRT 2.5 h, t1/2z 5.1 h, CL/F 2.5 l/h/kg, V/F 18.1 l/kg, Cmax 127 ng/ml, Fab 22.6.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -141,7 +141,7 @@ Ka uses library defaults, not estimates from this paper; these values affect the
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_t_half_terminal | reference | pass | 5.1 | 5.026 | 0.9854 | reported 5.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 5.1 | 5.024 | 0.985 | reported 5.1 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

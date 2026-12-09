@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 10 mg oral (R06AX28)",
+ "model_id": "Rupatadine_Santamara2017_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.41597
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 0.00015500000000000003,
+  "F": 1.0,
+  "MM": 0.41597,
+  "Tlag": 792.0,
+  "VdPerKg": 0.001542857142857143,
+  "VdpPerKg": 0.020428571428571428,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 5.805555555555555e-05,
+  "k21": 5.805555555555555e-05,
+  "ka": 0.00014722222222222223,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2597.194388777555
+ },
+ "reference_peaks": {
+  "C_central": 5.619921320891894e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

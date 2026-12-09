@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Terfenadine&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/&quot;},{&quot;label&quot;:&quot;Kishimoto_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terfenadine_Simons1987_reference&quot;,&quot;label&quot;:&quot;Simons_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1987_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terfenadine_Simons1990_reference&quot;,&quot;label&quot;:&quot;Simons_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terfenadine_Simons1987_reference&quot;,&quot;label&quot;:&quot;Simons_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terfenadine_Simons1990_reference&quot;,&quot;label&quot;:&quot;Simons_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.95).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The terfenadine record is invalid because Epinastine clearance lacks a unit, volume is missing, and the clearance check failed to compute.
 
 <div class="pk-model-meta" hidden drug="Terfenadine" model-id="Terfenadine_Kishimoto1997_reference" status="needs_review" stale="false" population="human liver microsomes" measured-compound="Epinastine" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -50,9 +50,13 @@ Kishimoto W, Hiroi T, Sakai K, Funae Y, Igarashi T. Metabolism of epinastine, a 
 
 ### Reviewer guidance
 
+**The terfenadine record is invalid because Epinastine clearance lacks a unit, volume is missing, and the clearance check failed to compute.**
+
+The extracted clearance of 103.9 for Epinastine has no associated unit, making conversion to standard units impossible. The model lacks a volume parameter, meaning a library default would have been used instead of a fitted value. Additionally, the clearance magnitude check returned a non-computable ratio, leaving the 103.9 value unverified against expected physiological ranges. Extracted — Epinastine: CL 104 Vmax/Km.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Epinastine, the second reading terfenadine; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Natural toxins&quot;,&quot;href&quot;:&quot;toxins/NAT.md&quot;},{&quot;label&quot;:&quot;4-Hydroxytamoxifen&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/&quot;},{&quot;label&quot;:&quot;Robinson_1991 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_0_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_10_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_2_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;label&quot;:&quot;Cho_2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Jahn2018_reference&quot;,&quot;label&quot;:&quot;Jahn_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Jahn2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Robinson1991_reference&quot;,&quot;label&quot;:&quot;Robinson_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_potent_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_weak_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_potent_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_weak_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_0_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_10_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_2_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;label&quot;:&quot;Cho_2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Jahn2018_reference&quot;,&quot;label&quot;:&quot;Jahn_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Jahn2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Robinson1991_reference&quot;,&quot;label&quot;:&quot;Robinson_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 4-Hydroxytamoxifen — `D_4Hydroxytamoxifen_Robinson1991_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> paper_subject_is_other_drug; t0_analyte_identity.
 
-<div class="pk-model-meta" hidden drug="4-Hydroxytamoxifen" model-id="D_4Hydroxytamoxifen_Robinson1991_reference" status="extracted" stale="false" population="immature ovariectomized rats and mature ovariectomized mice" measured-compound="4-hydroxytamoxifen" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="4-Hydroxytamoxifen" model-id="D_4Hydroxytamoxifen_Robinson1991_reference" status="rejected" stale="false" population="immature ovariectomized rats and mature ovariectomized mice" measured-compound="4-hydroxytamoxifen" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Robinson SP, Langan-Fahey SM, Johnson DA, Jordan VC. Metabolites, pharmacodynamics, and pharmacokinetics of tamoxifen in rats and mice compared to the breast cancer patient. Drug metabolism and disposition: the biological fate of chemicals 19(1):36–43 (1991).
@@ -30,6 +30,8 @@ Robinson SP, Langan-Fahey SM, Johnson DA, Jordan VC. Metabolites, pharmacodynami
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_4_hydroxytamoxifen"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +42,7 @@ Robinson SP, Langan-Fahey SM, Johnson DA, Jordan VC. Metabolites, pharmacodynami
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +52,13 @@ Robinson SP, Langan-Fahey SM, Johnson DA, Jordan VC. Metabolites, pharmacodynami
 
 ### Reviewer guidance
 
+**paper_subject_is_other_drug; t0_analyte_identity.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — 4 hydroxytamoxifen: t1/2z 10.3 hr.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -116,6 +122,18 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q57 | pass | [time] |  | ['Robinson_1991:abstract', 'Robinson_1991:abstract', 'Robinson_1991:abstract', 'Robinson_1991:abstract', 'Robinson_1991:abstract', 'Robinson_1991:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | fail | 4_hydroxytamoxifen (or metabolite) | paper about another drug |  | paper subject is not 4_hydroxytamoxifen: the screen says the paper does not model this drug: The paper explicitly reports serum half-lives and AUCs for 4-hydroxytamoxifen in rats and mice. |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=4-hydroxytamoxifen) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (5 of 5 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -126,57 +144,9 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference/D_4Hydroxytamoxifen_Robinson1991_reference_modelica.zip" download>D_4Hydroxytamoxifen_Robinson1991_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference/D_4Hydroxytamoxifen_Robinson1991_reference_fmi.zip" download>D_4Hydroxytamoxifen_Robinson1991_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference/D_4Hydroxytamoxifen_Robinson1991_reference_matlab.zip" download>D_4Hydroxytamoxifen_Robinson1991_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference/D_4Hydroxytamoxifen_Robinson1991_reference_sbml.zip" download>D_4Hydroxytamoxifen_Robinson1991_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference/D_4Hydroxytamoxifen_Robinson1991_reference_cellml.zip" download>D_4Hydroxytamoxifen_Robinson1991_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference/D_4Hydroxytamoxifen_Robinson1991_reference_nlmixr2.zip" download>D_4Hydroxytamoxifen_Robinson1991_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.3875 | kg/mol |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 3.708e+04 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Robinson SP, Langan-Fahey SM, Johnson DA, Jordan VC. Metabolites, pharmacodynamics, and pharmacokinetics of tamoxifen in rats and mice compared to the breast cancer patient. Drug metabolism and disposition: the biological fate of chemicals 19(1):36–43 (1991).
-
-**This record:** Pharmacolibrary, model `D_4Hydroxytamoxifen_Robinson1991_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference>
-
-```bibtex
-@misc{pharmacolibrary_D4HydroxytamoxifenRobinson1991reference,
-  title  = {{Pharmacolibrary model D_4Hydroxytamoxifen_Robinson1991_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

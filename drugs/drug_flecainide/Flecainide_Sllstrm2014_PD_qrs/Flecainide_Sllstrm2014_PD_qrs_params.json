@@ -6,13 +6,13 @@
  ],
  "parameters": {
   "E0": 0.0364,
-  "exposure_per_s": 1.0,
-  "slope": 33000.0
+  "exposure_per_s": 0.001,
+  "slope": 33.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0364,
-  "1.0": 33000.0364
+  "0.0009999999999999998": 0.0694
  },
  "stop_time": 1000.0,
  "subtitle": "QRS interval (QRS) against flecainide concentration",
@@ -27,24 +27,24 @@
    "si_unit": "s"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "μM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "response_unit": "ms",
   "slope": {
    "display_only": false,
    "display_unit": "%/μM",
-   "factor": 10000.0,
-   "si_unit": "1 / meter"
+   "factor": 10.000000000000002,
+   "si_unit": "meter ** 3 / mole"
   }
  },
  "x_axis": {
   "display_unit": "μM",
-  "factor": 1.0,
+  "factor": 0.0009999999999999998,
   "label": "flecainide concentration",
-  "per_s": 1.0,
+  "per_s": 0.001,
   "variable": "exposure"
  },
  "y_axis": {

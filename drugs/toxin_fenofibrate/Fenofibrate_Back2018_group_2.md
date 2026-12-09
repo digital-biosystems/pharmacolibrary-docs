@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because microgram-based units for Fenofibric acid Cmax and AUCt could not be converted to standard SI units for validation.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μ g/mL ([mass] ** 2 / [length] ** 3) vs [mass] / [length] ** 3; Q19 unit μ g∙hr./mL ([mass] ** 2 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Fenofibrate" model-id="Fenofibrate_Back2018_group_2" status="rejected" stale="false" population="healthy volunteers" measured-compound="Fenofibric acid" parameterization="apparent" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 
 ### Reviewer guidance
 
-**The record was rejected because microgram-based units for Fenofibric acid Cmax and AUCt could not be converted to standard SI units for validation.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μ g/mL ([mass] ** 2 / [length] ** 3) vs [mass] / [length] ** 3; Q19 unit μ g∙hr./mL ([mass] ** 2 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The Cmax and AUCt values for Fenofibric acid are reported in μg/mL and μg·hr./mL, respectively. The system lacked the necessary conversion factors to transform these specific microgram-based units into standard SI units. This prevented the calculation of correct concentration dimensions, causing the model to fail validation checks. Extracted — fenofibrate: Cmax 4.33 μ g/mL, AUCt 433 μ g∙hr./mL, V1/F 12.9 L, kel 0.27 h− 1, tlag 8 hours.
+A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — fenofibrate: Cmax 4.33 μ g/mL, AUCt 433 μ g∙hr./mL, V1/F 12.9 L, kel 0.27 h− 1, tlag 8 hours.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

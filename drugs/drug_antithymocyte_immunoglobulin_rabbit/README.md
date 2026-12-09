@@ -24,7 +24,17 @@ Rabbit antithymocyte immunoglobulin is an immunosuppressant biopharmaceutical. I
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Tmax' 155 AU/day…</sub> | [Admiraal_2014_PAGE_reference](drugs/drug_antithymocyte_immunoglobulin_rabbit/AntithymocyteImmunoglobulinRabbit_Admiraal2014_reference.md) | — | 1-compartment (no model) | 3 | Rick Admiraal et al., Population pharmacokinetic modeling of…, PAGE (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [Admiraal_2015_2_reference](drugs/drug_antithymocyte_immunoglobulin_rabbit/AntithymocyteImmunoglobulinRabbit_Admiraal2015v2_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Admiraal R et al., Population pharmacokinetic modeling of…, Clinical pharmacokinetics (2015) | [10.1007/s40262-014-0214-6](https://doi.org/10.1007/s40262-014-0214-6) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=antithymocyte_immunoglobulin_rabbit).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CD1A (inhibitor), CD4 (inducer), CD86 (binder), FCGR2B (inducer), ITGAL (inducer), ITGAV (inducer), ITGB1 (inducer), ITGB3 (inducer), MR1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,14 +48,24 @@ Rabbit antithymocyte immunoglobulin is an immunosuppressant biopharmaceutical. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:39 | 0:45 | 1/0/0 | 0/0/0 | 0/0/0 | 43,472/2,891 | einfracz / qwen3.8-27b | 1 | 1/0 | 0/1 | 0 |
+| 2026-12-07 21:59 | 0:44 | 2/0/0 | 0/0/0 | 0/0/0 | 16,588/6,088 | einfracz / qwen3.8-27b | 1 | 1/0 | 0/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Admiraal_2014_PAGE.pdf` | Rick Admiraal et al., Population pharmacokinetic modeling of…, PAGE (2014) | popPK | 10 |  |  | The paper explicitly reports a population pharmacokinetic model for Thymoglobulin (antithymocyte immunoglobulin) in humans with all key numeric parameters (Cl, V1, Ka/saturable components) provided in the text. |
+
+<sub>queue written 2026-12-07 21:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -60,4 +80,4 @@ Rabbit antithymocyte immunoglobulin is an immunosuppressant biopharmaceutical. I
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bantithymocyte_immunoglobulin_rabbit%5D&amp;body=Drug%3A%20antithymocyte_immunoglobulin_rabbit%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_antithymocyte_immunoglobulin_rabbit%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 23:39 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 21:58 UTC</sub>

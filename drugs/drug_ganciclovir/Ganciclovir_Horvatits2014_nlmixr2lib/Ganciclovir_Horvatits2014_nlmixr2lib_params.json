@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 500 mg parenteral (J05AB06)",
+ "model_id": "Ganciclovir_Horvatits2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.25523060000000003
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.111111111111112e-07,
+  "F": 1.0,
+  "MM": 0.25523060000000003,
+  "VdPerKg": 0.00046285714285714284,
+  "VdpPerKg": 0.0004785714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0005,
+  "k12": 4.666666666666667e-06,
+  "k21": 4.666666666666667e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662119
+ },
+ "reference_peaks": {
+  "C_central": 0.01471927235137241
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -44,13 +44,19 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Haustein_1999_reference](drugs/drug_acenocoumarol/Acenocoumarol_Haustein1999_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Haustein KO, Pharmacokinetic and pharmacodynamic pro…, Seminars in thrombosis and… (1999) | [10.1055/s-2007-996417](https://doi.org/10.1055/s-2007-996417) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Ufer_2005_reference](drugs/drug_acenocoumarol/Acenocoumarol_Ufer2005_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Ufer M, Comparative pharmacokinetics of vitamin…, Clinical pharmacokinetics (2005) | [10.2165/00003088-200544120-00003](https://doi.org/10.2165/00003088-200544120-00003) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q30, Q22, Q63 — no SI value to buil…</sub> | [Verstuyft_2012_reference](drugs/drug_acenocoumarol/Acenocoumarol_Verstuyft2012_reference.md) | — | parent + metabolite (no model) | 6 | Verstuyft C et al., A pharmacokinetic-pharmacodynamic model…, Clinical pharmacokinetics (2012) | [10.2165/11595560-000000000-00000](https://doi.org/10.2165/11595560-000000000-00000) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [LAPORTE_2001_PAGE_reference](drugs/drug_acenocoumarol/Acenocoumarol_LAPORTE2001_reference.md) | — | 1-compartment (no model) | 0 | LAPORTE Silvy et al., Indirect Pharmacodynamic Model With Two…, PAGE (2001) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Delavenne_2007_PAGE_PTr](drugs/drug_acenocoumarol/pd_Delavenne_2007_PAGE_PTr.md) | prothrombin time ratio ← acenocoumarol · indirect response — drug inhibits the production of prothrombin time ratio | — | X Delavenne et al., The use of an indirect response model t…, PAGE (2007) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [LAPORTE_2001_PAGE_Factor_II](drugs/drug_acenocoumarol/pd_LAPORTE_2001_PAGE_Factor_II.md) | Factor II ← Acenocoumarol · indirect response — drug inhibits the production of Factor II | — | LAPORTE Silvy et al., Indirect Pharmacodynamic Model With Two…, PAGE (2001) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mismetti_1998_PAGE_PIVKA_II](drugs/drug_acenocoumarol/pd_Mismetti_1998_PAGE_PIVKA_II.md) | decarboxy prothrombin ← acenocoumarol · indirect response — drug inhibits the loss of decarboxy prothrombin | — | Patrick Mismetti et al., Indirect Pharmacodynamic Model With Two…, PAGE (1998) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Delavenne_2009_PTr](drugs/drug_acenocoumarol/pd_Delavenne_2009_PTr.md) | prothrombin time ratio ← acenocoumarol · indirect response — drug inhibits the production of prothrombin time ratio | model (no simulator) | Delavenne X et al., Investigation of PK-PD drug-drug intera…, Fundamental & clinical phar… (2009) | [10.1111/j.1472-8206.2008.00642.x](https://doi.org/10.1111/j.1472-8206.2008.00642.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mismetti_1998_PAGE_PT](drugs/drug_acenocoumarol/pd_Mismetti_1998_PAGE_PT.md) | Prothrombin Time ← acenocoumarol · indirect response — drug inhibits the production of Prothrombin Time | model (no simulator) | Patrick Mismetti et al., Indirect Pharmacodynamic Model With Two…, PAGE (1998) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Verstuyft_2012_INR](drugs/drug_acenocoumarol/pd_Verstuyft_2012_INR.md) | international normalized ratio (INR) ← S-acenocoumarol · indirect response — drug inhibits the production of international normalized ratio (INR) | model (no simulator) | Verstuyft C et al., A pharmacokinetic-pharmacodynamic model…, Clinical pharmacokinetics (2012) | [10.2165/11595560-000000000-00000](https://doi.org/10.2165/11595560-000000000-00000) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [LAPORTE_2001_PAGE_PTr](drugs/drug_acenocoumarol/pd_LAPORTE_2001_PAGE_PTr.md) | Prothrombin Time ratio ← Acenocoumarol · indirect response — drug inhibits the production of Prothrombin Time ratio | model (no simulator) | LAPORTE Silvy et al., Indirect Pharmacodynamic Model With Two…, PAGE (2001) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -107,6 +113,26 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=acenocoumarol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate/transport, `ABCG2` transport | DrugBank actor |
+| distribution | blood | `ALB` unknown, `ORM1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport, `ABCG2` transport | DrugBank actor |
+| distribution | mammary gland | `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` substrate/transport, `ABCG2` transport | DrugBank actor |
+| metabolism | kidney | `CYP4F2` metabolism | PGx paper |
+| metabolism | liver | `CES1` formation, `CYP1A2` metabolism/substrate, `CYP2C19` metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP3A4` metabolism/substrate, `CYP4F2` metabolism, `SLCO1B1` transport | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate/transport | DrugBank actor |
+| excretion | liver | `ABCB1` substrate/transport, `ABCG2` transport | DrugBank actor |
+
+<sub>Actors without a tissue in the table: APOE (unknown), CYP3A4/5 (metabolism), GGCX (unknown), P2RY12 (target), VITAMIN K EPOXIDE REDUCTASE (target), VKORC1 (inhibitor), VKORC1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -119,14 +145,24 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 11:54 | 16:57 | 4/0/0 | 2/0/0 | 13/0/30 | 467,164/45,286 | einfracz / qwen3.8-27b | 38 | 26/13 | 19/19 | 0 |
+| 2026-12-08 09:32 | 0:16 | 4/1/0 | 6/1/0 | 13/0/30 | 8,406/2,153 | einfracz / qwen3.8-27b | 38 | 26/13 | 19/19 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 353 matched, 77 returned
-- **screened:** 32  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
+- **screened:** 34  ·  **relevant:** 4
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Mismetti_1998_PAGE.pdf` | Patrick Mismetti et al., Indirect Pharmacodynamic Model With Two…, PAGE (1998) | popPK | 10 |  |  | The paper reports quantitative PK parameters (V1, K, half-life) for acenocoumarol in a one-compartmental model in healthy volunteers. |
+
+<sub>queue written 2026-12-08 09:31 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,6 +171,7 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 | popPK | Battini_2024 | irrelevant | 0 | 0 | The paper describes a methodological study on drug-drug interaction signal detection in FAERS and does not report any pharmacokinetic parameters for acenocoumarol. |
 | PD | Battini_2024 | not_relevant | 0 | 0 | The paper focuses on pharmacovigilance signal detection and temporal plausibility of drug-drug interactions in the FAERS database; it does not report any pharmacodynamic modeling, exposure-response relationships, or numeric PD parameters for acenocoumarol. |
 | PD | Beinema_2008 | not_relevant | 1 | 0 | The paper is a qualitative review of pharmacogenetic influences on coumarin response and does not report specific numeric PD parameters or concentration-effect curves for acenocoumarol. |
+| popPK | Blesius_2003_PAGE | irrelevant | 0 | 0 | The study is an in silico simulation of non-compliance using external PK-PD models and does not report quantitative PK parameters (CL, V, etc.) for acenocoumarol itself. |
 | PGx | Celinšćak_2022 | not_relevant | 2 | 0 | The study reports allele and genotype frequencies in a population cohort but does not measure or report any pharmacokinetic or pharmacodynamic parameters (e.g., AUC, dose, INR) for acenocoumarol. |
 | popPK | Chen_2024 | irrelevant | 0 | 0 | The paper reports pharmacokinetic parameters for noscapine, not acenocoumarol. |
 | PD | Chen_2024 | not_relevant | 0 | 0 | The paper focuses exclusively on the pharmacokinetics of noscapine and contains no pharmacodynamic data, exposure-response analysis, or PD parameters. |
@@ -144,6 +181,7 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 | PD | Daly_2003 | not_relevant | 2 | 0 | The text is a review discussing pharmacogenetics and qualitative associations between CYP2C9 variants and dose requirements, without reporting specific numeric PD parameters or concentration-effect curves. |
 | PGx | Daly_2003 | not_relevant | 3 | 0 | The paper is a general review of oral anticoagulants and mentions an association between CYP2C9*3 and low acenocoumarol dose requirement, but it does not present original quantitative pharmacokinetic or pharmacodynamic data for acenocoumarol. |
 | PGx | Daly_2003_2 | not_relevant | 3 | 1 | The text mentions CYP2C9 relevance to acenocoumarol dose but focuses on warfarin; it does not report a specific quantitative pharmacogenomic effect on a PK/PD parameter for acenocoumarol. |
+| popPK | Delavenne_2007_PAGE | relevant | 9 | 2 | The study describes a PK-PD model for acenocoumarol with specific qualitative findings (15% decrease in CL, covariates V2/CL), but the specific numeric parameter values (absolute CL, V, Ka) are not listed in the evidence text, likely residing in non-provided supplementary data or figures. |
 | popPK | Falkenhagen_2023 | irrelevant | 0 | 0 | The study focuses on warfarin pharmacokinetics and pharmacodynamics, not acenocoumarol. |
 | PD | Freedman_1994 | not_relevant | 1 | 0 | The paper is a general review of drug interactions with oral anticoagulants and lacks specific numeric PD parameters or exposure-response data for acenocoumarol. |
 | popPK | Girard_1998 | irrelevant | 0 | 0 | The study models the pharmacokinetics of recombinant factor VIIa, with acenocoumarol serving only as an anticoagulant to prepare the volunteers. |
@@ -156,6 +194,7 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 | PGx | Kirchheiner_2004 | not_relevant | 0 | 0 | The paper studies the pharmacokinetics of phenprocoumon, not acenocoumarol, although both are CYP2C9 substrates. |
 | PD | Kroon_1990 | not_relevant | 3 | 1 | The study reports qualitative changes in pharmacodynamic response (Thrombotest) and PK parameters but does not provide numeric PD parameters (e.g., Emax, EC50) or a quantitative concentration-effect model in the provided text. |
 | PGx | Lamoureux_2017 | not_relevant | 0 | 0 | The paper is a general review of cardiovascular pharmacogenetics implementation guidelines and does not contain specific quantitative PK/PD data for acenocoumarol. |
+| popPK | Lanao_1999_PAGE | irrelevant | 1 | 1 | The quantitative pharmacokinetic parameters provided are for the subject drug digoxin, with acenocoumarol acting only as a covariate to model an interaction, not the subject of the PK model itself. |
 | PD | Marques_2012 | not_relevant | 1 | 0 | The paper is a qualitative pharmacological review comparing warfarin/acenocoumarol with new anticoagulants and does not report specific numeric PD parameters or exposure-response data for acenocoumarol. |
 | popPK | Martin-Suarez_2003 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of digoxin and its interaction with acenocoumarol, rather than reporting quantitative disposition parameters for acenocoumarol itself. |
 | PD | Martin-Suarez_2003 | not_relevant | 0 | 0 | The study focuses on the pharmacokinetic interaction (distribution volume and tissue binding) of digoxin in the presence of acenocoumarol, without reporting any pharmacodynamic or exposure-response parameters for acenocoumarol itself. |
@@ -189,4 +228,4 @@ Acenocoumarol is a vitamin K antagonist used as an anticoagulant to treat or pre
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacenocoumarol%5D&amp;body=Drug%3A%20acenocoumarol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acenocoumarol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-22 11:38 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 08:34 UTC</sub>

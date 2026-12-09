@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Melatonin&quot;,&quot;href&quot;:&quot;drugs/toxin_melatonin/&quot;},{&quot;label&quot;:&quot;Galley_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Melatonin_Merchant2013_reference&quot;,&quot;label&quot;:&quot;Merchant_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Melatonin_Merchant2013_reference&quot;,&quot;label&quot;:&quot;Merchant_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The metabolite 6-hydroxymelatonin sulphate is unreachable from the dose, and CLint’s L/min unit is incompatible with its definition as Vmax/Km.
 
 <div class="pk-model-meta" hidden drug="Melatonin" model-id="Melatonin_Galley2022_reference" status="rejected" stale="false" population="patients with sepsis due to community-acquired pneumonia" measured-compound="Melatonin" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -56,9 +56,13 @@ Galley HF, Allen L, Colin PJ, Galt SP, Webster NR. Dose assessment of melatonin 
 
 ### Reviewer guidance
 
+**The metabolite 6-hydroxymelatonin sulphate is unreachable from the dose, and CLint’s L/min unit is incompatible with its definition as Vmax/Km.**
+
+The record defines 6-hydroxymelatonin sulphate as formed from Melatonin, but the metabolite compartment has zero compartments and no dose entry, making it an unlinked metabolite. The intrinsic clearance CLint is given as 72 L/min, yet its meaning defines it as the ratio of Vmax to Km, which requires different units than volume per time. The second reader disagreed on the parameterization being apparent versus mechanistic and on the identity of the clearance and macro-rate constant parameters. Extracted — melatonin: λ1 0.19 1/min, V2 42 L, CL 11 L/h, Km 1.3 µg/ml, CLm/F 29 L/min, CLint 72.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -32,7 +32,18 @@ Interferon beta-1a is an immunomodulating agent used to treat various forms of m
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span> | [Hu_2012_PAGE_NEO](drugs/drug_interferon_beta_1a/pd_Hu_2012_PAGE_NEO.md) | neopterin ← interferon_beta_1a · stimulation effect | — | X. Hu et al., Comparison of Tolerance Models for Neop…, PAGE (2012) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mager_2002_neopterin](drugs/drug_interferon_beta_1a/pd_Mager_2002_neopterin.md) | neopterin ← interferon_beta_1a · indirect response — drug stimulates the production of neopterin | — | Mager DE et al., Receptor-mediated pharmacokinetic/pharm…, Pharmaceutical research (2002) | [10.1023/a:1020468902694](https://doi.org/10.1023/a:1020468902694) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=interferon_beta_1a).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: IFNAR1 (target), IFNAR2 (target), IFNB1 (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,28 +57,24 @@ Interferon beta-1a is an immunomodulating agent used to treat various forms of m
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:05 | 4:15 | 0/2/0 | 1/0/0 | 0/0/0 | 166,091/42,288 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 08:29 | 0:00 | 0/2/0 | 2/0/0 | 0/0/0 | 1,012/72 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 16 matched, 16 returned
-- **screened:** 4  ·  **relevant:** 4
+- **screened:** 5  ·  **relevant:** 5
 - **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Mager_2002.pdf` | Mager DE et al., Receptor-mediated pharmacokinetic/pharm…, Pharmaceutical research (2002) | popPK | 10 | [10.1023/a:1020468902694](https://doi.org/10.1023/a:1020468902694) | [12425473](https://pubmed.ncbi.nlm.nih.gov/12425473) | The paper describes a quantitative PK/PD model for interferon-beta 1a in humans, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided evidence text, only model characteristics like F=0.33 and Smax are mentioned. |
-| `Salmon_1996.pdf` | Salmon P et al., Pharmacokinetics and pharmacodynamics o…, Journal of interferon & cyt… (1996) | popPK | 10 | [10.1089/jir.1996.16.759](https://doi.org/10.1089/jir.1996.16.759) | [8910759](https://pubmed.ncbi.nlm.nih.gov/8910759) | The paper is a primary PK study for interferon_beta_1a in humans reporting key quantitative parameters (CL ~100 L/h, t1/2 ~5h) in the abstract text, though individual compartmental values (V, Q) are not explicitly listed. |
-| `Mager_2003.pdf` | Mager DE et al., Receptor-mediated pharmacokinetics and…, The Journal of pharmacology… (2003) | popPK | 9 | [10.1124/jpet.103.049502](https://doi.org/10.1124/jpet.103.049502) | [12660309](https://pubmed.ncbi.nlm.nih.gov/12660309) | The paper is a PK/PD study of interferon-beta 1a in monkeys that reports specific quantitative values (Tmax, F, Smax) and a mechanistic model, though standard compartmental parameters like CL and V are not explicitly listed in the abstract text. |
-| `Rogge_1998.pdf` | Rogge MC et al., Impaired bioavailability of interferon…, Drug delivery (1998) | popPK | 8 | [10.3109/10717549809065758](https://doi.org/10.3109/10717549809065758) | [19569995](https://pubmed.ncbi.nlm.nih.gov/19569995) | The paper reports qualitative PK parameters (Cmax, Tmax, AUC) for interferon beta-1a in humans, but lacks quantitative disposition parameters like clearance or volume, and the available AUC/Cmax values are activity-based rather than concentration-based. |
-| `Scheinin_2022.pdf` | Scheinin M et al., A randomized pharmacokinetic-pharmacody…, Expert opinion on biologica… (2022) | popPK | 8 | [10.1080/14712598.2021.1895745](https://doi.org/10.1080/14712598.2021.1895745) | [33678097](https://pubmed.ncbi.nlm.nih.gov/33678097) | The paper is a PK bioequivalence study for interferon_beta_1a, but the specific quantitative parameter values are not present in the provided text. |
+| `Glatt_2002_PAGE.pdf` | Sophie Glatt et al., Pooled PK analysis of Interferon-beta-1…, PAGE (2002) | popPK | 7 |  |  | The paper describes a population PK analysis of interferon_beta_1a in humans, but the specific numeric parameter values are stated to be presented in a poster and are not included in the text. |
 
-<sub>queue written 2026-10-06 23:01 UTC</sub>
+<sub>queue written 2026-12-08 08:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +83,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Brearley_2007 | irrelevant | 2 | 0 | The study describes PK profiles but the provided evidence contains no numeric parameter values (only qualitative descriptions of variability and similarity). |
 | popPK | Chekka_2025 | irrelevant | 0 | 0 | The study reports pharmacodynamic (PD) biomarkers (protein expression changes) rather than pharmacokinetic (PK) disposition parameters (CL, V, etc.) for interferon_beta_1a. |
 | popPK | David_2012 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of fingolimod, with interferon_beta_1a serving only as a comparator agent in efficacy studies. |
+| popPK | Glatt_2002_PAGE | relevant | 7 | 2 | The paper describes a population PK analysis of interferon_beta_1a in humans, but the specific numeric parameter values are stated to be presented in a poster and are not included in the text. |
 | popPK | Hu_2011 | irrelevant | 3 | 0 | The study is a preclinical evaluation in non-human primates (Rhesus monkeys) and provides no specific numeric parameter values in the evidence. |
 | popPK | Kolind_2022 | irrelevant | 0 | 0 | The paper is a myelin water imaging (MRI) study evaluating demyelination outcomes and does not report any pharmacokinetic parameters for interferon_beta_1a. |
 | popPK | Liang_2005 | irrelevant | 0 | 0 | The paper focuses on statistical methods for gene expression microarray data, not pharmacokinetic disposition parameters for interferon_beta_1a. |

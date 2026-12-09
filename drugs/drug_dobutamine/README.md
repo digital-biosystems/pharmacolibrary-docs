@@ -34,6 +34,13 @@ Dobutamine is a sympathomimetic drug and beta-agonist used to treat severe heart
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Hallik_2020_reference](drugs/drug_dobutamine/Dobutamine_Hallik2020_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Hallik M et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2020) | [10.1111/bcp.14146](https://doi.org/10.1111/bcp.14146) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [↳ nlmixr2lib](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [↳ nlmixr2lib_ftoe_cerebral](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib_ftoe_cerebral.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [↳ nlmixr2lib_hr](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib_hr.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [↳ nlmixr2lib_lvef](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib_lvef.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [↳ nlmixr2lib_lvo](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib_lvo.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [↳ nlmixr2lib_map](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib_map.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [↳ nlmixr2lib_rvo](drugs/drug_dobutamine/Dobutamine_Hallik2020_nlmixr2lib_rvo.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -45,6 +52,19 @@ Dobutamine is a sympathomimetic drug and beta-agonist used to treat severe heart
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hallik_2020_MAP](drugs/drug_dobutamine/pd_Hallik_2020_MAP.md) | mean arterial pressure ← dobutamine · direct sigmoid Emax (Hill) effect | — | Hallik M et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2020) | [10.1111/bcp.14146](https://doi.org/10.1111/bcp.14146) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hallik_2020_RVO](drugs/drug_dobutamine/pd_Hallik_2020_RVO.md) | cardiac output of right ventricle ← dobutamine · direct linear effect | — | Hallik M et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2020) | [10.1111/bcp.14146](https://doi.org/10.1111/bcp.14146) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hallik_2020_cerebral_fractional_tissue_oxygen_extraction](drugs/drug_dobutamine/pd_Hallik_2020_cerebral_fractional_tissue_oxygen_extraction.md) | cerebral fractional tissue oxygen extraction ← dobutamine · direct sigmoid Emax (Hill) effect | — | Hallik M et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2020) | [10.1111/bcp.14146](https://doi.org/10.1111/bcp.14146) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dobutamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `COMT` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate | DrugBank actor |
+| metabolism | liver | `COMT` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRB1 (target), ADRB2 (target), ESR1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,13 +78,13 @@ Dobutamine is a sympathomimetic drug and beta-agonist used to treat severe heart
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 04:36 | 2:33 | 1/0/0 | 6/0/0 | 0/0/0 | 26,153/7,162 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-10-06 04:36 | 2:33 | 8/0/0 | 6/0/0 | 0/0/0 | 26,153/7,162 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 107 matched, 20 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 8  ·  extracted 1  ·  needs review 7  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

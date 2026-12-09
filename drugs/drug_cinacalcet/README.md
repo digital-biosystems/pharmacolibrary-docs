@@ -33,8 +33,9 @@ Cinacalcet is a calcimimetic medication used to treat primary and secondary hype
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states ca</sub> | [Chen_2019_nlmixr2lib](drugs/drug_cinacalcet/Cinacalcet_Chen2019_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Chen P et al., Bridging adults and paediatrics with se…, British journal of clinical… (2019) | [10.1111/bcp.13900](https://doi.org/10.1111/bcp.13900) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_cinacalcet/Cinacalcet_Chen2019_reference.md) | — | 1-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Schappacher-Tilp_2019_reference](drugs/drug_cinacalcet/Cinacalcet_SchappacherTilp2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Schappacher-Tilp G et al., A Multi-Compartment Model Capturing the…, Cellular physiology and bio… (2019) | [10.33594/000000148](https://doi.org/10.33594/000000148) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Chen_2019_reference](drugs/drug_cinacalcet/Cinacalcet_Chen2019_reference.md) | — | 1-compartment (no model) | 6 | Chen P et al., Bridging adults and paediatrics with se…, British journal of clinical… (2019) | [10.1111/bcp.13900](https://doi.org/10.1111/bcp.13900) |
 
 ## Pharmacodynamics (PD)
 
@@ -45,6 +46,19 @@ Cinacalcet is a calcimimetic medication used to treat primary and secondary hype
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wang_2025_PTH](drugs/drug_cinacalcet/pd_Wang_2025_PTH.md) | serum parathyroid hormone ← cinacalcet · inhibition effect | — | Wang Z et al., Pharmacodynamic Modeling of Cinacalcet…, Journal of the Endocrine So… (2025) | [10.1210/jendso/bvaf021](https://doi.org/10.1210/jendso/bvaf021) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Chen_2019_iPTH](drugs/drug_cinacalcet/pd_Chen_2019_iPTH.md) | intact parathyroid hormone (iPTH) ← cinacalcet · indirect response — drug inhibits the production of intact parathyroid hormone (iPTH) | model (no simulator) | Chen P et al., Bridging adults and paediatrics with se…, British journal of clinical… (2019) | [10.1111/bcp.13900](https://doi.org/10.1111/bcp.13900) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Serra_2008_PTH](drugs/drug_cinacalcet/pd_Serra_2008_PTH.md) | parathyroid hormone ← cinacalcet · direct Emax (saturable) effect | ▶ model + simulator | Serra AL et al., Pharmacokinetics and pharmacodynamics o…, American journal of transpl… (2008) | [10.1111/j.1600-6143.2007.02136.x](https://doi.org/10.1111/j.1600-6143.2007.02136.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cinacalcet).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2D6` inhibitor, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CASR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,25 +72,24 @@ Cinacalcet is a calcimimetic medication used to treat primary and secondary hype
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:23 | 5:01 | 1/1/0 | 5/0/0 | 0/0/0 | 260,699/15,892 | einfracz / qwen3.8-27b | 9 | 2/7 | 9/0 | 0 |
+| 2026-12-08 05:13 | 0:01 | 2/1/0 | 5/0/0 | 0/0/0 | 4,111/102 | einfracz / qwen3.8-27b | 9 | 2/7 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 19 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Serra_2008.pdf` | Serra AL et al., Pharmacokinetics and pharmacodynamics o…, American journal of transpl… (2008) | popPK | 9 | [10.1111/j.1600-6143.2007.02136.x](https://doi.org/10.1111/j.1600-6143.2007.02136.x) | [18318784](https://pubmed.ncbi.nlm.nih.gov/18318784) | The study reports quantitative steady-state oral clearance values for cinacalcet in humans. |
-| `Basu_2020.pdf` | Basu C et al., Pharmacokinetic/pharmacodynamic data ex…, Pharmaceutical statistics (2020) | popPK | 7 | [10.1002/pst.2043](https://doi.org/10.1002/pst.2043) | [32648333](https://pubmed.ncbi.nlm.nih.gov/32648333) | The paper describes population PK/PD modeling for cinacalcet in a pediatric/adult study, but no specific numeric PK parameter values (CL, V, ka, etc.) are provided in the extracted evidence. |
+| `Chen_2018_ACoP_2.pdf` | Ping Chen et al., Bridging/extrapolation between adult an… (2018) | popPK | 9 |  |  | The paper describes a population PK/PD analysis for cinacalcet and states parameters are in agreement with adults, but specific numeric parameter values are not present in the provided abstract/text. |
 
-<sub>queue written 2026-10-07 10:19 UTC</sub>
+<sub>queue written 2026-12-08 05:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +97,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Bai_2024 | irrelevant | 0 | 0 | The paper is a dental engineering study on the fabrication of titanium implant frameworks and contains no pharmacokinetic data or mention of cinacalcet. |
 | popPK | Basu_2020 | relevant | 7 | 0 | The paper describes population PK/PD modeling for cinacalcet in a pediatric/adult study, but no specific numeric PK parameter values (CL, V, ka, etc.) are provided in the extracted evidence. |
+| popPK | Chen_2018_ACoP_2 | relevant | 9 | 1 | The paper describes a population PK/PD analysis for cinacalcet and states parameters are in agreement with adults, but specific numeric parameter values are not present in the provided abstract/text. |
 | popPK | Karipidis_2024 | irrelevant | 0 | 0 | The paper is a systematic review of cancer risk associated with radiofrequency electromagnetic fields and does not involve the drug cinacalcet or its pharmacokinetics. |
 | popPK | Lin_2024 | irrelevant | 0 | 0 | The study focuses on the functional characterization of a CASR mutation (I554N) and its response to calcimimetics in vitro and via simulation, containing no pharmacokinetic disposition parameters (CL, V, ka) for cinacalcet. |
 | popPK | Nemeth_2004 | irrelevant | 3 | 0 | The study focuses on pharmacodynamics (EC50/IC50, PTH/Calcitonin levels) and only qualitatively describes oral bioavailability and linear pharmacokinetics without reporting numeric disposition parameters like CL or V. |

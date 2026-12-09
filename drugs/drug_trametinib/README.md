@@ -85,7 +85,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:20 | 0:58 | 7/3/0 | 3/0/0 | 0/0/0 | 15,527/7,748 | einfracz / qwen3.8-27b | 13 | 0/5 | 5/0 | 0 |
+| 2026-12-08 03:49 | 0:01 | 7/3/0 | 3/0/0 | 0/0/0 | 3,630/99 | einfracz / qwen3.8-27b | 13 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -93,16 +93,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 5  ·  **relevant:** 3
 - **records:** 10  ·  extracted 3  ·  needs review 4  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Shaik_2016_ACoP.pdf` | Jafar Sadik B. Shaik et al., Population Pharmacokinetics of Trametin… (2016) | popPK | 10 |  |  | The abstract explicitly reports numeric values for trametinib's population PK parameters (CL/F, Q/F, Vc/F, Vp/F, absorption rates) in human patients. |
-
-<sub>queue written 2026-12-08 01:19 UTC</sub>
 
 ## Screened and excluded
 
@@ -123,6 +113,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ouellet_2016 | relevant | 10 | 2 | The paper describes a population PK model for trametinib and identifies covariates affecting clearance, but specific numeric parameter values (CL, V, Q) are not listed in the provided evidence, only qualitative relationships and concentration medians. |
 | PGx | Ouellet_2016 | not_relevant | 0 | 0 | The paper analyzes standard demographic and physiological covariates (sex, weight, renal/hepatic function) and clinical tumor markers (LDH, stage) but does not investigate genetic variants or pharmacogenomic covariates. |
 | popPK | Pfeifer_2023 | irrelevant | 0 | 0 | This in-vitro cell-sensitivity study reports trametinib EC50 effects, not pharmacokinetic disposition parameters. |
+| popPK | Shchelokov_2017_ACoP | irrelevant | 2 | 0 | The study is a systems pharmacology/tumor growth model that uses PK parameters taken from FDA reviews rather than reporting original quantitative PK parameter estimates or population PK data for trametinib. |
 | popPK | Skataric_2023_PAGE | irrelevant | 6 | 0 | Although the paper involves population PK modeling for trametinib, no quantitative parameter values (CL, V, etc.) are reported in the provided text, only dosing recommendations and general model conclusions. |
 | popPK | Takada_2024 | relevant | 8 | 2 | The study is a pharmacokinetic assessment in dogs, but specific disposition parameters (CL, Vd) are not provided, only steady-state concentration and qualitative saturation kinetics. |
 | PGx | Takada_2024 | not_relevant | 0 | 0 | The study reports general pharmacokinetic and pharmacodynamic data for trametinib in dogs, but it does not investigate or report any association between specific gene variants/genotypes and these parameters. |

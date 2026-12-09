@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Clearance was erroneously extracted as 2.70 mL/h/kg due to a missing unit conversion, causing implausible physiologic magnitudes alongside the volume of distribution.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Fusaric Acid" model-id="FusaricAcid_Stack2014_dose_75_mg_kg" status="rejected" stale="false" population="Male Sprague-Dawley rats" measured-compound="Fusaric Acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,11 +56,11 @@ Stack BC, Ye J, Willis R, Hubbard M, Hendrickson HP. Determination of oral bioav
 
 ### Reviewer guidance
 
-**Clearance was erroneously extracted as 2.70 mL/h/kg due to a missing unit conversion, causing implausible physiologic magnitudes alongside the volume of distribution.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record lists the volume of distribution as 161.5 ml and clearance as 2.70, though the reported unit mL/h/kg could not be converted to SI. This unit extraction failure resulted in parameters that violate physiological constraints for clearance and volume. The model was rejected because these values, stemming from an unmapped unit, are implausible for a Sprague-Dawley rat pharmacokinetic model. Extracted — fusaric acid: t1/2z 41.4 min, AUC∞ 1.57e+05 mol-min/L, V 162 ml, CL 2.7 mL/h/kg.
+A reported unit could not be converted (AUC∞), so that value has no SI equivalent. Extracted — fusaric acid: t1/2z 41.4 min, AUC∞ 1.57e+05 mol-min/L, V 162 ml, CL 2.7 mL/h/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

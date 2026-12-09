@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Menthol&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/&quot;},{&quot;label&quot;:&quot;Nolen_1994 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Menthol_Shulman2022_reference&quot;,&quot;label&quot;:&quot;Shulman_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/Menthol_Shulman2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Menthol_Shulman2022_reference&quot;,&quot;label&quot;:&quot;Shulman_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/Menthol_Shulman2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record for menthol-beta-D-glucuronide was rejected because it lacks kinetic parameters and relies on abstract summary statistics rather than a fitted model.
 
 <div class="pk-model-meta" hidden drug="Menthol" model-id="Menthol_Nolen1994_reference" status="rejected" stale="false" population="laboratory rat, human stool samples" measured-compound="Menthol-beta-D-glucuronide" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Nolen HW, Friend DR. Menthol-beta-D-glucuronide: a potential prodrug for treatme
 
 ### Reviewer guidance
 
+**The record for menthol-beta-D-glucuronide was rejected because it lacks kinetic parameters and relies on abstract summary statistics rather than a fitted model.**
+
+The only parameter, Kp, is defined as a tissue-to-plasma partition coefficient with a value of -1.61. The record contains no half-life, rate constant, volume, or clearance, which are required for kinetic modeling. Since the record was built from the abstract alone, the reported summary statistics stand in for a fitted model. Extracted — Menthol-beta-D-glucuronide: Kp -1.61 octanol/buffer.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

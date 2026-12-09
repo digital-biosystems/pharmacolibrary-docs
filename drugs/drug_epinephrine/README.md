@@ -20,26 +20,43 @@ Epinephrine is an adrenergic medication used to treat anaphylaxis, cardiac arres
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| epinephrine | parent | 183.204 | C9H13NO3 | DrugBank | [5816](https://pubchem.ncbi.nlm.nih.gov/compound/5816) | Frechen_2015 |
+| epinephrine | parent | 183.204 | C9H13NO3 | DrugBank | [5816](https://pubchem.ncbi.nlm.nih.gov/compound/5816) | Abboud_2009, Frechen_2015, Oualha_2014 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Abboud_2009_nlmixr2lib](drugs/drug_epinephrine/Epinephrine_Abboud2009_nlmixr2lib.md) | — | nonlinear / manual (no model) | 2 | Abboud (2009) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Frechen_2015_reference](drugs/drug_epinephrine/Epinephrine_Frechen2015_reference.md) | — | 1-compartment (no model) | 2 | Frechen S et al., Population pharmacokinetic and pharmaco…, Drug metabolism and pharmac… (2015) | [10.1016/j.dmpk.2015.08.002](https://doi.org/10.1016/j.dmpk.2015.08.002) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose, lactate</sub> | [Oualha_2014_nlmixr2lib](drugs/drug_epinephrine/Epinephrine_Oualha2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Oualha (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Heradstveit_2023_reference](drugs/drug_epinephrine/Epinephrine_Heradstveit2023_reference.md) | — | 1-compartment (no model) | 0 | Heradstveit BE et al., Pharmacokinetics of Epinephrine During…, Resuscitation:110025 (2023) | [10.1016/j.resuscitation.2023.110025](https://doi.org/10.1016/j.resuscitation.2023.110025) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_BI](drugs/drug_epinephrine/pd_Yoo_2015_BI.md) | Bispectral index ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_DAP](drugs/drug_epinephrine/pd_Yoo_2015_DAP.md) | Diastolic arterial pressure ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_HR](drugs/drug_epinephrine/pd_Yoo_2015_HR.md) | Heart rate ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_SAP](drugs/drug_epinephrine/pd_Yoo_2015_SAP.md) | Systolic arterial pressure ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_SE_Drow](drugs/drug_epinephrine/pd_Yoo_2015_SE_Drow.md) | Subjective effects: Drowsiness ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_SE_Drug](drugs/drug_epinephrine/pd_Yoo_2015_SE_Drug.md) | Subjective effects: Drug effect ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_SE_Perf](drugs/drug_epinephrine/pd_Yoo_2015_SE_Perf.md) | Subjective effects: Performance ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_BI](drugs/drug_epinephrine/pd_Yoo_2015_BI.md) | Bispectral index ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_DAP](drugs/drug_epinephrine/pd_Yoo_2015_DAP.md) | Diastolic arterial pressure ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_HR](drugs/drug_epinephrine/pd_Yoo_2015_HR.md) | Heart rate ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_SAP](drugs/drug_epinephrine/pd_Yoo_2015_SAP.md) | Systolic arterial pressure ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_SE_Drow](drugs/drug_epinephrine/pd_Yoo_2015_SE_Drow.md) | Subjective effects: Drowsiness ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_SE_Drug](drugs/drug_epinephrine/pd_Yoo_2015_SE_Drug.md) | Subjective effects: Drug effect ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yoo_2015_SE_Perf](drugs/drug_epinephrine/pd_Yoo_2015_SE_Perf.md) | Subjective effects: Performance ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=epinephrine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `COMT` substrate, `MAOA` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate | DrugBank actor |
+| metabolism | liver | `COMT` substrate, `CYP2C9` inhibitor, `CYP3A4` inhibitor, `MAOA` substrate, `SLC22A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor, `MAOA` substrate | DrugBank actor |
+| excretion | kidney | `SLC22A2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA1D (target), ADRA2A (target), ADRA2B (target), ADRB1 (target), ADRB2 (target), TNF (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +70,13 @@ Epinephrine is an adrenergic medication used to treat anaphylaxis, cardiac arres
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 01:24 | 15:28 | 1/1/0 | 7/0/0 | 0/0/0 | 210,479/48,431 | ollama / qwen3.8:27b-mtp-q8_0 | 16 | 1/16 | 14/2 | 0 |
+| 2026-10-04 01:24 | 15:28 | 3/1/0 | 7/0/0 | 0/0/0 | 210,479/48,431 | ollama / qwen3.8:27b-mtp-q8_0 | 16 | 1/16 | 14/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 621 matched, 66 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

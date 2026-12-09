@@ -17,13 +17,27 @@ Patisiran is a gene silencing medication used to treat polyneuropathy in patient
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states venous_np, arterial_np, vp_lung_np, vp…</sub> | [Wang_2024_nlmixr2lib_human_pbpk](drugs/drug_patisiran/Patisiran_Wang2024_nlmixr2lib_human_pbpk.md) | — | nonlinear / manual (no model) | 0 | Wang (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Goel_2020_reference](drugs/drug_patisiran/Patisiran_Goel2020_reference.md) | — | 1-compartment (no model) | 0 | Goel V et al., Population Pharmacokinetic-Pharmacodyna…, Nucleic acid therapeutics (2020) | [10.1089/nat.2019.0841](https://doi.org/10.1089/nat.2019.0841) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goel_2020_TTR](drugs/drug_patisiran/pd_Goel_2020_TTR.md) | Serum Transthyretin ← ALN-18328 · indirect response — drug inhibits the production of Serum Transthyretin | — | Goel V et al., Population Pharmacokinetic-Pharmacodyna…, Nucleic acid therapeutics (2020) | [10.1089/nat.2019.0841](https://doi.org/10.1089/nat.2019.0841) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Goel_2020_TTR](drugs/drug_patisiran/pd_Goel_2020_TTR.md) | Serum Transthyretin ← ALN-18328 · indirect response — drug inhibits the production of Serum Transthyretin | — | Goel V et al., Population Pharmacokinetic-Pharmacodyna…, Nucleic acid therapeutics (2020) | [10.1089/nat.2019.0841](https://doi.org/10.1089/nat.2019.0841) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=patisiran).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` target, `ORM1` target | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: TTR (other/unknown), Transthyretin mRNA (antisense oligonucleotide).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +51,13 @@ Patisiran is a gene silencing medication used to treat polyneuropathy in patient
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:49 | 0:03 | 0/1/0 | 1/0/0 | 0/0/0 | 3,895/162 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-11-24 02:49 | 0:03 | 1/1/0 | 1/0/0 | 0/0/0 | 3,895/162 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

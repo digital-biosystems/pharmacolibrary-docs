@@ -20,7 +20,7 @@ Peficitinib is a JAK inhibitor used to treat rheumatoid arthritis. No specific a
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| peficitinib | parent | 326.4 | C18H22N4O2 | DrugBank | [57928403](https://pubchem.ncbi.nlm.nih.gov/compound/57928403) | Toyoshima_2021 |
+| peficitinib | parent | 326.4 | C18H22N4O2 | DrugBank | [57928403](https://pubchem.ncbi.nlm.nih.gov/compound/57928403) | Toyoshima_2021, Toyoshima_2021_2 |
 
 ## Parameters across studies
 
@@ -34,13 +34,26 @@ Peficitinib is a JAK inhibitor used to treat rheumatoid arthritis. No specific a
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Toyoshima_2021_estimate](drugs/drug_peficitinib/Peficitinib_Toyoshima2021_estimate.md) | — | 2-compartment (no model) | 6 | Toyoshima J et al., Population pharmacokinetic analysis of…, British journal of clinical… (2021) | [10.1111/bcp.14605](https://doi.org/10.1111/bcp.14605) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ median](drugs/drug_peficitinib/Peficitinib_Toyoshima2021_median.md) | — | 2-compartment (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [↳ nlmixr2lib](drugs/drug_peficitinib/Peficitinib_Toyoshima2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [↳ nlmixr2lib_healthy](drugs/drug_peficitinib/Peficitinib_Toyoshima2021_nlmixr2lib_healthy.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states s_noresp, s_acr20</sub> | [Toyoshima_2021_2_nlmixr2lib_acr20](drugs/drug_peficitinib/Peficitinib_Toyoshima2021v2_nlmixr2lib_acr20.md) | — | nonlinear / manual (no model) | 0 | Toyoshima J et al., Exposure-response modeling of peficitin…, Pharmacology research & per… (2021) | [10.1002/prp2.744](https://doi.org/10.1002/prp2.744) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states das28</sub> | [↳ nlmixr2lib_das28crp](drugs/drug_peficitinib/Peficitinib_Toyoshima2021v2_nlmixr2lib_das28crp.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Toyoshima_2021_2_DAS28_CRP](drugs/drug_peficitinib/pd_Toyoshima_2021_2_DAS28_CRP.md) | DAS28-CRP ← peficitinib · indirect response — drug inhibits the production of DAS28-CRP | — | Toyoshima J et al., Exposure-response modeling of peficitin…, Pharmacology research & per… (2021) | [10.1002/prp2.744](https://doi.org/10.1002/prp2.744) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Toyoshima_2021_2_ACR20](drugs/drug_peficitinib/pd_Toyoshima_2021_2_ACR20.md) | ACR20 response rate ← peficitinib · categorical (graded) response model | — | Toyoshima J et al., Exposure-response modeling of peficitin…, Pharmacology research & per… (2021) | [10.1002/prp2.744](https://doi.org/10.1002/prp2.744) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Toyoshima_2021_2_DAS28_CRP](drugs/drug_peficitinib/pd_Toyoshima_2021_2_DAS28_CRP.md) | DAS28-CRP ← peficitinib · indirect response — drug inhibits the production of DAS28-CRP | — | Toyoshima J et al., Exposure-response modeling of peficitin…, Pharmacology research & per… (2021) | [10.1002/prp2.744](https://doi.org/10.1002/prp2.744) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=peficitinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: JAK1 (inhibitor), JAK3 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +67,13 @@ Peficitinib is a JAK inhibitor used to treat rheumatoid arthritis. No specific a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:08 | 0:59 | 2/0/0 | 2/0/0 | 0/0/0 | 45,607/5,735 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
+| 2026-10-07 00:08 | 0:59 | 6/0/0 | 2/0/0 | 0/0/0 | 45,607/5,735 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 6  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because it contains only exposure statistics (AUC, Cmax, tmax) for triazolam and lacks any kinetic parameters like clearance, volume, or rate constants.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Triazolam" model-id="Triazolam_Ji2019_oral_triazolam_0_25_mg_0_24_h" status="rejected" stale="false" population="virtual healthy volunteers" measured-compound="Triazolam" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Ji B, Liu S, Xue Y, He X, Man VH, Xie XQ et al. Prediction of Drug-Drug Interact
 
 ### Reviewer guidance
 
-**The record was rejected because it contains only exposure statistics (AUC, Cmax, tmax) for triazolam and lacks any kinetic parameters like clearance, volume, or rate constants.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted data for triazolam consists solely of derived exposure metrics, specifically an AUC of 7.01 ng·h/mL, a Cmax of 2.02 ng/mL, and a tmax of 0.96 h. No primary pharmacokinetic parameters defining the drug's disposition, such as half-life, rate constants, volume of distribution, or clearance, were identified in the paper. Consequently, the model cannot be constructed as a standard pharmacokinetic system due to the absence of these necessary kinetic quantities. Extracted — triazolam: AUCt 7.01 ng·h/mL, Cmax 2.02 ng/mL, tmax 0.96 h.
+Extracted — triazolam: AUCt 7.01 ng·h/mL, Cmax 2.02 ng/mL, tmax 0.96 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

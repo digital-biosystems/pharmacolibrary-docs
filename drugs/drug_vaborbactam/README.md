@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;Vaborbactam&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vaborbactam_Fornari2024_reference&quot;,&quot;label&quot;:&quot;Fornari_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vaborbactam_Li2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vaborbactam/Vaborbactam_Li2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vaborbactam_Fornari2024_reference&quot;,&quot;label&quot;:&quot;Fornari_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Vaborbactam
 
@@ -21,17 +21,17 @@ Vaborbactam is a beta-lactamase inhibitor used in combination with an antibiotic
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| vaborbactam | parent | 297.13 | C12H16BNO5S | DrugBank | [56649692](https://pubchem.ncbi.nlm.nih.gov/compound/56649692) | Fornari_2024, Reed_2025 |
+| vaborbactam | parent | 297.13 | C12H16BNO5S | DrugBank | [56649692](https://pubchem.ncbi.nlm.nih.gov/compound/56649692) | Fornari_2024, Li_2026, Reed_2025, Trang_2021 |
 
 ## Start here
 
-> **Fornari_2024_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> paediatric patients with Gram-negative bacterial infections. [Run it in the simulator](drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference.md?tab=Simulation) · [record](drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference.md)
+> **Li_2026_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adults (eGFR &gt;= 90 mL/min at screening), n = 20. [Run it in the simulator](drugs/drug_vaborbactam/Vaborbactam_Li2026_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_vaborbactam/Vaborbactam_Li2026_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Reed_2025 · V</text><circle cx="325.0" cy="30.0" r="4" fill="#ef6c00"><title>Reed_2025 · V: 24.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Fornari_2024 · V1</text><circle cx="245.4" cy="46.0" r="4" fill="#ef6c00"><title>Fornari_2024 · V1: 14.4 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2026 · CL</text><circle cx="507.7" cy="30.0" r="4" fill="#66bb6a"><title>Li_2026 · CL: 8.086 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Fornari_2024 · CL</text><circle cx="537.5" cy="46.0" r="4" fill="#ef6c00"><title>Fornari_2024 · CL: 9.84 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Reed_2025 · V</text><circle cx="325.0" cy="30.0" r="4" fill="#ef6c00"><title>Reed_2025 · V: 24.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Li_2026 · V1</text><circle cx="194.5" cy="46.0" r="4" fill="#66bb6a"><title>Li_2026 · V1: 10.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Fornari_2024 · V1</text><circle cx="245.4" cy="62.0" r="4" fill="#ef6c00"><title>Fornari_2024 · V1: 14.4 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,8 +39,18 @@ Vaborbactam is a beta-lactamase inhibitor used in combination with an antibiotic
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Li_2026_nlmixr2lib](drugs/drug_vaborbactam/Vaborbactam_Li2026_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Li (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Fornari_2024_reference](drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 (+1 cov.) | Fornari C et al., Dose rationale for the use of meropenem…, British journal of clinical… (2024) | [10.1111/bcp.16145](https://doi.org/10.1111/bcp.16145) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Reed_2025_reference](drugs/drug_vaborbactam/Vaborbactam_Reed2025_reference.md) | — | 1-compartment (no model) | 5 | Reed G et al., Population pharmacokinetics of meropene…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00108-25](https://doi.org/10.1128/aac.00108-25) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states urine</sub> | [Trang_2021_nlmixr2lib](drugs/drug_vaborbactam/Vaborbactam_Trang2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Trang M et al., Population Pharmacokinetics of Meropene…, Antimicrobial agents and ch… (2021) | [10.1128/AAC.02606-20](https://doi.org/10.1128/AAC.02606-20) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vaborbactam).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +64,13 @@ Vaborbactam is a beta-lactamase inhibitor used in combination with an antibiotic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:00 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 1,729/71 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
+| 2026-12-07 13:00 | 0:00 | 4/0/0 | 0/0/0 | 0/0/0 | 1,729/71 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 21 matched, 19 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 1  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

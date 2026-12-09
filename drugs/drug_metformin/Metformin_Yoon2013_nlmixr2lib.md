@@ -120,7 +120,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=metformin) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=metformin) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
@@ -141,7 +141,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T1_nlmixr2lib_cmax | reference | pass | 2.451 | 2.451 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 2000 mg and pulse), over the Modelica run |
 | T1_t_half_beta | reference | pass | 3.1 | 2.795 | 0.9017 | reported 3.1 h→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 3 | 2.795 | 0.9318 | reported 3.0 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.96 | 2.795 | 0.9443 | reported 2.96 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.96 | 2.795 | 0.9444 | reported 2.96 h→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 3.15 | 2.795 | 0.8874 | reported 3.15 h→SI vs simulated h |
 
 <details class="legend">
@@ -157,17 +157,18 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_modelica.zip" download>Metformin_Yoon2013_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_fmi.zip" download>Metformin_Yoon2013_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_matlab.zip" download>Metformin_Yoon2013_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_matlab_simbio.zip" download>Metformin_Yoon2013_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_sbml.zip" download>Metformin_Yoon2013_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_cellml.zip" download>Metformin_Yoon2013_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_nlmixr2.zip" download>Metformin_Yoon2013_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_modelica.zip" download>Metformin_Yoon2013_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_fmi.zip" download>Metformin_Yoon2013_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_matlab.zip" download>Metformin_Yoon2013_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_matlab_simbio.zip" download>Metformin_Yoon2013_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_sbml.zip" download>Metformin_Yoon2013_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_cellml.zip" download>Metformin_Yoon2013_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_nlmixr2.zip" download>Metformin_Yoon2013_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -186,7 +187,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.001534 | m3/kg |
 | input | model | `ka` | 6.889e-05 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

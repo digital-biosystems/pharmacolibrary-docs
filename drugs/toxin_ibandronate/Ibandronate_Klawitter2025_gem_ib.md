@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00418, model 0.501); the model does not reproduce the paper's time of the peak (tmax) (paper 0.0833, model 0.0481).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00418, model 0.501); the model does not reproduce the paper's time of the peak (tmax) (paper 0.0833, model 0.0481) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Ibandronate" model-id="Ibandronate_Klawitter2025_gem_ib" status="needs_review" stale="false" population="mice (i.p.) and dogs (i.v.)" measured-compound="gemcitabine-ibandronate conjugate (GEM-IB) and metabolites (IB, GEM, etc.)" parameterization="mechanistic" topology="retention"></div>
 
@@ -60,9 +60,9 @@ Klawitter J, Easton M, Karpeisky A, Farrell KB, Thamm DH, Shokati T et al. Novel
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00418, model 0.501); the model does not reproduce the paper's time of the peak (tmax) (paper 0.0833, model 0.0481).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00418, model 0.501); the model does not reproduce the paper's time of the peak (tmax) (paper 0.0833, model 0.0481) (+1 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — ibandronate: Cmax 795 ng/mL, tmax 0.5 h, AUC 295 h·ng/mL, kel 50.6 1/h, t1/2z 0.014 h, Vss 1.93e+03 mL/kg.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — ibandronate: Cmax 795 ng/mL, tmax 0.5 h, AUC 295 h·ng/mL, kel 50.6 1/h, t1/2z 0.014 h, Vss 1.93e+03 mL/kg.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -145,15 +145,16 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.004185 | 0.5006 | 119.6 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.02278 | 0.5006 | 21.98 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.001309 | 0.5006 | 382.4 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00013 | 0.5006 | 3851 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.002122 | 0.5006 | 235.9 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000832 | 0.5006 | 601.7 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped | 8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | fail | 0.08333 | 0.0481 | 0.5772 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.004185 | 0.5006 | 119.6 | reported 4185.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.02278 | 0.5006 | 21.98 | reported 22777.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.001309 | 0.5006 | 382.4 | reported 1309.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00013 | 0.5006 | 3851 | reported 130.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.002122 | 0.5006 | 235.9 | reported 2122.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000832 | 0.5006 | 601.7 | reported 832.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | fail | 0.1333 | 0.01372 | 0.1029 | reported 8.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.08333 | 0.0481 | 0.5772 | reported 5.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | reported 1.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -171,11 +172,11 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_modelica.zip" download>Ibandronate_Klawitter2025_gem_ib_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_fmi.zip" download>Ibandronate_Klawitter2025_gem_ib_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_matlab.zip" download>Ibandronate_Klawitter2025_gem_ib_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_matlab.zip" download>Ibandronate_Klawitter2025_gem_ib_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_sbml.zip" download>Ibandronate_Klawitter2025_gem_ib_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_cellml.zip" download>Ibandronate_Klawitter2025_gem_ib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_sbml.zip" download>Ibandronate_Klawitter2025_gem_ib_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_cellml.zip" download>Ibandronate_Klawitter2025_gem_ib_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_gem_ib/Ibandronate_Klawitter2025_gem_ib_nlmixr2.zip" download>Ibandronate_Klawitter2025_gem_ib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

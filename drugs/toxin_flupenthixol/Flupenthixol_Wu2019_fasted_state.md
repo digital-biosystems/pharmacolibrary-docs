@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Flupenthixol&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/&quot;},{&quot;label&quot;:&quot;Wu_2019 \u00b7 fasted_state&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flupenthixol_Correll2021_reference&quot;,&quot;label&quot;:&quot;Correll_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Correll2021_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Levron1987_reference&quot;,&quot;label&quot;:&quot;Levron_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Levron1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fasted_state&quot;,&quot;label&quot;:&quot;Wu_2019_fasted_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fasted_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fed_state&quot;,&quot;label&quot;:&quot;Wu_2019_fed_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fed_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_reference&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_test&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_test&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_test.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flupenthixol_Correll2021_reference&quot;,&quot;label&quot;:&quot;Correll_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Correll2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Levron1987_reference&quot;,&quot;label&quot;:&quot;Levron_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Levron1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fasted_state&quot;,&quot;label&quot;:&quot;Wu_2019_fasted_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fasted_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fed_state&quot;,&quot;label&quot;:&quot;Wu_2019_fed_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fed_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_reference&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_test&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_test&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_test.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 23.2, model 0.183); the model does not reproduce the paper's terminal half-life.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 23.2, model 0.183); the model does not reproduce the paper's terminal half-life (+1 more).
 
 <div class="pk-model-meta" hidden drug="Flupenthixol" model-id="Flupenthixol_Wu2019_fasted_state" status="needs_review" stale="false" population="healthy Chinese volunteers" measured-compound="flupentixol" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,13 +52,13 @@ Wu L, Xu C, Wu G, Zhou H, Lv D, Zhai Y et al. Bioequivalence Study Of A Fixed-Do
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 23.2, model 0.183); the model does not reproduce the paper's terminal half-life.**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 23.2, model 0.183); the model does not reproduce the paper's terminal half-life (+1 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — flupenthixol: t1/2z 24.2 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has flupentixol (in fixed-dose combination tablet with melitracen), the second reading Flupentixol; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -204,31 +204,32 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9976 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 24.17 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 24.17 | 24.17 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 24.83 | 24.17 | 0.9734 | h→SI vs simulated h |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.2 | cross-check contradicted by a second reader: verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.9976 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 24.17 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 24.17 | 24.17 | 1 | reported 24.17 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 24.83 | 24.17 | 0.9734 | reported 24.83 h→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 0.869 | 24.17 |  | unresolved time unit 'Fasted, Flupentixol t½' |
-| T1_t_half_terminal | reference | pass | 25.13 | 24.17 | 0.9618 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 21.87 | 24.17 | 1.105 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 25.13 | 24.17 | 0.9618 | reported 25.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 21.87 | 24.17 | 1.105 | reported 21.87 h→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 0.41 | 24.17 |  | unresolved time unit 'Fasted, Melitracen t½' |
-| T1_t_half_terminal | reference | pass | 21.68 | 24.17 | 1.115 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 23.32 | 24.17 | 1.036 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 21.68 | 24.17 | 1.115 | reported 21.68 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 23.32 | 24.17 | 1.036 | reported 23.32 h→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 0.673 | 24.17 |  | unresolved time unit 'Fed, Flupentixol t½' |
-| T1_t_half_terminal | reference | pass | 20.11 | 24.17 | 1.202 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 18.89 | 24.17 | 1.28 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 20.11 | 24.17 | 1.202 | reported 20.11 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 18.89 | 24.17 | 1.28 | reported 18.89 h→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 0.737 | 24.17 |  | unresolved time unit 'Fed, Melitracen t½' |
-| T1_tmax | reference | fail | 23.17 | 0.1833 | 0.0079 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 25.83 | 0.1833 | 0.0071 | h→SI vs simulated h |
+| T1_tmax | reference | fail | 23.17 | 0.1833 | 0.0079 | reported 23.17 h→SI vs simulated h |
+| T1_tmax | reference | fail | 25.83 | 0.1833 | 0.0071 | reported 25.83 h→SI vs simulated h |
 | T1_tmax | reference | skipped | 0.506 | 0.1833 |  | unresolved time unit 'Fasted, Flupentixol Tmax' |
-| T1_tmax | reference | fail | 24.5 | 0.1833 | 0.0075 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 22.5 | 0.1833 | 0.0081 | h→SI vs simulated h |
+| T1_tmax | reference | fail | 24.5 | 0.1833 | 0.0075 | reported 24.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 22.5 | 0.1833 | 0.0081 | reported 22.5 h→SI vs simulated h |
 | T1_tmax | reference | skipped | 0.605 | 0.1833 |  | unresolved time unit 'Fasted, Melitracen Tmax' |
-| T1_tmax | reference | fail | 24.14 | 0.1833 | 0.0076 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 20.86 | 0.1833 | 0.0088 | h→SI vs simulated h |
+| T1_tmax | reference | fail | 24.14 | 0.1833 | 0.0076 | reported 24.14 h→SI vs simulated h |
+| T1_tmax | reference | fail | 20.86 | 0.1833 | 0.0088 | reported 20.86 h→SI vs simulated h |
 | T1_tmax | reference | skipped | 0.392 | 0.1833 |  | unresolved time unit 'Fed, Flupentixol Tmax' |
-| T1_tmax | reference | fail | 20.45 | 0.1833 | 0.009 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 18.55 | 0.1833 | 0.0099 | h→SI vs simulated h |
+| T1_tmax | reference | fail | 20.45 | 0.1833 | 0.009 | reported 20.45 h→SI vs simulated h |
+| T1_tmax | reference | fail | 18.55 | 0.1833 | 0.0099 | reported 18.55 h→SI vs simulated h |
 | T1_tmax | reference | skipped | 0.592 | 0.1833 |  | unresolved time unit 'Fed, Melitracen Tmax' |
 
 <details class="legend">

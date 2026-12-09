@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for cisatracurium's clearance; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="cisatracurium" model-id="Cisatracurium_Dahaba2013_reference" status="model_quarantined" stale="false" population="patients undergoing acute normovolemic hemodilution or control" measured-compound="cisatracurium" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,9 @@ Dahaba AA, Suljevic I, Oettl K, Xiao Z, Dong H, Xiong L et al. Influence of acut
 
 ### Reviewer guidance
 
-**No value for cisatracurium's clearance; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).**
 
-The model was built, but cisatracurium's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cisatracurium: V 90.8 mL kg-1, Ct 136 ng·mL-1, t1/2β 37.2 min, t1/2α 2.4 min.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cisatracurium: V 90.8 mL kg-1, Ct 136 ng·mL-1, t1/2β 37.2 min, t1/2α 2.4 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cisatracurium, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -169,6 +169,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

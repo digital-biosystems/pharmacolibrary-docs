@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Ifosfamide_Freyer2000_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.26108600000000004
+  "C_central": 0.26108600000000004
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.8819444444444445e-06,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662096
+  "C_central": 660.0000000662096
  },
  "reference_peaks": {
-  "central.C": 0.0003763832094894785
+  "C_central": 0.0003763832094894785
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

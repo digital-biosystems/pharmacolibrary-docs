@@ -140,18 +140,19 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.996 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.996 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 11 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 11 | 11 | 0.9999 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 11 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.1443 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.06667 | 0.1443 | 2.164 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 0.06667 | 0.1443 | 2.164 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 1.5 | 0.1443 | 0.0962 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.1443 | 0.0721 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 0.08333 | 0.1443 | 1.732 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 0.08333 | 0.1443 | 1.732 | minutes→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.996 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.996 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 11 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 11 | 11 | 0.9999 | reported 11.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 11 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.1443 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.06667 | 0.1443 | 2.164 | reported 4.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.06667 | 0.1443 | 2.164 | reported 4.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 1.5 | 0.1443 | 0.0962 | reported 1.5 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.1443 | 0.0721 | reported 2.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.08333 | 0.1443 | 1.732 | reported 5.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.08333 | 0.1443 | 1.732 | reported 5.0 minutes→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

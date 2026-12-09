@@ -169,8 +169,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_t_half_beta | reference | pass | 4 | 3.889 | 0.9721 | reported 4.0 h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 4 | 3.889 | 0.9721 | reported 4.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 4 | 3.869 | 0.9671 | reported 4.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 4 | 3.869 | 0.9671 | reported 4.0 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 4.301 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 4.301 |  | the transcribed record carries no number for this value |
 

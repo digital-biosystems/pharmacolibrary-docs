@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;beta-Zearalenol&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_zearalenol/&quot;},{&quot;label&quot;:&quot;Qin_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BetaZearalenol_Qin2026_reference&quot;,&quot;label&quot;:&quot;Qin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BetaZearalenol_Qin2026_reference&quot;,&quot;label&quot;:&quot;Qin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # beta-Zearalenol — `BetaZearalenol_Qin2026_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> Simulated tmax (2.36 h) and terminal half-life (0.906 h) deviate substantially from reported values (1.0 h, 7.44 h), and ka was defaulted.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 2.36); the model does not reproduce the paper's terminal half-life (paper 7.44, model 1.72) (+3 more).
 
-<div class="pk-model-meta" hidden drug="beta-Zearalenol" model-id="BetaZearalenol_Qin2026_reference" status="needs_review" stale="false" population="male sheep" measured-compound="beta-Zearalenol (beta-ZOL)" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="beta-Zearalenol" model-id="BetaZearalenol_Qin2026_reference" status="rejected" stale="false" population="male sheep" measured-compound="beta-Zearalenol (beta-ZOL)" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransformation, Excretion, and Tissue Residue of Zearalenone-14-Glucoside in Male Sheep. Toxins 18(9) (2026).
@@ -35,7 +35,7 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 <figure class="pk-models-diagram"><img src="drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference/BetaZearalenol_Qin2026_reference.svg" alt="BetaZearalenol_Qin2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="t1_2z_beta_zearalenol_beta_zol t1_2_beta_zearalenol_beta_zol clm_f_beta_zearalenol_beta_zol vm_f_beta_zearalenol_beta_zol t1_2_beta_zearalenol_beta_zol_2"></div>
 
@@ -51,7 +51,7 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,11 +61,11 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 
 ### Reviewer guidance
 
-**Simulated tmax (2.36 h) and terminal half-life (0.906 h) deviate substantially from reported values (1.0 h, 7.44 h), and ka was defaulted.**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 2.36); the model does not reproduce the paper's terminal half-life (paper 7.44, model 1.72) (+3 more).**
 
-The model failed to reproduce the paper's reported tmax of 1.0 h, yielding a simulated value of 2.36 h, and a terminal half-life of 7.44 h, yielding 0.906 h. The absorption rate constant (ka) was left at library defaults because it was not reported, leading to invented absorption kinetics. These discrepancies indicate the model structure or parameters do not accurately reflect the pharmacokinetics observed in male sheep. Extracted — beta-Zearalenol (beta-ZOL): t1/2z 7.44 h, t1/2β 2.79 h, CLm/F 412 L·kg−1·h−1, Vm/F 1.04e+03 L·kg−1, t1/2α 2.63 h.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is beta zearalenol's own; they describe beta-Zearalenol (beta-ZOL). Extracted — beta-Zearalenol (beta-ZOL): t1/2z 7.44 h, t1/2β 2.79 h, CLm/F 412 L·kg−1·h−1, Vm/F 1.04e+03 L·kg−1, t1/2α 2.63 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -141,13 +141,14 @@ The model failed to reproduce the paper's reported tmax of 1.0 h, yielding a sim
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | beta_zearalenol (or metabolite) | paper about another drug |  | paper subject is not beta_zearalenol: the screen says the paper does not model this drug: The paper reports quantitative toxicokinetic parameters (T1/2, Cmax, AUC, Vz/F, Clearance) for beta-zearalenol as a major metabolite of the |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=beta-Zearalenol (beta-ZOL)) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | skipped |  |  |  | no structural disposition parameters in record |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 0.5 | 7.921e-07 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 154.8 | 7.921e-07 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 83.56 | 7.921e-07 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
@@ -157,18 +158,18 @@ The model failed to reproduce the paper's reported tmax of 1.0 h, yielding a sim
 | T1_cmax | reference | skipped | 20.25 | 7.921e-07 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 2.15 | 7.921e-07 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.01 | 7.921e-07 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 7.44 | 0.9059 | 0.1218 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 0.94 | 0.9059 | 0.9637 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.91 | 0.9059 | 0.3113 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.79 | 0.9059 | 0.3247 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.79 | 0.9059 | 0.3247 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.63 | 0.9059 | 0.3444 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 1.1 | 0.9059 | 0.8235 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 2.361 | 2.361 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 2.361 | 2.361 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 2.361 | 2.361 | h→SI vs simulated h |
-| T1_tmax | reference | pass | 3 | 2.361 | 0.7869 | h→SI vs simulated h |
-| T1_tmax | reference | pass | 3 | 2.361 | 0.7869 | h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 7.44 | 1.716 | 0.2306 | reported 7.44 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 0.94 | 1.716 | 1.825 | reported 0.94 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.91 | 1.716 | 0.5896 | reported 2.91 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.79 | 1.716 | 0.6149 | reported 2.79 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.79 | 1.716 | 0.6149 | reported 2.79 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.63 | 1.716 | 0.6523 | reported 2.63 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 1.1 | 1.716 | 1.56 | reported 1.1 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 2.361 | 2.361 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 2.361 | 2.361 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 2.361 | 2.361 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | pass | 3 | 2.361 | 0.7869 | reported 3.0 h→SI vs simulated h |
+| T1_tmax | reference | pass | 3 | 2.361 | 0.7869 | reported 3.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -180,62 +181,9 @@ The model failed to reproduce the paper's reported tmax of 1.0 h, yielding a sim
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference/BetaZearalenol_Qin2026_reference_modelica.zip" download>BetaZearalenol_Qin2026_reference_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference/BetaZearalenol_Qin2026_reference_fmi.zip" download>BetaZearalenol_Qin2026_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.3204 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.00014 | kg |
-| input | model | `Cl` | 0.008013 | m3/s |
-| input | model | `VdPerKg` | 1.037 | m3/kg |
-| input | model | `ka` | 0.0001389 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransformation, Excretion, and Tissue Residue of Zearalenone-14-Glucoside in Male Sheep. Toxins 18(9) (2026). [doi:10.3390/toxins18090364](https://doi.org/10.3390/toxins18090364)
-
-**This record:** Pharmacolibrary, model `BetaZearalenol_Qin2026_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference>
-
-```bibtex
-@misc{pharmacolibrary_BetaZearalenolQin2026reference,
-  title  = {{Pharmacolibrary model BetaZearalenol_Qin2026_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference},
-  note   = {Parameters from doi:10.3390/toxins18090364},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

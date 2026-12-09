@@ -21,7 +21,7 @@ It is given by parenteral administration, available as a solution or powder for 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cefodizime | parent | 584.669 | C20H20N6O7S4 | DrugBank | — | Boccazzi_1990, Dagrosa_1987, Schäfer-Korting_1986, el_1992 |
+| cefodizime | parent | 584.669 | C20H20N6O7S4 | DrugBank | — | Boccazzi_1990, Dagrosa_1987, Hirasawa_2022, Schäfer-Korting_1986, el_1992 |
 
 ## Start here
 
@@ -42,6 +42,7 @@ It is given by parenteral administration, available as a solution or powder for 
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Schäfer-Korting_1986_reference](drugs/drug_cefodizime/Cefodizime_SchferKorting1986_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Schäfer-Korting M et al., Cefodizime penetration into skin suctio…, European journal of clinica… (1986) | [10.1007/BF00541531](https://doi.org/10.1007/BF00541531) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Boccazzi_1990_reference](drugs/drug_cefodizime/Cefodizime_Boccazzi1990_reference.md) | — | 1-compartment (no model) | 2 | Boccazzi A et al., The pharmacokinetics of cefodizime in c…, The Journal of antimicrobia… (1990) | [10.1093/jac/26.suppl_c.83](https://doi.org/10.1093/jac/26.suppl_c.83) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17 — no SI value to build from</sub> | [Dagrosa_1987_reference](drugs/drug_cefodizime/Cefodizime_Dagrosa1987_reference.md) | — | 1-compartment (no model) | 5 | Dagrosa EE et al., Dose linearity and other pharmacokineti…, Clinical therapeutics (1987) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_choroid_plexus_v…</sub> | [Hirasawa_2022_nlmixr2lib_rat_pbpk](drugs/drug_cefodizime/Cefodizime_Hirasawa2022_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 | Hirasawa (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [el_1992_reference](drugs/drug_cefodizime/Cefodizime_el1992_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | el Touny M et al., Pharmacokinetics of cefodizime in patie…, Chemotherapy (1992) | [10.1159/000239001](https://doi.org/10.1159/000239001) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Conte_1994_reference](drugs/drug_cefodizime/Cefodizime_Conte1994_reference.md) | — | 1-compartment (no model) | 0 | Conte JE, Pharmacokinetics of cefodizime in volun…, Journal of clinical pharmac… (1994) | [10.1002/j.1552-4604.1994.tb01982.x](https://doi.org/10.1002/j.1552-4604.1994.tb01982.x) |
 
@@ -57,13 +58,13 @@ It is given by parenteral administration, available as a solution or powder for 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:15 | 3:25 | 4/1/0 | 0/0/0 | 0/0/0 | 48,569/36,795 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-10-07 11:15 | 3:25 | 5/1/0 | 0/0/0 | 0/0/0 | 48,569/36,795 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **records:** 6  ·  extracted 1  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

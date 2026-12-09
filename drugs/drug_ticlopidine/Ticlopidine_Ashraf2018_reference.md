@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'ticlopidine KI' 0.57 µM ≠ Q350; 'ketKA' 1.71 /hr ≠ Q95.
 
 <div class="pk-model-meta" hidden drug="ticlopidine" model-id="Ticlopidine_Ashraf2018_reference" status="needs_review" stale="false" population="healthy human volunteers" measured-compound="S-ketamine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -50,9 +50,13 @@ Muhammad Waqar Ashraf, Marko A. Peltoniemi, Pertti J. Neuvonen, Klaus T. Olkkola
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'ticlopidine KI' 0.57 µM ≠ Q350; 'ketKA' 1.71 /hr ≠ Q95.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ticlopidine: kel 18 /hr; S-ketamine: kabs 3.3 /hr.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ticlopidine, the second reading S‑ketamine; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -142,6 +146,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Aflatoxin B1&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/&quot;},{&quot;label&quot;:&quot;Feng_2025 \u00b7 cow&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AflatoxinB1_Fukayama1985_reference&quot;,&quot;label&quot;:&quot;Fukayama_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Plakas1991_reference&quot;,&quot;label&quot;:&quot;Plakas_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Qian2013_reference&quot;,&quot;label&quot;:&quot;Qian_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Qian2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Feng2025_cow&quot;,&quot;label&quot;:&quot;Feng_2025_cow&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AflatoxinB1_Feng2025_cow&quot;,&quot;label&quot;:&quot;Feng_2025_cow&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AflatoxinB1_Fukayama1985_reference&quot;,&quot;label&quot;:&quot;Fukayama_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Plakas1991_reference&quot;,&quot;label&quot;:&quot;Plakas_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Qian2013_reference&quot;,&quot;label&quot;:&quot;Qian_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Qian2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1.38, model 0.183); the model does not reproduce the paper's terminal half-life (paper 6.65, model 15.5).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.38, model 0.183); the model does not reproduce the paper's terminal half-life (paper 6.65, model 15.5) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Aflatoxin B1" model-id="AflatoxinB1_Feng2025_cow" status="needs_review" stale="false" population="male donkeys" measured-compound="Aflatoxin B1" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,13 +55,13 @@ Feng Y, Li M, Zheng Y, Qu H, Li P, Dong B et al. Toxicokinetics of a Single Oral
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1.38, model 0.183); the model does not reproduce the paper's terminal half-life (paper 6.65, model 15.5).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.38, model 0.183); the model does not reproduce the paper's terminal half-life (paper 6.65, model 15.5) (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (fe), so that value has no SI equivalent. Extracted — aflatoxin b1: fe 40 µg·kg−1·BW, Cmax 13.8 µg·L−1, tmax 0.58 h, t1/2z 15.5 h, AUC∞ 2.16 µg·L−1·h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on `parameters[afb1].parameter_id`: this record has Q44, the second reading Q87. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -150,22 +150,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Aflatoxin B1) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.9 (9 of 10 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.9 | cross-check contradicted by a second reader: verdict disputed; agreement 0.9 (9 of 10 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 15.6 | 0.9963 |  | unresolved concentration unit (exp 'µg·L−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.72 | 0.9963 |  | unresolved concentration unit (exp 'µg·L−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 15.6 | 0.9963 |  | unresolved concentration unit (exp 'µg·L−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.72 | 0.9963 |  | unresolved concentration unit (exp 'µg·L−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 15.6 | 0.9963 |  | unresolved concentration unit (exp 'µg·L−1', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 5.85 | 15.52 | 2.653 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.65 | 15.52 | 2.334 | h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5.85 | 15.52 | 2.653 | reported 5.85 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.65 | 15.52 | 2.334 | reported 6.65 h→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 6.24 | 15.52 |  | unresolved time unit 'µg·L−1' |
 | T1_t_half_terminal | reference | skipped | 11.24 | 15.52 |  | unresolved time unit 'µg·L−1' |
-| T1_t_half_terminal | reference | fail | 6.65 | 15.52 | 2.334 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.38 | 0.1833 | 0.1329 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.25 | 0.1833 | 0.0815 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.38 | 0.1833 | 0.1329 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.25 | 0.1833 | 0.0815 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.38 | 0.1833 | 0.1329 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.65 | 15.52 | 2.334 | reported 6.65 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.38 | 0.1833 | 0.1329 | reported 1.38 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.25 | 0.1833 | 0.0815 | reported 2.25 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.38 | 0.1833 | 0.1329 | reported 1.38 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.25 | 0.1833 | 0.0815 | reported 2.25 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.38 | 0.1833 | 0.1329 | reported 1.38 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

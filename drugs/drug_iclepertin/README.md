@@ -14,15 +14,35 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB19058">DrugBank DB19058</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| iclepertin | parent | 512.42 | C20H18F6N2O5S | DrugBank | — | Hanke_2026 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="no"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hanke_2026_nlmixr2lib](drugs/drug_iclepertin/Iclepertin_Hanke2026_nlmixr2lib.md) | — | 2-compartment (no model) | 7 | Hanke (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states mch1, mch2, mch3, mch4, erythrocytes1,…</sub> | [↳ nlmixr2lib_hemoglobin](drugs/drug_iclepertin/Iclepertin_Hanke2026_nlmixr2lib_hemoglobin.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hanke_2024_PAGE_2_MCH](drugs/drug_iclepertin/pd_Hanke_2024_PAGE_2_MCH.md) | mean corpuscular hemoglobin ← iclepertin · indirect response — drug inhibits the production of mean corpuscular hemoglobin | — | Nina Hanke et al., Population pharmacokinetic-pharmacodyna…, PAGE (2024) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=iclepertin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: SLC6A9 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +56,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:22 | 0:08 | 0/0/0 | 1/0/0 | 0/0/0 | 7,873/1,672 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:22 | 0:08 | 2/0/0 | 1/0/0 | 0/0/0 | 7,873/1,672 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

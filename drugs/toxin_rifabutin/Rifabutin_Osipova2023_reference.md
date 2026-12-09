@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Rifabutin&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/&quot;},{&quot;label&quot;:&quot;Osipova_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_2_weeks&quot;,&quot;label&quot;:&quot;Rawizza_2021_2_weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_2_weeks.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_4_weeks&quot;,&quot;label&quot;:&quot;Rawizza_2021_4_weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_4_weeks.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_8_weeks&quot;,&quot;label&quot;:&quot;Rawizza_2021_8_weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_8_weeks.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_median_iqr_a&quot;,&quot;label&quot;:&quot;Rawizza_2021_median_iqr_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_median_iqr_a.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Skinner1989_reference&quot;,&quot;label&quot;:&quot;Skinner_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Skinner1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Skinner1995_reference&quot;,&quot;label&quot;:&quot;Skinner_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Skinner1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Kawuma2023_reference&quot;,&quot;label&quot;:&quot;Kawuma_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Kawuma2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Osipova2023_reference&quot;,&quot;label&quot;:&quot;Osipova_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Osipova2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_4_weeks&quot;,&quot;label&quot;:&quot;Rawizza_2021_4_weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_4_weeks.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Skinner1995_reference&quot;,&quot;label&quot;:&quot;Skinner_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Skinner1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Kawuma2023_reference&quot;,&quot;label&quot;:&quot;Kawuma_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Kawuma2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Osipova2023_reference&quot;,&quot;label&quot;:&quot;Osipova_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Osipova2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_2_weeks&quot;,&quot;label&quot;:&quot;Rawizza_2021_2_weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_2_weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_8_weeks&quot;,&quot;label&quot;:&quot;Rawizza_2021_8_weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_8_weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Rawizza2021_median_iqr_a&quot;,&quot;label&quot;:&quot;Rawizza_2021_median_iqr_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Rawizza2021_median_iqr_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Skinner1989_reference&quot;,&quot;label&quot;:&quot;Skinner_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_rifabutin/Rifabutin_Skinner1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 2.02, model 1.87).
+> The model does not reproduce the paper's terminal half-life (paper 2.02, model 1.87); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Rifabutin" model-id="Rifabutin_Osipova2023_reference" status="needs_review" stale="false" population="rabbits (2.5 kg)" measured-compound="Rifabutin" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Osipova N, Budko A, Maksimenko O, Shipulo E, Vanchugova L, Chen W et al. Compari
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 2.02, model 1.87).**
+**The model does not reproduce the paper's terminal half-life (paper 2.02, model 1.87); t6_deviations.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — Albumin-stabilized rifabutin nanoparticles: kel 0.37 h−1, k12 0.91 h−1, k21 0.35 h−1; rifabutin: tlag 0.205 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -124,13 +124,14 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Rifabutin) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9942 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9942 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 30.5 | 0.9942 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 60.7 | 0.9942 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 2.02 | 1.875 | 0.9282 | →SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 31.11 | 1.875 | 0.0603 | →SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 32.5 | 1.875 | 0.0577 | →SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.02 | 1.875 | 0.9282 | reported 2.02 →SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 31.11 | 1.875 | 0.0603 | reported 31.11 →SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 32.5 | 1.875 | 0.0577 | reported 32.5 →SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -25,7 +25,7 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span> | [Ibarra_2016_PAGE_AChE](drugs/drug_naphthalophos/pd_Ibarra_2016_PAGE_AChE.md) | Acetylcholinesterase activity in red blood cells ← naphthalophos · indirect response — drug stimulates the loss of Acetylcholinesterase activity in red blood cells | — | Ibarra M et al., Pharmacokinetic characterization of nap…, PAGE (2016) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span> | [Ibarra_2016_PAGE_AChE](drugs/drug_naphthalophos/pd_Ibarra_2016_PAGE_AChE.md) | Acetylcholinesterase activity in red blood cells ← naphthalophos · indirect response — drug stimulates the loss of Acetylcholinesterase activity in red blood cells | — | Ibarra M et al., Pharmacokinetic characterization of nap…, PAGE (2016) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

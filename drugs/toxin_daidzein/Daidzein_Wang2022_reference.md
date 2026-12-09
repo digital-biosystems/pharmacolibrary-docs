@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Vmax parameters for daidzein metabolism carry mass units instead of rate constants, conflicting with kinetic requirements.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q305 unit h g ([time] * [mass]) vs 1 / [time]; Q1 unit μM ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q370 unit h g ([time] * [mass]) vs [length] ** 3 / [time].
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Wang2022_reference" status="rejected" stale="false" population="Human S-equol producers and nonproducers" measured-compound="Daidzein" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -56,11 +56,11 @@ Wang Q, Spenkelink B, Boonpawa R, Rietjens IMCM. Use of Physiologically Based Ph
 
 ### Reviewer guidance
 
-**Vmax parameters for daidzein metabolism carry mass units instead of rate constants, conflicting with kinetic requirements.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q305 unit h g ([time] * [mass]) vs 1 / [time]; Q1 unit μM ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q370 unit h g ([time] * [mass]) vs [length] ** 3 / [time].**
 
-The record lists Vmax for dihydrodaidzein with units of h g, dimensionally incompatible with a rate constant. Similarly, S-equol glucuronide formation parameters use min mg units where a rate is expected. Dimensional analysis confirms these mass-containing units conflict with the required reciprocal time dimensions. Extracted — DHD (dihydrodaidzein): kfm 0.35 h g, Km 1.69 μM, CLfm 207 h g; S-equol glucuronides: kfm 4.62 min mg, Km 20.3 μM, CLfm 0.23 min mg; O-DMA: kfm 0.024 h g, Km 6.24 μM.
+No model template covers this structure. None of the extracted parameters is daidzein's own; they describe DHD (dihydrodaidzein), S-equol glucuronides and O-DMA. Extracted — DHD (dihydrodaidzein): kfm 0.35 h g, Km 1.69 μM, CLfm 207 h g; S-equol glucuronides: kfm 4.62 min mg, Km 20.3 μM, CLfm 0.23 min mg; O-DMA: kfm 0.024 h g, Km 6.24 μM.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

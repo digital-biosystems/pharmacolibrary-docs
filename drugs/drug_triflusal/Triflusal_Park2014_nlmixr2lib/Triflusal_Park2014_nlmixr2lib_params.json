@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 600 mg oral (B01AC18)",
  "model_id": "Triflusal_Park2014_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.24815700000000002
+  "C_central": 0.24815700000000002
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 5.555555555555556e-08,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 30465.91272303102
+  "C_central": 30465.91272303102
  },
  "reference_peaks": {
-  "central.C": 0.05909702137852789
+  "C_central": 0.05909702137852789
  },
  "stop_time": 604800.0,
  "template": "PK_1C_enteral",

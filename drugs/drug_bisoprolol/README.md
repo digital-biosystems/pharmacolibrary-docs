@@ -111,7 +111,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 05:44 | 0:01 | 11/0/0 | 3/0/0 | 0/0/7 | 4,244/79 | einfracz / qwen3.8-27b | 28 | 32/8 | 14/14 | 0 |
+| 2026-12-08 04:07 | 0:01 | 11/0/0 | 3/0/0 | 0/0/7 | 1,581/89 | einfracz / qwen3.8-27b | 28 | 32/8 | 14/14 | 0 |
 
 ## Coverage
 
@@ -119,16 +119,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 31  ·  **relevant:** 8
 - **records:** 11  ·  extracted 0  ·  needs review 11  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Simitopoulos_2024_PAGE_2.pdf` | Antony Simitopoulos et al., Understanding the gastrointestinal abso…, PAGE (2024) | popPK | 7 |  |  | The study reports pharmacokinetic parameters (absorption duration tau, bioavailability F) for bisoprolol as one of eight drugs, but specific numeric values for bisoprolol are not explicitly listed in the text provided. |
-
-<sub>queue written 2026-12-07 05:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -144,9 +134,11 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Brodde_2003 | not_relevant | 0 | 0 | The paper is a general review of beta-blocker pharmacology and drug interactions, and does not report specific pharmacogenomic effects on bisoprolol PK/PD parameters. |
 | PGx | Chan_2021 | not_relevant | 0 | 0 | The study explicitly reports no significant effect of CYP2D6 or CYP3A5 polymorphisms on bisoprolol pharmacokinetics or pharmacodynamics. |
 | PD | Chaturvedi_2014 | not_relevant | 0 | 0 | This is a systematic review and meta-analysis of clinical trials, not a population pharmacodynamic modeling study; it reports aggregate treatment effects rather than estimated individual-level PD parameters or exposure-response relationships. |
+| popPK | Cheung_2009_PAGE | relevant | 4 | 4 | The study models bisoprolol in rats using a PBPK approach and provides tissue partition coefficients (Kp), but the evidence table only displays data for S-acebutolol; specific numeric PK parameters for bisoprolol are not explicitly listed in the provided text. |
 | popPK | Croixmarie_2025_PAGE | relevant | 10 | 0 | The paper describes a population PK model for bisoprolol (two-compartment with first-order absorption), but no numeric parameter values (CL, V, ka, etc.) are present in the provided abstract or evidence. |
 | popPK | Cullum_2023 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological analysis of receptor kinetics and does not report pharmacokinetic disposition parameters for bisoprolol. |
 | PD | Cullum_2023 | not_relevant | 1 | 2 | The paper reports in vitro kinetic pharmacology (concentration-response curves) in cell lines, not a population pharmacodynamic or exposure-response model in humans/animals. |
+| popPK | Frobel_2010_PAGE | relevant | 8 | 2 | The paper describes a PK model for bisoprolol but reports no specific numeric parameter values (CL, V, etc.) in the provided text. |
 | PGx | Fukao_2014 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of metoprolol, not bisoprolol. |
 | PGx | Gedde-Dahl_2022 | not_relevant | 0 | 0 | The study analyzes co-prescription rates of metoprolol and CYP2D6 inhibitors, using bisoprolol only as a control group for secular trends, and does not report pharmacokinetic or pharmacodynamic parameters for bisoprolol. |
 | PGx | Gosselin_2023 | not_relevant | 0 | 0 | The paper describes a multi-terminology server for information extraction and does not report specific pharmacogenomic effects on bisoprolol PK/PD parameters. |

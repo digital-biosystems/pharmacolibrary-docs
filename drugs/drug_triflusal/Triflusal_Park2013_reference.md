@@ -5,11 +5,11 @@
 
 # triflusal — `Triflusal_Park2013_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).
 
-<div class="pk-model-meta" hidden drug="triflusal" model-id="Triflusal_Park2013_reference" status="extracted" stale="false" population="healthy Korean male volunteers" measured-compound="2-hydroxy-4-trifluoromethyl benzoic acid" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="triflusal" model-id="Triflusal_Park2013_reference" status="model_quarantined" stale="false" population="healthy Korean male volunteers" measured-compound="2-hydroxy-4-trifluoromethyl benzoic acid" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Sung Min Park, Joomi Lee, Sook-Jin Seong, Jong Gwang Park, Jeong Ju Seo, Mi-Ri Gwon et al. Population pharmacokinetic/pharmacodynamic modeling for transformed binary effect data of triflusal in healthy Korean male volunteers. PAGE 22 (2013) (2013).
@@ -22,12 +22,14 @@ Sung Min Park, Joomi Lee, Sook-Jin Seong, Jong Gwang Park, Jeong Ju Seo, Mi-Ri G
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 3 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="clm_f_2_hydroxy_4_trifluoromethyl_benzoic_acid vm_f_2_hydroxy_4_trifluoromethyl_benzoic_acid kabs_2_hydroxy_4_trifluoromethyl_benzoic_acid"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +42,7 @@ Sung Min Park, Joomi Lee, Sook-Jin Seong, Jong Gwang Park, Jeong Ju Seo, Mi-Ri G
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +52,13 @@ Sung Min Park, Joomi Lee, Sook-Jin Seong, Jong Gwang Park, Jeong Ju Seo, Mi-Ri G
 
 ### Reviewer guidance
 
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — triflusal: CLm/F 0.19 L/h, Vm/F 8.31 L, kabs 0.34 h-1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 2-hydroxy-4-trifluoromethyl benzoic acid, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -117,6 +123,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Park_2013_PAGE:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.667 (6 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (6 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> Acetaminophen oral bioavailability (F) lacks a paper-specific value, and the model's simulated terminal half-life (2.03 h) contradicts the reported 11.5 min.
+> The model does not reproduce the paper's terminal half-life (paper 0.192, model 2.03); f use library defaults, not estimates from this paper (+3 more).
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Morse2022_reference" status="needs_review" stale="false" population="healthy adult volunteers" measured-compound="Acetaminophen" parameterization="mechanistic" topology="2C"></div>
 
@@ -64,13 +64,13 @@ Morse JD, Stanescu I, Atkinson HC, Anderson BJ. Population Pharmacokinetic Model
 
 ### Reviewer guidance
 
-**Acetaminophen oral bioavailability (F) lacks a paper-specific value, and the model's simulated terminal half-life (2.03 h) contradicts the reported 11.5 min.**
+**The model does not reproduce the paper's terminal half-life (paper 0.192, model 2.03); f use library defaults, not estimates from this paper (+3 more).**
 
-The bioavailability parameter F was not extracted from the text and was left at library defaults, meaning the simulated systemic exposure is unsupported by the source data. Simulating the reference subject yields a terminal half-life of 2.03 h, which is roughly ten times the paper's reported 11.5 min value. Additionally, the covariate effects on absorption half-life defined in the record were not exercised in the simulation. Extracted — acetaminophen: CL 3.79 L/h/70 kg, Q 10.5 L/h/70 kg, V1 6.05 L/70 kg, V2 4.37 L/70 kg, t1/2ka 26.7 min, tlag 6.66 min, FG 2.52 Suspension.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (FG), so that value has no SI equivalent. Extracted — acetaminophen: CL 3.79 L/h/70 kg, Q 10.5 L/h/70 kg, V1 6.05 L/70 kg, V2 4.37 L/70 kg, t1/2ka 26.7 min, tlag 6.66 min, FG 2.52 Suspension.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

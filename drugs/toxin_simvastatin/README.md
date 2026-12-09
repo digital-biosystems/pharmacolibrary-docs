@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Simvastatin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Simvastatin_Kumagai2020_simvastatin_tas_303_day_19&quot;,&quot;label&quot;:&quot;Kumagai_2020_simvastatin_tas_303_day_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Kumagai2020_simvastatin_tas_303_day_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Simvastatin_Wu2016_reference&quot;,&quot;label&quot;:&quot;Wu_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Wu2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Simvastatin_Kumagai2020_simvastatin_tas_303_day_19&quot;,&quot;label&quot;:&quot;Kumagai_2020_simvastatin_tas_303_day_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Kumagai2020_simvastatin_tas_303_day_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Simvastatin_Wu2016_reference&quot;,&quot;label&quot;:&quot;Wu_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Wu2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Simvastatin
 
@@ -40,12 +40,6 @@ Simvastatin is a lipid-lowering agent that is derived synthetically from the fer
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">100</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wu_2016 · V ·/kg</text><circle cx="259.2" cy="30.0" r="4" fill="#ef6c00"><title>Wu_2016 · V ·/kg: 39.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kumagai_2020 · V/F</text><circle cx="499.0" cy="46.0" r="4" fill="#ef6c00"><title>Kumagai_2020 · V/F: 4452 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
@@ -54,11 +48,11 @@ Simvastatin is a lipid-lowering agent that is derived synthetically from the fer
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/toxin_simvastatin/Simvastatin_Kumagai2020_reference.md) | — | 1-compartment (no model) | 8 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [↳ simvastatin_alone_day_1](drugs/toxin_simvastatin/Simvastatin_Kumagai2020_simvastatin_alone_day_1.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.95).">mouse</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Patel_2016_reference](drugs/toxin_simvastatin/Simvastatin_Patel2016_reference.md) | held back | 1-compartment, oral | 3 | Patel YT et al., Simvastatin Hydroxy Acid Fails to Attai…, Drug metabolism and disposi… (2016) | [10.1124/dmd.115.068445](https://doi.org/10.1124/dmd.115.068445) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [Wu_2016_reference](drugs/toxin_simvastatin/Simvastatin_Wu2016_reference.md) | ▶ model + simulator | retention, 1 pool | 4 | Wu K et al., Evaluation of the safety, pharmacokinet…, International journal of cl… (2016) | [10.5414/cp202565](https://doi.org/10.5414/cp202565) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chaturvedula_2014_reference](drugs/toxin_simvastatin/Simvastatin_Chaturvedula2014_reference.md) | — | 1-compartment (no model) | 0 | Chaturvedula A et al., Genetic algorithm guided population pha…, Journal of clinical pharmac… (2014) | [10.1002/jcph.176](https://doi.org/10.1002/jcph.176) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Morse_2026_reference](drugs/toxin_simvastatin/Simvastatin_Morse2026_reference.md) | — | 1-compartment (no model) | 0 | Morse BL et al., Verification of a Physiologically-based…, The AAPS journal (2026) | [10.1208/s12248-026-01299-8](https://doi.org/10.1208/s12248-026-01299-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ogungbenro_2019_between_subject_variability_bsvb_estimate_shrinkage](drugs/toxin_simvastatin/Simvastatin_Ogungbenro2019_between_subject_variability_bsvb.md) | — | 1-compartment (no model) | 0 | Ogungbenro K et al., A population pharmacokinetic model for…, European journal of clinica… (2019) | [10.1007/s00228-019-02697-y](https://doi.org/10.1007/s00228-019-02697-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ structural_model_estimatea](drugs/toxin_simvastatin/Simvastatin_Ogungbenro2019_structural_model_estimatea.md) | — | general linear (no model) | 2 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Wu_2016_reference](drugs/toxin_simvastatin/Simvastatin_Wu2016_reference.md) | ▶ model + simulator | retention, 1 pool | 4 | Wu K et al., Evaluation of the safety, pharmacokinet…, International journal of cl… (2016) | [10.5414/cp202565](https://doi.org/10.5414/cp202565) |
 
 ## Pharmacodynamics (PD)
 
@@ -124,13 +118,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 04:11 | 55:39 | 3/6/0 | 7/3/0 | 0/0/2 | 1,008,359/60,484 | einfracz / qwen3.8-flash-next | 49 | 3/38 | 49/0 | 0 |
+| 2026-11-19 04:11 | 55:39 | 2/7/0 | 7/3/0 | 0/0/2 | 1,008,359/60,484 | einfracz / qwen3.8-flash-next | 49 | 3/38 | 49/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1201 matched, 173 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 9  ·  extracted 0  ·  needs review 3  ·  rejected 6  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 2  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> L-DOPA's AUC∞ unit h/ml lacks mass, failing dimensional analysis and lacking SI conversion, causing rejection.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit h/ml ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="L-Dopa" model-id="LDopa_Nedorubov2019_reference" status="rejected" stale="false" population="male rabbits" measured-compound="L-DOPA" parameterization="mechanistic" topology="retention"></div>
 
@@ -59,11 +59,11 @@ Nedorubov AA, Pavlov AN, Pyatigorskaya NV, Brkich GE, Shabalina MM. Pharmacokine
 
 ### Reviewer guidance
 
-**L-DOPA's AUC∞ unit h/ml lacks mass, failing dimensional analysis and lacking SI conversion, causing rejection.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit h/ml ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The terminal half-life is recorded as 0.00 h, which is pharmacokinetically invalid. More critically, the AUC∞ parameter has the unit h/ml, missing the mass dimension required for concentration-time area units like ng×h/ml. This dimensional mismatch and the absence of a convertible SI unit prevent the parameter from being used in the model. Extracted — l dopa: t1/2z 0 h, tmax 1.06 h, Cmax 8.71 ng/ml, AUCt 7.56 ng × h/ml, AUC∞ 0.82 h/ml, MRT 0.0225 h, kel 0.227 h-1.
+A reported unit could not be converted (AUC∞), so that value has no SI equivalent. Extracted — l dopa: t1/2z 0 h, tmax 1.06 h, Cmax 8.71 ng/ml, AUCt 7.56 ng × h/ml, AUC∞ 0.82 h/ml, MRT 0.0225 h, kel 0.227 h-1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

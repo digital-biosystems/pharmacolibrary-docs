@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Dordaviprone_Jaiswal2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.38649900000000004
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.604111111111111e-06,
+  "F": 1.0,
+  "MM": 0.38649900000000004,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0020456571428571426,
+  "VdpPerKg": 0.0015001428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.3754444444444445e-06,
+  "k21": 4.3754444444444445e-06,
+  "ka": 0.0004388416666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5140.096166545782
+ },
+ "reference_peaks": {
+  "C_central": 0.000475750550529397
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

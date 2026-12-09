@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A07E&quot;,&quot;href&quot;:&quot;atc/A07E.md&quot;},{&quot;label&quot;:&quot;betamethasone&quot;,&quot;href&quot;:&quot;drugs/drug_betamethasone/&quot;},{&quot;label&quot;:&quot;Krzyzanski_2021_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Betamethasone_Krzyzanski2021v2_reference&quot;,&quot;label&quot;:&quot;Krzyzanski_2021_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Betamethasone_Schoenmakers2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Schoenmakers_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_betamethasone/Betamethasone_Schoenmakers2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Betamethasone_Krzyzanski2021v2_reference&quot;,&quot;label&quot;:&quot;Krzyzanski_2021_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -173,15 +173,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | pass | 6.69e-05 | 6.384e-05 | 0.9543 | reported 66.9 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | pass | 6.59e-05 | 6.384e-05 | 0.9688 | reported 65.9 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 3.58e-05 | 6.384e-05 | 1.783 | reported 35.8 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 7.5 | 3.844 | 0.5126 | reported 7.5 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.6 | 3.844 | 0.5058 | reported 7.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 14.9 | 3.844 | 0.258 | reported 14.9 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 18.7 | 3.844 | 0.2056 | reported 18.7 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 77.6 | 3.844 | 0.0495 | reported 77.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.74 | 3.844 | 5.195 | reported 0.74 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.57 | 3.844 | 6.745 | reported 0.57 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 109 | 3.844 | 0.0353 | reported 109.0 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 77.6 | 3.844 | 0.0495 | reported 77.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.5 | 3.841 | 0.5121 | reported 7.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.6 | 3.841 | 0.5054 | reported 7.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 14.9 | 3.841 | 0.2578 | reported 14.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 18.7 | 3.841 | 0.2054 | reported 18.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 77.6 | 3.841 | 0.0495 | reported 77.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.74 | 3.841 | 5.19 | reported 0.74 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.57 | 3.841 | 6.738 | reported 0.57 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 109 | 3.841 | 0.0352 | reported 109.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 77.6 | 3.841 | 0.0495 | reported 77.6 h→SI vs simulated h |
 | T1_tmax | reference | pass | 3.3 | 3.439 | 1.042 | reported 3.3 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2.2 | 3.439 | 1.563 | reported 2.2 h→SI vs simulated h |
 | T1_tmax | reference | pass | 2.8 | 3.439 | 1.228 | reported 2.8 h→SI vs simulated h |
@@ -204,10 +204,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_modelica.zip" download>Betamethasone_Krzyzanski2021v2_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_fmi.zip" download>Betamethasone_Krzyzanski2021v2_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_matlab.zip" download>Betamethasone_Krzyzanski2021v2_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_matlab.zip" download>Betamethasone_Krzyzanski2021v2_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_matlab_simbio.zip" download>Betamethasone_Krzyzanski2021v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_sbml.zip" download>Betamethasone_Krzyzanski2021v2_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_sbml.zip" download>Betamethasone_Krzyzanski2021v2_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_cellml.zip" download>Betamethasone_Krzyzanski2021v2_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_nlmixr2.zip" download>Betamethasone_Krzyzanski2021v2_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

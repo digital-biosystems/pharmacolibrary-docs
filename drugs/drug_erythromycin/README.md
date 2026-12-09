@@ -75,7 +75,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:36 | 0:02 | 1/5/0 | 6/0/0 | 0/0/0 | 1,223/66 | einfracz / qwen3.8-27b | 36 | 6/27 | 33/3 | 0 |
+| 2026-12-08 07:11 | 0:02 | 1/5/0 | 6/0/0 | 0/0/0 | 3,650/103 | einfracz / qwen3.8-27b | 36 | 6/27 | 33/3 | 0 |
 
 ## Coverage
 
@@ -83,16 +83,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 5  ·  **relevant:** 5
 - **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zheng_2016_ACoP_3.pdf` | Songmao Zheng et al., Development of an Integrated Population… (2016) | popPK | 5 |  |  | Study reports a population PK model for erythromycin but specific numeric parameter values (CL, V, ka) are not visible in the provided text or tables. |
-
-<sub>queue written 2026-12-08 00:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,11 +94,13 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Austin_1980 | relevant | 8 | 0 | The paper describes a human PK study of erythromycin using a two-compartment model and reports the existence of parameters like clearance and Vdss, but no specific numeric values are present in the provided abstract/text evidence. |
 | popPK | Bachmann_2004 | irrelevant | 0 | 0 | Erythromycin is used only as a probe substrate to measure CYP3A activity, not as the subject of a pharmacokinetic parameter extraction. |
 | popPK | Baker_2019 | irrelevant | 0 | 0 | The paper reports in-vitro antimicrobial susceptibility and synergy data for peptidomimetics with antibiotics, containing no pharmacokinetic disposition parameters. |
+| popPK | Bergstrand_2009_PAGE | irrelevant | 0 | 0 | Erythromycin is used as a probe drug to characterize gastric emptying, not as the subject of a PK study with reported disposition parameters. |
 | PGx | Berthou_1994 | not_relevant | 0 | 0 | The paper investigates the metabolism of toremifene, not erythromycin, and does not report pharmacogenomic effects on erythromycin PK/PD. |
 | popPK | Biagini_2006 | irrelevant | 0 | 0 | The study is an in vitro hepatotoxicity assessment measuring EC50 values, not a pharmacokinetic study reporting disposition parameters for erythromycin. |
 | popPK | Broad_2013 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic mechanism of erythromycin on motilin receptors in vitro and ex vivo, without reporting any pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Broad_2016 | irrelevant | 0 | 0 | This is an in-vitro pharmacological study focusing on receptor agonism and gastric contractions, with erythromycin serving only as a positive control for potency comparison, not for PK parameter determination. |
 | popPK | Carreras_2002 | irrelevant | 0 | 0 | The paper describes an in vitro receptor binding and activation assay for motilin receptor agonists, not a pharmacokinetic study of erythromycin disposition. |
+| popPK | Cicali_2018_ACoP | irrelevant | 1 | 0 | The paper is a mechanism-based PK/PD and pharmacovigilance analysis focused on macrolide resistance, providing no quantitative erythromycin population pharmacokinetic parameter estimates (CL, V, ka) and only citing a generic half-life value without associated volume or model data. |
 | popPK | Clarke_1993 | relevant | 8 | 0 | The study describes a pharmacokinetic model for erythromycin in calves, but no specific numeric parameter values (CL, V, Ka, etc.) are provided in the extracted evidence text. |
 | popPK | Clarke_1999 | irrelevant | 0 | 0 | The paper reports pharmacokinetic parameters for docetaxel, with erythromycin mentioned only as a CYP3A4 inhibitor/probe agent. |
 | PGx | Clarke_1999 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetics of docetaxel and mentions erythromycin only as a CYP3A4 inhibitor or in a functional phenotyping test, without reporting a genetic variant effect on erythromycin's PK/PD parameters. |
@@ -174,6 +166,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | NOVICK_1965 | not_relevant | 0 | 0 | The paper focuses on plasmid genetics in Staphylococcus aureus and mentions erythromycin resistance only as a plasmid determinant, with no data on human pharmacokinetics or pharmacodynamics. |
 | PGx | Nagao_2020 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (CBD inhibiting erythromycin metabolism) in rats, not a pharmacogenomic effect (gene variant impact) on erythromycin PK. |
 | popPK | Nduka_2017 | irrelevant | 1 | 0 | Erythromycin is used only as a probe substrate for CYP3A enzyme inhibition, not as the subject drug for pharmacokinetic parameter determination. |
+| popPK | Nielsen_2005_PAGE | irrelevant | 2 | 0 | The study is an in vitro time-kill experiment modeling bacterial population dynamics, not a pharmacokinetic study measuring erythromycin disposition parameters (CL, V, ka) in a biological system. |
+| popPK | Nielsen_2010_PAGE | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic time-kill curve analysis, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.) for erythromycin. |
 | popPK | Nielsen_2011 | irrelevant | 1 | 0 | The study is a computational/simulation-based PK/PD modeling paper that does not report original numeric pharmacokinetic parameters for erythromycin. |
 | popPK | Noedl_2001 | irrelevant | 0 | 0 | The study focuses on the in vitro antimalarial activity (EC50/EC90) of azithromycin, a derivative, and does not report pharmacokinetic disposition parameters for erythromycin. |
 | PGx | Ouwerkerk-Mahadevan_2016 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between simeprevir and erythromycin but does not investigate the effect of a gene variant or genotype on the pharmacokinetics or pharmacodynamics of erythromycin. |

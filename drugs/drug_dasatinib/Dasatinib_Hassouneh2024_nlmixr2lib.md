@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 8.4%, AUC 0.0%).
 
 <div class="pk-model-meta" hidden drug="dasatinib" model-id="Dasatinib_Hassouneh2024_nlmixr2lib" status="needs_review" stale="false" population="healthy Middle Eastern males" measured-compound="dasatinib" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -59,9 +59,13 @@ Hassouneh WB, Al-Ghazawi MA, Saleh MI, Najib N. Population Pharmacokinetics of D
 
 ### Reviewer guidance
 
+**nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 8.4%, AUC 0.0%).**
+
+Extracted — dasatinib: CL/F 273 L/h, V1/F 19 L, Q/F 64.6 L/h, V2/F 488 L, kabs 0.37 1/h.
+
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has dasatinib (SPRYCEL), the second reading dasatinib. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

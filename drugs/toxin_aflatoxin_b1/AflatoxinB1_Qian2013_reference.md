@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Aflatoxin B1&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/&quot;},{&quot;label&quot;:&quot;Qian_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AflatoxinB1_Fukayama1985_reference&quot;,&quot;label&quot;:&quot;Fukayama_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Plakas1991_reference&quot;,&quot;label&quot;:&quot;Plakas_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Qian2013_reference&quot;,&quot;label&quot;:&quot;Qian_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Qian2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AflatoxinB1_Feng2025_cow&quot;,&quot;label&quot;:&quot;Feng_2025_cow&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AflatoxinB1_Feng2025_cow&quot;,&quot;label&quot;:&quot;Feng_2025_cow&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Fukayama1985_reference&quot;,&quot;label&quot;:&quot;Fukayama_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Plakas1991_reference&quot;,&quot;label&quot;:&quot;Plakas_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Qian2013_reference&quot;,&quot;label&quot;:&quot;Qian_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Qian2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Aflatoxin B1 — `AflatoxinB1_Qian2013_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Aflatoxin B1" model-id="AflatoxinB1_Qian2013_reference" status="simulated" stale="false" population="male F344 rats" measured-compound="Aflatoxin B1-lysine adduct" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Aflatoxin B1" model-id="AflatoxinB1_Qian2013_reference" status="needs_review" stale="false" population="male F344 rats" measured-compound="Aflatoxin B1-lysine adduct" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Qian G, Tang L, Wang F, Guo X, Massey ME, Williams JH et al. Physiologically based toxicokinetics of serum aflatoxin B1-lysine adduct in F344 rats. Toxicology 303:147–151 (2013).
@@ -29,6 +31,8 @@ Qian G, Tang L, Wang F, Guo X, Massey ME, Williams JH et al. Physiologically bas
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_aflatoxin_b1_lysine_adduct"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Qian G, Tang L, Wang F, Guo X, Massey ME, Williams JH et al. Physiologically bas
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +53,13 @@ Qian G, Tang L, Wang F, Guo X, Massey ME, Williams JH et al. Physiologically bas
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is aflatoxin b1's own; they describe Aflatoxin B1-lysine adduct.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is aflatoxin b1's own; they describe Aflatoxin B1-lysine adduct. Extracted — Aflatoxin B1-lysine adduct: t1/2z 2.31 days.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of peaking at: this record has none, the second reading 4. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -125,14 +129,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=Aflatoxin B1-lysine adduct) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Aflatoxin B1-lysine adduct) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict partial; agreement 0.833 (5 of 6 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>

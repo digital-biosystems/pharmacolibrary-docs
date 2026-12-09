@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01B&quot;,&quot;href&quot;:&quot;atc/L01B.md&quot;},{&quot;label&quot;:&quot;raltitrexed&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Raltitrexed_Blair2004_nlmixr2lib&quot;,&quot;label&quot;:&quot;Blair_2004_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_raltitrexed/Raltitrexed_Blair2004_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # raltitrexed
 
@@ -22,9 +23,15 @@ Raltitrexed is an antimetabolite that interferes with folic acid metabolism for 
 |---|---|---|---|---|---|---|
 | raltitrexed | parent | 458.488 | C21H22N4O6S | DrugBank | [104758](https://pubchem.ncbi.nlm.nih.gov/compound/104758) | Blair_2004, Horton_2005, Widemann_1999 |
 
+## Start here
+
+> **Blair_2004_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Advanced solid tumours, predominantly colorectal cancer; also breast and ovarian cancers, n = 112. [Run it in the simulator](drugs/drug_raltitrexed/Raltitrexed_Blair2004_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_raltitrexed/Raltitrexed_Blair2004_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Blair_2004 · CL</text><circle cx="299.9" cy="30.0" r="4" fill="#ef6c00"><title>Blair_2004 · CL: 2.06 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Blair_2004 · CL</text><circle cx="299.9" cy="46.0" r="4" fill="#ef6c00"><title>Blair_2004 · CL: 2.06 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Horton_2005 · V</text><circle cx="323.1" cy="30.0" r="4" fill="#ef6c00"><title>Horton_2005 · V: 2.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Blair_2004 · V</text><circle cx="478.0" cy="46.0" r="4" fill="#ef6c00"><title>Blair_2004 · V: 6.65 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Blair_2004 · V</text><circle cx="478.0" cy="62.0" r="4" fill="#ef6c00"><title>Blair_2004 · V: 6.65 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Blair_2004 · CL</text><circle cx="299.9" cy="30.0" r="4" fill="#ef6c00"><title>Blair_2004 · CL: 2.06 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Blair_2004 · CL</text><circle cx="299.9" cy="46.0" r="4" fill="#ef6c00"><title>Blair_2004 · CL: 2.06 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Blair_2004 · CL</text><circle cx="331.7" cy="62.0" r="4" fill="#66bb6a"><title>Blair_2004 · CL: 2.54 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Horton_2005 · V</text><circle cx="256.5" cy="30.0" r="4" fill="#ef6c00"><title>Horton_2005 · V: 2.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Blair_2004 · V</text><circle cx="334.0" cy="46.0" r="4" fill="#ef6c00"><title>Blair_2004 · V: 6.65 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Blair_2004 · V</text><circle cx="334.0" cy="62.0" r="4" fill="#ef6c00"><title>Blair_2004 · V: 6.65 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Blair_2004 · V1</text><circle cx="377.5" cy="78.0" r="4" fill="#66bb6a"><title>Blair_2004 · V1: 11.79 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -32,11 +39,21 @@ Raltitrexed is an antimetabolite that interferes with folic acid metabolism for 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Blair_2004_model_validation](drugs/drug_raltitrexed/Raltitrexed_Blair2004_model_validation.md) | held back | 2-compartment, IV | 3 | Blair EY et al., Population pharmacokinetics of raltitre…, British journal of clinical… (2004) | [10.1111/j.1365-2125.2003.02050.x](https://doi.org/10.1111/j.1365-2125.2003.02050.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Blair_2004_nlmixr2lib](drugs/drug_raltitrexed/Raltitrexed_Blair2004_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Blair EY et al., Population pharmacokinetics of raltitre…, British journal of clinical… (2004) | [10.1111/j.1365-2125.2003.02050.x](https://doi.org/10.1111/j.1365-2125.2003.02050.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [↳ model_validation](drugs/drug_raltitrexed/Raltitrexed_Blair2004_model_validation.md) | held back | 2-compartment, IV | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [↳ total_cohort](drugs/drug_raltitrexed/Raltitrexed_Blair2004_total_cohort.md) | held back | 2-compartment, IV | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ model_development](drugs/drug_raltitrexed/Raltitrexed_Blair2004_model_development.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Horton_2005_reference](drugs/drug_raltitrexed/Raltitrexed_Horton2005_reference.md) | — | 1-compartment (no model) | 4 | Horton TM et al., Phase I trial and pharmacokinetic study…, Clinical cancer research :… (2005) | [10.1158/1078-0432.CCR-04-1676](https://doi.org/10.1158/1078-0432.CCR-04-1676) |
 | <span class="pk-rf" hidden data-species="monkey" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Widemann_1999_reference](drugs/drug_raltitrexed/Raltitrexed_Widemann1999_reference.md) | — | 1-compartment (no model) | 0 | Widemann BC et al., The plasma pharmacokinetics and cerebro…, Cancer chemotherapy and pha… (1999) | [10.1007/s002800051116](https://doi.org/10.1007/s002800051116) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=raltitrexed).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: FPGS (target), TYMS (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,32 +67,30 @@ Raltitrexed is an antimetabolite that interferes with folic acid metabolism for 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:18 | 1:05 | 3/2/0 | 0/0/0 | 0/0/0 | 60,216/9,026 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-08 07:46 | 0:01 | 4/2/0 | 0/0/0 | 0/0/0 | 4,007/107 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 5  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **records:** 6  ·  extracted 1  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Horton_2005.pdf` | Horton TM et al., Phase I trial and pharmacokinetic study…, Clinical cancer research :… (2005) | popPK | 10 | [10.1158/1078-0432.CCR-04-1676](https://doi.org/10.1158/1078-0432.CCR-04-1676) | [15756014](https://pubmed.ncbi.nlm.nih.gov/15756014) | The abstract explicitly reports quantitative PK parameters (clearance, volume of distribution, and half-lives) for raltitrexed in a two-compartment model. |
-| `Royer_2021.pdf` | Royer B et al., Exposure-response analysis of Raltitrex…, British journal of clinical… (2021) | popPK | 10 | [10.1111/bcp.14519](https://doi.org/10.1111/bcp.14519) | [32789966](https://pubmed.ncbi.nlm.nih.gov/32789966) | The paper describes a population PK model for raltitrexed with specific covariates and a threshold AUC value, but standard parameter estimates (CL, V, Q) are not fully listed in the provided text, likely residing in tables or figures not included. |
-| `Widemann_1999.pdf` | Widemann BC et al., The plasma pharmacokinetics and cerebro…, Cancer chemotherapy and pha… (1999) | popPK | 10 | [10.1007/s002800051116](https://doi.org/10.1007/s002800051116) | [10550563](https://pubmed.ncbi.nlm.nih.gov/10550563) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-life) and compartmental model details for raltitrexed in nonhuman primates. |
-| `Zhu_2019.pdf` | Zhu L et al., Hepatic Artery and Peripheral Vein Phar…, Current drug metabolism (2019) | popPK | 10 | [10.2174/1389200220666190618100847](https://doi.org/10.2174/1389200220666190618100847) | [31237202](https://pubmed.ncbi.nlm.nih.gov/31237202) | The study reports quantitative pharmacokinetic parameters (clearance and volumes of distribution) for raltitrexed in swine, with the specific values present in the abstract. |
+| `Blair_2004_PAGE.pdf` | E.Y.L. Blair et al., Pharmacokinetic-Pharmacodynamic Modelli…, PAGE (2004) | popPK | 10 |  |  | The study reports a population PK model with a specific numeric value for population mean clearance (2.5 +/- 0.2 L/h), but other standard parameters like volume and clearance variability are not explicitly listed in the text. |
 
-<sub>queue written 2026-10-07 17:17 UTC</sub>
+<sub>queue written 2026-12-08 07:46 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Blair_2004_PAGE | relevant | 10 | 4 | The study reports a population PK model with a specific numeric value for population mean clearance (2.5 +/- 0.2 L/h), but other standard parameters like volume and clearance variability are not explicitly listed in the text. |
 | popPK | Clarke_2000 | irrelevant | 4 | 4 | This is a review article that summarizes findings from multiple primary studies rather than reporting original experimental data, although it cites specific values like clearance (2.4 L/h) and half-life (260 h). |
 | popPK | Ferrero_2002 | irrelevant | 2 | 0 | While the study reports on raltitrexed pharmacokinetics, the provided evidence mentions only qualitative findings regarding AUC and toxicity relationships, lacking specific quantitative disposition parameters (CL, V, t1/2) or compartmental model values. |
 | popPK | Royer_2021 | relevant | 10 | 4 | The paper describes a population PK model for raltitrexed with specific covariates and a threshold AUC value, but standard parameter estimates (CL, V, Q) are not fully listed in the provided text, likely residing in tables or figures not included. |

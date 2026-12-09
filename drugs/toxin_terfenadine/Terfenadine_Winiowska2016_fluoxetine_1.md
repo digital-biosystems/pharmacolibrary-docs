@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Terfenadine&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/&quot;},{&quot;label&quot;:&quot;Wi\u015bniowska_2016 \u00b7 fluoxetine_1&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terfenadine_Simons1987_reference&quot;,&quot;label&quot;:&quot;Simons_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1987_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terfenadine_Simons1990_reference&quot;,&quot;label&quot;:&quot;Simons_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terfenadine_Simons1987_reference&quot;,&quot;label&quot;:&quot;Simons_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terfenadine_Simons1990_reference&quot;,&quot;label&quot;:&quot;Simons_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Terfenadine record rejected because only summary statistics Cmax and AUClast are present, lacking kinetic parameters like clearance or volume.
 
 <div class="pk-model-meta" hidden drug="Terfenadine" model-id="Terfenadine_Winiowska2016_fluoxetine_1" status="rejected" stale="false" population="virtual trials mimicking clinical studies" measured-compound="Terfenadine" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Wiśniowska B, Polak S. The Role of Interaction Model in Simulation of Drug Inte
 
 ### Reviewer guidance
 
+**Terfenadine record rejected because only summary statistics Cmax and AUClast are present, lacking kinetic parameters like clearance or volume.**
+
+The record lists Cmax (2 ng/ml) and AUClast (24.6 ng x h/ml) but excludes rate constants, volumes, or clearances. Consequently, the model structure cannot support pharmacokinetic simulation. A secondary issue notes a unit conversion gap for AUClast. Extracted — terfenadine: Cmax 2 ng/ml, AUClast 24.6 ng x h/ml.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auca [ng x h/ml]].parameter_id`: this record has Q74, the second reading Q88. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

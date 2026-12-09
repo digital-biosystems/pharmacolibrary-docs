@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;filgrastim&quot;,&quot;href&quot;:&quot;drugs/drug_filgrastim/&quot;},{&quot;label&quot;:&quot;Jiang_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Filgrastim_Nikravesh2022_reference&quot;,&quot;label&quot;:&quot;Nikravesh_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_filgrastim/Filgrastim_Nikravesh2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Filgrastim_Krzyzanski2009_reference&quot;,&quot;label&quot;:&quot;Krzyzanski_2009_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_filgrastim/Filgrastim_Krzyzanski2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Filgrastim_Nikravesh2022_reference&quot;,&quot;label&quot;:&quot;Nikravesh_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_filgrastim/Filgrastim_Nikravesh2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Krzyzanski_2009_PAGE_ANC&quot;,&quot;label&quot;:&quot;Krzyzanski_2009_PAGE \u00b7 ANC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_filgrastim/pd_Krzyzanski_2009_PAGE_ANC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # filgrastim — `Filgrastim_Jiang2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:08 UTC (Needs review), but the paper was screened again on 2026-10-06 22:48 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, precursor1, precursor2, circ (+1 more).
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, precursor1, precursor2, circ (+1 more).
 
-<div class="pk-model-meta" hidden drug="filgrastim" model-id="Filgrastim_Jiang2025_nlmixr2lib" status="needs_review" stale="true" population="healthy adults" measured-compound="filgrastim" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="filgrastim" model-id="Filgrastim_Jiang2025_nlmixr2lib" status="needs_review" stale="false" population="healthy adults" measured-compound="filgrastim" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Jiang X, Cha JS, Jin BH, Kim CO, Chae D. Population Pharmacokinetic-Pharmacodynamic Modeling of Granulocyte Colony-Stimulating Factor to Optimize Dosing and Timing for CD34. Clinical and translational science 18(1):e70121 (2025).
@@ -37,7 +37,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.846). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.846). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

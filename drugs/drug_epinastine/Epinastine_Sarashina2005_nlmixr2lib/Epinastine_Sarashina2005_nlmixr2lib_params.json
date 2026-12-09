@@ -1,0 +1,47 @@
+{
+ "dose_source": "library default",
+ "model_id": "Epinastine_Sarashina2005_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2493104
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Sarashina_2005:discussion_prose",
+    "value_si": 0.67
+   },
+   {
+    "source": "Sarashina_2005:discussion_prose",
+    "value_si": 0.82
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.9377472222222223e-05,
+  "F": 1.0,
+  "MM": 0.2493104,
+  "Tlag": 0.0,
+  "VdPerKg": 0.006040528571428572,
+  "VdpPerKg": 0.0064571428571428575,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.555555555555555e-06,
+  "k21": 9.555555555555555e-06,
+  "ka": 0.00032777777777777775,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6515.139898921228
+ },
+ "reference_peaks": {
+  "C_central": 0.0001570785383906815
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

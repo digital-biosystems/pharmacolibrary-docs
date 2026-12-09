@@ -98,7 +98,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:08 | 0:01 | 7/1/0 | 1/0/0 | 0/0/5 | 1,239/93 | einfracz / qwen3.8-27b | 16 | 2/16 | 13/3 | 0 |
+| 2026-12-08 10:03 | 0:00 | 7/1/0 | 1/0/0 | 0/0/5 | 796/65 | einfracz / qwen3.8-27b | 16 | 2/16 | 13/3 | 0 |
 
 ## Coverage
 
@@ -109,11 +109,10 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jiang_2015_ACoP.pdf` | Yu Jiang et al., Population Pharmacokinetics of Ethanol… (2015) | popPK | 10 |  |  | The paper describes a population PK study for ethanol but is an abstract that reports only qualitative findings and relative changes (e.g., 19% higher Vmax) without providing the actual numeric parameter estimates (CL, V, Vmax, etc.) or including tables/figures with the data. |
 | `Holford_1997.pdf` | Holford NH, Complex PK/PD models--an alcoholic expe…, International journal of cl… (1997) | pd | 5 |  | [9352397](https://www.ncbi.nlm.nih.gov/pubmed/9352397) | metadata signals extractable PD data (PK/PD) |
 | `Honoré_2014.pdf` | Honoré PM et al., What do we know about steroids metaboli…, Blood purification (2014) | pd | 5 | [10.1159/000368390](https://doi.org/10.1159/000368390) | [25471548](https://www.ncbi.nlm.nih.gov/pubmed/25471548) | metadata signals extractable PD data (PK/PD) |
 | `Grasmäder_2004.pdf` | Grasmäder K et al., Population pharmacokinetic analysis of…, European journal of clinica… (2004) | pgx | 8 | [10.1007/s00228-004-0737-0](https://doi.org/10.1007/s00228-004-0737-0) | [15289959](https://www.ncbi.nlm.nih.gov/pubmed/15289959) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
@@ -129,7 +128,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Nakamura_2011.pdf` | Nakamura S et al., Ipso substitution of bisphenol A cataly…, Toxicology letters (2011) | pgx | 5 | [10.1016/j.toxlet.2011.03.010](https://doi.org/10.1016/j.toxlet.2011.03.010) | [21402134](https://www.ncbi.nlm.nih.gov/pubmed/21402134) | metadata signals extractable PGX data (CYP3A4) |
 | `Sam_2011.pdf` | Sam WJ et al., Associations of ABCB1 3435C&gt;T and IL-10…, Transplantation (2011) | pgx | 5 | [10.1097/TP.0b013e3182384ae2](https://doi.org/10.1097/TP.0b013e3182384ae2) | [22094953](https://www.ncbi.nlm.nih.gov/pubmed/22094953) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-12-07 22:08 UTC</sub>
+<sub>queue written 2026-12-08 10:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -140,6 +139,9 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Bean_2000 | not_relevant | 0 | 0 | The paper focuses on the association between alcohol use and HIV therapy outcomes, not on how genetic variants affect the PK or PD of ethanol. |
 | popPK | Bergmann_2012 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of prednisolone and prednisone, not ethanol. |
 | PGx | Boniforti_1979 | not_relevant | 0 | 0 | The paper focuses on using gas-liquid chromatography to identify anaerobic bacteria, not on the pharmacokinetics or pharmacogenomics of ethanol. |
+| popPK | Breilh_1995_PAGE_2 | relevant | 10 | 0 | The paper is a population pharmacokinetic study of ethanol, but the specific numeric parameter values (KM, Vm, etc.) are not provided in the text, which only states they are close to literature values. |
+| PGx | Breilh_1995_PAGE_2 | not_relevant | 2 | 0 | The study explicitly states that the ADH3 genotype did not explain variability in pharmacokinetic parameters (Km, Vm), reporting a null result. |
+| popPK | Breilh_1995_PAGE_3 | irrelevant | 3 | 0 | The text describes the study of optimal sampling strategies and model validation but does not report any specific quantitative PK parameter values (CL, V, etc.) for ethanol. |
 | popPK | Brosnan_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of L-carvone, and ethanol is only mentioned as a solvent in the formulation, not as the subject drug. |
 | PGx | Busto_2000 | not_relevant | 5 | 2 | The text is a title without body content, so specific PK/PD parameters or quantitative effect sizes for ethanol cannot be assessed. |
 | PGx | Całka_2022 | not_relevant | 0 | 0 | The study investigates the association between ADH7 SNPs and the risk of alcohol abuse (a behavioral outcome), not the effect of these variants on ethanol pharmacokinetic or pharmacodynamic parameters. |

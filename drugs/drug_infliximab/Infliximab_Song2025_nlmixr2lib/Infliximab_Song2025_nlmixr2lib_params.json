@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Infliximab_Song2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.034194444444445e-09,
+  "F": 0.667,
+  "Tlag": 0.0,
+  "VdPerKg": 2.6714285714285715e-05,
+  "VdpPerKg": 2.8e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 6.932861111111111e-09,
+  "k21": 6.932861111111111e-09,
+  "ka": 9.606472222222222e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 576923.4468937876
+ },
+ "reference_peaks": {
+  "C_central": 0.004302523544600199
+ },
+ "stop_time": 4233600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

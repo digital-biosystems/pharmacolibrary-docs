@@ -51,7 +51,7 @@ Simon N, Moirand R, Dematteis M, Bordet R, Deplanque D, Rolland B. Full-Profile 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -116,7 +116,8 @@ Simon N, Moirand R, Dematteis M, Bordet R, Deplanque D, Rolland B. Full-Profile 
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 5 | 4.35 | 0.87 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 5 | 4.35 | 0.87 | reported 5.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

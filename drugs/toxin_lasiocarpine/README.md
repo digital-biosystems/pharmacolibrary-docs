@@ -37,7 +37,7 @@ Lasiocarpine is a pyrrolizidine alkaloid that is found in the seeds of Heliotrop
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2020_MN](drugs/toxin_lasiocarpine/pd_Li_2020_MN.md) | micronuclei ← lasiocarpine · stimulation effect | — | Li X et al., Evaluation of pyrrolizidine alkaloid-in…, Food and chemical toxicolog… (2020) | [10.1016/j.fct.2020.111662](https://doi.org/10.1016/j.fct.2020.111662) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">in vitro</span> | [Li_2020_MN](drugs/toxin_lasiocarpine/pd_Li_2020_MN.md) | micronuclei ← lasiocarpine · stimulation effect | — | Li X et al., Evaluation of pyrrolizidine alkaloid-in…, Food and chemical toxicolog… (2020) | [10.1016/j.fct.2020.111662](https://doi.org/10.1016/j.fct.2020.111662) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

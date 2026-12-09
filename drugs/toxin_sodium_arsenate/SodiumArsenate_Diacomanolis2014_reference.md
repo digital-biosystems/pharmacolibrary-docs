@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax).
+> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Sodium arsenate" model-id="SodiumArsenate_Diacomanolis2014_reference" status="needs_review" stale="false" population="rats" measured-compound="Arsenic" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Diacomanolis V, Noller BN, Ng JC. Bioavailability and pharmacokinetics of arseni
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax).**
+**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is sodium arsenate's own; they describe Arsenic. Extracted — Arsenic: t1/2z 64.3 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -146,33 +146,34 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Arsenic) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 620 | 0.9991 |  | unresolved concentration unit (exp 'ng mL À1', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9991 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 64.34 | 64.34 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 64.34 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 1200 | 64.34 | 0.0536 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1300 | 64.34 | 0.0495 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | fail | 1464 | 0.1833 | 0.0001 | day→SI vs simulated h |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9991 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 64.34 | 64.34 | 1 | reported 64.34 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 64.34 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 1200 | 64.34 | 0.0536 | reported 1200.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1300 | 64.34 | 0.0495 | reported 1300.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1464 | 0.1833 | 0.0001 | reported 61.0 day→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

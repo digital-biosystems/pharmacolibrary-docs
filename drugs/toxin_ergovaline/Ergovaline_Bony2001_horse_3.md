@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.947, model 0.0349).
+> The model does not reproduce the paper's terminal half-life (paper 0.947, model 0.0379).
 
 <div class="pk-model-meta" hidden drug="Ergovaline" model-id="Ergovaline_Bony2001_horse_3" status="needs_review" stale="false" population="four gelding horses" measured-compound="Ergovaline" parameterization="mechanistic" topology="1C"></div>
 
@@ -66,7 +66,7 @@ Bony S, Durix A, Leblond A, Jaussaud P. Toxicokinetics of ergovaline in the hors
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.947, model 0.0349).**
+**The model does not reproduce the paper's terminal half-life (paper 0.947, model 0.0379).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (A1, A2, A3 and equation variable), so that value has no SI equivalent. Extracted — ergovaline: λ1 1.29 per min, λ2 0.15 per min, λ3 0.015 per min, A1 161 ng/mL, A2 9.17 ng/mL, A3 7.28 ng/mL, t1/2z 44.6 min, CL 0.026 L/min·kg, … (+3).
 
@@ -140,8 +140,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_t_half_beta | reference | fail | 0.9472 | 0.03492 | 0.0369 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped | 56.83 | 0.03492 |  | unresolved time unit '(min)' |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | fail | 0.9472 | 0.03786 | 0.04 | reported 56.83 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped | 56.83 | 0.03786 |  | unresolved time unit '(min)' |
 
 <details class="legend">
 <summary>Validation definitions</summary>

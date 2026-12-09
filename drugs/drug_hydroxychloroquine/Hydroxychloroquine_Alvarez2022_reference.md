@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 960, model 2.28); q1 use library defaults, not estimates from this paper (+3 more).
+> The model does not reproduce the paper's terminal half-life (paper 960, model 0.609); q1 use library defaults, not estimates from this paper (+3 more).
 
 <div class="pk-model-meta" hidden drug="hydroxychloroquine" model-id="Hydroxychloroquine_Alvarez2022_reference" status="needs_review" stale="false" population="hospitalized COVID-19 patients" measured-compound="hydroxychloroquine" parameterization="apparent" topology="general_linear"></div>
 
@@ -60,7 +60,7 @@ Alvarez JC, Davido B, Moine P, Etting I, Annane D, Larabi IA et al. Population P
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 960, model 2.28); q1 use library defaults, not estimates from this paper (+3 more).**
+**The model does not reproduce the paper's terminal half-life (paper 960, model 0.609); q1 use library defaults, not estimates from this paper (+3 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — hydroxychloroquine: tlag 0.389 h, kabs 1.15 1/h, CL/F 5.6 L/h, V2/F 1.85e+03 L; desethylchloroquine: CLfm 4.99 L/h, CL 49.8 L/h; desethylhydroxychloroquine: CLfm 9.63 L/h, CL 8.89 L/h; didesethylchloroquine: CLfm 1.84 L/h, CL 11.6 L/h.
 
@@ -207,7 +207,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.333 (8 of 24 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (8 of 24 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | fail | 960 | 2.282 | 0.0024 | reported 40.0 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 960 | 0.609 | 0.0006 | reported 40.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 6.45e-07, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 6.45e-07, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh" status="needs_review" stale="false" population="Healthy Adult Subjects" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ Albrecht D, Iwashima M, Dillon D, Harris S, Levy J. A Phase 1, Randomized, Open-
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 6.45e-07, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 6.45e-07, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.183) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is dihydroergotamine's own; they describe 8'-OH-DHE. Extracted — 8'-OH-DHE: Cmax 69 pg/mL, AUClast 726 h × pg/mL, tmax 1 h, t1/2z 17 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -128,20 +128,21 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Dihydroergotamine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 6.45e-07 | 0.9966 | 1.545e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.244e-06 | 0.9966 | 8.011e+05 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.87e-06 | 0.9966 | 5.329e+05 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.175e-06 | 0.9966 | 4.582e+05 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.368e-06 | 0.9966 | 2.959e+05 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.61e-07 | 0.9966 | 1.037e+06 | pg/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 6.45e-07 | 0.9966 | 1.545e+06 | reported 645.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.244e-06 | 0.9966 | 8.011e+05 | reported 1244.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.87e-06 | 0.9966 | 5.329e+05 | reported 1870.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.175e-06 | 0.9966 | 4.582e+05 | reported 2175.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.368e-06 | 0.9966 | 2.959e+05 | reported 3368.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.61e-07 | 0.9966 | 1.037e+06 | reported 961.0 pg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 41 | 0.9966 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 76 | 0.9966 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 61 | 0.9966 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 283 | 0.9966 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_tmax | reference | fail | 0.5 | 0.1833 | 0.3667 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 0.25 | 0.1833 | 0.7333 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.1833 | 0.3667 | reported 30.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.25 | 0.1833 | 0.7333 | reported 15.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 60.0 minutes→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -159,11 +160,11 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_modelica.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_fmi.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_matlab.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_matlab.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_sbml.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_cellml.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_sbml.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_cellml.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh/Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_nlmixr2.zip" download>Dihydroergotamine_Albrecht2020_mean_standard_deviation_im_dh_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

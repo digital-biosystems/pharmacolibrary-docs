@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Apigenin’s reported clearance of 1.95 ml/h was judged outside the physiological window, consistent with a unit or scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Gradolatto2005_reference" status="rejected" stale="false" population="immature and mature female and male rats" measured-compound="Apigenin (radiolabeled" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -55,11 +55,11 @@ Gradolatto A, Basly JP, Berges R, Teyssier C, Chagnon MC, Siess MH et al. Pharma
 
 ### Reviewer guidance
 
-**Apigenin’s reported clearance of 1.95 ml/h was judged outside the physiological window, consistent with a unit or scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record reports apigenin clearance of 1.95 ml/h and distribution volume of 259 ml; the clearance/volume magnitude was judged implausible. Only the abstract was read, so its summary statistics stood in for a fitted model. Extracted — Apigenin (radiolabeled: t1/2z 91.8 h, V 259 ml, CL 1.95 ml/h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is apigenin's own; they describe Apigenin (radiolabeled. Extracted — Apigenin (radiolabeled: t1/2z 91.8 h, V 259 ml, CL 1.95 ml/h.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

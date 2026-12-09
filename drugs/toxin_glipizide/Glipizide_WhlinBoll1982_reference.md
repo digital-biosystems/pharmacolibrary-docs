@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Glipizide&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/&quot;},{&quot;label&quot;:&quot;W\u00e5hlin-Boll_1982 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Glipizide_Jaber1996_reference&quot;,&quot;label&quot;:&quot;Jaber_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Jaber1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Kradjan1989_reference&quot;,&quot;label&quot;:&quot;Kradjan_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Kradjan1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Pani2014_reference&quot;,&quot;label&quot;:&quot;Pani_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Pani2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Urbanova2015_reference&quot;,&quot;label&quot;:&quot;Urbanova_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Urbanova2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_WhlinBoll1982_reference&quot;,&quot;label&quot;:&quot;W\u00e5hlin-Boll_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Glipizide_Badran2022_glp_cs_dl1_tdf&quot;,&quot;label&quot;:&quot;Badran_2022_glp_cs_dl1_tdf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_glp_cs_dl1_tdf.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_glp_cs_dl3_tdf&quot;,&quot;label&quot;:&quot;Badran_2022_glp_cs_dl3_tdf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_glp_cs_dl3_tdf.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_glp_tdf&quot;,&quot;label&quot;:&quot;Badran_2022_glp_tdf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_glp_tdf.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_oral_glp&quot;,&quot;label&quot;:&quot;Badran_2022_oral_glp&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_oral_glp.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Niemi2001_reference&quot;,&quot;label&quot;:&quot;Niemi_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Niemi2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Qi2025_glipizide_after_bbr_intervention&quot;,&quot;label&quot;:&quot;Qi_2025_glipizide_after_bbr_intervention&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Qi2025_glipizide_after_bbr_intervention.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Qi2025_glipizide_alone&quot;,&quot;label&quot;:&quot;Qi_2025_glipizide_alone&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Qi2025_glipizide_alone.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Schmidt1973_reference&quot;,&quot;label&quot;:&quot;Schmidt_1973_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Schmidt1973_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Glipizide_Jaber1996_reference&quot;,&quot;label&quot;:&quot;Jaber_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Jaber1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Urbanova2015_reference&quot;,&quot;label&quot;:&quot;Urbanova_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Urbanova2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_glp_cs_dl1_tdf&quot;,&quot;label&quot;:&quot;Badran_2022_glp_cs_dl1_tdf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_glp_cs_dl1_tdf.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_glp_cs_dl3_tdf&quot;,&quot;label&quot;:&quot;Badran_2022_glp_cs_dl3_tdf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_glp_cs_dl3_tdf.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_glp_tdf&quot;,&quot;label&quot;:&quot;Badran_2022_glp_tdf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_glp_tdf.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Badran2022_oral_glp&quot;,&quot;label&quot;:&quot;Badran_2022_oral_glp&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Badran2022_oral_glp.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Kradjan1989_reference&quot;,&quot;label&quot;:&quot;Kradjan_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Kradjan1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Niemi2001_reference&quot;,&quot;label&quot;:&quot;Niemi_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Niemi2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Pani2014_reference&quot;,&quot;label&quot;:&quot;Pani_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Pani2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Qi2025_glipizide_after_bbr_intervention&quot;,&quot;label&quot;:&quot;Qi_2025_glipizide_after_bbr_intervention&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Qi2025_glipizide_after_bbr_intervention.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Qi2025_glipizide_alone&quot;,&quot;label&quot;:&quot;Qi_2025_glipizide_alone&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Qi2025_glipizide_alone.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_Schmidt1973_reference&quot;,&quot;label&quot;:&quot;Schmidt_1973_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_Schmidt1973_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glipizide_WhlinBoll1982_reference&quot;,&quot;label&quot;:&quot;W\u00e5hlin-Boll_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Glipizide — `Glipizide_WhlinBoll1982_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Glipizide" model-id="Glipizide_WhlinBoll1982_reference" status="simulated" stale="false" population="type 2 diabetics" measured-compound="Glipizide" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="Glipizide" model-id="Glipizide_WhlinBoll1982_reference" status="needs_review" stale="false" population="type 2 diabetics" measured-compound="Glipizide" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Wåhlin-Boll E, Almér LO, Melander A. Bioavailability, pharmacokinetics and effects of glipizide in type 2 diabetics. Clinical pharmacokinetics 7(4):363–372 (1982).
@@ -25,6 +27,8 @@ Wåhlin-Boll E, Almér LO, Melander A. Bioavailability, pharmacokinetics and eff
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="vss_glipizide t1_2z_glipizide fg_glipizide"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Wåhlin-Boll E, Almér LO, Melander A. Bioavailability, pharmacokinetics and eff
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +51,13 @@ Wåhlin-Boll E, Almér LO, Melander A. Bioavailability, pharmacokinetics and eff
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — glipizide: Vss 10 L, t1/2z 2 hours, FG 100.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on `parameters[elimination half-life].value`: this record has 2, the second reading 3. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -124,14 +128,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=Glipizide) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Glipizide) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.875 (7 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | cross-check contradicted by a second reader: verdict disputed; agreement 0.875 (7 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -147,13 +152,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_modelica.zip" download>Glipizide_WhlinBoll1982_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_modelica.zip" download>Glipizide_WhlinBoll1982_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_fmi.zip" download>Glipizide_WhlinBoll1982_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_matlab.zip" download>Glipizide_WhlinBoll1982_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_matlab.zip" download>Glipizide_WhlinBoll1982_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_sbml.zip" download>Glipizide_WhlinBoll1982_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_cellml.zip" download>Glipizide_WhlinBoll1982_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_sbml.zip" download>Glipizide_WhlinBoll1982_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_cellml.zip" download>Glipizide_WhlinBoll1982_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_glipizide/Glipizide_WhlinBoll1982_reference/Glipizide_WhlinBoll1982_reference_nlmixr2.zip" download>Glipizide_WhlinBoll1982_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

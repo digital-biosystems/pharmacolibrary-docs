@@ -20,13 +20,15 @@ Bumetanide is a loop diuretic that reduces fluid retention in conditions such as
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| bumetanide | parent | 364.416 | C17H20N2O5S | DrugBank | [2471](https://pubchem.ncbi.nlm.nih.gov/compound/2471) | Pentikäinen_1985 |
+| bumetanide | parent | 364.416 | C17H20N2O5S | DrugBank | [2471](https://pubchem.ncbi.nlm.nih.gov/compound/2471) | Gu_2025, Jullien_2015_PAGE, Pentikäinen_1985 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Pentikäinen_1985_reference](drugs/drug_bumetanide/Bumetanide_Pentikinen1985_reference.md) | held back | 1-compartment, IV | 4 | Pentikäinen PJ et al., Bumetanide kinetics in renal failure, Clinical pharmacology and t… (1985) | [10.1038/clpt.1985.91](https://doi.org/10.1038/clpt.1985.91) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, cec…</sub> | [Gu_2025_nlmixr2lib_pbpk](drugs/drug_bumetanide/Bumetanide_Gu2025_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Gu W et al., Predicting Pharmacokinetics of Drugs in…, Pharmaceutics (2025) | [10.3390/pharmaceutics17111394](https://doi.org/10.3390/pharmaceutics17111394) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub> | [Jullien_2015_PAGE_reference](drugs/drug_bumetanide/Bumetanide_Jullien2015_reference.md) | — | 2-compartment (no model) | 4 | Vincent Jullien et al., Population pharmacokinetics of bumetani…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Pentikäinen_1985_reference](drugs/drug_bumetanide/Bumetanide_Pentikinen1985_reference.md) | held back | 1-compartment, IV | 4 | Pentikäinen PJ et al., Bumetanide kinetics in renal failure, Clinical pharmacology and t… (1985) | [10.1038/clpt.1985.91](https://doi.org/10.1038/clpt.1985.91) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jullien_2016_reference](drugs/drug_bumetanide/Bumetanide_Jullien2016_reference.md) | — | 1-compartment (no model) | 0 | Jullien V et al., Pilot evaluation of the population phar…, Journal of clinical pharmac… (2016) | [10.1002/jcph.596](https://doi.org/10.1002/jcph.596) |
 
 ## Pharmacogenomics (PGx)
@@ -45,6 +47,22 @@ Bumetanide is a loop diuretic that reduces fluid retention in conditions such as
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=bumetanide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLCO1A2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `SLCO1A2` substrate | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `SLC22A7` inhibitor | DrugBank actor |
+| metabolism | liver | `SLC10A1` inhibitor/substrate, `SLC22A7` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A6` inhibitor/substrate, `SLC22A8` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACE (target), ADD1 (target), ANP (target), CFTR (target), GNB3 (target), PTGS2 (inducer), SLC12A1 (inhibitor), SLC12A2 (inhibitor), SLC12A4 (inhibitor), SLC12A5 (inhibitor), SLC22A11 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -57,28 +75,25 @@ Bumetanide is a loop diuretic that reduces fluid retention in conditions such as
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 17:45 | 5:21 | 1/1/0 | 0/0/0 | 0/0/4 | 54,563/15,193 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 2/3 | 4/1 | 0 |
+| 2026-12-07 20:44 | 1:54 | 3/1/0 | 0/0/0 | 0/0/4 | 10,414/35,783 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 80 matched, 29 returned
-- **screened:** 6  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 7  ·  **relevant:** 3
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jullien_2016.pdf` | Jullien V et al., Pilot evaluation of the population phar…, Journal of clinical pharmac… (2016) | popPK | 10 | [10.1002/jcph.596](https://doi.org/10.1002/jcph.596) | [26189501](https://pubmed.ncbi.nlm.nih.gov/26189501) | The abstract explicitly reports quantitative population PK parameters (CL, Vc, Vp, Q) for bumetanide in term newborn infants. |
-| `Marcantonio_1983.pdf` | Marcantonio LA et al., The pharmacokinetics and pharmacodynami…, British journal of clinical… (1983) | popPK | 10 | [10.1111/j.1365-2125.1983.tb01493.x](https://doi.org/10.1111/j.1365-2125.1983.tb01493.x) | [6849758](https://pubmed.ncbi.nlm.nih.gov/6849758) | The study reports quantitative PK parameters (clearance, half-life, bioavailability) for bumetanide in humans, but specific numeric values for CL and V are not explicitly listed in the provided abstract text, only qualitative comparisons and bioavailability values. |
-| `Pentikäinen_1985.pdf` | Pentikäinen PJ et al., Bumetanide kinetics in renal failure, Clinical pharmacology and t… (1985) | popPK | 10 | [10.1038/clpt.1985.91](https://doi.org/10.1038/clpt.1985.91) | [3987182](https://pubmed.ncbi.nlm.nih.gov/3987182) | The abstract provides explicit quantitative values for volume of distribution, half-life, and clearance for bumetanide in humans. |
-| `Popović_2013.pdf` | Popović JK et al., Individualization of a pharmacokinetic…, European journal of drug me… (2013) | popPK | 9 | [10.1007/s13318-012-0097-6](https://doi.org/10.1007/s13318-012-0097-6) | [22618469](https://pubmed.ncbi.nlm.nih.gov/22618469) | The study describes a population PK model for bumetanide in humans, but the specific numeric parameter values are not present in the provided evidence. |
+| `Jullien_2015_PAGE.pdf` | Vincent Jullien et al., Population pharmacokinetics of bumetani…, PAGE (2015) | popPK | 10 |  |  | The study reports a population PK model for bumetanide with explicit numeric values for CL, Vc, Vp, and Q in the text. |
 | `Vormfelde_2007.pdf` | Vormfelde SV et al., Genetic variation in the renal sodium t…, Clinical pharmacology and t… (2007) | pgx | 5 | [10.1038/sj.clpt.6100131](https://doi.org/10.1038/sj.clpt.6100131) | [17460608](https://www.ncbi.nlm.nih.gov/pubmed/17460608) | metadata signals extractable PGX data (SLC12A1) |
 
-<sub>queue written 2026-10-06 17:40 UTC</sub>
+<sub>queue written 2026-12-07 20:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,4 +118,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbumetanide%5D&amp;body=Drug%3A%20bumetanide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bumetanide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 17:40 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 20:44 UTC</sub>

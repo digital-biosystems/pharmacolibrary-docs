@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 12 mg oral (P02CF01)",
  "model_id": "D_2223DihydroavermectinB1b_Fimbo2023_reference",
  "molar_masses": {
-  "central.C": 0.8610789999999999
+  "C_central": 0.8610789999999999
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.1383333333333338e-06,
@@ -14,19 +14,20 @@
   "MM": 0.8610789999999999,
   "Tlag": 0.0,
   "VdPerKg": 0.0020871428571428573,
+  "VdpPerKg": 0.0029585714285714285,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 1.2e-05,
-  "k12": 3.882424518974827e-05,
-  "k21": 2.738880841246848e-05,
+  "k12": 5.6722222222222225e-06,
+  "k21": 5.6722222222222225e-06,
   "ka": 0.00019672222222222224,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 15583.16633266533
+  "C_central": 9869.33867735471
  },
  "reference_peaks": {
-  "central.C": 3.943534178942206e-05
+  "C_central": 4.646665199419089e-05
  },
  "stop_time": 259200.0,
  "template": "PK_2C_enteral",

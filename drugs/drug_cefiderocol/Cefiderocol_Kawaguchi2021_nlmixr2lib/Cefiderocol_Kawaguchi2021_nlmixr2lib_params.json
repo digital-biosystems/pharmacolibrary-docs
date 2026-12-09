@@ -1,0 +1,36 @@
+{
+ "dose_source": "WHO ATC DDD 6000 mg parenteral (J01DI04)",
+ "model_id": "Cefiderocol_Kawaguchi2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.75221
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.2742888888888888e-06,
+  "F": 1.0,
+  "MM": 0.75221,
+  "VdPerKg": 0.0004395657142857143,
+  "Vdp2PerKg": 1.1400000000000001e-05,
+  "VdpPerKg": 8.242857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.006,
+  "k12": 1.7194444444444444e-06,
+  "k13": 3.527777777777778e-08,
+  "k21": 1.7194444444444444e-06,
+  "k31": 3.527777777777778e-08,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.000000066212
+ },
+ "reference_peaks": {
+  "C_central": 0.1895322116480277
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

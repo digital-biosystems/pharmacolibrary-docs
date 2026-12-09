@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 44 mg oral (R02AX01)",
  "model_id": "Flurbiprofen_Duthaler2022_con",
  "molar_masses": {
-  "central.C": 0.24426499999999998
+  "C_central": 0.24426499999999998
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 6.305555555555556e-06,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 21816.43286573146
+  "C_central": 21816.43286573146
  },
  "reference_peaks": {
-  "central.C": 6.191849941194028e-05
+  "C_central": 6.191849941194028e-05
  },
  "stop_time": 259200.0,
  "template": "PK_1C_enteral",

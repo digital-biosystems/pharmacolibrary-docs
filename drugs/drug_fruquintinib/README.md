@@ -21,7 +21,7 @@ Fruquintinib is a vascular endothelial growth factor receptor tyrosine kinase in
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| fruquintinib | parent | 393.399 | C21H19N3O5 | DrugBank | [44480399](https://pubchem.ncbi.nlm.nih.gov/compound/44480399) | Zhou_2025 |
+| fruquintinib | parent | 393.399 | C21H19N3O5 | DrugBank | [44480399](https://pubchem.ncbi.nlm.nih.gov/compound/44480399) | Zhou_2025, Zhou_2025_2 |
 | M11 | metabolite | — (mass units only) | — | — | — | — |
 
 ## Start here
@@ -35,6 +35,7 @@ Fruquintinib is a vascular endothelial growth factor receptor tyrosine kinase in
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>caveat: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per…</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Zhou_2025_estimate](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_estimate.md) | ▶ model + simulator | parent 1-cmt + 1 metabolite (1-cmt) | 6 (+4 cov.) | Zhou X et al., Population Pharmacokinetics of Fruquint…, Journal of clinical pharmac… (2025) | [10.1002/jcph.70001](https://doi.org/10.1002/jcph.70001) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_m11</sub> | [↳ nlmixr2lib_poppk](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_nlmixr2lib_poppk.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ fresco_2_nct04322539](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_fresco_2_nct04322539.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ nct01645215](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_nct01645215.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ nct01975077](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_nct01975077.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
@@ -42,6 +43,23 @@ Fruquintinib is a vascular endothelial growth factor receptor tyrosine kinase in
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ nct04645940](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_nct04645940.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ overall](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_overall.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ us1_nct03251378](drugs/drug_fruquintinib/Fruquintinib_Zhou2025_us1_nct03251378.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Zhou_2025_2_nlmixr2lib_qtcf_m11](drugs/drug_fruquintinib/Fruquintinib_Zhou2025v2_nlmixr2lib_qtcf_m11.md) | — | nonlinear / manual (no model) | 0 | Zhou X et al., Assessment of the Effects of Fruquintin…, Journal of clinical pharmac… (2025) | [10.1002/jcph.70051](https://doi.org/10.1002/jcph.70051) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_qtcp_m11](drugs/drug_fruquintinib/Fruquintinib_Zhou2025v2_nlmixr2lib_qtcp_m11.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_qtcp_parent](drugs/drug_fruquintinib/Fruquintinib_Zhou2025v2_nlmixr2lib_qtcp_parent.md) | — | nonlinear / manual (no model) | 0 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fruquintinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: FLT1 (inhibitor), FLT4 (inhibitor), KDR (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +73,13 @@ Fruquintinib is a vascular endothelial growth factor receptor tyrosine kinase in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:47 | 0:04 | 1/7/0 | 0/0/0 | 0/0/0 | 3,838/159 | einfracz / qwen3.8-27b | 6 | 0/3 | 6/0 | 0 |
+| 2026-11-23 21:47 | 0:04 | 5/7/0 | 0/0/0 | 0/0/0 | 3,838/159 | einfracz / qwen3.8-27b | 6 | 0/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 12 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 8  ·  extracted 0  ·  needs review 1  ·  rejected 7  ·  stale 0
+- **records:** 12  ·  extracted 0  ·  needs review 5  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

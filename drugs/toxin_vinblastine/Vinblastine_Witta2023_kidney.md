@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> The vinblastine AUC of 0.94 nM × h has a unit incompatible with its defined dimension, preventing conversion to SI units and causing rejection.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_kidney" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**The vinblastine AUC of 0.94 nM × h has a unit incompatible with its defined dimension, preventing conversion to SI units and causing rejection.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.**
 
-The record lists the area under the curve as 0.94 nM × h, but the parameter's required dimension is mass per volume multiplied by time. The provided unit dimension conflicts with this requirement, meaning the value could not be converted to standard SI units. This unit mismatch resulted in the model's rejection. Extracted — vinblastine: AUC 0.94 nM × h, t1/2z 1.56 h, V 13.4 L/kg.
+A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — vinblastine: AUC 0.94 nM × h, t1/2z 1.56 h, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

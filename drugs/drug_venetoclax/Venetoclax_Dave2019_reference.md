@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 17, model 25.1); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 17, model 25.1); the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Dave2019_reference" status="needs_review" stale="false" population="healthy subjects" measured-compound="venetoclax" parameterization="apparent" topology="1C"></div>
 
@@ -65,7 +65,7 @@ Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetocl
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 17, model 25.1); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 17, model 25.1); the covariate scenarios were not simulated (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — venetoclax: CL/F 449 L/day, V2 99 L, Q 130 L/day, V3 147 L, kabs 3.83 1/day, tlag 0.04 day, t1/2z 37.5 days, V/F 181 L.
 
@@ -191,11 +191,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=venetoclax) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  | 2.987e-05 |  | the transcribed record carries no number for this value |
 | T1_t_half_beta | reference | fail | 17 | 25.14 | 1.479 | reported 17.0 hours→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 35 | 25.14 | 0.7182 | reported 35.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 35 | 25.14 | 0.7184 | reported 35.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

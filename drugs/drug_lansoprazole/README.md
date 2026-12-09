@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;lansoprazole&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lansoprazole_Wu2019_reference&quot;,&quot;label&quot;:&quot;Wu_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lansoprazole_Sakurai2007_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sakurai_2007_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lansoprazole_Wu2019_reference&quot;,&quot;label&quot;:&quot;Wu_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # lansoprazole
 
@@ -25,13 +25,13 @@ It is administered orally in forms such as capsules or tablets, and an intraveno
 
 ## Start here
 
-> **Wu_2019_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference.md?tab=Simulation) · [record](drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference.md)
+> **Sakurai_2007_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy Japanese adult males enrolled in single-dose and multiple-dose intravenous lansoprazole pharmacokinetic trials., n = 56. [Run it in the simulator](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wu_2019 · CL</text><circle cx="270.5" cy="30.0" r="4" fill="#ef6c00"><title>Wu_2019 · CL: 4.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Katashima_1995 · CL ·/kg</text><circle cx="468.1" cy="46.0" r="4" fill="#ef6c00"><title>Katashima_1995 · CL ·/kg: 241.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Katashima_1995 · V</text><circle cx="204.5" cy="30.0" r="4" fill="#ef6c00"><title>Katashima_1995 · V: 11 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wu_2019 · V</text><circle cx="204.5" cy="46.0" r="4" fill="#ef6c00"><title>Wu_2019 · V: 11 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wu_2019 · CL</text><circle cx="270.5" cy="30.0" r="4" fill="#ef6c00"><title>Wu_2019 · CL: 4.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sakurai_2007 · CL</text><circle cx="311.8" cy="46.0" r="4" fill="#66bb6a"><title>Sakurai_2007 · CL: 11.06 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Katashima_1995 · CL ·/kg</text><circle cx="468.1" cy="62.0" r="4" fill="#ef6c00"><title>Katashima_1995 · CL ·/kg: 241.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Katashima_1995 · V</text><circle cx="372.2" cy="30.0" r="4" fill="#ef6c00"><title>Katashima_1995 · V: 11 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wu_2019 · V</text><circle cx="372.2" cy="46.0" r="4" fill="#ef6c00"><title>Wu_2019 · V: 11 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sakurai_2007 · V1</text><circle cx="335.7" cy="62.0" r="4" fill="#66bb6a"><title>Sakurai_2007 · V1: 6.798 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,10 +39,11 @@ It is administered orally in forms such as capsules or tablets, and an intraveno
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sakurai_2007_nlmixr2lib](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Sakurai Y et al., Population pharmacokinetics and proton…, Biological & pharmaceutical… (2007) | [10.1248/bpb.30.2238](https://doi.org/10.1248/bpb.30.2238) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ 1_compartment](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_1_compartment.md) | — | 1-compartment (no model) | 4 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ 2_compartment](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_2_compartment.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Katashima_1995_reference](drugs/drug_lansoprazole/Lansoprazole_Katashima1995_reference.md) | — | 1-compartment (no model) | 2 | Katashima M et al., Comparative pharmacokinetic/pharmacodyn…, Drug metabolism and disposi… (1995) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Wu_2019_reference](drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Wu L et al., Pharmacokinetic/Pharmacodynamic Evaluat…, Clinical drug investigation (2019) | [10.1007/s40261-019-00824-2](https://doi.org/10.1007/s40261-019-00824-2) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Sakurai_2007_1_compartment](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_1_compartment.md) | — | 1-compartment (no model) | 4 | Sakurai Y et al., Population pharmacokinetics and proton…, Biological & pharmaceutical… (2007) | [10.1248/bpb.30.2238](https://doi.org/10.1248/bpb.30.2238) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ 2_compartment](drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_2_compartment.md) | — | 1-compartment (no model) | 4 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -51,6 +52,29 @@ It is administered orally in forms such as capsules or tablets, and an intraveno
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Katashima_1995_gastric_acid_secretion](drugs/drug_lansoprazole/pd_Katashima_1995_gastric_acid_secretion.md) | gastric acid secretion ← lansoprazole · target-mediated drug disposition | — | Katashima M et al., Comparative pharmacokinetic/pharmacodyn…, Drug metabolism and disposi… (1995) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Katashima_1998_inhibitory_effects_on_gastric_acid_secretion](drugs/drug_lansoprazole/pd_Katashima_1998_inhibitory_effects_on_gastric_acid_secretion.md) | inhibitory effects on gastric acid secretion ← lansoprazole · target-mediated drug disposition | — | Katashima M et al., Comparative pharmacokinetic/pharmacodyn…, European journal of drug me… (1998) | [10.1007/BF03189822](https://doi.org/10.1007/BF03189822) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Puchalski_2001_gastric_pH](drugs/drug_lansoprazole/pd_Puchalski_2001_gastric_pH.md) | gastric pH ← lansoprazole · target-mediated drug disposition | — | Puchalski TA et al., Pharmacodynamic modeling of lansoprazol…, Journal of clinical pharmac… (2001) | [10.1177/00912700122010069](https://doi.org/10.1177/00912700122010069) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lansoprazole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | liver | `SLC22A3` unknown | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate, `SLC22A3` unknown | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` unknown | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2C19` inhibitor/substrate, `CYP2C8` substrate, `CYP2C9` inducer/inhibitor, `CYP2D6` inhibitor, `CYP3A4` inducer/inhibitor/substrate, `SLC22A1` unknown | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer, `CYP1B1` inducer | DrugBank actor |
+| metabolism | skin | `CYP1B1` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer, `CYP3A4` inducer/inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `SLC22A2` unknown, `SLC22A8` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ATP4A (inhibitor), CYP2C18 (substrate), MAPT (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,31 +88,14 @@ It is administered orally in forms such as capsules or tablets, and an intraveno
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 09:49 | 11:11 | 2/2/0 | 3/0/0 | 0/0/0 | 197,620/34,453 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 12/1 | 4/0 | 0 |
+| 2026-12-08 04:25 | 0:02 | 3/2/0 | 3/0/0 | 0/0/0 | 3,977/110 | einfracz / qwen3.8-27b | 13 | 12/1 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 19 returned
 - **screened:** 15  ·  **relevant:** 6
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Helfer_2025.pdf` | Helfer VE et al., Exploring the Influence of Obesity and…, Clinical pharmacokinetics (2025) | popPK | 10 | [10.1007/s40262-025-01517-0](https://doi.org/10.1007/s40262-025-01517-0) | [40379961](https://pubmed.ncbi.nlm.nih.gov/40379961) | The paper describes a population PK model for lansoprazole in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Hu_2004.pdf` | Hu YR et al., Pharmacokinetics of lansoprazole in Chi…, Acta pharmacologica Sinica (2004) | popPK | 10 |  | [15301728](https://pubmed.ncbi.nlm.nih.gov/15301728) | The study reports quantitative pharmacokinetic parameters (Cl/F, T1/2, Cmax, AUC) for lansoprazole in human subjects, with values explicitly listed in the abstract. |
-| `Katashima_1995.pdf` | Katashima M et al., Comparative pharmacokinetic/pharmacodyn…, Drug metabolism and disposi… (1995) | popPK | 10 |  | [7587960](https://pubmed.ncbi.nlm.nih.gov/7587960) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution) for lansoprazole in rats. |
-| `Tran_2002.pdf` | Tran A et al., Pharmacokinetic-pharmacodynamic study o…, Clinical pharmacology and t… (2002) | popPK | 10 | [10.1067/mcp.2002.122472](https://doi.org/10.1067/mcp.2002.122472) | [12011821](https://pubmed.ncbi.nlm.nih.gov/12011821) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-life) for lansoprazole in children with values explicitly listed in the abstract. |
-| `Zalloum_2012.pdf` | Zalloum I et al., Genetic polymorphism of CYP2C19 in a Jo…, Molecular biology reports (2012) | popPK | 9 | [10.1007/s11033-011-1204-5](https://doi.org/10.1007/s11033-011-1204-5) | [21769476](https://pubmed.ncbi.nlm.nih.gov/21769476) | The study reports quantitative non-compartmental pharmacokinetic parameters (Tmax, Cmax, t1/2, AUC) for lansoprazole in humans, with values explicitly listed in the abstract. |
-| `Alai_2014.pdf` | Alai M et al., Novel lansoprazole-loaded nanoparticles…, The AAPS journal (2014) | popPK | 8 | [10.1208/s12248-014-9564-0](https://doi.org/10.1208/s12248-014-9564-0) | [24519468](https://pubmed.ncbi.nlm.nih.gov/24519468) | The study reports in vivo pharmacokinetic evaluation of lansoprazole in rats, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Wang_2026.pdf` | Wang Y et al., Effect of High-Fat Meal on the Pharmaco…, Clinical pharmacology in dr… (2026) | popPK | 8 | [10.1002/cpdd.70069](https://doi.org/10.1002/cpdd.70069) | [42237926](https://pubmed.ncbi.nlm.nih.gov/42237926) | The study reports quantitative PK parameters (Cmax, AUC) for lansoprazole in humans, but specific numeric values for clearance, volume, or half-life are not provided in the text, only percentage changes. |
-| `Thota_2013.pdf` | Thota S et al., Bioequivalence of two lansoprazole dela…, Drug research (2013) | popPK | 6 | [10.1055/s-0033-1347236](https://doi.org/10.1055/s-0033-1347236) | [23780504](https://pubmed.ncbi.nlm.nih.gov/23780504) | The study reports pharmacokinetic parameters (Kel, T1/2) for lansoprazole in humans, but the specific numeric values are not present in the provided evidence text. |
-
-<sub>queue written 2026-10-04 09:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +103,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Alai_2014 | relevant | 8 | 0 | The study reports in vivo pharmacokinetic evaluation of lansoprazole in rats, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | PD | Alai_2014 | not_relevant | 2 | 1 | The paper reports PK data (sustained concentration) and a qualitative/percentage-based efficacy outcome (ulcer healing rate) but does not provide numeric PD parameters (e.g., Emax, EC50) or a quantitative concentration-effect model. |
+| popPK | Bordin_2009_PAGE | irrelevant | 2 | 0 | The study is a PK comparison of multiple PPIs where lansoprazole is just one arm, and the abstract only provides qualitative descriptions or statistics for other drugs rather than specific numeric PK values for lansoprazole. |
 | popPK | Echizen_2016_2 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of vonoprazan, with lansoprazole serving only as a comparator for potency and acid suppression. |
 | popPK | Helfer_2025 | relevant | 10 | 0 | The paper describes a population PK model for lansoprazole in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Katashima_1998 | irrelevant | 2 | 0 | The study reports PK/PD parameters (reaction rate constants, turnover rates) for acid inhibition rather than standard disposition parameters (CL, V, ka) for lansoprazole. |

@@ -138,14 +138,14 @@ _All readers agree on the compared fields of this record._
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=glibenclamide) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=glibenclamide) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 1.797 | 1.797 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 7 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.227 | 0.227 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 7 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | skipped |  | 33.2 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 33.97 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 2.093 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
@@ -194,7 +194,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `k21` | 1.067e-06 | m3/s |
 | input | model | `ka` | 0.0001472 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

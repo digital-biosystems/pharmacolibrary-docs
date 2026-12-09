@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Cyanocobalamin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kashyap_2024_absolute_bioavailability&quot;,&quot;label&quot;:&quot;Kashyap_2024 \u00b7 absolute bioavailability&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/pd_Kashyap_2024_absolute_bioavailability.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Cyanocobalamin
 
@@ -56,7 +56,7 @@ Readily absorbed in the lower half of the ileum.
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Baun_1975_Excretion_of_cobalt_57](drugs/toxin_cyanocobalamin/pd_Baun_1975_Excretion_of_cobalt_57.md) | Excretion of cobalt-57 ← cyanocobalamin · model not identified | — | Baun DC et al., Comparison of the bioavailability of cy…, American journal of hospita… (1975) | — |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Kashyap_2024_absolute_bioavailability](drugs/toxin_cyanocobalamin/pd_Kashyap_2024_absolute_bioavailability.md) | absolute bioavailability ← cyanocobalamin · direct linear effect | model (no simulator) | Kashyap S et al., The Oral Bioavailability of Vitamin B&lt;s…, Nutrients (2024) | [10.3390/nu16234157](https://doi.org/10.3390/nu16234157) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Kashyap_2024_absolute_bioavailability](drugs/toxin_cyanocobalamin/pd_Kashyap_2024_absolute_bioavailability.md) | absolute bioavailability ← cyanocobalamin · direct linear effect | ▶ model + simulator | Kashyap S et al., The Oral Bioavailability of Vitamin B&lt;s…, Nutrients (2024) | [10.3390/nu16234157](https://doi.org/10.3390/nu16234157) |
 
 ## ADME sites
 

@@ -14,9 +14,20 @@ Vemurafenib is a B-Raf enzyme inhibitor used to treat late-stage melanoma, skin 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q423111](https://www.wikidata.org/wiki/Q423111), [Wikipedia](https://en.wikipedia.org/wiki/Vemurafenib?oldid=1354417004) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| vemurafenib | parent | 489.922 | C23H18ClF2N3O3S | DrugBank | [42611257](https://pubchem.ncbi.nlm.nih.gov/compound/42611257) | Mistry_2018, Wan_2025 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Mistry_2018_nlmixr2lib_tumor](drugs/drug_vemurafenib/Vemurafenib_Mistry2018_nlmixr2lib_tumor.md) | — | nonlinear / manual (no model) | 0 | Mistry (2018) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fnor, finj1, finj2, finj3, mmp, atp, a…</sub> | [Wan_2025_nlmixr2lib_qsp](drugs/drug_vemurafenib/Vemurafenib_Wan2025_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Wan (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -26,6 +37,28 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Hu_2022_CPE](drugs/drug_vemurafenib/pd_Hu_2022_CPE.md) | cytopathic effect (CPE) inhibition ← vemurafenib · inhibition effect | — | Hu B et al., Vemurafenib Inhibits Enterovirus A71 Ge…, Pharmaceuticals (Basel, Swi… (2022) | [10.3390/ph15091067](https://doi.org/10.3390/ph15091067) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Fallahi-Sichani_2015_apoptosis](drugs/drug_vemurafenib/pd_Fallahi_Sichani_2015_apoptosis.md) | apoptosis ← vemurafenib · direct Emax (saturable) effect | — | Fallahi-Sichani M et al., Systematic analysis of BRAF(V600E) mela…, Molecular systems biology (2015) | [10.15252/msb.20145877](https://doi.org/10.15252/msb.20145877) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Fallahi-Sichani_2015_viability](drugs/drug_vemurafenib/pd_Fallahi_Sichani_2015_viability.md) | viability ← vemurafenib · direct Emax (saturable) effect | — | Fallahi-Sichani M et al., Systematic analysis of BRAF(V600E) mela…, Molecular systems biology (2015) | [10.15252/msb.20145877](https://doi.org/10.15252/msb.20145877) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vemurafenib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCC1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | lung | `ABCC1` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2B6` inducer, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inducer/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: BRAF (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +72,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:25 | 0:02 | 0/0/0 | 2/2/0 | 0/0/0 | 4,381/101 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
+| 2026-12-08 03:51 | 0:01 | 2/0/0 | 2/2/0 | 0/0/0 | 3,631/99 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -64,7 +97,9 @@ _not available_
 | PGx | Kim_2019 | not_relevant | 0 | 0 | The text is a general review introduction discussing the clinical importance of PK/PD for melanoma therapies but does not report specific gene-variant interactions or quantitative pharmacogenomic data for vemurafenib. |
 | popPK | Puszkiel_2016 | relevant | 9 | 2 | The paper describes a population PK study for vemurafenib with a one-compartment model, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | PGx | Puszkiel_2016 | not_relevant | 0 | 0 | The study analyzes pharmacokinetics and the impact of HGF levels on toxicity, but it does not investigate the effect of a gene variant or genotype on PK or PD parameters. |
+| popPK | Shchelokov_2017_ACoP | irrelevant | 3 | 1 | The study is a systems pharmacology modeling simulation that explicitly states PK parameters were taken from FDA reviews rather than measured or reported as original quantitative disposition data in this paper. |
 | popPK | Shchelokov_2018_PAGE | irrelevant | 2 | 0 | This is a disease progression/disease modeling study that references PK parameters from an FDA review but does not report original quantitative PK values for vemurafenib in the evidence. |
+| popPK | Tate_2014_PAGE | irrelevant | 2 | 0 | The study is a preclinical PK/PD modeling study in mice focusing on resistance mechanisms and biomarker dynamics, and no quantitative disposition parameters (CL, V, etc.) for vemurafenib are reported in the evidence. |
 | popPK | Wang_2020 | relevant | 10 | 4 | The study develops a population PK model for vemurafenib in children, but the specific numeric parameter estimates (e.g., typical CL, V, ka) are not explicitly listed in the provided abstract text, only variability metrics and bioavailability. |
 | PGx | Wang_2020 | not_relevant | 5 | 4 | The paper describes PK characteristics in a cohort with the BRAF V600E mutation, but it does not analyze the effect of specific pharmacogenomic variants (e.g., CYP3A5 or SLCO1B1) on PK parameters, nor does it compare different genotypes to quantify a pharmacogenomic effect. |
 | popPK | Zhang_2017 | relevant | 9 | 2 | The paper describes a population PK analysis of vemurafenib in humans but only provides a half-life; key quantitative parameters like clearance and volume are not explicitly listed in the evidence provided. |

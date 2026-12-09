@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.36, model 2.15); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.0481).
+> The model does not reproduce the paper's terminal half-life (paper 1.36, model 2.15); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.0481) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Aflatoxin G" model-id="AflatoxinG_Rejeb2020_route_of_administration_po_po_cp" status="needs_review" stale="false" population="broiler chickens" measured-compound="AFG1" parameterization="mechanistic" topology="retention"></div>
 
@@ -61,13 +61,13 @@ Rejeb R, Baere S, Devreese M, Ducatelle R, Croubels S, Ayed MH et al. Calcinatio
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.36, model 2.15); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.0481).**
+**The model does not reproduce the paper's terminal half-life (paper 1.36, model 2.15); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.0481) (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Fab), so that value has no SI equivalent. None of the extracted parameters is aflatoxin g's own; they describe AFG1. Extracted — AFG1: AUCt 11.4 h*ng/mL, AUC∞ 14.7 h*ng/mL, Cmax 10.4 ng/mL, tmax 0.48 h, kel 0.35 h-1, t1/2z 2.15 h, Fab 12.8 %.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Aflatoxin G1 (AFG1), the second reading Aflatoxin G1; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -162,15 +162,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=AFG1) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.995 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.995 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 2.151 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 1.36 | 2.151 | 1.582 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.36 | 2.151 | 1.582 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.833 (10 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | cross-check contradicted by a second reader: verdict disputed; agreement 0.833 (10 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.995 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.995 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 2.151 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 1.36 | 2.151 | 1.582 | reported 1.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.36 | 2.151 | 1.582 | reported 1.36 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | reported 0.5 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;efavirenz&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/&quot;},{&quot;label&quot;:&quot;Dumond_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efavirenz_Dumond2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dumond_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Dumond2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Efavirenz_Hirt2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hirt_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Hirt2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Efavirenz_Luo2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Luo_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Luo2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efavirenz_Dumond2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dumond_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Dumond2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Efavirenz_Hirt2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hirt_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Hirt2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Efavirenz_Luo2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Luo_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Luo2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Efavirenz_Cruz2014_reference&quot;,&quot;label&quot;:&quot;Cruz_2014_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Cruz2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Efavirenz_Csajka2002_reference&quot;,&quot;label&quot;:&quot;Csajka_2002_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efavirenz/Efavirenz_Csajka2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # efavirenz — `Efavirenz_Dumond2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
-> This record was reviewed on 2026-12-07 22:05 UTC (Needs review), but the paper was screened again on , so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks.
-
-<div class="pk-model-meta" hidden drug="efavirenz" model-id="Efavirenz_Dumond2017_nlmixr2lib" status="extracted" stale="true" population="" measured-compound="efavirenz" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="efavirenz" model-id="Efavirenz_Dumond2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="efavirenz" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 not matched (stem Dumond_2017)
@@ -50,7 +48,7 @@ not matched (stem Dumond_2017)
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,11 +58,11 @@ not matched (stem Dumond_2017)
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; t6_deviations.**
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — efavirenz: CL/F 6.93 L/h, V1/F 130 L, Q/F 38.8 L/h, V2/F 159 L, kabs 0.463 1/h.
+The base model was simulated, not the covariate effects the record defines.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -120,7 +118,7 @@ The base model was simulated, not the covariate effects the record defines. Extr
 | T3_output_variable |  | pass | C_central (measured=efavirenz) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | deviation_id: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 69.75 | 69.75 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 600 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 2.152 | 2.153 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 600 mg and pulse), over the Modelica run |

@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Levosalbutamol_Jaworowicz2006_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2393107
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.6416666666666668e-05,
+  "F": 1.0,
+  "MM": 0.2393107,
+  "Tlag": 0.0,
+  "VdPerKg": 0.007528571428571429,
+  "VdpPerKg": 0.007228571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.777777777777778e-05,
+  "k21": 2.777777777777778e-05,
+  "ka": 0.0017444444444444445,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2245.967239253185
+ },
+ "reference_peaks": {
+  "C_central": 0.0001629246606296662
+ },
+ "stop_time": 115200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

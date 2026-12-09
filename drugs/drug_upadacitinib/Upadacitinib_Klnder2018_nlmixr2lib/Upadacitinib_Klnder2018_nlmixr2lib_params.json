@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg oral (L04AF03)",
+ "model_id": "Upadacitinib_Klnder2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.380375
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.201611111111112e-06,
+  "F": 1.0,
+  "MM": 0.380375,
+  "Tlag": 1728.0,
+  "VdPerKg": 0.002113714285714286,
+  "VdpPerKg": 0.0009185714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "k12": 8.972222222222223e-07,
+  "k21": 8.972222222222223e-07,
+  "ka": 0.003416666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3341.308319617369
+ },
+ "reference_peaks": {
+  "C_central": 9.389981956990313e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -50,6 +50,23 @@ Norfloxacin is a fluoroquinolone antibiotic used to treat conditions such as uri
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Nie_2009_growth_rate](drugs/drug_norfloxacin/pd_Nie_2009_growth_rate.md) | growth rate ← norfloxacin · inhibition effect | — | Nie X et al., Effects of norfloxacin and butylated hy…, Ecotoxicology (London, Engl… (2009) | [10.1007/s10646-009-0334-1](https://doi.org/10.1007/s10646-009-0334-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Pan_2016_root_elongation](drugs/drug_norfloxacin/pd_Pan_2016_root_elongation.md) | root elongation ← norfloxacin · direct Emax (saturable) effect | — | Pan M et al., Phytotoxicity of veterinary antibiotics…, Ecotoxicology and environme… (2016) | [10.1016/j.ecoenv.2015.12.027](https://doi.org/10.1016/j.ecoenv.2015.12.027) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=norfloxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A5` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP3A4` inhibitor, `CYP3A7` inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inhibitor, `CYP3A4` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A5` inhibitor, `SLC22A6` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TOP2A (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -62,7 +79,7 @@ Norfloxacin is a fluoroquinolone antibiotic used to treat conditions such as uri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:37 | 6:48 | 2/2/0 | 13/0/0 | 0/0/0 | 354,958/23,201 | einfracz / qwen3.8-27b | 26 | 7/5 | 12/0 | 0 |
+| 2026-12-08 08:30 | 0:01 | 2/2/0 | 13/0/0 | 0/0/0 | 2,372/28 | einfracz / qwen3.8-27b | 26 | 7/5 | 12/0 | 0 |
 
 ## Coverage
 
@@ -73,22 +90,13 @@ Norfloxacin is a fluoroquinolone antibiotic used to treat conditions such as uri
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Anadón_1995.pdf` | Anadón A et al., Pharmacokinetics and tissue residues of…, Journal of veterinary pharm… (1995) | popPK | 10 | [10.1111/j.1365-2885.1995.tb00582.x](https://doi.org/10.1111/j.1365-2885.1995.tb00582.x) | [7674459](https://pubmed.ncbi.nlm.nih.gov/7674459) | The study reports quantitative PK parameters (t1/2, MRT, Vd, bioavailability) for norfloxacin in pigs, though specific CL and Vd values are only described qualitatively or partially. |
-| `Chen_1990.pdf` | Chen IJ et al., [Comparative study on the pharmacokinet…, Gaoxiong yi xue ke xue za z… (1990) | popPK | 10 |  | [2213972](https://pubmed.ncbi.nlm.nih.gov/2213972) | The study reports quantitative pharmacokinetic parameters (Ka, Kel, T1/2, AUC) for norfloxacin in human volunteers with values explicitly provided in the text. |
-| `González_1997.pdf` | González F et al., Age-related differences in norfloxacin…, The veterinary quarterly (1997) | popPK | 10 | [10.1080/01652176.1997.9694760](https://doi.org/10.1080/01652176.1997.9694760) | [9413109](https://pubmed.ncbi.nlm.nih.gov/9413109) | The study is a PK model for norfloxacin in sheep, and while specific qualitative descriptors and percentages (F) are provided, the specific quantitative parameter values (CL, V, ka) are described rather than explicitly listed in the extracted text. |
-| `Park_2003.pdf` | Park SC et al., Clinical pharmacokinetics of norfloxaci…, Research in veterinary scie… (2003) | popPK | 10 | [10.1016/s0034-5288(02)00150-9](https://doi.org/10.1016/s0034-5288(02)00150-9) | [12507569](https://pubmed.ncbi.nlm.nih.gov/12507569) | The paper reports quantitative disposition parameters (Vd, half-lives, ka, F) for norfloxacin in horses with all values clearly present in the abstract. |
-| `Soback_1994.pdf` | Soback S et al., Effect of lactation on single-dose phar…, Antimicrobial agents and ch… (1994) | popPK | 10 | [10.1128/AAC.38.10.2336](https://doi.org/10.1128/AAC.38.10.2336) | [7840566](https://pubmed.ncbi.nlm.nih.gov/7840566) | The study reports quantitative non-compartmental PK parameters (CL, MRT, Vss, t1/2) for norfloxacin in ewes. |
-| `Xu_2015.pdf` | Xu N et al., Comparative pharmacokinetics of norflox…, Journal of veterinary pharm… (2015) | popPK | 10 | [10.1111/jvp.12193](https://doi.org/10.1111/jvp.12193) | [25427758](https://pubmed.ncbi.nlm.nih.gov/25427758) | The study reports specific PK parameters (t1/2, Cmax, Tmax, AUC) for norfloxacin in carp, though specific clearance (CL) and volume (V) values are not explicitly listed in the abstract text. |
-| `Fukuda_2004.pdf` | Fukuda M et al., The effect of the corneal epithelium on…, Japanese journal of ophthal… (2004) | popPK | 8 | [10.1007/s10384-003-0033-z](https://doi.org/10.1007/s10384-003-0033-z) | [15060787](https://pubmed.ncbi.nlm.nih.gov/15060787) | The study reports pharmacokinetic data for norfloxacin in rabbit eyes, with specific concentration-time points and a mention of one-compartment model parameters, though the explicit numeric values for CL, V, or t1/2 are not explicitly listed in the provided text. |
-| `Jha_1996.pdf` | Jha K et al., The effect of induced fever on the biok…, Veterinary research communi… (1996) | popPK | 8 | [10.1007/BF00419185](https://doi.org/10.1007/BF00419185) | [8908728](https://pubmed.ncbi.nlm.nih.gov/8908728) | The study reports quantitative PK parameters (Cmax, Cl, Kel, t1/2) for norfloxacin in goats, but only peak plasma levels are explicitly provided in the text while specific values for clearance and half-life are not listed numerically. |
-| `Zhang_2003.pdf` | Zhang LR et al., Neurotoxicity and toxicokinetics of nor…, Acta pharmacologica Sinica (2003) | popPK | 8 |  | [12791190](https://pubmed.ncbi.nlm.nih.gov/12791190) | The study is a toxicokinetic analysis of norfloxacin in rats reporting specific PK parameters (clearance, volume, half-life), but the numeric values are not provided in the extracted text or evidence. |
-| `Delon_1997.pdf` | Delon A et al., Pharmacokinetic-pharmacodynamic contrib…, The Journal of pharmacology… (1997) | popPK | 7 |  | [9023315](https://pubmed.ncbi.nlm.nih.gov/9023315) | The study reports pharmacokinetic data for norfloxacin in rats, specifically providing quantitative concentrations in plasma and cerebrospinal fluid at the endpoint, but lacks explicit compartmental parameters like clearance or volume. |
+| `Rodrigues_2006_PAGE.pdf` | Rodrigues et al., Norfloxacin – a whole body physiologica…, PAGE (2006) | popPK | 9 |  |  | The paper describes a PBPK model for norfloxacin in rats and references specific clearance values (e.g., 15% renal clearance) and dose levels, but the majority of quantitative tissue and plasma parameters are not explicitly listed in the provided abstract text. |
 
-<sub>queue written 2026-10-07 11:33 UTC</sub>
+<sub>queue written 2026-12-08 06:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -118,6 +126,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Pandeya_2000 | irrelevant | 0 | 0 | This is a medicinal chemistry paper reporting synthesis and in vitro/efficacy data, with no pharmacokinetic parameters for norfloxacin. |
 | popPK | Pant_2005 | irrelevant | 3 | 4 | Norfloxacin is the active metabolite of the subject drug pefloxacin, not the primary drug being dosed or modeled as a parent compound. |
 | popPK | Ricky_2023 | irrelevant | 0 | 0 | The study is an environmental ecotoxicology investigation on algal phycoremediation of norfloxacin, not a pharmacokinetic study, and reports no PK parameters. |
+| popPK | Rodrigues_2006_PAGE | relevant | 9 | 2 | The paper describes a PBPK model for norfloxacin in rats and references specific clearance values (e.g., 15% renal clearance) and dose levels, but the majority of quantitative tissue and plasma parameters are not explicitly listed in the provided abstract text. |
 | popPK | Shinya_2024 | irrelevant | 0 | 0 | The study focuses on the antimicrobial activity of a MATE transporter inhibitor co-administered with norfloxacin, not on the pharmacokinetics of norfloxacin itself. |
 | popPK | Sriram_2005 | irrelevant | 0 | 0 | The paper is an in vitro medicinal chemistry and pharmacodynamics study of zidovudine prodrugs, not a pharmacokinetic study of norfloxacin as the subject drug. |
 | popPK | Yang_2021 | irrelevant | 0 | 0 | The study investigates the toxicity of norfloxacin on bacterial strains in wastewater treatment, not the pharmacokinetic disposition parameters of the drug in a biological host. |

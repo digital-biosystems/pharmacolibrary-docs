@@ -5,11 +5,11 @@
 
 # denosumab — `Denosumab_SnchezVidaurre2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:03 UTC (Needs review), but the paper was screened again on 2026-10-07 03:16 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
 
-<div class="pk-model-meta" hidden drug="denosumab" model-id="Denosumab_SnchezVidaurre2025_nlmixr2lib" status="needs_review" stale="true" population="healthy adult men and postmenopausal women with osteoporosis" measured-compound="denosumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="denosumab" model-id="Denosumab_SnchezVidaurre2025_nlmixr2lib" status="needs_review" stale="false" population="healthy adult men and postmenopausal women with osteoporosis" measured-compound="denosumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Sánchez-Vidaurre S, Paravisini A, Queiruga-Parada J. Population PK Modeling of Denosumab Biosimilar MB09 and Reference Denosumab to Establish PK Similarity. Pharmaceutics 17(9) (2025).
@@ -37,7 +37,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

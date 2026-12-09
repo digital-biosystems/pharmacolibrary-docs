@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Bromocriptine&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/&quot;},{&quot;label&quot;:&quot;Sinkey_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromocriptine_del1986_reference&quot;,&quot;label&quot;:&quot;del_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromocriptine_Sinkey2026_reference&quot;,&quot;label&quot;:&quot;Sinkey_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromocriptine_Sinkey2026_reference&quot;,&quot;label&quot;:&quot;Sinkey_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_Sinkey2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bromocriptine_del1986_reference&quot;,&quot;label&quot;:&quot;del_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromocriptine/Bromocriptine_del1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 5.6e-08, model 0.998); the model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 0.0541) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 5.6e-08, model 0.998); the model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 0.0541) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Bromocriptine" model-id="Bromocriptine_Sinkey2026_reference" status="needs_review" stale="false" population="healthy postpartum participants" measured-compound="Bromocriptine" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,11 +51,11 @@ Sinkey R, Ye Y, Ryan KJ, Szychowski JM, Bello NA, Sliwa K et al. Pharmacokinetic
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 5.6e-08, model 0.998); the model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 0.0541) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 5.6e-08, model 0.998); the model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 0.0541) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bromocriptine: t1/2z 5.4 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -106,14 +106,15 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Bromocriptine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 5.6e-08 | 0.9976 | 1.781e+07 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.6e-08 | 0.9976 | 3.837e+07 | pg/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | pass | 5.4 | 5.4 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 5.4 | 5.4 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.2 | 5.4 | 1.688 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.6 | 0.05411 | 0.0338 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.05411 | 0.0541 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 5.6e-08 | 0.9976 | 1.781e+07 | reported 56.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.6e-08 | 0.9976 | 3.837e+07 | reported 26.0 pg/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | pass | 5.4 | 5.4 | 1 | reported 5.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 5.4 | 5.4 | 1 | reported 5.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.2 | 5.4 | 1.688 | reported 3.2 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.6 | 0.05411 | 0.0338 | reported 1.6 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.05411 | 0.0541 | reported 1.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

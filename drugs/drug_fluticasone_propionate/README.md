@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;fluticasone propionate&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_1500ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_300ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_750ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # fluticasone propionate
 
@@ -24,9 +25,15 @@
 |---|---|---|---|---|---|---|
 | fluticasone propionate | parent | 500.571 | C25H31F3O5S | DrugBank | [444036](https://pubchem.ncbi.nlm.nih.gov/compound/444036) | Rebello_2026, Rosenborg_2025, Weber_2015 |
 
+## Start here
+
+> **Rosenborg_2025_nlmixr2lib_1500ug** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adult volunteers., n = 66. [Run it in the simulator](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md?tab=Simulation) · [record](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL/F</text><circle cx="434.1" cy="30.0" r="4" fill="#78909c"><title>Rosenborg_2025 · CL/F: 498.1 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL/F</text><circle cx="436.2" cy="46.0" r="4" fill="#78909c"><title>Rosenborg_2025 · CL/F: 505.3 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL/F</text><circle cx="466.9" cy="62.0" r="4" fill="#78909c"><title>Rosenborg_2025 · CL/F: 618.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rosenborg_2025 · V1/F</text><circle cx="321.3" cy="30.0" r="4" fill="#78909c"><title>Rosenborg_2025 · V1/F: 237.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosenborg_2025 · V1/F</text><circle cx="332.5" cy="46.0" r="4" fill="#78909c"><title>Rosenborg_2025 · V1/F: 255.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rosenborg_2025 · V1/F</text><circle cx="444.9" cy="62.0" r="4" fill="#78909c"><title>Rosenborg_2025 · V1/F: 534.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL/F</text><circle cx="434.1" cy="30.0" r="4" fill="#66bb6a"><title>Rosenborg_2025 · CL/F: 498.1 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL/F</text><circle cx="436.2" cy="46.0" r="4" fill="#66bb6a"><title>Rosenborg_2025 · CL/F: 505.3 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL/F</text><circle cx="466.9" cy="62.0" r="4" fill="#66bb6a"><title>Rosenborg_2025 · CL/F: 618.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rosenborg_2025 · V1/F</text><circle cx="321.3" cy="30.0" r="4" fill="#66bb6a"><title>Rosenborg_2025 · V1/F: 237.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosenborg_2025 · V1/F</text><circle cx="332.5" cy="46.0" r="4" fill="#66bb6a"><title>Rosenborg_2025 · V1/F: 255.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rosenborg_2025 · V1/F</text><circle cx="444.9" cy="62.0" r="4" fill="#66bb6a"><title>Rosenborg_2025 · V1/F: 534.9 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -34,9 +41,9 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rosenborg_2025_nlmixr2lib_1500ug](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md) | — | 3-compartment (no model) | 7 | Rosenborg (2025) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ nlmixr2lib_300ug](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug.md) | — | 3-compartment (no model) | 7 |  |  |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ nlmixr2lib_750ug](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug.md) | — | 3-compartment (no model) | 7 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Rosenborg_2025_nlmixr2lib_1500ug](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md) | ▶ model + simulator | 3-compartment, oral | 7 | Rosenborg (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib_300ug](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug.md) | ▶ model + simulator | 3-compartment, oral | 7 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib_750ug](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug.md) | ▶ model + simulator | 3-compartment, oral | 7 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, depot3</sub> | [Rebello_2026_nlmixr2lib](drugs/drug_fluticasone_propionate/FluticasonePropionate_Rebello2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Rebello (2026) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states LC1, LC2, LP1, LP2</sub> | [Weber_2015_nlmixr2lib_inhaled](drugs/drug_fluticasone_propionate/FluticasonePropionate_Weber2015_nlmixr2lib_inhaled.md) | — | nonlinear / manual (no model) | 0 | Weber (2015) | — |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wen_2024_PAGE_reference](drugs/drug_fluticasone_propionate/FluticasonePropionate_Wen2024_reference.md) | — | 1-compartment (no model) | 0 | Haini Wen et al., Translational physiologically based pha…, PAGE (2024) | — |
@@ -73,7 +80,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:07 | 0:00 | 5/1/0 | 0/0/0 | 0/0/0 | 2,632/32 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 09:38 | 0:01 | 5/1/0 | 0/0/0 | 0/0/0 | 1,064/66 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -82,11 +89,22 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **records:** 6  ·  extracted 3  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Simon_1998_PAGE.pdf` | Nicolas Simon et al., Fluticasone propionate pharmacokinetics…, PAGE (1998) | popPK | 9 |  |  | The paper describes a population PK study with specific models and covariate effects (percent differences), but lacks the actual quantitative numeric parameter values (CL, V, etc.). |
+
+<sub>queue written 2026-12-08 09:38 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Hartung_2018_PAGE | irrelevant | 0 | 0 | The paper describes a mechanistic model development and qualitative comparison for fluticasone propionate, but does not report quantitative disposition parameters (CL, V, etc.) for the drug. |
+| popPK | Simon_1998_PAGE | relevant | 9 | 2 | The paper describes a population PK study with specific models and covariate effects (percent differences), but lacks the actual quantitative numeric parameter values (CL, V, etc.). |
 
 
 </details>

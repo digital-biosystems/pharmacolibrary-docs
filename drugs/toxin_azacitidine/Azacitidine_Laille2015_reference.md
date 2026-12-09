@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Azacitidine&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/&quot;},{&quot;label&quot;:&quot;Laille_2015 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azacitidine_Petrusha1988_reference&quot;,&quot;label&quot;:&quot;Petrusha_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Petrusha1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_lung&quot;,&quot;label&quot;:&quot;Kuehl_2020_lung&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_lung.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_plasma&quot;,&quot;label&quot;:&quot;Kuehl_2020_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Laille2015_reference&quot;,&quot;label&quot;:&quot;Laille_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Laille2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_lung&quot;,&quot;label&quot;:&quot;Kuehl_2020_lung&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_lung.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_plasma&quot;,&quot;label&quot;:&quot;Kuehl_2020_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Laille2015_reference&quot;,&quot;label&quot;:&quot;Laille_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Laille2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Azacitidine_Petrusha1988_reference&quot;,&quot;label&quot;:&quot;Petrusha_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Petrusha1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Absorption rate and lag time use library defaults instead of values from the source for azacitidine, invalidating the model built from reported clearance of 1648 L/h.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Azacitidine" model-id="Azacitidine_Laille2015_reference" status="needs_review" stale="false" population="Patients with Hematologic Malignancies" measured-compound="azacitidine" parameterization="apparent" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Laille E, Shi T, Garcia-Manero G, Cogle CR, Gore SD, Hetzer J et al. Pharmacokin
 
 ### Reviewer guidance
 
-**Absorption rate and lag time use library defaults instead of values from the source for azacitidine, invalidating the model built from reported clearance of 1648 L/h.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The absorption rate constant and lag time were not reported in the source and were assigned placeholder values. These unsupported defaults drive the simulation despite the clearance of 1648 L/h and volume of 1369 L being extracted. The model assumes apparent parameterization with unity bioavailability, further limiting validity. Extracted — azacitidine: CL/F 1.65e+03 L/h, V/F 1.37e+03 L.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — azacitidine: CL/F 1.65e+03 L/h, V/F 1.37e+03 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -108,7 +108,8 @@ The absorption rate constant and lag time were not reported in the source and we
 | T3_output_variable | pass | C_central (measured=azacitidine) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

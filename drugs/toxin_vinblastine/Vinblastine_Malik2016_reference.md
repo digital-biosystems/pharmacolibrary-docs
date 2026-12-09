@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Vinblastine peak concentration and time mismatch due to defaulted absorption rate constant (ka), while terminal half-life checks yield ratios between 0.6504 and 5.4946.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00771, model 0.000105); the model does not reproduce the paper's time of the peak (tmax) (paper 0.66, model 6.01) (+3 more).
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Malik2016_reference" status="needs_review" stale="false" population="18 Hodgkin&#39;s lymphoma male patients" measured-compound="Vinblastine" parameterization="apparent" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Malik MZ, Ahmad M, Muahammad S, Aamir MN. Pharmacokinetic evaluation of anticanc
 
 ### Reviewer guidance
 
-**Vinblastine peak concentration and time mismatch due to defaulted absorption rate constant (ka), while terminal half-life checks yield ratios between 0.6504 and 5.4946.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00771, model 0.000105); the model does not reproduce the paper's time of the peak (tmax) (paper 0.66, model 6.01) (+3 more).**
 
-The model uses library defaults for absorption rate constant (ka) and lag time instead of values from the paper. This results in a simulated peak concentration of 0.000105370578990797 against reported values up to 0.00795, and a simulated time to peak of 6.012024048096192 hours against reported values as low as 0.08 hours. Terminal half-life simulations yield values of 22.802538572150596, resulting in comparison ratios of 0.6504, 3.3533, and 5.4946 against reported times of 4.15, 6.8, and 35.06 hours. Extracted — vinblastine: t1/2z 22.8 hours, CL 347 ml/h, V/F 11.3 L/Kg.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — vinblastine: t1/2z 22.8 hours, CL 347 ml/h, V/F 11.3 L/Kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -131,18 +131,19 @@ The model uses library defaults for absorption rate constant (ka) and lag time i
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.00771 | 0.0001054 | 0.0137 | µg/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00432 | 0.0001054 | 0.0244 | µg/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00795 | 0.0001054 | 0.0133 | µg/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00651 | 0.0001054 | 0.0162 | µg/ml→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 22.81 | 22.8 | 0.9997 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.15 | 22.8 | 5.495 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 35.06 | 22.8 | 0.6504 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.8 | 22.8 | 3.353 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 0.66 | 6.012 | 9.109 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 0.1 | 6.012 | 60.12 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 0.08 | 6.012 | 75.15 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 1.22 | 6.012 | 4.928 | hours→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.00771 | 0.0001054 | 0.0137 | reported 7.71 µg/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00432 | 0.0001054 | 0.0244 | reported 4.32 µg/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00795 | 0.0001054 | 0.0133 | reported 7.95 µg/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00651 | 0.0001054 | 0.0162 | reported 6.51 µg/ml→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 22.81 | 22.8 | 0.9997 | reported 22.81 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.15 | 22.8 | 5.495 | reported 4.15 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 35.06 | 22.8 | 0.6504 | reported 35.06 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.8 | 22.8 | 3.353 | reported 6.8 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.66 | 6.012 | 9.109 | reported 0.66 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.1 | 6.012 | 60.12 | reported 0.1 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.08 | 6.012 | 75.15 | reported 0.08 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 1.22 | 6.012 | 4.928 | reported 1.22 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

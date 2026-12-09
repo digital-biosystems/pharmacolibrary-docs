@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record lacks kinetic parameters, containing only exposure metrics like AUC and Cmax for 8'-OH-DHE, which is insufficient for pharmacokinetic modeling.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Albrecht2020_ratio_of_geometric_means" status="rejected" stale="false" population="Healthy Adult Subjects" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -53,11 +53,11 @@ Albrecht D, Iwashima M, Dillon D, Harris S, Levy J. A Phase 1, Randomized, Open-
 
 ### Reviewer guidance
 
-**The record lacks kinetic parameters, containing only exposure metrics like AUC and Cmax for 8'-OH-DHE, which is insufficient for pharmacokinetic modeling.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The record lists only AUClast, AUC∞, and Cmax for the metabolite 8'-OH-DHE. It omits essential model parameters such as clearance, volume of distribution, or rate constants. Consequently, the record was rejected as it derives from an exposure/outcome paper without fitted pharmacokinetic parameters. Extracted — 8'-OH-DHE: AUClast 81 h × pg/mL, AUC∞ 83 h × pg/mL, Cmax 61 pg/mL.
+None of the extracted parameters is dihydroergotamine's own; they describe 8'-OH-DHE. Extracted — 8'-OH-DHE: AUClast 81 h × pg/mL, AUC∞ 83 h × pg/mL, Cmax 61 pg/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

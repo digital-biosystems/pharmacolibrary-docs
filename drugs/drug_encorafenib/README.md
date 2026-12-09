@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;encorafenib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Encorafenib_Yang2026_reference&quot;,&quot;label&quot;:&quot;Yang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Encorafenib_Ptermann2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;P\u00e9termann_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_encorafenib/Encorafenib_Ptermann2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Encorafenib_Yang2026_reference&quot;,&quot;label&quot;:&quot;Yang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Encorafenib_Ptermann2024PAGE_reference&quot;,&quot;label&quot;:&quot;P\u00e9termann_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_encorafenib/Encorafenib_Ptermann2024PAGE_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 # encorafenib
 
@@ -21,17 +21,17 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| encorafenib | parent | 540.01 | C22H27ClFN7O4S | DrugBank | [50922675](https://pubchem.ncbi.nlm.nih.gov/compound/50922675) | Pétermann_2024_PAGE, Yang_2026 |
+| encorafenib | parent | 540.01 | C22H27ClFN7O4S | DrugBank | [50922675](https://pubchem.ncbi.nlm.nih.gov/compound/50922675) | Pétermann_2024_PAGE, Pétermann_2026, Yang_2026 |
 
 ## Start here
 
-> **Yang_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy participants and patients with melanoma, metastatic CRC, NSCLC, or other solid tumors, n = 1310. [Run it in the simulator](drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md?tab=Simulation) · [record](drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md)
+> **Pétermann_2026_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Unresectable or metastatic melanoma with a BRAF V600E or V600K mutation, treated with encorafenib plus binimetinib in routine care., n = 66. [Run it in the simulator](drugs/drug_encorafenib/Encorafenib_Ptermann2026_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_encorafenib/Encorafenib_Ptermann2026_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · CL</text><circle cx="319.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · CL: 23.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2026 · CL/F</text><circle cx="220.7" cy="46.0" r="4" fill="#ef6c00"><title>Yang_2026 · CL/F: 12.24 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · V</text><circle cx="383.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · V: 127 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2026 · V1/F</text><circle cx="328.3" cy="46.0" r="4" fill="#ef6c00"><title>Yang_2026 · V1/F: 61.73 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · CL</text><circle cx="319.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · CL: 23.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2026 · CL/F</text><circle cx="220.7" cy="46.0" r="4" fill="#ef6c00"><title>Yang_2026 · CL/F: 12.24 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Pétermann_2026 · CL/F</text><circle cx="351.8" cy="62.0" r="4" fill="#2e7d32"><title>Pétermann_2026 · CL/F: 29 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · V</text><circle cx="383.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · V: 127 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Pétermann_2026 · V1/F</text><circle cx="293.4" cy="46.0" r="4" fill="#2e7d32"><title>Pétermann_2026 · V1/F: 39 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Yang_2026 · V1/F</text><circle cx="328.3" cy="62.0" r="4" fill="#ef6c00"><title>Yang_2026 · V1/F: 61.73 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,14 +39,38 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pétermann_2024_PAGE_reference](drugs/drug_encorafenib/Encorafenib_Ptermann2024PAGE_reference.md) | — | 1-compartment (no model) | 5 | Yuan J. Pétermann et al., Population pharmacokinetic model of enc…, PAGE (2024) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Yang_2026_reference](drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Yang DZ et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-025-01608-y](https://doi.org/10.1007/s40262-025-01608-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Pétermann_2026_nlmixr2lib](drugs/drug_encorafenib/Encorafenib_Ptermann2026_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Pétermann YJ et al., Population pharmacokinetics of encorafe…, Cancer chemotherapy and pha… (2026) | [10.1007/s00280-026-04876-y](https://doi.org/10.1007/s00280-026-04876-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states enz_pool</sub> | [Yang_2026_nlmixr2lib](drugs/drug_encorafenib/Encorafenib_Yang2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yang DZ et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-025-01608-y](https://doi.org/10.1007/s40262-025-01608-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ reference](drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pétermann_2024_PAGE_reference](drugs/drug_encorafenib/Encorafenib_Ptermann2024PAGE_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Yuan J. Pétermann et al., Population pharmacokinetic model of enc…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Yang_2026_AENZ](drugs/drug_encorafenib/pd_Yang_2026_AENZ.md) | enzyme amount ← encorafenib · indirect response — drug stimulates the production of enzyme amount | model (no simulator) | Yang DZ et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-025-01608-y](https://doi.org/10.1007/s40262-025-01608-y) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=encorafenib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2B6` inducer/inhibitor, `CYP2C19` substrate, `CYP2C8` inhibitor, `CYP2C9` inducer/inhibitor, `CYP2D6` inhibitor/substrate, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inhibitor, `CYP3A7` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `SLC22A2` inhibitor, `SLC22A6` inhibitor, `SLC22A8` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: BRAF (inhibitor), CCND1 (inhibitor), LIMK1 (inhibitor), LIMK2 (inhibitor), MAP2K4 (inhibitor), MAPK10 (inhibitor), MAPK8 (inhibitor), MAPK9 (inhibitor), RAF1 (inhibitor), STK36 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,13 +84,13 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:09 | 0:00 | 2/0/0 | 1/0/0 | 0/0/0 | 2,867/29 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 14:09 | 0:00 | 4/0/0 | 1/0/0 | 0/0/0 | 2,867/29 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'clearance' 9 mg/kg/d ≠ Q22.
 
 <div class="pk-model-meta" hidden drug="untargeted igg monoclonal antibody" model-id="UntargetedIggMonoclonalAntibody_Eigenmann2017_reference" status="rejected" stale="false" population="mice" measured-compound="untargeted_igg_monoclonal_antibody" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Miro J. Eigenmann, Tine V. Karlsen, Ben-Filippo Krippendorff, Michael B. Ottened
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'clearance' 9 mg/kg/d ≠ Q22.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — untargeted igg monoclonal antibody: Cmax 210 mg/mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has untargeted_igg_monoclonal_antibody, the second reading untargeted IgG monoclonal antibody; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

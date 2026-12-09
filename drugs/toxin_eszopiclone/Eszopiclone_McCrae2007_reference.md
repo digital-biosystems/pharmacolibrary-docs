@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Eszopiclone&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/&quot;},{&quot;label&quot;:&quot;McCrae_2007 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eszopiclone_Wu2012_reference&quot;,&quot;label&quot;:&quot;Wu_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/Eszopiclone_Wu2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eszopiclone_Fernandez1995_reference&quot;,&quot;label&quot;:&quot;Fernandez_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/Eszopiclone_Fernandez1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eszopiclone_McCrae2007_reference&quot;,&quot;label&quot;:&quot;McCrae_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/Eszopiclone_McCrae2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eszopiclone_Fernandez1995_reference&quot;,&quot;label&quot;:&quot;Fernandez_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/Eszopiclone_Fernandez1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Eszopiclone_McCrae2007_reference&quot;,&quot;label&quot;:&quot;McCrae_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/Eszopiclone_McCrae2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Eszopiclone_Wu2012_reference&quot;,&quot;label&quot;:&quot;Wu_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_eszopiclone/Eszopiclone_Wu2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life.
+> The model does not reproduce the paper's terminal half-life; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="Eszopiclone" model-id="Eszopiclone_McCrae2007_reference" status="needs_review" stale="false" population="older adults with insomnia and younger adults" measured-compound="eszopiclone" parameterization="mechanistic" topology="retention"></div>
 
@@ -48,13 +48,13 @@ McCrae CS, Ross A, Stripling A, Dautovich ND. Eszopiclone for late-life insomnia
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life.**
+**The model does not reproduce the paper's terminal half-life; t6_deviations (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — eszopiclone: t1/2z 6 hours.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has eszopiclone, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -130,11 +130,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=eszopiclone) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | skipped |  | 6 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 6 | 6 | 1 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.6 | 6 | 2.308 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 6 | 6 | 1 | hours→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.333 (2 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (2 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | skipped |  | 6 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 6 | 6 | 1 | reported 6.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.6 | 6 | 2.308 | reported 2.6 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 6 | 6 | 1 | reported 6.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

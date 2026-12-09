@@ -20,14 +20,16 @@ It is given orally as tablets or topically as creams or foams. Roflumilast is au
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| roflumilast | parent | 403.207 | C17H14Cl2F2N2O3 | DrugBank | [449193](https://pubchem.ncbi.nlm.nih.gov/compound/449193) | Lahu_2010, Plock_2017 |
+| roflumilast | parent | 403.207 | C17H14Cl2F2N2O3 | DrugBank | [449193](https://pubchem.ncbi.nlm.nih.gov/compound/449193) | Facius_2018, Lahu_2010, Plock_2017 |
 | roflumilast N-oxide (roflumilast-N-oxide, roflumilast and roflumilast-N-oxide) | metabolite | 419.205 | C17H14Cl2F2N2O4 | PubChem | [9940999](https://pubchem.ncbi.nlm.nih.gov/compound/9940999) | Lahu_2010, Plock_2017 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Lahu_2010_reference](drugs/drug_roflumilast/Roflumilast_Lahu2010_reference.md) | — | parent + metabolite (no model) | 1 | Lahu G et al., Population pharmacokinetic modelling of…, Clinical pharmacokinetics (2010) | [10.2165/11536600-000000000-00000](https://doi.org/10.2165/11536600-000000000-00000) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_noxide, central_noxide</sub> | [Facius_2018_nlmixr2lib](drugs/drug_roflumilast/Roflumilast_Facius2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Facius A et al., Pharmacokinetic and Pharmacodynamic Mod…, Clinical pharmacokinetics (2018) | [10.1007/s40262-018-0671-4](https://doi.org/10.1007/s40262-018-0671-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_noxide</sub> | [Lahu_2010_nlmixr2lib](drugs/drug_roflumilast/Roflumilast_Lahu2010_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lahu G et al., Population pharmacokinetic modelling of…, Clinical pharmacokinetics (2010) | [10.2165/11536600-000000000-00000](https://doi.org/10.2165/11536600-000000000-00000) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [↳ reference](drugs/drug_roflumilast/Roflumilast_Lahu2010_reference.md) | — | parent + metabolite (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Plock_2017_0_05_mg](drugs/drug_roflumilast/Roflumilast_Plock2017_0_05_mg.md) | — | parent + metabolite (no model) | 5 | Plock N et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical and translational… (2017) | [10.1111/cts.12436](https://doi.org/10.1111/cts.12436) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ 0_15_mg](drugs/drug_roflumilast/Roflumilast_Plock2017_0_15_mg.md) | — | parent + metabolite (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ 0_35_mg](drugs/drug_roflumilast/Roflumilast_Plock2017_0_35_mg.md) | — | parent + metabolite (no model) | 5 |  |  |
@@ -46,6 +48,18 @@ It is given orally as tablets or topically as creams or foams. Roflumilast is au
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Facius_2018_time_to_treatment_discontinuation_due_to_AEs_of_interest](drugs/drug_roflumilast/pd_Facius_2018_time_to_treatment_discontinuation_due_to_AEs_of_.md) | time to treatment discontinuation due to AEs of interest ← roflumilast and roflumilast N-oxide · time-to-event model | — | Facius A et al., Pharmacokinetic and Pharmacodynamic Mod…, Clinical pharmacokinetics (2018) | [10.1007/s40262-018-0671-4](https://doi.org/10.1007/s40262-018-0671-4) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Plock_2017_HbA1c](drugs/drug_roflumilast/pd_Plock_2017_HbA1c.md) | HbA1c ← roflumilast and roflumilast‐N‐oxide · direct Emax (saturable) effect | — | Plock N et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical and translational… (2017) | [10.1111/cts.12436](https://doi.org/10.1111/cts.12436) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=roflumilast).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: PDE4A (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -58,13 +72,13 @@ It is given orally as tablets or topically as creams or foams. Roflumilast is au
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 09:28 | 0:01 | 9/0/0 | 3/1/0 | 0/0/0 | 3,157/34 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-08 02:53 | 0:01 | 11/0/0 | 3/1/0 | 0/0/0 | 2,533/30 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 9  ·  extracted 0  ·  needs review 9  ·  rejected 0  ·  stale 0
+- **records:** 11  ·  extracted 0  ·  needs review 11  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

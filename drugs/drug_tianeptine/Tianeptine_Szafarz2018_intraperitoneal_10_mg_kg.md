@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> No value for tianeptine's clearance, absorption rate constant and absorption lag time; the model does not reproduce the paper's terminal half-life (paper 7.53, model 2.24) (+4 more).
+> No value for tianeptine's clearance, absorption rate constant and absorption lag time; the model does not reproduce the paper's terminal half-life (paper 7.53, model 1.76) (+4 more).
 
 <div class="pk-model-meta" hidden drug="tianeptine" model-id="Tianeptine_Szafarz2018_intraperitoneal_10_mg_kg" status="model_quarantined" stale="false" population="rats" measured-compound="tianeptine" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -59,7 +59,7 @@ Szafarz M, Wencel A, Pociecha K, Fedak FA, Wlaź P, Wyska E. Pharmacokinetic stu
 
 ### Reviewer guidance
 
-**No value for tianeptine's clearance, absorption rate constant and absorption lag time; the model does not reproduce the paper's terminal half-life (paper 7.53, model 2.24) (+4 more).**
+**No value for tianeptine's clearance, absorption rate constant and absorption lag time; the model does not reproduce the paper's terminal half-life (paper 7.53, model 1.76) (+4 more).**
 
 The model was built, but tianeptine's clearance, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUC∞), so that value has no SI equivalent. Extracted — tianeptine: tmax 0.083 h, kel 14.7 h−1, t1/2z 14 h, V 18.1 L/kg, AUC∞ 7.05 mg∙h/L, CLnorm/F 7.17 L/h/kg, MRT 10.4 h.
 
@@ -184,9 +184,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.769 (10 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.769 | cross-check contradicted by a second reader: verdict disputed; agreement 0.769 (10 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | fail | 7.53 | 2.235 | 0.2969 | reported 7.53 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 1.16 | 2.235 | 1.927 | reported 1.16 h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.235 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 7.53 | 1.757 | 0.2333 | reported 7.53 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 1.16 | 1.757 | 1.514 | reported 1.16 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 1.757 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -208,6 +208,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

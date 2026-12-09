@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was refused because the paper was classified as about another drug, despite listing chrysin clearance of 5.609 mL/min/kg.
+> paper_subject_is_other_drug; t0_analyte_identity.
 
 <div class="pk-model-meta" hidden drug="5,7-Dihydroxyflavone" model-id="D_57Dihydroxyflavone_LobatoTapia2023_reference" status="rejected" stale="false" population="unknown" measured-compound="57_dihydroxyflavone" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Lobato-Tapia CA, Moreno-Hernández Y, Olivo-Vidal ZE. In Silico Studies of Four 
 
 ### Reviewer guidance
 
-**The record was refused because the paper was classified as about another drug, despite listing chrysin clearance of 5.609 mL/min/kg.**
+**paper_subject_is_other_drug; t0_analyte_identity.**
 
-The record identifies the measured compound as 57-dihydroxyflavone and reports clearance of 5.609 mL/min/kg and volume of distribution of 1.251 L/kg. The finding says the paper does not model this drug, while also noting that predicted ADMET kinetic values for chrysin (5,7-dihydroxyflavone) are numerically present. Extracted — 57 dihydroxyflavone: CL 5.61 mL/min/kg, V 1.25 L/kg.
+Extracted — 57 dihydroxyflavone: CL 5.61 mL/min/kg, V 1.25 L/kg.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

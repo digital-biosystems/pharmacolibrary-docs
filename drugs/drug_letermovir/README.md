@@ -82,7 +82,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:16 | 0:01 | 4/2/0 | 1/0/0 | 0/0/0 | 2,160/137 | einfracz / qwen3.8-27b | 9 | 2/7 | 9/0 | 0 |
+| 2026-12-08 05:52 | 0:00 | 4/2/0 | 1/0/0 | 0/0/0 | 1,358/67 | einfracz / qwen3.8-27b | 9 | 2/7 | 9/0 | 0 |
 
 ## Coverage
 
@@ -97,9 +97,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Prohn_2017_ACoP.pdf` | M. Prohn et al., Nonlinear Pharmacokinetics of Letermovi… (2017) | popPK | 7 |  |  | The paper describes a nonlinear compartmental PK model for letermovir in humans, but the specific numeric parameter estimates (CL, V, Q, etc.) are not provided in the text or evidence. |
+| `Fancourt_2018_ACoP.pdf` | Craig Fancourt et al., Comparison of two population pharmacoki… (2018) | popPK | 10 |  |  | The paper is a population PK study of letermovir with relevant parameters identified, but the specific numeric values in the comparison table are missing from the provided evidence. |
 
-<sub>queue written 2026-12-08 03:16 UTC</sub>
+<sub>queue written 2026-12-08 05:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -110,6 +110,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Carter_2025 | irrelevant | 0 | 0 | The paper describes in vitro virology and drug resistance profiling of HCMV mutants, not the pharmacokinetics of letermovir. |
 | popPK | Chemaly_2019 | irrelevant | 0 | 0 | This is a systematic review of in vitro antiviral activity (EC50 values) and does not report quantitative pharmacokinetic parameters for letermovir. |
 | popPK | Chou_2022 | irrelevant | 0 | 0 | The paper focuses on genotypic resistance mutations and in-vitro EC50 values for letermovir, not pharmacokinetic disposition parameters. |
+| popPK | Fancourt_2018_ACoP | relevant | 10 | 0 | The paper is a population PK study of letermovir with relevant parameters identified, but the specific numeric values in the comparison table are missing from the provided evidence. |
 | popPK | Fromage_2025 | relevant | 8 | 2 | The study implements a POPPK model for letermovir and provides some exposure metrics (Cmax, C24h) and a volume of distribution, but the specific quantitative structural parameter values (CL, V1, V2, Q, Ka) are stated to be in Table 1 which is not included in the provided evidence. |
 | popPK | Groll_2024 | relevant | 5 | 2 | The paper reports exposure metrics (AUC) for letermovir in adolescents but does not list specific compartmental PK parameter values (CL, V, Q) in the provided text; it references population PK simulations rather than providing the model parameter estimates for this cohort. |
 | popPK | Guo_2022 | irrelevant | 0 | 0 | The paper reports in vitro antiviral activity (EC50, CC50) of synthesized piperidine analogs, with letermovir mentioned only as a comparator agent without any pharmacokinetic data. |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> Second reader disputed the record because it groups Salbutamol, Clenbuterol, and Terbutaline as the dosed compounds, though the paper focused on Salbutamol.
+> T6_deviations; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Veseli2026_reference" status="needs_review" stale="false" population="Ross 308 broiler chickens" measured-compound="Salbutamol, Clenbuterol, Terbutaline" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,13 +57,13 @@ Veseli D, Jovanov S, Hajrulai-Musliu Z. Comparative residue depletion and tissue
 
 ### Reviewer guidance
 
-**Second reader disputed the record because it groups Salbutamol, Clenbuterol, and Terbutaline as the dosed compounds, though the paper focused on Salbutamol.**
+**T6_deviations; x1_cross_check.**
 
-The record lists all three beta-agonists for the dose compound and primary analyte, whereas the second reader identified only salbutamol as correct. This discrepancy prevented full agreement between the readers, with only 4 of 6 compared fields matching. Additionally, the model is a single-pool retention structure that calculates body burden rather than plasma concentrations. Extracted — salbutamol: kel 0.491 day−1, t1/2z 1.41 days; Salbutamol, Clenbuterol, Terbutaline: V 0.81 l/kg, kabs 0.5 h −1, tlag 1.5 h.
+Extracted — salbutamol: kel 0.491 day−1, t1/2z 1.41 days; Salbutamol, Clenbuterol, Terbutaline: V 0.81 l/kg, kabs 0.5 h −1, tlag 1.5 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Salbutamol, Clenbuterol, Terbutaline, the second reading salbutamol; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -156,7 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Salbutamol, Clenbuterol, Terbutaline) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.667 (4 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (4 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | skipped |  | 33.88 |  | the transcribed record carries no number for this value |
 | T1_t_half_terminal | reference | skipped |  | 33.88 |  | the transcribed record carries no number for this value |
@@ -174,17 +174,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_modelica.zip" download>Salbutamol_Veseli2026_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_fmi.zip" download>Salbutamol_Veseli2026_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_matlab.zip" download>Salbutamol_Veseli2026_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_sbml.zip" download>Salbutamol_Veseli2026_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_cellml.zip" download>Salbutamol_Veseli2026_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_modelica.zip" download>Salbutamol_Veseli2026_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_fmi.zip" download>Salbutamol_Veseli2026_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_matlab.zip" download>Salbutamol_Veseli2026_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_sbml.zip" download>Salbutamol_Veseli2026_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_cellml.zip" download>Salbutamol_Veseli2026_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

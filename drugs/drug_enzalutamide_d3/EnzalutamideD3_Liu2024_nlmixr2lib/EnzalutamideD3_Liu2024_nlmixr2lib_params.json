@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "EnzalutamideD3_Liu2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.46746
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.6111111111111116e-08,
+  "F": 1.0,
+  "MM": 0.46746,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00025,
+  "VdpPerKg": 0.0008300000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.4722222222222224e-06,
+  "k21": 3.4722222222222224e-06,
+  "ka": 0.00036666666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4359.904452811681
+ },
+ "reference_peaks": {
+  "C_central": 0.002859113646584287
+ },
+ "stop_time": 1382400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

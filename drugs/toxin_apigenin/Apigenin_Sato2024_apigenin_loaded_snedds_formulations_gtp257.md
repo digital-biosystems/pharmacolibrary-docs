@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Apigenin’s apparent clearance (97.34 L/hr/kg) and bioavailability-adjusted volume (1854.3 L/kg) were rejected as implausibly large, consistent with a unit/scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Sato2024_apigenin_loaded_snedds_formulations_gtp257" status="rejected" stale="false" population="rats" measured-compound="Apigenin" parameterization="apparent" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Sato VH, Sato H, Sangfuang M, Nontakham J, Junyaprasert VB, Teeranachaideekul V 
 
 ### Reviewer guidance
 
-**Apigenin’s apparent clearance (97.34 L/hr/kg) and bioavailability-adjusted volume (1854.3 L/kg) were rejected as implausibly large, consistent with a unit/scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record reports apparent clearance normalized to body size of 97.34 L/hr/kg and bioavailability-adjusted volume of 1854.3 L/kg. A reported unit could not be converted to SI, leaving the parameter without an SI value; the finding attributes the implausible magnitude to a unit/scale extraction error. Extracted — apigenin: Cmax 27.1 ng/mL, tmax 0.83 hr, AUCt 419 µg ⋅hr/L, AUC∞ 618 µg ⋅hr/L, kel 0.0609 hr−1, t1/2z 13.4 hr, CLnorm/F 97.3 L/hr/kg, V/F 1.85e+03 L/kg, … (+1).
+A reported unit could not be converted (Frel), so that value has no SI equivalent. Extracted — apigenin: Cmax 27.1 ng/mL, tmax 0.83 hr, AUCt 419 µg ⋅hr/L, AUC∞ 618 µg ⋅hr/L, kel 0.0609 hr−1, t1/2z 13.4 hr, CLnorm/F 97.3 L/hr/kg, V/F 1.85e+03 L/kg, … (+1).
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

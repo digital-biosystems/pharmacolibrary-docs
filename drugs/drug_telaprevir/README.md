@@ -74,7 +74,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:41 | 0:00 | 1/0/0 | 3/0/0 | 0/0/0 | 2,848/30 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-08 03:53 | 0:00 | 1/0/0 | 3/0/0 | 0/0/0 | 2,500/32 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
@@ -83,20 +83,12 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Choi_2016_ACoP_2.pdf` | Yewon Choi et al., A population Pharmacokinetic Analysis o… (2016) | popPK | 10 |  |  | The abstract explicitly lists quantitative population PK parameters (CL/F, Vd/F, Ka, lag time) for telaprevir. |
-
-<sub>queue written 2026-12-08 01:16 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Adiwijaya_2011_PAGE | irrelevant | 1 | 0 | The study is a mechanistic viral dynamics model for treatment optimization, not a population pharmacokinetic study, and no specific telaprevir PK parameter values are reported in the provided text. |
+| PGx | Adiwijaya_2011_PAGE | not_relevant | 0 | 0 | The paper describes a mechanistic pharmacovirodynamic model for viral eradication and does not report pharmacogenomic effects on PK or PD parameters. |
 | popPK | Balaraju_2015 | irrelevant | 0 | 0 | The paper is a medicinal chemistry study on the synthesis and anti-HCV activity of novel compounds, and telaprevir is only mentioned as a current standard of care comparator. |
 | PGx | Balaraju_2015 | not_relevant | 0 | 0 | The paper reports the synthesis of new anti-HCV compounds and does not discuss telaprevir pharmacogenomics. |
 | popPK | Dufner-Beattie_2014 | irrelevant | 0 | 0 | The paper describes the identification and in-vitro antiviral activity of a novel HCV inhibitor (AP80978), with telaprevir serving only as a comparator for potency, and contains no pharmacokinetic parameter data for telaprevir. |

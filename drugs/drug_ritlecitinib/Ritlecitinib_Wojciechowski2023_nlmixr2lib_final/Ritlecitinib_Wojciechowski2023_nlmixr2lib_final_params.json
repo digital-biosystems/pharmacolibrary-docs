@@ -1,0 +1,47 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (L04AF08)",
+ "model_id": "Ritlecitinib_Wojciechowski2023_nlmixr2lib_final",
+ "molar_masses": {
+  "C_central": 0.285351
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Wojciechowski_2023:discussion_prose",
+    "value_si": 41.0
+   },
+   {
+    "source": "Wojciechowski_2023:discussion_prose",
+    "value_si": 14.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.9243333333333332e-05,
+  "F": 1.0,
+  "MM": 0.285351,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0021109142857142858,
+  "VdpPerKg": 6.808057142857144e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 8.117055555555556e-08,
+  "k21": 8.117055555555556e-08,
+  "ka": 0.0021972222222222224,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1599.297181500319
+ },
+ "reference_peaks": {
+  "C_central": 0.0002648034702376853
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Copper(I) oxide&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/&quot;},{&quot;label&quot;:&quot;Hirano_1993 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CopperiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CopperiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Copper(I) oxide — `CopperiOxide_Hirano1993_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Copper(I) oxide" model-id="CopperiOxide_Hirano1993_reference" status="simulated" stale="false" population="rats" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Copper(I) oxide" model-id="CopperiOxide_Hirano1993_reference" status="needs_review" stale="false" population="rats" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Hirano S, Ebihara H, Sakai S, Kodama N, Suzuki KT. Pulmonary clearance and toxicity of intratracheally instilled cupric oxide in rats. Archives of toxicology 67(5):312–317 (1993).
@@ -29,6 +31,8 @@ Hirano S, Ebihara H, Sakai S, Kodama N, Suzuki KT. Pulmonary clearance and toxic
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_copper"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Hirano S, Ebihara H, Sakai S, Kodama N, Suzuki KT. Pulmonary clearance and toxic
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +53,13 @@ Hirano S, Ebihara H, Sakai S, Kodama N, Suzuki KT. Pulmonary clearance and toxic
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is copperi oxide's own; they describe Copper.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is copperi oxide's own; they describe Copper. Extracted — Copper: t1/2z 37 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Cupric oxide, the second reading cupric oxide (CuO); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -129,7 +133,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable | pass | retainedFraction (measured=Copper) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
 | X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">

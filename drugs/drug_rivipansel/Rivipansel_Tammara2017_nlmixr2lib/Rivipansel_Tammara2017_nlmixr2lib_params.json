@@ -1,0 +1,36 @@
+{
+ "dose_source": "library default",
+ "model_id": "Rivipansel_Tammara2017_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 1.4474200000000002
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.4722222222222224e-07,
+  "F": 1.0,
+  "MM": 1.4474200000000002,
+  "VdPerKg": 8.914285714285715e-05,
+  "Vdp2PerKg": 9.371428571428572e-06,
+  "VdpPerKg": 5.742857142857142e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 7.277777777777778e-07,
+  "k13": 8.77777777777778e-09,
+  "k21": 7.277777777777778e-07,
+  "k31": 8.77777777777778e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662081
+ },
+ "reference_peaks": {
+  "C_central": 0.001523767596832358
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

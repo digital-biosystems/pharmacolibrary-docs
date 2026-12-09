@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 2 mg oral (L04AE03)",
+ "model_id": "Siponimod_Huth2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.516605
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.666666666666668e-07,
+  "F": 0.848965,
+  "MM": 0.516605,
+  "Tlag": 5400.0,
+  "VdPerKg": 0.0006246371428571429,
+  "VdpPerKg": 0.0010341628571428573,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-06,
+  "k12": 8.339138888888889e-06,
+  "k21": 8.339138888888889e-06,
+  "ka": 0.00019083333333333336,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 12985.97194388778
+ },
+ "reference_peaks": {
+  "C_central": 1.551387504673872e-05
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

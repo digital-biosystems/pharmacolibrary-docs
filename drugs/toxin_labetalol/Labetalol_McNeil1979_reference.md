@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Labetalol clearance is mislabeled as endogenous biomarker clearance, a fundamental compound identity error in this abstract-derived retention model.
+> biomarker_kinetics_as_drug_pk; t0_analyte_identity (+1 more).
 
 <div class="pk-model-meta" hidden drug="Labetalol" model-id="Labetalol_McNeil1979_reference" status="rejected" stale="false" population="hypertensive patients" measured-compound="Labetalol" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,11 +52,11 @@ McNeil JJ, Anderson AE, Louis WJ, Morgan DJ. Pharmacokinetics and pharmacodynami
 
 ### Reviewer guidance
 
-**Labetalol clearance is mislabeled as endogenous biomarker clearance, a fundamental compound identity error in this abstract-derived retention model.**
+**biomarker_kinetics_as_drug_pk; t0_analyte_identity (+1 more).**
 
-The clearance parameter is explicitly labeled "Endogenous CL," indicating it represents a biomarker rather than Labetalol. This misattribution violates analyte identity checks, leading to rejection. Additionally, the model's retention structure lacks a volume of distribution parameter, rendering concentration predictions impossible without external input. Extracted — labetalol: t1/2z 3.25 hours, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — labetalol: t1/2z 3.25 hours, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -118,7 +118,8 @@ The clearance parameter is explicitly labeled "Endogenous CL," indicating it rep
 | T3_output_variable | pass | retainedFraction (measured=Labetalol) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

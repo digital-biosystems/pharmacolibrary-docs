@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The parameter for renal tissue concentration, value 44.4 ng/g, was misinterpreted as body burden, creating a unit dimension mismatch with mass.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q414 unit ng/g (dimensionless) vs [mass].
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Zhou1990_reference" status="rejected" stale="false" population="rats" measured-compound="Vinblastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Zhou XJ, Martin M, Placidi M, Cano JP, Rahmani R. In vivo and in vitro pharmacok
 
 ### Reviewer guidance
 
-**The parameter for renal tissue concentration, value 44.4 ng/g, was misinterpreted as body burden, creating a unit dimension mismatch with mass.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q414 unit ng/g (dimensionless) vs [mass].**
 
-The model incorrectly mapped the kidney drug proportion at 24 hours (44.4 ng/g) to the body_burden parameter. This assigns a concentration unit to a metric expecting mass, violating dimensional consistency. The record is also rejected as abstract-only, lacking a fitted structural model. Extracted — vinblastine: t1/2z 14.3 h, body_burden 44.4 ng/g, V 13.4 L/kg.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinblastine: t1/2z 14.3 h, body_burden 44.4 ng/g, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 45 mg parenteral (N02AC03)",
  "model_id": "Piritramide_Mller2006_reference",
  "molar_masses": {
-  "central.C": 0.4305851
+  "C_central": 0.4305851
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.65e-07,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662062
+  "C_central": 660.0000000662062
  },
  "reference_peaks": {
-  "central.C": 0.0003212461179389384
+  "C_central": 0.0003212461179389384
  },
  "stop_time": 259200.0,
  "template": "PK_1C",

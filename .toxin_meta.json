@@ -1090,6 +1090,11 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Plant toxins"
   },
+  "2_hexenal": {
+   "category": "UREM",
+   "chem_class": "Carbonyl compounds",
+   "label": "Uremic toxins"
+  },
   "2_hydroxyflutamide": {
    "category": "ANIM",
    "chem_class": "Benzenoids",
@@ -1124,6 +1129,16 @@
    "category": "PEST",
    "chem_class": "Benzenoids",
    "label": "Pesticides"
+  },
+  "2_nonenal": {
+   "category": "UREM",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Uremic toxins"
+  },
+  "2_octenal": {
+   "category": "UREM",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Uremic toxins"
   },
   "2_phenoxyethanol": {
    "category": "FOOD",
@@ -1165,6 +1180,11 @@
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
+  "3_carboxy_4_methyl_5_propyl_2_furan_propanoic_acid": {
+   "category": "UREM",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Uremic toxins"
+  },
   "3_chlorobiphenyl": {
    "category": "PCB",
    "chem_class": "Benzenoids",
@@ -1194,11 +1214,6 @@
    "category": "ANIM",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Animal toxins"
-  },
-  "44_arsenobis2_aminophenol_dihydrochloride": {
-   "category": "SYN",
-   "chem_class": "Benzenoids",
-   "label": "Synthetic toxins"
   },
   "44_methylenebis2_chloroaniline": {
    "category": "PEST",
@@ -1234,6 +1249,11 @@
    "category": "ANIM",
    "chem_class": "Unclassified",
    "label": "Animal toxins"
+  },
+  "4_hydroxynonenal": {
+   "category": "UREM",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Uremic toxins"
   },
   "4_hydroxyproline": {
    "category": "ANIM",
@@ -1304,6 +1324,11 @@
    "category": "PEST",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Pesticides"
+  },
+  "8_hydroxy_deoxyguanosine": {
+   "category": "UREM",
+   "chem_class": "Nucleosides, nucleotides, and analogues",
+   "label": "Uremic toxins"
   },
   "9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1": {
    "category": "FOOD",
@@ -2064,6 +2089,11 @@
    "category": "PEST",
    "chem_class": "Benzenoids",
    "label": "Pesticides"
+  },
+  "asymmetric_dimethylarginine": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "atenolol": {
    "category": "FOOD",
@@ -2864,11 +2894,6 @@
    "category": "DRUG",
    "chem_class": "Organic carbonic acids and derivatives",
    "label": "Drugs"
-  },
-  "carphenazine": {
-   "category": "SYN",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Synthetic toxins"
   },
   "ceftriaxone": {
    "category": "DRUG",
@@ -4010,6 +4035,11 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Animal toxins"
   },
+  "dihydroxyphenylalanine": {
+   "category": "UREM",
+   "chem_class": "Unclassified",
+   "label": "Uremic toxins"
+  },
   "diisobutyl_phthalate": {
    "category": "HOUS",
    "chem_class": "Benzenoids",
@@ -4074,6 +4104,11 @@
    "category": "FOOD",
    "chem_class": "Sulfoxides",
    "label": "Food toxins"
+  },
+  "dimethylamine": {
+   "category": "UREM",
+   "chem_class": "Unclassified",
+   "label": "Uremic toxins"
   },
   "dimethylarsinate": {
    "category": "PEST",
@@ -4504,6 +4539,11 @@
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
+  },
+  "ethylamine": {
+   "category": "UREM",
+   "chem_class": "Amines",
+   "label": "Uremic toxins"
   },
   "ethylbenzene": {
    "category": "CIG",
@@ -5105,6 +5145,21 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "guanidine": {
+   "category": "UREM",
+   "chem_class": "Organonitrogen compounds",
+   "label": "Uremic toxins"
+  },
+  "guanidinosuccinic_acid": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
+  },
+  "guanidoacetic_acid": {
+   "category": "UREM",
+   "chem_class": "Carboxylic acids and derivatives",
+   "label": "Uremic toxins"
+  },
   "halazepam": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
@@ -5119,11 +5174,6 @@
    "category": "DRUG",
    "chem_class": "Organofluorides",
    "label": "Drugs"
-  },
-  "haloxazolam": {
-   "category": "SYN",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Synthetic toxins"
   },
   "heat_labile_enterotoxin_escherichia_coli": {
    "category": "BACT",
@@ -5190,6 +5240,11 @@
    "chem_class": "Organic nitrogen compounds",
    "label": "Airborne pollutants"
   },
+  "hexanal": {
+   "category": "UREM",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Uremic toxins"
+  },
   "hexane": {
    "category": "PLANT",
    "chem_class": "Unclassified",
@@ -5204,11 +5259,6 @@
    "category": "PEST",
    "chem_class": "Organic nitrogen compounds",
    "label": "Pesticides"
-  },
-  "hexestrol": {
-   "category": "SYN",
-   "chem_class": "Phenylpropanoids and polyketides",
-   "label": "Synthetic toxins"
   },
   "hexobarbital": {
    "category": "DRUG",
@@ -5225,10 +5275,20 @@
    "chem_class": "Benzenoids",
    "label": "Pesticides"
   },
+  "hippuric_acid": {
+   "category": "UREM",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Uremic toxins"
+  },
   "histrionicotoxin": {
    "category": "ANIM",
    "chem_class": "Alkaloids and derivatives",
    "label": "Animal toxins"
+  },
+  "homocysteine": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "homogentisic_acid": {
    "category": "ANIM",
@@ -5320,6 +5380,11 @@
    "chem_class": "Alkaloids and derivatives",
    "label": "Plant toxins"
   },
+  "hypoxanthine": {
+   "category": "UREM",
+   "chem_class": "Imidazopyrimidines",
+   "label": "Uremic toxins"
+  },
   "ibandronate": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
@@ -5334,11 +5399,6 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
-  },
-  "ilepatril": {
-   "category": "SYN",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Synthetic toxins"
   },
   "imazamox": {
    "category": "PEST",
@@ -5380,6 +5440,16 @@
    "chem_class": "Benzenoids",
    "label": "Cigarette toxins"
   },
+  "indican": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
+  },
+  "indoleacetic_acid": {
+   "category": "UREM",
+   "chem_class": "Indoles and derivatives",
+   "label": "Uremic toxins"
+  },
   "indomethacin": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
@@ -5389,6 +5459,11 @@
    "category": "PEST",
    "chem_class": "Benzenoids",
    "label": "Pesticides"
+  },
+  "indoxyl_sulfate": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "infliximab": {
    "category": "ANIM",
@@ -5520,6 +5595,11 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "kynurenic_acid": {
+   "category": "UREM",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Uremic toxins"
+  },
   "l_alanine": {
    "category": "ANIM",
    "chem_class": "Carboxylic acids and derivatives",
@@ -5539,6 +5619,11 @@
    "category": "FOOD",
    "chem_class": "Organonitrogen compounds",
    "label": "Food toxins"
+  },
+  "l_cysteine": {
+   "category": "UREM",
+   "chem_class": "Carboxylic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "l_dopa": {
    "category": "FOOD",
@@ -5825,6 +5910,11 @@
    "chem_class": "Benzodiazepines",
    "label": "Food toxins"
   },
+  "lotaustralin": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
+  },
   "lovastatin": {
    "category": "DRUG",
    "chem_class": "Lactones",
@@ -5834,6 +5924,11 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "lycorine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "lymecycline": {
    "category": "DRUG",
@@ -5895,6 +5990,11 @@
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Food toxins"
   },
+  "malondialdehyde": {
+   "category": "UREM",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Uremic toxins"
+  },
   "mancozeb": {
    "category": "PEST",
    "chem_class": "Organic acids and derivatives",
@@ -5955,6 +6055,11 @@
    "chem_class": "Lignans, neolignans and related compounds",
    "label": "Food toxins"
   },
+  "matrine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "maurocalcin": {
    "category": "ANIM",
    "chem_class": "Proteins and peptides",
@@ -5995,6 +6100,11 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Pesticides"
   },
+  "melatonin": {
+   "category": "PLANT",
+   "chem_class": "Indoles and derivatives",
+   "label": "Plant toxins"
+  },
   "melittin_apis_mellifera": {
    "category": "ANIM",
    "chem_class": "Proteins and peptides",
@@ -6019,6 +6129,11 @@
    "category": "FOOD",
    "chem_class": "Naphthalenes",
    "label": "Food toxins"
+  },
+  "menthol": {
+   "category": "PLANT",
+   "chem_class": "Prenol lipids",
+   "label": "Plant toxins"
   },
   "meperidine": {
    "category": "DRUG",
@@ -6080,6 +6195,11 @@
    "chem_class": "Mercury and its compounds",
    "label": "Airborne pollutants"
   },
+  "mesaconitine": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
   "mesoridazine": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
@@ -6135,11 +6255,6 @@
    "chem_class": "Organooxygen compounds",
    "label": "Food toxins"
   },
-  "metharbital": {
-   "category": "SYN",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Synthetic toxins"
-  },
   "methdilazine": {
    "category": "DRUG",
    "chem_class": "Benzothiazines",
@@ -6169,6 +6284,11 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "methoxsalen": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
   },
   "methoxychlor": {
    "category": "PEST",
@@ -6220,6 +6340,11 @@
    "chem_class": "Organometallic compounds",
    "label": "Industrial and workplace toxins"
   },
+  "methylamine": {
+   "category": "UREM",
+   "chem_class": "Organonitrogen compounds",
+   "label": "Uremic toxins"
+  },
   "methylarsonic_acid_disodium_salt": {
    "category": "PEST",
    "chem_class": "Organometallic compounds",
@@ -6260,6 +6385,16 @@
    "chem_class": "Ergoline and derivatives",
    "label": "Drugs"
   },
+  "methyleugenol": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
+  "methylguanidine": {
+   "category": "UREM",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Uremic toxins"
+  },
   "methylmalonic_acid": {
    "category": "ANIM",
    "chem_class": "Organic acids and derivatives",
@@ -6274,6 +6409,11 @@
    "category": "AIR",
    "chem_class": "Unclassified",
    "label": "Airborne pollutants"
+  },
+  "methylparaben": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
   },
   "methylphenidate": {
    "category": "DRUG",
@@ -6460,10 +6600,30 @@
    "chem_class": "Isocoumarans",
    "label": "Drugs"
   },
+  "myristic_acid": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
   "myristicin": {
    "category": "PLANT",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Plant toxins"
+  },
+  "n1_methyl_2_pyridone_5_carboxamide": {
+   "category": "UREM",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Uremic toxins"
+  },
+  "n1_methyl_4_pyridone_3_carboxamide": {
+   "category": "UREM",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Uremic toxins"
+  },
+  "n6_carboxymethyllysine": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "n_butane": {
    "category": "FOOD",
@@ -6555,6 +6715,11 @@
    "chem_class": "Organooxygen compounds",
    "label": "Drugs"
   },
+  "neopterin": {
+   "category": "UREM",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Uremic toxins"
+  },
   "neosaxitoxin": {
    "category": "ANIM",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -6569,6 +6734,11 @@
    "category": "PLANT",
    "chem_class": "Prenol lipids",
    "label": "Plant toxins"
+  },
+  "niacinamide": {
+   "category": "UREM",
+   "chem_class": "Pyridines and derivatives",
+   "label": "Uremic toxins"
   },
   "nickel": {
    "category": "FOOD",
@@ -6690,10 +6860,20 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Bacterial toxins"
   },
+  "nonanal": {
+   "category": "UREM",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Uremic toxins"
+  },
   "nordiazepam": {
    "category": "DRUG",
    "chem_class": "Benzodiazepines",
    "label": "Drugs"
+  },
+  "norepinephrine": {
+   "category": "UREM",
+   "chem_class": "Phenols",
+   "label": "Uremic toxins"
   },
   "norethindrone": {
    "category": "DRUG",
@@ -6925,6 +7105,16 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Industrial and workplace toxins"
   },
+  "p_cresol": {
+   "category": "UREM",
+   "chem_class": "Benzenoids",
+   "label": "Uremic toxins"
+  },
+  "p_cresol_sulfate": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
+  },
   "p_cymene": {
    "category": "PLANT",
    "chem_class": "Lipids and lipid-like molecules",
@@ -7039,6 +7229,11 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "pentosidine": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "pentostatin": {
    "category": "DRUG",
@@ -7159,6 +7354,11 @@
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "phenylacetic_acid": {
+   "category": "UREM",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Uremic toxins"
   },
   "phenyldichloroarsine": {
    "category": "IND",
@@ -7584,6 +7784,11 @@
    "category": "PLANT",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Plant toxins"
+  },
+  "putrescine": {
+   "category": "UREM",
+   "chem_class": "Organonitrogen compounds",
+   "label": "Uremic toxins"
   },
   "pymetrozine": {
    "category": "PEST",
@@ -8185,6 +8390,16 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Food toxins"
   },
+  "spermidine": {
+   "category": "UREM",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Uremic toxins"
+  },
+  "spermine": {
+   "category": "UREM",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Uremic toxins"
+  },
   "spirodiclofen": {
    "category": "PEST",
    "chem_class": "Benzenoids",
@@ -8314,6 +8529,11 @@
    "category": "PEST",
    "chem_class": "Benzenoids",
    "label": "Pesticides"
+  },
+  "symmetric_dimethylarginine": {
+   "category": "UREM",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Uremic toxins"
   },
   "t2_toxin": {
    "category": "FUNG",
@@ -8835,6 +9055,16 @@
    "chem_class": "Organometallic compounds",
    "label": "Industrial and workplace toxins"
   },
+  "trimethylamine": {
+   "category": "UREM",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Uremic toxins"
+  },
+  "trimethylamine_n_oxide": {
+   "category": "UREM",
+   "chem_class": "Organonitrogen compounds",
+   "label": "Uremic toxins"
+  },
   "trimethylarsine": {
    "category": "IND",
    "chem_class": "Organometallic compounds",
@@ -8893,11 +9123,6 @@
   "troglitazone": {
    "category": "SYN",
    "chem_class": "Benzopyrans",
-   "label": "Synthetic toxins"
-  },
-  "tryparsamide": {
-   "category": "SYN",
-   "chem_class": "Organic acids and derivatives",
    "label": "Synthetic toxins"
   },
   "tubocurarine": {

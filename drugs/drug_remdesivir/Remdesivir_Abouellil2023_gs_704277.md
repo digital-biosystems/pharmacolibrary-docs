@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.21) (+2 more).
+> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.22) (+2 more).
 
 <div class="pk-model-meta" hidden drug="remdesivir" model-id="Remdesivir_Abouellil2023_gs_704277" status="needs_review" stale="false" population="healthy subjects" measured-compound="remdesivir" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -55,7 +55,7 @@ Abouellil A, Bilal M, Taubert M, Fuhr U. A population pharmacokinetic model of r
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.21) (+2 more).**
+**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.22) (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — remdesivir: V1 96.4 L, V2 8.64 L, Q 0.12 L/h, CL 36.9 L/h; GS-704277: CLfm 16.9 L/h.
 
@@ -153,7 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | skipped | 807 | 3.015e-05 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 726 | 3.015e-05 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 645.5 | 3.015e-05 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
-| T1_t_half_terminal | reference | fail | 29.36 | 2.208 | 0.0752 | reported 29.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 29.36 | 2.218 | 0.0756 | reported 29.36 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 1.0 h→SI vs simulated h |
 
@@ -177,6 +177,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_remdesivir/Remdesivir_Abouellil2023_gs_704277/Remdesivir_Abouellil2023_gs_704277_matlab_simbio.zip" download>Remdesivir_Abouellil2023_gs_704277_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_remdesivir/Remdesivir_Abouellil2023_gs_704277/Remdesivir_Abouellil2023_gs_704277_sbml.zip" download>Remdesivir_Abouellil2023_gs_704277_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_remdesivir/Remdesivir_Abouellil2023_gs_704277/Remdesivir_Abouellil2023_gs_704277_cellml.zip" download>Remdesivir_Abouellil2023_gs_704277_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_remdesivir/Remdesivir_Abouellil2023_gs_704277/Remdesivir_Abouellil2023_gs_704277_nlmixr2.zip" download>Remdesivir_Abouellil2023_gs_704277_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>

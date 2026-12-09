@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="ketamine" model-id="Ketamine_Liu2024_reference" status="needs_review" stale="false" population="pediatric subjects" measured-compound="ketamine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -49,9 +49,13 @@ Chenyao Liu, Alessandro Di Deo, Martina Franzin, Marianna Lucafò, Egidio Barbi,
 
 ### Reviewer guidance
 
+**The clearance plausibility check could not be computed.**
+
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — ketamine: CL 141 L/h, V 44.2 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has ketamine → norketamine (metabolism), the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -140,6 +144,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

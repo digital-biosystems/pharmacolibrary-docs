@@ -40,7 +40,7 @@ Ergonovine is only found in individuals that have used or taken this drug. It is
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [de_1994_reference](drugs/toxin_ergonovine/Ergonovine_de1994_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | de Groot AN et al., Pharmacokinetics and bioavailability of…, Biopharmaceutics & drug dis… (1994) | [10.1002/bdd.2510150106](https://doi.org/10.1002/bdd.2510150106) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [de_1994_reference](drugs/toxin_ergonovine/Ergonovine_de1994_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | de Groot AN et al., Pharmacokinetics and bioavailability of…, Biopharmaceutics & drug dis… (1994) | [10.1002/bdd.2510150106](https://doi.org/10.1002/bdd.2510150106) |
 
 ## Pharmacodynamics (PD)
 

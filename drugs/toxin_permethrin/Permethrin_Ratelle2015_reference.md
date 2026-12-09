@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because the peak concentration for cis-DCCA was recorded as 7 h instead of a concentration, and the abstract-only source prevented proper model fitting.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit h ([time]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Ratelle2015_reference" status="rejected" stale="false" population="orally exposed volunteers" measured-compound="cis-DCCA" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,13 +52,13 @@ Ratelle M, Côté J, Bouchard M. Toxicokinetics of permethrin biomarkers of expo
 
 ### Reviewer guidance
 
-**The record was rejected because the peak concentration for cis-DCCA was recorded as 7 h instead of a concentration, and the abstract-only source prevented proper model fitting.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit h ([time]) vs [mass] / [length] ** 3.**
 
-The parameter labeled 'peak concentrations' for cis-DCCA has a value of 7 with unit h, which is a time dimension rather than a mass/volume concentration. This unit mismatch causes the structural check to fail because the parameter expects a concentration. The record was built from the abstract alone, meaning the summary statistics stand in for a fitted model rather than representing actual pharmacokinetic parameters. Extracted — cis-DCCA: Cmax 7 h, t1/2z 6.2 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is permethrin's own; they describe cis-DCCA. Extracted — cis-DCCA: Cmax 7 h, t1/2z 6.2 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of mean apparent elimination half-life (t1⁄2) of 3-pba: this record has none, the second reading 6.5; it also differs on 5 more fields. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

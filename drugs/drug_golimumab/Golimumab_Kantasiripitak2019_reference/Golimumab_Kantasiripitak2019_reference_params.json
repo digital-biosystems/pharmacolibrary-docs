@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Golimumab_Kantasiripitak2019_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.8263888888888885e-09,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 0.000126,
+  "VdpPerKg": 5.5e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5.42824074074074e-09,
+  "k21": 5.42824074074074e-09,
+  "ka": 5.729166666666667e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 378151.503006012
+ },
+ "reference_peaks": {
+  "C_central": 0.007754034680569323
+ },
+ "stop_time": 7257600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

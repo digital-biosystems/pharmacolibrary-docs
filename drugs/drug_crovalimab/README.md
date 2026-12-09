@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;crovalimab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Crovalimab_Cosson2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cosson_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_crovalimab/Crovalimab_Cosson2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # crovalimab
 
@@ -13,11 +14,29 @@ Crovalimab is a complement inhibitor used to treat paroxysmal nocturnal hemoglob
 
 <small>⚠️ **Unverified** — written by `qwen3.8-27b` from general knowledge (no Wikidata entry found) and the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Cosson_2025_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> Paroxysmal nocturnal haemoglobinuria: 210 patients naive to complement inhibition and 211 patients switching from eculizumab (standard or higher-than-approved dose) or ravulizumab; plus 9 healthy volunteers (COMPOSER Part 1)., n = 430. [Run it in the simulator](drugs/drug_crovalimab/Crovalimab_Cosson2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_crovalimab/Crovalimab_Cosson2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Cosson_2025_reference](drugs/drug_crovalimab/Crovalimab_Cosson2025_reference.md) | — | 1-compartment (no model) | 1 | Cosson V et al., Pharmacokinetic characterization and ex…, British journal of clinical… (2025) | [10.1111/bcp.16394](https://doi.org/10.1111/bcp.16394) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_nlmixr2lib_auc</sub> | [Cosson_2025_nlmixr2lib](drugs/drug_crovalimab/Crovalimab_Cosson2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Cosson V et al., Pharmacokinetic characterization and ex…, British journal of clinical… (2025) | [10.1111/bcp.16394](https://doi.org/10.1111/bcp.16394) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [↳ reference](drugs/drug_crovalimab/Crovalimab_Cosson2025_reference.md) | — | 1-compartment (no model) | 1 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=crovalimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: C5 (antibody), C5 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +50,13 @@ Crovalimab is a complement inhibitor used to treat paroxysmal nocturnal hemoglob
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:06 | 1:32 | 1/0/0 | 0/0/0 | 0/0/0 | 82,654/4,748 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-10-07 00:06 | 1:32 | 2/0/0 | 0/0/0 | 0/0/0 | 82,654/4,748 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

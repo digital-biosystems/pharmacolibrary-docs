@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;ixazomib&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/&quot;},{&quot;label&quot;:&quot;Gupta_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ixazomib_Gupta2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ixazomib_Gupta2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Srimani_2022_platelet_count&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 platelet count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_platelet_count.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srimani_2022_M_protein&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_M_protein.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ixazomib_Gupta2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ixazomib_Gupta2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Srimani_2022_platelet_count&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 platelet count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_platelet_count.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srimani_2022_M_protein&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_M_protein.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 228, model 49.9); the covariate scenarios were not simulated.
+> The model does not reproduce the paper's terminal half-life (paper 228, model 50.1); the covariate scenarios were not simulated.
 
 <div class="pk-model-meta" hidden drug="ixazomib" model-id="Ixazomib_Gupta2017_nlmixr2lib" status="needs_review" stale="false" population="adults with multiple myeloma" measured-compound="ixazomib" parameterization="mechanistic" topology="3C"></div>
 
@@ -67,7 +67,7 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 228, model 49.9); the covariate scenarios were not simulated.**
+**The model does not reproduce the paper's terminal half-life (paper 228, model 50.1); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — ixazomib: CL 1.86 L/h, V1 13.7 L, Q 5.18 L/h, V2 309 L, Q2 26.1 L/h, V3 205 L, kabs 0.34 1/h, tlag 0.217 h, … (+1).
 
@@ -185,9 +185,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 0.02514 | 0.02513 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 0.43 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.001932 | 0.001932 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 0.43 mg and pulse), over the Modelica run |
-| T1_t_half_beta | reference | fail | 228 | 49.86 | 0.2187 | reported 9.5 days→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 228.7 | 49.86 | 0.218 | reported 9.53 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 224.4 | 49.86 | 0.2222 | reported 9.35 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 228 | 50.14 | 0.2199 | reported 9.5 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 228.7 | 50.14 | 0.2192 | reported 9.53 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 224.4 | 50.14 | 0.2235 | reported 9.35 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

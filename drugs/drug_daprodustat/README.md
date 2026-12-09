@@ -40,7 +40,26 @@ It is given by mouth as a tablet. It is authorized in the European Union, Japan,
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bailey_2019_Hgb](drugs/drug_daprodustat/pd_Bailey_2019_Hgb.md) | hemoglobin ← daprodustat · direct Emax (saturable) effect | — | Bailey CK et al., A randomized, 29-day, dose-ranging, eff…, BMC nephrology (2019) | [10.1186/s12882-019-1547-z](https://doi.org/10.1186/s12882-019-1547-z) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mahar_2018_ACoP_2_Hgb](drugs/drug_daprodustat/pd_Mahar_2018_ACoP_2_Hgb.md) | Hgb ← daprodustat · disease-progression model | — | Kelly M. Mahar et al., Population Kinetic/Pharmacodynamic (K/P… (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanNoort_2023_PAGE_2_Hgb](drugs/drug_daprodustat/pd_VanNoort_2023_PAGE_2_Hgb.md) | Hemoglobin (Hgb) ← daprodustat · indirect response — drug stimulates the production of Hemoglobin (Hgb) | — | Martijn van Noort et al., Population dose-Hgb modelling of Jesduv…, PAGE (2023) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=daprodustat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | testis | `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor/substrate, `CYP3A4` substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A6` substrate, `SLC22A8` substrate | DrugBank actor |
+| excretion | liver | `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: EGLN1 (inhibitor), EGLN2 (inhibitor), EGLN3 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +73,7 @@ It is given by mouth as a tablet. It is authorized in the European Union, Japan,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 08:25 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 2,875/30 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-08 05:21 | 0:07 | 1/0/0 | 3/0/0 | 0/0/0 | 4,995/1,174 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -69,10 +88,10 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Goulooze_2023_PAGE_2.pdf` | Sebastiaan C. Goulooze et al., Population pharmacokinetics of Jesduvro…, PAGE (2023) | popPK | 10 |  |  | The paper describes a population PK model for daprodustat and reports specific covariate effects (clearance reduction % and absorption rate differences), but the primary numeric parameter values (CL, V, Q, ka) are likely in the full text or supplementary material not fully displayed here. |
+| `Mahar_2018_ACoP.pdf` | Kelly M. Mahar et al., Population Pharmacokinetic (POP-PK) Ana… (2018) | popPK | 9 |  |  | The paper describes a population PK model for daprodustat in humans, but the specific numeric parameter values are not provided in the abstract evidence. |
 | `Janssens_2021.pdf` | Janssens LK et al., Sensing an Oxygen Sensor: Development a…, Analytical chemistry (2021) | pd | 4 | [10.1021/acs.analchem.1c02923](https://doi.org/10.1021/acs.analchem.1c02923) | [34677954](https://www.ncbi.nlm.nih.gov/pubmed/34677954) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-12-07 08:25 UTC</sub>
+<sub>queue written 2026-12-08 05:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,6 +100,8 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Bailey_2019 | relevant | 4 | 5 | The paper reports standard non-compartmental PK parameters (Cmax, AUC, t1/2) for daprodustat in Table S5, but lacks compartmental model parameters (CL, V, Q) required for population PK extraction. |
 | popPK | Goulooze_2023_PAGE_2 | relevant | 10 | 4 | The paper describes a population PK model for daprodustat and reports specific covariate effects (clearance reduction % and absorption rate differences), but the primary numeric parameter values (CL, V, Q, ka) are likely in the full text or supplementary material not fully displayed here. |
 | popPK | Janssens_2021 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic assay measuring HIF heterodimerization and potency (EC50), not pharmacokinetic disposition parameters. |
+| popPK | Mahar_2018_ACoP | relevant | 9 | 2 | The paper describes a population PK model for daprodustat in humans, but the specific numeric parameter values are not provided in the abstract evidence. |
+| PGx | Mahar_2018_ACoP | not_relevant | 6 | 0 | The paper mentions PGx covariates (BCRP and CYP2C8) in the model but explicitly states there was "no clinically significant influence on parent drug PK" and provides no quantitative effect sizes for these genetic variants. |
 | popPK | Mahar_2026 | relevant | 8 | 2 | The paper describes a population PK model for daprodustat and reports specific covariate effects (e.g., 42% reduction in clearance with clopidogrel, 46% higher ka in non-dialysis patients), but the primary numeric parameter estimates (CL, V, Q, ka values) are not explicitly listed in the provided text. |
 
 

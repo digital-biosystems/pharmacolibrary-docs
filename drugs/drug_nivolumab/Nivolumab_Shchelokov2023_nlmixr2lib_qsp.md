@@ -5,11 +5,11 @@
 
 # nivolumab — `Nivolumab_Shchelokov2023_nlmixr2lib_qsp`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:30 UTC (Needs review), but the paper was screened again on , so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states pd1_cd4, nivo_pd1_cd4, pd1_nivo_pd1_cd4, pd1_cd8, nivo_pd1_cd8, pd1_nivo_pd1_cd8.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states pd1_cd4, nivo_pd1_cd4, pd1_nivo_pd1_cd4, pd1_cd8, nivo_pd1_cd8, pd1_nivo_pd1_cd8.
 
-<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Shchelokov2023_nlmixr2lib_qsp" status="needs_review" stale="true" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Shchelokov2023_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Shchelokov_2023)
@@ -36,7 +36,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

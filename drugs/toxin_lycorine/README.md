@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Lycorine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lycorine_Kretzing2011_reference&quot;,&quot;label&quot;:&quot;Kretzing_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lycorine_Kretzing2011_reference&quot;,&quot;label&quot;:&quot;Kretzing_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Lycorine
 
@@ -30,7 +30,7 @@ Lycorine is a toxic crystalline alkaloid found in various Amaryllidaceae species
 
 ## Start here
 
-> **Kretzing_2011_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> beagle dogs. [Run it in the simulator](drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md?tab=Simulation) · [record](drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md)
+> **Kretzing_2011_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> beagle dogs. [Run it in the simulator](drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md?tab=Simulation) · [record](drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,15 +38,15 @@ Lycorine is a toxic crystalline alkaloid found in various Amaryllidaceae species
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Kretzing_2011_reference](drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kretzing S et al., Dose-dependent emetic effects of the Am…, Toxicon : official journal… (2011) | [10.1016/j.toxicon.2010.10.012](https://doi.org/10.1016/j.toxicon.2010.10.012) |
+| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Kretzing_2011_reference](drugs/toxin_lycorine/Lycorine_Kretzing2011_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kretzing S et al., Dose-dependent emetic effects of the Am…, Toxicon : official journal… (2011) | [10.1016/j.toxicon.2010.10.012](https://doi.org/10.1016/j.toxicon.2010.10.012) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">in vitro</span> | [Cimmino_2017_Anticancer_activity](drugs/toxin_lycorine/pd_Cimmino_2017_Anticancer_activity.md) | Anticancer activity ← lycorine · inhibition effect | — | Cimmino A et al., Amaryllidaceae alkaloids: Absolute conf…, Chirality (2017) | [10.1002/chir.22719](https://doi.org/10.1002/chir.22719) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">bird</span> | [Huang_2026_viral_loads](drugs/toxin_lycorine/pd_Huang_2026_viral_loads.md) | viral loads biomarker turnover ← lycorine | — | Huang M et al., Lycorine from Lycoris radiata attenuate…, Journal of ethnopharmacology (2026) | [10.1016/j.jep.2026.121614](https://doi.org/10.1016/j.jep.2026.121614) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">mouse</span> | [Yui_1998_cell_death](drugs/toxin_lycorine/pd_Yui_1998_cell_death.md) | induction of MM46 cell death ← lycorine · inhibition effect | — | Yui S et al., The inhibitory effect of lycorine on tu…, Immunopharmacology (1998) | [10.1016/s0162-3109(98)00040-x](https://doi.org/10.1016/s0162-3109(98)00040-x) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Cimmino_2017_Anticancer_activity](drugs/toxin_lycorine/pd_Cimmino_2017_Anticancer_activity.md) | Anticancer activity ← lycorine · inhibition effect | — | Cimmino A et al., Amaryllidaceae alkaloids: Absolute conf…, Chirality (2017) | [10.1002/chir.22719](https://doi.org/10.1002/chir.22719) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">bird</span> | [Huang_2026_viral_loads](drugs/toxin_lycorine/pd_Huang_2026_viral_loads.md) | viral loads biomarker turnover ← lycorine | — | Huang M et al., Lycorine from Lycoris radiata attenuate…, Journal of ethnopharmacology (2026) | [10.1016/j.jep.2026.121614](https://doi.org/10.1016/j.jep.2026.121614) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.95).">mouse</span> | [Yui_1998_cell_death](drugs/toxin_lycorine/pd_Yui_1998_cell_death.md) | induction of MM46 cell death ← lycorine · inhibition effect | — | Yui S et al., The inhibitory effect of lycorine on tu…, Immunopharmacology (1998) | [10.1016/s0162-3109(98)00040-x](https://doi.org/10.1016/s0162-3109(98)00040-x) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

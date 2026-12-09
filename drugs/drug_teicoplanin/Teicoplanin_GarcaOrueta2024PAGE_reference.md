@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01X&quot;,&quot;href&quot;:&quot;atc/J01X.md&quot;},{&quot;label&quot;:&quot;teicoplanin&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/&quot;},{&quot;label&quot;:&quot;Garc\u00edaOrueta_2024_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Teicoplanin_Chae2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chae_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Chae2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Chen2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Chen2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Fu2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Fu_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Fu2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Gao2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gao_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Gao2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_GarciaHervalejo2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;GarciaHervalejo_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_GarciaHervalejo2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Kim2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kim_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Kim2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Sun2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Sun2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Wang2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Wang2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Wi2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wi_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Wi2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Zhang2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Zhang2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Zhao2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Zhao2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teicoplanin_Zhou2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhou_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teicoplanin/Teicoplanin_Zhou2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'AUC0-24/MIC' 800 h ≠ Q19.
 
 <div class="pk-model-meta" hidden drug="teicoplanin" model-id="Teicoplanin_GarcaOrueta2024PAGE_reference" status="needs_review" stale="false" population="critically ill children" measured-compound="teicoplanin" parameterization="mechanistic" topology="2C"></div>
 
@@ -52,9 +53,13 @@ García-Orueta, Gastón, Trocóniz, Iñaki, Butragueño-Laiseca, Laura et al. Po
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'AUC0-24/MIC' 800 h ≠ Q19.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — teicoplanin: Ctrough 10 mg/L, Cmin 10 mg/L, CL 0.169 L/h, Q 0.287 L/h, V1 1.49 L, V2 2.97 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc0-24/mic: this record has 800, the second reading none; it also differs on 13 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -165,6 +170,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

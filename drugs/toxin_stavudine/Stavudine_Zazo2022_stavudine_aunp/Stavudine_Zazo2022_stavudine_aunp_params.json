@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 80 mg oral (J05AF04)",
  "model_id": "Stavudine_Zazo2022_stavudine_aunp",
  "molar_masses": {
-  "central.C": 0.224216
+  "C_central": 0.224216
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.277777777777778e-07,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 12003.41792809714
+  "C_central": 12003.41792809714
  },
  "reference_peaks": {
-  "central.C": 0.0005535472499108571
+  "C_central": 0.0005535472499108571
  },
  "review_status": "needs_review",
  "stop_time": 3628800.0,

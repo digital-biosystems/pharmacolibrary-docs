@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03A&quot;,&quot;href&quot;:&quot;atc/R03A.md&quot;},{&quot;label&quot;:&quot;formoterol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Formoterol_Back2020_reference&quot;,&quot;label&quot;:&quot;Back_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_formoterol/Formoterol_Back2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Formoterol_Soulele2017_reference&quot;,&quot;label&quot;:&quot;Soulele_2017_PAGE_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_formoterol/Formoterol_Soulele2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Formoterol_Back2020_reference&quot;,&quot;label&quot;:&quot;Back_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_formoterol/Formoterol_Back2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # formoterol
 
@@ -25,7 +25,7 @@ Formoterol is a long-acting beta-2 agonist used as a bronchodilator for asthma a
 
 ## Start here
 
-> **Back_2020_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_formoterol/Formoterol_Back2020_reference.md?tab=Simulation) · [record](drugs/drug_formoterol/Formoterol_Back2020_reference.md)
+> **Soulele_2017_PAGE_2_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> asthma patients, n = 90. [Run it in the simulator](drugs/drug_formoterol/Formoterol_Soulele2017_reference.md?tab=Simulation) · [record](drugs/drug_formoterol/Formoterol_Soulele2017_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Formoterol is a long-acting beta-2 agonist used as a bronchodilator for asthma a
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Soulele_2017_PAGE_2_reference](drugs/drug_formoterol/Formoterol_Soulele2017_reference.md) | — | 1-compartment (no model) | 4 | Soulele et al., On the population pharmacokinetics and…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Soulele_2017_PAGE_2_reference](drugs/drug_formoterol/Formoterol_Soulele2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Soulele et al., On the population pharmacokinetics and…, PAGE (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Back_2020_reference](drugs/drug_formoterol/Formoterol_Back2020_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Back HM et al., Exposure-Response and Clinical Outcome…, Pharmaceutics (2020) | [10.3390/pharmaceutics12040336](https://doi.org/10.3390/pharmaceutics12040336) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [van_1998_reference](drugs/drug_formoterol/Formoterol_van1998_reference.md) | — | 1-compartment (no model) | 4 | van den Berg BT et al., Pharmacokinetics and effects of formote…, European journal of clinica… (1998) | [10.1007/s002280050494](https://doi.org/10.1007/s002280050494) |
 
@@ -51,6 +51,7 @@ Formoterol is a long-acting beta-2 agonist used as a bronchodilator for asthma a
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span> | [Kume_2018_MCh_10_M_glycopyrronium_inhibition](drugs/drug_formoterol/pd_Kume_2018_MCh_10_M_glycopyrronium_inhibition.md) | Percent inhibition of methacholine (10 μM)-induced contraction in the presence of glycopyrronium (1 nM) ← formoterol · direct sigmoid Emax (Hill) effect | — | Kume H et al., Involvement of Allosteric Effect and K, International journal of mo… (2018) | [10.3390/ijms19071999](https://doi.org/10.3390/ijms19071999) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span> | [Kume_2018_MCh_10_M_inhibition](drugs/drug_formoterol/pd_Kume_2018_MCh_10_M_inhibition.md) | Percent inhibition of methacholine (10 μM)-induced contraction ← formoterol · direct sigmoid Emax (Hill) effect | — | Kume H et al., Involvement of Allosteric Effect and K, International journal of mo… (2018) | [10.3390/ijms19071999](https://doi.org/10.3390/ijms19071999) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span> | [Kume_2018_MCh_1_M_inhibition](drugs/drug_formoterol/pd_Kume_2018_MCh_1_M_inhibition.md) | Percent inhibition of methacholine (1 μM)-induced contraction ← formoterol · direct sigmoid Emax (Hill) effect | — | Kume H et al., Involvement of Allosteric Effect and K, International journal of mo… (2018) | [10.3390/ijms19071999](https://doi.org/10.3390/ijms19071999) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhudenkov_2018_ACoP_FEV1](drugs/drug_formoterol/pd_Zhudenkov_2018_ACoP_FEV1.md) | FEV1 ← formoterol · stimulation effect | — | Kirill Zhudenkov et al., Quantiﬁcation of lung function and risk… (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1998_peripheral_eosinophil_count](drugs/drug_formoterol/pd_van_1998_peripheral_eosinophil_count.md) | peripheral eosinophil count ← formoterol · direct sigmoid Emax (Hill) effect | — | van den Berg BT et al., Pharmacokinetics and effects of formote…, European journal of clinica… (1998) | [10.1007/s002280050494](https://doi.org/10.1007/s002280050494) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1998_plasma_potassium](drugs/drug_formoterol/pd_van_1998_plasma_potassium.md) | plasma potassium ← formoterol · direct sigmoid Emax (Hill) effect | — | van den Berg BT et al., Pharmacokinetics and effects of formote…, European journal of clinica… (1998) | [10.1007/s002280050494](https://doi.org/10.1007/s002280050494) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1999_plasma_eosinophil_concentration](drugs/drug_formoterol/pd_van_1999_plasma_eosinophil_concentration.md) | plasma eosinophil concentration ← formoterol · direct sigmoid Emax (Hill) effect | — | van den Berg BT et al., Pharmacokinetic/pharmacodynamic modelli…, Pulmonary pharmacology & th… (1999) | [10.1006/pupt.1999.0199](https://doi.org/10.1006/pupt.1999.0199) |
@@ -91,7 +92,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:07 | 0:02 | 2/1/0 | 9/1/0 | 0/0/0 | 2,788/30 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-08 05:38 | 0:12 | 2/1/0 | 10/1/0 | 0/0/0 | 5,506/1,382 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 

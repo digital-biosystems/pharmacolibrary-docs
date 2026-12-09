@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Pemetrexed_deRouw2024_nlmixr2lib_ckdepicrcys",
  "molar_masses": {
-  "central.C": 0.4274106
+  "C_central": 0.4274106
  },
  "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.5805555555555558e-06,
@@ -25,10 +25,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.000000066211
+  "C_central": 660.000000066211
  },
  "reference_peaks": {
-  "central.C": 0.001290576072175565
+  "C_central": 0.001290576072175565
  },
  "stop_time": 86400.0,
  "template": "PK_3C",

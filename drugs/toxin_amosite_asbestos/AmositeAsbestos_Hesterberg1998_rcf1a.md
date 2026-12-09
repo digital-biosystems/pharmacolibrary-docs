@@ -117,22 +117,23 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 144 | 168 | 1.167 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1200 | 168 | 0.14 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 9600 | 168 | 0.0175 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 168 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 168 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 1896 | 168 | 0.0886 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1176 | 168 | 0.1428 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 888 | 168 | 0.1892 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 216 | 168 | 0.7777 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 144 | 168 | 1.167 | days→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 144 | 168 | 1.167 | reported 6.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 168 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 9600 | 168 | 0.0175 | reported 400.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 168 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 168 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 1896 | 168 | 0.0886 | reported 79.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1176 | 168 | 0.1428 | reported 49.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 888 | 168 | 0.1892 | reported 37.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 216 | 168 | 0.7777 | reported 9.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 144 | 168 | 1.167 | reported 6.0 days→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 50 | 168 |  | unresolved time unit 'Ͼ50' |
-| T1_t_half_terminal | reference | fail | 48 | 168 | 3.499 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 120 | 168 | 1.4 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 144 | 168 | 1.167 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 888 | 168 | 0.1892 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 216 | 168 | 0.7777 | days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 48 | 168 | 3.499 | reported 2.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 120 | 168 | 1.4 | reported 5.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 144 | 168 | 1.167 | reported 6.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 888 | 168 | 0.1892 | reported 37.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 216 | 168 | 0.7777 | reported 9.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

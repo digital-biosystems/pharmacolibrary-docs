@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Brepocitinib_Maleki2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.389411
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.858333333333333e-06,
+  "F": 1.0,
+  "MM": 0.389411,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0014258,
+  "VdpPerKg": 0.0033214285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.527777777777778e-07,
+  "k21": 1.527777777777778e-07,
+  "ka": 0.000738888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4279.603769225187
+ },
+ "reference_peaks": {
+  "C_central": 0.000823126763229123
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

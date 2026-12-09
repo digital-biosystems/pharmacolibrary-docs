@@ -67,7 +67,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:34 | 0:01 | 0/0/0 | 5/0/0 | 0/0/0 | 1,288/84 | einfracz / qwen3.8-27b | 48 | 5/38 | 46/2 | 0 |
+| 2026-12-08 08:29 | 0:01 | 0/0/0 | 5/0/0 | 0/0/0 | 1,050/76 | einfracz / qwen3.8-27b | 48 | 5/38 | 46/2 | 0 |
 
 ## Coverage
 
@@ -119,6 +119,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Englund_2014 | not_relevant | 0 | 0 | The paper investigates the in vitro CYP450 inhibitory properties of transporter inhibitors (including ketoconazole) but does not report pharmacogenomic effects (gene variants) on PK/PD parameters. |
 | popPK | Fleishaker_2000 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of reboxetine, with ketoconazole mentioned only as a co-administered inhibitor affecting reboxetine clearance. |
 | PGx | Fleishaker_2000 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetics of reboxetine, not ketoconazole, and does not report pharmacogenomic effects on ketoconazole parameters. |
+| popPK | Freidig_2002_PAGE | irrelevant | 2 | 0 | The study is an in-vitro/mechanistic PBPK modeling paper where ketoconazole is used as a CYP3A4 inhibitor to predict midazolam pharmacokinetics, and no quantitative PK parameter values for ketoconazole itself are provided in the evidence. |
 | PGx | Fuhr_2005 | not_relevant | 0 | 0 | The paper investigates the metabolism of triamterene by CYP1A2 and does not report pharmacogenomic effects on the PK or PD of ketoconazole. |
 | popPK | Fujimaki_2001 | irrelevant | 0 | 0 | The study is an in-vitro investigation of nefiracetam metabolism where ketoconazole is used only as a CYP3A4 inhibitor, not as the subject drug for PK parameter estimation. |
 | popPK | Gaspar_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of fexofenadine as a P-glycoprotein probe substrate, not ketoconazole. |
@@ -186,11 +187,14 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Nielsen_2015 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic assay (H295R cell line) investigating endocrine disruption and steroidogenesis, not a pharmacokinetic study reporting disposition parameters for ketoconazole. |
 | PGx | Niemi_2003 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving rifampicin and ketoconazole, not pharmacogenomic effects of gene variants on ketoconazole PK/PD. |
 | PGx | Niwa_2014 | not_relevant | 0 | 0 | The paper reviews drug-drug interactions (CYP inhibition) of antifungals, not pharmacogenomic effects of gene variants on ketoconazole PK/PD. |
+| popPK | Nucci_2008_PAGE | irrelevant | 2 | 0 | The study models the pharmacokinetics of a different drug (GSK drug X) to characterize drug-drug interactions with ketoconazole as a CYP3A inhibitor, rather than modeling ketoconazole's own disposition parameters. |
+| PGx | Nucci_2008_PAGE | not_relevant | 0 | 0 | The study focuses on population PK modeling of a drug-drug interaction involving CYP3A inhibition, but does not report any data on pharmacogenomic variants or their effect on PK/PD parameters. |
 | PGx | Ogasawara_2020 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (ketoconazole inhibiting fedratinib metabolism) rather than a pharmacogenomic effect of a gene variant on ketoconazole's PK or PD. |
 | popPK | OlivaresMorales_2016_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of oxybutynin and its metabolite, with ketoconazole used only as a comparator in a simulated drug-drug interaction study, not as the subject drug for PK parameter estimation. |
 | popPK | OlivaresMorales_2018_PAGE | irrelevant | 0 | 0 | The paper is a simulation study using ketoconazole only as a comparator/inhibitor for oxybutynin, and does not report original quantitative PK parameters for ketoconazole itself. |
 | PGx | Parasrampuria_2016 | not_relevant | 0 | 0 | The paper reports drug-drug interactions (ketoconazole inhibiting edoxaban metabolism/transport) in a general population, not a pharmacogenomic effect based on specific gene variants or genotypes. |
 | popPK | Park_2014 | irrelevant | 0 | 0 | The study evaluates the antiparasitic efficacy of ketoconazole in ascidians, not its pharmacokinetic parameters. |
+| popPK | PerdaemsLambert_2002_PAGE | irrelevant | 0 | 0 | Ketoconazole is used only as a potential inhibitor/co-administered drug to predict drug-drug interactions with the subject drug ivabradine, and no specific quantitative PK parameters for ketoconazole are reported. |
 | popPK | Peron_2017 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of antiparasitic activity and drug combinations, containing no pharmacokinetic parameters for ketoconazole. |
 | popPK | Petropoulos_2017 | irrelevant | 0 | 0 | The study evaluates the antimicrobial properties of okra seeds, using ketoconazole only as a comparative reference for fungicidal activity, and contains no pharmacokinetic data. |
 | PGx | Pichard_1995 | not_relevant | 0 | 0 | The paper investigates the metabolism of zolpidem, not ketoconazole, and does not report pharmacogenomic effects on ketoconazole PK/PD. |

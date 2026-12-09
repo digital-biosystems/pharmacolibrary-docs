@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Psilocin&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/&quot;},{&quot;label&quot;:&quot;Levy-Cooperman_2026 \u00b7 somnolence&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Psilocin_Becker2022_reference&quot;,&quot;label&quot;:&quot;Becker_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Becker2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Brown2017_reference&quot;,&quot;label&quot;:&quot;Brown_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Brown2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Holze2023_reference&quot;,&quot;label&quot;:&quot;Holze_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Holze2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_any_teae&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_any_teae&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_any_teae.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_dizziness&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_dizziness&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_dizziness.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_dry_eye&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_dry_eye&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_dry_eye.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_euphoric_mood&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_euphoric_mood&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_euphoric_mood.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_fatigue&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_fatigue&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_fatigue.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_hallucination&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_hallucination&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_hallucination.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_headache&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_headache&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_headache.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_hypervigilance&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_hypervigilance&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_hypervigilance.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_nausea&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_nausea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_nausea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_rash&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_rash&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_rash.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_sluggishness&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_sluggishness&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_sluggishness.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_somnolence&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_somnolence&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_vision_blurred&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_vision_blurred&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_vision_blurred.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Meshkat2025_reference&quot;,&quot;label&quot;:&quot;Meshkat_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Meshkat2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Otto2025_reference&quot;,&quot;label&quot;:&quot;Otto_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Otto2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Psilocin_Becker2022_reference&quot;,&quot;label&quot;:&quot;Becker_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Becker2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Brown2017_reference&quot;,&quot;label&quot;:&quot;Brown_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Brown2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Holze2023_reference&quot;,&quot;label&quot;:&quot;Holze_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Holze2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Meshkat2025_reference&quot;,&quot;label&quot;:&quot;Meshkat_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Meshkat2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_Otto2025_reference&quot;,&quot;label&quot;:&quot;Otto_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_Otto2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_any_teae&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_any_teae&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_any_teae.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_dizziness&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_dizziness&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_dizziness.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_dry_eye&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_dry_eye&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_dry_eye.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_euphoric_mood&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_euphoric_mood&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_euphoric_mood.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_fatigue&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_fatigue&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_fatigue.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_hallucination&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_hallucination&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_hallucination.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_headache&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_headache&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_headache.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_hypervigilance&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_hypervigilance&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_hypervigilance.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_nausea&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_nausea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_nausea.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_rash&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_rash&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_rash.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_sluggishness&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_sluggishness&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_sluggishness.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_somnolence&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_somnolence&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Psilocin_LevyCooperman2026_vision_blurred&quot;,&quot;label&quot;:&quot;Levy-Cooperman_2026_vision_blurred&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psilocin/Psilocin_LevyCooperman2026_vision_blurred.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Psilocin — `Psilocin_LevyCooperman2026_somnolence`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-07, model 0.993).
+> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-07, model 0.993) (+2 more).
 
-<div class="pk-model-meta" hidden drug="Psilocin" model-id="Psilocin_LevyCooperman2026_somnolence" status="needs_review" stale="false" population="Healthy adults" measured-compound="Psilocin" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Psilocin" model-id="Psilocin_LevyCooperman2026_somnolence" status="rejected" stale="false" population="Healthy adults" measured-compound="Psilocin" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Levy-Cooperman N, Sellers E, Glue P, Szeto I, Brown D, Jarecki-Smith J et al. A Randomized, Double-Blind, Placebo-Controlled Single-Ascending-Dose Study to Identify a Subperceptual Dose of Psilocybin in Healthy Adults. Pharmaceuticals (Basel, Switzerland) 19(9) (2026).
@@ -31,7 +31,7 @@ Levy-Cooperman N, Sellers E, Glue P, Szeto I, Brown D, Jarecki-Smith J et al. A 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="t1_2z_psilocin"></div>
 
@@ -43,7 +43,7 @@ Levy-Cooperman N, Sellers E, Glue P, Szeto I, Brown D, Jarecki-Smith J et al. A 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,11 +53,11 @@ Levy-Cooperman N, Sellers E, Glue P, Szeto I, Brown D, Jarecki-Smith J et al. A 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-07, model 0.993).**
+**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-07, model 0.993) (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — psilocin: t1/2z 1.6 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -107,21 +107,22 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | psilocin (or metabolite) | paper about another drug |  | paper subject is not psilocin: the screen says the paper does not model this drug: The paper reports quantitative pharmacokinetic parameters for psilocin in humans, including Cmax, AUC, and terminal half-life, with specific |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=Psilocin) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 9.05e-07 | 0.9932 | 1.097e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.05e-07 | 0.9932 | 1.097e+06 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.36e-06 | 0.9932 | 1.853e+05 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.36e-06 | 0.9932 | 1.853e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | pass | 1.6 | 1.606 | 1.003 | h→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 1.606 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.6 | 1.606 | 1.003 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 1.4 | 0.0481 | 0.0344 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 9.05e-07 | 0.9932 | 1.097e+06 | reported 905.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.05e-07 | 0.9932 | 1.097e+06 | reported 0.905 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.36e-06 | 0.9932 | 1.853e+05 | reported 5360.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.36e-06 | 0.9932 | 1.853e+05 | reported 5.36 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | pass | 1.6 | 1.601 | 1.001 | reported 1.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 1.601 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.6 | 1.601 | 1.001 | reported 1.6 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1.4 | 0.0481 | 0.0344 | reported 1.4 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -133,58 +134,9 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence/Psilocin_LevyCooperman2026_somnolence_modelica.zip" download>Psilocin_LevyCooperman2026_somnolence_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence/Psilocin_LevyCooperman2026_somnolence_fmi.zip" download>Psilocin_LevyCooperman2026_somnolence_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence/Psilocin_LevyCooperman2026_somnolence_matlab.zip" download>Psilocin_LevyCooperman2026_somnolence_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence/Psilocin_LevyCooperman2026_somnolence_sbml.zip" download>Psilocin_LevyCooperman2026_somnolence_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence/Psilocin_LevyCooperman2026_somnolence_cellml.zip" download>Psilocin_LevyCooperman2026_somnolence_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.2043 | kg/mol |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 5e-07 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 5760 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Levy-Cooperman N, Sellers E, Glue P, Szeto I, Brown D, Jarecki-Smith J et al. A Randomized, Double-Blind, Placebo-Controlled Single-Ascending-Dose Study to Identify a Subperceptual Dose of Psilocybin in Healthy Adults. Pharmaceuticals (Basel, Switzerland) 19(9) (2026). [doi:10.3390/ph19091496](https://doi.org/10.3390/ph19091496)
-
-**This record:** Pharmacolibrary, model `Psilocin_LevyCooperman2026_somnolence`. <https://pharmacolibrary.github.io/#/drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence>
-
-```bibtex
-@misc{pharmacolibrary_PsilocinLevyCooperman2026somnolence,
-  title  = {{Pharmacolibrary model Psilocin_LevyCooperman2026_somnolence}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_psilocin/Psilocin_LevyCooperman2026_somnolence},
-  note   = {Parameters from doi:10.3390/ph19091496},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

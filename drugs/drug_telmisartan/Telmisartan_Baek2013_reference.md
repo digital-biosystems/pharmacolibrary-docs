@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 3, model 91.8); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0087, model 0.000817) (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 3, model 91.9); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0087, model 0.000817) (+1 more).
 
 <div class="pk-model-meta" hidden drug="telmisartan" model-id="Telmisartan_Baek2013_reference" status="needs_review" stale="false" population="beagle dogs" measured-compound="telmisartan" parameterization="apparent" topology="2C"></div>
 
@@ -60,7 +60,7 @@ Baek IH, Lee BY, Lee ES, Kwon KI. Pharmacokinetics of angiotensin II receptor bl
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 3, model 91.8); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0087, model 0.000817) (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 3, model 91.9); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0087, model 0.000817) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — telmisartan: CL 3.65 L/h, V/F 27.9 L, kabs 0.92 h -1, V1/F 2.19 L, V2/F 360 L, Q/F 12.7 L/h.
 
@@ -168,13 +168,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | fail | 0.00121 | 0.0008167 | 0.675 | reported 1.21 μg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.00268 | 0.0008167 | 0.3048 | reported 2.68 μg/ mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.00413 | 0.0008167 | 0.1978 | reported 4.13 μg/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | fail | 10.63 | 91.84 | 8.64 | reported 10.63 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 7.43 | 91.84 | 12.36 | reported 7.43 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 5.31 | 91.84 | 17.3 | reported 5.31 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3 | 91.84 | 30.61 | reported 3.0 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6 | 91.84 | 15.31 | reported 6.0 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 24 | 91.84 | 3.827 | reported 24.0 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.43 | 91.84 | 16.91 | reported 5.43 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 10.63 | 91.92 | 8.648 | reported 10.63 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 7.43 | 91.92 | 12.37 | reported 7.43 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5.31 | 91.92 | 17.31 | reported 5.31 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3 | 91.92 | 30.64 | reported 3.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6 | 91.92 | 15.32 | reported 6.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 24 | 91.92 | 3.83 | reported 24.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.43 | 91.92 | 16.93 | reported 5.43 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.8 | 1.476 | 1.845 | reported 0.8 h→SI vs simulated h |
 | T1_tmax | reference | pass | 1.83 | 1.476 | 0.8064 | reported 1.83 h→SI vs simulated h |
 | T1_tmax | reference | pass | 1.8 | 1.476 | 0.8199 | reported 1.8 h→SI vs simulated h |

@@ -51,16 +51,17 @@ Boni J et al., Pharmacokinetic and pharmacodynamic act…, Journal of clinical p
 
 | parameter | value (paper units) | SI |
 |---|---|---|
-| E0 | 0 | — |
+| E0 | 1 | — |
 | Emax | 1 | — |
 | EC50 | 14 mg/L | 0.014 kg/m3 |
 | gamma | 3.34 | — |
 
-Closed-form check points (response, SI): `at_0` = 0, `at_EC50` = 0, `at_inf` = 0
+Closed-form check points (response, SI): `at_0` = 1, `at_EC50` = 0.5, `at_inf` = 0
 
 Deviations:
 
 - `defaulted_parameters` — E0, Emax
+- `pd_binding_e0_relative_baseline` — no drug-free baseline reported; E0 = 1, so the response is a fraction of the baseline
 
 ## Review
 
@@ -71,7 +72,7 @@ Verdict <span class="pk-badge pk-badge--orange">Needs review</span> · route to 
 | `T0_driver` | pass | driver is the drug, a synonym or one of its metabolites (or unnamed) |
 | `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
 | `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
-| `T2_direction` | skipped | effect_direction 'inhibition' |
+| `T2_direction` | pass | the response falls, as IDR-I predicts |
 | `T3_plausibility` | pass | EC50, gamma, Imax and baseline in range |
 | `T4_defaults` | fail | a core parameter took a library default: E0, Emax |
 
@@ -108,12 +109,13 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_modelica.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_modelica.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_modelica.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_matlab.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_matlab.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_sbml.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_cellml.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_sbml.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_etodolac/Etodolac_Boni1999_PD_pain_intensity_difference_scores/Etodolac_Boni1999_PD_pain_intensity_difference_scores_cellml.zip" download>Etodolac_Boni1999_PD_pain_intensity_difference_scores_cellml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>

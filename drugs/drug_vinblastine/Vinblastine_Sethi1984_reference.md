@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 3.15, model 0.25); model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 3.15, model 0.343); model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) (+2 more).
 
 <div class="pk-model-meta" hidden drug="vinblastine" model-id="Vinblastine_Sethi1984_reference" status="model_quarantined" stale="false" population="adult male rhesus monkeys" measured-compound="vinblastine" parameterization="mechanistic" topology="2C"></div>
 
@@ -60,7 +60,7 @@ Sethi VS, Surratt P, Spurr CL. Pharmacokinetics of vincristine, vinblastine, and
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 3.15, model 0.25); model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 3.15, model 0.343); model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — vinblastine: t1/2α 1.9 min, t1/2β 152 min, V1 0.21 l/kg, V 1.5 l/kg, CL 7 ml/min/kg, kel 0.054 min-1, k12 0.281 min-1, k21 0.031 min-1.
 
@@ -156,10 +156,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (12 of 12 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
-| T1_t_half_beta | reference | fail | 3.15 | 0.2501 | 0.0794 | reported 189.0 min→SI vs simulated h |
-| T1_t_half_beta | reference | skipped | 175 | 0.2501 |  | unresolved time unit 'rain' |
-| T1_t_half_beta | reference | fail | 2.533 | 0.2501 | 0.0987 | reported 152.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 0.2501 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 3.15 | 0.3425 | 0.1087 | reported 189.0 min→SI vs simulated h |
+| T1_t_half_beta | reference | skipped | 175 | 0.3425 |  | unresolved time unit 'rain' |
+| T1_t_half_beta | reference | fail | 2.533 | 0.3425 | 0.1352 | reported 152.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 0.3425 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -181,6 +181,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;aducanumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aducanumab_Kandadi2018_reference&quot;,&quot;label&quot;:&quot;Kandadi_2018_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/Aducanumab_Kandadi2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kandadi_2022_SUVR&quot;,&quot;label&quot;:&quot;Kandadi_2022 \u00b7 SUVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/pd_Kandadi_2022_SUVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # aducanumab
 
@@ -13,10 +14,17 @@ Aducanumab is a monoclonal antibody anti-dementia drug indicated for Alzheimer's
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q15708278](https://www.wikidata.org/wiki/Q15708278), [Wikipedia](https://en.wikipedia.org/wiki/Aducanumab?oldid=1384988284) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Kandadi_2018_ACoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults with Alzheimer’s disease. [Run it in the simulator](drugs/drug_aducanumab/Aducanumab_Kandadi2018_reference.md?tab=Simulation) · [record](drugs/drug_aducanumab/Aducanumab_Kandadi2018_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub> | [Kandadi_2018_ACoP_reference](drugs/drug_aducanumab/Aducanumab_Kandadi2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Kumar Kandadi et al., Population Pharmacokinetics of Aducanum… (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states suvr</sub> | [Kandadi_2022_nlmixr2lib](drugs/drug_aducanumab/Aducanumab_Kandadi2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kandadi Muralidharan K et al., Population pharmacokinetics and standar…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12728](https://doi.org/10.1002/psp4.12728) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_aducanumab/Aducanumab_Kandadi2022_reference.md) | — | parent + metabolite (no model) | 0 (+4 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states app_plasma, bace_plasma, app_bace_plas…</sub> | [Lin_2022_nlmixr2lib_qsp](drugs/drug_aducanumab/Aducanumab_Lin2022_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Lin (2022) | — |
@@ -26,9 +34,9 @@ Aducanumab is a monoclonal antibody anti-dementia drug indicated for Alzheimer's
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--blue">Simulated</span> | [Kandadi_2022_SUVR](drugs/drug_aducanumab/pd_Kandadi_2022_SUVR.md) | composite SUVR ← aducanumab · indirect response — drug stimulates the loss of composite SUVR | — | Kandadi Muralidharan K et al., Population pharmacokinetics and standar…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12728](https://doi.org/10.1002/psp4.12728) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Kandadi_2022_SUVR](drugs/drug_aducanumab/pd_Kandadi_2022_SUVR.md) | composite SUVR ← aducanumab · indirect response — drug stimulates the loss of composite SUVR | ▶ model + simulator | Kandadi Muralidharan K et al., Population pharmacokinetics and standar…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12728](https://doi.org/10.1002/psp4.12728) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanMaanen_2025_PAGE_SUVR_Centiloid](drugs/drug_aducanumab/pd_VanMaanen_2025_PAGE_SUVR_Centiloid.md) | amyloid plaque ← aducanumab · indirect response — drug stimulates the loss of amyloid plaque | — | Eline Van Maanen et al., Joint Exposure-Response Analysis of PET…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--blue">Simulated</span> | [van_2025_CL](drugs/drug_aducanumab/pd_van_2025_CL.md) | amyloid plaque burden ← aducanumab · indirect response — drug stimulates the production of amyloid plaque burden | — | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [van_2025_CL](drugs/drug_aducanumab/pd_van_2025_CL.md) | amyloid plaque burden ← aducanumab · indirect response — drug stimulates the production of amyloid plaque burden | model (no simulator) | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Muralidharan_2022_ARIA_E](drugs/drug_aducanumab/pd_Muralidharan_2022_ARIA_E.md) | first incidence of ARIA-E ← aducanumab · time-to-event model | — | Muralidharan KK et al., A Time-to-Event Exposure-Response Model…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2047](https://doi.org/10.1002/jcph.2047) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Muralidharan_2022_ARIA_E_2](drugs/drug_aducanumab/pd_Muralidharan_2022_ARIA_E_2.md) | time to ARIA-E resolution ← aducanumab · time-to-event model | — | Muralidharan KK et al., A Time-to-Event Exposure-Response Model…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2047](https://doi.org/10.1002/jcph.2047) |
 
@@ -53,13 +61,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:38 | 0:02 | 2/2/0 | 5/0/0 | 0/0/0 | 3,873/281 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-08 05:03 | 0:01 | 3/2/0 | 5/0/0 | 0/0/0 | 1,273/88 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -68,6 +76,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 |---|---|---|---|---|---|
 | popPK | Frey_2016_PAGE | irrelevant | 4 | 0 | The study focuses on gantenerumab dosing using a PK/PD meta-analysis where aducanumab data is used as external input, but no quantitative PK parameters for aducanumab are reported in the evidence. |
 | popPK | Lim_2025 | relevant | 6 | 4 | Review citing population PK models of aducanumab with some numeric covariate effects (CL +13.4%, V1 +14.6%, V2 +12.9% in males), but full parameter values live in cited references/supplementary material. |
+| popPK | Monine_2018_ACoP | relevant | 4 | 1 | The paper reports a population PK model for aducanumab (human Phase 1 data), but the evidence only contains a relative clearance ratio (2-3x) and AUC ratio, lacking absolute numeric values for CL, V, or t1/2. |
 | popPK | Muralidharan_2022 | irrelevant | 3 | 0 | This is an exposure-response safety (ARIA-E) time-to-event model using aducanumab concentrations, not a PK disposition model; no numeric PK parameters (CL, V, half-life) appear in the evidence. |
 | popPK | van_2025 | irrelevant | 2 | 2 | This is a plaque-turnover exposure-response model, not a PK model; aducanumab is only one of several mAbs with a plaque-elimination slope, and no aducanumab PK parameters (CL, V, half-life) are reported; detailed values live in supplementary tables not provided. |
 
@@ -76,4 +85,4 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baducanumab%5D&amp;body=Drug%3A%20aducanumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aducanumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 01:02 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:02 UTC</sub>

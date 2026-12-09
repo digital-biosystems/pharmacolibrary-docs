@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1500 mg parenteral (J01DH04)",
+ "model_id": "Doripenem_AbdulAziz2016_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.42050400000000004
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.5844444444444448e-06,
+  "F": 1.0,
+  "MM": 0.42050400000000004,
+  "VdPerKg": 0.00022142857142857142,
+  "VdpPerKg": 0.0002528571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0015,
+  "k12": 1.0083333333333332e-05,
+  "k21": 1.0083333333333332e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662067
+ },
+ "reference_peaks": {
+  "C_central": 0.07668298650125244
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

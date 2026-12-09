@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).
 
 <div class="pk-model-meta" hidden drug="Cenerimod" model-id="Cenerimod_Lott2019_reference" status="needs_review" stale="false" population="healthy subjects and systemic lupus erythematosus (SLE) patients" measured-compound="cenerimod" parameterization="apparent" topology="2C"></div>
 
@@ -51,9 +51,13 @@ Dominik Lott, Pierre-Eric Juif, Jasper Dingemanse, Andreas Krause. Prediction of
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cenerimod: t1/2z 22 days, V1/F 121 L, V2/F 196 L, CL/F 1.42 L/h, tss 90 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of apparent volume of distribution of the central compartment: this record has none, the second reading 121; it also differs on 8 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -154,6 +158,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

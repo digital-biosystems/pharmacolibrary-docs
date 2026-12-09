@@ -8,6 +8,28 @@ PCB congeners: persistent industrial organochlorines. 35 toxins, 4 with records.
 
 - Benzenoids — 35
 
+## [Uremic toxins](toxins/UREM.md)
+
+Solutes retained in kidney failure. 42 toxins, 28 with records.
+
+- Amines — 1
+- Benzene and substituted derivatives — 2
+- Benzenoids — 1
+- Carbonyl compounds — 1
+- Carboxylic acids and derivatives — 2
+- Imidazopyrimidines — 1
+- Indoles and derivatives — 1
+- Lipids and lipid-like molecules — 2
+- Nucleosides, nucleotides, and analogues — 1
+- Organic acids and derivatives — 9
+- Organic nitrogen compounds — 4
+- Organic oxygen compounds — 5
+- Organoheterocyclic compounds — 4
+- Organonitrogen compounds — 4
+- Phenols — 1
+- Pyridines and derivatives — 1
+- Unclassified — 2
+
 ## [Cigarette toxins](toxins/CIG.md)
 
 Constituents of tobacco smoke. 49 toxins, 39 with records.
@@ -67,11 +89,11 @@ Mycotoxins and other fungal metabolites. 82 toxins, 48 with records.
 
 ## [Plant toxins](toxins/PLANT.md)
 
-Toxins made by plants. 125 toxins, 86 with records.
+Toxins made by plants. 135 toxins, 95 with records.
 
 - Alcohols and polyols — 1
-- Alkaloids and derivatives — 19
-- Benzene and substituted derivatives — 8
+- Alkaloids and derivatives — 21
+- Benzene and substituted derivatives — 10
 - Benzenoids — 6
 - Benzopyrans — 1
 - Carbonyl compounds — 1
@@ -81,14 +103,15 @@ Toxins made by plants. 125 toxins, 86 with records.
 - Flavonoids — 5
 - Hydrocarbon derivatives — 1
 - Hydrocarbons — 2
+- Indoles and derivatives — 1
 - Isoflavonoids — 1
-- Lipids and lipid-like molecules — 21
+- Lipids and lipid-like molecules — 23
 - Organic acids and derivatives — 3
-- Organic oxygen compounds — 6
+- Organic oxygen compounds — 7
 - Organoheterocyclic compounds — 5
 - Phenols — 1
-- Phenylpropanoids and polyketides — 14
-- Prenol lipids — 5
+- Phenylpropanoids and polyketides — 15
+- Prenol lipids — 6
 - Proteins and peptides — 2
 - Pteridines and derivatives — 1
 - Steroids and steroid derivatives — 2
@@ -284,7 +307,7 @@ Chemicals people meet at home. 52 toxins, 24 with records.
 
 ## [Airborne pollutants](toxins/AIR.md)
 
-Pollutants taken in with air. 133 toxins, 75 with records.
+Pollutants taken in with air. 133 toxins, 73 with records.
 
 - Arsenic and its compounds — 5
 - Benzenoids — 8
@@ -450,16 +473,14 @@ Naturally occurring toxins without a more specific source. 1 toxin, 1 with recor
 
 ## [Synthetic toxins](toxins/SYN.md)
 
-Synthetic chemicals without a more specific category. 16 toxins, 6 with records.
+Synthetic chemicals without a more specific category. 9 toxins, 6 with records.
 
 - Alkaloids and derivatives — 1
 - Benzene and substituted derivatives — 1
-- Benzenoids — 4
+- Benzenoids — 3
 - Benzopyrans — 1
-- Organic acids and derivatives — 2
 - Organic oxygen compounds — 1
-- Organoheterocyclic compounds — 4
-- Phenylpropanoids and polyketides — 1
+- Organoheterocyclic compounds — 1
 - Quinolines and derivatives — 1
 
 ## [Unclassified](toxins/MISC.md)

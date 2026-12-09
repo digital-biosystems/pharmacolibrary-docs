@@ -34,6 +34,15 @@ Basiliximab is an immunosuppressant used to prevent rejection in kidney transpla
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Kovarik_1999_2_reference](drugs/drug_basiliximab/Basiliximab_Kovarik1999v2_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Kovarik JM et al., Screening for basiliximab exposure-resp…, Clinical transplantation (1999) | [10.1034/j.1399-0012.1999.t01-2-130105.x](https://doi.org/10.1034/j.1399-0012.1999.t01-2-130105.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Kovarik_2001_reference](drugs/drug_basiliximab/Basiliximab_Kovarik2001_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Kovarik JM et al., A population pharmacokinetic screen to…, Clinical pharmacology and t… (2001) | [10.1067/mcp.2001.114887](https://doi.org/10.1067/mcp.2001.114887) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=basiliximab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL2RA (antibody), IL2RB (antibody).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -46,7 +55,7 @@ Basiliximab is an immunosuppressant used to prevent rejection in kidney transpla
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:50 | 0:36 | 3/0/0 | 0/0/0 | 0/0/0 | 57,203/3,475 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 09:18 | 0:02 | 3/0/0 | 0/0/0 | 0/0/0 | 1,108/84 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -57,18 +66,13 @@ Basiliximab is an immunosuppressant used to prevent rejection in kidney transpla
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kovarik_1999.pdf` | Kovarik JM et al., Population pharmacokinetics and exposur…, Transplantation (1999) | popPK | 10 | [10.1097/00007890-199911150-00012](https://doi.org/10.1097/00007890-199911150-00012) | [10573065](https://pubmed.ncbi.nlm.nih.gov/10573065) | The abstract explicitly reports quantitative population PK parameters including clearance (36.7 ml/hr), volume of distribution (8.0 L), and half-life (7.4 days) for basiliximab in humans. |
-| `Kovarik_1999_2.pdf` | Kovarik JM et al., Screening for basiliximab exposure-resp…, Clinical transplantation (1999) | popPK | 10 | [10.1034/j.1399-0012.1999.t01-2-130105.x](https://doi.org/10.1034/j.1399-0012.1999.t01-2-130105.x) | [10081632](https://pubmed.ncbi.nlm.nih.gov/10081632) | The paper explicitly reports population pharmacokinetic parameters (Vd, half-life, clearance) for basiliximab in humans. |
-| `Kovarik_2001.pdf` | Kovarik JM et al., A population pharmacokinetic screen to…, Clinical pharmacology and t… (2001) | popPK | 10 | [10.1067/mcp.2001.114887](https://doi.org/10.1067/mcp.2001.114887) | [11309548](https://pubmed.ncbi.nlm.nih.gov/11309548) | The paper is a population pharmacokinetic study of basiliximab in humans, and it explicitly reports quantitative values for clearance, volume of distribution, and half-life in the abstract. |
-| `Podichetty_2020.pdf` | Podichetty JT et al., Pharmacokinetics of Basiliximab for the…, Pharmacotherapy (2020) | popPK | 10 | [10.1002/phar.2347](https://doi.org/10.1002/phar.2347) | [31742732](https://pubmed.ncbi.nlm.nih.gov/31742732) | The study describes a population pharmacokinetic model for basiliximab in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Mentré_1999.pdf` | Mentré F et al., Constructing a prediction interval for…, Journal of pharmacokinetics… (1999) | popPK | 8 | [10.1023/a:1020658023774](https://doi.org/10.1023/a:1020658023774) | [10567956](https://pubmed.ncbi.nlm.nih.gov/10567956) | The paper describes a population pharmacokinetic analysis for basiliximab, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided text, which only reports derived prediction intervals for time to reach a threshold. |
-| `Offner_2002.pdf` | Offner G et al., A multicenter, open-label, pharmacokine…, Transplantation (2002) | popPK | 5 | [10.1097/00007890-200210150-00010](https://doi.org/10.1097/00007890-200210150-00010) | [12394837](https://pubmed.ncbi.nlm.nih.gov/12394837) | The study is a pharmacokinetic and safety study in humans, but the provided text contains no quantitative PK parameter values (CL, V, t1/2). |
+| `Mentré_1999_PAGE.pdf` | France Mentré et al., Constructing a Prediction Interval for…, PAGE (1999) | popPK | 10 |  |  | The paper describes a population pharmacokinetic model for basiliximab in humans but provides no specific parameter values (CL, V, Q, t1/2) in the evidence, only concentration thresholds and time-to-reach-threshold intervals. |
 
-<sub>queue written 2026-10-06 23:49 UTC</sub>
+<sub>queue written 2026-12-08 09:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,6 +82,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lamba_2010 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of mycophenolic acid, and basiliximab is only mentioned as a co-administered induction agent. |
 | popPK | Leber_2023 | irrelevant | 2 | 0 | The study reports negligible clearance for basiliximab and provides no quantitative PK parameters (CL, V) for it, as the modeling focus was on other drugs with measurable adsorption. |
 | popPK | Mentré_1999 | relevant | 8 | 0 | The paper describes a population pharmacokinetic analysis for basiliximab, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided text, which only reports derived prediction intervals for time to reach a threshold. |
+| popPK | Mentré_1999_PAGE | relevant | 10 | 3 | The paper describes a population pharmacokinetic model for basiliximab in humans but provides no specific parameter values (CL, V, Q, t1/2) in the evidence, only concentration thresholds and time-to-reach-threshold intervals. |
 | popPK | Offner_2002 | relevant | 5 | 0 | The study is a pharmacokinetic and safety study in humans, but the provided text contains no quantitative PK parameter values (CL, V, t1/2). |
 | popPK | Podichetty_2020 | relevant | 10 | 1 | The study describes a population pharmacokinetic model for basiliximab in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
 | popPK | Pyatt_2025 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of belatacept, not basiliximab (which is only mentioned as a comparator induction agent). |

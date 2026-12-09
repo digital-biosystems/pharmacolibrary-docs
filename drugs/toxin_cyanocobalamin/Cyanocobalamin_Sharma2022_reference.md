@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Cyanocobalamin&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/&quot;},{&quot;label&quot;:&quot;Sharma_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kashyap_2024_absolute_bioavailability&quot;,&quot;label&quot;:&quot;Kashyap_2024 \u00b7 absolute bioavailability&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/pd_Kashyap_2024_absolute_bioavailability.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The terminal half-life, AUC, AUC infinity, and mean residence time all erroneously use the dose unit 1mg/kg, creating dimensional mismatches that prevented publication.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q57 unit 1mg/kg ([mass]) vs [time]; Q88 unit 1mg/kg ([mass]) vs [mass] * [time] / [length] ** 3; Q17 unit 1mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Cyanocobalamin" model-id="Cyanocobalamin_Sharma2022_reference" status="rejected" stale="false" population="Swiss albino mice" measured-compound="Cyanocobalamin" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,11 +58,11 @@ Sharma P, Pathak P, Tyagi V, Khan F, Shanker K, Darokar MP et al. Investigation 
 
 ### Reviewer guidance
 
-**The terminal half-life, AUC, AUC infinity, and mean residence time all erroneously use the dose unit 1mg/kg, creating dimensional mismatches that prevented publication.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q57 unit 1mg/kg ([mass]) vs [time]; Q88 unit 1mg/kg ([mass]) vs [mass] * [time] / [length] ** 3; Q17 unit 1mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.**
 
-The terminal half-life and mean residence time are measured in mass per kilogram, conflicting with their required time dimensions. Both AUC and AUC infinity are also recorded with mass units instead of the expected concentration-time dimensions. This unit error prevented the conversion to standard SI values. Extracted — cyanocobalamin: t1/2z 121 1mg/kg, tmax 26.2 mins., Cmax 117 ng/ml, AUC 9.73e+03 1mg/kg, AUC∞ 2.14e+04 1mg/kg, MRT 188 1mg/kg.
+A reported unit could not be converted (t1/2z, AUC, AUC∞ and MRT), so that value has no SI equivalent. Extracted — cyanocobalamin: t1/2z 121 1mg/kg, tmax 26.2 mins., Cmax 117 ng/ml, AUC 9.73e+03 1mg/kg, AUC∞ 2.14e+04 1mg/kg, MRT 188 1mg/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 15 mg oral (N05CD08)",
  "model_id": "Midazolam_Kong2025_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.325767
+  "C_central": 0.325767
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.8777777777777777e-05,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 1344.635315152247
+  "C_central": 1344.635315152247
  },
  "reference_peaks": {
-  "central.C": 6.673908904830036e-05
+  "C_central": 6.673908904830036e-05
  },
  "stop_time": 86400.0,
  "template": "PK_2C_enteral",

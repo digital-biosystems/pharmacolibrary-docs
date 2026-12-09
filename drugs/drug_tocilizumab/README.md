@@ -38,6 +38,7 @@ Tocilizumab is an immunosuppressive monoclonal antibody used to treat conditions
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gibiansky_2014_ACoP_5_DAS28](drugs/drug_tocilizumab/pd_Gibiansky_2014_ACoP_5_DAS28.md) | DAS28 ← tocilizumab · indirect response — drug inhibits the production of DAS28 | — | Leonid Gibiansky et al., Effects of Tocilizumab on DAS28 in Pati… (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gibiansky_2017_ACoP_TFF](drugs/drug_tocilizumab/pd_Gibiansky_2017_ACoP_TFF.md) | time-to-first-flare ← tocilizumab · direct Emax (saturable) effect | — | Leonid Gibiansky et al., Population Pharmacokinetic and Exposure… (2017) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kovalenko_2020_ANC](drugs/drug_tocilizumab/pd_Kovalenko_2020_ANC.md) | Absolute Neutrophil Count ← tocilizumab · inhibition effect | — | Kovalenko P et al., Population Pharmacodynamic Model of Neu…, CPT: pharmacometrics & syst… (2020) | [10.1002/psp4.12534](https://doi.org/10.1002/psp4.12534) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Levi_2008_PAGE_DAS28](drugs/drug_tocilizumab/pd_Levi_2008_PAGE_DAS28.md) | DAS28 ← tocilizumab · indirect response — drug inhibits the production of DAS28 | — | Micha Levi et al., Relationship Between Serum Concentratio…, PAGE (2008) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Levi_2013_DAS28](drugs/drug_tocilizumab/pd_Levi_2013_DAS28.md) | Disease Activity Score using 28 joints ← tocilizumab · indirect response — drug inhibits the production of Disease Activity Score using 28 joints | — | Levi M et al., Exposure-response relationship of tocil…, Journal of clinical pharmac… (2013) | [10.1177/0091270012437585](https://doi.org/10.1177/0091270012437585) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Levi_2013_2_DAS28](drugs/drug_tocilizumab/pd_Levi_2013_2_DAS28.md) | Disease Activity Score using 28 joints ← tocilizumab · indirect response — drug inhibits the production of Disease Activity Score using 28 joints | — | Levi M et al., Exposure-Exposure Relationship of Tocil…, Journal of clinical pharmac… (2013) | [10.1177/0091270011437585](https://doi.org/10.1177/0091270011437585) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vaskeikina_2026_FVC](drugs/drug_tocilizumab/pd_Vaskeikina_2026_FVC.md) | forced vital capacity ← tocilizumab · direct Emax (saturable) effect | — | Vaskeikina M et al., Systematic Review and Model-Based Meta-…, Pharmaceutics (2026) | [10.3390/pharmaceutics18020250](https://doi.org/10.3390/pharmaceutics18020250) |
@@ -76,7 +77,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:49 | 0:04 | 9/3/0 | 18/0/0 | 0/0/0 | 4,057/101 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-08 06:25 | 0:02 | 9/3/0 | 19/0/0 | 0/0/0 | 4,082/122 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -91,9 +92,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Gibiansky_2017_ACoP_2.pdf` | Leonid Gibiansky et al., Bridging from Intravenous to Subcutaneo… (2017) | popPK | 8 |  |  | The paper describes a population PK study of tocilizumab with specific model details (two-compartment), but the abstract contains no quantitative parameter values (CL, V, etc.). |
+| `Koride_2018_ACoP.pdf` | Sarita Koride et al., Role of interleukin-6 (IL-6) in platele… (2018) | popPK | 6 |  |  | The study is a QSP/PD model for platelet homeostasis; while it uses tocilizumab PK data, no quantitative PK parameters (CL, V, etc.) for tocilizumab are reported in the text, only qualitative statements about model fit and platelet changes. |
 
-<sub>queue written 2026-12-08 03:49 UTC</sub>
+<sub>queue written 2026-12-08 06:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -114,13 +115,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gibiansky_2014_ACoP_6 | irrelevant | 2 | 0 | The study reports population PK-PD parameters for neutrophil counts (PD) using predicted tocilizumab concentrations, but does not report original quantitative PK disposition parameters (CL, V, etc.) for tocilizumab itself. |
 | popPK | Gibiansky_2017_ACoP | relevant | 10 | 2 | The paper describes a population PK study for tocilizumab in humans, but the specific numeric parameter values (CL, V, etc.) are not included in the provided text and are likely in the full conference proceedings or figures not shown. |
 | popPK | Gibiansky_2017_ACoP_2 | relevant | 8 | 1 | The paper describes a population PK study of tocilizumab with specific model details (two-compartment), but the abstract contains no quantitative parameter values (CL, V, etc.). |
+| popPK | Gibiansky_2018_ACoP_2 | irrelevant | 5 | 0 | The paper describes a population PK model for tocilizumab, but the specific quantitative parameter values (CL, V, Q, etc.) are not present in the provided evidence, which only contains study design details and qualitative results. |
 | popPK | Gibiansky_2018_PAGE | relevant | 9 | 1 | The paper describes a population PK model for tocilizumab in humans, but specific numeric parameter values (CL, V, etc.) are not provided in the text, only bioavailability (~95%) and dose recommendations. |
 | popPK | Healy_2016_PAGE | relevant | 4 | 0 | The paper describes a PK/PD model for tocilizumab, but the specific quantitative parameter values (CL, V) are cited as being from published literature or an existing model, not provided in the text. |
 | popPK | Hsu_2016_ACoP | irrelevant | 4 | 0 | The paper is an abstract describing a population PK modeling study, but it does not report any specific quantitative PK parameter values (CL, V, etc.), relying instead on prior knowledge. |
 | popPK | Huang_2025 | irrelevant | 0 | 0 | The paper is a clinical outcome study focusing on eGFR and DSA levels, reporting no pharmacokinetic parameters (CL, V, etc.) for tocilizumab. |
 | popPK | Jamois_2025 | relevant | 9 | 4 | The paper describes a population pharmacokinetic model for tocilizumab with quantitative parameters (CL, V, Q) and specific comparative values, but the primary parameter estimates are referenced in supplementary tables (Table S1, S5) not provided in the text. |
+| popPK | Koride_2018_ACoP | irrelevant | 6 | 0 | The study is a QSP/PD model for platelet homeostasis; while it uses tocilizumab PK data, no quantitative PK parameters (CL, V, etc.) for tocilizumab are reported in the text, only qualitative statements about model fit and platelet changes. |
 | popPK | Kovalenko_2020 | irrelevant | 1 | 0 | The study models pharmacodynamics (neutrophil margination/tolerance) rather than pharmacokinetic disposition parameters for tocilizumab, which is treated as a covariate/comparator to the subject drug sarilumab. |
 | popPK | Leil_2021 | irrelevant | 0 | 0 | The paper is a model-based meta-analysis of clinical efficacy endpoints (DAS28 scores) and does not report pharmacokinetic parameters like clearance or volume. |
+| popPK | Levi_2008_PAGE | irrelevant | 2 | 0 | The study reports PD parameters (Emax, EC50) and the PK/PD relationship but does not provide explicit quantitative PK disposition parameters (CL, V, ka, t1/2) for tocilizumab in the text. |
 | popPK | Levi_2013 | irrelevant | 4 | 0 | The paper describes a PKPD exposure-response analysis rather than a primary PK parameter estimation study, and specific quantitative PK values (CL, V, etc.) are not present in the provided evidence. |
 | popPK | Levi_2013_2 | relevant | 6 | 2 | The paper describes a population PK/PD model for tocilizumab in humans, but the specific numeric PK parameters (CL, V, etc.) are not present in the provided evidence, which focuses on exposure-response relationships and PD metrics. |
 | popPK | Marzolini_2020 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of lopinavir and hydroxychloroquine in COVID-19 patients, with tocilizumab acting only as a comparator to assess the effect of inflammation on drug metabolism. |

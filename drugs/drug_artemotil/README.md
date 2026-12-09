@@ -41,7 +41,7 @@ Artemotil is an antimalarial agent belonging to the artemisinin derivative class
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:11 | 0:02 | 0/1/0 | 0/0/0 | 0/0/0 | 3,157/153 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 06:38 | 0:02 | 0/1/0 | 0/0/0 | 0/0/0 | 8,655/187 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -62,6 +62,8 @@ Artemotil is an antimalarial agent belonging to the artemisinin derivative class
 | PGx | Burk_2012 | not_relevant | 0 | 0 | The paper investigates the molecular mechanism of artemisinin derivatives activating CAR receptors, but does not report any gene variant-dependent effects on pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Ekins_1999 | irrelevant | 0 | 0 | The study focuses on 3D-QSAR modeling of CYP2B6 substrates and does not report pharmacokinetic parameters for artemotil. |
 | PGx | Ekins_1999 | not_relevant | 0 | 0 | The paper focuses on 3D-QSAR modeling for CYP2B6 substrates and does not report pharmacogenomic effects (gene variants) on the PK or PD of artemotil. |
+| popPK | Elsherbiny_2006_PAGE | irrelevant | 1 | 0 | The study models the pharmacokinetics of the probe drug S-mephenytoin and its metabolites to quantify CYP enzyme induction by artemisinin antimalarials, not the pharmacokinetics of artemotil itself. |
+| PGx | Elsherbiny_2006_PAGE | not_relevant | 0 | 0 | The paper studies artemisinin (and derivatives), not artemotil, and focuses on the induction of CYP enzymes affecting probe drugs (S-mephenytoin), not the pharmacogenomics of the drug in question. |
 | popPK | Elsherbiny_2008 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of the probe drug mephenytoin and its metabolites to assess CYP induction by artemisinin derivatives, not the PK of the antimalarial drugs themselves. |
 | PGx | Elsherbiny_2008 | not_relevant | 0 | 0 | The study investigates CYP enzyme induction by artemisinin derivatives, not the pharmacokinetics or pharmacodynamics of the drug 'artemotil' (a non-existent drug) influenced by genetic variants. |
 | popPK | Gabriëls_2003 | irrelevant | 0 | 0 | The paper describes an analytical method (TLC) for artemisinin and derivatives, not a pharmacokinetic study, and does not involve the drug artemotil. |

@@ -20,12 +20,13 @@ Ornidazole is a nitroimidazole antibiotic used to treat protozoan infections. It
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ornidazole | parent | 219.63 | C7H10ClN3O3 | DrugBank | [28061](https://pubchem.ncbi.nlm.nih.gov/compound/28061) | Turcant_1987 |
+| ornidazole | parent | 219.63 | C7H10ClN3O3 | DrugBank | [28061](https://pubchem.ncbi.nlm.nih.gov/compound/28061) | Li_2023, Turcant_1987 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates TPP</sub> | [Li_2023_nlmixr2lib](drugs/drug_ornidazole/Ornidazole_Li2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Li S et al., Ornidazole Transfer into Colostrum and…, Pharmaceutics (2023) | [10.3390/pharmaceutics15112524](https://doi.org/10.3390/pharmaceutics15112524) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Turcant_1987_reference](drugs/drug_ornidazole/Ornidazole_Turcant1987_reference.md) | — | 1-compartment (no model) | 2 | Turcant A et al., Pharmacokinetics of ornidazole in neona…, European journal of clinica… (1987) | [10.1007/BF00609970](https://doi.org/10.1007/BF00609970) |
 
 ## Pharmacodynamics (PD)
@@ -46,13 +47,13 @@ Ornidazole is a nitroimidazole antibiotic used to treat protozoan infections. It
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:11 | 0:32 | 0/1/0 | 1/0/0 | 0/0/0 | 19,095/2,120 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-10-07 08:11 | 0:32 | 1/1/0 | 1/0/0 | 0/0/0 | 19,095/2,120 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

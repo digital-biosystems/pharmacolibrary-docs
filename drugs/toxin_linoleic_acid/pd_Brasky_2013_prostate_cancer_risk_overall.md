@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not provide the full text or specific mechanism details for the effect of linoleic acid on prostate cancer risk overall. No potency, rate, or effect magnitude parameters (e.g., IC50, Emax, kout) are available in the provided excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Brasky_2013`
 - **model family:** `tte`
 - **driver:** `not_resolved`

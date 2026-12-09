@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;nevirapine&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/&quot;},{&quot;label&quot;:&quot;Bienczak_2016_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nevirapine_Mustafa2016_reference&quot;,&quot;label&quot;:&quot;Mustafa_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Mustafa2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nevirapine_Cortez2015_nlmixr2lib_rat_la1&quot;,&quot;label&quot;:&quot;Cortez_2015_nlmixr2lib_rat_la1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Cortez2015_nlmixr2lib_rat_la1.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Cortez2015_nlmixr2lib_rat_la2&quot;,&quot;label&quot;:&quot;Cortez_2015_nlmixr2lib_rat_la2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Cortez2015_nlmixr2lib_rat_la2.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Eloy2018_reference&quot;,&quot;label&quot;:&quot;Eloy_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Eloy2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Frank2008_reference&quot;,&quot;label&quot;:&quot;Frank_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Frank2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Frank2011_reference&quot;,&quot;label&quot;:&quot;Frank_2011_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Frank2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Guidi2011_reference&quot;,&quot;label&quot;:&quot;Guidi_2011_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Guidi2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Svensson2011_reference&quot;,&quot;label&quot;:&quot;Svensson_2011_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Svensson2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_VanderWalt2008_reference&quot;,&quot;label&quot;:&quot;VanderWalt_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_VanderWalt2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Frank2010_reference&quot;,&quot;label&quot;:&quot;Frank_2010_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Frank2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nevirapine_Mustafa2016_reference&quot;,&quot;label&quot;:&quot;Mustafa_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nevirapine/Nevirapine_Mustafa2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'AUC' 1.03 AM/PM ≠ Q88.
 
 <div class="pk-model-meta" hidden drug="nevirapine" model-id="Nevirapine_Bienczak2016_reference" status="rejected" stale="false" population="African children" measured-compound="nevirapine" parameterization="mechanistic" topology="1C"></div>
 
@@ -48,9 +48,13 @@ Andrzej Bienczak, MPharm, MSc, Adrian Cook, MSc, Lubbe Wiesner et al. Semi-physi
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'AUC' 1.03 AM/PM ≠ Q88.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — nevirapine: Cmin 3 mg/L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cmin: this record has 3, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

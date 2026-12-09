@@ -46,7 +46,7 @@ Li WB, Gerstmann U, Giussani A, Oeh U, Paretzke HG. Internal dose assessment of 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 A reported unit could not be converted (Ae ), so that value has no SI equivalent.
 
@@ -133,7 +133,8 @@ A reported unit could not be converted (Ae ), so that value has no SI equivalent
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 1200 | 1200 | 1 | days→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 1200 | 1200 | 1 | reported 50.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

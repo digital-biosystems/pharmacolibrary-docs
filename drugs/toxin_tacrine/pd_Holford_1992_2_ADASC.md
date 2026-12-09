@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Tacrine&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/&quot;},{&quot;label&quot;:&quot;Holford_1992_2 \u00b7 PD cognitive component of the Alzheimer disease assessment scale (ADASC)&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # cognitive component of the Alzheimer disease assessment scale (ADASC) — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
@@ -17,6 +17,10 @@
 **As extracted:** Tacrine (the dose) drives cognitive component of the Alzheimer disease assessment scale (ADASC): disease-progression model.
 
 **Model:** No model was generated from this record.
+
+> Tacrine dose was used to model the inhibition of the Alzheimer disease assessment scale (ADASC) score within a disease progression framework. The model estimated a baseline rate of disease progression of 6.17 ADASC units/year and a shift in the disease progress curve of -2.99 ADASC units, but the specific mechanism of action was not detailed in the available text.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Holford_1992_2`
 - **model family:** `disease_progression`

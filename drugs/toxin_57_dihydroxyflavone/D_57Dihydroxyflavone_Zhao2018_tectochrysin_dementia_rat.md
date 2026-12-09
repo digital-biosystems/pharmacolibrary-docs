@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Tectochrysin’s oral clearance (CL/F) of 42.39 L·kg/h was rejected because its reported unit includes mass, unlike clearance units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q27 unit L·kg/h ([length] ** 3 * [mass] / [time]) vs [length] ** 3 / [time].
 
 <div class="pk-model-meta" hidden drug="5,7-Dihydroxyflavone" model-id="D_57Dihydroxyflavone_Zhao2018_tectochrysin_dementia_rat" status="rejected" stale="false" population="normal and dementia-model rats" measured-compound="chrysin" parameterization="apparent" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Zhao X, Su X, Liu C, Jia Y. Simultaneous Determination of Chrysin and Tectochrys
 
 ### Reviewer guidance
 
-**Tectochrysin’s oral clearance (CL/F) of 42.39 L·kg/h was rejected because its reported unit includes mass, unlike clearance units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q27 unit L·kg/h ([length] ** 3 * [mass] / [time]) vs [length] ** 3 / [time].**
 
-CL/F means total clearance after oral administration adjusted for bioavailability, and its reported unit has dimensions of volume times mass per time rather than volume per time. The reported unit could not be converted to SI, so no SI value was available for this parameter. Extracted — Tectochrysin: AUCt 20.4 ng h/mL, AUC∞ 23.6 ng h/mL, Cmax 19.3 ng/mL, t1/2z 3.14 h, tmax 0.25 h, MRT 3.54 h, CL/F 42.4 L·kg/h.
+A reported unit could not be converted (CL/F), so that value has no SI equivalent. None of the extracted parameters is 57 dihydroxyflavone's own; they describe Tectochrysin. Extracted — Tectochrysin: AUCt 20.4 ng h/mL, AUC∞ 23.6 ng h/mL, Cmax 19.3 ng/mL, t1/2z 3.14 h, tmax 0.25 h, MRT 3.54 h, CL/F 42.4 L·kg/h.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

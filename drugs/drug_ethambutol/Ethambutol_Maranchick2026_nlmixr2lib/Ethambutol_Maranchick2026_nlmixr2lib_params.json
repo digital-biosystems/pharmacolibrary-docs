@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 1200 mg oral (J04AK02)",
+ "model_id": "Ethambutol_Maranchick2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.20430979999999999
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.444444444444444e-06,
+  "F": 1.0,
+  "MM": 0.20430979999999999,
+  "Tlag": 2412.0,
+  "VdPerKg": 0.0013594285714285713,
+  "VdpPerKg": 0.002320142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0012,
+  "k12": 3.1249999999999997e-06,
+  "k21": 3.1249999999999997e-06,
+  "ka": 0.001063888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5248.044403249323
+ },
+ "reference_peaks": {
+  "C_central": 0.00985286212385843
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

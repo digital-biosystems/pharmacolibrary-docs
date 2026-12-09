@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;rifampicin&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/&quot;},{&quot;label&quot;:&quot;Clewe_2013_ACoP \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifampicin_Ptermann2025PAGE_reference&quot;,&quot;label&quot;:&quot;P\u00e9termann_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Ptermann2025PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Clewe2013_reference&quot;,&quot;label&quot;:&quot;Clewe_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Clewe2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Rifampicin_Srivastava2022_reference&quot;,&quot;label&quot;:&quot;Srivastava_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Srivastava2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srivastava_2022_CFU&quot;,&quot;label&quot;:&quot;Srivastava_2022 \u00b7 CFU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/pd_Srivastava_2022_CFU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;rifampicin&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/&quot;},{&quot;label&quot;:&quot;Clewe_2013_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifampicin_Horita2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Horita_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Horita2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Kloprogge2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kloprogge_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Kloprogge2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Ptermann2025PAGE_reference&quot;,&quot;label&quot;:&quot;P\u00e9termann_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Ptermann2025PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Schipani2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Schipani_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Schipani2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Sloan2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sloan_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Sloan2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Clewe2013_reference&quot;,&quot;label&quot;:&quot;Clewe_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Clewe2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Rifampicin_Clewe2013_reference&quot;,&quot;label&quot;:&quot;Clewe_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Clewe2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Rifampicin_Schipani2013_reference&quot;,&quot;label&quot;:&quot;Schipani_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Schipani2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Srivastava2022_reference&quot;,&quot;label&quot;:&quot;Srivastava_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Srivastava2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srivastava_2022_CFU&quot;,&quot;label&quot;:&quot;Srivastava_2022 \u00b7 CFU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/pd_Srivastava_2022_CFU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -9,14 +9,14 @@
 
 > Ka use library defaults, not estimates from this paper; t6_deviations.
 
-<div class="pk-model-meta" hidden drug="rifampicin" model-id="Rifampicin_Clewe2013_reference" status="needs_review" stale="false" population="adults without tuberculosis" measured-compound="rifampicin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="rifampicin" model-id="Rifampicin_Clewe2013_reference" status="needs_review" stale="false" population="non-tuberculosis infected population" measured-compound="rifampicin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
-Oskar Clewe, Mats O Karlsson, Sylvain Goutelle, John E. Conte, Jr., Ulrika SH Simonsson. A Model Predicting Penetration of Rifampicin from Plasma to Epithelial Lining Fluid and Alveolar Cells (2013).
+Oskar Clewe, Mats O Karlsson, Sylvain Goutelle, John E. Conte, Jr., Ulrika SH Simonsson. A Model Predicting Penetration of Rifampicin from Plasma to Epithelial Lining Fluid and Alveolar Cells. PAGE 22 (2013) (2013).
 
 ## Population and dosing
 
-**Population:** adults without tuberculosis · condition healthy · age group adult.
+**Population:** non-tuberculosis infected population.
 
 ## Model
 
@@ -35,13 +35,13 @@ Oskar Clewe, Mats O Karlsson, Sylvain Goutelle, John E. Conte, Jr., Ulrika SH Si
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance | CL/F | 4.8 | L/h |
-| volume of dis- tribution | V | 50 | L |
+| volume of distribution | V | 50 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifampicin/Rifampicin_Clewe2013_reference/Rifampicin_Clewe2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Oskar Clewe, Mats O Karlsson, Sylvain Goutelle, John E. Conte, Jr., Ulrika SH Si
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — rifampicin: CL/F 4.8 L/h, V 50 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of volume of dis- tribution: this record has 50, the second reading none; it also differs on 1 more field. That field does not shape the model.
+Independently confirmed by `gpt-oss-120b`.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -63,8 +63,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Oral clearance | `Q27` · CL/F | 4.8 | L/h | 1.333e-06 | m3/s | l/h | exact (1) | Clewe_2013_ACoP:abstract |
-| volume of dis- tribution | `Q61` · V | 50 | L | 0.05 | m3 | l | llm_confirmed (0.6) | Clewe_2013_ACoP:abstract |
+| Oral clearance | `Q27` · CL/F | 4.8 | L/h | 1.333e-06 | m3/s | l/h | exact (1) | Clewe_2013_PAGE:abstract |
+| volume of distribution | `Q61` · V | 50 | L | 0.05 | m3 | l | exact (1) | Clewe_2013_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,29 +80,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
 
 **Interpretation flags:**
+- dropped duplicate Q27 ('oral clearance', value 69) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=rifampicin
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Clewe_2013_ACoP_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Clewe_2013_PAGE_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.714 (5/7 fields) | 2 |
+| `gpt-oss-120b` | confirmed | 1.0 (6/6 fields) | none |
 
-<details><summary>2 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[volume of dis- tribution]` | 50 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of distribution]` |  | 50 | only_one_extracted |
-
-</details>
+_All readers agree on the compared fields of this record._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -117,25 +111,25 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Clewe_2013_ACoP:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Clewe_2013_ACoP:abstract'] |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Clewe_2013_PAGE:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Clewe_2013_PAGE:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 4.8 L/h | ['Clewe_2013_ACoP:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 50 L | ['Clewe_2013_ACoP:abstract'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 4.8 L/h | ['Clewe_2013_PAGE:abstract'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 50 L | ['Clewe_2013_PAGE:abstract'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=rifampicin) | C_central |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict partial; agreement 0.714 (5 of 7 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.714 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=rifampicin) | C_central | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -157,6 +151,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_rifampicin/Rifampicin_Clewe2013_reference/Rifampicin_Clewe2013_reference_matlab_simbio.zip" download>Rifampicin_Clewe2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_rifampicin/Rifampicin_Clewe2013_reference/Rifampicin_Clewe2013_reference_sbml.zip" download>Rifampicin_Clewe2013_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_rifampicin/Rifampicin_Clewe2013_reference/Rifampicin_Clewe2013_reference_cellml.zip" download>Rifampicin_Clewe2013_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_rifampicin/Rifampicin_Clewe2013_reference/Rifampicin_Clewe2013_reference_nlmixr2.zip" download>Rifampicin_Clewe2013_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -188,7 +183,7 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
-**Source paper** (the parameters are its): Oskar Clewe, Mats O Karlsson, Sylvain Goutelle, John E. Conte, Jr., Ulrika SH Simonsson. A Model Predicting Penetration of Rifampicin from Plasma to Epithelial Lining Fluid and Alveolar Cells (2013).
+**Source paper** (the parameters are its): Oskar Clewe, Mats O Karlsson, Sylvain Goutelle, John E. Conte, Jr., Ulrika SH Simonsson. A Model Predicting Penetration of Rifampicin from Plasma to Epithelial Lining Fluid and Alveolar Cells. PAGE 22 (2013) (2013).
 
 **This record:** Pharmacolibrary, model `Rifampicin_Clewe2013_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_rifampicin/Rifampicin_Clewe2013_reference>
 
@@ -213,5 +208,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifampicin%5D%20Rifampicin_Clewe2013_reference&amp;body=Drug%3A%20rifampicin%0ARecord%3A%20Rifampicin_Clewe2013_reference%0APaper%3A%20Clewe_2013_ACoP%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifampicin%2FRifampicin_Clewe2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-12-07 17:21 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifampicin%5D%20Rifampicin_Clewe2013_reference&amp;body=Drug%3A%20rifampicin%0ARecord%3A%20Rifampicin_Clewe2013_reference%0APaper%3A%20Clewe_2013_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifampicin%2FRifampicin_Clewe2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 23:53 UTC</sub>

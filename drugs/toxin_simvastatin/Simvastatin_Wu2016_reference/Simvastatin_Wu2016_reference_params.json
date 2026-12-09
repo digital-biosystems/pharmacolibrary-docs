@@ -18,6 +18,10 @@
   "cmax": [
    {
     "source": "Wu_2016:other_prose",
+    "value_si": 1.882
+   },
+   {
+    "source": "Wu_2016:other_prose",
     "value_si": 1.8
    }
   ]

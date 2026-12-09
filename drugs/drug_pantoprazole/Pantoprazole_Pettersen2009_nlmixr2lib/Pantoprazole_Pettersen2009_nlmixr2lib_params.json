@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 40 mg parenteral (A02BC02)",
+ "model_id": "Pantoprazole_Pettersen2009_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.38337
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.4666666666666667e-06,
+  "F": 1.0,
+  "MM": 0.38337,
+  "VdPerKg": 3.1714285714285715e-05,
+  "VdpPerKg": 3.9000000000000006e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 4e-05,
+  "k12": 3.055555555555556e-07,
+  "k21": 3.055555555555556e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662
+ },
+ "reference_peaks": {
+  "C_central": 0.01432962348196204
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

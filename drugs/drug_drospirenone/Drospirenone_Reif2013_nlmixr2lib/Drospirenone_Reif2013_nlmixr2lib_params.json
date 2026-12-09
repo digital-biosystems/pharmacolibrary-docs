@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Drospirenone_Reif2013_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3664932
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.777777777777778e-07,
+  "F": 1.0,
+  "MM": 0.3664932,
+  "Tlag": 1339.2,
+  "VdPerKg": 0.0007371428571428571,
+  "VdpPerKg": 0.0029142857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.861111111111111e-06,
+  "k21": 4.861111111111111e-06,
+  "ka": 0.0006055555555555556,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5190.084183785155
+ },
+ "reference_peaks": {
+  "C_central": 0.001325913253917376
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

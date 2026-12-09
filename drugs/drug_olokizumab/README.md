@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;olokizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Olokizumab_Zhudenkov2026_reference&quot;,&quot;label&quot;:&quot;Zhudenkov_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_olokizumab/Olokizumab_Zhudenkov2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # olokizumab
 
@@ -13,11 +14,27 @@ It is currently classified as an investigational drug.
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q7088501](https://www.wikidata.org/wiki/Q7088501) and the WHO ATC classification; not checked by a person.</small>
 
+## Start here
+
+> **Zhudenkov_2026_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and adults with rheumatoid arthritis. [Run it in the simulator](drugs/drug_olokizumab/Olokizumab_Zhudenkov2026_reference.md?tab=Simulation) · [record](drugs/drug_olokizumab/Olokizumab_Zhudenkov2026_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhudenkov_2026_PAGE_reference](drugs/drug_olokizumab/Olokizumab_Zhudenkov2026_reference.md) | — | 2-compartment (no model) | 6 | Kirill Zhudenkov et al., Population Pharmacokinetics of Olokizum…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Kretsos_2014_nlmixr2lib](drugs/drug_olokizumab/Olokizumab_Kretsos2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kretsos K et al., Safety and pharmacokinetics of olokizum…, Clinical pharmacology in dr… (2014) | [10.1002/cpdd.121](https://doi.org/10.1002/cpdd.121) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Zhudenkov_2026_PAGE_reference](drugs/drug_olokizumab/Olokizumab_Zhudenkov2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Kirill Zhudenkov et al., Population Pharmacokinetics of Olokizum…, PAGE (2026) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=olokizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL6 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +48,13 @@ It is currently classified as an investigational drug.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:38 | 0:28 | 1/0/0 | 0/0/0 | 0/0/0 | 16,060/4,367 | einfracz / qwen3.8-27b | 3 | 2/0 | 3/0 | 0 |
+| 2026-12-07 00:38 | 0:28 | 2/0/0 | 0/0/0 | 0/0/0 | 16,060/4,367 | einfracz / qwen3.8-27b | 3 | 2/0 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Siremadlin&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Siremadlin_Sou2023_reference&quot;,&quot;label&quot;:&quot;Sou_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_siremadlin/Siremadlin_Sou2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Siremadlin_Sou2024_reference&quot;,&quot;label&quot;:&quot;Sou_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_siremadlin/Siremadlin_Sou2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sou_2023_PAGE_PLTZ&quot;,&quot;label&quot;:&quot;Sou_2023_PAGE \u00b7 PLTZ&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_siremadlin/pd_Sou_2023_PAGE_PLTZ.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sou_2024_PAGE_PLT&quot;,&quot;label&quot;:&quot;Sou_2024_PAGE \u00b7 PLT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_siremadlin/pd_Sou_2024_PAGE_PLT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Siremadlin
 
@@ -14,7 +15,13 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| siremadlin | parent | 555.42 | C26H24Cl2N6O4 | DrugBank | — | Sou_2023_PAGE, Sou_2024_PAGE |
+| siremadlin | parent | 555.42 | C26H24Cl2N6O4 | DrugBank | — | Sou_2023_PAGE, Sou_2024_PAGE, Sou_2026 |
+
+## Start here
+
+> **Sou_2023_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> patients with p53 wild-type solid tumours and haematological malignancies. [Run it in the simulator](drugs/drug_siremadlin/Siremadlin_Sou2023_reference.md?tab=Simulation) · [record](drugs/drug_siremadlin/Siremadlin_Sou2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
@@ -26,15 +33,25 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sou_2023_PAGE_reference](drugs/drug_siremadlin/Siremadlin_Sou2023_reference.md) | — | 1-compartment (no model) | 5 | Tomás Sou et al., Population PK/PD modelling of platelet…, PAGE (2023) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sou_2024_PAGE_reference](drugs/drug_siremadlin/Siremadlin_Sou2024_reference.md) | — | 1-compartment (no model) | 5 | Tomás Sou et al., Population PK/PD modelling to evaluate…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Sou_2023_PAGE_reference](drugs/drug_siremadlin/Siremadlin_Sou2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Tomás Sou et al., Population PK/PD modelling of platelet…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Sou_2024_PAGE_reference](drugs/drug_siremadlin/Siremadlin_Sou2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Tomás Sou et al., Population PK/PD modelling to evaluate…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prol, prol_res, transit1, transit2, tr…</sub> | [Sou_2026_nlmixr2lib](drugs/drug_siremadlin/Siremadlin_Sou2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sou (2026) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Sou_2023_PAGE_PLTZ](drugs/drug_siremadlin/pd_Sou_2023_PAGE_PLTZ.md) | platelet count ← siremadlin · target-mediated drug disposition | — | Tomás Sou et al., Population PK/PD modelling of platelet…, PAGE (2023) | — |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Sou_2024_PAGE_PLT](drugs/drug_siremadlin/pd_Sou_2024_PAGE_PLT.md) | platelet count ← siremadlin · disease-progression model | — | Tomás Sou et al., Population PK/PD modelling to evaluate…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Sou_2023_PAGE_PLTZ](drugs/drug_siremadlin/pd_Sou_2023_PAGE_PLTZ.md) | platelet count ← siremadlin · target-mediated drug disposition | ▶ model + simulator | Tomás Sou et al., Population PK/PD modelling of platelet…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Sou_2024_PAGE_PLT](drugs/drug_siremadlin/pd_Sou_2024_PAGE_PLT.md) | platelet count ← siremadlin · disease-progression model | ▶ model + simulator | Tomás Sou et al., Population PK/PD modelling to evaluate…, PAGE (2024) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=siremadlin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: MDM2 (inhibitor), TP53 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +65,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 09:31 | 0:39 | 2/0/0 | 2/0/0 | 0/0/0 | 19,645/6,101 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 09:31 | 0:39 | 3/0/0 | 2/0/0 | 0/0/0 | 19,645/6,101 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 2  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

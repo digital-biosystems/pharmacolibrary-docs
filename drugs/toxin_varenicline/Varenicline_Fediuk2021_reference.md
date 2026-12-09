@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record was held back because absorption rate and lag time for varenicline were not reported in the source and relied on library defaults.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Varenicline" model-id="Varenicline_Fediuk2021_reference" status="needs_review" stale="false" population="adolescent smokers" measured-compound="Varenicline" parameterization="apparent_wrt_Fm" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Fediuk DJ, Sweeney K, Sahasrabudhe V, McRae T, Byon W. Population pharmacokineti
 
 ### Reviewer guidance
 
-**The record was held back because absorption rate and lag time for varenicline were not reported in the source and relied on library defaults.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The model uses apparent parameters with bioavailability set to one, but the absorption rate constant and lag time for varenicline are missing from the paper. Consequently, the model builder substituted library default values for these critical absorption parameters rather than using estimates fitted to the adolescent smoker data. This reliance on unreported defaults means the simulated absorption phase is not supported by the cited study. Extracted — varenicline: ? -30.9, ? 0.00911, ? -0.296, CL/F 12.5 L/h, V/F 231 L.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — varenicline: ? -30.9, ? 0.00911, ? -0.296, CL/F 12.5 L/h, V/F 231 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -144,6 +144,7 @@ The model uses apparent parameters with bioavailability set to one, but the abso
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

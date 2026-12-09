@@ -1,0 +1,29 @@
+{
+ "dose_source": "library default",
+ "model_id": "Bevacizumab_Panoilia2014_reference",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.967592592592593e-09,
+  "F": 1.0,
+  "VdPerKg": 4.428571428571429e-05,
+  "VdpPerKg": 3.714285714285715e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 4.166666666666666e-09,
+  "k21": 4.166666666666666e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662029
+ },
+ "reference_peaks": {
+  "C_central": 0.003223892664651137
+ },
+ "stop_time": 6048000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Terfenadine&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/&quot;},{&quot;label&quot;:&quot;Eller_1992 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terfenadine_Simons1987_reference&quot;,&quot;label&quot;:&quot;Simons_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1987_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terfenadine_Simons1990_reference&quot;,&quot;label&quot;:&quot;Simons_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Terfenadine_Simons1987_reference&quot;,&quot;label&quot;:&quot;Simons_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Terfenadine_Simons1990_reference&quot;,&quot;label&quot;:&quot;Simons_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_terfenadine/Terfenadine_Simons1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Terfenadine record lacks clearance, volume, or half-life, containing only non-kinetic summary statistics Cmax 501 ng/mL and tmax 2.3 h.
 
 <div class="pk-model-meta" hidden drug="Terfenadine" model-id="Terfenadine_Eller1992_reference" status="rejected" stale="false" population="healthy elderly adults and younger adults" measured-compound="Metabolite I" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Eller MG, Walker BJ, Westmark PA, Ruberg SJ, Antony KK, McNutt BE et al. Pharmac
 
 ### Reviewer guidance
 
+**Terfenadine record lacks clearance, volume, or half-life, containing only non-kinetic summary statistics Cmax 501 ng/mL and tmax 2.3 h.**
+
+The record was built from the abstract alone, so summary statistics stand in for a fitted model. It reports no kinetic quantities such as clearance, volume, or half-life. The second reader disagreed on whether the model was mechanistic or apparent, though both agreed on the absence of apparent clearance. Extracted — terfenadine: Cmax 501 ng/mL, tmax 2.3 hours.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

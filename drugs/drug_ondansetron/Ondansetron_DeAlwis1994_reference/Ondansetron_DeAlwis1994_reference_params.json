@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 16 mg parenteral (A04AA01)",
+ "model_id": "Ondansetron_DeAlwis1994_reference",
+ "molar_masses": {
+  "C_central": 0.293363
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9e-06,
+  "F": 1.0,
+  "MM": 0.293363,
+  "VdPerKg": 0.0006171428571428572,
+  "VdpPerKg": 0.002057142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.6e-05,
+  "k12": 5.222222222222222e-05,
+  "k21": 5.222222222222222e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662089
+ },
+ "reference_peaks": {
+  "C_central": 0.0002556265561053993
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

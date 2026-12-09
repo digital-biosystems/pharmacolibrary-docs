@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02A&quot;,&quot;href&quot;:&quot;atc/C02A.md&quot;},{&quot;label&quot;:&quot;clonidine&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/&quot;},{&quot;label&quot;:&quot;Yocca_2025 \u00b7 PD stimulating [35S]GTP\u03b3S binding to membranes expressing human \u03b12A, \u03b12B or \u03b12C receptors&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clonidine_Tang2021_reference&quot;,&quot;label&quot;:&quot;Tang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/Clonidine_Tang2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bardol_2025_COMFORT_B&quot;,&quot;label&quot;:&quot;Bardol_2025 \u00b7 COMFORT\u2010B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Bardol_2025_COMFORT_B.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_stimulating_35S_GTP_S_binding_to_membranes_expres&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 stimulating [35S]GTP\u03b3S binding to membranes expressing human \u03b12A, \u03b12B or \u03b12C receptors&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Yocca_2025_stimulating_35S_GTP_S_binding_to_membranes_expres.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Yocca_2025_stimulating_arrestin_binding_to_membranes_express&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 stimulating \u03b2-arrestin binding to membranes expressing human \u03b12A, \u03b12B or \u03b12C receptors&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Yocca_2025_stimulating_arrestin_binding_to_membranes_express.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clonidine_Tang2021_reference&quot;,&quot;label&quot;:&quot;Tang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/Clonidine_Tang2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bardol_2025_COMFORT_B&quot;,&quot;label&quot;:&quot;Bardol_2025 \u00b7 COMFORT\u2010B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Bardol_2025_COMFORT_B.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vasyutin_2022_PAGE_HR&quot;,&quot;label&quot;:&quot;Vasyutin_2022_PAGE \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Vasyutin_2022_PAGE_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vasyutin_2022_PAGE_SV&quot;,&quot;label&quot;:&quot;Vasyutin_2022_PAGE \u00b7 SV&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Vasyutin_2022_PAGE_SV.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vasyutin_2022_PAGE_TPR&quot;,&quot;label&quot;:&quot;Vasyutin_2022_PAGE \u00b7 TPR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Vasyutin_2022_PAGE_TPR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_stimulating_35S_GTP_S_binding_to_membranes_expres&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 stimulating [35S]GTP\u03b3S binding to membranes expressing human \u03b12A, \u03b12B or \u03b12C receptors&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Yocca_2025_stimulating_35S_GTP_S_binding_to_membranes_expres.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Yocca_2025_stimulating_arrestin_binding_to_membranes_express&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 stimulating \u03b2-arrestin binding to membranes expressing human \u03b12A, \u03b12B or \u03b12C receptors&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clonidine/pd_Yocca_2025_stimulating_arrestin_binding_to_membranes_express.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # stimulating [35S]GTPγS binding to membranes expressing human α2A, α2B or α2C receptors — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
@@ -58,7 +58,7 @@ Yocca FD et al., Dexmedetomidine potently and reversibly…, Frontiers in pharma
 |---|---|---|
 | E0 | 0 | — |
 | Emax | 76 % | 0.76 1 |
-| EC50 | 25 nM | — |
+| EC50 | 25 nM | 2.5e-05 mol/m3 |
 | gamma | 1 | — |
 
 Closed-form check points (response, SI): `at_0` = 0, `at_EC50` = 0.38, `at_inf` = 0.76
@@ -66,7 +66,6 @@ Closed-form check points (response, SI): `at_0` = 0, `at_EC50` = 0.38, `at_inf` 
 Deviations:
 
 - `defaulted_parameters` — E0, gamma
-- `pd_binding_exposure_unit_unresolved` — 'nM' — the x axis is in the paper's unit, not SI
 
 ## Review
 
@@ -84,7 +83,6 @@ Verdict <span class="pk-badge pk-badge--orange">Needs review</span> · route to 
 Advisory:
 
 - defaulted: E0 — a row the paper has and the record lacks
-- exposure unit not resolved to SI — the x axis is in the paper's unit
 
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
@@ -117,12 +115,13 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_modelica.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_modelica.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_fmi.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_fmi.zip</a> <span class="pk-size">(4.7 kB)</span><br><a href="models/fmu/PD_SigmoidEmaxSweep.fmu" download>PD_SigmoidEmaxSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_matlab.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_sbml.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_sbml.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_clonidine/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb/Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_cellml.zip" download>Clonidine_Yocca2025_PD_stimulating_35s_gtp_s_binding_to_memb_cellml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_SigmoidEmaxSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -136,9 +135,9 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | model | `E0` | 0 |  |
-| input | model | `EC50` | 25 |  |
+| input | model | `EC50` | 2.5e-05 |  |
 | input | model | `Emax` | 0.76 |  |
-| input | model | `exposure_per_s` | 1 |  |
+| input | model | `exposure_per_s` | 1e-06 |  |
 | input | model | `gamma` | 1 |  |
 | output | concentration | `response` |  | kg/m3 |
 

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg oral (L01EJ02)",
+ "model_id": "Fedratinib_Ogasawara2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.524678
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.6111111111111115e-06,
+  "F": 1.0,
+  "MM": 0.524678,
+  "Tlag": 954.0,
+  "VdPerKg": 0.0044428571428571425,
+  "VdpPerKg": 0.020857142857142855,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "k12": 1.2555555555555557e-05,
+  "k21": 1.2555555555555557e-05,
+  "ka": 0.00043611111111111113,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6920.207799783896
+ },
+ "reference_peaks": {
+  "C_central": 0.0009669971669073467
+ },
+ "stop_time": 345600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

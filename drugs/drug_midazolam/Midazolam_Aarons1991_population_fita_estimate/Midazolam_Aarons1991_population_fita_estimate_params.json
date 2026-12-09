@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Midazolam_Aarons1991_population_fita_estimate",
  "molar_masses": {
-  "central.C": 0.325767
+  "C_central": 0.325767
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -26,10 +26,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 1464.672462952276
+  "C_central": 1464.672462952276
  },
  "reference_peaks": {
-  "central.C": 0.002576217111911523
+  "C_central": 0.002576217111911523
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 7.5 mg oral (B01AA03)",
  "model_id": "Warfarin_Krause2026_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.3083279
+  "C_central": 0.3083279
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.8700555555555553e-08,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 17822.53264832729
+  "C_central": 17822.53264832729
  },
  "reference_peaks": {
-  "central.C": 0.0008049078974144906
+  "C_central": 0.0008049078974144906
  },
  "stop_time": 604800.0,
  "template": "PK_2C_enteral",

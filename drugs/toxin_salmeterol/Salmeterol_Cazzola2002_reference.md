@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record was held because salmeterol's elimination half-life value is a range midpoint, not a fitted estimate, as only abstract summary statistics were available.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Salmeterol" model-id="Salmeterol_Cazzola2002_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="Salmeterol" parameterization="mechanistic" topology="retention"></div>
 
@@ -49,11 +49,11 @@ Cazzola M, Testi R, Matera MG. Clinical pharmacokinetics of salmeterol. Clinical
 
 ### Reviewer guidance
 
-**The record was held because salmeterol's elimination half-life value is a range midpoint, not a fitted estimate, as only abstract summary statistics were available.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The elimination half-life (t1/2z) value of 13.5 days was assigned as the midpoint of a printed range, meaning it represents a summary statistic rather than a fitted model parameter. The record was constructed from the abstract alone, confirming that summary statistics stood in for a fitted model. This abstraction prevents precise PK modeling, requiring further review before publication. Extracted — salmeterol: t1/2z 13.5 days.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — salmeterol: t1/2z 13.5 days.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

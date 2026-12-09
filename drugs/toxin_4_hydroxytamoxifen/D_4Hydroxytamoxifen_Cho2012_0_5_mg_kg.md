@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Natural toxins&quot;,&quot;href&quot;:&quot;toxins/NAT.md&quot;},{&quot;label&quot;:&quot;4-Hydroxytamoxifen&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/&quot;},{&quot;label&quot;:&quot;Cho_2012 \u00b7 0_5_mg_kg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_0_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_10_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_2_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;label&quot;:&quot;Cho_2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Jahn2018_reference&quot;,&quot;label&quot;:&quot;Jahn_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Jahn2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Robinson1991_reference&quot;,&quot;label&quot;:&quot;Robinson_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_potent_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_weak_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_potent_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi&quot;,&quot;label&quot;:&quot;Binkhorst_2016_tamoxifen_weak_cyp2d6_inhibiting_ssri&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_0_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_10_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg&quot;,&quot;label&quot;:&quot;Cho_2012_2_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;label&quot;:&quot;Cho_2012_tamoxifen_curcumin_0_5_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Jahn2018_reference&quot;,&quot;label&quot;:&quot;Jahn_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Jahn2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Hydroxytamoxifen_Robinson1991_reference&quot;,&quot;label&quot;:&quot;Robinson_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Robinson1991_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 4-Hydroxytamoxifen — `D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.17, model 0.144); the model does not reproduce the paper's terminal half-life (paper 11.3, model 11.7) (+1 more).
 
-<div class="pk-model-meta" hidden drug="4-Hydroxytamoxifen" model-id="D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg" status="extracted" stale="false" population="rats" measured-compound="Tamoxifen" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="4-Hydroxytamoxifen" model-id="D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg" status="needs_review" stale="false" population="rats" measured-compound="Tamoxifen" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Cho YA, Lee W, Choi JS. Effects of curcumin on the pharmacokinetics of tamoxifen and its active metabolite, 4-hydroxytamoxifen, in rats: possible role of CYP3A4 and P-glycoprotein inhibition by curcumin. Die Pharmazie 67(2):124–130 (2012).
@@ -30,6 +30,8 @@ Cho YA, Lee W, Choi JS. Effects of curcumin on the pharmacokinetics of tamoxifen
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="auc_tamoxifen cmax_tamoxifen tmax_tamoxifen t1_2z_tamoxifen fab_tamoxifen frel_tamoxifen"></div>
 
 | label | parameter | value | unit |
@@ -45,7 +47,7 @@ Cho YA, Lee W, Choi JS. Effects of curcumin on the pharmacokinetics of tamoxifen
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.133). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.133). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +57,13 @@ Cho YA, Lee W, Choi JS. Effects of curcumin on the pharmacokinetics of tamoxifen
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.17, model 0.144); the model does not reproduce the paper's terminal half-life (paper 11.3, model 11.7) (+1 more).**
+
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — 4 hydroxytamoxifen: AUC∞ 2.05e+03 ng·h·ml⁻¹, Cmax 146 ng·ml⁻¹, tmax 1.33 h, t1/2z 11.7 h, Fab 22.9 %, Frel 112 %.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Tamoxifen, the second reading 4-hydroxytamoxifen; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -140,6 +146,45 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q56 | pass | [time] |  | ['Cho_2012_table_1:row2:col2'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Cho_2012_table_1:row3:col2'] |
 | C8_topology | pass |  |  |  |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Tamoxifen) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.133 | cross-check contradicted by a second reader: verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped | 126 | 0.9962 |  | unresolved concentration unit (exp 'ng•ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 146 | 0.9962 |  | unresolved concentration unit (exp 'ng•ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 175 | 0.9962 |  | unresolved concentration unit (exp 'ng•ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 215 | 0.9962 |  | unresolved concentration unit (exp 'ng•ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 13.3 | 0.9962 |  | unresolved concentration unit (exp 'ng • ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 13.5 | 0.9962 |  | unresolved concentration unit (exp 'ng • ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 13.7 | 0.9962 |  | unresolved concentration unit (exp 'ng • ml -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 13.9 | 0.9962 |  | unresolved concentration unit (exp 'ng • ml -1', sim 'kg/m3') |
+| T1_t_half_terminal | reference | pass | 11.3 | 11.7 | 1.035 | reported 11.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 11.7 | 11.7 | 0.9999 | reported 11.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 11.9 | 11.7 | 0.9831 | reported 11.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 12.4 | 11.7 | 0.9435 | reported 12.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.3 | 11.7 | 0.7647 | reported 15.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 15.9 | 11.7 | 0.7358 | reported 15.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 16.4 | 11.7 | 0.7134 | reported 16.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 16.8 | 11.7 | 0.6964 | reported 16.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 9 | 11.7 | 1.3 | reported 9.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 9.1 | 11.7 | 1.286 | reported 9.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 9.2 | 11.7 | 1.272 | reported 9.2 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.17 | 0.1443 | 0.1233 | reported 1.17 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.33 | 0.1443 | 0.1085 | reported 1.33 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.33 | 0.1443 | 0.1085 | reported 1.33 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.33 | 0.1443 | 0.1085 | reported 1.33 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.17 | 0.1443 | 0.0665 | reported 2.17 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.33 | 0.1443 | 0.0619 | reported 2.33 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.33 | 0.1443 | 0.0619 | reported 2.33 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.33 | 0.1443 | 0.0619 | reported 2.33 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

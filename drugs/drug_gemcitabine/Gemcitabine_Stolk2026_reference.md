@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'ICF dFdCTP AUC' 82.6 µM·h ≠ Q88; 'tumor dFdCTP exposure' 59.8 µM·h ≠ Q88; 'simulated tumor dFdCTP AUC' 169.8 µM·h ≠ Q88 (+1 more).
 
 <div class="pk-model-meta" hidden drug="gemcitabine" model-id="Gemcitabine_Stolk2026_reference" status="needs_review" stale="false" population="pediatric patients with diffuse midline glioma" measured-compound="gemcitabine" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -50,9 +50,13 @@ Stolk, Scheffers, de Lange, Huitema, van Vuurden, Huisman-Siebinga. Time matters
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'ICF dFdCTP AUC' 82.6 µM·h ≠ Q88; 'tumor dFdCTP exposure' 59.8 µM·h ≠ Q88; 'simulated tumor dFdCTP AUC' 169.8 µM·h ≠ Q88 (+1 more).**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is gemcitabine's own; they describe dFdU. Extracted — dFdU: Vmax 14.1 ng/min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has gemcitabine → dfdu (metabolism); gemcitabine → dfdctp (metabolism), the second reading gemcitabine → dfdu (metabolism); gemcitabine → dfdctp (interconversion); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

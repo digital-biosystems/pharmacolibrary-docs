@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Isopimpinellin concentration (3.125–200 µM) directly inhibits MTT-measured proliferation/viability (reported as %) across six cancer cell lines via a sigmoidal Emax model, with IC50 values ranging from 42.59 µM in Saos-2 to 711.3 µM in SW620. The paper does not specify the underlying molecular mechanism, noting only that the compound disrupted mitochondrial metabolism in a dose-dependent manner.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Bartnik_2024`
 - **model family:** `sigmoid_emax`
 - **driver:** `conc_no_pk`

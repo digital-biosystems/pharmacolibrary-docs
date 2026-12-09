@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;ceftaroline fosamil&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/&quot;},{&quot;label&quot;:&quot;EtgesHelfer_2021_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CeftarolineFosamil_Adamiszak2025_reference&quot;,&quot;label&quot;:&quot;Adamiszak_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CeftarolineFosamil_Adamiszak2025_reference&quot;,&quot;label&quot;:&quot;Adamiszak_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CeftarolineFosamil_EtgesHelfer2021_reference&quot;,&quot;label&quot;:&quot;EtgesHelfer_2021_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CeftarolineFosamil_Adamiszak2024_reference&quot;,&quot;label&quot;:&quot;Adamiszak_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ceftaroline fosamil — `CeftarolineFosamil_EtgesHelfer2021_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> T3_topology_template; x1_cross_check.
 
-<div class="pk-model-meta" hidden drug="ceftaroline fosamil" model-id="CeftarolineFosamil_EtgesHelfer2021_reference" status="extracted" stale="false" population="healthy adults" measured-compound="ceftaroline" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="ceftaroline fosamil" model-id="CeftarolineFosamil_EtgesHelfer2021_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="ceftaroline" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Victória Etges Helfer, Markus Zeitlinger, Bibiana Verlindo de Araújo, Teresa Dalla Costa. Population pharmacokinetic modeling of ceftaroline characterizing tissue distribution following different ceftaroline fosamil infusion regimens to volunteers undergoing muscle and subcutaneous tissue microdialysis. PAGE 29 (2021) (2021).
@@ -22,12 +22,16 @@ Victória Etges Helfer, Markus Zeitlinger, Bibiana Verlindo de Araújo, Teresa D
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 5 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference.svg" alt="CeftarolineFosamil_EtgesHelfer2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="fm_ceftaroline cl_ceftaroline v1_ceftaroline q_ceftaroline v2_ceftaroline"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +46,7 @@ Victória Etges Helfer, Markus Zeitlinger, Bibiana Verlindo de Araújo, Teresa D
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +56,13 @@ Victória Etges Helfer, Markus Zeitlinger, Bibiana Verlindo de Araújo, Teresa D
 
 ### Reviewer guidance
 
+**T3_topology_template; x1_cross_check.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ceftaroline fosamil: fm 100, CL 13.9 L/h, V1 18.4 L, Q 5.16 L/h, V2 8.73 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has ceftaroline, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -72,6 +80,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
 
 **Interpretation flags:**
 - 'conversion of CPT-F into CPT' → Q45: printed without a unit and above 1 — read as a percentage
@@ -128,6 +139,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C9_phys_window_Q63 | pass | volume within physiological range | 18.4 L | ['EtgesHelfer_2021_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 8.73 L | ['EtgesHelfer_2021_PAGE:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=ceftaroline) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | 1C → PK_1C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.8 (8 of 10 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.8 | cross-check contradicted by a second reader: verdict disputed; agreement 0.8 (8 of 10 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -142,19 +165,66 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_modelica.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_fmi.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_matlab.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_matlab_simbio.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_sbml.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_cellml.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_nlmixr2.zip" download>CeftarolineFosamil_EtgesHelfer2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.6847 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0012 | kg |
+| input | model | `Cl` | 3.856e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0002626 | m3/kg |
+| input | model | `VdpPerKg` | 0.0001247 | m3/kg |
+| input | model | `k12` | 1.433e-06 | m3/s |
+| input | model | `k21` | 1.433e-06 | m3/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Victória Etges Helfer, Markus Zeitlinger, Bibiana Verlindo de Araújo, Teresa Dalla Costa. Population pharmacokinetic modeling of ceftaroline characterizing tissue distribution following different ceftaroline fosamil infusion regimens to volunteers undergoing muscle and subcutaneous tissue microdialysis. PAGE 29 (2021) (2021).
+
+**This record:** Pharmacolibrary, model `CeftarolineFosamil_EtgesHelfer2021_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference>
+
+```bibtex
+@misc{pharmacolibrary_CeftarolineFosamilEtgesHelfer2021reference,
+  title  = {{Pharmacolibrary model CeftarolineFosamil_EtgesHelfer2021_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: intravenous** — 1200 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 1200 mg parenteral (J01DI02) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference/CeftarolineFosamil_EtgesHelfer2021_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `CeftarolineFosamil_EtgesHelfer2021_reference_params.json` · controls `CeftarolineFosamil_EtgesHelfer2021_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

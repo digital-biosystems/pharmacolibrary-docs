@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Tacrine&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/&quot;},{&quot;label&quot;:&quot;Smith_1996 \u00b7 PD mortality&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # mortality — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
@@ -17,6 +17,10 @@
 **As extracted:** Tacrine (the dose) drives mortality: time-to-event model.
 
 **Model:** No model was generated from this record.
+
+> The paper describes a time-to-event model where tacrine dose (mg/day) exerts an inhibitory proportional effect on mortality, but the specific mechanism and key potency or rate parameters are not provided in the available excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Smith_1996`
 - **model family:** `tte`

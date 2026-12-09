@@ -171,9 +171,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.0 (0 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0 | cross-check contradicted by a second reader: verdict disputed; agreement 0.0 (0 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 6.31 | 3.403 | 0.5392 | reported 6.31 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7 | 3.403 | 0.4861 | reported 7.0 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.31 | 3.403 | 0.5392 | reported 6.31 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.31 | 3.4 | 0.5388 | reported 6.31 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7 | 3.4 | 0.4857 | reported 7.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.31 | 3.4 | 0.5388 | reported 6.31 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

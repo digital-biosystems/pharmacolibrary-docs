@@ -18,6 +18,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [PerezRuixo_2024_PAGE_reference](drugs/drug_posdinemab/Posdinemab_PerezRuixo2024_reference.md) | — | 2-compartment (no model) | 3 | Carlos Perez-Ruixo et al., A Mechanism-Based PK/PD Model for Posdi…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states csf, isf, target, complex, target_isf,…</sub> | [PerezRuixo_2025_nlmixr2lib](drugs/drug_posdinemab/Posdinemab_PerezRuixo2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | PerezRuixo (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +32,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:51 | 0:16 | 1/0/0 | 0/0/0 | 0/0/0 | 12,451/2,797 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:51 | 0:16 | 2/0/0 | 0/0/0 | 0/0/0 | 12,451/2,797 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

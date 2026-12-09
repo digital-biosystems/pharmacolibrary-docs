@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Tramadol_Nordmeier2021_tramadol_estimate",
  "molar_masses": {
-  "central.C": 0.263381
+  "C_central": 0.263381
  },
- "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -62,20 +62,24 @@
   "F": 1.0,
   "MM": 0.263381,
   "VdPerKg": 0.0013000000000000002,
+  "Vdp2PerKg": 0.0007,
+  "VdpPerKg": 0.0017,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 7e-06,
-  "k12": 0.00014957264957264955,
-  "k21": 0.00011437908496732027,
+  "k12": 1.3611111111111111e-05,
+  "k13": 6.611111111111111e-05,
+  "k21": 1.3611111111111111e-05,
+  "k31": 6.611111111111111e-05,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662095
+  "C_central": 660.0000000662019
  },
  "reference_peaks": {
-  "central.C": 5.039104008782114e-05
+  "C_central": 5.631052919373213e-05
  },
  "stop_time": 86400.0,
- "template": "PK_2C",
- "template_fmu": "PK_2C.fmu"
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
 }

@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Dexmedetomidine_Wang2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2002795
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.316666666666667e-06,
+  "F": 1.0,
+  "MM": 0.2002795,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0004885714285714286,
+  "VdpPerKg": 0.0004985714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 0.00016666666666666666,
+  "k21": 0.00016666666666666666,
+  "ka": 0.0006299999999999999,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4065.609369975223
+ },
+ "reference_peaks": {
+  "C_central": 0.001073242919014947
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

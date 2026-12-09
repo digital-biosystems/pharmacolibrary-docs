@@ -1,0 +1,49 @@
+{
+ "dose_source": "WHO ATC DDD 6000 mg parenteral (J01DI04)",
+ "model_id": "Cefiderocol_SanzCodina2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.75221
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Sanz-Codina_2024:other_prose",
+    "value_si": 39.9
+   },
+   {
+    "source": "Sanz-Codina_2024:other_prose",
+    "value_si": 40.9
+   },
+   {
+    "source": "Sanz-Codina_2024:other_prose",
+    "value_si": 41.6
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.9525e-06,
+  "F": 1.0,
+  "MM": 0.75221,
+  "VdPerKg": 0.00010315285714285714,
+  "VdpPerKg": 0.00013784142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.006,
+  "k12": 4.49075e-06,
+  "k21": 4.49075e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662042
+ },
+ "reference_peaks": {
+  "C_central": 0.6538091812376592
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

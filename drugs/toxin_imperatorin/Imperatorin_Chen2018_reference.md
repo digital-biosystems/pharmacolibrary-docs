@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Imperatorin&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/&quot;},{&quot;label&quot;:&quot;Chen_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Liang2018_reference&quot;,&quot;label&quot;:&quot;Liang_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Liang2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Lili2013_reference&quot;,&quot;label&quot;:&quot;Lili_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Lili2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Liang2018_reference&quot;,&quot;label&quot;:&quot;Liang_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Liang2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Lili2013_reference&quot;,&quot;label&quot;:&quot;Lili_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Lili2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="Imperatorin" model-id="Imperatorin_Chen2018_reference" status="rejected" stale="false" population="rats" measured-compound="imperatorin" parameterization="mechanistic" topology="1C"></div>
 
@@ -47,9 +47,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 

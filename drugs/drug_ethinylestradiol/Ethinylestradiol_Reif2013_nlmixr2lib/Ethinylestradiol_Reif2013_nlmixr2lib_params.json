@@ -1,0 +1,46 @@
+{
+ "dose_source": "WHO ATC DDD 0.025 mg oral (G03CA01)",
+ "model_id": "Ethinylestradiol_Reif2013_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2964034
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Reif_2013:results_prose",
+    "value_si": 1.4
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 7.027777777777778e-06,
+  "F": 1.0,
+  "MM": 0.2964034,
+  "Tlag": 1270.8,
+  "VdPerKg": 0.0003414285714285714,
+  "Vdp2PerKg": 0.0003414285714285714,
+  "VdpPerKg": 0.019,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5000000000000002e-08,
+  "k12": 1.4694444444444445e-05,
+  "k13": 2.3583333333333338e-06,
+  "k21": 1.4694444444444445e-05,
+  "k31": 2.3583333333333338e-06,
+  "ka": 8.194444444444444e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4501.803607214429
+ },
+ "reference_peaks": {
+  "C_central": 6.931596612001604e-08
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

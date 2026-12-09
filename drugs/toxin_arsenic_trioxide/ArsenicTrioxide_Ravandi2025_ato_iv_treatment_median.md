@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Reviewers disagreed on whether the record is mechanistic or apparent and which specific clearance and volume parameters it reports.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Ravandi2025_ato_iv_treatment_median" status="needs_review" stale="false" population="patients with acute promyelocytic leukemia" measured-compound="As(III)" parameterization="mechanistic" topology="1C"></div>
 
@@ -62,13 +62,13 @@ Ravandi F, Rangaraju S, Kantarjian H, Garcia-Manero G, Yilmaz M, Baker K et al. 
 
 ### Reviewer guidance
 
-**Reviewers disagreed on whether the record is mechanistic or apparent and which specific clearance and volume parameters it reports.**
+**cross_check_disputed; x1_cross_check.**
 
-The second reader argued the record describes apparent parameters rather than mechanistic ones, contradicting the initial classification. There was also a specific conflict over the identity of the clearance parameter (total vs. hepatic) and the volume of distribution parameter. Consequently, the automatic cross-check flagged the record as disputed with an agreement of only 0.786. Extracted — arsenic trioxide: CL 40.1 L/h, V 1.04e+03 L, t1/2z 22.5 h, Cmax 32.7 ng/mL, tmax 2.02 h, Ct 0.9 ng/mL, AUClast 298 ng/mL•h, AUC∞ 324 ng/mL•h.
+Extracted — arsenic trioxide: CL 40.1 L/h, V 1.04e+03 L, t1/2z 22.5 h, Cmax 32.7 ng/mL, tmax 2.02 h, Ct 0.9 ng/mL, AUClast 298 ng/mL•h, AUC∞ 324 ng/mL•h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

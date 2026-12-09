@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G03A&quot;,&quot;href&quot;:&quot;atc/G03A.md&quot;},{&quot;label&quot;:&quot;drospirenone&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Drospirenone_Reif2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Reif_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # drospirenone
 
@@ -22,11 +23,18 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 |---|---|---|---|---|---|---|
 | drospirenone | parent | 366.493 | C24H30O3 | DrugBank | [68873](https://pubchem.ncbi.nlm.nih.gov/compound/68873) | Reif_2013 |
 
+## Start here
+
+> **Reif_2013_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> healthy young women using combined oral contraception, n = 1096. [Run it in the simulator](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Reif_2013_reference](drugs/drug_drospirenone/Drospirenone_Reif2013_reference.md) | held back | 3-compartment, oral | 10 | Reif S et al., Characterisation of the pharmacokinetic…, The journal of family plann… (2013) | [10.1136/jfprhc-2012-100397](https://doi.org/10.1136/jfprhc-2012-100397) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Reif_2013_nlmixr2lib](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Reif S et al., Characterisation of the pharmacokinetic…, The journal of family plann… (2013) | [10.1136/jfprhc-2012-100397](https://doi.org/10.1136/jfprhc-2012-100397) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [↳ reference](drugs/drug_drospirenone/Drospirenone_Reif2013_reference.md) | held back | 3-compartment, oral | 10 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -35,6 +43,21 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Cagnacci_2026_Androgenic](drugs/drug_drospirenone/pd_Cagnacci_2026_Androgenic.md) | androgenic effects ← drospirenone · inhibition effect | — | Cagnacci A et al., Natural estrogens: the new reference in…, Expert opinion on pharmacot… (2026) | [10.1080/14656566.2026.2725109](https://doi.org/10.1080/14656566.2026.2725109) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Farris_2017_coagulation_cascade_factors](drugs/drug_drospirenone/pd_Farris_2017_coagulation_cascade_factors.md) | coagulation cascade factors ← drospirenone · model not identified | — | Farris M et al., Pharmacodynamics of combined estrogen-p…, Expert review of clinical p… (2017) | [10.1080/17512433.2017.1356718](https://doi.org/10.1080/17512433.2017.1356718) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Farris_2017_thromboembolic_events](drugs/drug_drospirenone/pd_Farris_2017_thromboembolic_events.md) | thromboembolic events ← drospirenone · model not identified | — | Farris M et al., Pharmacodynamics of combined estrogen-p…, Expert review of clinical p… (2017) | [10.1080/17512433.2017.1356718](https://doi.org/10.1080/17512433.2017.1356718) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=drospirenone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | prostate gland | `AR` target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: NR3C1 (binder), NR3C2 (target), PGR (target), PON1 (substrate), PTGS2 (inducer), PTGS2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +71,13 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:16 | 0:00 | 1/0/0 | 0/3/0 | 0/0/0 | 1,427/61 | einfracz / qwen3.8-27b | 13 | 2/8 | 12/1 | 0 |
+| 2026-12-08 05:23 | 0:00 | 2/0/0 | 0/3/0 | 0/0/0 | 1,270/77 | einfracz / qwen3.8-27b | 13 | 2/8 | 12/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 96 matched, 65 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -62,6 +85,7 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Balazki_2025_PAGE | irrelevant | 1 | 0 | This is a software/methodology paper describing a tool for DDI prediction; it does not report quantitative PK parameters for drospirenone. |
+| popPK | Becker_2008_PAGE | irrelevant | 2 | 0 | The paper is a WB-PBPK simulation study validating against observed data, but it does not report specific numeric population pharmacokinetic parameter values (CL, V, etc.) for drospirenone in the text. |
 | popPK | Chen_2024 | irrelevant | 0 | 0 | The study is a pharmacodynamic model-based meta-analysis of breakthrough bleeding side effects, not a pharmacokinetic study, and does not report quantitative PK parameters for drospirenone. |
 | PGx | Chun_2025 | not_relevant | 0 | 0 | The paper establishes a general PK/PD framework for drospirenone involving drug-drug interactions (CYP3A4 induction) and BMI, but does not report pharmacogenomic effects based on gene variants or genotypes. |
 | PGx | Cicali_2022 | not_relevant | 0 | 0 | The paper discusses CYP3A4-mediated drug-drug interactions involving inducers/inhibitors (rifampicin), not pharmacogenomic effects (genetic variants). |

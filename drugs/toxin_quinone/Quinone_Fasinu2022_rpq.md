@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Quinone&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/&quot;},{&quot;label&quot;:&quot;Fasinu_2022 \u00b7 rpq&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> Primaquine lag time's hour unit caused a dimension mismatch with mass/volume, and the unit's conversion failure prevented SI assignment, leading to rejection.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q75 unit h ([time]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Quinone" model-id="Quinone_Fasinu2022_rpq" status="rejected" stale="false" population="male Albino ND4 Swiss mice" measured-compound="Primaquine" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,11 +58,11 @@ Fasinu PS, Chaurasiya ND, Dhammika Nanayakkara NP, Wang YH, Bandara Herath HMT, 
 
 ### Reviewer guidance
 
-**Primaquine lag time's hour unit caused a dimension mismatch with mass/volume, and the unit's conversion failure prevented SI assignment, leading to rejection.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q75 unit h ([time]) vs [mass] / [length] ** 3.**
 
-The Primaquine absorption lag time is recorded in hours, which conflicts with the mass per volume dimension required for that structural parameter. The reported unit for this parameter was not present in the standard conversion set, preventing the assignment of an SI value. Consequently, the model could not be built due to these dimensional inconsistencies and missing conversion data. Extracted — quinone: tlag 0 h, Cmax 0.72 µg/mL, tmax 0.5 h, Ct 2 h, AUClast 0.64 µg h/mL, t1/2z 0.45 h.
+A reported unit could not be converted (Ct), so that value has no SI equivalent. Extracted — quinone: tlag 0 h, Cmax 0.72 µg/mL, tmax 0.5 h, Ct 2 h, AUClast 0.64 µg h/mL, t1/2z 0.45 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

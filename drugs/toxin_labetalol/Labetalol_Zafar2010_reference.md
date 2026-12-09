@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record uses the midpoint of a printed range for the 19.8 h−1 absorption rate constant, failing to represent the reported variability.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Labetalol" model-id="Labetalol_Zafar2010_reference" status="needs_review" stale="false" population="albino rat skin" measured-compound="Labetalol hydrochloride" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ Zafar S, Ali A, Aqil M, Ahad A. Transdermal drug delivery of labetalol hydrochlo
 
 ### Reviewer guidance
 
-**The record uses the midpoint of a printed range for the 19.8 h−1 absorption rate constant, failing to represent the reported variability.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The absorption rate constant for Labetalol hydrochloride is recorded as 19.8 h−1, derived from a midpoint rather than the specific range reported in the source. The terminal half-life is listed as 3.5 hours and clearance as 8.0 mL/min, but the reliance on a single point estimate for the input kinetics compromises the record's accuracy. Extracted — labetalol: t1/2z 3.5 hours, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
+Extracted — labetalol: t1/2z 3.5 hours, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

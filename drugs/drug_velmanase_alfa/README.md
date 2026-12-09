@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A16A&quot;,&quot;href&quot;:&quot;atc/A16A.md&quot;},{&quot;label&quot;:&quot;velmanase alfa&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;VelmanaseAlfa_Cella2023_reference&quot;,&quot;label&quot;:&quot;Cella_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_velmanase_alfa/VelmanaseAlfa_Cella2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Cella_2023_PAGE_OGS&quot;,&quot;label&quot;:&quot;Cella_2023_PAGE \u00b7 OGS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_velmanase_alfa/pd_Cella_2023_PAGE_OGS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # velmanase alfa
 
@@ -21,17 +22,23 @@ Velmanase alfa is a recombinant enzyme replacement therapy used to treat alpha-m
 |---|---|---|---|---|---|---|
 | velmanase_alfa | metabolite | 65.38 | Zn+2 | PubChem | [32051](https://pubchem.ncbi.nlm.nih.gov/compound/32051) | Cella_2023_PAGE |
 
+## Start here
+
+> **Cella_2023_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with alpha-mannosidosis. [Run it in the simulator](drugs/drug_velmanase_alfa/VelmanaseAlfa_Cella2023_reference.md?tab=Simulation) · [record](drugs/drug_velmanase_alfa/VelmanaseAlfa_Cella2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cella_2023_PAGE_reference](drugs/drug_velmanase_alfa/VelmanaseAlfa_Cella2023_reference.md) | — | 1-compartment (no model) | 2 | Massimo Cella et al., Extrapolating treatment to children les…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [Cella_2023_PAGE_reference](drugs/drug_velmanase_alfa/VelmanaseAlfa_Cella2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Massimo Cella et al., Extrapolating treatment to children les…, PAGE (2023) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cella_2023_PAGE_OGS](drugs/drug_velmanase_alfa/pd_Cella_2023_PAGE_OGS.md) | serum oligosaccharides ← velmanase_alfa · direct Emax (saturable) effect | — | Massimo Cella et al., Extrapolating treatment to children les…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Cella_2023_PAGE_OGS](drugs/drug_velmanase_alfa/pd_Cella_2023_PAGE_OGS.md) | serum oligosaccharides ← velmanase_alfa · direct Emax (saturable) effect | ▶ model + simulator | Massimo Cella et al., Extrapolating treatment to children les…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,7 +58,7 @@ Velmanase alfa is a recombinant enzyme replacement therapy used to treat alpha-m
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -21,7 +21,7 @@ Cladribine is a purine analogue used to treat hairy cell leukemia, chronic lymph
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cladribine | parent | 285.687 | C10H12ClN5O3 | DrugBank | [20279](https://pubchem.ncbi.nlm.nih.gov/compound/20279) | Kearns_1994, Lindemalm_2005, Savic_2017, Sonderegger_2000 |
+| cladribine | parent | 285.687 | C10H12ClN5O3 | DrugBank | [20279](https://pubchem.ncbi.nlm.nih.gov/compound/20279) | Kearns_1994, Lindemalm_2005, Novakovic_2017, Savic_2017, Sonderegger_2000 |
 | 2-chloroadenine | metabolite | 169.572 | C5H4ClN5 | PubChem | [94904](https://pubchem.ncbi.nlm.nih.gov/compound/94904) | Savic_2017 |
 
 ## Start here
@@ -30,20 +30,49 @@ Cladribine is a purine analogue used to treat hairy cell leukemia, chronic lymph
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lindemalm_2005 · CL</text><circle cx="398.0" cy="30.0" r="4" fill="#ef6c00"><title>Lindemalm_2005 · CL: 39.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Savic_2017 · CL/F</text><circle cx="420.6" cy="46.0" r="4" fill="#ef6c00"><title>Savic_2017 · CL/F: 45.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lindemalm_2005 · V1</text><circle cx="489.4" cy="30.0" r="4" fill="#ef6c00"><title>Lindemalm_2005 · V1: 71.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Savic_2017 · V1/F</text><circle cx="415.2" cy="46.0" r="4" fill="#ef6c00"><title>Savic_2017 · V1/F: 44 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: T3_topology_template</sub> | [Lindemalm_2005_reference](drugs/drug_cladribine/Cladribine_Lindemalm2005_reference.md) | ▶ model + simulator | 3-compartment, oral | 8 | Lindemalm S et al., Application of population pharmacokinet…, BMC pharmacology (2005) | [10.1186/1471-2210-5-4](https://doi.org/10.1186/1471-2210-5-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_oral, depot_sc</sub> | [Lindemalm_2005_nlmixr2lib](drugs/drug_cladribine/Cladribine_Lindemalm2005_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lindemalm S et al., Application of population pharmacokinet…, BMC pharmacology (2005) | [10.1186/1471-2210-5-4](https://doi.org/10.1186/1471-2210-5-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: T3_topology_template</sub> | [↳ reference](drugs/drug_cladribine/Cladribine_Lindemalm2005_reference.md) | ▶ model + simulator | 3-compartment, oral | 8 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Novakovic_2017_nlmixr2lib](drugs/drug_cladribine/Cladribine_Novakovic2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Novakovic (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 119.3%…</sub> | [Savic_2017_nlmixr2lib](drugs/drug_cladribine/Cladribine_Savic2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 7 | Savic RM et al., Population Pharmacokinetics of Cladribi…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0516-6](https://doi.org/10.1007/s40262-017-0516-6) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_cladribine/Cladribine_Savic2017_reference.md) | — | parent + metabolite (no model) | 14 (+1 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17, Q91 — no SI value to build from</sub> | [Sonderegger_2000_reference](drugs/drug_cladribine/Cladribine_Sonderegger2000_reference.md) | — | 1-compartment (no model) | 3 | Sonderegger T et al., Pharmacokinetics of 2-chloro-2'-deoxyad…, Cancer chemotherapy and pha… (2000) | [10.1007/s002800000129](https://doi.org/10.1007/s002800000129) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kearns_1994_reference](drugs/drug_cladribine/Cladribine_Kearns1994_reference.md) | — | 1-compartment (no model) | 5 | Kearns CM et al., Pharmacokinetics of cladribine (2-chlor…, Cancer research (1994) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Savic_2017_reference](drugs/drug_cladribine/Cladribine_Savic2017_reference.md) | — | parent + metabolite (no model) | 14 (+1 cov.) | Savic RM et al., Population Pharmacokinetics of Cladribi…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0516-6](https://doi.org/10.1007/s40262-017-0516-6) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Lindemalm_2003_EC50](drugs/drug_cladribine/pd_Lindemalm_2003_EC50.md) | cytotoxicity ← cladribine · direct Emax (saturable) effect | — | Lindemalm S et al., Comparison of cytotoxicity of 2-chloro-…, Haematologica (2003) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Quartino_2011_PAGE_2_ALC](drugs/drug_cladribine/pd_Quartino_2011_PAGE_2_ALC.md) | absolute lymphocyte count ← cladribine · indirect response — drug inhibits the production of absolute lymphocyte count | — | A.L. Quartino et al., A Semi-mechanistic Model of Lymphocyte…, PAGE (2011) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cladribine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood | `SLC29A1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | liver | `SLC29A1` unknown | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADA (inhibitor), DCK (substrate), DGUOK (substrate), DNA (disruptor), DNA (other/unknown), PARP1 (inducer), PNP (inducer), POLA1 (inhibitor), POLE (inhibitor), POLE2 (inhibitor), POLE3 (inhibitor), POLE4 (inhibitor), RRM1 (inhibitor), RRM2 (inhibitor), RRM2B (inhibitor), SLC28A3 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,13 +86,13 @@ Cladribine is a purine analogue used to treat hairy cell leukemia, chronic lymph
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:40 | 0:00 | 2/2/0 | 1/0/0 | 0/0/0 | 2,765/30 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
+| 2026-12-08 02:08 | 0:10 | 5/2/0 | 2/0/0 | 0/0/0 | 5,377/1,603 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 38 matched, 38 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

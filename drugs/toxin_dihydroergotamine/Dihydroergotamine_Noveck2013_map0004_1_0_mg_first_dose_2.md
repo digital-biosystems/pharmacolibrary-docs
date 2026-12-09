@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record contains only Cmax, tmax, and AUC for dihydroergotamine, lacking essential kinetic parameters like clearance or volume, which led to its rejection.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Noveck2013_map0004_1_0_mg_first_dose_2" status="rejected" stale="false" population="healthy adults" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Noveck RJ, Douglas PS, Chow SC, Mangum B, Kori S, Kellerman DJ. Assessing acute 
 
 ### Reviewer guidance
 
-**The record contains only Cmax, tmax, and AUC for dihydroergotamine, lacking essential kinetic parameters like clearance or volume, which led to its rejection.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted data consists solely of descriptive exposure metrics (Cmax 2474.7 pg/mL, tmax 10.7 min, AUC 1318.9 pg*h/mL) for dihydroergotamine in healthy adults. No parameters governing drug disposition, such as elimination rate constants, clearance, or volumes of distribution, were reported or derived. Consequently, the model structure is insufficient to characterize the pharmacokinetic behavior of the compound. Extracted — dihydroergotamine: Cmax 2.47e+03 pg/mL, tmax 10.7 minutes, AUCt 1.32e+03 pg*hour/mL.
+Extracted — dihydroergotamine: Cmax 2.47e+03 pg/mL, tmax 10.7 minutes, AUCt 1.32e+03 pg*hour/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

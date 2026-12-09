@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 8 mg oral (N03AE01)",
+ "model_id": "Clonazepam_Yukawa2002_nlmixr2lib_pediatric",
+ "molar_masses": {
+  "C_central": 0.315711
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.085861111111111e-07,
+  "F": 1.0,
+  "MM": 0.315711,
+  "Tlag": 0.0,
+  "VdPerKg": 0.003,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 8e-06,
+  "ka": 0.00041666666666666664,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 12466.53306613226
+ },
+ "reference_peaks": {
+  "C_central": 3.662058777180227e-05
+ },
+ "stop_time": 1036800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

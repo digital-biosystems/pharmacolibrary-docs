@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1200 mg parenteral (J01DH05)",
+ "model_id": "Biapenem_Chen2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.35039
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.313888888888889e-06,
+  "F": 1.0,
+  "MM": 0.35039,
+  "VdPerKg": 0.00019142857142857142,
+  "VdpPerKg": 0.0008628571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0012,
+  "k12": 1.0416666666666667e-06,
+  "k21": 1.0416666666666667e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.000000066203
+ },
+ "reference_peaks": {
+  "C_central": 0.08315600409986026
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

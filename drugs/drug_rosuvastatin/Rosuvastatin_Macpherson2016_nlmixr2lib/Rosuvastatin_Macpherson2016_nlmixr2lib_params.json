@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 10 mg oral (C10AA07)",
+ "model_id": "Rosuvastatin_Macpherson2016_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.481538
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.0525e-05,
+  "F": 1.0,
+  "MM": 0.481538,
+  "Tlag": 0.0,
+  "VdPerKg": 0.004328571428571428,
+  "VdpPerKg": 0.07361428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.4972222222222226e-05,
+  "k21": 2.4972222222222226e-05,
+  "ka": 5.0833333333333333e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8484.168336673347
+ },
+ "reference_peaks": {
+  "C_central": 4.499704232744634e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

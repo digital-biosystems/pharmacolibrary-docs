@@ -116,7 +116,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 04:07 | 1:09 | 20/4/0 | 12/0/0 | 0/0/0 | 19,880/9,649 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-08 06:40 | 2:18 | 20/4/0 | 12/0/0 | 0/0/0 | 8,741/184 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -124,16 +124,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 7  ·  **relevant:** 6
 - **records:** 24  ·  extracted 1  ·  needs review 19  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Miller_2009_PAGE.pdf` | Ann K. Miller et al., Population pharmacokinetics of artesuna…, PAGE (2009) | popPK | 10 |  |  | The paper reports a complete population pharmacokinetic model for artesunate and its metabolite DHA, with all key numeric parameters (CL/F, V/F, Ka) explicitly provided in the results section. |
-
-<sub>queue written 2026-12-08 04:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -150,6 +140,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ding_2024 | irrelevant | 0 | 0 | This is a population PK study of amodiaquine/desethylamodiaquine and piperaquine; artesunate is only a co-administered partner drug with no PK parameters reported for it. |
 | popPK | Dipanjan_2017 | irrelevant | 0 | 0 | The paper is a review on antimalarial drug resistance strategies and does not report original quantitative pharmacokinetic parameter values for artesunate. |
 | PGx | Dipanjan_2017 | not_relevant | 0 | 0 | The paper is a review discussing triple combination therapy and drug cycling strategies for malaria resistance, with no mention of pharmacogenomics or genetic variants affecting artesunate PK/PD. |
+| popPK | Elsherbiny_2006_PAGE | irrelevant | 0 | 0 | The study models the pharmacokinetics of S-mephenytoin (a probe drug) to characterize CYP enzyme induction by artemisinin derivatives, but does not report the pharmacokinetic parameters of artesunate itself. |
+| PGx | Elsherbiny_2006_PAGE | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (enzyme induction) of artemisinins on a probe substrate (S-mephenytoin), not the pharmacokinetics of artesunate itself, nor any genetic effect on artesunate parameters. |
 | popPK | Ghosh_2021 | irrelevant | 0 | 0 | The study is an in-vitro antiviral efficacy investigation (EC50, Selectivity Index) and does not report pharmacokinetic disposition parameters (CL, V, ka, t1/2) for artesunate. |
 | PGx | Ghosh_2021 | not_relevant | 0 | 0 | The paper evaluates the in vitro antiviral activity of artesunate against coronaviruses and contains no information on pharmacogenomics or individual genetic variation affecting PK or PD parameters. |
 | popPK | Hahn_2018 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of antiviral activity (EC50) of artesunate derivatives, not a pharmacokinetic study. |

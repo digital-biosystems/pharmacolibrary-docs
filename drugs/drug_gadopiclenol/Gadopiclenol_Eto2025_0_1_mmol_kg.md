@@ -167,13 +167,13 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.267 (4 of 15 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.267 | cross-check contradicted by a second reader: verdict disputed; agreement 0.267 (4 of 15 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
-| T1_t_half_beta | reference | skipped |  | 1.726 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | skipped |  | 1.726 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | pass | 1.43 | 1.726 | 1.207 | reported 1.43 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.44 | 1.726 | 1.199 | reported 1.44 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.7 | 1.726 | 1.015 | reported 1.7 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.5 | 1.726 | 1.151 | reported 1.5 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.8 | 1.726 | 0.959 | reported 1.8 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 1.727 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 1.727 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 1.43 | 1.727 | 1.208 | reported 1.43 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.44 | 1.727 | 1.199 | reported 1.44 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.7 | 1.727 | 1.016 | reported 1.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.5 | 1.727 | 1.151 | reported 1.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.8 | 1.727 | 0.9595 | reported 1.8 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -195,6 +195,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_gadopiclenol/Gadopiclenol_Eto2025_0_1_mmol_kg/Gadopiclenol_Eto2025_0_1_mmol_kg_matlab_simbio.zip" download>Gadopiclenol_Eto2025_0_1_mmol_kg_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_gadopiclenol/Gadopiclenol_Eto2025_0_1_mmol_kg/Gadopiclenol_Eto2025_0_1_mmol_kg_sbml.zip" download>Gadopiclenol_Eto2025_0_1_mmol_kg_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_gadopiclenol/Gadopiclenol_Eto2025_0_1_mmol_kg/Gadopiclenol_Eto2025_0_1_mmol_kg_cellml.zip" download>Gadopiclenol_Eto2025_0_1_mmol_kg_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

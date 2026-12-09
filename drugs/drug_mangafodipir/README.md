@@ -20,20 +20,35 @@ Mangafodipir is a paramagnetic contrast medium used to enhance the quality of ma
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mangafodipir | parent | 691.382 | C22H30MnN4O14P2 | DrugBank | [131704299](https://pubchem.ncbi.nlm.nih.gov/compound/131704299) | Hirt_2009 |
+| mangafodipir | parent | 691.382 | C22H30MnN4O14P2 | DrugBank | [131704299](https://pubchem.ncbi.nlm.nih.gov/compound/131704299) | Hirt_2007_PAGE, Hirt_2009 |
 | manganese | metabolite | — (mass units only) | — | — | — | — |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'intercompartment…</sub> | [Hirt_2007_PAGE_reference](drugs/drug_mangafodipir/Mangafodipir_Hirt2007_reference.md) | — | 2-compartment (no model) | 3 | D. Hirt et al., Pharmacokinetic-pharmacodynamic modelin…, PAGE (2007) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Hirt_2009_reference](drugs/drug_mangafodipir/Mangafodipir_Hirt2009_reference.md) | — | general linear (no model) | 4 | Hirt D et al., Pharmacokinetic-pharmacodynamic modelin…, Therapeutic drug monitoring (2009) | [10.1097/FTD.0b013e3181affd6d](https://doi.org/10.1097/FTD.0b013e3181affd6d) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hirt_2009_PT](drugs/drug_mangafodipir/pd_Hirt_2009_PT.md) | prothrombin time ← manganese · delayed effect through transit (transduction) compartments | — | Hirt D et al., Pharmacokinetic-pharmacodynamic modelin…, Therapeutic drug monitoring (2009) | [10.1097/FTD.0b013e3181affd6d](https://doi.org/10.1097/FTD.0b013e3181affd6d) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hirt_2007_PAGE_PT](drugs/drug_mangafodipir/pd_Hirt_2007_PAGE_PT.md) | prothrombin time ← manganese · delayed effect through transit (transduction) compartments | — | D. Hirt et al., Pharmacokinetic-pharmacodynamic modelin…, PAGE (2007) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hirt_2009_PT](drugs/drug_mangafodipir/pd_Hirt_2009_PT.md) | prothrombin time ← manganese · delayed effect through transit (transduction) compartments | — | Hirt D et al., Pharmacokinetic-pharmacodynamic modelin…, Therapeutic drug monitoring (2009) | [10.1097/FTD.0b013e3181affd6d](https://doi.org/10.1097/FTD.0b013e3181affd6d) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mangafodipir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: A2M (binder), SLC11A2 (substrate), SOD2 (activator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,14 +62,24 @@ Mangafodipir is a paramagnetic contrast medium used to enhance the quality of ma
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:56 | 2:18 | 0/1/0 | 1/0/0 | 0/0/0 | 3,906/171 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 06:20 | 3:05 | 1/1/0 | 2/0/0 | 0/0/0 | 15,880/6,729 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hirt_2007_PAGE.pdf` | D. Hirt et al., Pharmacokinetic-pharmacodynamic modelin…, PAGE (2007) | popPK | 8 |  |  | The paper reports quantitative population pharmacokinetic parameters (CL, V, Q) for manganese (the moiety of mangafodipir) in humans, though the specific drug name is not the primary subject of the model. |
+
+<sub>queue written 2026-12-08 06:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -71,4 +96,4 @@ Mangafodipir is a paramagnetic contrast medium used to enhance the quality of ma
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmangafodipir%5D&amp;body=Drug%3A%20mangafodipir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mangafodipir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 00:50 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:17 UTC</sub>

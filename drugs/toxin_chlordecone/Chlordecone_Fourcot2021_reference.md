@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlordecone&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/&quot;},{&quot;label&quot;:&quot;Fourcot_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> The terminal half-life and intercompartmental clearance for chlordecone lack units, making them unusable for the retention model.
+> T1/2z and Q have no unit; disposition incomplete — retention function missing λ1 or its half-life — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Chlordecone" model-id="Chlordecone_Fourcot2021_reference" status="needs_review" stale="false" population="ewes" measured-compound="Chlordecone" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,13 +54,13 @@ Fourcot A, Feidt C, Le Roux Y, Thomé JP, Rychen G, Fournier A. Characterization
 
 ### Reviewer guidance
 
-**The terminal half-life and intercompartmental clearance for chlordecone lack units, making them unusable for the retention model.**
+**T1/2z and Q have no unit; disposition incomplete — retention function missing λ1 or its half-life — TK_Retention cannot be filled.**
 
-The record lists the terminal half-life as 3.3 and intercompartmental clearance as 0.1 mg without associated time or flow units. This omission prevents conversion to standard units required for model construction. Additionally, the second reader disagreed on the value 3.3, suggesting it refers to a ratio rather than an absolute time. Extracted — chlordecone: t1/2z 3.3 times the serum half-life, Q 0.1 mg.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (t1/2z and Q), so that value has no SI equivalent. Extracted — chlordecone: t1/2z 3.3 times the serum half-life, Q 0.1 mg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 3.3 times the serum half-life: this record has 3.3, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

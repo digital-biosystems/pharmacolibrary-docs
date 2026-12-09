@@ -37,6 +37,25 @@ Erdafitinib is an oral protein kinase inhibitor indicated for transitional cell 
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Dosne_2018_PAGE_phosphate](drugs/drug_erdafitinib/pd_Dosne_2018_PAGE_phosphate.md) | serum phosphate levels biomarker turnover ← erdafitinib unbound | — | Anne-Gaelle Dosne et al., Optimizing Biomarker-Based Dosing Algor…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Dosne_2022_PO4](drugs/drug_erdafitinib/pd_Dosne_2022_PO4.md) | serum phosphate ← free erdafitinib · direct linear effect | — | Dosne AG et al., Erdafitinib's effect on serum phosphate…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12727](https://doi.org/10.1002/psp4.12727) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=erdafitinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2C9` substrate, `CYP3A4` inducer/inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `SLC22A2` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CSF1R (substrate), FGFR1 (inhibitor), FGFR2 (inhibitor), FGFR3 (inhibitor), FGFR4 (inhibitor), KDR (substrate), KIT (substrate), PDGFRA (substrate), PDGFRB (substrate), RET (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -49,7 +68,7 @@ Erdafitinib is an oral protein kinase inhibitor indicated for transitional cell 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:10 | 0:10 | 2/0/0 | 2/1/0 | 0/0/0 | 6,930/1,156 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 22:13 | 0:02 | 2/0/0 | 2/1/0 | 0/0/0 | 4,137/132 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -64,9 +83,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dosne_2018_PAGE.pdf` | Anne-Gaelle Dosne et al., Optimizing Biomarker-Based Dosing Algor…, PAGE (2018) | popPK | 10 |  |  | The paper describes a population PK model for erdafitinib in humans, but the abstract does not report specific numeric parameter estimates (CL, V, etc.), which are likely in the supplementary material or figures not provided. |
+| `Stuyckens_2014_PAGE.pdf` | Kim Stuyckens et al., Modelling and simulation approach to op…, PAGE (2014) | popPK | 9 |  |  | The paper describes a population PK model for erdafitinib (JNJ-42756493) in humans with specific model structure and covariates, but numeric parameter values (CL, V, ka, t1/2) are described qualitatively or as approximate ranges rather than provided in the text. |
 
-<sub>queue written 2026-12-07 16:10 UTC</sub>
+<sub>queue written 2026-12-07 22:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,6 +100,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dosne_2022_2 | irrelevant | 2 | 1 | Human exposure–response analysis uses a previously developed PK-PD model but reports no erdafitinib disposition parameters; model details are cited and some results are in unprovided supplementary material. |
 | popPK | Li_2020 | relevant | 9 | 4 | The paper describes a population PK analysis of erdafitinib and reports protein binding parameters (fu, binding constants) and qualitative clearance relationships, but specific CL, V, or Q values are not explicitly listed in the provided text. |
 | PGx | Li_2020 | not_relevant | 0 | 0 | The study analyzes the effect of plasma protein binding levels (AGP/albumin concentrations) on pharmacokinetics, not the effect of genetic variants or genotypes. |
+| popPK | Stuyckens_2014_PAGE | relevant | 9 | 1 | The paper describes a population PK model for erdafitinib (JNJ-42756493) in humans with specific model structure and covariates, but numeric parameter values (CL, V, ka, t1/2) are described qualitatively or as approximate ranges rather than provided in the text. |
 | popPK | Tosca_2022 | relevant | 8 | 4 | Reports a compartmental PK model (one-compartment, linear absorption) for erdafitinib in animals with specific efficacy concentration ranges, though primary disposition parameters (CL, V) are not explicitly listed in the text provided. |
 | PGx | Tosca_2022 | not_relevant | 0 | 0 | The paper describes a translational PK/PD modeling study using preclinical animal data to inform dosing, with no mention of human gene variants or pharmacogenomics. |
 | popPK | Zhu_2024 | irrelevant | 2 | 0 | This is a drug-drug interaction study focusing on the PK of midazolam and metformin, not erdafitinib's own disposition parameters. |

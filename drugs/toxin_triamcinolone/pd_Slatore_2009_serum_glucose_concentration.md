@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Triamcinolone&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/&quot;},{&quot;label&quot;:&quot;Slatore_2009 \u00b7 PD serum glucose concentration&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triamcinolone_Beer2003_reference&quot;,&quot;label&quot;:&quot;Beer_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Beer2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Cheng2009_reference&quot;,&quot;label&quot;:&quot;Cheng_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Cheng2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Derendorf1995_reference&quot;,&quot;label&quot;:&quot;Derendorf_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Derendorf1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Liu2010_reference&quot;,&quot;label&quot;:&quot;Liu_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Liu2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Peng2010_reference&quot;,&quot;label&quot;:&quot;Peng_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Peng2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Kraus2018_fx006_pooled_cohorts_5_ml_injection&quot;,&quot;label&quot;:&quot;Kraus_2018_fx006_pooled_cohorts_5_ml_injection_volume&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Kraus2018_fx006_pooled_cohorts_5_ml_injection.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Ye2014_reference&quot;,&quot;label&quot;:&quot;Ye_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Ye2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triamcinolone_Cheng2009_reference&quot;,&quot;label&quot;:&quot;Cheng_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Cheng2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Derendorf1995_reference&quot;,&quot;label&quot;:&quot;Derendorf_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Derendorf1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Beer2003_reference&quot;,&quot;label&quot;:&quot;Beer_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Beer2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Kraus2018_fx006_pooled_cohorts_5_ml_injection&quot;,&quot;label&quot;:&quot;Kraus_2018_fx006_pooled_cohorts_5_ml_injection_volume&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Kraus2018_fx006_pooled_cohorts_5_ml_injection.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Liu2010_reference&quot;,&quot;label&quot;:&quot;Liu_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Liu2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Peng2010_reference&quot;,&quot;label&quot;:&quot;Peng_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Peng2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triamcinolone_Ye2014_reference&quot;,&quot;label&quot;:&quot;Ye_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/Triamcinolone_Ye2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Slatore_2009_serum_glucose_concentration&quot;,&quot;label&quot;:&quot;Slatore_2009 \u00b7 serum glucose concentration&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_triamcinolone/pd_Slatore_2009_serum_glucose_concentration.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # serum glucose concentration — PD  <span class="pk-badge pk-badge--orange">Needs review</span>
@@ -16,7 +16,7 @@
 
 **As extracted:** Triamcinolone (the dose) drives serum glucose concentration (in mg/dL): direct linear effect.
 
-**Model:** Model available in **Models**; browser simulation unavailable.
+**Model:** Model and browser simulation available in **Models** and **Simulation**.
 
 > The provided text does not give the mechanism for how triamcinolone doses affect serum glucose concentration. A linear additive model is described with a slope of 1.82 mg/dL.
 >
@@ -83,15 +83,32 @@ Advisory:
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_modelica.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_modelica.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_matlab.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_matlab.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_fmi.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_fmi.zip</a> <span class="pk-size">(4.6 kB)</span><br><a href="models/fmu/PD_LinearSweep.fmu" download>PD_LinearSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_matlab.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_sbml.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_cellml.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_cellml.zip" download>Triamcinolone_Slatore2009_PD_serum_glucose_concentration_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_LinearSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | model | `E0` | 0 |  |
+| input | model | `exposure_per_s` | 1e-09 |  |
+| input | model | `slope` | 0.0182 |  |
+| output | concentration | `response` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacodynamic.LinearSweep`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
 ## How to cite
 
@@ -109,7 +126,9 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: this PD model family has no browser template yet. The **Models** tab provides the model in Modelica, SBML, CellML and MATLAB._
+<dbs-fmusim paramsurl="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_params.json" metaurl="assets/fmu/PD_LinearSweep.vr.json" wasmurl="assets/fmu/PD_LinearSweep.js" controlsurl="drugs/toxin_triamcinolone/Triamcinolone_Slatore2009_PD_serum_glucose_concentration/Triamcinolone_Slatore2009_PD_serum_glucose_concentration_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PD_LinearSweep` · parameters `Triamcinolone_Slatore2009_PD_serum_glucose_concentration_params.json` · controls `Triamcinolone_Slatore2009_PD_serum_glucose_concentration_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

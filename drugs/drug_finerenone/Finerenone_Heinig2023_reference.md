@@ -203,21 +203,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | skipped | 88.2 | 1.043e-05 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 122 | 1.043e-05 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 15.7 | 1.043e-05 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 2.629 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | pass | 2.25 | 2.629 | 1.169 | reported 2.25 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.23 | 2.629 | 1.179 | reported 2.23 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.6 | 2.629 | 1.011 | reported 2.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.78 | 2.629 | 0.9458 | reported 2.78 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.59 | 2.629 | 1.015 | reported 2.59 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.18 | 2.629 | 0.8268 | reported 3.18 h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.629 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | pass | 2.3 | 2.629 | 1.143 | reported 2.3 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.6 | 2.629 | 1.643 | reported 1.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.5 | 2.629 | 1.052 | reported 2.5 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.9 | 2.629 | 1.384 | reported 1.9 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.2 | 2.629 | 0.8216 | reported 3.2 h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.629 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | skipped |  | 2.629 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 2.63 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 2.25 | 2.63 | 1.169 | reported 2.25 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.23 | 2.63 | 1.179 | reported 2.23 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.6 | 2.63 | 1.012 | reported 2.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.78 | 2.63 | 0.946 | reported 2.78 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.59 | 2.63 | 1.015 | reported 2.59 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.18 | 2.63 | 0.827 | reported 3.18 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.63 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 2.3 | 2.63 | 1.143 | reported 2.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.6 | 2.63 | 1.644 | reported 1.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.5 | 2.63 | 1.052 | reported 2.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.9 | 2.63 | 1.384 | reported 1.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.2 | 2.63 | 0.8218 | reported 3.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.63 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.63 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | fail | 0.75 | 0.5432 | 0.7243 | reported 0.75 h→SI vs simulated h |
 | T1_tmax | reference | pass | 0.5 | 0.5432 | 1.086 | reported 0.5 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.75 | 0.5432 | 0.7243 | reported 0.75 h→SI vs simulated h |
@@ -244,6 +244,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Hyoscyamine&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/&quot;},{&quot;label&quot;:&quot;Aaltonen_1984 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hyoscyamine_Aaltonen1984_reference&quot;,&quot;label&quot;:&quot;Aaltonen_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Aaltonen1984_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Hyoscyamine_Adams1982_reference&quot;,&quot;label&quot;:&quot;Adams_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Adams1982_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Thiermann1996_reference&quot;,&quot;label&quot;:&quot;Thiermann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Kentala1989_reference&quot;,&quot;label&quot;:&quot;Kentala_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Kentala1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_cecum_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 cecum EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_cecum_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_colon_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 colon EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_colon_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hyoscyamine_Adams1982_reference&quot;,&quot;label&quot;:&quot;Adams_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Adams1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Aaltonen1984_reference&quot;,&quot;label&quot;:&quot;Aaltonen_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Aaltonen1984_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Hyoscyamine_Kentala1989_reference&quot;,&quot;label&quot;:&quot;Kentala_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Kentala1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Thiermann1996_reference&quot;,&quot;label&quot;:&quot;Thiermann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_cecum_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 cecum EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_cecum_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_colon_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 colon EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_colon_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Hyoscyamine — `Hyoscyamine_Aaltonen1984_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Absorption rate was defaulted, and clearance and volume values for 1-hyoscyamine were disputed by a second reader.
 
-<div class="pk-model-meta" hidden drug="Hyoscyamine" model-id="Hyoscyamine_Aaltonen1984_reference" status="extracted" stale="false" population="anaesthetized patients" measured-compound="1-hyoscyamine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Hyoscyamine" model-id="Hyoscyamine_Aaltonen1984_reference" status="needs_review" stale="false" population="anaesthetized patients" measured-compound="1-hyoscyamine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Aaltonen L, Kanto J, Iisalo E, Pihlajamäki K. Comparison of radioreceptor assay and radioimmunoassay for atropine: pharmacokinetic application. European journal of clinical pharmacology 26(5):613–617 (1984).
@@ -31,6 +31,8 @@ Aaltonen L, Kanto J, Iisalo E, Pihlajamäki K. Comparison of radioreceptor assay
 <figure class="pk-models-diagram"><img src="drugs/toxin_hyoscyamine/Hyoscyamine_Aaltonen1984_reference/Hyoscyamine_Aaltonen1984_reference.svg" alt="Hyoscyamine_Aaltonen1984_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_1_hyoscyamine vm_norm_f_1_hyoscyamine clm_norm_f_1_hyoscyamine"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +45,7 @@ Aaltonen L, Kanto J, Iisalo E, Pihlajamäki K. Comparison of radioreceptor assay
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +55,13 @@ Aaltonen L, Kanto J, Iisalo E, Pihlajamäki K. Comparison of radioreceptor assay
 
 ### Reviewer guidance
 
+**Absorption rate was defaulted, and clearance and volume values for 1-hyoscyamine were disputed by a second reader.**
+
+The record is abstract-only, so summary statistics stand in for a fitted model. The absorption rate was invented as a default, and the primary analyte was identified inconsistently as 1-hyoscyamine versus hyoscyamine. A second reader contradicted the apparent parameterization and the extracted values of 15.4 ml/min/kg and 3.9 l/kg for clearance and volume. Extracted — 1-hyoscyamine: t1/2z 3.7 h, Vm,norm/F 3.9 l/kg, CLm,norm/F 15.4 ml/min/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 1-hyoscyamine, the second reading Hyoscyamine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -139,6 +145,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Aaltonen_1984:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=1-hyoscyamine) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | skipped |  |  |  | no structural disposition parameters in record |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.333 (3 of 9 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (3 of 9 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

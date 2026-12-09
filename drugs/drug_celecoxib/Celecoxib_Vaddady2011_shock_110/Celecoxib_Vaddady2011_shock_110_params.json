@@ -3,7 +3,7 @@
  "model_id": "Celecoxib_Vaddady2011_shock_110",
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662025
+  "C_central": 660.0000000662025
  },
  "reference_peaks": {
-  "central.C": 0.001569523309656486
+  "C_central": 0.001569523309656486
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

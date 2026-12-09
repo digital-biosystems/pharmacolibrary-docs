@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A01A&quot;,&quot;href&quot;:&quot;atc/A01A.md&quot;},{&quot;label&quot;:&quot;metronidazole&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Metronidazole_Mirasbekov2026_reference&quot;,&quot;label&quot;:&quot;Mirasbekov_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_metronidazole/Metronidazole_Mirasbekov2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # metronidazole
 
@@ -20,14 +21,47 @@ Metronidazole is an antibiotic and antiprotozoal medication used to treat bacter
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| metronidazole | parent | 171.154 | C6H9N3O3 | DrugBank | [4173](https://pubchem.ncbi.nlm.nih.gov/compound/4173) | Mirasbekov_2026_PAGE, Suyagh_2011 |
+| metronidazole | parent | 171.154 | C6H9N3O3 | DrugBank | [4173](https://pubchem.ncbi.nlm.nih.gov/compound/4173) | Chauzy_2022, CohenWolkowiez_2012, Mirasbekov_2026_PAGE, Randell_2024, Standing_2018, Suyagh_2011 |
+
+## Start here
+
+> **Mirasbekov_2026_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> obese and nonobese patients undergoing surgery, n = 30. [Run it in the simulator](drugs/drug_metronidazole/Metronidazole_Mirasbekov2026_reference.md?tab=Simulation) · [record](drugs/drug_metronidazole/Metronidazole_Mirasbekov2026_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mirasbekov_2026_PAGE_reference](drugs/drug_metronidazole/Metronidazole_Mirasbekov2026_reference.md) | — | 2-compartment (no model) | 5 | Yersultan Mirasbekov et al., Population pharmacokinetic modelling of…, PAGE (2026) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Suyagh_2011_reference](drugs/drug_metronidazole/Metronidazole_Suyagh2011_reference.md) | — | 1-compartment (no model) | 0 | Suyagh M et al., Metronidazole population pharmacokineti…, Pediatrics (2011) | [10.1542/peds.2010-0807](https://doi.org/10.1542/peds.2010-0807) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Mirasbekov_2026_PAGE_reference](drugs/drug_metronidazole/Metronidazole_Mirasbekov2026_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Yersultan Mirasbekov et al., Population pharmacokinetic modelling of…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states res_tis, brain_vascular, brain_ecf, br…</sub> | [Chauzy_2022_nlmixr2lib_pbpk](drugs/drug_metronidazole/Metronidazole_Chauzy2022_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Chauzy (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [Randell_2024_nlmixr2lib](drugs/drug_metronidazole/Metronidazole_Randell2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Randell RL et al., Opportunistic dried blood spot sampling…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01533-23](https://doi.org/10.1128/aac.01533-23) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_2oh</sub> | [Standing_2018_nlmixr2lib](drugs/drug_metronidazole/Metronidazole_Standing2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Standing (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PAGE</sub> | [Suyagh_2011_nlmixr2lib](drugs/drug_metronidazole/Metronidazole_Suyagh2011_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Suyagh M et al., Metronidazole population pharmacokineti…, Pediatrics (2011) | [10.1542/peds.2010-0807](https://doi.org/10.1542/peds.2010-0807) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_metronidazole/Metronidazole_Suyagh2011_reference.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [CohenWolkowiez_2012_nlmixr2lib](drugs/drug_metronidazole/Metronidazole_CohenWolkowiez2012_nlmixr2lib.md) | — | 1-compartment (no model) | 2 | CohenWolkowiez (2012) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=metronidazole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2A6` substrate, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inhibitor, `CYP3A5` substrate, `CYP3A7` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: Anaerobic bacterial DNA (inhibitor), Protozoal DNA (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,13 +75,13 @@ Metronidazole is an antibiotic and antiprotozoal medication used to treat bacter
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:29 | 0:29 | 1/1/0 | 0/0/0 | 0/0/0 | 19,678/4,610 | einfracz / qwen3.8-27b | 17 | 2/15 | 17/0 | 0 |
+| 2026-12-07 00:29 | 0:29 | 5/2/0 | 0/0/0 | 0/0/0 | 19,678/4,610 | einfracz / qwen3.8-27b | 17 | 2/15 | 17/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 267 matched, 63 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 7  ·  extracted 1  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

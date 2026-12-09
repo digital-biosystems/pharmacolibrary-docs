@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Tamibarotene_Azechi2024_nlmixr2lib_pediatric",
+ "molar_masses": {
+  "C_central": 0.3514388
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.425e-06,
+  "F": 1.0,
+  "MM": 0.3514388,
+  "Tlag": 3420.0,
+  "VdPerKg": 0.00013099999999999999,
+  "VdpPerKg": 0.0008611428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.583333333333334e-07,
+  "k21": 9.583333333333334e-07,
+  "ka": 0.00011527777777777777,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8446.854627647932
+ },
+ "reference_peaks": {
+  "C_central": 0.002020293335074231
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

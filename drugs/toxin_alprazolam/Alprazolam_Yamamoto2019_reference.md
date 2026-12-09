@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 39.7, model 39.7).
+> The model does not reproduce the paper's terminal half-life (paper 39.7, model 39.7); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Alprazolam" model-id="Alprazolam_Yamamoto2019_reference" status="needs_review" stale="false" population="pregnant woman and neonate (one case, PBPK simulated)" measured-compound="Alprazolam" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,13 +52,13 @@ Yamamoto K, Fukushima S, Mishima Y, Hashimoto M, Yamakawa K, Fujioka K et al. Ph
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 39.7, model 39.7).**
+**The model does not reproduce the paper's terminal half-life (paper 39.7, model 39.7); t6_deviations.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — alprazolam: t1/2α 39.7 h, t1/2z 20.7 h, CL 8.23 L/h, kabs 5.37 h−1.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of calculated half-life of alprazolam in the neonate ... in 24 to 48 h after delivery: this record has 20.7, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -143,10 +143,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Alprazolam) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 39.7 | 39.7 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 20.7 | 39.7 | 1.918 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 36 | 39.7 | 1.103 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict partial; agreement 0.571 (4 of 7 compared fields agree, 3 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.571 | a second reader did not contradict the extraction |
+| T1_t_half_terminal | reference | pass | 39.7 | 39.7 | 0.9999 | reported 39.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 20.7 | 39.7 | 1.918 | reported 20.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 36 | 39.7 | 1.103 | reported 36.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

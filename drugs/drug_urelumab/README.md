@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Urelumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Urelumab_Bello2017_reference&quot;,&quot;label&quot;:&quot;Bello_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_urelumab/Urelumab_Bello2017_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Urelumab_Bello2017_reference&quot;,&quot;label&quot;:&quot;Bello_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_urelumab/Urelumab_Bello2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Urelumab
 
@@ -16,7 +16,7 @@
 
 ## Start here
 
-> **Bello_2017_ACoP_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> cancer patients. [Run it in the simulator](drugs/drug_urelumab/Urelumab_Bello2017_reference.md?tab=Simulation) · [record](drugs/drug_urelumab/Urelumab_Bello2017_reference.md)
+> **Bello_2017_ACoP_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> cancer patients. [Run it in the simulator](drugs/drug_urelumab/Urelumab_Bello2017_reference.md?tab=Simulation) · [record](drugs/drug_urelumab/Urelumab_Bello2017_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bello_2017_ACoP_reference](drugs/drug_urelumab/Urelumab_Bello2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Akintunde Bello et al., Flat Dose Selection of Urelumab in Canc… (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Bello_2017_ACoP_reference](drugs/drug_urelumab/Urelumab_Bello2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Akintunde Bello et al., Flat Dose Selection of Urelumab in Canc… (2017) | — |
 
 ## ADME sites
 

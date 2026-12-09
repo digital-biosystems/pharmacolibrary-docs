@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "Acyclovir_Zeng2009_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2252046
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.86111111111111e-07,
+  "F": 0.6,
+  "MM": 0.2252046,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00010514285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 0.000175,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6877.15897533284
+ },
+ "reference_peaks": {
+  "C_central": 0.003405992276936803
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

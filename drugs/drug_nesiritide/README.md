@@ -15,13 +15,25 @@ Nesiritide is a recombinant form of human brain natriuretic peptide used to trea
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bnp1, bnp2, bnp3</sub> | [Yu_2025_nlmixr2lib_doxorubicin_trastuzumab](drugs/drug_nesiritide/Nesiritide_Yu2025_nlmixr2lib_doxorubicin_trastuzumab.md) | — | nonlinear / manual (no model) | 0 | Yu (2025) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Yeung_1991_cGMP](drugs/drug_nesiritide/pd_Yeung_1991_cGMP.md) | cyclic GMP ← brain natriuretic peptide · direct Emax (saturable) effect | — | Yeung VT et al., Binding of brain and atrial natriuretic…, Journal of neurochemistry (1991) | [10.1111/j.1471-4159.1991.tb02068.x](https://doi.org/10.1111/j.1471-4159.1991.tb02068.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=nesiritide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: NPR1 (binder), NPR2 (unknown), NPR3 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,13 +47,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 10:58 | 8:13 | 0/0/0 | 1/0/0 | 0/0/0 | 311,043/7,531 | ollama / qwen3.8:27b-mtp-q8_0 | 40 | 10/62 | 39/1 | 0 |
+| 2026-10-06 10:58 | 8:13 | 1/0/0 | 1/0/0 | 0/0/0 | 311,043/7,531 | ollama / qwen3.8:27b-mtp-q8_0 | 40 | 10/62 | 39/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 292 matched, 160 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D11A&quot;,&quot;href&quot;:&quot;atc/D11A.md&quot;},{&quot;label&quot;:&quot;lebrikizumab&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/&quot;},{&quot;label&quot;:&quot;Zhu_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_reference&quot;,&quot;label&quot;:&quot;Zhu_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhu_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_reference&quot;,&quot;label&quot;:&quot;Zhu_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lebrikizumab — `Lebrikizumab_Zhu2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
-
-<div class="pk-model-meta" hidden drug="lebrikizumab" model-id="Lebrikizumab_Zhu2017_nlmixr2lib" status="extracted" stale="false" population="patients with moderate-to-severe asthma" measured-compound="lebrikizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="lebrikizumab" model-id="Lebrikizumab_Zhu2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with moderate-to-severe asthma" measured-compound="lebrikizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinical pharmacology profiling and exposure-response relationships of the efficacy and biomarker of lebrikizumab in patients with moderate-to-severe asthma. Pulmonary pharmacology & therapeutics 46:88–98 (2017).
@@ -25,10 +23,12 @@ Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinica
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 6 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib.svg" alt="Lebrikizumab_Zhu2017_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 <div class="pk-prov-rows" hidden data-keys="cl_lebrikizumab v1_lebrikizumab q_lebrikizumab v2_lebrikizumab kabs_lebrikizumab fab_lebrikizumab"></div>
@@ -44,9 +44,13 @@ Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinica
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.818). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.818). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,9 +60,13 @@ Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinica
 
 ### Reviewer guidance
 
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
+
+The base model was simulated, not the covariate effects the record defines.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of estimated mean terminal half-life: this record has 25.7, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -77,6 +85,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Zhu_2017_lebrikizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
@@ -126,6 +137,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C9_phys_window_Q63 | pass | volume within physiological range | 4.1 L | ['nlmixr2lib:model:vc'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 1.45 L | ['nlmixr2lib:model:vp'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=lebrikizumab) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_nlmixr2lib_auc | reference | pass | 1.243e+04 | 1.233e+04 | 0.9927 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
+| T1_nlmixr2lib_cmax | reference | pass | 12.14 | 12.14 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -140,20 +165,68 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_modelica.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_fmi.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_matlab.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_matlab_simbio.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_sbml.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_cellml.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_nlmixr2.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 0.856 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0001 | kg |
+| input | model | `Cl` | 1.806e-09 | m3/s |
+| input | model | `VdPerKg` | 5.857e-05 | m3/kg |
+| input | model | `VdpPerKg` | 2.071e-05 | m3/kg |
+| input | model | `k12` | 3.287e-09 | m3/s |
+| input | model | `k21` | 3.287e-09 | m3/s |
+| input | model | `ka` | 2.766e-06 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinical pharmacology profiling and exposure-response relationships of the efficacy and biomarker of lebrikizumab in patients with moderate-to-severe asthma. Pulmonary pharmacology & therapeutics 46:88–98 (2017). [doi:10.1016/j.pupt.2017.08.010](https://doi.org/10.1016/j.pupt.2017.08.010)
+
+**This record:** Pharmacolibrary, model `Lebrikizumab_Zhu2017_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib>
+
+```bibtex
+@misc{pharmacolibrary_LebrikizumabZhu2017nlmixr2lib,
+  title  = {{Pharmacolibrary model Lebrikizumab_Zhu2017_nlmixr2lib}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib},
+  note   = {Parameters from doi:10.1016/j.pupt.2017.08.010},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.00996 /h, F 0.856). _The paper's dose was not captured; the simulator's default is used._
+
+<dbs-fmusim paramsurl="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Lebrikizumab_Zhu2017_nlmixr2lib_params.json` · controls `Lebrikizumab_Zhu2017_nlmixr2lib_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

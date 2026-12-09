@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000171, model 0.989); the model does not reproduce the paper's time of the peak (tmax) (paper 0.458, model 0.0481) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000171, model 0.989); the model does not reproduce the paper's time of the peak (tmax) (paper 0.458, model 0.0481).
 
 <div class="pk-model-meta" hidden drug="Biochanin A" model-id="BiochaninA_Wu2017_formulations_bca" status="needs_review" stale="false" population="rats" measured-compound="Biochanin A" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,9 +57,9 @@ Wu X, Ge W, Shao T, Wu W, Hou J, Cui L et al. Enhancing the oral bioavailability
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000171, model 0.989); the model does not reproduce the paper's time of the peak (tmax) (paper 0.458, model 0.0481) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000171, model 0.989); the model does not reproduce the paper's time of the peak (tmax) (paper 0.458, model 0.0481).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — biochanin a: AUCt 0.524 mg/L×h, MRT 4.11 h, t1/2z 0.987 h, Cmax 0.171 mg/L, tmax 2.4 h.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — biochanin a: AUCt 0.524 mg/L×h, MRT 4.11 h, t1/2z 0.987 h, Cmax 0.171 mg/L, tmax 2.4 h.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -124,8 +124,8 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.000171 | 0.989 | 5784 | reported 0.171 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.000785 | 0.989 | 1260 | reported 0.785 mg/L→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 0.987 | 1.272 | 1.288 | reported 0.987 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.078 | 1.272 | 1.18 | reported 1.078 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.987 | 0.9876 | 1.001 | reported 0.987 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.078 | 0.9876 | 0.9161 | reported 1.078 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.458 | 0.0481 | 0.105 | reported 0.458 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | reported 2.4 h→SI vs simulated h |
 

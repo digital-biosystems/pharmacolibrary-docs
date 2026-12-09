@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Menthol&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/&quot;},{&quot;label&quot;:&quot;Kearns_2015 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Menthol_Shulman2022_reference&quot;,&quot;label&quot;:&quot;Shulman_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/Menthol_Shulman2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Menthol_Shulman2022_reference&quot;,&quot;label&quot;:&quot;Shulman_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/Menthol_Shulman2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Menthol record is an exposure summary lacking clearance, volume, or half-life, and Cmax unit ng/mL per mg/kg is unrecognized.
 
 <div class="pk-model-meta" hidden drug="Menthol" model-id="Menthol_Kearns2015_reference" status="rejected" stale="false" population="paediatric patients with irritable bowel syndrome" measured-compound="Menthol" parameterization="mechanistic" topology="1C"></div>
 
@@ -60,9 +60,13 @@ Kearns GL, Chumpitazi BP, Abdel-Rahman SM, Garg U, Shulman RJ. Systemic exposure
 
 ### Reviewer guidance
 
+**Menthol record is an exposure summary lacking clearance, volume, or half-life, and Cmax unit ng/mL per mg/kg is unrecognized.**
+
+The parameters are summary statistics like Cmax 698.2 ng/mL and AUC∞ 4039.7 ng/mL×h, containing no kinetic quantities such as clearance or half-life. Additionally, the dose-normalized Cmax of 361.8 ng/mL per mg/kg uses a unit that could not be converted to standard SI units. Consequently, the model lacks the rate and volume parameters required for pharmacokinetic simulation. Extracted — menthol: Cmax 698 ng/mL, tmax 5.3 h, tlag 2 h, AUClast 3.56e+03 ng/mL×h, AUC∞ 4.04e+03 ng/mL×h, AUC/dose 2.21e+03 ng/mL×h per mg/kg dose, AUC%ext 12.1, MRT 7.8 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Peppermint oil, the second reading peppermint oil (containing menthol). That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

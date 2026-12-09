@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> Pentachlorophenol parameters were extracted from the abstract alone, preventing independent verification of the values.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Pentachlorophenol" model-id="Pentachlorophenol_Benner1993_reference" status="needs_review" stale="false" population="topsmelt (Atherinops affinis)" measured-compound="pentachlorophenol" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,13 +53,13 @@ Benner DB, Tjeerdema RS. Toxicokinetics and biotransformation of pentachlorophen
 
 ### Reviewer guidance
 
-**Pentachlorophenol parameters were extracted from the abstract alone, preventing independent verification of the values.**
+**cross_check_disputed; x1_cross_check.**
 
-The record was built from the paper's abstract, so summary statistics stand in for a fitted model. This caused a second reader to disagree on eight fields, including the absorption and elimination rate constants. The resulting cross-check agreement was 0.385, which is below the required threshold of 0.5. Extracted — pentachlorophenol: kabs 0.012 /h, kel 0.014 /h, t1/2z 52.7 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pentachlorophenol: kabs 0.012 /h, kel 0.014 /h, t1/2z 52.7 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of excreted unchanged: this record has none, the second reading 64.9; it also differs on 7 more fields. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -180,7 +180,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference/Pentachlorophenol_Benner1993_reference_sbml.zip" download>Pentachlorophenol_Benner1993_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference/Pentachlorophenol_Benner1993_reference_cellml.zip" download>Pentachlorophenol_Benner1993_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference/Pentachlorophenol_Benner1993_reference_nlmixr2.zip" download>Pentachlorophenol_Benner1993_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

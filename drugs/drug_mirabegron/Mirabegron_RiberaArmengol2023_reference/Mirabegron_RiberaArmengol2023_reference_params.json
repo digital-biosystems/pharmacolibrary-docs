@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (G04BD12)",
+ "model_id": "Mirabegron_RiberaArmengol2023_reference",
+ "molar_masses": {
+  "C_central": 0.39650599999999997
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.6249999999999997e-08,
+  "F": 1.0,
+  "MM": 0.39650599999999997,
+  "Tlag": 0.0,
+  "VdPerKg": 2.1428571428571428e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "ka": 0.00010555555555555555,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 20772.21830235379
+ },
+ "reference_peaks": {
+  "C_central": 0.02332181738925195
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

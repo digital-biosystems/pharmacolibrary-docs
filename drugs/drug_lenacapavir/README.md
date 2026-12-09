@@ -14,9 +14,19 @@ Lenacapavir is an antiretroviral capsid inhibitor used to treat and prevent HIV/
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q105981469](https://www.wikidata.org/wiki/Q105981469), [Wikipedia](https://en.wikipedia.org/wiki/Lenacapavir?oldid=1384314009) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| lenacapavir | parent | 968.28 | C39H32ClF10N7O5S2 | DrugBank | — | Kim_2026 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_oral, transit1, transit2, transi…</sub> | [Kim_2026_nlmixr2lib](drugs/drug_lenacapavir/Lenacapavir_Kim2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kim (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +35,22 @@ _not available_
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [VegasRodriguez_2025_PAGE_CD4](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_CD4.md) | CD4+ T cells ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [VegasRodriguez_2025_PAGE_HIV_RNA](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_HIV_RNA.md) | viral RNA ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Vegas_2025_HIV_RNA](drugs/drug_lenacapavir/pd_Vegas_2025_HIV_RNA.md) | HIV-RNA biomarker turnover ← lenacapavir | — | Vegas Rodriguez A et al., Integrated Population Pharmacokinetic-p…, The AAPS journal (2025) | [10.1208/s12248-025-01136-4](https://doi.org/10.1208/s12248-025-01136-4) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lenacapavir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +64,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:33 | 0:00 | 0/0/0 | 3/0/0 | 0/0/0 | 1,416/80 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 06:33 | 0:00 | 1/0/0 | 3/0/0 | 0/0/0 | 1,416/80 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

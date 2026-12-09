@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Epirubicin&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/&quot;},{&quot;label&quot;:&quot;Janssen_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Epirubicin_Camaggi1988_reference&quot;,&quot;label&quot;:&quot;Camaggi_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Camaggi1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Janssen2023_reference&quot;,&quot;label&quot;:&quot;Janssen_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Epirubicin_Robert1994_reference&quot;,&quot;label&quot;:&quot;Robert_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Robert1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Twelves1992_group_1&quot;,&quot;label&quot;:&quot;Twelves_1992_group_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Twelves1992_group_1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Twelves1992_group_2&quot;,&quot;label&quot;:&quot;Twelves_1992_group_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Twelves1992_group_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Twelves1992_group_3&quot;,&quot;label&quot;:&quot;Twelves_1992_group_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Twelves1992_group_3.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Epirubicin_Camaggi1988_reference&quot;,&quot;label&quot;:&quot;Camaggi_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Camaggi1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Janssen2023_reference&quot;,&quot;label&quot;:&quot;Janssen_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Epirubicin_Twelves1992_group_1&quot;,&quot;label&quot;:&quot;Twelves_1992_group_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Twelves1992_group_1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Twelves1992_group_2&quot;,&quot;label&quot;:&quot;Twelves_1992_group_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Twelves1992_group_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Twelves1992_group_3&quot;,&quot;label&quot;:&quot;Twelves_1992_group_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Twelves1992_group_3.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epirubicin_Robert1994_reference&quot;,&quot;label&quot;:&quot;Robert_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_epirubicin/Epirubicin_Robert1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -52,7 +52,7 @@ Janssen JM, Damoiseaux D, van Hasselt JGC, Amant FCH, van Calsteren K, Beijnen J
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -116,22 +116,23 @@ Janssen JM, Damoiseaux D, van Hasselt JGC, Amant FCH, van Calsteren K, Beijnen J
 |---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=Epirubicin) | central.C | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=Epirubicin) | C_central | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | skipped | -10.1 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -2.46 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -4.69 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 1.28 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -15.2 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -10.7 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -7.8 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 2.71 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -13.8 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -14 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | -8.52 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 0.49 | 0.0001711 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | -10.1 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -2.46 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -4.69 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 1.28 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -15.2 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -10.7 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -7.8 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 2.71 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -13.8 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -14 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | -8.52 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 0.49 | 0.001744 | unresolved concentration unit (exp '', sim 'kg/m3') |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -147,13 +148,13 @@ Janssen JM, Damoiseaux D, van Hasselt JGC, Amant FCH, van Calsteren K, Beijnen J
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_modelica.zip" download>Epirubicin_Janssen2023_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_modelica.zip" download>Epirubicin_Janssen2023_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_fmi.zip" download>Epirubicin_Janssen2023_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_matlab.zip" download>Epirubicin_Janssen2023_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_matlab.zip" download>Epirubicin_Janssen2023_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_matlab_simbio.zip" download>Epirubicin_Janssen2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_sbml.zip" download>Epirubicin_Janssen2023_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_cellml.zip" download>Epirubicin_Janssen2023_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_sbml.zip" download>Epirubicin_Janssen2023_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_cellml.zip" download>Epirubicin_Janssen2023_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_nlmixr2.zip" download>Epirubicin_Janssen2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -172,10 +173,11 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 2.889e-06 | m3/s |
 | input | model | `VdPerKg` | 6.086e-05 | m3/kg |
-| input | model | `k12` | 0.0003978 | m3/s |
-| input | model | `k21` | 0.000366 | m3/s |
+| input | model | `VdpPerKg` | 6.614e-05 | m3/kg |
+| input | model | `k12` | 1.694e-06 | m3/s |
+| input | model | `k21` | 1.694e-06 | m3/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

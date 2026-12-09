@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was held back because absorption rate constant (ka) and lag time (Tlag) were defaulted rather than extracted from the source paper for memantine.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Memantine" model-id="Memantine_Wang2026v2_reference" status="needs_review" stale="false" population="" measured-compound="memantine" parameterization="apparent" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Wang C, Yan W, Zhang Y, Wang J, Fang J, Ma Y et al. Development and Validation o
 
 ### Reviewer guidance
 
-**The record was held back because absorption rate constant (ka) and lag time (Tlag) were defaulted rather than extracted from the source paper for memantine.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The source text only reported apparent clearance and volume of distribution, leading the model builder to use library defaults for ka and Tlag. This invention of absorption kinetics means the simulated concentration-time profile relies on assumptions unsupported by the paper's data. Consequently, the model parameters do not fully reflect the specific pharmacokinetic characterization of memantine in the reviewed study. Extracted — memantine: CL/F 3.74 L/h/kg, V/F 10.9 L/kg.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — memantine: CL/F 3.74 L/h/kg, V/F 10.9 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -111,6 +111,7 @@ The source text only reported apparent clearance and volume of distribution, lea
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

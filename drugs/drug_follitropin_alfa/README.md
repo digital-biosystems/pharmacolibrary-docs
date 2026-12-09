@@ -40,7 +40,7 @@ Follitropin alfa is a gonadotropin used to stimulate ovulation in women with spe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:06 | 0:26 | 1/0/0 | 4/0/0 | 0/0/0 | 25,453/4,688 | einfracz / qwen3.8-27b | 7 | 1/3 | 6/1 | 0 |
+| 2026-12-08 05:28 | 0:02 | 1/0/0 | 4/0/0 | 0/0/0 | 4,129/99 | einfracz / qwen3.8-27b | 7 | 1/3 | 6/1 | 0 |
 
 ## Coverage
 
@@ -48,16 +48,6 @@ Follitropin alfa is a gonadotropin used to stimulate ovulation in women with spe
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Michael_2026_PAGE.pdf` | Toni Michael et al., POPULATION PHARMACOKINETIC-PHARMACODYNA…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for follitropin alfa in humans, with specific numeric values for relative clearance (CL/F = 0.53 L/h) and baseline FSH concentrations provided in the text. |
-
-<sub>queue written 2026-12-07 00:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -67,6 +57,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Amer_2025 | irrelevant | 0 | 0 | The paper is a general review on peptide delivery mechanisms and does not report pharmacokinetic parameters for follitropin_alfa. |
 | popPK | Picard_2008 | irrelevant | 1 | 0 | The study reports non-compartmental bioequivalence ratios (Cmax, AUC) rather than absolute quantitative disposition parameters (CL, V, t1/2, ka). |
 | popPK | Riccetti_2019 | irrelevant | 1 | 0 | The study is an in vitro mechanistic/bioactivity comparison of glycosylation and receptor signaling, not a pharmacokinetic study reporting disposition parameters (CL, V, t1/2) for follitropin alfa in a biological system. |
+| popPK | Zandvliet_2008_PAGE | irrelevant | 0 | 0 | The study focuses on corifollitropin alfa, not follitropin alfa, and no quantitative PK parameters for the target drug are provided. |
 
 
 </details>

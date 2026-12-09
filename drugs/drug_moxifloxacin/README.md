@@ -68,12 +68,14 @@ Moxifloxacin is a fluoroquinolone antibiotic that treats bacterial infections li
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brendel_2010_PAGE_2_QTcI](drugs/drug_moxifloxacin/pd_Brendel_2010_PAGE_2_QTcI.md) | QTcI ← Moxifloxacin · direct linear effect | — | Karl Brendel et al., Population pharmacokinetics-pharmacodyn…, PAGE (2010) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Burdet_2017_ACoP_OTUs](drugs/drug_moxifloxacin/pd_Burdet_2017_ACoP_OTUs.md) | bacterial richness ← moxifloxacin · indirect response — drug inhibits the loss of bacterial richness | — | Charles Burdet et al., Modeling of moxiﬂoxacin pharmacokinetic… (2017) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Burdet_2017_PAGE_OTU](drugs/drug_moxifloxacin/pd_Burdet_2017_PAGE_OTU.md) | bacterial richness ← moxifloxacin · indirect response — drug inhibits the loss of bacterial richness | — | Charles Burdet, Joint modeling of moxifloxacin pharmaco…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Choi_2014_PAGE_corrected_QT_interval_prolongation](drugs/drug_moxifloxacin/pd_Choi_2014_PAGE_corrected_QT_interval_prolongation.md) | corrected QT interval prolongation ← moxifloxacin · direct Emax (saturable) effect | ▶ model + simulator | Hyangki Choi et al., Population PKPD modeling of moxifloxaci…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Gotta_2015_QTc](drugs/drug_moxifloxacin/pd_Gotta_2015_QTc.md) | QTc prolongation ← moxifloxacin · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Gotta V et al., Inter-study variability of preclinical…, British journal of pharmaco… (2015) | [10.1111/bph.13218](https://doi.org/10.1111/bph.13218) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Heysell_2023_favorable_treatment_outcome](drugs/drug_moxifloxacin/pd_Heysell_2023_favorable_treatment_outcome.md) | favorable treatment outcome ← moxifloxacin · stimulation effect | — | Heysell SK et al., Pharmacokinetic-Pharmacodynamic Determi…, Clinical infectious disease… (2023) | [10.1093/cid/ciac511](https://doi.org/10.1093/cid/ciac511) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hong_2014_ACoP_QT](drugs/drug_moxifloxacin/pd_Hong_2014_ACoP_QT.md) | QT interval ← moxifloxacin · direct Emax (saturable) effect | — | Taegon Hong et al., Is 400 mg Moxifloxacin Acceptable for T… (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Nielsen_2005_PAGE_viable_count](drugs/drug_moxifloxacin/pd_Nielsen_2005_PAGE_viable_count.md) | viable count ← moxifloxacin · disease-progression model | — | Elisabet Nielsen et al., A Semi-Mechanistic Pharmacokinetic-Phar…, PAGE (2005) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Aguado-Sierra_2024_QT](drugs/drug_moxifloxacin/pd_Aguado_Sierra_2024_QT.md) | QT interval prolongation ← moxifloxacin · direct linear effect | ▶ model + simulator | Aguado-Sierra J et al., Virtual clinical QT exposure-response s…, Journal of pharmacological… (2024) | [10.1016/j.vascn.2024.107498](https://doi.org/10.1016/j.vascn.2024.107498) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Dreesen_2024_PAGE_TTE](drugs/drug_moxifloxacin/pd_Dreesen_2024_PAGE_TTE.md) | TB-related unfavorable outcomes ← moxifloxacin · time-to-event model | — | Erwin Dreesen et al., A patient stratification tool for selec…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Gotta_2015_PAGE_QTc](drugs/drug_moxifloxacin/pd_Gotta_2015_PAGE_QTc.md) | QTc-interval ← moxifloxacin · direct sigmoid Emax (Hill) effect | ▶ model + simulator | V Gotta et al., A PK/PD meta-analysis to assess inter-s…, PAGE (2015) | — |
@@ -120,7 +122,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:29 | 0:03 | 20/4/0 | 13/0/0 | 0/0/1 | 2,672/30 | einfracz / qwen3.8-27b | 24 | 17/7 | 14/1 | 0 |
+| 2026-12-08 07:29 | 0:12 | 20/4/0 | 15/0/0 | 0/0/1 | 6,184/1,483 | einfracz / qwen3.8-27b | 24 | 17/7 | 14/1 | 0 |
 
 ## Coverage
 
@@ -129,31 +131,24 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **records:** 24  ·  extracted 8  ·  needs review 12  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Burdet_2017_ACoP.pdf` | Charles Burdet et al., Modeling of moxiﬂoxacin pharmacokinetic… (2017) | popPK | 10 |  |  | The paper describes a population PK model for moxifloxacin in humans, but no numeric parameter values (CL, V, etc.) are provided in the extracted text. |
-
-<sub>queue written 2026-12-08 03:29 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Aguado-Sierra_2024 | irrelevant | 0 | 0 | This is an in silico electrophysiological study focused on QT interval prolongation using moxifloxacin as a positive control, and it does not report any pharmacokinetic parameters (e.g., clearance, volume, half-life) for the drug. |
 | popPK | Aulin_2019_PAGE | irrelevant | 0 | 0 | This is a modeling study of lung distribution, and it reports no original quantitative disposition parameter values (e.g., CL, V) for moxifloxacin. |
+| popPK | Becker_2009_PAGE | irrelevant | 4 | 0 | The paper describes a PBPK modeling study for pediatric dose prediction but does not report specific quantitative PK parameters (CL, V, Q, ka) for moxifloxacin in the provided text. |
 | popPK | Behrens_2024_PAGE | irrelevant | 2 | 1 | The paper evaluates the predictive performance of existing PK models using error metrics (MPE/MAPE) rather than reporting original quantitative PK parameter values for moxifloxacin. |
 | popPK | Blondeau_2004 | irrelevant | 0 | 0 | The paper is a review on the mutant prevention concentration (MPC) concept and does not report quantitative pharmacokinetic parameters (CL, V, t1/2, etc.) for moxifloxacin. |
 | popPK | Boaretti_2026_PAGE | irrelevant | 2 | 0 | Moxifloxacin is one of 16 drugs studied as a comparator in a TB rabbit model, and no specific quantitative PK parameters (CL, V, etc.) are provided in the text, only qualitative agreement statements. |
 | popPK | Bock_2023_2 | relevant | 9 | 1 | The study performs a population PK analysis for moxifloxacin in humans, but the specific numeric parameter values (CL, V, etc.) are explicitly stated to be in Supplementary Table 1, which is not provided in the evidence. |
+| popPK | Brendel_2010_PAGE_2 | irrelevant | 2 | 0 | The study is a PK/PD analysis of QTc prolongation and only reports Cmax values, lacking the specific disposition parameters (CL, V, ka, t1/2) required for population PK extraction. |
 | popPK | Burdet_2016_PAGE | relevant | 10 | 3 | The paper reports a population PK model for moxifloxacin in humans, but only the AUC is explicitly provided in the text, while specific CL/V parameters are likely in supplementary material or figures not included. |
 | popPK | Burdet_2017_ACoP | relevant | 10 | 0 | The paper describes a population PK model for moxifloxacin in humans, but no numeric parameter values (CL, V, etc.) are provided in the extracted text. |
 | popPK | Burdet_2017_PAGE | irrelevant | 5 | 0 | The paper describes a population PK study for moxifloxacin, but the evidence provided is a poster abstract that only describes the model structure without reporting any specific numeric parameter values (CL, V, etc.). |
 | popPK | Chirehwa_2017_PAGE | relevant | 10 | 0 | The paper describes a population PK model for moxifloxacin in humans, but the evidence provided contains only qualitative descriptions and fixed parameter values without the estimated population parameter values (CL, V, Q, Ka) required for extraction. |
 | popPK | Deshpande_2011 | irrelevant | 1 | 0 | The paper is a discussion on PK/PD treatment strategies for Mycobacterium avium and does not report quantitative PK parameters (CL, V, etc.) for moxifloxacin. |
+| popPK | Dubois_2010_PAGE | irrelevant | 0 | 0 | The study focuses on pharmacodynamic modeling of QTc prolongation (cardiovascular safety) rather than reporting quantitative pharmacokinetic disposition parameters (CL, V, etc.) for moxifloxacin. |
 | popPK | Dubois_2011_PAGE | irrelevant | 2 | 0 | The paper focuses on QTc-interval prolongation and PK-PD modeling of the effect, not on reporting quantitative disposition parameters (CL, V, t1/2) for moxifloxacin, and no numeric PK values are present in the evidence. |
 | popPK | Eissing_2011_PAGE | relevant | 9 | 0 | The paper describes a PBPK model for moxifloxacin in humans, but the specific numeric parameter values are not present in the provided abstract text. |
 | popPK | Ernest_2023_PAGE | irrelevant | 4 | 0 | Moxifloxacin is one of 17 drugs in a multi-drug PK/PD platform study for TB, and specific quantitative disposition parameters for moxifloxacin are not reported in the provided text. |
@@ -165,6 +160,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Hong_2014_ACoP | relevant | 10 | 0 | The paper describes a population PK model for moxifloxacin in humans, but the specific numeric parameter values (CL, V, etc.) are not provided in the extracted abstract text. |
 | popPK | Isla_2005 | relevant | 4 | 2 | The paper is a PK/PD simulation study using literature-derived parameters for moxifloxacin to assess efficacy in dentistry, but the specific numeric PK values (CL, V, etc.) are not explicitly provided in the text. |
 | popPK | Karakitsios_2025_PAGE | relevant | 8 | 1 | The paper presents a PBPK model for moxifloxacin lung pharmacokinetics, but specific quantitative disposition parameters (CL, V, ka) are not listed in the text, only derived tissue concentrations and unbound fractions in rabbits. |
+| popPK | Kjellsson_2010_PAGE | relevant | 8 | 0 | The paper describes a population pharmacokinetic study of moxifloxacin in rabbits using compartmental models, but no specific numeric parameter values are provided in the extracted text. |
+| popPK | Krudys_2007_PAGE | irrelevant | 1 | 0 | The study focuses on QT interval pharmacodynamics (PD) and Bayesian modeling of QT prolongation; while PK models were mentioned as simulation tools, no quantitative PK disposition parameters (CL, V, etc.) for moxifloxacin are reported in the evidence. |
 | popPK | Lee_2023_PAGE_2 | relevant | 8 | 0 | The paper describes an external validation study of moxifloxacin population PK models in humans, but the specific numeric parameter values are not provided in the text; they are likely in the validated models or supplementary data not included here. |
 | popPK | Lee_2025 | relevant | 8 | 3 | This is a moxifloxacin popPK external validation paper, but the readable evidence mainly gives model-performance results and only partial parameter snippets while full model values appear to be in tables/supplementary material not provided. |
 | popPK | Lee_2026_PAGE | irrelevant | 4 | 0 | Moxifloxacin is only one of many co-administered drugs in a regimen simulation study, and no specific numeric PK parameter values for moxifloxacin are provided in the text. |
@@ -173,6 +170,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lynch_2025_PAGE | irrelevant | 4 | 0 | This is a poster abstract describing a translational PBPK model for moxifloxacin in pigs and humans, but no specific quantitative PK parameter values (CL, V, Q, etc.) are reported in the text. |
 | popPK | Marostica_2014_ACoP | irrelevant | 9 | 0 | Although the study involves a population PK model for moxifloxacin in dogs, the actual numeric parameter values (CL, V, etc.) are not present in the provided abstract/evidence. |
 | popPK | Marostica_2015_PAGE | irrelevant | 0 | 0 | Moxifloxacin is used as a known QT-prolonging reference drug (comparator) for safety modeling, not the subject of the PK parameter estimation itself. |
+| popPK | Nielsen_2005_PAGE | irrelevant | 0 | 0 | The study is an in vitro time-kill assay describing bacterial population dynamics (PK-PD) rather than a pharmacokinetic study of drug disposition (CL, V, ka) in a subject. |
+| popPK | Nielsen_2010_PAGE | irrelevant | 0 | 0 | The study focuses on in vitro pharmacodynamic (time-kill) modeling of bacterial growth and does not report population pharmacokinetic disposition parameters (CL, V, etc.) for moxifloxacin. |
 | popPK | Nyangwa_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of pretomanid, with moxifloxacin serving only as a co-administered comparator drug for which no PK parameters are reported. |
 | popPK | Olivares_2025 | irrelevant | 2 | 1 | Moxifloxacin is only mentioned as a simulated comparator, and the numeric PK parameters appear to be in supplementary tables/figures not provided here. |
 | popPK | Patel_2014_ACoP | irrelevant | 1 | 0 | Moxifloxacin is used solely as a positive control for assay sensitivity in a tafenoquine QT study; no PK parameters for moxifloxacin are reported. |

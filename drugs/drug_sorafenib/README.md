@@ -119,7 +119,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:39 | 0:12 | 19/2/0 | 15/4/0 | 0/0/0 | 6,538/1,350 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
+| 2026-12-08 03:48 | 0:04 | 19/2/0 | 15/4/0 | 0/0/0 | 3,775/102 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
 
 ## Coverage
 
@@ -142,6 +142,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Chen_2025 | irrelevant | 1 | 0 | Sorafenib is used only in synergy experiments, with no sorafenib disposition parameters reported. |
 | popPK | Edginton_2014_ACoP | relevant | 10 | 2 | This is a PBPK study of sorafenib in mice, but specific numeric parameter values (CL, V, Q, etc.) are not present in the text, likely residing in supplementary material or figures not included. |
 | popPK | Henin_2012_PAGE | irrelevant | 3 | 0 | The study is a PK-PD toxicity model focused on the latent variable for Hand-Foot Syndrome, where sorafenib PK is described by an external reference (Hornecker et al.) rather than estimated with reported quantitative parameters in this evidence. |
+| popPK | Hu_2017_ACoP_2 | irrelevant | 0 | 0 | The paper is a methodological abstract describing the implementation of distributed delay functions in Phoenix PML using sorafenib only as a conceptual example, without reporting any original quantitative PK parameters. |
 | popPK | Hénin_2013_PAGE | irrelevant | 0 | 0 | This is a simulation study using a hypothetical model rather than a report of measured quantitative pharmacokinetic parameters for sorafenib in a specific patient population. |
 | popPK | Inaba_2019 | relevant | 10 | 2 | The paper describes a population PK model for sorafenib in children, but the abstract only reports qualitative associations with covariates and does not provide the specific numeric parameter estimates (e.g., CL, V values) or table data. |
 | PGx | Inaba_2019 | not_relevant | 0 | 0 | The study analyzes population pharmacokinetics and toxicity but does not investigate the impact of genetic variants or genotypes on sorafenib exposure or response. |

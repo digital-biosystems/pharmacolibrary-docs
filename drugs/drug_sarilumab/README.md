@@ -68,7 +68,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:13 | 0:11 | 7/1/0 | 5/1/0 | 0/0/0 | 6,291/1,575 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 1 |
+| 2026-12-08 06:22 | 0:01 | 7/1/0 | 5/1/0 | 0/0/0 | 4,038/111 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 1 |
 
 ## Coverage
 
@@ -77,26 +77,19 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **records:** 8  ·  extracted 0  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Ma_2016_ACoP_2.pdf` | Lei Ma et al., Population Pharmacokinetics and Pharmac… (2016) | popPK | 5 |  |  | The abstract describes a PopPK/PD analysis for sarilumab but only reports pharmacodynamic parameters (ANC reduction, EC50) without explicit numeric values for PK parameters (CL, V) which are likely in the full text or supplementary material not provided. |
-
-<sub>queue written 2026-12-08 01:13 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Koride_2018_ACoP | irrelevant | 1 | 0 | This is a QSP model of platelet production where sarilumab is used as a therapeutic input agent, and no quantitative PK parameters (CL, V, t1/2) for sarilumab itself are reported in the evidence. |
 | popPK | Kovalenko_2020 | irrelevant | 1 | 0 | The paper reports a population pharmacodynamic (PD) model for neutrophil counts, not sarilumab pharmacokinetic (PK) parameters, and the PK values are in a cited reference. |
 | popPK | Ma_2016_ACoP | irrelevant | 5 | 0 | The study is a population PK/PD model but the evidence text only reports pharmacodynamic (DAS28-CRP/IC50) outcomes, lacking specific quantitative disposition parameters (CL, V, half-life) for sarilumab. |
 | popPK | Ma_2016_ACoP_2 | relevant | 5 | 2 | The abstract describes a PopPK/PD analysis for sarilumab but only reports pharmacodynamic parameters (ANC reduction, EC50) without explicit numeric values for PK parameters (CL, V) which are likely in the full text or supplementary material not provided. |
 | popPK | Ma_2020 | relevant | 8 | 2 | The study develops a PopPK/PD model for sarilumab, but the specific PK disposition parameters (CL, V, etc.) are from a previous study [14], and only one fragmentary covariate estimate is present in the text. |
 | popPK | Tanaka_2023 | irrelevant | 0 | 0 | The study is a clinical efficacy analysis of haemoglobin levels and disease activity, not a pharmacokinetic study, and contains no PK parameters. |
+| popPK | Xu_2017_ACoP | relevant | 10 | 4 | The paper reports a population-PK model for sarilumab in humans, but the specific numeric parameter values (e.g., CL, V) are described only qualitatively or via exposure changes in the provided abstract/evidence, with detailed values likely in the full text or supplementary material not fully shown. |
 | popPK | Xu_2017_PAGE | relevant | 10 | 2 | The paper describes a population PK model for sarilumab in humans but lacks specific numeric parameter values (CL, V, ka) in the provided text, which are likely in the full abstract or supplementary data. |
+| popPK | Xu_2018_ACoP_3 | irrelevant | 1 | 0 | The paper describes a PBPK model for drug-drug interactions (CYP substrates) rather than the population-pharmacokinetic disposition parameters (CL, V, half-life) of sarilumab itself. |
 | popPK | Xu_2025 | relevant | 10 | 2 | The paper describes a population PK analysis of sarilumab in humans, but the abstract only provides qualitative descriptions of factors and relative comparisons without specific numeric parameter values (CL, V, etc.). |
 
 

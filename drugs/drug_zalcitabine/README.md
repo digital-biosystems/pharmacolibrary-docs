@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zalcitabine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zalcitabine_Adams1998_nlmixr2lib&quot;,&quot;label&quot;:&quot;Adams_1998_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Ibrahim1991_reference&quot;,&quot;label&quot;:&quot;Ibrahim_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Adams1998_reference&quot;,&quot;label&quot;:&quot;Adams_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zalcitabine/Zalcitabine_Adams1998_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zalcitabine_Adams1998_nlmixr2lib&quot;,&quot;label&quot;:&quot;Adams_1998_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Ibrahim1991_reference&quot;,&quot;label&quot;:&quot;Ibrahim_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Adams1998_reference&quot;,&quot;label&quot;:&quot;Adams_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zalcitabine/Zalcitabine_Adams1998_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # zalcitabine
 
@@ -25,7 +25,7 @@ Zalcitabine is a nucleoside reverse transcriptase inhibitor used to treat HIV in
 
 ## Start here
 
-> **Adams_1998_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> HIV-infected adults in routine clinic follow-up at the Erie County Medical Center Immunodeficiency Clinic (Buffalo, NY)., n = 44. [Run it in the simulator](drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md)
+> **Adams_1998_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> HIV-infected adults in routine clinic follow-up at the Erie County Medical Center Immunodeficiency Clinic (Buffalo, NY)., n = 44. [Run it in the simulator](drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,17 +33,17 @@ Zalcitabine is a nucleoside reverse transcriptase inhibitor used to treat HIV in
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [Adams_1998_nlmixr2lib](drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Adams JM et al., Zalcitabine population pharmacokinetics…, Antimicrobial agents and ch… (1998) | [10.1128/AAC.42.2.409](https://doi.org/10.1128/AAC.42.2.409) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Adams_1998_nlmixr2lib](drugs/drug_zalcitabine/Zalcitabine_Adams1998_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Adams JM et al., Zalcitabine population pharmacokinetics…, Antimicrobial agents and ch… (1998) | [10.1128/AAC.42.2.409](https://doi.org/10.1128/AAC.42.2.409) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: biomarker_kinetics_as_drug_pk</sub> | [↳ reference](drugs/drug_zalcitabine/Zalcitabine_Adams1998_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Ibrahim_1991_reference](drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Ibrahim SS et al., Pharmacokinetics of 2',3'-dideoxycytidi…, Journal of pharmaceutical s… (1991) | [10.1002/jps.2600800110](https://doi.org/10.1002/jps.2600800110) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Ibrahim_1991_reference](drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Ibrahim SS et al., Pharmacokinetics of 2',3'-dideoxycytidi…, Journal of pharmaceutical s… (1991) | [10.1002/jps.2600800110](https://doi.org/10.1002/jps.2600800110) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Kelley_1987_reference](drugs/drug_zalcitabine/Zalcitabine_Kelley1987_reference.md) | — | 1-compartment (no model) | 1 | Kelley JA et al., The disposition and metabolism of 2',3'…, Drug metabolism and disposi… (1987) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Kaneko_2000_ADV](drugs/drug_zalcitabine/pd_Kaneko_2000_ADV.md) | adenovirus replication (ADV 4, ADV 8, ADV 37) ← zalcitabine (ddC) · inhibition effect | — | Kaneko H et al., [Evaluation of antiviral agents for ade…, Nippon Ganka Gakkai zasshi (2000) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Vortherms_2009_DHFR](drugs/drug_zalcitabine/pd_Vortherms_2009_DHFR.md) | Dihydrofolate reductase activity biomarker turnover ← zalcitabine | — | Vortherms AR et al., Anticancer conjugates and cocktails bas…, Clinical medicine. Oncology (2009) | [10.4137/cmo.s2113](https://doi.org/10.4137/cmo.s2113) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Kaneko_2000_ADV](drugs/drug_zalcitabine/pd_Kaneko_2000_ADV.md) | adenovirus replication (ADV 4, ADV 8, ADV 37) ← zalcitabine (ddC) · inhibition effect | — | Kaneko H et al., [Evaluation of antiviral agents for ade…, Nippon Ganka Gakkai zasshi (2000) | — |
 
 ## ADME sites
 
@@ -71,14 +71,24 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:02 | 0:04 | 3/1/0 | 1/1/0 | 0/0/0 | 3,892/165 | einfracz / qwen3.8-27b | 30 | 8/21 | 27/3 | 0 |
+| 2026-12-08 09:48 | 0:03 | 3/1/0 | 2/0/0 | 0/0/0 | 3,627/461 | einfracz / qwen3.8-27b | 30 | 8/21 | 27/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 270 matched, 140 returned
 - **screened:** 4  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 1  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `DeGreef_1997_PAGE.pdf` | Rik de Greef et al., The Use Of Compliance Data In The Analy…, PAGE (1997) | popPK | 8 |  |  | The study performs population PK analysis of zalcitabine (ddC) in humans, but the specific numeric parameter values (CL, V, etc.) are not provided in the extracted evidence. |
+
+<sub>queue written 2026-12-08 09:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -126,6 +136,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Corominas_2009 | not_relevant | 0 | 0 | The paper studies dopamine-related genetic associations with migraine susceptibility and reports no zalcitabine PK or PD parameters. |
 | popPK | Currens_1996 | irrelevant | 0 | 0 | The paper describes the antiviral mechanism of calanolide A and contains no data on the pharmacokinetics of zalcitabine. |
 | PGx | Currens_1996 | not_relevant | 0 | 0 | The paper studies the antiviral activity of calanolide A against HIV, not the pharmacogenomics of zalcitabine. |
+| popPK | DeGreef_1997_PAGE | relevant | 8 | 1 | The study performs population PK analysis of zalcitabine (ddC) in humans, but the specific numeric parameter values (CL, V, etc.) are not provided in the extracted evidence. |
 | popPK | De_2003 | irrelevant | 0 | 0 | The paper is a genetic study on Drosophila melanogaster longevity and Ddc polymorphisms, containing no pharmacokinetic data for zalcitabine. |
 | PGx | De_2003 | not_relevant | 0 | 0 | The paper studies the genetic basis of Drosophila longevity and dopamine synthesis, not the pharmacokinetics or pharmacodynamics of zalcitabine. |
 | popPK | Devos_2014 | irrelevant | 0 | 0 | The study focuses on L-dopa and DDC polymorphisms in Parkinson's disease, not zalcitabine. |

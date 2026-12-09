@@ -5,11 +5,11 @@
 
 # nivolumab — `Nivolumab_Zhao2026_nlmixr2lib_ccrcc`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:30 UTC (Needs review), but the paper was screened again on , so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
+> nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Zhao2026_nlmixr2lib_ccrcc" status="needs_review" stale="true" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Zhao2026_nlmixr2lib_ccrcc" status="needs_review" stale="false" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Zhao_2026)
@@ -47,7 +47,7 @@ not matched (stem Zhao_2026)
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

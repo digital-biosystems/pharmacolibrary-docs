@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model); c9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract.
 
 <div class="pk-model-meta" hidden drug="lna-i-mir-221" model-id="LnaIMir221_Marchiori2024_reference" status="needs_review" stale="false" population="Sprague Dawley rats" measured-compound="LNA-i-miR-221" parameterization="mechanistic" topology="2C"></div>
 
@@ -53,9 +53,13 @@ Hadija Marchiori, Michele Schiavon, Chiara Roversi, Simone Zannoni, Massimiliano
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model); c9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lna i mir 221: CL 0.11 L/h, V1 0.047 L, V2 0.15 L, V3 1.85 L, tlag 0.04 h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -145,6 +149,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

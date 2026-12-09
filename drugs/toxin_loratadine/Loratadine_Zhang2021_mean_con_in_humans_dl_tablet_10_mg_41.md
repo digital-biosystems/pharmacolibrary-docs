@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Loratadine&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/&quot;},{&quot;label&quot;:&quot;Zhang_2021 \u00b7 mean_con_in_humans_dl_tablet_10_mg_41&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Loratadine_Geha2001_reference&quot;,&quot;label&quot;:&quot;Geha_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Geha2001_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Lin1995_reference&quot;,&quot;label&quot;:&quot;Lin_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Lin1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Matzke1990_reference&quot;,&quot;label&quot;:&quot;Matzke_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Matzke1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2003_reference&quot;,&quot;label&quot;:&quot;Zhang_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Hilbert1987_reference&quot;,&quot;label&quot;:&quot;Hilbert_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Hilbert1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Radwanski1987_reference&quot;,&quot;label&quot;:&quot;Radwanski_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Radwanski1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg_39&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_dl_tablet_10_mg_39&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg_39.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_41&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_dl_tablet_10_mg_41&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_41.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg_40&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_ltd_tablet_10_mg_40&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg_40.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_reference&quot;,&quot;label&quot;:&quot;Zhang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_deVries2019_reference&quot;,&quot;label&quot;:&quot;deVries_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_deVries2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Loratadine_Geha2001_reference&quot;,&quot;label&quot;:&quot;Geha_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Geha2001_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Lin1995_reference&quot;,&quot;label&quot;:&quot;Lin_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Lin1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2003_reference&quot;,&quot;label&quot;:&quot;Zhang_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Hilbert1987_reference&quot;,&quot;label&quot;:&quot;Hilbert_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Hilbert1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Matzke1990_reference&quot;,&quot;label&quot;:&quot;Matzke_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Matzke1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Radwanski1987_reference&quot;,&quot;label&quot;:&quot;Radwanski_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Radwanski1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg_39&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_dl_tablet_10_mg_39&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg_39.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_41&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_dl_tablet_10_mg_41&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_41.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Loratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg_40&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_ltd_tablet_10_mg_40&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg_40.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_Zhang2021_reference&quot;,&quot;label&quot;:&quot;Zhang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_Zhang2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Loratadine_deVries2019_reference&quot;,&quot;label&quot;:&quot;deVries_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_loratadine/Loratadine_deVries2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (+1 more).
+> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Loratadine" model-id="Loratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_41" status="needs_review" stale="false" population="male beagles" measured-compound="Loratadine" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Zhang Y, Zhang J, Xu Q, Wang Y, Wu W, Wang W et al. Simultaneous Determination o
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (+1 more).**
+**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's peak concentration (Cmax) (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — loratadine: Cmax 2.42 ng/mL, AUCt 41.7 ng. h/mL, AUC∞ 44.1 ng. h/mL, tmax 2.85 h, t1/2z 23.2 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -129,79 +129,80 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Loratadine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9975 |  | non-numeric value |
-| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.941e-06 | 0.9975 | 2.531e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.777e-06 | 0.9975 | 2.641e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000472 | 0.9975 | 2113 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004465 | 0.9975 | 2234 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004969 | 0.9975 | 2007 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9975 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | reported 3.717 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.941e-06 | 0.9975 | 2.531e+05 | reported 3.941 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.777e-06 | 0.9975 | 2.641e+05 | reported 3.777 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000472 | 0.9975 | 2113 | reported 472.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004465 | 0.9975 | 2234 | reported 446.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004969 | 0.9975 | 2007 | reported 496.9 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 1.524 | 0.9975 |  | unresolved concentration unit (exp 'nmol/mL', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.442 | 0.9975 |  | unresolved concentration unit (exp 'nmol/mL', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.605 | 0.9975 |  | unresolved concentration unit (exp 'nmol/mL', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.000472 | 0.9975 | 2113 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000472 | 0.9975 | 2113 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0003932 | 0.9975 | 2537 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.467e-06 | 0.9975 | 1.825e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.114e-06 | 0.9975 | 3.203e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.42e-06 | 0.9975 | 4.122e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.914e-06 | 0.9975 | 2.549e+05 | ng/ mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.777e-06 | 0.9975 | 2.641e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | skipped |  | 0.9975 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9975 |  | non-numeric value |
-| T1_cmax | reference | fail | 3.812e-06 | 0.9975 | 2.617e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.276e-06 | 0.9975 | 4.383e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004718 | 0.9975 | 2114 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0003581 | 0.9975 | 2786 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped |  | 23.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 7.554 | 23.25 | 3.078 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.131 | 23.25 | 3.26 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.743 | 23.25 | 3.002 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.205 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.27 | 23.25 | 2.265 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 11.07 | 23.25 | 2.099 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.206 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.26 | 23.25 | 2.265 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 11.07 | 23.25 | 2.099 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.205 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.554 | 23.25 | 3.078 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.775 | 23.25 | 3.432 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.205 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 11.19 | 23.25 | 2.077 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.354 | 23.25 | 9.876 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 22.23 | 23.25 | 1.046 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 23.25 | 23.25 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.475 | 23.25 | 3.11 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 8.686 | 23.25 | 2.676 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.62 | 23.25 | 2.188 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 16.4 | 23.25 | 1.418 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | fail | 90 | 0.1833 | 0.002 | →SI vs simulated h |
-| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.463 | 0.1833 | 0.396 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.759 | 0.1833 | 0.2415 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.157 | 0.1833 | 0.1585 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.111 | 0.1833 | 0.165 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.759 | 0.1833 | 0.2415 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.157 | 0.1833 | 0.1585 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.111 | 0.1833 | 0.165 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.795 | 0.1833 | 0.2306 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.759 | 0.1833 | 0.2415 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3.21 | 0.1833 | 0.0571 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.44 | 0.1833 | 0.1273 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.462 | 0.1833 | 0.1254 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.85 | 0.1833 | 0.0643 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.414 | 0.1833 | 0.4428 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.225 | 0.1833 | 0.1497 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.009 | 0.1833 | 0.1817 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.812 | 0.1833 | 0.0652 | h→SI vs simulated h |
+| T1_cmax | reference | fail | 0.000472 | 0.9975 | 2113 | reported 472.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | reported 3.717 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | reported 3.717 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000472 | 0.9975 | 2113 | reported 472.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0003932 | 0.9975 | 2537 | reported 393.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.467e-06 | 0.9975 | 1.825e+05 | reported 5.467 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.114e-06 | 0.9975 | 3.203e+05 | reported 3.114 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.42e-06 | 0.9975 | 4.122e+05 | reported 2.42 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.717e-06 | 0.9975 | 2.684e+05 | reported 3.717 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.914e-06 | 0.9975 | 2.549e+05 | reported 3.914 ng/ mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.777e-06 | 0.9975 | 2.641e+05 | reported 3.777 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped |  | 0.9975 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9975 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 3.812e-06 | 0.9975 | 2.617e+05 | reported 3.812 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.276e-06 | 0.9975 | 4.383e+05 | reported 2.276 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004718 | 0.9975 | 2114 | reported 471.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0003581 | 0.9975 | 2786 | reported 358.1 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | skipped |  | 23.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 7.554 | 23.25 | 3.078 | reported 7.554 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.131 | 23.25 | 3.26 | reported 7.131 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.743 | 23.25 | 3.002 | reported 7.743 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.205 | reported 10.541 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.27 | 23.25 | 2.265 | reported 10.266 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 11.07 | 23.25 | 2.099 | reported 11.075 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.206 | reported 10.537 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.26 | 23.25 | 2.265 | reported 10.263 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 11.07 | 23.25 | 2.099 | reported 11.074 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.205 | reported 10.541 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.554 | 23.25 | 3.078 | reported 7.554 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.775 | 23.25 | 3.431 | reported 6.775 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.54 | 23.25 | 2.205 | reported 10.541 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 11.19 | 23.25 | 2.077 | reported 11.191 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.354 | 23.25 | 9.876 | reported 2.354 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 22.23 | 23.25 | 1.046 | reported 22.231 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 23.25 | 23.25 | 0.9999 | reported 23.25 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.475 | 23.25 | 3.11 | reported 7.475 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8.686 | 23.25 | 2.676 | reported 8.686 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.62 | 23.25 | 2.188 | reported 10.625 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 16.4 | 23.25 | 1.418 | reported 16.4 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 90 | 0.1833 | 0.002 | reported 90.0 →SI vs simulated h |
+| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | reported 0.389 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | reported 0.389 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.463 | 0.1833 | 0.396 | reported 0.463 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.759 | 0.1833 | 0.2415 | reported 0.759 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.157 | 0.1833 | 0.1585 | reported 1.157 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.111 | 0.1833 | 0.165 | reported 1.111 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.759 | 0.1833 | 0.2415 | reported 0.759 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.157 | 0.1833 | 0.1585 | reported 1.157 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.111 | 0.1833 | 0.165 | reported 1.111 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | reported 0.389 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.795 | 0.1833 | 0.2306 | reported 0.795 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.389 | 0.1833 | 0.4713 | reported 0.389 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.759 | 0.1833 | 0.2415 | reported 0.759 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3.21 | 0.1833 | 0.0571 | reported 3.21 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.44 | 0.1833 | 0.1273 | reported 1.44 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.462 | 0.1833 | 0.1254 | reported 1.462 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.85 | 0.1833 | 0.0643 | reported 2.85 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.414 | 0.1833 | 0.4428 | reported 0.414 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.225 | 0.1833 | 0.1497 | reported 1.225 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.009 | 0.1833 | 0.1817 | reported 1.009 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.812 | 0.1833 | 0.0652 | reported 2.812 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

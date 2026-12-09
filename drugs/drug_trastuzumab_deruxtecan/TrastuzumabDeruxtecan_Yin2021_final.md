@@ -124,7 +124,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - row roles: 2 per-group rows of released drug covariate_effect but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 36/36 row label(s) assigned, 57 linked by role; re-tagged trastuzumab_deruxtecan→parent ×105, trastuzumab_deruxtecan→released drug ×102
 - molar mass: none found for 'trastuzumab_deruxtecan' — its concentrations stay mass-only
-- engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
+- engineer: parent → metabolite not buildable on PK_3M_9C (formation of AR-C124910XX is not quantified (no CLfm, fm, kfm)) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
 - unparsed cell cpt2096-tbl-0001:row7:col7 = '–0.686 to −0.315'

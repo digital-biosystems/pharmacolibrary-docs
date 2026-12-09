@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Sodium selenite&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/&quot;},{&quot;label&quot;:&quot;Xing_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumSelenite_Brodin2015_reference&quot;,&quot;label&quot;:&quot;Brodin_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Brodin2015_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Jayachandran2021_reference&quot;,&quot;label&quot;:&quot;Jayachandran_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Jayachandran2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Patterson1992_reference&quot;,&quot;label&quot;:&quot;Patterson_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Patterson1992_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Zhang2020_reference&quot;,&quot;label&quot;:&quot;Zhang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Zhang2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Jger2016_reference&quot;,&quot;label&quot;:&quot;J\u00e4ger_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Jger2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Xing2019_reference&quot;,&quot;label&quot;:&quot;Xing_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Xing2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumSelenite_Jayachandran2021_reference&quot;,&quot;label&quot;:&quot;Jayachandran_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Jayachandran2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Brodin2015_reference&quot;,&quot;label&quot;:&quot;Brodin_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Brodin2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Jger2016_reference&quot;,&quot;label&quot;:&quot;J\u00e4ger_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Jger2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Patterson1992_reference&quot;,&quot;label&quot;:&quot;Patterson_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Patterson1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumSelenite_Xing2019_reference&quot;,&quot;label&quot;:&quot;Xing_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Xing2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SodiumSelenite_Zhang2020_reference&quot;,&quot;label&quot;:&quot;Zhang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_selenite/SodiumSelenite_Zhang2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.0499, model 3.44).
+> The model does not reproduce the paper's terminal half-life (paper 0.0499, model 0.05); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Sodium selenite" model-id="SodiumSelenite_Xing2019_reference" status="needs_review" stale="false" population="Healthy piglets" measured-compound="Selenium" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Xing H, Zheng S, Zhang Z, Zhu F, Xue H, Xu S. Pharmacokinetics of Selenium in He
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.0499, model 3.44).**
+**The model does not reproduce the paper's terminal half-life (paper 0.0499, model 0.05); t6_deviations.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is sodium selenite's own; they describe Selenium. Extracted — Selenium: t1/2z 0.0499 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -112,13 +112,14 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Selenium) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_t_half_alpha | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 271.9 | 3.444 |  | unresolved time unit 'l h' |
-| T1_t_half_beta | reference | fail | 510.3 | 3.444 | 0.0068 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.0499 | 3.444 | 69.03 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.3075 | 3.444 | 11.2 | h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped | 271.9 | 0.04995 |  | unresolved time unit 'l h' |
+| T1_t_half_beta | reference | fail | 510.3 | 0.04995 | 0.0001 | reported 510.2706 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.0499 | 0.04995 | 1.001 | reported 0.0499 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.3075 | 0.04995 | 0.1624 | reported 0.3075 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

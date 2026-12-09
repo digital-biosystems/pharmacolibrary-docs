@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Household toxins&quot;,&quot;href&quot;:&quot;toxins/HOUS.md&quot;},{&quot;label&quot;:&quot;2,4-Toluene diisocyanate&quot;,&quot;href&quot;:&quot;drugs/toxin_24_toluene_diisocyanate/&quot;},{&quot;label&quot;:&quot;Budnik_2011 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_24TolueneDiisocyanate_Budnik2011_reference&quot;,&quot;label&quot;:&quot;Budnik_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_24TolueneDiisocyanate_Budnik2011_reference&quot;,&quot;label&quot;:&quot;Budnik_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 2,4-Toluene diisocyanate — `D_24TolueneDiisocyanate_Budnik2011_reference`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="2,4-Toluene diisocyanate" model-id="D_24TolueneDiisocyanate_Budnik2011_reference" status="curated_candidate" stale="false" population="adults undergoing diagnostic specific inhalation challenge tests with diisocyanates" measured-compound="2,4-toluene diamine (2,4-TDA) in hydrolyzed urine" parameterization="mechanistic" topology="retention"></div>
+> cross_check_disputed; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="2,4-Toluene diisocyanate" model-id="D_24TolueneDiisocyanate_Budnik2011_reference" status="needs_review" stale="false" population="adults undergoing diagnostic specific inhalation challenge tests with diisocyanates" measured-compound="2,4-toluene diamine (2,4-TDA) in hydrolyzed urine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Budnik LT, Nowak D, Merget R, Lemiere C, Baur X. Elimination kinetics of diisocyanates after specific inhalative challenges in humans: mass spectrometry analysis, as a basis for biomonitoring strategies. Journal of occupational medicine and toxicology (London, England) 6(1):9 (2011).
@@ -27,6 +29,8 @@ Budnik LT, Nowak D, Merget R, Lemiere C, Baur X. Elimination kinetics of diisocy
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_2_4_toluene_diamine_2_4_tda_in_hydrolyzed_urine"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Budnik LT, Nowak D, Merget R, Lemiere C, Baur X. Elimination kinetics of diisocy
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +51,13 @@ Budnik LT, Nowak D, Merget R, Lemiere C, Baur X. Elimination kinetics of diisocy
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**cross_check_disputed; x1_cross_check.**
 
-None of the extracted parameters is 24 toluene diisocyanate's own; they describe 2,4-toluene diamine (2,4-TDA) in hydrolyzed urine.
+None of the extracted parameters is 24 toluene diisocyanate's own; they describe 2,4-toluene diamine (2,4-TDA) in hydrolyzed urine. Extracted — 2,4-toluene diamine (2,4-TDA) in hydrolyzed urine: t1/2z 4 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has 2,4-Toluene diisocyanate (2,4-TDI), the second reading 2,4-Toluene diisocyanate; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -138,7 +142,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 4 | 4 | 1 | h→SI vs simulated h |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.333 (2 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (2 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | pass | 4 | 4 | 1 | reported 4.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -16,7 +16,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Keunecke_2026_PAGE_CD63](drugs/drug_roginolisib/pd_Keunecke_2026_PAGE_CD63.md) | CD63+ basophils (%) ← roginolisib · direct linear effect | — | Anne Keunecke et al., Population PK/PD analysis of roginolisi…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Keunecke_2026_PAGE_CD63](drugs/drug_roginolisib/pd_Keunecke_2026_PAGE_CD63.md) | CD63+ basophils (%) ← roginolisib · direct linear effect | — | Anne Keunecke et al., Population PK/PD analysis of roginolisi…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

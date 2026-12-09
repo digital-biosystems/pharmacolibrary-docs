@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;beta-Zearalenol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BetaZearalenol_Qin2026_reference&quot;,&quot;label&quot;:&quot;Qin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BetaZearalenol_Qin2026_reference&quot;,&quot;label&quot;:&quot;Qin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # beta-Zearalenol
 
@@ -28,21 +28,15 @@ Beta-zearalenol belongs to the family of Macrolides and Analogues. These are org
 | beta_zearalenol | metabolite | 320.4 | C18H24O5 | PubChem | [13932155](https://pubchem.ncbi.nlm.nih.gov/compound/13932155) | Buranatragool_2015 |
 | Zearalenone (ZEN) | metabolite | 318.369 | C18H22O5 | PubChem | [5281576](https://pubchem.ncbi.nlm.nih.gov/compound/5281576) | Qin_2026 |
 
-## Start here
-
-> **Qin_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> male sheep, n = 5. [Run it in the simulator](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md?tab=Simulation) · [record](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: T1_tmax</sub><br><sub>blocking: T1_t_half_beta</sub> | [Qin_2026_reference](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Qin J et al., Toxicokinetics, Biotransformation, Excr…, Toxins (2026) | [10.3390/toxins18090364](https://doi.org/10.3390/toxins18090364) |
+| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Buranatragool_2015_reference](drugs/toxin_beta_zearalenol/BetaZearalenol_Buranatragool2015_reference.md) | — | 1-compartment (no model) | 11 | Buranatragool K et al., Dispositions and tissue residue of zear…, Toxicology reports (2015) | [10.1016/j.toxrep.2014.12.011](https://doi.org/10.1016/j.toxrep.2014.12.011) |
+| <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Qin_2026_reference](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Qin J et al., Toxicokinetics, Biotransformation, Excr…, Toxins (2026) | [10.3390/toxins18090364](https://doi.org/10.3390/toxins18090364) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ z14g](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_z14g.md) | — | general linear (no model) | 10 |  |  |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ zal](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_zal.md) | — | general linear (no model) | 8 |  |  |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ zol](drugs/toxin_beta_zearalenol/BetaZearalenol_Qin2026_zol.md) | — | general linear (no model) | 13 |  |  |
-| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Buranatragool_2015_reference](drugs/toxin_beta_zearalenol/BetaZearalenol_Buranatragool2015_reference.md) | — | 1-compartment (no model) | 11 | Buranatragool K et al., Dispositions and tissue residue of zear…, Toxicology reports (2015) | [10.1016/j.toxrep.2014.12.011](https://doi.org/10.1016/j.toxrep.2014.12.011) |
 
 ## Pharmacodynamics (PD)
 
@@ -64,13 +58,13 @@ Beta-zearalenol belongs to the family of Macrolides and Analogues. These are org
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 17:59 | 34:43 | 1/4/0 | 2/1/0 | 0/0/0 | 648,731/43,049 | einfracz / qwen3.8-flash-next | 27 | 6/13 | 27/0 | 0 |
+| 2026-11-18 17:59 | 34:43 | 0/5/0 | 2/1/0 | 0/0/0 | 648,731/43,049 | einfracz / qwen3.8-flash-next | 27 | 6/13 | 27/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 69 matched, 69 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -20,19 +20,39 @@ Lusutrombopag is a systemic hemostatic medication used to treat thrombocytopenia
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lusutrombopag | parent | 591.54 | C29H32Cl2N2O5S | DrugBank | [49843517](https://pubchem.ncbi.nlm.nih.gov/compound/49843517) | Katsube_2019 |
+| lusutrombopag | parent | 591.54 | C29H32Cl2N2O5S | DrugBank | [49843517](https://pubchem.ncbi.nlm.nih.gov/compound/49843517) | Katsube_2019, Shimizu_2021 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states tpo, tpo_ns, tpo_complex, precursor1,…</sub> | [Shimizu_2021_nlmixr2lib](drugs/drug_lusutrombopag/Lusutrombopag_Shimizu2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Shimizu (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Katsube_2019_reference](drugs/drug_lusutrombopag/Lusutrombopag_Katsube2019_reference.md) | — | 1-compartment (no model) | 9 | Katsube T et al., Pharmacokinetic/Pharmacodynamic Modelli…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00770-4](https://doi.org/10.1007/s40262-019-00770-4) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Katsube_2014_PAGE_PLT](drugs/drug_lusutrombopag/pd_Katsube_2014_PAGE_PLT.md) | platelet count ← lusutrombopag · disease-progression model | — | Takayuki Katsube et al., Population PK/PD Modeling of Lusutrombo…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Katsube_2019_PLT](drugs/drug_lusutrombopag/pd_Katsube_2019_PLT.md) | platelet counts ← lusutrombopag · indirect response — drug stimulates the production of platelet counts | — | Katsube T et al., Pharmacokinetic/Pharmacodynamic Modelli…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00770-4](https://doi.org/10.1007/s40262-019-00770-4) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lusutrombopag).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CYP4A11 (substrate), MPL (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,13 +66,13 @@ Lusutrombopag is a systemic hemostatic medication used to treat thrombocytopenia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:45 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 3,979/146 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 22:18 | 0:11 | 1/1/0 | 2/0/0 | 0/0/0 | 6,369/1,294 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -61,14 +81,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Katsube_2019_PAGE.pdf` | Takayuki Katsube et al., Evaluation of Variance-based Global Sen…, PAGE (2019) | popPK | 10 |  |  | This is a pharmacokinetic study of lusutrombopag, and while specific parameter values (CL/F, V/F, EC50) are cited in the supplementary material or original source [5] rather than listed as raw numeric estimates here, the model structure and the quantitative contribution of covariates (e.g., 35% and 55% variance) are reported. |
+| `Katsube_2014_PAGE.pdf` | Takayuki Katsube et al., Population PK/PD Modeling of Lusutrombo…, PAGE (2014) | popPK | 10 |  |  | The paper describes a population PK/PD model for lusutrombopag in humans, but the specific numeric parameter values (CL, V, etc.) are not included in the provided abstract or evidence. |
 
-<sub>queue written 2026-12-07 14:45 UTC</sub>
+<sub>queue written 2026-12-07 22:18 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Katsube_2014_PAGE | relevant | 10 | 0 | The paper describes a population PK/PD model for lusutrombopag in humans, but the specific numeric parameter values (CL, V, etc.) are not included in the provided abstract or evidence. |
 | popPK | Katsube_2016 | relevant | 10 | 0 | The paper describes a population PK model for lusutrombopag, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | popPK | Katsube_2019_PAGE | relevant | 10 | 2 | This is a pharmacokinetic study of lusutrombopag, and while specific parameter values (CL/F, V/F, EC50) are cited in the supplementary material or original source [5] rather than listed as raw numeric estimates here, the model structure and the quantitative contribution of covariates (e.g., 35% and 55% variance) are reported. |
 | popPK | Katsube_2023_PAGE | irrelevant | 2 | 0 | The paper is a methodological study demonstrating a sensitivity analysis technique (Shapley values) using a QSP model of lusutrombopag as a test case, but it does not report original quantitative PK parameters (CL, V, t1/2) for lusutrombopag itself. |

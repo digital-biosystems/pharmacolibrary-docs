@@ -15,7 +15,18 @@ Methoxy polyethylene glycol-epoetin beta is a long-acting erythropoiesis-stimula
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states hb</sub> | [Chanu_2010_nlmixr2lib](drugs/drug_methoxy_polyethylene_glycol_epoetin_beta/MethoxyPolyethyleneGlycolEpoetinBeta_Chanu2010_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Chanu (2010) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=methoxy_polyethylene_glycol_epoetin_beta).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: EPOR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +40,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:39 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,838/120 | einfracz / qwen3.8-27b | 4 | 3/10 | 4/0 | 0 |
+| 2026-12-07 06:39 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 4,838/120 | einfracz / qwen3.8-27b | 4 | 3/10 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 39 matched, 36 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

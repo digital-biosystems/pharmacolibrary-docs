@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.82, model 1.36).
+> The model does not reproduce the paper's terminal half-life (paper 1.82, model 1.38).
 
 <div class="pk-model-meta" hidden drug="ibuprofen" model-id="Ibuprofen_Brown1998_ibu05" status="needs_review" stale="false" population="febrile children" measured-compound="ibuprofen" parameterization="apparent" topology="1C"></div>
 
@@ -59,7 +59,7 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.82, model 1.36).**
+**The model does not reproduce the paper's terminal half-life (paper 1.82, model 1.38).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — ibuprofen: tlag 0.31 hr, kabs 7.75 hr⁻¹, kel 0.57 hr⁻¹, t1/2z 1.44 hr, AUC∞ 71 μg/ml*hr, V/F 0.16 L/kg, CL/F 0.08 L/kg/hr.
 
@@ -179,12 +179,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict majority; agreement 1.0 (20 of 22 compared fields agree); 1 of 2 reader(s) without a contradiction (gpt-5.6-luna, gpt-oss-120b); outvoted: gpt-5.6-luna contradicted, gpt-oss-120b agreed with the first reading | 1 | a reader contradicted the extraction, but the first reading and at least as many other readers agree: outvoted |
-| T1_t_half_terminal | reference | fail | 1.82 | 1.356 | 0.7453 | reported 1.82 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.44 | 1.356 | 0.942 | reported 1.44 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.37 | 1.356 | 0.9901 | reported 1.37 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.83 | 1.356 | 0.7412 | reported 1.83 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.75 | 1.356 | 0.7751 | reported 1.75 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.15 | 1.356 | 0.6309 | reported 2.15 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.82 | 1.38 | 0.7584 | reported 1.82 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.44 | 1.38 | 0.9585 | reported 1.44 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.37 | 1.38 | 1.008 | reported 1.37 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.83 | 1.38 | 0.7542 | reported 1.83 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.75 | 1.38 | 0.7887 | reported 1.75 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.15 | 1.38 | 0.642 | reported 2.15 hr→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

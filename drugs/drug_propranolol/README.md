@@ -93,7 +93,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:00 | 1:12 | 10/1/0 | 1/0/0 | 0/0/0 | 42,125/8,032 | einfracz / qwen3.8-27b | 24 | 6/2 | 8/0 | 0 |
+| 2026-12-08 07:31 | 0:01 | 10/1/0 | 1/0/0 | 0/0/0 | 3,578/109 | einfracz / qwen3.8-27b | 24 | 6/2 | 8/0 | 0 |
 
 ## Coverage
 
@@ -108,9 +108,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Rose_2014_ACoP.pdf` | Rachel H. Rose et al., Incorporation of the Time-Dependent Pos… (2014) | popPK | 6 |  |  | The study presents a PBPK model for propranolol and reports simulated fed/fasted ratios for AUC and Cmax in Table 1, which are quantitative PK metrics, though absolute disposition parameters (CL, V) are not explicitly listed. |
+| `VanSteeg_2005_PAGE.pdf` | Tamara van Steeg et al., The influence of an increase in plasma…, PAGE (2005) | popPK | 8 |  |  | Although the paper describes a 3-compartment PK model for propranolol in rats, it is a conference abstract/poster and does not contain any specific numeric parameter values (CL, V, Q, ka) in the provided text. |
 
-<sub>queue written 2026-12-07 19:59 UTC</sub>
+<sub>queue written 2026-12-08 07:31 UTC</sub>
 
 ## Screened and excluded
 
@@ -120,6 +120,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Biswal_2015 | irrelevant | 2 | 0 | This is a clinical interaction study focusing on pharmacodynamic endpoints (heart rate, blood pressure, PR interval) rather than reporting quantitative pharmacokinetic disposition parameters for propranolol. |
 | PD | Biswal_2015 | not_relevant | 2 | 1 | The paper reports group-level mean changes in heart rate and blood pressure (interaction effects) but does not provide individual concentration-effect data, dose-response curves, or fitted PD parameters (e.g., Emax, EC50) for propranolol. |
 | popPK | Brawley_2000 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of beta-adrenoceptor subtypes in rat aorta using propranolol as an antagonist, not a pharmacokinetic study. |
+| popPK | Cheung_2009_PAGE | relevant | 9 | 2 | The paper presents a PBPK model for propranolol in rats, which is a valid PK model, but the evidence only shows partition coefficients (Kp) and tissue exchange rates (PST) for a different drug (S-acebutolol); specific quantitative disposition parameters (CL, V, Q, ka) for propranolol are not displayed in the provided text or table. |
 | popPK | Kousar_2022 | irrelevant | 0 | 0 | The study investigates the antihypertensive effects of tartaric acid, and propranolol is used only as a pharmacological blocker (beta-antagonist) in in vitro assays, not as the subject drug for PK analysis. |
 | PD | Kousar_2022 | not_relevant | 0 | 0 | The paper investigates the pharmacodynamics of tartaric acid, not propranolol; propranolol is only used as a pretreatment agent to characterize the mechanism of tartaric acid. |
 | popPK | Lalonde_1987 | irrelevant | 2 | 0 | The study reports pharmacodynamic parameters (Emax, EC50) rather than quantitative pharmacokinetic disposition parameters (CL, V, ka) for propranolol. |
@@ -130,10 +131,12 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Li_2010 | irrelevant | 0 | 0 | The study focuses on the mechanism of paeonol-induced vasodilation in rat aorta, using propranolol only as a pharmacological blocker/comparator, and contains no pharmacokinetic parameters. |
 | PD | Li_2010 | not_relevant | 0 | 0 | The paper investigates the mechanism of paeonol's vasodilatory effect; propranolol is only mentioned as a non-effective pretreatment agent, and no PD parameters are reported for propranolol. |
 | popPK | Mak_2004 | irrelevant | 0 | 0 | The paper investigates the antioxidant properties of propranolol and its metabolite in vitro, reporting IC50 values for lipid peroxidation inhibition rather than pharmacokinetic parameters. |
+| popPK | Megerle_2017_ACoP | irrelevant | 1 | 0 | The study is a methodological analysis of a PBPK model framework using propranolol as a test case, without reporting specific quantitative population PK parameter values. |
 | popPK | Rosen_1990 | irrelevant | 0 | 0 | The study models norepinephrine kinetics, not propranolol pharmacokinetics, and does not report propranolol disposition parameters. |
 | popPK | Ryu_2017_PAGE | relevant | 10 | 0 | The study develops a population PK model for propranolol with quantitative parameters (CL, Vc), but specific numeric values are not present in the provided abstract text. |
 | popPK | Snelder_2013 | irrelevant | 1 | 0 | The study is a PKPD model of cardiovascular hemodynamics in rats where propranolol is one of several drugs, and specific numeric PK disposition parameters for propranolol are not reported in the evidence. |
 | popPK | Tilen_2022 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of voriconazole, and propranolol is only listed as a co-medicament covariate, not the subject drug. |
+| popPK | VanSteeg_2005_PAGE | irrelevant | 8 | 0 | Although the paper describes a 3-compartment PK model for propranolol in rats, it is a conference abstract/poster and does not contain any specific numeric parameter values (CL, V, Q, ka) in the provided text. |
 | popPK | Winkle_1975 | irrelevant | 0 | 0 | The paper is a general review discussing pharmacokinetic principles and drug classes without reporting specific quantitative disposition parameters for propranolol. |
 | popPK | Wu_2022 | irrelevant | 0 | 0 | This paper is a mechanistic study of a new compound (D1), and propranolol is used only as a non-specific pharmacological probe/antagonist, not the subject of PK analysis. |
 | PD | Wu_2022 | not_relevant | 0 | 0 | The paper reports PD parameters (Emax, EC50) for a novel dehydroabietic acid derivative (D1), not for propranolol; propranolol is only mentioned as a pharmacological inhibitor used in the mechanism study. |

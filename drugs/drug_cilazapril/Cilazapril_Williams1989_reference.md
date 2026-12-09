@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.2); x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.23); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="cilazapril" model-id="Cilazapril_Williams1989_reference" status="needs_review" stale="false" population="healthy males" measured-compound="cilazapril" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -56,7 +56,7 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Walters GE, McEwen J et al. The p
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.2); x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.23); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — cilazapril: Cmax 81.8 ng ml-1, tmax 0.833 h, t1/2z 1.32 h, CL 14.3 l h-1, V 25.4 l, tlag -1.6 h.
 
@@ -170,12 +170,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.211 (4 of 19 compared fields agree, 15 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.211 | cross-check agreement 0.211 is below 0.5: verdict partial; agreement 0.211 (4 of 19 compared fields agree, 15 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 194 | 9.395e-05 |  | unresolved concentration unit (exp 'ng ml-1', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 1.203 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | fail | 1.8 | 1.203 | 0.6682 | reported 1.8 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.904 | 1.203 | 1.331 | reported 0.904 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 46.2 | 1.203 | 0.026 | reported 46.2 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.9 | 1.203 | 1.336 | reported 0.9 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.3 | 1.203 | 0.9252 | reported 1.3 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 1.229 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 1.8 | 1.229 | 0.6826 | reported 1.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.904 | 1.229 | 1.359 | reported 0.904 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 46.2 | 1.229 | 0.0266 | reported 46.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.9 | 1.229 | 1.365 | reported 0.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.3 | 1.229 | 0.9452 | reported 1.3 h→SI vs simulated h |
 | T1_tmax | reference | pass | 0.19 | 0.1833 | 0.9649 | reported 0.19 h→SI vs simulated h |
 | T1_tmax | reference | pass | 0.19 | 0.1833 | 0.9649 | reported 0.19 h→SI vs simulated h |
 
@@ -199,6 +199,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cilazapril/Cilazapril_Williams1989_reference/Cilazapril_Williams1989_reference_matlab_simbio.zip" download>Cilazapril_Williams1989_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cilazapril/Cilazapril_Williams1989_reference/Cilazapril_Williams1989_reference_sbml.zip" download>Cilazapril_Williams1989_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cilazapril/Cilazapril_Williams1989_reference/Cilazapril_Williams1989_reference_cellml.zip" download>Cilazapril_Williams1989_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cilazapril/Cilazapril_Williams1989_reference/Cilazapril_Williams1989_reference_nlmixr2.zip" download>Cilazapril_Williams1989_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>

@@ -173,7 +173,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:06 | 0:28 | 15/8/0 | 19/1/0 | 17/0/22 | 6,748/1,304 | einfracz / qwen3.8-27b | 114 | 56/40 | 54/60 | 3 |
+| 2026-12-08 05:04 | 0:14 | 15/8/0 | 19/1/0 | 17/0/22 | 4,572/118 | einfracz / qwen3.8-27b | 114 | 56/40 | 54/60 | 3 |
 
 ## Coverage
 
@@ -274,6 +274,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Vesell_1971 | not_relevant | 6 | 2 | The paper reports individual variability and the genetic control of allopurinol levels via twin studies, but it does not identify a specific gene variant or genotype that quantitatively alters PK/PD parameters. |
 | PD | Victor_2022 | not_relevant | 1 | 0 | The paper is a review article that mentions allopurinol as a potential therapy and calls for future PK/PD modeling, but it does not report any specific numeric PD parameters or exposure-response data. |
 | popPK | Vinten-Johansen_1988 | irrelevant | 0 | 0 | The study investigates the cardioprotective efficacy of allopurinol in dogs, reporting hemodynamic and functional outcomes rather than pharmacokinetic parameters. |
+| popPK | Wang_2018_ACoP_4 | irrelevant | 2 | 0 | This is a PK/PD modeling study using allopurinol as a component of a combination product to bridge efficacy, but it does not report original quantitative pharmacokinetic parameters (CL, V, ka) for allopurinol itself in the provided text. |
 | popPK | Wang_2025 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics and exposure-response of aripiprazole, not allopurinol. |
 | popPK | Westra_2026 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of venetoclax, not allopurinol. |
 | PD | Westra_2026 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetics of venetoclax and cobicistat and their in vitro effects on AML cells; it does not report any pharmacodynamic or exposure-response data for allopurinol. |

@@ -17,7 +17,16 @@ Clesrovimab is an antiviral monoclonal antibody used to treat respiratory syncyt
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Hu_2026_reference](drugs/drug_clesrovimab/Clesrovimab_Hu2026_reference.md) | — | 2-compartment (no model) | 6 | Hu Z et al., Population Pharmacokinetics of Clesrovi…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70199](https://doi.org/10.1002/cpt.70199) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PNA</sub> | [Hu_2026_nlmixr2lib](drugs/drug_clesrovimab/Clesrovimab_Hu2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hu Z et al., Population Pharmacokinetics of Clesrovi…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70199](https://doi.org/10.1002/cpt.70199) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ reference](drugs/drug_clesrovimab/Clesrovimab_Hu2026_reference.md) | — | 2-compartment (no model) | 6 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=clesrovimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +40,13 @@ Clesrovimab is an antiviral monoclonal antibody used to treat respiratory syncyt
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:49 | 0:00 | 0/1/0 | 0/0/0 | 0/0/0 | 1,575/97 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
+| 2026-12-06 23:49 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,575/97 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

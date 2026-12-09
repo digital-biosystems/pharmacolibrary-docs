@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Quinone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Quinone
 
@@ -32,7 +32,7 @@ Quinone is also called 1,4-benzoquinone or cyclohexadienedione. Quinones are oxi
 
 ## Start here
 
-> **Silva_2024_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/toxin_quinone/Quinone_Silva2024_reference.md?tab=Simulation) · [record](drugs/toxin_quinone/Quinone_Silva2024_reference.md)
+> **Fasinu_2022_spq** — <span class="pk-badge pk-badge--orange">Needs review</span> male Albino ND4 Swiss mice. [Run it in the simulator](drugs/toxin_quinone/Quinone_Fasinu2022_spq.md?tab=Simulation) · [record](drugs/toxin_quinone/Quinone_Fasinu2022_spq.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,10 +40,10 @@ Quinone is also called 1,4-benzoquinone or cyclohexadienedione. Quinones are oxi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Silva_2024_reference](drugs/toxin_quinone/Quinone_Silva2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Silva LL et al., Bridging population pharmacokinetic and…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13061](https://doi.org/10.1002/psp4.13061) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: T1_cmax</sub><br><sub>blocking: T1_tmax</sub> | [Fasinu_2022_spq](drugs/toxin_quinone/Quinone_Fasinu2022_spq.md) | ▶ model + simulator | retention, 1 pool | 5 | Fasinu PS et al., Comparative pharmacokinetics and tissue…, Malaria journal (2022) | [10.1186/s12936-022-04054-4](https://doi.org/10.1186/s12936-022-04054-4) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ rpq](drugs/toxin_quinone/Quinone_Fasinu2022_rpq.md) | — | retention function (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Kong_2011_reference](drugs/toxin_quinone/Quinone_Kong2011_reference.md) | — | 1-compartment (no model) | 2 | Kong Y et al., Preparation of 99mTc-PQQ and preliminar…, Journal of radioanalytical… (2011) | [10.1007/s10967-010-0845-5](https://doi.org/10.1007/s10967-010-0845-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Silva_2024_reference](drugs/toxin_quinone/Quinone_Silva2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Silva LL et al., Bridging population pharmacokinetic and…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13061](https://doi.org/10.1002/psp4.13061) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Sun_2022_reference](drugs/toxin_quinone/Quinone_Sun2022_reference.md) | — | 1-compartment (no model) | 2 | Sun Q et al., An Efficient UPLC-MS/MS Method for the…, Molecules (Basel, Switzerla… (2022) | [10.3390/molecules27227947](https://doi.org/10.3390/molecules27227947) |
 
 ## Pharmacodynamics (PD)
@@ -86,13 +86,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 01:19 | 1:17:00 | 2/3/0 | 2/0/0 | 0/0/1 | 2,063,966/120,969 | einfracz / qwen3.8-flash-next | 63 | 12/42 | 62/1 | 0 |
+| 2026-11-16 01:19 | 1:17:00 | 1/4/0 | 2/0/0 | 0/0/1 | 2,063,966/120,969 | einfracz / qwen3.8-flash-next | 63 | 12/42 | 62/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 947 matched, 242 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

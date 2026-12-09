@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The clearance parameter was extracted as 8.0 mL/min labeled 'Endogenous CL', incorrectly treating labetalol disposition as biomarker kinetics.
+> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (+4 more).
 
 <div class="pk-model-meta" hidden drug="Labetalol" model-id="Labetalol_van2022_haas_et_al_64" status="rejected" stale="false" population="pregnant women" measured-compound="Labetalol" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ van de Vusse D, Mian P, Schoenmakers S, Flint RB, Visser W, Allegaert K et al. P
 
 ### Reviewer guidance
 
-**The clearance parameter was extracted as 8.0 mL/min labeled 'Endogenous CL', incorrectly treating labetalol disposition as biomarker kinetics.**
+**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (+4 more).**
 
-The clearance parameter carries the verbatim label 'Endogenous CL (mL/min)' with a value of 8.0, triggering a biomarker-kinetics rejection for a drug PK record. Although other parameters like a volume of 4.0 L/kg and a half-life of 1.68 h were extracted, the model builder substituted a single retention pool sharing the half-life, which lacks a volume and cannot predict concentration. This structural mismatch caused severe prediction errors, including a simulated Cmax of 0.994 versus the reported 0.000178. Extracted — labetalol: t1/2z 1.68 h, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — labetalol: t1/2z 1.68 h, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -129,24 +129,25 @@ The clearance parameter carries the verbatim label 'Endogenous CL (mL/min)' with
 | T3_output_variable |  | pass | retainedFraction (measured=Labetalol) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.000178 | 0.9935 | 5582 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.35 | 1.684 | 1.247 | min→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.68 | 1.684 | 1.002 | h→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 1.684 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.7 | 1.684 | 0.9904 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 5.8 | 1.684 | 0.2903 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 1.2 | 0.0481 | 0.0401 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000178 | 0.9935 | 5582 | reported 178.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.35 | 1.681 | 1.245 | reported 81.0 min→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.68 | 1.681 | 1.001 | reported 1.68 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 1.681 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.7 | 1.681 | 0.989 | reported 1.7 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5.8 | 1.681 | 0.2899 | reported 5.8 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1.2 | 0.0481 | 0.0401 | reported 1.2 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

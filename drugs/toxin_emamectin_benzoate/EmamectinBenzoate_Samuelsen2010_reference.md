@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Emamectin benzoate&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/&quot;},{&quot;label&quot;:&quot;Samuelsen_2010 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EmamectinBenzoate_Pathak2026_reference&quot;,&quot;label&quot;:&quot;Pathak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Pathak2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sevatdal2005_reference&quot;,&quot;label&quot;:&quot;Sevatdal_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sevatdal2005_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Samuelsen2010_reference&quot;,&quot;label&quot;:&quot;Samuelsen_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_iv_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_200&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_500&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EmamectinBenzoate_Pathak2026_reference&quot;,&quot;label&quot;:&quot;Pathak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Pathak2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Samuelsen2010_reference&quot;,&quot;label&quot;:&quot;Samuelsen_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;EmamectinBenzoate_Sevatdal2005_reference&quot;,&quot;label&quot;:&quot;Sevatdal_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sevatdal2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_iv_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_200&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_500&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> Emamectin benzoate record for cod lacks consistent second-reader validation for clearance, half-lives, and mean residence time.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Emamectin benzoate" model-id="EmamectinBenzoate_Samuelsen2010_reference" status="needs_review" stale="false" population="cod, Gadus morhua" measured-compound="Emamectin benzoate" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,13 +57,13 @@ Samuelsen OB. A single-dose pharmacokinetic study of emamectin benzoate in cod, 
 
 ### Reviewer guidance
 
-**Emamectin benzoate record for cod lacks consistent second-reader validation for clearance, half-lives, and mean residence time.**
+**cross_check_disputed; x1_cross_check.**
 
-The record was constructed solely from the paper's abstract, so summary statistics stand in for a fitted model. A secondary review found the two data readers agreed on only four of fourteen fields, with ten values extracted by only one reader. The model builder substituted steady-state volume of distribution (1.839 L kg-1) for central volume because no distinct value was reported. Extracted — emamectin benzoate: t1/2α 2.5 h, t1/2β 216 h, CL 0.0059 L kg(-1) h(-1), MRT 385 h, Vss 1.84 L kg(-1).
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — emamectin benzoate: t1/2α 2.5 h, t1/2β 216 h, CL 0.0059 L kg(-1) h(-1), MRT 385 h, Vss 1.84 L kg(-1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has none, the second reading 0.0059; it also differs on 9 more fields. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -151,15 +151,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=Emamectin benzoate) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.286 (4 of 14 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.286 | cross-check agreement 0.286 is below 0.5: verdict partial; agreement 0.286 (4 of 14 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Emamectin benzoate) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.286 (4 of 14 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.286 | cross-check agreement 0.286 is below 0.5: verdict partial; agreement 0.286 (4 of 14 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | pass | 216 | 216 | 1 | reported 216.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -175,13 +176,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_modelica.zip" download>EmamectinBenzoate_Samuelsen2010_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_fmi.zip" download>EmamectinBenzoate_Samuelsen2010_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_modelica.zip" download>EmamectinBenzoate_Samuelsen2010_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_fmi.zip" download>EmamectinBenzoate_Samuelsen2010_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_matlab.zip" download>EmamectinBenzoate_Samuelsen2010_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_matlab_simbio.zip" download>EmamectinBenzoate_Samuelsen2010_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_sbml.zip" download>EmamectinBenzoate_Samuelsen2010_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_cellml.zip" download>EmamectinBenzoate_Samuelsen2010_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference/EmamectinBenzoate_Samuelsen2010_reference_nlmixr2.zip" download>EmamectinBenzoate_Samuelsen2010_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -201,7 +202,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 1.147e-07 | m3/s |
 | input | model | `VdPerKg` | 0.001839 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

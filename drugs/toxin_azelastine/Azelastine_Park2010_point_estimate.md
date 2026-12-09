@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The volume of distribution for azelastine was extracted as 0.28 mL, a physiologically implausible magnitude likely resulting from a unit extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Azelastine" model-id="Azelastine_Park2010_point_estimate" status="rejected" stale="false" population="23 healthy Korean male volunteers" measured-compound="Azelastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Park YS, Kim SH, Kim YJ, Yang SC, Lee MH, Shaw LM et al. Determination of Azelas
 
 ### Reviewer guidance
 
-**The volume of distribution for azelastine was extracted as 0.28 mL, a physiologically implausible magnitude likely resulting from a unit extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record reports an azelastine volume of distribution of 0.28 mL, which is far too small to represent a true physiological volume. This nonsensical value triggered the rejection because it falls outside the plausible window for clearance and volume parameters. The error suggests that the unit or scale was incorrectly interpreted during extraction, rendering the model invalid. Extracted — azelastine: AUCt 1.09, AUC∞ 1.09, Cmax 1.08, t1/2z 20.4 h, kel 0.0339 h-1, V 0.28 mL, kabs 100 h−1, tlag 6.51 days.
+Extracted — azelastine: AUCt 1.09, AUC∞ 1.09, Cmax 1.08, t1/2z 20.4 h, kel 0.0339 h-1, V 0.28 mL, kabs 100 h−1, tlag 6.51 days.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

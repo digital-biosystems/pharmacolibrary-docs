@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'rate of unknown dosing history (R1)' 0.15 h-1 ≠ Q307; 'R1' 0.57 h-1 ≠ Q307.
 
 <div class="pk-model-meta" hidden drug="regular sc insulin" model-id="RegularScInsulin_Alali2024_reference" status="needs_review" stale="false" population="adults with acute ischemic stroke and hyperglycemia" measured-compound="regular SC insulin" parameterization="apparent" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Karam Alali, Orwa Albitar, Siti Fatimah Ismail, Kamarul Aryffin Baharuddin, Sani
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'rate of unknown dosing history (R1)' 0.15 h-1 ≠ Q307; 'R1' 0.57 h-1 ≠ Q307.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — regular sc insulin: kabs 1.22 h-1, CL/F 26.7 L/h, V/F 247 L, E 13.8 µIU/mL.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -152,6 +156,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

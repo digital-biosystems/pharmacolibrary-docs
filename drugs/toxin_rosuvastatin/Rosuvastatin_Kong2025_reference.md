@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record lists rosuvastatin parameters as Pitavastatin values and includes an unlinked Dabigatran metabolite with a zero compartment count.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Kong2025_reference" status="rejected" stale="false" population="Chinese healthy volunteers and end-stage renal disease patients" measured-compound="Rosuvastatin" parameterization="apparent" topology="general_linear"></div>
 
@@ -56,11 +56,11 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 
 ### Reviewer guidance
 
-**The record lists rosuvastatin parameters as Pitavastatin values and includes an unlinked Dabigatran metabolite with a zero compartment count.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-All core pharmacokinetic parameters, including a central volume of 835 L and clearance of 363 L/hour, are incorrectly attributed to Pitavastatin instead of the measured rosuvastatin. The Dabigatran metabolite is defined as being formed from Dabigatran etexilate with a compartment count of zero, making it unreachable from the dosing site. Consequently, the structural topology is invalid due to this orphaned metabolite. Extracted — Pitavastatin: CL/F 363 L/hour, V1/F 835 L, V2/F 333 L, Q/F 34.7 L/hour, kabs 7.53 1/hour; Midazolam: CL/F 0.94 L/hour.
+None of the extracted parameters is rosuvastatin's own; they describe Pitavastatin and Midazolam. Extracted — Pitavastatin: CL/F 363 L/hour, V1/F 835 L, V2/F 333 L, Q/F 34.7 L/hour, kabs 7.53 1/hour; Midazolam: CL/F 0.94 L/hour.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

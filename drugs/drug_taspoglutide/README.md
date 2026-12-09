@@ -14,9 +14,19 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB14027">DrugBank DB14027</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| taspoglutide | parent | 3339.76 | C152H232N40O45 | DrugBank | — | Li_2015 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fpg_placebo, fpg_drug, hba1c_placebo,…</sub> | [Li_2015_nlmixr2lib_mbma](drugs/drug_taspoglutide/Taspoglutide_Li2015_nlmixr2lib_mbma.md) | — | nonlinear / manual (no model) | 0 | Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015) | [10.1016/j.jsps.2014.11.008](https://doi.org/10.1016/j.jsps.2014.11.008) |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +35,15 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Li_2015_FPG](drugs/drug_taspoglutide/pd_Li_2015_FPG.md) | FPG ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015) | [10.1016/j.jsps.2014.11.008](https://doi.org/10.1016/j.jsps.2014.11.008) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Li_2015_HbA1c](drugs/drug_taspoglutide/pd_Li_2015_HbA1c.md) | HbA1c ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015) | [10.1016/j.jsps.2014.11.008](https://doi.org/10.1016/j.jsps.2014.11.008) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Li_2015_2_WT](drugs/drug_taspoglutide/pd_Li_2015_2_WT.md) | body weight loss ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., The efficacy of placebo-adjusted taspog…, Die Pharmazie (2015) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=taspoglutide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: GLP1R (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +57,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-08-26 21:26 | 4:18 | 0/0/0 | 0/3/0 | 0/0/0 | 111,915/1,286 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 1/2 | 2/0 | 0 |
+| 2026-08-26 21:26 | 4:18 | 1/0/0 | 0/3/0 | 0/0/0 | 111,915/1,286 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 1/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 11 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded
@@ -61,4 +80,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btaspoglutide%5D&amp;body=Drug%3A%20taspoglutide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_taspoglutide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-08-26 21:24 UTC</sub>

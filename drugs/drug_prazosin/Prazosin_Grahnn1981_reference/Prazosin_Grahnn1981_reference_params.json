@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 5 mg oral (C02CA01)",
  "model_id": "Prazosin_Grahnn1981_reference",
  "molar_masses": {
-  "central.C": 0.3834011
+  "C_central": 0.3834011
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.888888888888889e-08,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 36707.01402805611
+  "C_central": 36707.01402805611
  },
  "reference_peaks": {
-  "central.C": 0.0001151110770169384
+  "C_central": 0.0001151110770169384
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

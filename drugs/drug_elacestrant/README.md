@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L02B&quot;,&quot;href&quot;:&quot;atc/L02B.md&quot;},{&quot;label&quot;:&quot;elacestrant&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Elacestrant_Borella2023_reference&quot;,&quot;label&quot;:&quot;Borella_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_elacestrant/Elacestrant_Borella2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # elacestrant
 
@@ -22,11 +23,36 @@ Elacestrant is a selective estrogen receptor degrader used to treat breast cance
 |---|---|---|---|---|---|---|
 | elacestrant | parent | 458.646 | C30H38N2O2 | DrugBank | — | Borella_2023_PAGE |
 
+## Start here
+
+> **Borella_2023_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy subjects and metastatic breast cancer patients, n = 447. [Run it in the simulator](drugs/drug_elacestrant/Elacestrant_Borella2023_reference.md?tab=Simulation) · [record](drugs/drug_elacestrant/Elacestrant_Borella2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Borella_2023_PAGE_reference](drugs/drug_elacestrant/Elacestrant_Borella2023_reference.md) | — | 2-compartment (no model) | 8 | E. Borella et al., Elacestrant Population Pharmacokinetic…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Borella_2023_PAGE_reference](drugs/drug_elacestrant/Elacestrant_Borella2023_reference.md) | ▶ model + simulator | 2-compartment, oral | 8 | E. Borella et al., Elacestrant Population Pharmacokinetic…, PAGE (2023) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=elacestrant).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor, `SLCO2B1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2A6` substrate, `CYP2C9` substrate, `CYP3A4` substrate, `SLCO2B1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ESR1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

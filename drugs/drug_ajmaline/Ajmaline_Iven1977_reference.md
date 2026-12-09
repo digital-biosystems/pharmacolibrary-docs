@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.223, model 4.06); ka use library defaults, not estimates from this paper (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.223, model 4.05); ka use library defaults, not estimates from this paper (+2 more).
 
 <div class="pk-model-meta" hidden drug="ajmaline" model-id="Ajmaline_Iven1977_reference" status="needs_review" stale="false" population="mice" measured-compound="ajmaline" parameterization="apparent" topology="1C"></div>
 
@@ -56,7 +56,7 @@ Iven H. The pharmacokinetics and organ distribution of ajmaline and quindine in 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.223, model 4.06); ka use library defaults, not estimates from this paper (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.223, model 4.05); ka use library defaults, not estimates from this paper (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — ajmaline: CL 6 ml/min, V/F 2.1e+03 ml.
 
@@ -156,7 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.714 (5 of 7 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.714 | cross-check contradicted by a second reader: verdict disputed; agreement 0.714 (5 of 7 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 0.2233 | 4.057 | 18.17 | reported 13.4 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.2233 | 4.054 | 18.15 | reported 13.4 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

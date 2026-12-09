@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanSteeg_2018_PAGE_reference](drugs/drug_gsk1995057/Gsk1995057_VanSteeg2018_reference.md) | — | 1-compartment (no model) | 3 | Tamara van Steeg et al., Development of a mathematical model to…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [VanSteeg_2018_PAGE_reference](drugs/drug_gsk1995057/Gsk1995057_VanSteeg2018_reference.md) | held back | 2-compartment, IV | 3 | Tamara van Steeg et al., Development of a mathematical model to…, PAGE (2018) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,7 +31,7 @@
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper describes a direct relationship where hexane extract concentrations (mg L−1) drive the percentage of mycelial growth inhibition ('% GI') in *Monilia fructicola*, determined via agar dilution. Probit analysis yielded an EC50 of 317,146 mg L−1 and an EC90 of 400,796 mg L−1, although no kinetic parameters or specific pharmacodynamic mechanism (e.g., production vs. elimination) were stated.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Hernández-Soto_2025`
 - **model family:** `emax`
 - **driver:** `not_resolved`

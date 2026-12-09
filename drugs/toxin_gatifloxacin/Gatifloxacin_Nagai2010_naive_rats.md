@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Gatifloxacin&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/&quot;},{&quot;label&quot;:&quot;Nagai_2010 \u00b7 naive_rats&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Nagai2010_diabetic_rats&quot;,&quot;label&quot;:&quot;Nagai_2010_diabetic_rats&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_diabetic_rats.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Nagai2010_naive_rats&quot;,&quot;label&quot;:&quot;Nagai_2010_naive_rats&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Andes2002_reference&quot;,&quot;label&quot;:&quot;Andes_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Andes2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Andes2002_reference&quot;,&quot;label&quot;:&quot;Andes_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Andes2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Nagai2010_diabetic_rats&quot;,&quot;label&quot;:&quot;Nagai_2010_diabetic_rats&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_diabetic_rats.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Nagai2010_naive_rats&quot;,&quot;label&quot;:&quot;Nagai_2010_naive_rats&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Gatifloxacin — `Gatifloxacin_Nagai2010_naive_rats`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Gatifloxacin" model-id="Gatifloxacin_Nagai2010_naive_rats" status="simulated" stale="false" population="male Wistar (naive) and Goto-Kakizaki (diabetic) rats given oral gatifloxacin 100 mg/kg/day" measured-compound="Gatifloxacin" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Gatifloxacin" model-id="Gatifloxacin_Nagai2010_naive_rats" status="needs_review" stale="false" population="male Wistar (naive) and Goto-Kakizaki (diabetic) rats given oral gatifloxacin 100 mg/kg/day" measured-compound="Gatifloxacin" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Nagai M, Nagata S, Yamagishi N, Satoh H, Furuhama K. Clinicopathological aspect of dysglycemia in naive and diabetic rats induced by the fluoroquinolone antibacterial gatifloxacin. The Journal of veterinary medical science 72(5):567–573 (2010).
@@ -29,6 +31,8 @@ Nagai M, Nagata S, Yamagishi N, Satoh H, Furuhama K. Clinicopathological aspect 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cmax_gatifloxacin tmax_gatifloxacin t1_2z_gatifloxacin auct_gatifloxacin"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +46,7 @@ Nagai M, Nagata S, Yamagishi N, Satoh H, Furuhama K. Clinicopathological aspect 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.889). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.889). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +56,13 @@ Nagai M, Nagata S, Yamagishi N, Satoh H, Furuhama K. Clinicopathological aspect 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
+
+Extracted — gatifloxacin: Cmax 20.5 μg/ml, tmax 1.4 hr, t1/2z 2.37 hr, AUCt 87.9 μg·hr/ml.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of pancreatic gflx concentrations: this record has none, the second reading 27.6. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -128,14 +134,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=Gatifloxacin) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Gatifloxacin) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict partial; agreement 0.889 (8 of 9 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -153,11 +160,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_modelica.zip" download>Gatifloxacin_Nagai2010_naive_rats_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_fmi.zip" download>Gatifloxacin_Nagai2010_naive_rats_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_matlab.zip" download>Gatifloxacin_Nagai2010_naive_rats_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_matlab.zip" download>Gatifloxacin_Nagai2010_naive_rats_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_sbml.zip" download>Gatifloxacin_Nagai2010_naive_rats_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_cellml.zip" download>Gatifloxacin_Nagai2010_naive_rats_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_sbml.zip" download>Gatifloxacin_Nagai2010_naive_rats_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_cellml.zip" download>Gatifloxacin_Nagai2010_naive_rats_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_gatifloxacin/Gatifloxacin_Nagai2010_naive_rats/Gatifloxacin_Nagai2010_naive_rats_nlmixr2.zip" download>Gatifloxacin_Nagai2010_naive_rats_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

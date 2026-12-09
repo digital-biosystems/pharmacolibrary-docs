@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Zaleplon&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/&quot;},{&quot;label&quot;:&quot;Haggag_2021 \u00b7 zp_plga_nps_f5&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zaleplon_Avram2013_reference&quot;,&quot;label&quot;:&quot;Avram_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/Zaleplon_Avram2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zaleplon_Drover2000_reference&quot;,&quot;label&quot;:&quot;Drover_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/Zaleplon_Drover2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zaleplon_Rosen1999_reference&quot;,&quot;label&quot;:&quot;Rosen_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/Zaleplon_Rosen1999_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zaleplon_Avram2013_reference&quot;,&quot;label&quot;:&quot;Avram_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/Zaleplon_Avram2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zaleplon_Drover2000_reference&quot;,&quot;label&quot;:&quot;Drover_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/Zaleplon_Drover2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zaleplon_Rosen1999_reference&quot;,&quot;label&quot;:&quot;Rosen_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zaleplon/Zaleplon_Rosen1999_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The zaleplon terminal half-life is reported as 8.25 h⁻¹, a reciprocal time unit conflicting with the half-life’s required time dimension, preventing unit conversion.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q57 unit h−1 (1 / [time]) vs [time].
 
 <div class="pk-model-meta" hidden drug="Zaleplon" model-id="Zaleplon_Haggag2021_zp_plga_nps_f5" status="rejected" stale="false" population="rabbits" measured-compound="Zaleplon" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Haggag YA, Abosalha AK, Tambuwala MM, Osman EY, El-Gizawy SA, Essa EA et al. Pol
 
 ### Reviewer guidance
 
-**The zaleplon terminal half-life is reported as 8.25 h⁻¹, a reciprocal time unit conflicting with the half-life’s required time dimension, preventing unit conversion.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q57 unit h−1 (1 / [time]) vs [time].**
 
-The record lists the zaleplon half-life as 8.25 with units of h⁻¹, which represents inverse time rather than duration. This dimensional conflict prevented the system from converting the value into standard SI units, leaving the parameter numerically undefined for modeling. Extracted — zaleplon: Cmax 29.3 ng/ml, tmax 2 h, AUC∞ 2.14e+03 ng·h/ml, MRT 13.8 h, t1/2z 8.25 h−1.
+A reported unit could not be converted (t1/2z), so that value has no SI equivalent. Extracted — zaleplon: Cmax 29.3 ng/ml, tmax 2 h, AUC∞ 2.14e+03 ng·h/ml, MRT 13.8 h, t1/2z 8.25 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

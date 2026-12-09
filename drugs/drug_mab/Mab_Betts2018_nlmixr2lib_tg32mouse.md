@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_tg32mouse" status="rejected" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
 
@@ -52,7 +52,13 @@ not matched (stem Betts_2018)
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+
+Extracted — mab: CL 7e-06 L/h, V1 0.00119 L, Q 8.8e-05 L/h, V2 0.00121 L.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

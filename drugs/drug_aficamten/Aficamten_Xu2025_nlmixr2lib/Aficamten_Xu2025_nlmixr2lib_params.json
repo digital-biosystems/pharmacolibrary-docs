@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Aficamten_Xu2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.337383
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.277777777777778e-07,
+  "F": 1.0,
+  "MM": 0.337383,
+  "Tlag": 824.4,
+  "VdPerKg": 0.0002585714285714286,
+  "VdpPerKg": 0.004214285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.6000000000000003e-05,
+  "k21": 1.6000000000000003e-05,
+  "ka": 0.00010952499999999999,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4403.104446606665
+ },
+ "reference_peaks": {
+  "C_central": 0.0005229621052576834
+ },
+ "stop_time": 115200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

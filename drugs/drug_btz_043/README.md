@@ -8,9 +8,19 @@
 - **molar mass:** 431.39 g/mol (C17H16F3N3O5S) — DrugBank
 - **groups:** investigational
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| btz-043 | parent | 431.39 | C17H16F3N3O5S | DrugBank | — | Koele_2025 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot1, transit1, transit2, depot2, ce…</sub> | [Koele_2025_nlmixr2lib](drugs/drug_btz_043/Btz043_Koele2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Koele SE et al., Population pharmacokinetics and exposur…, The Journal of antimicrobia… (2025) | [10.1093/jac/dkaf076](https://doi.org/10.1093/jac/dkaf076) |
 
 ## Pharmacodynamics (PD)
 
@@ -30,13 +40,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 05:46 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 6,068/110 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 05:46 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 6,068/110 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

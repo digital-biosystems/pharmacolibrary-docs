@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Resveratrol_Cerqueira2025_nlmixr2lib_rat_iv",
+ "molar_masses": {
+  "C_central": 0.2282433
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.7000000000000001e-07,
+  "F": 1.0,
+  "MM": 0.2282433,
+  "VdPerKg": 5.1428571428571436e-05,
+  "VdpPerKg": 0.00023736285714285717,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.2e-06,
+  "k21": 1.2e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662028
+ },
+ "reference_peaks": {
+  "C_central": 0.002487014378917297
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

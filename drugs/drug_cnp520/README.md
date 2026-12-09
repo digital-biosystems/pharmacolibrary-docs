@@ -15,7 +15,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [David_2017_PAGE_CSF_A_40](drugs/drug_cnp520/pd_David_2017_PAGE_CSF_A_40.md) | CSF concentration of Aβ-40 peptide ← CNP520 · indirect response — drug inhibits the production of CSF concentration of Aβ-40 peptide | — | Olivier J David et al., CNP520 Phase III dose selection support…, PAGE (2017) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [David_2017_PAGE_CSF_A_40](drugs/drug_cnp520/pd_David_2017_PAGE_CSF_A_40.md) | CSF concentration of Aβ-40 peptide ← CNP520 · indirect response — drug inhibits the production of CSF concentration of Aβ-40 peptide | — | Olivier J David et al., CNP520 Phase III dose selection support…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [David_2018_PAGE_A_40](drugs/drug_cnp520/pd_David_2018_PAGE_A_40.md) | Aβ-40 ← CNP520 · indirect response — drug inhibits the production of Aβ-40 | — | Olivier J David et al., A PKPD model describing the amyloid pre…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [David_2018_PAGE_sAPP](drugs/drug_cnp520/pd_David_2018_PAGE_sAPP.md) | sAPPβ ← CNP520 · indirect response — drug inhibits the production of sAPPβ | — | Olivier J David et al., A PKPD model describing the amyloid pre…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [David_2018_PAGE_sAPP_2](drugs/drug_cnp520/pd_David_2018_PAGE_sAPP_2.md) | sAPPα ← CNP520 · indirect response — drug stimulates the production of sAPPα | — | Olivier J David et al., A PKPD model describing the amyloid pre…, PAGE (2018) | — |

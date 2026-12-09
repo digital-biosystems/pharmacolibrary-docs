@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Hyoscyamine&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/&quot;},{&quot;label&quot;:&quot;Thiermann_1996 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hyoscyamine_Aaltonen1984_reference&quot;,&quot;label&quot;:&quot;Aaltonen_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Aaltonen1984_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Adams1982_reference&quot;,&quot;label&quot;:&quot;Adams_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Adams1982_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Thiermann1996_reference&quot;,&quot;label&quot;:&quot;Thiermann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Hyoscyamine_Kentala1989_reference&quot;,&quot;label&quot;:&quot;Kentala_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Kentala1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_cecum_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 cecum EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_cecum_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_colon_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 colon EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_colon_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hyoscyamine_Adams1982_reference&quot;,&quot;label&quot;:&quot;Adams_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Adams1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Aaltonen1984_reference&quot;,&quot;label&quot;:&quot;Aaltonen_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Aaltonen1984_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Kentala1989_reference&quot;,&quot;label&quot;:&quot;Kentala_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Kentala1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hyoscyamine_Thiermann1996_reference&quot;,&quot;label&quot;:&quot;Thiermann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Ekstrand_2022_cecum_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 cecum EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_cecum_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ekstrand_2022_colon_EIG&quot;,&quot;label&quot;:&quot;Ekstrand_2022 \u00b7 colon EIG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_hyoscyamine/pd_Ekstrand_2022_colon_EIG.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Hyoscyamine — `Hyoscyamine_Thiermann1996_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Record rejected because the paper models atropine, not hyoscyamine, despite the analyte being measured as l-hyoscyamine equivalents.
 
-<div class="pk-model-meta" hidden drug="Hyoscyamine" model-id="Hyoscyamine_Thiermann1996_reference" status="extracted" stale="false" population="Beagle dogs" measured-compound="Atropine (measured as l-hyoscyamine equivalents)" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Hyoscyamine" model-id="Hyoscyamine_Thiermann1996_reference" status="rejected" stale="false" population="Beagle dogs" measured-compound="Atropine (measured as l-hyoscyamine equivalents)" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Thiermann H, Radtke M, Spöhrer U, Klimmek R, Eyer P. Pharmacokinetics of atropine in dogs after i.m. injection with newly developed dry/wet combination autoinjectors containing HI 6 or HLö 7. Archives of toxicology 70(5):293–299 (1996).
@@ -31,6 +31,8 @@ Thiermann H, Radtke M, Spöhrer U, Klimmek R, Eyer P. Pharmacokinetics of atropi
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2ka_atropine_measured_as_l_hyoscyamine_equivalents cmax_atropine_measured_as_l_hyoscyamine_equivalents t1_2z_atropine_measured_as_l_hyoscyamine_equivalents"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +45,7 @@ Thiermann H, Radtke M, Spöhrer U, Klimmek R, Eyer P. Pharmacokinetics of atropi
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +55,13 @@ Thiermann H, Radtke M, Spöhrer U, Klimmek R, Eyer P. Pharmacokinetics of atropi
 
 ### Reviewer guidance
 
+**Record rejected because the paper models atropine, not hyoscyamine, despite the analyte being measured as l-hyoscyamine equivalents.**
+
+The failed identity check explicitly states the paper subject is atropine, which is analytically quantified as l-hyoscyamine equivalents, rather than a model for hyoscyamine itself. A second reader disagreed with the primary analyte classification and failed to identify the absorption half-life parameter. Additionally, the record was constructed from the abstract alone, meaning summary statistics like Cmax (33 ng ml-1) stood in for a fitted model. Extracted — Atropine (measured as l-hyoscyamine equivalents): t1/2ka 7 min, Cmax 33 ng ml-1, t1/2z 52 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Atropine (measured as l-hyoscyamine equivalents), the second reading l-hyoscyamine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -139,6 +145,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q95 | pass | [time] |  | ['Thiermann_1996:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | fail | hyoscyamine (or metabolite) | paper about another drug |  | paper subject is not hyoscyamine: the screen says the paper does not model this drug: The paper reports quantitative pharmacokinetic parameters (half-life, Vd, clearance) for atropine, which is analytically quantified as l-hyo |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Atropine (measured as l-hyoscyamine equivalents)) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.4 (4 of 10 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.4 | cross-check contradicted by a second reader: verdict disputed; agreement 0.4 (4 of 10 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -149,58 +167,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference/Hyoscyamine_Thiermann1996_reference_modelica.zip" download>Hyoscyamine_Thiermann1996_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference/Hyoscyamine_Thiermann1996_reference_fmi.zip" download>Hyoscyamine_Thiermann1996_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference/Hyoscyamine_Thiermann1996_reference_matlab.zip" download>Hyoscyamine_Thiermann1996_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference/Hyoscyamine_Thiermann1996_reference_sbml.zip" download>Hyoscyamine_Thiermann1996_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference/Hyoscyamine_Thiermann1996_reference_cellml.zip" download>Hyoscyamine_Thiermann1996_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference/Hyoscyamine_Thiermann1996_reference_nlmixr2.zip" download>Hyoscyamine_Thiermann1996_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.2894 | kg/mol |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 3120 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Thiermann H, Radtke M, Spöhrer U, Klimmek R, Eyer P. Pharmacokinetics of atropine in dogs after i.m. injection with newly developed dry/wet combination autoinjectors containing HI 6 or HLö 7. Archives of toxicology 70(5):293–299 (1996). [doi:10.1007/s002040050276](https://doi.org/10.1007/s002040050276)
-
-**This record:** Pharmacolibrary, model `Hyoscyamine_Thiermann1996_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference>
-
-```bibtex
-@misc{pharmacolibrary_HyoscyamineThiermann1996reference,
-  title  = {{Pharmacolibrary model Hyoscyamine_Thiermann1996_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_hyoscyamine/Hyoscyamine_Thiermann1996_reference},
-  note   = {Parameters from doi:10.1007/s002040050276},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

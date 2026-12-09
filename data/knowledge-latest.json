@@ -1,15 +1,15 @@
 {
-  "file": "knowledge-d45046bf38.sqlite",
+  "file": "knowledge-5a58c896cb.sqlite",
   "parts": [
-    "knowledge-d45046bf38.sqlite.001",
-    "knowledge-d45046bf38.sqlite.002",
-    "knowledge-d45046bf38.sqlite.003"
+    "knowledge-5a58c896cb.sqlite.001",
+    "knowledge-5a58c896cb.sqlite.002",
+    "knowledge-5a58c896cb.sqlite.003"
   ],
-  "bytes": 111689728,
-  "passages": 81490,
-  "drugs": 3837,
-  "drugbank": 22472,
-  "guideline": 4052,
-  "clinical": 2929,
-  "abstract": 52037
+  "bytes": 121868288,
+  "passages": 88611,
+  "drugs": 4315,
+  "drugbank": 23882,
+  "guideline": 4119,
+  "clinical": 2952,
+  "abstract": 57658
 }

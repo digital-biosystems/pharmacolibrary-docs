@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;gsk525762&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gsk525762_Krishnatry2017_reference&quot;,&quot;label&quot;:&quot;Krishnatry_2017_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gsk525762/Gsk525762_Krishnatry2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # gsk525762
 
@@ -15,11 +16,17 @@
 |---|---|---|---|---|---|---|
 | gsk525762 | parent | 423.901 | C22H22ClN5O2 | PubChem | [46943432](https://pubchem.ncbi.nlm.nih.gov/compound/46943432) | Krishnatry_2017_PAGE |
 
+## Start here
+
+> **Krishnatry_2017_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with solid tumors. [Run it in the simulator](drugs/drug_gsk525762/Gsk525762_Krishnatry2017_reference.md?tab=Simulation) · [record](drugs/drug_gsk525762/Gsk525762_Krishnatry2017_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Krishnatry_2017_PAGE_reference](drugs/drug_gsk525762/Gsk525762_Krishnatry2017_reference.md) | — | 2-compartment (no model) | 6 | Anu Shilpa Krishnatry et al., Population pharmacokinetics and pharmac…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Krishnatry_2017_PAGE_reference](drugs/drug_gsk525762/Gsk525762_Krishnatry2017_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Anu Shilpa Krishnatry et al., Population pharmacokinetics and pharmac…, PAGE (2017) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -45,7 +52,7 @@
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg parenteral (J01DB04)",
+ "model_id": "Cefazolin_vanHasselt2014_nlmixr2lib_empirical",
+ "molar_masses": {
+  "C_central": 0.454507
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.6359666666666664e-06,
+  "F": 1.0,
+  "MM": 0.454507,
+  "VdPerKg": 0.00013523714285714286,
+  "VdpPerKg": 5.229714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 1.5539333333333333e-06,
+  "k21": 1.5539333333333333e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662017
+ },
+ "reference_peaks": {
+  "C_central": 0.2794067239097259
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

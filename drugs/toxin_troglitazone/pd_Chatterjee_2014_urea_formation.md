@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Troglitazone directly inhibits urea formation (nmol/well) in hepatocytes via a sigmoidal Emax model. The study reports the IC50 for this inhibitory effect as &gt; 200 µM.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Chatterjee_2014`
 - **model family:** `sigmoid_emax`
 - **driver:** `conc_no_pk`

@@ -39,7 +39,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:07 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 3,938/105 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 02:39 | 0:02 | 0/0/0 | 0/0/0 | 0/0/0 | 3,822/92 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -48,10 +48,21 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Howgate_2011_PAGE.pdf` | Eleanor M. Howgate et al., PKPD Modelling Of Cardiovascular Safety…, PAGE (2011) | popPK | 9 |  |  | The paper reports a compartmental PK model for L-NAME in pre-clinical species, but no numeric parameter values are provided in the text. |
+
+<sub>queue written 2026-12-08 02:39 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Howgate_2011_PAGE | relevant | 9 | 0 | The paper reports a compartmental PK model for L-NAME in pre-clinical species, but no numeric parameter values are provided in the text. |
 | popPK | Venkatasubramanian_2016_ACoP | irrelevant | 2 | 0 | L-NAME is a co-administered/comparator agent in a hemodynamic platform study, and its PK model is cited from literature rather than being the subject of new quantitative PK parameter estimation in this paper. |
 
 

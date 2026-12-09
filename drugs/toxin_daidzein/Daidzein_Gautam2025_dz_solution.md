@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.382, model 0.997) (+1 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.382, model 0.997) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Gautam2025_dz_solution" status="needs_review" stale="false" population="rats" measured-compound="Daidzein" parameterization="mechanistic" topology="retention"></div>
 
@@ -59,11 +59,11 @@ Gautam N, Dutta D, Mittal S, Alam P, Emad NA, Al-Sabri MH et al. QbD-Driven prep
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.382, model 0.997) (+1 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.382, model 0.997) (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — daidzein: tmax 1 hr, Cmax 382 µg/mL, AUC∞ 2.3e+03 µg/mL*h, MRT 2.97 hr, t1/2z 3.44 hr.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -120,7 +120,7 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Daidzein) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.3816 | 0.9968 | 2.612 | reported 381.59 µg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.3721 | 0.9968 | 2.679 | reported 372.08 µg/mL→SI vs simulated kg/m3 |

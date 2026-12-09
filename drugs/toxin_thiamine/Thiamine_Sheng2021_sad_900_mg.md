@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Thiamine's clearance, volume of distribution, absorption rate constant, and lag time had no values extracted, so the model was quarantined.
+> No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Sheng2021_sad_900_mg" status="model_quarantined" stale="false" population="healthy subjects" measured-compound="thiamine" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Sheng L, Cao W, Lin P, Chen W, Xu H, Zhong C et al. Safety, Tolerability and Pha
 
 ### Reviewer guidance
 
-**Thiamine's clearance, volume of distribution, absorption rate constant, and lag time had no values extracted, so the model was quarantined.**
+**No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time; t6_deviations.**
 
-The model builder defaulted thiamine's CL, Vd, ka, and Tlag because these parameters were not reported in the source. The record only provides apparent parameters for thiamine monophosphate, while thiamine itself lacks fitted values for absorption and disposition. Additionally, the model builder assumed F=1 and Fm=1 without molar correction, and the absorption rate constant was invented rather than estimated. Extracted — thiamine: VH 2.58e+04 L; thiamine monophosphate: Cmax 3.73e+03 ng/mL, tmax 2 h, t1/2z 6.3 h, CL/F 31.5 L/h, V/F 285 L.
+The model was built, but thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — thiamine: VH 2.58e+04 L; thiamine monophosphate: Cmax 3.73e+03 ng/mL, tmax 2 h, t1/2z 6.3 h, CL/F 31.5 L/h, V/F 285 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -139,7 +139,8 @@ The model builder defaulted thiamine's CL, Vd, ka, and Tlag because these parame
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |

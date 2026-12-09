@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 15, model 0.997).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 15, model 0.997); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Kwiecie2020_dai_in_suspension_i_p_50_mg_kg" status="needs_review" stale="false" population="rats (9 animals per time point for IV; 6 per time point for IP)" measured-compound="Daidzein" parameterization="mechanistic" topology="retention"></div>
 
@@ -59,11 +59,11 @@ Kwiecień A, Ruda-Kucerova J, Kamiński K, Babinska Z, Popiołek I, Szczubiałka
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 15, model 0.997).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 15, model 0.997); t6_deviations.**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — daidzein: t1/2z 205 min, Cmax 173 ng/mL, tmax 45 min, MRT 218 min, Fab 28.2 %.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -122,7 +122,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Daidzein) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 15 | 0.9968 |  | unresolved concentration unit (exp 'min', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.4 | 0.9968 |  | unresolved concentration unit (exp '-fold higher', sim 'kg/m3') |

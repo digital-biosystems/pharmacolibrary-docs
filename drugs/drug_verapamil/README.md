@@ -20,18 +20,22 @@ Verapamil is a calcium channel blocker used to treat high blood pressure, angina
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| verapamil | parent | 454.602 | C27H38N2O4 | DrugBank | [2520](https://pubchem.ncbi.nlm.nih.gov/compound/2520) | Koike_1979 |
+| verapamil | parent | 454.602 | C27H38N2O4 | DrugBank | [2520](https://pubchem.ncbi.nlm.nih.gov/compound/2520) | Aarons_1997_PAGE, Koike_1979, Syvanen_2011 |
+| r-verapamil | metabolite | 454.611 | C27H38N2O4 | PubChem | [65808](https://pubchem.ncbi.nlm.nih.gov/compound/65808) | Aarons_1997_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: the record is a 2C model but reports no peripheral parameter…</sub> | [Aarons_1997_PAGE_reference](drugs/drug_verapamil/Verapamil_Aarons1997_reference.md) | held back | 1-compartment, oral | 3 | Aarons et al., A Mixed-Effects Modelling Approach To T…, PAGE (1997) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_csf, brain_deep</sub> | [Syvanen_2011_nlmixr2lib_rat](drugs/drug_verapamil/Verapamil_Syvanen2011_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 0 | Syvanen (2011) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Koike_1979_reference](drugs/drug_verapamil/Verapamil_Koike1979_reference.md) | — | 1-compartment (no model) | 7 | Koike Y et al., Pharmacokinetics of verapamil in man, Research communications in… (1979) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Aarons_1997_PAGE_SBP](drugs/drug_verapamil/pd_Aarons_1997_PAGE_SBP.md) | Systolic blood pressure ← r-verapamil · direct Emax (saturable) effect | — | Aarons et al., A Mixed-Effects Modelling Approach To T…, PAGE (1997) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Bergenholm_2016_PR](drugs/drug_verapamil/pd_Bergenholm_2016_PR.md) | PR interval ← verapamil · direct Emax (saturable) effect | — | Bergenholm L et al., PKPD modelling of PR and QRS intervals…, Journal of pharmacological… (2016) | [10.1016/j.vascn.2016.01.002](https://doi.org/10.1016/j.vascn.2016.01.002) |
 
 ## Pharmacogenomics (PGx)
@@ -48,6 +52,33 @@ Verapamil is a calcium channel blocker used to treat high blood pressure, angina
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=verapamil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` blocker/inhibitor/substrate/transport, `SLC22A4` inhibitor, `SLC22A5` inhibitor, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` blocker/inhibitor/substrate/transport, `ABCC1` inhibitor, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` blocker/inhibitor/substrate/transport | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` blocker/inhibitor/substrate/transport | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` activator/substrate, `CYP2C19` substrate, `CYP2C8` inhibitor/substrate, `CYP2C9` inhibitor/substrate, `CYP2D6` inhibitor/metabolism, `CYP2E1` substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `SLC22A1` inhibitor, `SLCO1B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` blocker/inhibitor/substrate/transport, `ABCC4` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor, `SLC47A1` inhibitor, `SLC47A2` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` blocker/inhibitor/substrate/transport, `ABCC3` inhibitor, `ABCC4` inhibitor, `SLC47A1` inhibitor | DrugBank actor |
+| excretion | small intestine | `ABCC3` inhibitor | DrugBank actor |
+| — | brain | `SLC6A4` unknown | DrugBank actor |
+| — | platelet | `SLC6A4` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCC10 (inhibitor), ADRA1A (target), ADRA1B (target), ADRA1D (target), CACNA1A (inhibitor), CACNA1B (inhibitor), CACNA1C (inhibitor), CACNA1G (inhibitor), CACNA1H (inhibitor), CACNG1 (inhibitor), CYP2C18 (substrate), KCNH2 (inhibitor), KCNJ11 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -60,21 +91,22 @@ Verapamil is a calcium channel blocker used to treat high blood pressure, angina
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:27 | 0:01 | 0/1/0 | 1/0/0 | 0/0/2 | 1,155/90 | einfracz / qwen3.8-27b | 22 | 7/16 | 22/0 | 0 |
+| 2026-12-08 09:48 | 1:07 | 2/1/0 | 2/0/0 | 0/0/2 | 18,799/7,034 | einfracz / qwen3.8-27b | 22 | 7/16 | 22/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1464 matched, 81 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Aarons_1997_PAGE.pdf` | Aarons et al., A Mixed-Effects Modelling Approach To T…, PAGE (1997) | popPK | 9 |  |  | The study reports quantitative apparent clearance and volume of distribution parameters for verapamil in humans, derived from a one-compartment model. |
 | `Lemmer_1997.pdf` | Lemmer B, Chronopharmacological aspects of PK/PD…, International journal of cl… (1997) | pd | 5 |  | [9352396](https://www.ncbi.nlm.nih.gov/pubmed/9352396) | metadata signals extractable PD data (PK/PD) |
 | `Zimmerman_2004.pdf` | Zimmerman JJ, Exposure-response relationships and dru…, The AAPS journal (2004) | pd | 5 | [10.1208/aapsj060428](https://doi.org/10.1208/aapsj060428) | [15760093](https://www.ncbi.nlm.nih.gov/pubmed/15760093) | metadata signals extractable PD data (Exposure-response) |
 | `Harder_1992.pdf` | Harder S et al., Concentration/effect relationship and e…, Journal of cardiovascular p… (1992) | pd | 4 |  | [1381762](https://www.ncbi.nlm.nih.gov/pubmed/1381762) | metadata signals extractable PD data (sigmoid) |
@@ -91,7 +123,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Suroowan_2019.pdf` | Suroowan S et al., Herbal Medicine of the 21st Century: A…, Current topics in medicinal… (2019) | pgx | 7 | [10.2174/1568026619666191112121330](https://doi.org/10.2174/1568026619666191112121330) | [31721714](https://www.ncbi.nlm.nih.gov/pubmed/31721714) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Tomita_2020.pdf` | Tomita Y et al., Prediction methods of drug-drug interac…, Drug metabolism and pharmac… (2020) | pgx | 7 | [10.1016/j.dmpk.2020.03.006](https://doi.org/10.1016/j.dmpk.2020.03.006) | [32660818](https://www.ncbi.nlm.nih.gov/pubmed/32660818) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 18:27 UTC</sub>
+<sub>queue written 2026-12-08 09:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -152,6 +184,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Oshida_2017 | not_relevant | 0 | 0 | The paper investigates the transporters for beraprost sodium, using verapamil only as an inhibitor for P-gp, and does not report pharmacogenomic effects on verapamil PK/PD. |
 | PGx | Othman_2007 | not_relevant | 0 | 0 | The study investigates benztropine analogs and uses verapamil only as a P-glycoprotein inhibitor to study transport mechanisms, rather than examining the pharmacokinetics or pharmacodynamics of verapamil itself in relation to genetic variants. |
 | PGx | Pan_2008 | not_relevant | 5 | 1 | The study reports no statistically significant pharmacogenomic effect of ABCB1 haplotypes on verapamil PK parameters, finding only non-significant trends. |
+| popPK | PerdaemsLambert_2002_PAGE | irrelevant | 0 | 0 | Verapamil is used only as a CYP3A4 inhibitor probe to model drug-drug interactions with ivabradine, not as the subject drug for PK parameter extraction. |
 | PGx | Pillai_2009 | not_relevant | 2 | 5 | The paper describes a drug-drug interaction (grapefruit juice inhibiting CYP3A4) rather than a pharmacogenomic effect mediated by a specific gene variant or genotype. |
 | popPK | Rehman_2022 | irrelevant | 0 | 0 | The study is an ex vivo pharmacodynamic and in silico investigation of fenchone using guinea pig trachea, where verapamil is used only as a reference drug/comparator, with no pharmacokinetic parameters reported. |
 | PD | Rehman_2022 | not_relevant | 0 | 0 | The paper studies fenchone, not verapamil. |
@@ -186,4 +219,4 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bverapamil%5D&amp;body=Drug%3A%20verapamil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_verapamil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 15:22 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 09:47 UTC</sub>

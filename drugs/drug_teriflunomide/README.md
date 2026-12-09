@@ -35,6 +35,23 @@ Teriflunomide is an immunosuppressant used to treat relapsing-remitting multiple
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Lang_2023_viral_inhibition](drugs/drug_teriflunomide/pd_Lang_2023_viral_inhibition.md) | viral inhibition ← teriflunomide · inhibition effect | — | Lang P et al., Biochemistry and biophysics… (2023) | [10.1016/j.bbrep.2022.101395](https://doi.org/10.1016/j.bbrep.2022.101395) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=teriflunomide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer, `CYP2C8` inhibitor, `SLCO1B1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DHODH (inhibitor), HMGCR (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -47,7 +64,7 @@ Teriflunomide is an immunosuppressant used to treat relapsing-remitting multiple
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:38 | 3:16 | 0/1/0 | 1/0/0 | 0/0/0 | 315,549/23,245 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 1 |
+| 2026-12-08 02:57 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 2,573/35 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 1 |
 
 ## Coverage
 
@@ -56,20 +73,11 @@ Teriflunomide is an immunosuppressant used to treat relapsing-remitting multiple
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yao_2019.pdf` | Yao X et al., A population pharmacokinetic study to a…, European journal of pharmac… (2019) | popPK | 10 | [10.1016/j.ejps.2019.05.020](https://doi.org/10.1016/j.ejps.2019.05.020) | [31154006](https://pubmed.ncbi.nlm.nih.gov/31154006) | The paper reports a population pharmacokinetic model for teriflunomide with covariates, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract or evidence text. |
-
-<sub>queue written 2026-10-07 00:36 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Djebli_2012_PAGE | irrelevant | 1 | 0 | The paper focuses on PK/PD relationships (concentration vs. safety/efficacy) rather than reporting quantitative disposition parameters (CL, V, t1/2) or a population PK model for teriflunomide. |
 | popPK | Hersh_2024 | irrelevant | 0 | 0 | The study analyzes brain atrophy outcomes using MRI data and lists teriflunomide only as a low-efficacy comparator drug; it does not report any pharmacokinetic parameters. |
 | popPK | Hopkins_2016 | irrelevant | 0 | 0 | The study focuses on a time-to-event model for drug cessation and pharmacogenetics, not on the pharmacokinetic disposition parameters (CL, V, ka) of teriflunomide. |
 | popPK | Kaur_2021 | irrelevant | 0 | 0 | This is a narrative review of the efficacy and safety of DHODH inhibitors in COVID-19; it reports in vitro EC50 values and clinical outcomes but contains no quantitative pharmacokinetic parameters (CL, V, t1/2) for teriflunomide. |

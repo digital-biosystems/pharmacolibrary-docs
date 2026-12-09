@@ -24,6 +24,18 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonkers_1989_plasma_potassium_concentrations](drugs/drug_oxprenolol/pd_Jonkers_1989_plasma_potassium_concentrations.md) | plasma potassium concentrations ← oxprenolol · inhibition effect | — | Jonkers R et al., A nonsteady-state agonist antagonist in…, The Journal of pharmacology… (1989) | — |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=oxprenolol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `SLC22A2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target), ADRB3 (unknown).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -36,7 +48,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:32 | 0:45 | 0/0/0 | 1/0/0 | 0/0/0 | 28,205/1,022 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-08 04:37 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 1,581/88 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -47,10 +59,11 @@ _not available_
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Cheung_2009_PAGE.pdf` | S.Y. Amy Cheung et al., Development of a closed loop whole body…, PAGE (2009) | popPK | 10 |  |  | The paper models oxprenolol's pharmacokinetics using a physiological approach in rats, providing partition coefficients (Kp) in the evidence, but standard disposition parameters (CL, V, t1/2) are not explicitly listed in the provided text or tables. |
 | `Jennings_1981.pdf` | Jennings G et al., Influence of intrinsic sympathomimetic…, British journal of clinical… (1981) | pd | 5 | [10.1111/j.1365-2125.1981.tb01226.x](https://doi.org/10.1111/j.1365-2125.1981.tb01226.x) | [6117303](https://www.ncbi.nlm.nih.gov/pubmed/6117303) | metadata signals extractable PD data (sigmoid) |
 | `Koopmans_1988.pdf` | Koopmans R et al., Pharmacokinetic-pharmacodynamic modelli…, European journal of clinica… (1988) | pd | 5 | [10.1007/BF00542442](https://doi.org/10.1007/BF00542442) | [3402525](https://www.ncbi.nlm.nih.gov/pubmed/3402525) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Koopmans_1993.pdf` | Koopmans R et al., The effect of oxprenolol dosage time on…, European journal of clinica… (1993) | pd | 5 | [10.1007/BF00315476](https://doi.org/10.1007/BF00315476) | [8453962](https://www.ncbi.nlm.nih.gov/pubmed/8453962) | metadata signals extractable PD data (EC50) |
@@ -59,7 +72,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `McInnes_1988.pdf` | McInnes GT et al., Concentration-effect relationships for…, British journal of clinical… (1988) | pd | 4 | [10.1111/j.1365-2125.1988.tb03343.x](https://doi.org/10.1111/j.1365-2125.1988.tb03343.x) | [3408634](https://www.ncbi.nlm.nih.gov/pubmed/3408634) | metadata signals extractable PD data (Concentration-effect) |
 | `Maideen_2021.pdf` | Maideen NMP et al., A Review on Pharmacokinetic and Pharmac…, Current drug metabolism (2021) | pgx | 7 | [10.2174/1389200222666210614112529](https://doi.org/10.2174/1389200222666210614112529) | [34182907](https://www.ncbi.nlm.nih.gov/pubmed/34182907) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-10-07 00:31 UTC</sub>
+<sub>queue written 2026-12-08 04:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -73,6 +86,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Capponi_1977 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of renin release from rat kidney slices, not a pharmacokinetic study, and contains no disposition parameters for oxprenolol. |
 | popPK | Carruthers_1981 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamic partial agonist activity of pindolol, with oxprenolol mentioned only as a comparator for qualitative dose-response curve shape, and no pharmacokinetic parameters are reported. |
 | PD | Carruthers_1981 | not_relevant | 1 | 0 | The paper focuses on pindolol and only qualitatively mentions oxprenolol's partial agonist activity without providing any numeric PD parameters or dose-response data for oxprenolol. |
+| popPK | Cheung_2009_PAGE | relevant | 10 | 0 | The paper models oxprenolol's pharmacokinetics using a physiological approach in rats, providing partition coefficients (Kp) in the evidence, but standard disposition parameters (CL, V, t1/2) are not explicitly listed in the provided text or tables. |
 | popPK | Chou_2023 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic effect of cutaneous analgesia in rats and does not report pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Dayer_1986 | irrelevant | 2 | 0 | Oxprenolol is used only as a comparator for relative potency and duration of action, with no quantitative pharmacokinetic parameters (CL, V, t1/2) reported for it in the evidence. |
 | PD | Dayer_1986 | not_relevant | 2 | 1 | The text provides only qualitative comparisons of relative potency (dose equivalence) and duration of action, without reporting specific numeric PD parameters (e.g., EC50, Emax) or concentration-effect curves for oxprenolol. |

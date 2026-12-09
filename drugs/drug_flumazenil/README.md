@@ -21,7 +21,7 @@ Flumazenil is a selective GABA-A receptor antagonist and antidote used to treat 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| flumazenil | parent | 303.288 | C15H14FN3O3 | DrugBank | [3373](https://pubchem.ncbi.nlm.nih.gov/compound/3373) | Jones_1993, Rousseau-Blass_2021, van_2005 |
+| flumazenil | parent | 303.288 | C15H14FN3O3 | DrugBank | [3373](https://pubchem.ncbi.nlm.nih.gov/compound/3373) | Jones_1993, Luo_2024, Rousseau-Blass_2021, van_2005 |
 | 11C-flumazenil | metabolite | 303.293 | C15H14FN3O3 | PubChem | [449752](https://pubchem.ncbi.nlm.nih.gov/compound/449752) | van_2005 |
 
 ## Start here
@@ -41,8 +41,28 @@ Flumazenil is a selective GABA-A receptor antagonist and antidote used to treat 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Jones_1993_reference](drugs/drug_flumazenil/Flumazenil_Jones1993_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Jones RD et al., Pharmacokinetics of flumazenil and mida…, British journal of anaesthe… (1993) | [10.1093/bja/70.3.286](https://doi.org/10.1093/bja/70.3.286) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, wal…</sub> | [Luo_2024_nlmixr2lib_pbpk](drugs/drug_flumazenil/Flumazenil_Luo2024_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Luo (2024) | — |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: cross_check_disputed</sub> | [Rousseau-Blass_2021_reference](drugs/drug_flumazenil/Flumazenil_RousseauBlass2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Rousseau-Blass F et al., A Pharmacokinetic-Pharmacodynamic Study…, Journal of the American Ass… (2021) | [10.30802/AALAS-JAALAS-20-000084](https://doi.org/10.30802/AALAS-JAALAS-20-000084) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [van_2005_reference](drugs/drug_flumazenil/Flumazenil_van2005_reference.md) | — | 1-compartment (no model) | 4 | van Rij CM et al., Population plasma pharmacokinetics of 1…, British journal of clinical… (2005) | [10.1111/j.1365-2125.2005.02487.x](https://doi.org/10.1111/j.1365-2125.2005.02487.x) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Syvanen_2012_PAGE_Bmax](drugs/drug_flumazenil/pd_Syvanen_2012_PAGE_Bmax.md) | GABAA receptor density ← [11C]flumazenil · target-mediated drug disposition | — | Stina Syvanen et al., P-glycoprotein alterations at the blood…, PAGE (2012) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=flumazenil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: GABRA1 (positive allosteric modulator), GABRA1 (target), GABRA2 (allosteric modulator), GABRA3 (allosteric modulator), GABRA5 (target), GABRG2 (target), GABRG3 (allosteric modulator), TSPO (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,24 +76,14 @@ Flumazenil is a selective GABA-A receptor antagonist and antidote used to treat 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:37 | 3:53 | 2/1/0 | 0/0/0 | 0/0/0 | 23,601/7,951 | einfracz / qwen3.8-27b | 45 | 10/29 | 43/2 | 0 |
+| 2026-12-08 07:45 | 0:02 | 3/1/0 | 1/0/0 | 0/0/0 | 3,958/120 | einfracz / qwen3.8-27b | 45 | 10/29 | 43/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 415 matched, 149 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `van_2005.pdf` | van Rij CM et al., Population plasma pharmacokinetics of 1…, British journal of clinical… (2005) | popPK | 10 | [10.1111/j.1365-2125.2005.02487.x](https://doi.org/10.1111/j.1365-2125.2005.02487.x) | [16236037](https://pubmed.ncbi.nlm.nih.gov/16236037) | The study reports a full population pharmacokinetic model for flumazenil with specific numeric values for CL, V1, V2, and Q for human patients. |
-
-<sub>queue written 2026-11-23 22:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -186,6 +196,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lees_1998 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study on GABA(A) receptors, and flumazenil is used only as a control antagonist to confirm specificity, not as the subject of a pharmacokinetic analysis. |
 | PGx | Lees_1998 | not_relevant | 0 | 0 | The study investigates the molecular mechanism of an endogenous lipid (cOA) on GABA receptors and explicitly notes flumazenil's lack of antagonistic effect, but it does not report pharmacogenomic effects on flumazenil's pharmacokinetics or pharmacodynamics. |
 | popPK | Liang_2026 | irrelevant | 0 | 0 | The paper models remimazolam (PopPK/PBPK); flumazenil appears only as a co-administered reversal agent in one study arm, with no flumazenil PK parameters reported. |
+| popPK | Liefaard_2004_PAGE | irrelevant | 2 | 0 | The study models flumazenil as a probe ligand to quantify GABAA receptor binding properties (Bmax, KD) in rats, rather than focusing on flumazenil's own population pharmacokinetic parameters, and no specific PK numeric values (CL, V) are provided. |
 | popPK | Liefaard_2005 | relevant | 7 | 2 | The study reports a population pharmacokinetic model for [C-11]flumazenil in rats, but the provided evidence text lists binding parameters (Bmax, KD) rather than explicit numeric values for PK parameters like clearance or volume. |
 | PGx | Liefaard_2005 | not_relevant | 0 | 0 | The paper describes a population PK model in rats but does not report any pharmacogenomic effects (gene variants) on pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Lin_2017 | irrelevant | 1 | 1 | Flumazenil is used only as a blocking/pretreatment agent; the PK parameters (VT, K1) are for the radiotracer [11C]ADO, not for flumazenil itself. |
@@ -272,6 +283,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Stanford_1999 | irrelevant | 0 | 0 | The paper is a clinical case report regarding postoperative delirium and adverse drug interactions, with no pharmacokinetic data or models for flumazenil. |
 | PGx | Stanford_1999 | not_relevant | 0 | 0 | The paper is a case report of a clinical adverse event (delirium) involving flumazenil and paroxetine, but it does not report any gene variants or pharmacogenomic analysis affecting the PK or PD of flumazenil. |
 | popPK | Syafni_2022 | irrelevant | 0 | 0 | Natural products chemistry study of GABAA receptor modulators; flumazenil is only used as a benzodiazepine-site antagonist probe, with no PK parameters reported. |
+| popPK | Syvanen_2012_PAGE | relevant | 9 | 2 | The study reports a full pharmacokinetic model for flumazenil in rats and provides receptor binding parameters (Bmax, KD), but specific transport clearance values (K1, k2) or volume of distribution are not explicitly listed in the provided text. |
+| PGx | Syvanen_2012_PAGE | not_relevant | 2 | 5 | The study examines the effect of P-gp function (pharmacological inhibition by tariquidar) and disease status (epilepsy) on flumazenil PK/PD parameters, but does not evaluate a specific genetic variant or genotype as the driver of the effect. |
 | popPK | Thomas_1997 | irrelevant | 0 | 0 | The study characterizes a novel ligand (Xenovulene A) using flumazenil only as a pharmacological antagonist to confirm mechanism, with no PK data reported. |
 | PGx | Thomas_1997 | not_relevant | 0 | 0 | The paper investigates the pharmacology of a new compound (Xenovulene A) and does not report any pharmacogenomic effects on flumazenil's PK/PD parameters. |
 | popPK | Tournier_2011 | irrelevant | 0 | 0 | The study is an in vitro transporter assay (MDCKII cells) screening PET radiotracers, not a pharmacokinetic study reporting disposition parameters (CL, V, etc.) for flumazenil. |

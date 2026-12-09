@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Cisatracurium_Tran1998_reference",
  "molar_masses": {
-  "central.C": 0.92916
+  "C_central": 0.92916
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.0277777777777777e-06,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662058
+  "C_central": 660.0000000662058
  },
  "reference_peaks": {
-  "central.C": 0.001166565791010015
+  "C_central": 0.001166565791010015
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

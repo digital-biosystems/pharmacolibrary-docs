@@ -125,36 +125,37 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 4.093e-07 | 0.9963 | 2.434e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4.138e-07 | 0.9963 | 2.408e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.148e-07 | 0.9963 | 1.935e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.261e-07 | 0.9963 | 1.894e+06 | pg/mL→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 4.093e-07 | 0.9963 | 2.434e+06 | reported 409.33 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.138e-07 | 0.9963 | 2.408e+06 | reported 413.77 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.148e-07 | 0.9963 | 1.935e+06 | reported 514.79 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.261e-07 | 0.9963 | 1.894e+06 | reported 526.07 pg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 98.27 | 0.9963 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 98.31 | 0.9963 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 4.093e-07 | 0.9963 | 2.434e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.68e-07 | 0.9963 | 3.718e+06 | pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.093e-07 | 0.9963 | 2.434e+06 | reported 409.33 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.68e-07 | 0.9963 | 3.718e+06 | reported 268.0 pg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 50 | 0.9963 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.9963 |  | non-numeric value |
+| T1_cmax | reference | skipped |  | 0.9963 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 20 | 0.9963 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 25 | 0.9963 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 11.98 | 11.98 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 9.85 | 11.98 | 1.216 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 8.52 | 11.98 | 1.406 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 8.32 | 11.98 | 1.44 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 11.98 | 11.98 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 9.38 | 11.98 | 1.277 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 5 | 0.1443 | 0.0289 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 5 | 0.1443 | 0.0289 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 11.98 | 11.98 | 0.9999 | reported 11.98 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 9.85 | 11.98 | 1.216 | reported 9.85 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8.52 | 11.98 | 1.406 | reported 8.52 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8.32 | 11.98 | 1.44 | reported 8.32 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 11.98 | 11.98 | 0.9999 | reported 11.98 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 9.38 | 11.98 | 1.277 | reported 9.38 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | reported 4.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | reported 4.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 5 | 0.1443 | 0.0289 | reported 5.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 5 | 0.1443 | 0.0289 | reported 5.0 h→SI vs simulated h |
 | T1_tmax | reference | skipped | 0.14 | 0.1443 |  | unresolved time unit 'p' |
 | T1_tmax | reference | skipped | 0.44 | 0.1443 |  | unresolved time unit 'p' |
-| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 9.98 | 0.1443 | 0.0145 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.1443 | 0.0721 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.1443 | 0.0361 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 0.1443 | 0.2886 | h→SI vs simulated h |
+| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | reported 4.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 9.98 | 0.1443 | 0.0145 | reported 9.98 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4.5 | 0.1443 | 0.0321 | reported 4.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.1443 | 0.0721 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.1443 | 0.0361 | reported 4.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.1443 | 0.2886 | reported 0.5 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

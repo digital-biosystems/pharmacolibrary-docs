@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D05A&quot;,&quot;href&quot;:&quot;atc/D05A.md&quot;},{&quot;label&quot;:&quot;methoxsalen&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methoxsalen_Billard1995_nlmixr2lib_blood&quot;,&quot;label&quot;:&quot;Billard_1995_nlmixr2lib_blood&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methoxsalen_Billard1995_nlmixr2lib_plasma&quot;,&quot;label&quot;:&quot;Billard_1995_nlmixr2lib_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_plasma.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # methoxsalen
 
@@ -14,15 +15,51 @@ Methoxsalen is a psoralen derivative used to treat conditions such as psoriasis,
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q408570](https://www.wikidata.org/wiki/Q408570), [Wikipedia](https://en.wikipedia.org/wiki/Methoxsalen?oldid=1353659867) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| methoxsalen | parent | 216.192 | C12H8O4 | DrugBank | [4114](https://pubchem.ncbi.nlm.nih.gov/compound/4114) | Billard_1995 |
+
+## Start here
+
+> **Billard_1995_nlmixr2lib_blood** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adult volunteers (Stanford University School of Medicine / Palo Alto VA Medical Center). No history of significant medical illness; no chronic tobacco / alcohol / medication / illicit drug use; normal laboratory blood and urine tests including HBsAg and HIV antibody., n = 18. [Run it in the simulator](drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood.md?tab=Simulation) · [record](drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Billard_1995 · CL</text><circle cx="408.1" cy="30.0" r="4" fill="#66bb6a"><title>Billard_1995 · CL: 42 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Billard_1995 · CL</text><circle cx="469.8" cy="46.0" r="4" fill="#66bb6a"><title>Billard_1995 · CL: 63 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Billard_1995 · V1</text><circle cx="364.4" cy="30.0" r="4" fill="#66bb6a"><title>Billard_1995 · V1: 3.15 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Billard_1995 · V1</text><circle cx="410.6" cy="46.0" r="4" fill="#66bb6a"><title>Billard_1995 · V1: 4.27 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Billard_1995_nlmixr2lib_blood](drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood.md) | ▶ model + simulator | 3-compartment, IV | 6 | Billard (1995) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib_plasma](drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_plasma.md) | ▶ model + simulator | 3-compartment, IV | 6 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lim_2026_skin_cancer](drugs/drug_methoxsalen/pd_Lim_2026_skin_cancer.md) | skin cancer ← methoxsalen · time-to-event model | — | Lim W et al., IARC Group 1 Pharmaceuticals and Associ…, Cancer research and treatme… (2026) | [10.4143/crt.2024.1201](https://doi.org/10.4143/crt.2024.1201) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=methoxsalen).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2A6` binder/inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inhibitor | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CYP2A13 (inhibitor), DNA (intercalation).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +73,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:33 | 0:04 | 0/0/0 | 1/0/0 | 0/0/0 | 9,170/177 | einfracz / qwen3.8-27b | 4 | 1/0 | 4/0 | 0 |
+| 2026-11-24 01:33 | 0:04 | 2/0/0 | 1/0/0 | 0/0/0 | 9,170/177 | einfracz / qwen3.8-27b | 4 | 1/0 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 55 matched, 55 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

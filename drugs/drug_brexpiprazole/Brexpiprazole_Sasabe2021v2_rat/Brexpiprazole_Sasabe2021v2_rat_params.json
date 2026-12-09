@@ -1,12 +1,19 @@
 {
- "dose_source": "library default",
+ "dose_source": "paper",
  "model_id": "Brexpiprazole_Sasabe2021v2_rat",
  "molar_masses": {
-  "central.C": 0.43357
+  "C_central": 0.43357
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  7.0,
+  70.0,
+  210.0,
+  2100.0
  ],
  "paper_reference": {
   "cmax": [
@@ -55,14 +62,14 @@
   "VdPerKg": 0.00281,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 1e-05,
+  "adminMass": 7e-06,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662087
+  "C_central": 660.0000000662096
  },
  "reference_peaks": {
-  "central.C": 4.749605745295391e-05
+  "C_central": 3.324808360888447e-05
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

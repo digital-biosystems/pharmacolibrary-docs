@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 20 mg oral (N06AB05)",
+ "model_id": "Paroxetine_Kim2015_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.32936540000000003
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.638888888888889e-06,
+  "F": 1.0,
+  "MM": 0.32936540000000003,
+  "Tlag": 0.0,
+  "VdPerKg": 0.014571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-05,
+  "ka": 0.0002522222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 16622.04408817635
+ },
+ "reference_peaks": {
+  "C_central": 1.843843033502815e-05
+ },
+ "stop_time": 1036800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

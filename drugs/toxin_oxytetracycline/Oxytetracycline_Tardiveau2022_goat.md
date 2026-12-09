@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00043, model 0.997).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00043, model 0.997); t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="Oxytetracycline" model-id="Oxytetracycline_Tardiveau2022_goat" status="needs_review" stale="false" population="dairy cows and goats (lactating)" measured-compound="Oxytetracycline" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,13 +58,13 @@ Tardiveau J, LeRoux-Pullen L, Gehring R, Touchais G, Chotard-Soutif MP, Mirfende
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00043, model 0.997).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00043, model 0.997); t6_deviations (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — oxytetracycline: Kp 7.42, fu_tissue 0.445, Fab 0.922, kexcr 0.852 1/h, t1/2z 7.9 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Oxytetracycline hydrochloride, the second reading oxytetracycline; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -179,16 +179,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Oxytetracycline) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.00043 | 0.9972 | 2319 | mg/L→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.214 (3 of 14 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.214 | cross-check contradicted by a second reader: verdict disputed; agreement 0.214 (3 of 14 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | fail | 0.00043 | 0.9972 | 2319 | reported 0.43 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 19 | 0.9972 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.00252 | 0.9972 | 395.7 | mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00252 | 0.9972 | 395.7 | reported 2.52 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 12 | 0.9972 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.00427 | 0.9972 | 233.5 | mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00427 | 0.9972 | 233.5 | reported 4.27 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 6 | 0.9972 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_t_half_beta | reference | pass | 7.9 | 7.9 | 1 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 7.4 | 7.9 | 1.068 | hours→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 9.8 | 7.9 | 0.8061 | hours→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 7.9 | 7.9 | 1 | reported 7.9 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 7.4 | 7.9 | 1.068 | reported 7.4 hours→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 9.8 | 7.9 | 0.8061 | reported 9.8 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -203,17 +204,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_modelica.zip" download>Oxytetracycline_Tardiveau2022_goat_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_fmi.zip" download>Oxytetracycline_Tardiveau2022_goat_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_matlab.zip" download>Oxytetracycline_Tardiveau2022_goat_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_sbml.zip" download>Oxytetracycline_Tardiveau2022_goat_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_cellml.zip" download>Oxytetracycline_Tardiveau2022_goat_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_modelica.zip" download>Oxytetracycline_Tardiveau2022_goat_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_fmi.zip" download>Oxytetracycline_Tardiveau2022_goat_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_matlab.zip" download>Oxytetracycline_Tardiveau2022_goat_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_sbml.zip" download>Oxytetracycline_Tardiveau2022_goat_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_oxytetracycline/Oxytetracycline_Tardiveau2022_goat/Oxytetracycline_Tardiveau2022_goat_cellml.zip" download>Oxytetracycline_Tardiveau2022_goat_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; CellML: AttributeError: &#x27;Generator&#x27; object has no attribute &#x27;setProfile&#x27;">FAIL</span> <span class="pk-check-why">run failed</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

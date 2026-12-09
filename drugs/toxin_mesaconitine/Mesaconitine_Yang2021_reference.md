@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Mesaconitine&quot;,&quot;href&quot;:&quot;drugs/toxin_mesaconitine/&quot;},{&quot;label&quot;:&quot;Yang_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mesaconitine_Yang2021_reference&quot;,&quot;label&quot;:&quot;Yang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mesaconitine_Yang2021_reference&quot;,&quot;label&quot;:&quot;Yang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Mesaconitine — `Mesaconitine_Yang2021_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The record was refused because absorption rate constants (ka and Tlag) for mesaconitine were left at library defaults rather than reported in the source paper.
 
-<div class="pk-model-meta" hidden drug="Mesaconitine" model-id="Mesaconitine_Yang2021_reference" status="extracted" stale="false" population="rats" measured-compound="mesaconitine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Mesaconitine" model-id="Mesaconitine_Yang2021_reference" status="needs_review" stale="false" population="rats" measured-compound="mesaconitine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Yang J, Zeng G, Ma J, Wang X, Zhou Q. Pharmacokinetics of 10-Hydroxy Mesaconitine in Rat Plasma by Ultra-Performance Liquid Chromatography-Tandem Quadrupole Mass Spectrometry. Journal of analytical methods in chemistry 2021:6640184 (2021).
@@ -33,6 +33,8 @@ Yang J, Zeng G, Ma J, Wang X, Zhou Q. Pharmacokinetics of 10-Hydroxy Mesaconitin
 <figure class="pk-models-diagram"><img src="drugs/toxin_mesaconitine/Mesaconitine_Yang2021_reference/Mesaconitine_Yang2021_reference.svg" alt="Mesaconitine_Yang2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_mesaconitine v_f_mesaconitine"></div>
 
 | label | parameter | value | unit |
@@ -44,7 +46,7 @@ Yang J, Zeng G, Ma J, Wang X, Zhou Q. Pharmacokinetics of 10-Hydroxy Mesaconitin
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,9 +56,13 @@ Yang J, Zeng G, Ma J, Wang X, Zhou Q. Pharmacokinetics of 10-Hydroxy Mesaconitin
 
 ### Reviewer guidance
 
+**The record was refused because absorption rate constants (ka and Tlag) for mesaconitine were left at library defaults rather than reported in the source paper.**
+
+The model structure is one-compartment with oral absorption, but the absorption parameters ka and Tlag are missing from the extracted data. Consequently, these parameters were filled with library placeholders instead of values from Yang_2021. Although clearance (8.1 L/h/kg) and volume (2.8 L/kg) are reported, the use of defaulted absorption kinetics makes the model unsupported by the source text. Extracted — mesaconitine: CL/F 8.1 L/h/kg, V/F 2.8 L/kg.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -112,6 +118,19 @@ _All readers agree on the compared fields of this record._
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 567 L/h | ['Yang_2021:review'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 196 L | ['Yang_2021:review'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=mesaconitine) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (9 of 9 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>

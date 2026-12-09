@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Benzylideneacetone&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/&quot;},{&quot;label&quot;:&quot;Sauer_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997v2_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997v2_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Benzylideneacetone — `Benzylideneacetone_Sauer1997_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-<div class="pk-model-meta" hidden drug="Benzylideneacetone" model-id="Benzylideneacetone_Sauer1997_reference" status="simulated" stale="false" population="female B6C3F1 mice" measured-compound="trans-methyl styryl ketone ([14C]-equivalents)" parameterization="mechanistic" topology="1C"></div>
+> The model does not reproduce the paper's terminal half-life (paper 0.133, model 0.0882); x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="Benzylideneacetone" model-id="Benzylideneacetone_Sauer1997_reference" status="needs_review" stale="false" population="female B6C3F1 mice" measured-compound="trans-methyl styryl ketone ([14C]-equivalents)" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Sauer JM, Bao J, Smith RL, Kuester RK, Mayersohn M, Sipes IG. Absorption, disposition, and metabolism of trans-methyl styryl ketone in female B6C3F1 mice. Drug metabolism and disposition: the biological fate of chemicals 25(10):1184–1190 (1997).
@@ -30,6 +32,8 @@ Sauer JM, Bao J, Smith RL, Kuester RK, Mayersohn M, Sipes IG. Absorption, dispos
 <figure class="pk-models-diagram"><img src="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference.svg" alt="Benzylideneacetone_Sauer1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_trans_methyl_styryl_ketone_14c_equivalents mrt_trans_methyl_styryl_ketone_14c_equivalents vss_trans_methyl_styryl_ketone_14c_equivalents clb_trans_methyl_styryl_ketone_14c_equivalents"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +47,7 @@ Sauer JM, Bao J, Smith RL, Kuester RK, Mayersohn M, Sipes IG. Absorption, dispos
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +57,13 @@ Sauer JM, Bao J, Smith RL, Kuester RK, Mayersohn M, Sipes IG. Absorption, dispos
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**The model does not reproduce the paper's terminal half-life (paper 0.133, model 0.0882); x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is benzylideneacetone's own; they describe trans-methyl styryl ketone ([14C]-equivalents).
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is benzylideneacetone's own; they describe trans-methyl styryl ketone ([14C]-equivalents). Extracted — trans-methyl styryl ketone ([14C]-equivalents): t1/2z 7.98 min, MRT 5.6 min, Vss 3.33 liters/kg, CLb 0.53 liters/min/kg.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has trans-methyl styryl ketone (trans-benzylideneacetone; trans-4-phenyl-3-buten-2-one), the second reading trans-methyl styryl ketone (MSK); it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -149,14 +153,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=trans-methyl styryl ketone ([14C]-equivalents)) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=trans-methyl styryl ketone ([14C]-equivalents)) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.167 (2 of 12 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.167 | cross-check contradicted by a second reader: verdict disputed; agreement 0.167 (2 of 12 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | fail | 0.133 | 0.08822 | 0.6633 | reported 0.133 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -172,13 +178,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_modelica.zip" download>Benzylideneacetone_Sauer1997_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_modelica.zip" download>Benzylideneacetone_Sauer1997_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_fmi.zip" download>Benzylideneacetone_Sauer1997_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_matlab.zip" download>Benzylideneacetone_Sauer1997_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_matlab.zip" download>Benzylideneacetone_Sauer1997_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_matlab_simbio.zip" download>Benzylideneacetone_Sauer1997_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_sbml.zip" download>Benzylideneacetone_Sauer1997_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_cellml.zip" download>Benzylideneacetone_Sauer1997_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_sbml.zip" download>Benzylideneacetone_Sauer1997_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_cellml.zip" download>Benzylideneacetone_Sauer1997_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference/Benzylideneacetone_Sauer1997_reference_nlmixr2.zip" download>Benzylideneacetone_Sauer1997_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -197,7 +203,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 0.0006183 | m3/s |
 | input | model | `VdPerKg` | 0.00333 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

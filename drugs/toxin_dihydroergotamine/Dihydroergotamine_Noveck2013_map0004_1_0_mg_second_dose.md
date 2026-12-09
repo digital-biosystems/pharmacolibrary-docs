@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record contains only summary statistics for 8'-OH-DHE, lacking kinetic parameters like half-life, rate constants, or clearance required for a model.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Noveck2013_map0004_1_0_mg_second_dose" status="rejected" stale="false" population="healthy adults" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -53,11 +53,11 @@ Noveck RJ, Douglas PS, Chow SC, Mangum B, Kori S, Kellerman DJ. Assessing acute 
 
 ### Reviewer guidance
 
-**The record contains only summary statistics for 8'-OH-DHE, lacking kinetic parameters like half-life, rate constants, or clearance required for a model.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted parameters are exclusively Cmax, Tmax, and AUC for the metabolite 8'-OH-DHE. There are no fundamental pharmacokinetic rate constants, volumes of distribution, or clearances defined for the parent drug or its metabolite. Consequently, the entry reflects an exposure report rather than a mechanistic pharmacokinetic model. Extracted — 8'-OH-DHE: Cmax 118 pg/mL, tmax 15.1 minutes, AUCt 155 pg*hour/mL.
+None of the extracted parameters is dihydroergotamine's own; they describe 8'-OH-DHE. Extracted — 8'-OH-DHE: Cmax 118 pg/mL, tmax 15.1 minutes, AUCt 155 pg*hour/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

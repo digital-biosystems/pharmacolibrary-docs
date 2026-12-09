@@ -3,7 +3,7 @@
  "model_id": "CoagulationFactorVii_Klitgaard2008_patients_with_traumatic_b",
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.361111111111111e-06,
@@ -15,10 +15,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662071
+  "C_central": 660.0000000662062
  },
  "reference_peaks": {
-  "central.C": 0.0007918989748386317
+  "C_central": 0.00079189897483863
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

@@ -27,7 +27,9 @@ Bamlanivimab in combination with etesevimab is used to treat mild to moderate co
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ete, peripheral1_ete, virus, t…</sub> | [Chigutsa_2021_nlmixr2lib_etesevimab](drugs/drug_bamlanivimab/Bamlanivimab_Chigutsa2021_nlmixr2lib_etesevimab.md) | — | nonlinear / manual (no model) | 0 | Chigutsa E et al., Population Pharmacokinetics and Pharmac…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2420](https://doi.org/10.1002/cpt.2420) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,13 +43,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 11:35 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,512/77 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 11:35 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,512/77 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -3,7 +3,7 @@
  "model_id": "Canakinumab_Chakraborty2012_human",
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -44,10 +44,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662034
+  "C_central": 660.0000000662034
  },
  "reference_peaks": {
-  "central.C": 0.01977224642455865
+  "C_central": 0.01977224642455865
  },
  "stop_time": 13910400.0,
  "template": "PK_1C",

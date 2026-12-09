@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Strychnine&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/&quot;},{&quot;label&quot;:&quot;Palatnick_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Strychnine_Edmunds1986_reference&quot;,&quot;label&quot;:&quot;Edmunds_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Edmunds1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Palatnick1997_reference&quot;,&quot;label&quot;:&quot;Palatnick_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Palatnick1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Strychnine_Wood2002_reference&quot;,&quot;label&quot;:&quot;Wood_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Wood2002_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_strychnine_zt18&quot;,&quot;label&quot;:&quot;Lin_2021_strychnine_zt18&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_strychnine_zt18.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_strychnine_zt6&quot;,&quot;label&quot;:&quot;Lin_2021_strychnine_zt6&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_strychnine_zt6.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_triptolide_zt14&quot;,&quot;label&quot;:&quot;Lin_2021_triptolide_zt14&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_triptolide_zt14.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_triptolide_zt2&quot;,&quot;label&quot;:&quot;Lin_2021_triptolide_zt2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_triptolide_zt2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lv2017_strychnine_tas_group&quot;,&quot;label&quot;:&quot;Lv_2017_strychnine_tas_group&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lv2017_strychnine_tas_group.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lv2017_strychnine_tgp_group&quot;,&quot;label&quot;:&quot;Lv_2017_strychnine_tgp_group&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lv2017_strychnine_tgp_group.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Zhang2025_female&quot;,&quot;label&quot;:&quot;Zhang_2025_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Zhang2025_female.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Zhang2025_male&quot;,&quot;label&quot;:&quot;Zhang_2025_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Zhang2025_male.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Strychnine_Edmunds1986_reference&quot;,&quot;label&quot;:&quot;Edmunds_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Edmunds1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_strychnine_zt18&quot;,&quot;label&quot;:&quot;Lin_2021_strychnine_zt18&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_strychnine_zt18.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_strychnine_zt6&quot;,&quot;label&quot;:&quot;Lin_2021_strychnine_zt6&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_strychnine_zt6.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_triptolide_zt14&quot;,&quot;label&quot;:&quot;Lin_2021_triptolide_zt14&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_triptolide_zt14.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lin2021_triptolide_zt2&quot;,&quot;label&quot;:&quot;Lin_2021_triptolide_zt2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lin2021_triptolide_zt2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lv2017_strychnine_tas_group&quot;,&quot;label&quot;:&quot;Lv_2017_strychnine_tas_group&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lv2017_strychnine_tas_group.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Lv2017_strychnine_tgp_group&quot;,&quot;label&quot;:&quot;Lv_2017_strychnine_tgp_group&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Lv2017_strychnine_tgp_group.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Palatnick1997_reference&quot;,&quot;label&quot;:&quot;Palatnick_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Palatnick1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Strychnine_Wood2002_reference&quot;,&quot;label&quot;:&quot;Wood_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Wood2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Zhang2025_female&quot;,&quot;label&quot;:&quot;Zhang_2025_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Zhang2025_female.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Strychnine_Zhang2025_male&quot;,&quot;label&quot;:&quot;Zhang_2025_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strychnine/Strychnine_Zhang2025_male.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Strychnine — `Strychnine_Palatnick1997_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Strychnine" model-id="Strychnine_Palatnick1997_reference" status="simulated" stale="false" population="acute strychnine poisoning patient (34-year-old male)" measured-compound="strychnine" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Strychnine" model-id="Strychnine_Palatnick1997_reference" status="needs_review" stale="false" population="acute strychnine poisoning patient (34-year-old male)" measured-compound="strychnine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Palatnick W, Meatherall R, Sitar D, Tenenbein M. Toxicokinetics of acute strychnine poisoning. Journal of toxicology. Clinical toxicology 35(6):617–620 (1997).
@@ -27,6 +29,8 @@ Palatnick W, Meatherall R, Sitar D, Tenenbein M. Toxicokinetics of acute strychn
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_strychnine equation_variable_strychnine"></div>
 
 | label | parameter | value | unit |
@@ -38,7 +42,7 @@ Palatnick W, Meatherall R, Sitar D, Tenenbein M. Toxicokinetics of acute strychn
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +52,13 @@ Palatnick W, Meatherall R, Sitar D, Tenenbein M. Toxicokinetics of acute strychn
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — strychnine: t1/2z 16 hours.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of r,: this record has 0.97, the second reading none. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -129,7 +133,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable | pass | retainedFraction (measured=strychnine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict partial; agreement 0.833 (5 of 6 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | a second reader did not contradict the extraction |
 
 <details class="legend">

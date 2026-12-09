@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Record rejected for dihydroergotamine metabolite 8'-OH-DHE as it contains only exposure metrics (Cmax, tmax, AUC) lacking pharmacokinetic kinetic parameters like clearance or volume.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg" status="rejected" stale="false" population="healthy adults" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -53,11 +53,11 @@ Noveck RJ, Douglas PS, Chow SC, Mangum B, Kori S, Kellerman DJ. Assessing acute 
 
 ### Reviewer guidance
 
-**Record rejected for dihydroergotamine metabolite 8'-OH-DHE as it contains only exposure metrics (Cmax, tmax, AUC) lacking pharmacokinetic kinetic parameters like clearance or volume.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The record lists only observed exposure metrics for the metabolite 8'-OH-DHE: Cmax of 328.6 pg/mL, tmax of 8.5 minutes, and AUCt of 214.2 pg*hour/mL. It fails to provide any mechanistic pharmacokinetic parameters such as half-life, elimination rate constants, volume of distribution, or clearance. Consequently, the model cannot simulate concentration-time profiles mechanistically and was rejected as an outcome paper rather than a fitted PK model. Extracted — 8'-OH-DHE: Cmax 329 pg/mL, tmax 8.5 minutes, AUCt 214 pg*hour/mL.
+None of the extracted parameters is dihydroergotamine's own; they describe 8'-OH-DHE. Extracted — 8'-OH-DHE: Cmax 329 pg/mL, tmax 8.5 minutes, AUCt 214 pg*hour/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.233, model 1.04); model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+3 more).
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="oxymorphone" model-id="Oxymorphone_Sadiq2013_reference" status="model_quarantined" stale="false" population="male Sprague-Dawley rats" measured-compound="oxymorphone" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,9 +57,9 @@ Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone a
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.233, model 1.04); model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+3 more).**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+2 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — oxymorphone: CL 54.5 mL/min, V 1.19e+03 mL, Q 5.74 mL/min, fu 0.49, Kp 1.87.
+Extracted — oxymorphone: CL 54.5 mL/min, V 1.19e+03 mL, Q 5.74 mL/min, fu 0.49, Kp 1.87.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of rec brain: this record has none, the second reading 11; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -167,7 +167,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.727 (8 of 11 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.727 | cross-check contradicted by a second reader: verdict disputed; agreement 0.727 (8 of 11 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_alpha | reference | skipped | 14.2 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | fail | 0.2333 | 1.045 | 4.477 | reported 14.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.2333 | 0.2522 | 1.081 | reported 14.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -189,6 +189,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

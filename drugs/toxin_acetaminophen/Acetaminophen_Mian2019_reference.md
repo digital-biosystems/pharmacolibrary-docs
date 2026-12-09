@@ -51,13 +51,13 @@ Mian P, Valkenburg AJ, Allegaert K, Koch BCP, Breatnach CV, Knibbe CAJ et al. Po
 
 ### Reviewer guidance
 
-**The acetaminophen model lacks simulated output, leaving the extracted pharmacokinetic parameters unverifiable and the metabolite structure disputed.**
+**The model was built but has not been simulated yet; x1_cross_check.**
 
-The record lists total clearance of 0.96 L/h, distribution volume of 7.96 L, and absorption lag time of 5.3 min. A second reader disagreed on the metabolic pathway names and identified central and peripheral compartment volumes of 0.69 L and 3.80 L, which were missing from this record. These discrepancies prevent a definitive structural assessment of the model. Extracted — acetaminophen: CL 0.96 L/h, V 7.96 L, tlag 5.3 min.
+Extracted — acetaminophen: CL 0.96 L/h, V 7.96 L, tlag 5.3 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has acetaminophen → acetaminophen sulfate (metabolism); acetaminophen → acetaminophen glucuronide (metabolism); acetaminophen → acetaminophen cysteine (metabolism) …, the second reading acetaminophen → acetaminophen sulfate (formation); acetaminophen → acetaminophen glucuronide (formation); acetaminophen → acetaminophen oxidative metabolites (formation); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

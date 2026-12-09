@@ -14,15 +14,58 @@ Estradiol is an estrogen steroid hormone used to treat conditions such as premat
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q422416](https://www.wikidata.org/wiki/Q422416), [Wikipedia](https://en.wikipedia.org/wiki/Estradiol?oldid=1372589852) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| estradiol | parent | 272.382 | C18H24O2 | DrugBank | [5757](https://pubchem.ncbi.nlm.nih.gov/compound/5757) | Sier_2017 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_iv, venous, shbg_venous, complex…</sub> | [Sier_2017_nlmixr2lib_liverode_pbpk](drugs/drug_estradiol/Estradiol_Sier2017_nlmixr2lib_liverode_pbpk.md) | — | nonlinear / manual (no model) | 0 | Sier (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_iv, venous, shbg_venous, complex…</sub> | [↳ nlmixr2lib_pbpk](drugs/drug_estradiol/Estradiol_Sier2017_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Albin_2012_pubertal_growth_up_to_PHV](drugs/drug_estradiol/pd_Albin_2012_pubertal_growth_up_to_PHV.md) | pubertal growth up to PHV biomarker turnover ← estradiol | — | Albin AK et al., Estradiol and pubertal growth in girls, Hormone research in paediat… (2012) | [10.1159/000343076](https://doi.org/10.1159/000343076) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=estradiol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` downregulator/regulator/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` downregulator/regulator/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` downregulator/regulator/substrate, `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` downregulator/regulator/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `COMT` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `COMT` substrate, `CYP1A2` inhibitor/substrate, `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate, `SLCO1B1` inhibitor, `SLCO1B3` unknown, `UGT1A1` inducer/substrate, `UGT2B15` inducer | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate, `CYP1B1` substrate | DrugBank actor |
+| metabolism | skin | `CYP1B1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` inducer/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` downregulator/regulator/substrate, `SLC22A2` downregulator/inhibitor, `SLC22A8` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` downregulator/regulator/substrate, `ABCG2` inhibitor | DrugBank actor |
+| — | adipose tissue | `CYP19A1` product | DrugBank actor |
+| — | ovary | `CYP19A1` product | DrugBank actor |
+| — | testis | `CYP19A1` product | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCC10 (inhibitor), BECN1 (binder), CHRNA4 (binder), ESR1 (target), ESR2 (target), FABP2 (binder), GPER1 (binder), MT-ATP6 (inhibitor), NR1I2 (binder), SHBG (binder), SLC22A11 (inhibitor), SLCO1C1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +79,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:49 | 0:00 | 0/0/0 | 1/0/0 | 0/0/0 | 1,114/66 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 17:49 | 0:00 | 2/0/0 | 1/0/0 | 0/0/0 | 1,114/66 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 601 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

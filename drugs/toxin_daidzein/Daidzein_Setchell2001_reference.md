@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model was rejected because Daidzein is an unreachable orphan compartment and summary statistics from the abstract replaced fitted parameters.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Setchell2001_reference" status="rejected" stale="false" population="healthy women" measured-compound="Daidzein" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -51,11 +51,11 @@ Setchell KD, Brown NM, Desai P, Zimmer-Nechemias L, Wolfe BE, Brashear WT et al.
 
 ### Reviewer guidance
 
-**The model was rejected because Daidzein is an unreachable orphan compartment and summary statistics from the abstract replaced fitted parameters.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-The record indicates Daidzein lacks a path from the dose, as its precursors are linked by unknown parameters. This structural flaw renders the central compartment of the primary molecule unreachable. Additionally, the model relies on abstract-only summary statistics, such as a 161 L volume of distribution for Genistein, instead of individual parameter fits. Extracted — Genistein: V 161 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is daidzein's own; they describe Genistein. Extracted — Genistein: V 161 L.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

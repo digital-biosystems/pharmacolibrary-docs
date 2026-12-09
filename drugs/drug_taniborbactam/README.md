@@ -33,7 +33,8 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="in vitro" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.20).">in vitro</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q30 — no SI value to build from</sub> | [Fouad_2025_reference](drugs/drug_taniborbactam/Taniborbactam_Fouad2025_reference.md) | — | 1-compartment (no model) | 3 | Fouad A et al., Ex vivo assessment and simulation to gu…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00061-25](https://doi.org/10.1128/aac.00061-25) |
+| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.20).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates RRT_CRRT_EF…</sub> | [Fouad_2025_nlmixr2lib](drugs/drug_taniborbactam/Taniborbactam_Fouad2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Fouad A et al., Ex vivo assessment and simulation to gu…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00061-25](https://doi.org/10.1128/aac.00061-25) |
+| <span class="pk-rf" hidden data-species="in vitro" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.20).">in vitro</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q30 — no SI value to build from</sub> | [↳ reference](drugs/drug_taniborbactam/Taniborbactam_Fouad2025_reference.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Principe_2022_reference](drugs/drug_taniborbactam/Taniborbactam_Principe2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Principe L et al., Microbiological, Clinical, and PK/PD Fe…, Pharmaceuticals (Basel, Swi… (2022) | [10.3390/ph15040463](https://doi.org/10.3390/ph15040463) |
 
 ## Pharmacodynamics (PD)
@@ -54,13 +55,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:30 | 1:19 | 2/0/0 | 0/1/0 | 0/0/0 | 82,180/2,008 | einfracz / qwen3.8-27b | 12 | 0/10 | 12/0 | 0 |
+| 2026-10-22 10:30 | 1:19 | 3/0/0 | 0/1/0 | 0/0/0 | 82,180/2,008 | einfracz / qwen3.8-27b | 12 | 0/10 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 40 matched, 24 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

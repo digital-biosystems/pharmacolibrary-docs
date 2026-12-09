@@ -32,8 +32,17 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonker_2019_PAGE_MAP](drugs/drug_selepressin/pd_Jonker_2019_PAGE_MAP.md) | placebo-corrected change from baseline in mean arterial pressure ← selepressin · direct linear effect | — | Daniël M. Jonker et al., The impact of septic shock on the pharm…, PAGE (2019) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonker_2019_PAGE_norepinephrine_requirement](drugs/drug_selepressin/pd_Jonker_2019_PAGE_norepinephrine_requirement.md) | norepinephrine infusion rate ← selepressin · direct linear effect | — | Daniël M. Jonker et al., The impact of septic shock on the pharm…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Jonker_2019_PAGE_MAP](drugs/drug_selepressin/pd_Jonker_2019_PAGE_MAP.md) | placebo-corrected change from baseline in mean arterial pressure ← selepressin · direct linear effect | — | Daniël M. Jonker et al., The impact of septic shock on the pharm…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Jonker_2019_PAGE_norepinephrine_requirement](drugs/drug_selepressin/pd_Jonker_2019_PAGE_norepinephrine_requirement.md) | norepinephrine infusion rate ← selepressin · direct linear effect | — | Daniël M. Jonker et al., The impact of septic shock on the pharm…, PAGE (2019) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=selepressin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: AVPR1A (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

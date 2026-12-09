@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Pibrentasvir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pibrentasvir_Thakre2026_reference&quot;,&quot;label&quot;:&quot;Thakre_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pibrentasvir_Thakre2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Thakre_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pibrentasvir_Thakre2026_reference&quot;,&quot;label&quot;:&quot;Thakre_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Pibrentasvir
 
@@ -25,15 +25,22 @@ Pibrentasvir is a direct-acting antiviral used to treat hepatitis C. It is given
 
 ## Start here
 
-> **Thakre_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> pediatric patients ≥3 to &lt;18 years with chronic HCV infection, n = 126. [Run it in the simulator](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md?tab=Simulation) · [record](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md)
+> **Thakre_2026_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Chronic hepatitis C virus infection, genotypes 1-4 in the analysed patients (GT1 75.4%, GT2 4.0%, GT3 16.7%, GT4 4.0%); no cirrhosis; 3 patients (2.4%) HCV-HIV coinfected; 89.7% treatment naive., n = 126. [Run it in the simulator](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thakre_2026 · CL/F</text><circle cx="524.7" cy="30.0" r="4" fill="#ef6c00"><title>Thakre_2026 · CL/F: 90.42 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Thakre_2026 · CL/F</text><circle cx="524.7" cy="46.0" r="4" fill="#66bb6a"><title>Thakre_2026 · CL/F: 90.42 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_topology_template</sub> | [Thakre_2026_reference](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 (+2 cov.) | Thakre N et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Thakre_2026_nlmixr2lib](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Thakre N et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_topology_template</sub> | [↳ reference](drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 (+2 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -42,6 +49,23 @@ Pibrentasvir is a direct-acting antiviral used to treat hepatitis C. It is given
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Ng_2017_HCV_replication](drugs/drug_pibrentasvir/pd_Ng_2017_HCV_replication.md) | HCV replication in replicon cells (luciferase reporter activity) ← pibrentasvir · direct sigmoid Emax (Hill) effect | — | Ng TI et al., Antimicrobial agents and ch… (2017) | [10.1128/AAC.02558-16](https://doi.org/10.1128/AAC.02558-16) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oberoi_2020_QTcF](drugs/drug_pibrentasvir/pd_Oberoi_2020_QTcF.md) | time-matched, placebo-corrected, baseline-adjusted Fridericia-corrected QT interval ← pibrentasvir · direct linear effect | — | Oberoi RK et al., A Thorough QT Study of the Combination…, Clinical therapeutics (2020) | [10.1016/j.clinthera.2020.05.009](https://doi.org/10.1016/j.clinthera.2020.05.009) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Schnell_2018_EC50](drugs/drug_pibrentasvir/pd_Schnell_2018_EC50.md) | HCV replicon replication (luciferase reporter) inhibition by pibrentasvir in transient replicon assay ← pibrentasvir · direct sigmoid Emax (Hill) effect | — | Schnell G et al., Hepatitis C virus genetic diversity by…, PloS one (2018) | [10.1371/journal.pone.0205186](https://doi.org/10.1371/journal.pone.0205186) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pibrentasvir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +79,13 @@ Pibrentasvir is a direct-acting antiviral used to treat hepatitis C. It is given
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:42 | 0:04 | 1/0/0 | 3/0/0 | 0/0/0 | 3,942/180 | einfracz / qwen3.8-27b | 4 | 1/3 | 4/0 | 0 |
+| 2026-11-24 02:42 | 0:04 | 2/0/0 | 3/0/0 | 0/0/0 | 3,942/180 | einfracz / qwen3.8-27b | 4 | 1/3 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

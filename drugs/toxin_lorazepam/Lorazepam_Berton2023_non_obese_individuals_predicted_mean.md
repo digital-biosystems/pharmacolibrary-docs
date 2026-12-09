@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Lorazepam&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/&quot;},{&quot;label&quot;:&quot;Berton_2023 \u00b7 non_obese_individuals_predicted_mean&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lorazepam_Bianconi2022_reference&quot;,&quot;label&quot;:&quot;Bianconi_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Bianconi2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Cavallaro2026_reference&quot;,&quot;label&quot;:&quot;Cavallaro_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Cavallaro2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Chamberlain2012_reference&quot;,&quot;label&quot;:&quot;Chamberlain_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Chamberlain2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_non_obese_individuals_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_non_obese_individuals_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_non_obese_individuals_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_non_obese_individuals_predicted_mean&quot;,&quot;label&quot;:&quot;Berton_2023_non_obese_individuals_predicted_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_non_obese_individuals_predicted_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lorazepam_Berton2023_obese_individuals_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_obese_individuals_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_obese_individuals_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_obese_individuals_predicted_mean&quot;,&quot;label&quot;:&quot;Berton_2023_obese_individuals_predicted_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_obese_individuals_predicted_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_ratio_predicted_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_ratio_predicted_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_ratio_predicted_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_reference&quot;,&quot;label&quot;:&quot;Berton_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Caill1983_reference&quot;,&quot;label&quot;:&quot;Caill\u00e9_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Caill1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Greenblatt1981_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Greenblatt1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Greenblatt1983_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Greenblatt1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Healy2025_reference&quot;,&quot;label&quot;:&quot;Healy_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Healy2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Ochs1985_reference&quot;,&quot;label&quot;:&quot;Ochs_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Ochs1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Swart2004_reference&quot;,&quot;label&quot;:&quot;Swart_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Swart2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lorazepam_Chamberlain2012_reference&quot;,&quot;label&quot;:&quot;Chamberlain_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Chamberlain2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_non_obese_individuals_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_non_obese_individuals_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_non_obese_individuals_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_non_obese_individuals_predicted_mean&quot;,&quot;label&quot;:&quot;Berton_2023_non_obese_individuals_predicted_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_non_obese_individuals_predicted_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lorazepam_Berton2023_obese_individuals_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_obese_individuals_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_obese_individuals_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_obese_individuals_predicted_mean&quot;,&quot;label&quot;:&quot;Berton_2023_obese_individuals_predicted_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_obese_individuals_predicted_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_ratio_predicted_observed_mean&quot;,&quot;label&quot;:&quot;Berton_2023_ratio_predicted_observed_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_ratio_predicted_observed_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Berton2023_reference&quot;,&quot;label&quot;:&quot;Berton_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Berton2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Bianconi2022_reference&quot;,&quot;label&quot;:&quot;Bianconi_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Bianconi2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Caill1983_reference&quot;,&quot;label&quot;:&quot;Caill\u00e9_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Caill1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Cavallaro2026_reference&quot;,&quot;label&quot;:&quot;Cavallaro_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Cavallaro2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Greenblatt1981_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Greenblatt1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Greenblatt1983_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Greenblatt1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Healy2025_reference&quot;,&quot;label&quot;:&quot;Healy_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Healy2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Ochs1985_reference&quot;,&quot;label&quot;:&quot;Ochs_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Ochs1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lorazepam_Swart2004_reference&quot;,&quot;label&quot;:&quot;Swart_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_lorazepam/Lorazepam_Swart2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -142,97 +142,98 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 7.12e-05 | 0.9998 | 1.404e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.02e-05 | 0.9998 | 1.992e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.4e-05 | 0.9998 | 1.562e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4.27e-05 | 0.9998 | 2.341e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.7e-06 | 0.9998 | 2.702e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.3e-06 | 0.9998 | 3.03e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4.6e-06 | 0.9998 | 2.173e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.5e-06 | 0.9998 | 3.999e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.004613 | 0.9998 | 216.7 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00463 | 0.9998 | 215.9 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.002702 | 0.9998 | 370 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.008986 | 0.9998 | 111.3 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.001237 | 0.9998 | 808.2 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.07847 | 0.9998 | 12.74 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.002005 | 0.9998 | 498.6 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.006809 | 0.9998 | 146.8 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.577 | 0.9998 | 0.6338 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | skipped | 17236 | 0.9998 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.003112 | 0.9998 | 321.3 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.01143 | 0.9998 | 87.45 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.61e-05 | 0.9998 | 2.769e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4.07e-05 | 0.9998 | 2.456e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.1e-05 | 0.9998 | 3.225e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.95e-05 | 0.9998 | 3.389e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000547 | 0.9998 | 1828 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000485 | 0.9998 | 2061 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00041 | 0.9998 | 2438 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000296 | 0.9998 | 3378 | ng/mL→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 7.12e-05 | 0.9998 | 1.404e+04 | reported 71.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.02e-05 | 0.9998 | 1.992e+04 | reported 50.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.4e-05 | 0.9998 | 1.562e+04 | reported 64.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.27e-05 | 0.9998 | 2.341e+04 | reported 42.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.7e-06 | 0.9998 | 2.702e+05 | reported 3.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.3e-06 | 0.9998 | 3.03e+05 | reported 3.3 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.6e-06 | 0.9998 | 2.173e+05 | reported 4.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.5e-06 | 0.9998 | 3.999e+05 | reported 2.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.004613 | 0.9998 | 216.7 | reported 4613.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00463 | 0.9998 | 215.9 | reported 4630.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.002702 | 0.9998 | 370 | reported 2702.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.008986 | 0.9998 | 111.3 | reported 8986.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.001237 | 0.9998 | 808.2 | reported 1237.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.07847 | 0.9998 | 12.74 | reported 78470.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.002005 | 0.9998 | 498.6 | reported 2005.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.006809 | 0.9998 | 146.8 | reported 6809.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.577 | 0.9998 | 0.6338 | reported 1577465.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped | 1.724e+04 | 0.9998 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | fail | 0.003112 | 0.9998 | 321.3 | reported 3112.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.01143 | 0.9998 | 87.45 | reported 11432.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.61e-05 | 0.9998 | 2.769e+04 | reported 36.1 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.07e-05 | 0.9998 | 2.456e+04 | reported 40.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.1e-05 | 0.9998 | 3.225e+04 | reported 31.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.95e-05 | 0.9998 | 3.389e+04 | reported 29.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000547 | 0.9998 | 1828 | reported 547.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000485 | 0.9998 | 2061 | reported 485.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00041 | 0.9998 | 2438 | reported 410.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000296 | 0.9998 | 3378 | reported 296.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.94 | 0.9998 |  | unresolved concentration unit (exp 'fold change', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.65 | 0.9998 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.5 | 0.9998 |  | unresolved concentration unit (exp '% per BMI unit', sim 'kg/m3') |
-| T1_t_half_terminal | reference | fail | 2.5 | 242.5 | 96.99 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.1 | 242.5 | 115.5 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.8 | 242.5 | 50.51 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.9 | 242.5 | 41.1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.9 | 242.5 | 30.69 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.9 | 242.5 | 62.17 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.5 | 242.5 | 161.6 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.3 | 242.5 | 186.5 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.6 | 242.5 | 93.26 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.9 | 242.5 | 62.17 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.1 | 242.5 | 59.14 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.2 | 242.5 | 33.68 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.6 | 242.5 | 43.3 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.7 | 242.5 | 42.54 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.3 | 242.5 | 56.39 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.3 | 242.5 | 186.5 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.5 | 242.5 | 23.09 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1 | 242.5 | 2425 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.9 | 242.5 | 269.4 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1 | 242.5 | 2425 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.7 | 242.5 | 89.8 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.9 | 242.5 | 83.61 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.4 | 242.5 | 101 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.2 | 242.5 | 57.73 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.7 | 242.5 | 89.8 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.7 | 242.5 | 89.8 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.6 | 242.5 | 52.71 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.5 | 242.5 | 53.88 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 14.8 | 242.5 | 16.38 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 15.4 | 242.5 | 15.74 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 16.5 | 242.5 | 14.7 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 19.5 | 242.5 | 12.43 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.3 | 242.5 | 73.48 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5 | 242.5 | 48.49 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.2 | 242.5 | 39.11 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.2 | 242.5 | 75.77 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.9 | 242.5 | 62.17 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.9 | 242.5 | 49.48 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.1 | 242.5 | 39.75 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.9 | 242.5 | 127.6 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.2 | 242.5 | 1212 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.6 | 242.5 | 404.1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.3 | 242.5 | 808.2 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.3 | 242.5 | 105.4 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.5 | 242.5 | 96.99 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.3 | 242.5 | 73.48 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.2 | 242.5 | 75.77 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.4 | 242.5 | 71.31 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.2 | 242.5 | 75.77 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.4 | 242.5 | 55.11 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.3 | 242.5 | 56.39 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.5 | 242.5 | 96.99 | reported 2.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | reported 3.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | reported 3.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.1 | 242.5 | 115.5 | reported 2.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | reported 3.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.8 | 242.5 | 50.51 | reported 4.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.9 | 242.5 | 41.1 | reported 5.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.9 | 242.5 | 30.69 | reported 7.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.9 | 242.5 | 62.17 | reported 3.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | reported 3.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.5 | 242.5 | 161.6 | reported 1.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.3 | 242.5 | 186.5 | reported 1.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.6 | 242.5 | 93.26 | reported 2.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.9 | 242.5 | 62.17 | reported 3.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.1 | 242.5 | 59.14 | reported 4.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.2 | 242.5 | 33.68 | reported 7.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.6 | 242.5 | 43.3 | reported 5.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.7 | 242.5 | 42.54 | reported 5.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.3 | 242.5 | 56.39 | reported 4.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.3 | 242.5 | 186.5 | reported 1.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.5 | 242.5 | 23.09 | reported 10.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1 | 242.5 | 2425 | reported 0.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.9 | 242.5 | 269.4 | reported 0.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1 | 242.5 | 2425 | reported 0.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.7 | 242.5 | 89.8 | reported 2.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.9 | 242.5 | 83.61 | reported 2.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.4 | 242.5 | 101 | reported 2.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.2 | 242.5 | 57.73 | reported 4.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.7 | 242.5 | 89.8 | reported 2.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.7 | 242.5 | 89.8 | reported 2.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.6 | 242.5 | 52.71 | reported 4.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.5 | 242.5 | 53.88 | reported 4.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 14.8 | 242.5 | 16.38 | reported 14.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 15.4 | 242.5 | 15.74 | reported 15.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 16.5 | 242.5 | 14.7 | reported 16.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 19.5 | 242.5 | 12.43 | reported 19.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.3 | 242.5 | 73.48 | reported 3.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.8 | 242.5 | 63.81 | reported 3.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5 | 242.5 | 48.49 | reported 5.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.2 | 242.5 | 39.11 | reported 6.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.2 | 242.5 | 75.77 | reported 3.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.9 | 242.5 | 62.17 | reported 3.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.9 | 242.5 | 49.48 | reported 4.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.1 | 242.5 | 39.75 | reported 6.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.9 | 242.5 | 127.6 | reported 1.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.2 | 242.5 | 1212 | reported 0.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.6 | 242.5 | 404.1 | reported 0.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.3 | 242.5 | 808.2 | reported 0.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.3 | 242.5 | 105.4 | reported 2.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.5 | 242.5 | 96.99 | reported 2.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.3 | 242.5 | 73.48 | reported 3.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.2 | 242.5 | 75.77 | reported 3.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.4 | 242.5 | 71.31 | reported 3.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.2 | 242.5 | 75.77 | reported 3.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.4 | 242.5 | 55.11 | reported 4.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.3 | 242.5 | 56.39 | reported 4.3 h→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 1.49 | 242.5 |  | unresolved time unit 'predicted:observed ratio' |
 | T1_t_half_terminal | reference | skipped | 0.98 | 242.5 |  | unresolved time unit 'predicted:observed ratio' |
 | T1_t_half_terminal | reference | skipped | 1.05 | 242.5 |  | unresolved time unit 'fold change' |
-| T1_t_half_terminal | reference | fail | 1.29 | 242.5 | 188 | →SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.29 | 242.5 | 188 | reported 1.29 →SI vs simulated h |
 | T1_t_half_terminal | reference | skipped | 0.89 | 242.5 |  | unresolved time unit 'fold change' |
 | T1_t_half_terminal | reference | skipped | 1.7 | 242.5 |  | unresolved time unit 'fold change' |
 | T1_t_half_terminal | reference | skipped | 2.4 | 242.5 |  | unresolved time unit '% per BMI unit' |

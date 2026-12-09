@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07X&quot;,&quot;href&quot;:&quot;atc/N07X.md&quot;},{&quot;label&quot;:&quot;vutrisiran&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vutrisiran_Sten2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # vutrisiran
 
@@ -13,9 +14,29 @@ Vutrisiran is a small interfering RNA therapeutic used to treat hereditary trans
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q112620160](https://www.wikidata.org/wiki/Q112620160), [Wikipedia](https://en.wikipedia.org/wiki/Vutrisiran?oldid=1355822893) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Sten_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy volunteers, n = 48. [Run it in the simulator](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Sten_2023_nlmixr2lib](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten (2023) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vutrisiran).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` target | DrugBank actor |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: TTR (inhibitor), Transthyretin mRNA (antisense oligonucleotide).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +50,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:28 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,898/101 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
+| 2026-12-07 03:28 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 4,898/101 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

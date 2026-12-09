@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because AUC’s unit ug/L/h represents exposure, conflicting with the clearance unit requirement of L/h.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit ug/L/h ([mass] / [length] ** 3 / [time]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Triazolam" model-id="Triazolam_Chetty2014_reference" status="rejected" stale="false" population="healthy volunteers" measured-compound="Triazolam" parameterization="apparent" topology="1C"></div>
 
@@ -65,11 +65,11 @@ Chetty M, Rose RH, Abduljalil K, Patel N, Lu G, Cain T et al. Applications of li
 
 ### Reviewer guidance
 
-**The record was rejected because AUC’s unit ug/L/h represents exposure, conflicting with the clearance unit requirement of L/h.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit ug/L/h ([mass] / [length] ** 3 / [time]) vs [mass] * [time] / [length] ** 3.**
 
-The parameter labeled as clearance (CL/F) carries a value of 367 L/h, but the associated AUC parameter is recorded in ug/L/h. This dimension conflict indicates the clearance value was likely derived using AUC rather than dose, resulting in a dimensionally invalid parameter definition for the model structure. Extracted — triazolam: MW 346 g/mol, Kp 0.685, fu 0.039, Fab 1, kabs 3.67 1/h, Vss 0.57 L/kg, AUC 273 ug/L/h, tmax 1 h, … (+2).
+A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — triazolam: MW 346 g/mol, Kp 0.685, fu 0.039, Fab 1, kabs 3.67 1/h, Vss 0.57 L/kg, AUC 273 ug/L/h, tmax 1 h, … (+2).
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

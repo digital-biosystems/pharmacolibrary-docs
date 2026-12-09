@@ -1,0 +1,38 @@
+{
+ "dose_source": "WHO ATC DDD 150 mg oral (B06AC06)",
+ "model_id": "Berotralstat_Mathis2022_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.562573
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.3138888888888888e-05,
+  "F": 1.0,
+  "MM": 0.562573,
+  "Tlag": 1684.8000000000002,
+  "VdPerKg": 0.023571428571428573,
+  "Vdp2PerKg": 0.04870271428571429,
+  "VdpPerKg": 0.06194171428571428,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00015,
+  "k12": 3.7216666666666666e-05,
+  "k13": 1.2879166666666667e-06,
+  "k21": 3.7216666666666666e-05,
+  "k31": 1.2879166666666667e-06,
+  "ka": 0.0003111111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 10388.77755511022
+ },
+ "reference_peaks": {
+  "C_central": 7.056140899306231e-05
+ },
+ "stop_time": 518400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

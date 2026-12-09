@@ -24,6 +24,21 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Barra_2018_pain_associated_to_endometriosis](drugs/drug_dienogest/pd_Barra_2018_pain_associated_to_endometriosis.md) | pain associated to endometriosis ← dienogest · inhibition effect | — | Barra F et al., Current understanding on pharmacokineti…, Expert opinion on drug meta… (2018) | [10.1080/17425255.2018.1461840](https://doi.org/10.1080/17425255.2018.1461840) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jensen_2023_progestin_serum_concentrations](drugs/drug_dienogest/pd_Jensen_2023_progestin_serum_concentrations.md) | progestin serum concentrations ← dienogest · model not identified | — | Jensen JT et al., Development and validation of an expand…, Contraception (2023) | [10.1016/j.contraception.2023.110130](https://doi.org/10.1016/j.contraception.2023.110130) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gopalakrishnan_2011_PAGE_HS](drugs/drug_dienogest/pd_Gopalakrishnan_2011_PAGE_HS.md) | Hoogland Score ← dienogest · categorical (graded) response model | — | Sathej Gopalakrishnan et al., Population PK/PD evaluation of the effe…, PAGE (2011) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dienogest).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | prostate gland | `AR` target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: PGR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +52,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:42 | 8:06 | 0/0/0 | 2/0/0 | 0/0/0 | 639,487/3,823 | einfracz / qwen3.8-27b | 33 | 1/27 | 33/0 | 0 |
+| 2026-12-08 02:09 | 0:11 | 0/0/0 | 3/0/0 | 0/0/0 | 6,648/2,000 | einfracz / qwen3.8-27b | 33 | 1/27 | 33/0 | 0 |
 
 ## Coverage
 
@@ -48,15 +63,16 @@ _not available_
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Gopalakrishnan_2011_PAGE.pdf` | Sathej Gopalakrishnan et al., Population PK/PD evaluation of the effe…, PAGE (2011) | popPK | 9 |  |  | The paper describes a population PK model for dienogest in humans, but specific numeric estimates for clearance and volume of distribution are not provided in the text, only qualitative descriptions of variability. |
 | `Sasagawa_2008.pdf` | Sasagawa S et al., Dienogest is a selective progesterone r…, Steroids (2008) | pd | 5 | [10.1016/j.steroids.2007.10.003](https://doi.org/10.1016/j.steroids.2007.10.003) | [18061638](https://www.ncbi.nlm.nih.gov/pubmed/18061638) | metadata signals extractable PD data (EC50) |
 | `Rabe_2000.pdf` | Rabe T et al., Inhibition of skin 5 alpha-reductase by…, Gynecological endocrinology… (2000) | pd | 4 | [10.3109/09513590009167685](https://doi.org/10.3109/09513590009167685) | [11075290](https://www.ncbi.nlm.nih.gov/pubmed/11075290) | metadata signals extractable PD data (IC50) |
 | `Blode_2012.pdf` | Blode H et al., Evaluation of the effects of rifampicin…, Contraception (2012) | pgx | 7 | [10.1016/j.contraception.2012.01.010](https://doi.org/10.1016/j.contraception.2012.01.010) | [22445438](https://www.ncbi.nlm.nih.gov/pubmed/22445438) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 08:40 UTC</sub>
+<sub>queue written 2026-12-08 02:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -70,6 +86,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dahan_2026 | irrelevant | 0 | 0 | The paper is a narrative review of MIDD methodologies for analgesics and does not contain original pharmacokinetic data or specific disposition parameters for dienogest. |
 | PGx | Di_2013 | not_relevant | 0 | 0 | The paper reports the effects of an oral contraceptive on bone markers in a general population without analyzing the influence of any gene variant, genotype, or pharmacogenomic phenotype on these parameters. |
 | popPK | Gambigliani_2026 | irrelevant | 0 | 0 | The study is a retrospective cohort assessing pain response to hormonal therapy and contains no pharmacokinetic parameters or models for dienogest. |
+| popPK | Gopalakrishnan_2011_PAGE | relevant | 9 | 2 | The paper describes a population PK model for dienogest in humans, but specific numeric estimates for clearance and volume of distribution are not provided in the text, only qualitative descriptions of variability. |
 | popPK | Hanke_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and pharmacodynamics of iclepertin (a GlyT1 inhibitor), not dienogest. |
 | popPK | Hoeben_2026 | irrelevant | 0 | 0 | The paper studies the pharmacokinetics of Calaspargase Pegol (an asparaginase conjugate), not dienogest. |
 | popPK | Huang_2026 | irrelevant | 0 | 0 | The paper is a methodological evaluation of an automated PopPK modeling framework (nlmixr2auto) using 22 datasets of other drugs (e.g., bedaquiline, theophylline, imipenem); dienogest is not mentioned or studied. |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Record was rejected because it lacked kinetic parameters, containing only a 15.79 L liver volume for cis-permethrin.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Personne2021_gd20_aucobs" status="rejected" stale="false" population="Pregnant Sprague-Dawley rats" measured-compound="cis-" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,13 +55,13 @@ Personne S, Brochot C, Marcelo P, Corona A, Desmots S, Robidel F et al. Evaluati
 
 ### Reviewer guidance
 
-**Record was rejected because it lacked kinetic parameters, containing only a 15.79 L liver volume for cis-permethrin.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model structure defines a hepatic compartment with a volume of 15.79 L, but no clearance or rate constants are provided. A second reader identified missing values for brain partitioning, half-life, and transfer rates. The absence of these kinetic quantities prevents the model from describing elimination or distribution dynamics. Extracted — cis-: VH 15.8 L.
+None of the extracted parameters is permethrin's own; they describe cis-. Extracted — cis-: VH 15.8 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cis-, the second reading Permethrin; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

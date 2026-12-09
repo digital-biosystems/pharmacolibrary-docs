@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Droperidol_Foo2016_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.37942739999999997
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.1638888888888889e-05,
+  "F": 1.0,
+  "MM": 0.37942739999999997,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0010514285714285714,
+  "VdpPerKg": 0.00114,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.9861111111111114e-05,
+  "k21": 1.9861111111111114e-05,
+  "ka": 0.002777777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1234.518070649589
+ },
+ "reference_peaks": {
+  "C_central": 0.0009629355371080419
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

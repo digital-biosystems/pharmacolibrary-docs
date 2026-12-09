@@ -15,7 +15,10 @@ Obiltoxaximab is a monoclonal antibody medication used to treat exposure to anth
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Nagy_2017_nlmixr2lib](drugs/drug_obiltoxaximab/Obiltoxaximab_Nagy2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Nagy (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_survival](drugs/drug_obiltoxaximab/Obiltoxaximab_Nagy2017_nlmixr2lib_survival.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +32,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 14:42 | 0:59 | 0/0/0 | 0/0/0 | 0/0/0 | 15,134/750 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-10-07 14:42 | 0:59 | 2/0/0 | 0/0/0 | 0/0/0 | 15,134/750 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

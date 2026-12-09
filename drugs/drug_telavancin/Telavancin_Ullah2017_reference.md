@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> AUCt has no unit.
 
 <div class="pk-model-meta" hidden drug="telavancin" model-id="Telavancin_Ullah2017_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="telavancin" parameterization="mechanistic" topology="2C"></div>
 
@@ -53,9 +53,13 @@ Sami Ullah, Peter Matzneller, Markus Zeitlinger, Uwe Fuhr, Max Taubert. Populati
 
 ### Reviewer guidance
 
+**AUCt has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — telavancin: Bmax 81 mg/L, KD 9.36 mg/L, CL 1.44 L/h, Q 2.59 L/h, V 6.52 L, V2 6.08 L, AUCt 3.5e+03.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-24/mic].parameter_id`: this record has Q19, the second reading Q21; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -151,6 +155,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="tanezumab" model-id="Tanezumab_Shoji2021_reference" status="rejected" stale="false" population="adults with osteoarthritis or chronic low back pain" measured-compound="tanezumab" parameterization="mechanistic" topology="2C"></div>
 
@@ -51,9 +51,13 @@ Satoshi Shoji, Akiyuki Suzuki, Puneet Gaitonde, Peter Lockwood, Chun-Hua Cai, Sc
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tanezumab: CL 0.133 L/day, V1 2.6 L, V2 1.77 L, Km 31.2 μg/L, Fab 73.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

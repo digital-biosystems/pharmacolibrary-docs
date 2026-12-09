@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Memantine parameters Cmax, tmax, AUC, t1/2z, and CL/F incorrectly list units as mg/kg, rendering them dimensionally invalid for their respective kinetic definitions.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit mg/kg ([mass]) vs [mass] / [length] ** 3; Q56 unit mg/kg ([mass]) vs [time]; Q88 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Memantine" model-id="Memantine_Choi2018_po_memantine_5_mg_kg_cimetidine_50_mg_kg" status="rejected" stale="false" population="rats" measured-compound="Memantine" parameterization="apparent" topology="1C"></div>
 
@@ -60,11 +60,11 @@ Choi YA, Song IS, Choi MK. Pharmacokinetic Drug-Drug Interaction and Responsible
 
 ### Reviewer guidance
 
-**Memantine parameters Cmax, tmax, AUC, t1/2z, and CL/F incorrectly list units as mg/kg, rendering them dimensionally invalid for their respective kinetic definitions.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit mg/kg ([mass]) vs [mass] / [length] ** 3; Q56 unit mg/kg ([mass]) vs [time]; Q88 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.**
 
-The record assigns the mass-per-weight unit mg/kg to Cmax, tmax, AUC, terminal half-life, and oral clearance. These quantities require dimensions of concentration, time, concentration-time, time, and volume-per-time per weight, respectively. Consequently, the unit mismatches for tmax, AUC, and t1/2z failed dimensional consistency checks, and the non-convertible mg/kg unit prevented standard SI processing. Extracted — memantine: Cmax 487 mg/kg, tmax 0.5 mg/kg, AUC 2.39e+03 mg/kg, AUC∞ 2.44e+03 mg/kg, t1/2z 4.7 mg/kg, CL/F 39.1 mg/kg, V/F 10.9 L/kg, kabs 0.022 min−1.
+A reported unit could not be converted (Cmax, tmax, AUC and AUC∞), so that value has no SI equivalent. Extracted — memantine: Cmax 487 mg/kg, tmax 0.5 mg/kg, AUC 2.39e+03 mg/kg, AUC∞ 2.44e+03 mg/kg, t1/2z 4.7 mg/kg, CL/F 39.1 mg/kg, V/F 10.9 L/kg, kabs 0.022 min−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

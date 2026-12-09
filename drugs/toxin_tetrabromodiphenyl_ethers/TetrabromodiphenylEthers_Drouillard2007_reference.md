@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The tetrabromodiphenyl ether record relies on abstract-derived midpoint values for elimination parameters, including a terminal half-life of 25.15 days.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Tetrabromodiphenyl ethers" model-id="TetrabromodiphenylEthers_Drouillard2007_reference" status="needs_review" stale="false" population="juvenile American kestrels" measured-compound="Tetrabromodiphenyl ethers" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Drouillard KG, Fernie KJ, Letcher RJ, Shutt LJ, Whitehead M, Gebink W et al. Bio
 
 ### Reviewer guidance
 
-**The tetrabromodiphenyl ether record relies on abstract-derived midpoint values for elimination parameters, including a terminal half-life of 25.15 days.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The model was constructed solely from the abstract, meaning reported summary statistics replaced fitted parameters. This resulted in a terminal elimination rate constant of 12.7 per hour and a terminal half-life of 25.15 days. The elimination rate constant was originally presented only as a range, with the record storing just its midpoint value. Extracted — tetrabromodiphenyl ethers: kel 12.7 1/h, Ae 45.3 mg, t1/2z 25.1 d.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tetrabromodiphenyl ethers: kel 12.7 1/h, Ae 45.3 mg, t1/2z 25.1 d.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

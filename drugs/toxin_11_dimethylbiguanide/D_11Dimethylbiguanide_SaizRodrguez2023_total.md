@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Dose-normalized AUC and Cmax units are dimensionally invalid, containing mass cubed instead of mass, preventing SI conversion and parameter extraction.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng·h·kg/mL·mg ([mass] ** 3 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q174 unit ng·kg/mL·mg ([mass] ** 3 / [length] ** 3) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_SaizRodrguez2023_total" status="rejected" stale="false" population="healthy volunteers" measured-compound="Metformin" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Saiz-Rodríguez M, Ochoa D, Zubiaur P, Navares-Gómez M, Román M, Camargo-Maman
 
 ### Reviewer guidance
 
-**Dose-normalized AUC and Cmax units are dimensionally invalid, containing mass cubed instead of mass, preventing SI conversion and parameter extraction.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng·h·kg/mL·mg ([mass] ** 3 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q174 unit ng·kg/mL·mg ([mass] ** 3 / [length] ** 3) vs [mass] / [length] ** 3.**
 
-The units for dose-normalized AUC (ng·h·kg/mL·mg) and dose-normalized Cmax (ng·kg/mL·mg) are dimensionally inconsistent, representing mass cubed per volume rather than mass per volume. Consequently, these units could not be converted to SI. Without valid structural parameters, the record was rejected despite providing summary statistics like AUC and Cmax. Extracted — 11 dimethylbiguanide: AUC 1.32e+04 ng·h/mL, AUC/dose 966 ng·h·kg/mL·mg, Cmax 1.51e+03 ng/mL, Cmax/dose 110 ng·kg/mL·mg, tmax 4.3 h, t1/2z 4.2 h, V/F 6.34e+03 mL/kg, CL/F 1.01e+03 mL/h·kg.
+A reported unit could not be converted (AUC/dose and Cmax/dose), so that value has no SI equivalent. Extracted — 11 dimethylbiguanide: AUC 1.32e+04 ng·h/mL, AUC/dose 966 ng·h·kg/mL·mg, Cmax 1.51e+03 ng/mL, Cmax/dose 110 ng·kg/mL·mg, tmax 4.3 h, t1/2z 4.2 h, V/F 6.34e+03 mL/kg, CL/F 1.01e+03 mL/h·kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

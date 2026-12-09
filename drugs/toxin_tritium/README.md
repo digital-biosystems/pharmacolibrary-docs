@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Tritium&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tritium_Honecker1975_reference&quot;,&quot;label&quot;:&quot;Honecker_1975_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tritium/Tritium_Honecker1975_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tritium_Honecker1975_reference&quot;,&quot;label&quot;:&quot;Honecker_1975_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tritium/Tritium_Honecker1975_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Tritium
 
@@ -33,17 +33,11 @@ Isotopic compound composed of two tritium atoms.
 | Amphetamine | metabolite | 135.21 | C9H13N | PubChem | [3007](https://pubchem.ncbi.nlm.nih.gov/compound/3007) | Honecker_1975 |
 | p-hydroxyamphetamine | metabolite | 151.209 | C9H13NO | PubChem | [3651](https://pubchem.ncbi.nlm.nih.gov/compound/3651) | Honecker_1975 |
 
-## Start here
-
-> **Honecker_1975_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> young adult and old male rats. [Run it in the simulator](drugs/toxin_tritium/Tritium_Honecker1975_reference.md?tab=Simulation) · [record](drugs/toxin_tritium/Tritium_Honecker1975_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Honecker_1975_reference](drugs/toxin_tritium/Tritium_Honecker1975_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Honecker H et al., Kinetics and metabolism of amphetamine…, Naunyn-Schmiedeberg's archi… (1975) | [10.1007/BF00500043](https://doi.org/10.1007/BF00500043) |
+| <span class="pk-rf" hidden data-species="rat" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Honecker_1975_reference](drugs/toxin_tritium/Tritium_Honecker1975_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Honecker H et al., Kinetics and metabolism of amphetamine…, Naunyn-Schmiedeberg's archi… (1975) | [10.1007/BF00500043](https://doi.org/10.1007/BF00500043) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Palma_2007_reference](drugs/toxin_tritium/Tritium_Palma2007_reference.md) | — | 2-compartment (no model) | 3 | Palma E et al., Improved systemic pharmacokinetics, bio…, Journal of controlled relea… (2007) | [10.1016/j.jconrel.2007.03.016](https://doi.org/10.1016/j.jconrel.2007.03.016) |
 
 <details class="legend">
@@ -58,13 +52,13 @@ Isotopic compound composed of two tritium atoms.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-09 01:03 | 1:21:32 | 1/1/0 | 0/0/0 | 0/0/0 | 2,248,454/75,987 | einfracz / qwen3.8-27b | 204 | 85/86 | 110/94 | 0 |
+| 2026-11-09 01:03 | 1:21:32 | 0/2/0 | 0/0/0 | 0/0/0 | 2,248,454/75,987 | einfracz / qwen3.8-27b | 204 | 85/86 | 110/94 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1138 matched, 271 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

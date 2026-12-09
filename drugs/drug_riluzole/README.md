@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07X&quot;,&quot;href&quot;:&quot;atc/N07X.md&quot;},{&quot;label&quot;:&quot;riluzole&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riluzole_Nguyen2021_reference&quot;,&quot;label&quot;:&quot;Nguyen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhao_2016_FMP_blue_fluorescence&quot;,&quot;label&quot;:&quot;Zhao_2016 \u00b7 FMP blue fluorescence&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/pd_Zhao_2016_FMP_blue_fluorescence.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riluzole_Liu2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Liu_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_Liu2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riluzole_DelBene2012_reference&quot;,&quot;label&quot;:&quot;DelBene_2012_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_DelBene2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riluzole_Nguyen2021_reference&quot;,&quot;label&quot;:&quot;Nguyen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhao_2016_FMP_blue_fluorescence&quot;,&quot;label&quot;:&quot;Zhao_2016 \u00b7 FMP blue fluorescence&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/pd_Zhao_2016_FMP_blue_fluorescence.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # riluzole
 
@@ -21,17 +21,17 @@ Riluzole is a neuroprotective agent indicated for the treatment of amyotrophic l
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| riluzole | parent | 234.198 | C8H5F3N2OS | DrugBank | [5070](https://pubchem.ncbi.nlm.nih.gov/compound/5070) | Bruno_1997, Chow_2012, Nguyen_2021 |
+| riluzole | parent | 234.198 | C8H5F3N2OS | DrugBank | [5070](https://pubchem.ncbi.nlm.nih.gov/compound/5070) | Bruno_1997, Chow_2012, DelBene_2012_PAGE, Liu_2026, Nguyen_2021 |
 
 ## Start here
 
-> **Nguyen_2021_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults with acute spinal cord injury. [Run it in the simulator](drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md?tab=Simulation) · [record](drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md)
+> **Liu_2026_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adult volunteers. The model is intended by the authors for exposure prediction in patients with amyotrophic lateral sclerosis (ALS) without major organ dysfunction, but was not fitted to ALS-patient data., n = 72. [Run it in the simulator](drugs/drug_riluzole/Riluzole_Liu2026_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_riluzole/Riluzole_Liu2026_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bruno_1997 · CL</text><circle cx="438.8" cy="30.0" r="4" fill="#ef6c00"><title>Bruno_1997 · CL: 51.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Nguyen_2021 · CL/F</text><circle cx="433.1" cy="46.0" r="4" fill="#ef6c00"><title>Nguyen_2021 · CL/F: 49.5 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bruno_1997 · CL</text><circle cx="438.8" cy="30.0" r="4" fill="#ef6c00"><title>Bruno_1997 · CL: 51.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Nguyen_2021 · CL/F</text><circle cx="433.1" cy="46.0" r="4" fill="#ef6c00"><title>Nguyen_2021 · CL/F: 49.5 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">DelBene_2012_PAGE · CL/F</text><circle cx="450.5" cy="62.0" r="4" fill="#ef6c00"><title>DelBene_2012_PAGE · CL/F: 55.5 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Liu_2026 · CL/F</text><circle cx="479.1" cy="78.0" r="4" fill="#66bb6a"><title>Liu_2026 · CL/F: 67 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Nguyen_2021 · V/F</text><circle cx="451.1" cy="30.0" r="4" fill="#ef6c00"><title>Nguyen_2021 · V/F: 557.1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Liu_2026 · V1/F</text><circle cx="324.3" cy="46.0" r="4" fill="#66bb6a"><title>Liu_2026 · V1/F: 242 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,7 +39,9 @@ Riluzole is a neuroprotective agent indicated for the treatment of amyotrophic l
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Liu_2026_nlmixr2lib](drugs/drug_riluzole/Riluzole_Liu2026_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Liu (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Bruno_1997_reference](drugs/drug_riluzole/Riluzole_Bruno1997_reference.md) | — | 1-compartment (no model) | 2 | Bruno R et al., Population pharmacokinetics of riluzole…, Clinical pharmacology and t… (1997) | [10.1016/S0009-9236(97)90047-3](https://doi.org/10.1016/S0009-9236(97)90047-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [DelBene_2012_PAGE_reference](drugs/drug_riluzole/Riluzole_DelBene2012_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 | F. Del Bene et al., Population pharmacokinetic analysis in…, PAGE (2012) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub> | [Nguyen_2021_reference](drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Nguyen A et al., Longitudinal Impact of Acute Spinal Cor…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1876](https://doi.org/10.1002/jcph.1876) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Chow_2012_reference](drugs/drug_riluzole/Riluzole_Chow2012_reference.md) | — | 1-compartment (no model) | 6 | Chow DS et al., Pharmacology of riluzole in acute spina…, Journal of neurosurgery. Sp… (2012) | [10.3171/2012.5.AOSPINE12112](https://doi.org/10.3171/2012.5.AOSPINE12112) |
 
@@ -51,6 +53,23 @@ Riluzole is a neuroprotective agent indicated for the treatment of amyotrophic l
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Cai_2024_OS](drugs/drug_riluzole/pd_Cai_2024_OS.md) | overall survival (OS) ← riluzole · time-to-event model | — | Cai R et al., Accelerating drug development for amyot…, Orphanet journal of rare di… (2024) | [10.1186/s13023-024-03057-5](https://doi.org/10.1186/s13023-024-03057-5) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Feng_2025_MADRS](drugs/drug_riluzole/pd_Feng_2025_MADRS.md) | Change in MADRS score from baseline ← riluzole + SSRIs/SNRIs (oral regimen) · direct log-linear effect | model (no simulator) | Feng Y et al., Quantitative evaluation of multiple tre…, The international journal o… (2025) | [10.1093/ijnp/pyaf007](https://doi.org/10.1093/ijnp/pyaf007) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhao_2016_FMP_blue_fluorescence](drugs/drug_riluzole/pd_Zhao_2016_FMP_blue_fluorescence.md) | ATX (10 nM)-induced membrane depolarization (fluorescence, % of ATX response) ← riluzole · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Zhao F et al., Development of a Rapid Throughput Assay…, Marine drugs (2016) | [10.3390/md14020036](https://doi.org/10.3390/md14020036) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=riluzole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | testis | `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate | DrugBank actor |
+| excretion | liver | `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SCN11A (blocker), SCN5A (inhibitor), SLC7A11 (inducer).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,14 +83,24 @@ Riluzole is a neuroprotective agent indicated for the treatment of amyotrophic l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:20 | 0:06 | 2/1/0 | 4/0/0 | 0/0/0 | 3,716/155 | einfracz / qwen3.8-27b | 30 | 7/23 | 30/0 | 0 |
+| 2026-12-08 06:19 | 0:01 | 4/1/0 | 4/0/0 | 0/0/0 | 1,225/74 | einfracz / qwen3.8-27b | 30 | 7/23 | 30/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 181 matched, 118 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Desrochers_2018_ACoP.pdf` | Desrochers et al., Usefulness of Population Pharmacokineti… (2018) | popPK | 7 |  |  | The paper describes a population PK model for riluzole but does not report the specific numeric parameter values (CL, V, etc.) in the provided evidence, only qualitative model structure and BE simulation results. |
+
+<sub>queue written 2026-12-08 06:19 UTC</sub>
 
 ## Screened and excluded
 
@@ -121,6 +150,7 @@ Riluzole is a neuroprotective agent indicated for the treatment of amyotrophic l
 | PGx | Deffois_1996 | not_relevant | 0 | 0 | The paper investigates the direct pharmacological mechanism of sodium channel blockade in rat synaptosomes and does not report any human genetic variants or pharmacogenomic effects on riluzole's PK or PD. |
 | popPK | Dergai_2026 | irrelevant | 0 | 0 | The study is a proteomic biomarker discovery project in ALS patients, with no pharmacokinetic modeling or quantitative disposition parameters (CL, V, t1/2) for riluzole. |
 | PGx | Dergai_2026 | not_relevant | 0 | 0 | The paper focuses on proteomic biomarkers for ALS progression and notes a drug effect on a protein, but does not report a pharmacogenomic effect (gene variant influencing PK/PD). |
+| popPK | Desrochers_2018_ACoP | relevant | 7 | 2 | The paper describes a population PK model for riluzole but does not report the specific numeric parameter values (CL, V, etc.) in the provided evidence, only qualitative model structure and BE simulation results. |
 | popPK | Di_2023 | irrelevant | 1 | 0 | The paper is an in vitro-in vivo extrapolation (IVIVE) study focused on enzyme kinetics (CYP1A1 CLint) rather than reporting quantitative population pharmacokinetic parameters (CL, V, ka, t1/2) for riluzole. |
 | PGx | Di_2023 | not_relevant | 0 | 0 | The paper describes in vitro-in vivo extrapolation of CYP1A1 clearance using recombinant enzymes and does not report any gene variant or genotype effects on pharmacokinetic parameters. |
 | popPK | Digles_2024 | irrelevant | 0 | 0 | This is an in-vitro SLC transporter assay/tool-compound survey with no riluzole PK parameters or any riluzole disposition data. |
@@ -243,4 +273,4 @@ Riluzole is a neuroprotective agent indicated for the treatment of amyotrophic l
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Briluzole%5D&amp;body=Drug%3A%20riluzole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_riluzole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 04:04 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 01:33 UTC</sub>

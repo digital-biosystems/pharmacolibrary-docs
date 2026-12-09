@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 4.18, model 0.183).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 4.18, model 0.183); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Silveira2021_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="Rosuvastatin" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ Silveira AMR, Duarte GHB, Fernandes AMAP, Garcia PHD, Vieira NR, Antonio MA et a
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 4.18, model 0.183).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 4.18, model 0.183); t6_deviations.**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — rosuvastatin: t1/2z 15.1 h, CL 3.97 L/h, V 24.7 L, kabs 2.09 h−1.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -139,10 +139,11 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Rosuvastatin) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 19.53 | 0.9962 |  | unresolved concentration unit (exp 'ng ml−1', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 15.1 | 15.1 | 1 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4.18 | 0.1833 | 0.0439 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.1 | 15.1 | 1 | reported 15.1 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4.18 | 0.1833 | 0.0439 | reported 4.18 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

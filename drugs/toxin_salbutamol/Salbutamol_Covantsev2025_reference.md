@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record is rejected because the source paper does not model salbutamol, despite listing salbutamol clearance and volume parameters.
+> paper_subject_is_other_drug; t0_analyte_identity.
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Covantsev2025_reference" status="rejected" stale="false" population="unknown" measured-compound="salbutamol" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,13 +54,13 @@ Covantsev S, Poparcea D, Bumbu A, Ceasovschih A, Georgakopoulou VE, Spandidos DA
 
 ### Reviewer guidance
 
-**The record is rejected because the source paper does not model salbutamol, despite listing salbutamol clearance and volume parameters.**
+**paper_subject_is_other_drug; t0_analyte_identity.**
 
-The review identified the paper as describing a different drug, not salbutamol. Consequently, the extracted clearance of 5.4 l/h and volume of 0.81 l/kg do not apply to the intended molecule. A secondary reader also disputed specific parameter values, noting discrepancies in the record's numerical fields. Extracted — salbutamol: CL 5.4 l/h, V 0.81 l/kg.
+Extracted — salbutamol: CL 5.4 l/h, V 0.81 l/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q34: this record has none, the second reading 9.43; it also differs on 1 more field. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

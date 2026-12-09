@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;siltuximab&quot;,&quot;href&quot;:&quot;drugs/drug_siltuximab/&quot;},{&quot;label&quot;:&quot;Puchalski_2010 \u00b7 PD C-reactive protein&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Siltuximab_Nikanjam2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Nikanjam_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # C-reactive protein — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>

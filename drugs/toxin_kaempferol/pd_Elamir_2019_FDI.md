@@ -20,6 +20,10 @@
 
 **Model:** No model was generated from this record.
 
+> Concentrations of kaempferol-3-O-rutinoside (0.313–5.0 mg/mL) are associated with the Feeding Deterrence Index (FDI) of R. dominica via a two-parameter statistical model (e.g., Probit, Logit, or Cauchy link) that includes concentration and time as explanatory variables, rather than a mechanistic pharmacodynamic model with specific potency or rate parameters. The paper does not describe a biological mechanism (such as Emax, IC50, or effect compartment kinetics), but instead fits the data using generalized linear models where parameters 'a' (1.1801) and 'b' (1.4737) define the curve shape for kaempferol-3-O-rutinoside.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Elamir_2019`
 - **model family:** `categorical`
 - **driver:** `conc_no_pk`

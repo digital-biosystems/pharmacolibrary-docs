@@ -15,8 +15,9 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Deyme_2019_PAGE_maturation](drugs/drug_g_csf/pd_Deyme_2019_PAGE_maturation.md) | maturation ← G-CSF · direct Emax (saturable) effect | — | Laure Deyme et al., Optimizing FOLFIRINOX regimen in pancre…, PAGE (2019) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Deyme_2019_PAGE_proliferation](drugs/drug_g_csf/pd_Deyme_2019_PAGE_proliferation.md) | proliferation ← G-CSF · direct Emax (saturable) effect | — | Laure Deyme et al., Optimizing FOLFIRINOX regimen in pancre…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Deyme_2019_PAGE_maturation](drugs/drug_g_csf/pd_Deyme_2019_PAGE_maturation.md) | maturation ← G-CSF · direct Emax (saturable) effect | — | Laure Deyme et al., Optimizing FOLFIRINOX regimen in pancre…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Deyme_2019_PAGE_proliferation](drugs/drug_g_csf/pd_Deyme_2019_PAGE_proliferation.md) | proliferation ← G-CSF · direct Emax (saturable) effect | — | Laure Deyme et al., Optimizing FOLFIRINOX regimen in pancre…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Pigeolet_2009_PAGE_blood_neutrophil_count](drugs/drug_g_csf/pd_Pigeolet_2009_PAGE_blood_neutrophil_count.md) | blood neutrophil count ← G-CSF · disease-progression model | — | E. Pigeolet et al., Artefactual inflation of pharmacokineti…, PAGE (2009) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,7 +31,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:20 | 0:13 | 0/0/0 | 2/0/0 | 0/0/0 | 7,612/2,381 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:38 | 0:02 | 0/0/0 | 3/0/0 | 0/0/0 | 3,656/106 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -39,21 +40,14 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Deyme_2019_PAGE.pdf` | Laure Deyme et al., Optimizing FOLFIRINOX regimen in pancre…, PAGE (2019) | popPK | 5 |  |  | The paper models G-CSF PK/PD to optimize dosing, but specific G-CSF disposition parameters (CL, V) are fixed/referenced rather than estimated, and the reported numeric values are PD parameters (EC50, Emax) rather than PK parameters. |
-
-<sub>queue written 2026-12-07 14:20 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Deyme_2019_PAGE | relevant | 5 | 2 | The paper models G-CSF PK/PD to optimize dosing, but specific G-CSF disposition parameters (CL, V) are fixed/referenced rather than estimated, and the reported numeric values are PD parameters (EC50, Emax) rather than PK parameters. |
+| popPK | Irby_2018_ACoP | irrelevant | 1 | 0 | The study models the pharmacokinetics of melphalan and the pharmacodynamics of neutrophil counts, with G-CSF acting as a pharmacodynamic covariate rather than the subject of PK parameter estimation. |
+| popPK | Nock_2011_PAGE | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics and pharmacodynamics of chemotherapy agents (carboplatin, etoposide, thiotepa) to model myelosuppression, with G-CSF acting only as a co-administered supportive therapy rather than the subject drug. |
+| popPK | Pigeolet_2009_PAGE | relevant | 10 | 0 | The paper describes a population PK model for G-CSF, but specific numeric parameter values (CL, V, etc.) are not reported in the provided abstract text. |
 
 
 </details>

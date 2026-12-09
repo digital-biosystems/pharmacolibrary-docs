@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record is rejected because it contains only a urinary excretion fraction for risedronate, lacking essential pharmacokinetic parameters like half-life, clearance, or volume of distribution.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Risedronate" model-id="Risedronate_Kleinermans2022_formulation_4_h" status="rejected" stale="false" population="Healthy male and female participants" measured-compound="Risedronic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Kleinermans D, Joyson A, Wray H. An open-label randomized study of the relative 
 
 ### Reviewer guidance
 
-**The record is rejected because it contains only a urinary excretion fraction for risedronate, lacking essential pharmacokinetic parameters like half-life, clearance, or volume of distribution.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The single parameter provided is the amount of risedronate sodium excreted unchanged (0.108), which is an exposure outcome rather than a kinetic rate or volume parameter. The paper is identified as an exposure/outcome study, confirming the absence of half-life, rate constants, volume, or clearance data necessary for a compartmental model. Extracted — risedronate: Ae 0.108.
+Extracted — risedronate: Ae 0.108.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

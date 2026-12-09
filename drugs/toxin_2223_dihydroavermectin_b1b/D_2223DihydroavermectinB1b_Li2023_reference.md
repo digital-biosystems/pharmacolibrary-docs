@@ -131,15 +131,16 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=2223_dihydroavermectin_b1b) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=2223_dihydroavermectin_b1b) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict partial; agreement 0.917 (11 of 12 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.917 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -155,13 +156,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_modelica.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_modelica.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_fmi.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_matlab.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_matlab.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_matlab.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_matlab.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_matlab_simbio.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_sbml.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_cellml.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_sbml.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_cellml.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Li2023_reference/D_2223DihydroavermectinB1b_Li2023_reference_nlmixr2.zip" download>D_2223DihydroavermectinB1b_Li2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -183,7 +184,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.04258 | m3/kg |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

@@ -113,17 +113,18 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.0001163 | 0.9936 | 8544 | µg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.7e-05 | 0.9936 | 3.68e+04 | mg/L→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | fail | 4.9 | 1.703 | 0.3476 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 1.703 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.3 | 0.0481 | 0.037 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.8 | 0.0481 | 0.0267 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.0001163 | 0.9936 | 8544 | reported 116.3 µg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.7e-05 | 0.9936 | 3.68e+04 | reported 0.027 mg/L→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | fail | 4.9 | 1.701 | 0.3472 | reported 4.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 1.701 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.3 | 0.0481 | 0.037 | reported 1.3 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.8 | 0.0481 | 0.0267 | reported 1.8 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

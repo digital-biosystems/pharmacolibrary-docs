@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Sodium perchlorate&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/&quot;},{&quot;label&quot;:&quot;Kotzerke_1998 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Sodium perchlorate — `SodiumPerchlorate_Kotzerke1998_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-<div class="pk-model-meta" hidden drug="Sodium perchlorate" model-id="SodiumPerchlorate_Kotzerke1998_reference" status="simulated" stale="false" population="patients undergoing thyroid scintigraphy or endovascular brachytherapy" measured-compound="Pertechnetate (99Tcm) and Perrhenate (188Re)" parameterization="mechanistic" topology="retention"></div>
+> paper_subject_is_other_drug; t0_analyte_identity (+1 more).
+
+<div class="pk-model-meta" hidden drug="Sodium perchlorate" model-id="SodiumPerchlorate_Kotzerke1998_reference" status="rejected" stale="false" population="patients undergoing thyroid scintigraphy or endovascular brachytherapy" measured-compound="Pertechnetate (99Tcm) and Perrhenate (188Re)" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Kotzerke J, Fenchel S, Guhlmann A, Stabin M, Rentschler M, Knapp FF et al. Pharmacokinetics of 99Tcm-pertechnetate and 188Re-perrhenate after oral administration of perchlorate: option for subsequent care after the use of liquid 188Re in a balloon catheter. Nuclear medicine communications 19(8):795–801 (1998).
@@ -27,6 +29,8 @@ Kotzerke J, Fenchel S, Guhlmann A, Stabin M, Rentschler M, Knapp FF et al. Pharm
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_pertechnetate_99tcm_and_perrhenate_188re"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Kotzerke J, Fenchel S, Guhlmann A, Stabin M, Rentschler M, Knapp FF et al. Pharm
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,11 +51,11 @@ Kotzerke J, Fenchel S, Guhlmann A, Stabin M, Rentschler M, Knapp FF et al. Pharm
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**paper_subject_is_other_drug; t0_analyte_identity (+1 more).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is sodium perchlorate's own; they describe Pertechnetate (99Tcm) and Perrhenate (188Re).
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is sodium perchlorate's own; they describe Pertechnetate (99Tcm) and Perrhenate (188Re). Extracted — Pertechnetate (99Tcm) and Perrhenate (188Re): t1/2z 8 min.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -104,12 +108,13 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 | check | status | expected | obtained | note |
 |---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity | fail | sodium_perchlorate (or metabolite) | paper about another drug | paper subject is not sodium_perchlorate: the screen says the paper does not model this drug: The paper reports quantitative kinetic parameters for perchlorate (washout half-life in thyroid) and its effect on pertechnetate/perrhenate |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_output_variable | pass | retainedFraction (measured=Pertechnetate (99Tcm) and Perrhenate (188Re)) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -121,57 +126,9 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference/SodiumPerchlorate_Kotzerke1998_reference_modelica.zip" download>SodiumPerchlorate_Kotzerke1998_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference/SodiumPerchlorate_Kotzerke1998_reference_fmi.zip" download>SodiumPerchlorate_Kotzerke1998_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference/SodiumPerchlorate_Kotzerke1998_reference_matlab.zip" download>SodiumPerchlorate_Kotzerke1998_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference/SodiumPerchlorate_Kotzerke1998_reference_sbml.zip" download>SodiumPerchlorate_Kotzerke1998_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference/SodiumPerchlorate_Kotzerke1998_reference_cellml.zip" download>SodiumPerchlorate_Kotzerke1998_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 480 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Kotzerke J, Fenchel S, Guhlmann A, Stabin M, Rentschler M, Knapp FF et al. Pharmacokinetics of 99Tcm-pertechnetate and 188Re-perrhenate after oral administration of perchlorate: option for subsequent care after the use of liquid 188Re in a balloon catheter. Nuclear medicine communications 19(8):795–801 (1998). [doi:10.1097/00006231-199808000-00011](https://doi.org/10.1097/00006231-199808000-00011)
-
-**This record:** Pharmacolibrary, model `SodiumPerchlorate_Kotzerke1998_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference>
-
-```bibtex
-@misc{pharmacolibrary_SodiumPerchlorateKotzerke1998reference,
-  title  = {{Pharmacolibrary model SodiumPerchlorate_Kotzerke1998_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference},
-  note   = {Parameters from doi:10.1097/00006231-199808000-00011},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

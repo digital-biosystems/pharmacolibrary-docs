@@ -1,0 +1,38 @@
+{
+ "dose_source": "library default",
+ "model_id": "Tipifarnib_PerezRuixo2002_reference",
+ "molar_masses": {
+  "C_central": 0.489396
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.277777777777778e-06,
+  "F": 0.35,
+  "MM": 0.489396,
+  "Tlag": 288.0,
+  "VdPerKg": 0.0009485714285714286,
+  "Vdp2PerKg": 0.0003942857142857143,
+  "VdpPerKg": 0.0015,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.694444444444446e-07,
+  "k13": 5.75e-06,
+  "k21": 9.694444444444446e-07,
+  "k31": 5.75e-06,
+  "ka": 0.0003361111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5063.512933803389
+ },
+ "reference_peaks": {
+  "C_central": 0.0002623952034962022
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

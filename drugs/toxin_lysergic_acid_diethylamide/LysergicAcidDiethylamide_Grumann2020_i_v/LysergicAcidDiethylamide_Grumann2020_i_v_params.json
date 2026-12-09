@@ -12,6 +12,26 @@
  "paper_doses_mg": [
   0.1
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Grumann_2020:results_prose",
+    "value_si": 3.7e-06
+   },
+   {
+    "source": "Grumann_2020:results_prose",
+    "value_si": 2.2999999999999996e-06
+   },
+   {
+    "source": "Grumann_2020:results_prose",
+    "value_si": 2.6e-06
+   },
+   {
+    "source": "Grumann_2020:results_prose",
+    "value_si": 1.8e-06
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.32344,

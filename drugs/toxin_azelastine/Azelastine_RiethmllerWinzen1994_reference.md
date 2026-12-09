@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected due to unit errors for azelastine's AUC (h/ml) and volume (mL), and an implausible 6.51-day absorption lag time.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit h/ml ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Azelastine" model-id="Azelastine_RiethmllerWinzen1994_reference" status="rejected" stale="false" population="healthy subjects" measured-compound="Azelastine" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Riethmüller-Winzen H, Peter G, Büker KM, Romeis P, Borbe HO. Tolerability, pha
 
 ### Reviewer guidance
 
-**The record was rejected due to unit errors for azelastine's AUC (h/ml) and volume (mL), and an implausible 6.51-day absorption lag time.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit h/ml ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The area under the curve is recorded with units of time per volume (h/ml) instead of mass per volume-time, while the volume of distribution is listed as 0.28 mL, a physiologically impossible magnitude for intravenous clearance calculations. Additionally, the absorption lag time is extracted as 6.51 days, which is inconsistent with the pharmacokinetics of azelastine in healthy subjects. These values stem from relying solely on the abstract, which forced summary statistics to substitute for a fitted model. Extracted — azelastine: AUC∞ 47.3 h/ml, Cmax 1.5 mg/L, V 0.28 mL, kabs 100 h−1, tlag 6.51 days.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — azelastine: AUC∞ 47.3 h/ml, Cmax 1.5 mg/L, V 0.28 mL, kabs 100 h−1, tlag 6.51 days.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

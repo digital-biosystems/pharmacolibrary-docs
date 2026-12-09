@@ -5,11 +5,11 @@
 
 # cobimetinib — `Cobimetinib_Duong2026_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:01 UTC (Needs review), but the paper was screened again on 2026-10-06 22:54 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states int_tumor, cumhaz.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states int_tumor, cumhaz.
 
-<div class="pk-model-meta" hidden drug="cobimetinib" model-id="Cobimetinib_Duong2026_nlmixr2lib" status="needs_review" stale="true" population="in silico tumor-cell populations" measured-compound="cobimetinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="cobimetinib" model-id="Cobimetinib_Duong2026_nlmixr2lib" status="needs_review" stale="false" population="in silico tumor-cell populations" measured-compound="cobimetinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Duong NH, Do TN, Nguyen TT, Phan KQ, Nguyen LT. Cellular Heterogeneity in Drug Uptake Amplifies Pharmacodynamic Variability: A Stochastic PK-PD Analysis. CPT: pharmacometrics & systems pharmacology 15(6):e70282 (2026).
@@ -37,7 +37,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

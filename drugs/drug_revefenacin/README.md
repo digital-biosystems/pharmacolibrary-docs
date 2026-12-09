@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03B&quot;,&quot;href&quot;:&quot;atc/R03B.md&quot;},{&quot;label&quot;:&quot;revefenacin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Revefenacin_Lo2021_reference&quot;,&quot;label&quot;:&quot;Lo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Revefenacin_Lo2021_reference&quot;,&quot;label&quot;:&quot;Lo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Revefenacin_Lo2018_reference&quot;,&quot;label&quot;:&quot;Lo_2018_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_revefenacin/Revefenacin_Lo2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # revefenacin
 
@@ -21,7 +21,7 @@ Revefenacin is an inhaled anticholinergic medication used to treat chronic obstr
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| revefenacin | parent | 597.76 | C35H43N5O4 | DrugBank | [11753673](https://pubchem.ncbi.nlm.nih.gov/compound/11753673) | Lo_2021 |
+| revefenacin | parent | 597.76 | C35H43N5O4 | DrugBank | [11753673](https://pubchem.ncbi.nlm.nih.gov/compound/11753673) | Lo_2018_ACoP, Lo_2021 |
 | THRX-195518 | metabolite | 598.744 | C35H42N4O5 | PubChem | [57459433](https://pubchem.ncbi.nlm.nih.gov/compound/57459433) | Lo_2021 |
 
 ## Start here
@@ -36,6 +36,7 @@ Revefenacin is an inhaled anticholinergic medication used to treat chronic obstr
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_thrx195518, peripheral1_thrx19…</sub> | [Lo_2021_nlmixr2lib](drugs/drug_revefenacin/Revefenacin_Lo2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lo A et al., Population Pharmacokinetics of Revefena…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00938-3](https://doi.org/10.1007/s40262-020-00938-3) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_param_coverage</sub><br><sub>blocking: T3_metabolite_built[THRX-195518]</sub> | [↳ reference](drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md) | ▶ model + simulator | parent 2-cmt + 1 metabolite (1-cmt) | 7 (+1 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Lo_2018_ACoP_reference](drugs/drug_revefenacin/Revefenacin_Lo2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Arthur Lo et al., Sequential Modeling of the Population P… (2018) | — |
 
 ## ADME sites
 
@@ -70,18 +71,28 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 09:23 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 3,135/32 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
+| 2026-12-08 06:16 | 0:49 | 2/1/0 | 0/0/0 | 0/0/0 | 9,441/5,760 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 7 matched, 7 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Lo_2018_ACoP.pdf` | Arthur Lo et al., Sequential Modeling of the Population P… (2018) | popPK | 10 |  |  | The paper reports a population PK model for revefenacin with specific numeric values for apparent clearance (668 L/hr) and volume of distribution (867 L). |
+
+<sub>queue written 2026-12-08 06:15 UTC</sub>
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brevefenacin%5D&amp;body=Drug%3A%20revefenacin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_revefenacin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 14:28 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:15 UTC</sub>

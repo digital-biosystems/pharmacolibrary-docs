@@ -20,20 +20,42 @@ Fingolimod is an immunomodulating medication and sphingosine-1-phosphate recepto
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| fingolimod | parent | 307.471 | C19H33NO2 | DrugBank | [107970](https://pubchem.ncbi.nlm.nih.gov/compound/107970) | Tsiros_2025_PAGE_2 |
+| fingolimod | parent | 307.471 | C19H33NO2 | DrugBank | [107970](https://pubchem.ncbi.nlm.nih.gov/compound/107970) | Lee_2013, Tsiros_2025_PAGE_2 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Lee_2013_nlmixr2lib_arr](drugs/drug_fingolimod/Fingolimod_Lee2013_nlmixr2lib_arr.md) | — | nonlinear / manual (no model) | 0 | Lee JY et al., Use of a biomarker in exposure-response…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.44](https://doi.org/10.1038/psp.2013.44) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_lymphocytes](drugs/drug_fingolimod/Fingolimod_Lee2013_nlmixr2lib_lymphocytes.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tsiros_2025_PAGE_2_reference](drugs/drug_fingolimod/Fingolimod_Tsiros2025_reference.md) | — | 1-compartment (no model) | 0 | Periklis Tsiros et al., Semi-Mechanistic Pharmacokinetic Model…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Snelder_2013_PAGE_TPR](drugs/drug_fingolimod/pd_Snelder_2013_PAGE_TPR.md) | Total Peripheral Resistance ← fingolimod · indirect response — drug inhibits the loss of Total Peripheral Resistance | — | N. Snelder et al., Mechanism-based PKPD modeling of cardio…, PAGE (2013) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Singh_2026_PAGE_ALC](drugs/drug_fingolimod/pd_Singh_2026_PAGE_ALC.md) | absolute lymphocyte counts ← fingolimod · direct Emax (saturable) effect | — | Tarini Singh et al., USING PKPD MODELLING AND EXTERNAL EVIDE…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Lee_2013_peripheral_lymphocyte_counts_at_SS](drugs/drug_fingolimod/pd_Lee_2013_peripheral_lymphocyte_counts_at_SS.md) | peripheral lymphocyte counts at SS ← fingolimod phosphate · direct sigmoid Emax (Hill) effect | — | Lee JY et al., Use of a biomarker in exposure-response…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.44](https://doi.org/10.1038/psp.2013.44) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fingolimod).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCC1` inducer/inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` inducer/inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP4F2` inducer/substrate | DrugBank actor |
+| metabolism | liver | `CYP2E1` substrate, `CYP4F2` inducer/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DRD3 (target), HDAC1 (inhibitor), S1PR1 (modulator), S1PR3 (modulator), S1PR4 (modulator), S1PR5 (modulator), SLC1A2 (inducer), SLC1A3 (inducer), SPHK1 (inhibitor), SPHK1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,24 +69,14 @@ Fingolimod is an immunomodulating medication and sphingosine-1-phosphate recepto
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:15 | 0:03 | 0/1/0 | 1/1/0 | 0/0/0 | 4,529/296 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-08 03:27 | 0:03 | 2/1/0 | 2/1/0 | 0/0/0 | 3,846/292 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 15 matched, 15 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Thapar_2018_PAGE.pdf` | Mita M Thapar et al., Population pharmacokinetic and exposure…, PAGE (2018) | popPK | 10 |  |  | This is a population PK study of fingolimod (FTY720-P) in humans, but the specific numeric parameter estimates (CL, V) are not explicitly listed, only derived concentration impacts and covariate effects. |
-
-<sub>queue written 2026-12-07 16:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,6 +84,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Bakker_2026 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics and pharmacodynamics of TRV045, not fingolimod, which is only mentioned as a comparator/context for S1P modulation. |
 | popPK | David_2012 | irrelevant | 2 | 1 | The paper is a narrative review summarizing general PK properties (bioavailability, half-life) but does not report specific quantitative population PK parameter estimates (CL, V, Q) required for extraction. |
+| popPK | Gordon_2010_PAGE | irrelevant | 0 | 0 | The paper focuses on an exposure-response model for clinical endpoints (relapse/remission rates) rather than reporting quantitative pharmacokinetic disposition parameters (CL, V, ka) for fingolimod. |
 | popPK | Hersh_2024 | irrelevant | 0 | 0 | The study focuses on brain atrophy outcomes in multiple sclerosis using MRI and does not report pharmacokinetic parameters for fingolimod. |
 | popPK | Jin_2014 | irrelevant | 0 | 0 | The paper studies the S1P1 agonist Syl948, using fingolimod only as a comparative reference agent without reporting fingolimod PK parameters. |
 | popPK | Lee_2013 | irrelevant | 3 | 1 | This is a pharmacodynamic exposure-response analysis using fingolimod phosphate concentrations to predict clinical endpoints (relapse rate) and biomarker response (lymphocyte counts), but it does not report quantitative pharmacokinetic disposition parameters (CL, V, ka, etc.) for fingolimod. |
@@ -82,6 +95,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Rauma_2020 | irrelevant | 0 | 0 | The study reports lipid profile changes (pharmacodynamics/adverse effects) rather than pharmacokinetic parameters like clearance or volume for fingolimod. |
 | popPK | Rüger_2014 | irrelevant | 0 | 0 | The paper investigates the immunomodulatory effects and signaling pathways of fingolimod in immune cells (in vitro/mechanistic), not its pharmacokinetic disposition parameters (CL, V, ka, etc.). |
 | popPK | Singh_2026_PAGE | relevant | 9 | 0 | The paper describes a population PK model for fingolimod with specific covariates (CL, V, Q), but no numeric parameter values are provided in the abstract or text. |
+| popPK | Snelder_2013_PAGE | irrelevant | 2 | 0 | The paper focuses on a mechanism-based pharmacodynamic (PD) model for cardiovascular effects in rats and mentions PK data only as input information without reporting quantitative PK parameter values (CL, V, ka). |
 | popPK | Taylor_2012 | irrelevant | 5 | 0 | The paper describes a PK-PD modeling approach in rats for S1P(1) agonists but provides no quantitative fingolimod PK parameter values in the evidence. |
 | popPK | Thapar_2018_PAGE | relevant | 10 | 4 | This is a population PK study of fingolimod (FTY720-P) in humans, but the specific numeric parameter estimates (CL, V) are not explicitly listed, only derived concentration impacts and covariate effects. |
 | popPK | Valentine_2010 | irrelevant | 0 | 0 | The study focuses on the pharmacological characterization and mechanism of action of FTY720 analogues, reporting receptor binding affinities (EC50, Ki) rather than population pharmacokinetic parameters for fingolimod. |

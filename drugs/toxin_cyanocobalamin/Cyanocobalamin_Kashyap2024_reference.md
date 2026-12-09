@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Cyanocobalamin&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/&quot;},{&quot;label&quot;:&quot;Kashyap_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyanocobalamin_NavaOcampo2005_reference&quot;,&quot;label&quot;:&quot;Nava-Ocampo_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/Cyanocobalamin_NavaOcampo2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kashyap_2024_absolute_bioavailability&quot;,&quot;label&quot;:&quot;Kashyap_2024 \u00b7 absolute bioavailability&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_cyanocobalamin/pd_Kashyap_2024_absolute_bioavailability.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Record rejected: exposure paper lacking kinetic parameters for cyanocobalamin; reported 65% absolute bioavailability lacked SI unit conversion.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Cyanocobalamin" model-id="Cyanocobalamin_Kashyap2024_reference" status="rejected" stale="false" population="Healthy Indian adults" measured-compound="Methylcobalamin" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Kashyap S, Gowda P, Pasanna RM, Sivadas A, Sachdev HS, Kurpad AV et al. The Oral
 
 ### Reviewer guidance
 
-**Record rejected: exposure paper lacking kinetic parameters for cyanocobalamin; reported 65% absolute bioavailability lacked SI unit conversion.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model lacks kinetic parameters such as half-life, rate constants, volume, or clearance, identifying it as an exposure paper rather than a structural PK model. The absolute bioavailability of cyanocobalamin was reported as 65%, but this percentage unit could not be converted to a dimensionless fraction, leaving the parameter without a usable SI value. Extracted — cyanocobalamin: Fab 65 %.
+A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — cyanocobalamin: Fab 65 %.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

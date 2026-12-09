@@ -57,7 +57,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:13 | 0:00 | 2/4/0 | 1/0/0 | 0/0/0 | 1,190/67 | einfracz / qwen3.8-27b | 30 | 17/15 | 15/15 | 1 |
+| 2026-12-08 03:39 | 0:01 | 2/4/0 | 1/0/0 | 0/0/0 | 1,354/84 | einfracz / qwen3.8-27b | 30 | 17/15 | 15/15 | 1 |
 
 ## Coverage
 
@@ -65,6 +65,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 11  ·  **relevant:** 5
 - **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hardiansyah_2017_ACoP.pdf` | D. Hardiansyah et al., Two-Pore Minimal PBPK Model to Describe… (2017) | popPK | 5 |  |  | The study develops a mechanistic PBPK model for IgG disposition using palivizumab data, but does not report standard population pharmacokinetic parameters (e.g., clearance, volume) specifically for palivizumab in the provided text. |
+
+<sub>queue written 2026-12-08 03:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +93,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Gilbert_2017 | irrelevant | 0 | 0 | The study concerns VRC01 for HIV-1 prevention and does not report pharmacokinetic parameters for palivizumab. |
 | popPK | Griffin_2017 | irrelevant | 1 | 1 | The study investigates the pharmacokinetics of MEDI8897, a different RSV monoclonal antibody, with palivizumab serving only as a background comparator in the introduction without any quantitative PK data provided. |
 | popPK | Gutfraind_2015 | relevant | 8 | 2 | The study involves a mathematical modeling study of the pharmacokinetics of palivizumab, but specific quantitative parameter values (CL, V) are not provided in the extracted evidence text. |
+| popPK | Hardiansyah_2017_ACoP | irrelevant | 5 | 0 | The study develops a mechanistic PBPK model for IgG disposition using palivizumab data, but does not report standard population pharmacokinetic parameters (e.g., clearance, volume) specifically for palivizumab in the provided text. |
 | popPK | Hardiansyah_2018 | relevant | 7 | 2 | The study develops an mPBPK model for palivizumab in humans, but specific quantitative parameter values (like CL or V) for palivizumab are not explicitly listed in the provided text, being primarily discussed as validation results in supplementary figures or as derived from the general model parameters. |
 | popPK | Hirsch_2022 | irrelevant | 0 | 0 | The paper is a systematic review of monoclonal antibodies for SARS-CoV-2 prophylaxis and does not study palivizumab or report any pharmacokinetic parameters for it. |
 | popPK | Hodgson_2026 | irrelevant | 0 | 0 | The paper studies RSV antibody dynamics and correlates of protection, not the pharmacokinetics of palivizumab. |

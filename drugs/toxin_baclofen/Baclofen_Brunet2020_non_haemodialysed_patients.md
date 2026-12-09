@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Initial baclofen concentration was recorded as 1.75 mg/L, a dimension incompatible with the expected mass per time volume, leading to rejection.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit mg/L ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Baclofen" model-id="Baclofen_Brunet2020_non_haemodialysed_patients" status="rejected" stale="false" population="patients with severe self-poisoning by baclofen with normal kidney function" measured-compound="Baclofen" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,11 +52,11 @@ Brunet M, Léger M, Billat PA, Lelièvre B, Lerolle N, Boels D et al. Baclofen s
 
 ### Reviewer guidance
 
-**Initial baclofen concentration was recorded as 1.75 mg/L, a dimension incompatible with the expected mass per time volume, leading to rejection.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit mg/L ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The initial concentration parameter C0 is listed as 1.75 mg/L, which represents mass per volume. This unit conflicts with the required dimension for the structural parameter, which expects mass multiplied by time per volume. The system could not convert this incompatible unit to SI, preventing the model from proceeding. Extracted — baclofen: C0 1.75 mg/L, t1/2z 3.4 h, V 1 L/kg, kabs 1.64 1/h.
+A reported unit could not be converted (C0), so that value has no SI equivalent. Extracted — baclofen: C0 1.75 mg/L, t1/2z 3.4 h, V 1 L/kg, kabs 1.64 1/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

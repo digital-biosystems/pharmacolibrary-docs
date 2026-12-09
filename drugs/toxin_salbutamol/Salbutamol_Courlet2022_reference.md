@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Quarantined because clearance was left at default and the one-compartment structure conflicted with two-compartment parameters.
+> model_quarantined: core parameter(s) left to base-class default: Cl; peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Courlet2022_reference" status="model_quarantined" stale="false" population="individuals (studies in males)" measured-compound="Salbutamol, Nonsulfated urine salbutamol, Free-salbutamol" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,13 +58,13 @@ Courlet P, Buclin T, Biollaz J, Mazzoni I, Rabin O, Guidi M. Model-based meta-an
 
 ### Reviewer guidance
 
-**Quarantined because clearance was left at default and the one-compartment structure conflicted with two-compartment parameters.**
+**model_quarantined: core parameter(s) left to base-class default: Cl; peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21; t3_topology_template (+2 more).**
 
-The record specifies a one-compartment structure, yet includes peripheral compartment volume and inter-compartmental rate constants. The model builder defaulted the core clearance parameter and the peripheral rate constants instead of using explicit estimates. A second reader disagreed on the measured analyte list and the presence of a bioavailability logit parameter. Extracted — salbutamol: Fab 0.2, kabs 31.6 h−1, V3 205 L, kcomp 0.0468 h−1, CL 28 L h−1; Salbutamol, Nonsulfated urine salbutamol, Free-salbutamol: V 0.81 l/kg.
+Extracted — salbutamol: Fab 0.2, kabs 31.6 h−1, V3 205 L, kcomp 0.0468 h−1, CL 28 L h−1; Salbutamol, Nonsulfated urine salbutamol, Free-salbutamol: V 0.81 l/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Salbutamol, Nonsulfated urine salbutamol, Free-salbutamol, the second reading Salbutamol; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

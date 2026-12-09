@@ -20,7 +20,7 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| MRX-1320 (contezolid) | metabolite | 408.3 | C18H15F3N4O4 | PubChem | [25184541](https://pubchem.ncbi.nlm.nih.gov/compound/25184541) | Bulitta_2024 |
+| MRX-1320 (contezolid) | metabolite | 408.3 | C18H15F3N4O4 | PubChem | [25184541](https://pubchem.ncbi.nlm.nih.gov/compound/25184541) | Bulitta_2024, Wu_2026 |
 
 ## Parameters across studies
 
@@ -32,16 +32,17 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Bulitta_2024_reference](drugs/drug_contezolid/Contezolid_Bulitta2024_reference.md) | — | general linear (no model) | 3 | Bulitta JB et al., Population pharmacokinetic rationale fo…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01400-23](https://doi.org/10.1128/aac.01400-23) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Liu_2026_reference](drugs/drug_contezolid/Contezolid_Liu2026_reference.md) | — | 1-compartment (no model) | 2 | Liu T et al., Advances in Therapeutic Drug Monitoring…, Clinical interventions in a… (2026) | [10.2147/CIA.S587530](https://doi.org/10.2147/CIA.S587530) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="" data-sim="no"></span><span class="pk-badge pk-badge--neutral">None</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: </sub> | [Fu_2024_reference](drugs/drug_contezolid/Contezolid_Fu2024_reference.md) | — | — (no model) | 0 | Fu G et al., An insight into pharmacokinetics and do…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1396994](https://doi.org/10.3389/fphar.2024.1396994) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Rejected</sub><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wu_2026_reference](drugs/drug_contezolid/Contezolid_Wu2026_reference.md) | — | 1-compartment (no model) | 0 | Wu H et al., Evaluation of the clinical efficacy, sa…, Antimicrobial agents and ch… (2026) | [10.1128/aac.01033-25](https://doi.org/10.1128/aac.01033-25) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_iv, central_mrx1352, peripheral1…</sub> | [Bulitta_2024_nlmixr2lib](drugs/drug_contezolid/Contezolid_Bulitta2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bulitta JB et al., Population pharmacokinetic rationale fo…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01400-23](https://doi.org/10.1128/aac.01400-23) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ reference](drugs/drug_contezolid/Contezolid_Bulitta2024_reference.md) | — | general linear (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Liu_2026_reference](drugs/drug_contezolid/Contezolid_Liu2026_reference.md) | — | 1-compartment (no model) | 2 | Liu T et al., Advances in Therapeutic Drug Monitoring…, Clinical interventions in a… (2026) | [10.2147/CIA.S587530](https://doi.org/10.2147/CIA.S587530) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states elf</sub> | [Wu_2026_nlmixr2lib](drugs/drug_contezolid/Contezolid_Wu2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wu H et al., Evaluation of the clinical efficacy, sa…, Antimicrobial agents and ch… (2026) | [10.1128/aac.01033-25](https://doi.org/10.1128/aac.01033-25) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_contezolid/Contezolid_Wu2026_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wu_2020_QTcF](drugs/drug_contezolid/pd_Wu_2020_QTcF.md) | QTc (ΔQTcF interval) ← contezolid · direct linear effect | — | Wu J et al., Evaluation of the Effect of Contezolid…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.02158-19](https://doi.org/10.1128/AAC.02158-19) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Wu_2020_QTcF](drugs/drug_contezolid/pd_Wu_2020_QTcF.md) | QTc (ΔQTcF interval) ← contezolid · direct linear effect | — | Wu J et al., Evaluation of the Effect of Contezolid…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.02158-19](https://doi.org/10.1128/AAC.02158-19) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +56,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:21 | 2:46 | 2/1/1 | 1/0/0 | 0/0/0 | 137,220/11,267 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-10-22 10:21 | 2:46 | 4/1/0 | 1/0/0 | 0/0/0 | 137,220/11,267 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 48 matched, 37 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 4
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

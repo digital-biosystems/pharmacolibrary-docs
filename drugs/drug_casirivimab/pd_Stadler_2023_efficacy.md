@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J06B&quot;,&quot;href&quot;:&quot;atc/J06B.md&quot;},{&quot;label&quot;:&quot;Casirivimab&quot;,&quot;href&quot;:&quot;drugs/drug_casirivimab/&quot;},{&quot;label&quot;:&quot;Stadler_2023 \u00b7 PD Protection from symptomatic COVID-19 infection&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Casirivimab_Lin2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Lin_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_casirivimab/Casirivimab_Lin2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Protection from symptomatic COVID-19 infection — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>

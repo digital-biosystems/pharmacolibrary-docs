@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;selumetinib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Selumetinib_Tong2017_reference&quot;,&quot;label&quot;:&quot;Tong_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selumetinib/Selumetinib_Tong2017_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Selumetinib_Patel2018_reference&quot;,&quot;label&quot;:&quot;Patel_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selumetinib/Selumetinib_Patel2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Selumetinib_Tong2019_reference&quot;,&quot;label&quot;:&quot;Tong_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selumetinib/Selumetinib_Tong2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Selumetinib_Patel2018_reference&quot;,&quot;label&quot;:&quot;Patel_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selumetinib/Selumetinib_Patel2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Selumetinib_Tong2017_reference&quot;,&quot;label&quot;:&quot;Tong_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selumetinib/Selumetinib_Tong2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Selumetinib_Tong2019_reference&quot;,&quot;label&quot;:&quot;Tong_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selumetinib/Selumetinib_Tong2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # selumetinib
 
@@ -24,22 +24,16 @@ Selumetinib is a protein kinase inhibitor used to treat neurofibromatosis type I
 | selumetinib | parent | 457.68 | C17H15BrClFN4O3 | DrugBank | [10127622](https://pubchem.ncbi.nlm.nih.gov/compound/10127622) | Köllő_2026, Patel_2017, Patel_2018, Tong_2017_ACoP, Tong_2019 |
 | N-desmethyl-selumetinib (N-desmethyl selumetinib) | metabolite | 443.657 | C16H13BrClFN4O3 | PubChem | [10238358](https://pubchem.ncbi.nlm.nih.gov/compound/10238358) | Patel_2017, Tong_2017_ACoP |
 
-## Start here
-
-> **Tong_2017_ACoP_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> phase 1 subjects and patients with non-small cell lung cancer. [Run it in the simulator](drugs/drug_selumetinib/Selumetinib_Tong2017_reference.md?tab=Simulation) · [record](drugs/drug_selumetinib/Selumetinib_Tong2017_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tong_2017_ACoP_reference](drugs/drug_selumetinib/Selumetinib_Tong2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Xiao Tong et al., Population Pharmacokinetics and Pharmac… (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 100.0%…</sub> | [Köllő_2026_nlmixr2lib](drugs/drug_selumetinib/Selumetinib_Kll2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Köllő Z et al., A Nonparametric Population Pharmacokine…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70156](https://doi.org/10.1002/psp4.70156) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_selumetinib/Selumetinib_Kll2026_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ndmsel, peripheral1_ndmsel</sub> | [Patel_2017_nlmixr2lib](drugs/drug_selumetinib/Selumetinib_Patel2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Patel YT et al., Population Pharmacokinetics of Selumeti…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12175](https://doi.org/10.1002/psp4.12175) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_selumetinib/Selumetinib_Patel2017_reference.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Patel_2018_reference](drugs/drug_selumetinib/Selumetinib_Patel2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Patel P et al., Population pharmacokinetics of the MEK…, British journal of clinical… (2018) | [10.1111/bcp.13404](https://doi.org/10.1111/bcp.13404) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Tong_2017_ACoP_reference](drugs/drug_selumetinib/Selumetinib_Tong2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Xiao Tong et al., Population Pharmacokinetics and Pharmac… (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Tong_2019_reference](drugs/drug_selumetinib/Selumetinib_Tong2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Tong X et al., Population Pharmacokinetic and Exposure…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1295](https://doi.org/10.1002/jcph.1295) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zuo_2024_reference](drugs/drug_selumetinib/Selumetinib_Zuo2024_reference.md) | — | parent + metabolite (no model) | 0 | Zuo P et al., A Population Pharmacokinetic Assessment…, Clinical pharmacology in dr… (2024) | [10.1002/cpdd.1400](https://doi.org/10.1002/cpdd.1400) |
 
@@ -83,13 +77,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:48 | 0:00 | 3/5/0 | 1/0/0 | 0/0/0 | 2,608/30 | einfracz / qwen3.8-27b | 4 | 1/3 | 3/1 | 0 |
+| 2026-12-08 06:23 | 0:01 | 2/6/0 | 1/0/0 | 0/0/0 | 7,267/90 | einfracz / qwen3.8-27b | 4 | 1/3 | 3/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 11 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 2  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -98,9 +92,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tong_2017_ACoP.pdf` | Xiao Tong et al., Population Pharmacokinetics and Pharmac… (2017) | popPK | 10 |  |  | The paper is a population PK study for selumetinib reporting specific typical values for clearance (11.9 L/h) and central volume (32.1 L), but other detailed parameters are likely in the full text or supplementary materials not fully provided. |
+| `Poels_2018_ACoP.pdf` | Kamrine Poels et al., Individual Optimal Dosing of Osimertini… (2018) | popPK | 8 |  |  | The paper describes a population PK model for selumetinib in human patients, but no specific numeric parameter values are listed in the provided text. |
 
-<sub>queue written 2026-12-08 03:47 UTC</sub>
+<sub>queue written 2026-12-08 06:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +103,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Campagne_2021 | irrelevant | 2 | 0 | The paper is a narrative review that summarizes pharmacokinetic characteristics and mentions the development of population models, but it does not present original quantitative parameter values (CL, V, etc.) in the provided text. |
 | PGx | Campagne_2021 | not_relevant | 2 | 5 | The text mentions "Asian ethnicity" as a covariate for clearance but does not report specific genetic variants, genotypes, or a pharmacogenomic effect size. |
 | PGx | Patel_2018 | not_relevant | 0 | 0 | The study reports population pharmacokinetics and evaluates non-genetic covariates (e.g., race, weight, hepatic function, drug interactions) but does not investigate or report the impact of specific gene variants or genotypes on selumetinib PK. |
+| popPK | Poels_2018_ACoP | relevant | 8 | 0 | The paper describes a population PK model for selumetinib in human patients, but no specific numeric parameter values are listed in the provided text. |
 | popPK | Schalkwijk_2021 | irrelevant | 0 | 0 | The provided text contains only a structural diagram label and software metadata, with no quantitative pharmacokinetic parameters or study details for selumetinib. |
 | PGx | Schalkwijk_2021 | not_relevant | 0 | 0 | The text is a fragment containing chemical identifiers and software metadata, with no report of a pharmacogenomic effect on PK or PD parameters. |
 | PGx | Tong_2019 | not_relevant | 0 | 0 | The paper describes a population pharmacokinetic and exposure-response analysis but does not report any analysis of the impact of genetic variants or genotypes on the pharmacokinetic or pharmacodynamic parameters of selumetinib. |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 0.25, model 0.0481).
+> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (paper 0.25, model 0.0481) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Wu2024v2_lutps" status="needs_review" stale="false" population="rats" measured-compound="Apigenin" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Wu S, Wang ST, Chen GY, Hsu C, Chen YH, Tsai HY et al. Monophosphate Derivatives
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 0.25, model 0.0481).**
+**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (paper 0.25, model 0.0481) (+1 more).**
 
-Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — apigenin: t1/2z 17.2 min.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — apigenin: t1/2z 17.2 min.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -122,20 +122,20 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Apigenin) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 21.5 | 0.963 |  | unresolved concentration unit (exp 'fold higher', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 4 | 0.963 |  | unresolved concentration unit (exp 'fold higher', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 60 | 0.963 |  | unresolved concentration unit (exp 'min', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 49.1 | 0.963 |  | unresolved concentration unit (exp 'fold higher', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 6.4 | 0.963 |  | unresolved concentration unit (exp 'fold higher', sim 'kg/m3') |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 17.2 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 41.6 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 27.8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 43.8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 64.1 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 99.9 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | skipped |  | 0.287 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 0.2867 | 0.287 | 1.001 | reported 17.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.6933 | 0.287 | 0.4139 | reported 41.6 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.4633 | 0.287 | 0.6194 | reported 27.8 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.73 | 0.287 | 0.3931 | reported 43.8 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.068 | 0.287 | 0.2686 | reported 64.1 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.665 | 0.287 | 0.1724 | reported 99.9 min→SI vs simulated h |
 | T1_tmax | reference | fail | 0.25 | 0.0481 | 0.1924 | reported 0.25 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | reported 1.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | reported 1.0 h→SI vs simulated h |

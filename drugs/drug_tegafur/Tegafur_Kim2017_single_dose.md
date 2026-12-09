@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 2.6); the model does not reproduce the paper's terminal half-life (paper 2.3, model 2.24) (+4 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 2.6); the model does not reproduce the paper's terminal half-life (paper 2.3, model 2.23) (+4 more).
 
 <div class="pk-model-meta" hidden drug="tegafur" model-id="Tegafur_Kim2017_single_dose" status="rejected" stale="false" population="rats" measured-compound="tegafur" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -61,7 +61,7 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 2.6); the model does not reproduce the paper's terminal half-life (paper 2.3, model 2.24) (+4 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 2.6); the model does not reproduce the paper's terminal half-life (paper 2.3, model 2.23) (+4 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (Cmax, AUClast and AUC∞), so that value has no SI equivalent. Extracted — tegafur: tmax 1.3 h, Cmax 7.2e+03 ng/mL, AUClast 4.27e+04 ng·h/mL, AUC∞ 4.29e+04 ng·h/mL, CL/F 2.1 mL/min/kg, V/F 0.4 L/kg, AUC%ext 3.3.
 
@@ -186,9 +186,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T1_cmax | reference | skipped |  | 0.005691 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 72.6 | 0.005691 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 40.9 | 0.005691 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 2.3 | 2.236 | 0.9723 | reported 2.3 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.6 | 2.236 | 0.8601 | reported 2.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.2 | 2.236 | 1.863 | reported 1.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.3 | 2.233 | 0.9707 | reported 2.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.6 | 2.233 | 0.8587 | reported 2.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.2 | 2.233 | 1.86 | reported 1.2 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1.7 | 2.599 | 1.529 | reported 1.7 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.6 | 2.599 | 4.331 | reported 0.6 h→SI vs simulated h |
 | T1_tmax | reference | pass | 3.2 | 2.599 | 0.8121 | reported 3.2 h→SI vs simulated h |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record is rejected because the units for Cmax and AUCt are micrograms per milliliter instead of concentration, causing dimensional mismatches.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μ g/mL ([mass] ** 2 / [length] ** 3) vs [mass] / [length] ** 3; Q19 unit μ g∙hr./mL ([mass] ** 2 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Fenofibrate" model-id="Fenofibrate_Back2018_group_1" status="rejected" stale="false" population="healthy volunteers" measured-compound="Fenofibric acid" parameterization="apparent" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 
 ### Reviewer guidance
 
-**The record is rejected because the units for Cmax and AUCt are micrograms per milliliter instead of concentration, causing dimensional mismatches.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μ g/mL ([mass] ** 2 / [length] ** 3) vs [mass] / [length] ** 3; Q19 unit μ g∙hr./mL ([mass] ** 2 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The parameters Cmax and AUCt for the metabolite Fenofibric acid are reported with units of micrograms per milliliter. These units represent mass concentration squared and mass-time concentration, respectively, rather than the expected mass concentration or mass-time concentration dimensions. Consequently, the values 3.17 and 319.14 cannot be converted to standard SI units, preventing proper model integration. Extracted — fenofibrate: Cmax 3.17 μ g/mL, AUCt 319 μ g∙hr./mL, V1/F 12.9 L, kel 0.27 h− 1, tlag 8 hours.
+A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — fenofibrate: Cmax 3.17 μ g/mL, AUCt 319 μ g∙hr./mL, V1/F 12.9 L, kel 0.27 h− 1, tlag 8 hours.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

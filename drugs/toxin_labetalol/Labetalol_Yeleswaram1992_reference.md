@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> Record refused because absorption bioavailability (F) and lag time (Tlag) were left at library defaults rather than estimated from the abstract.
+> F use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Labetalol" model-id="Labetalol_Yeleswaram1992_reference" status="needs_review" stale="false" population="chronically instrumented pregnant sheep" measured-compound="Labetalol" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Yeleswaram K, Rurak DW, Hall C, Wright MR, Axelson JE. Pharmacokinetics and phar
 
 ### Reviewer guidance
 
-**Record refused because absorption bioavailability (F) and lag time (Tlag) were left at library defaults rather than estimated from the abstract.**
+**F use library defaults, not estimates from this paper; t6_deviations.**
 
-The model builder substituted library defaults for bioavailability (F) and absorption lag time (Tlag) because these parameters were not reported in the abstract. Since the record is abstract-only, these summary statistics cannot serve as a fitted model, making the default values unsupported by the data. This results in a need for review due to unreported model parameter defaults. Extracted — labetalol: CL 30.8 ml/min/kg, Vss 3.02 liters/kg, t1/2z 2.79 hr, Cmax 33.7 ng/ml, AUC ratio 14.4, V 4 L/kg, kabs 19.8 h−1.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — labetalol: CL 30.8 ml/min/kg, Vss 3.02 liters/kg, t1/2z 2.79 hr, Cmax 33.7 ng/ml, AUC ratio 14.4, V 4 L/kg, kabs 19.8 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -136,6 +136,7 @@ The model builder substituted library defaults for bioavailability (F) and absor
 | T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

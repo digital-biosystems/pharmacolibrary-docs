@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 0.183).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 0.183); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Fenofibrate" model-id="Fenofibrate_Younis2025_reference" status="needs_review" stale="false" population="Participants with mild hepatic impairment, healthy controls, or advanced fibrosis due to MAFLD" measured-compound="Fenofibric acid" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Younis IR, Weber EJ, Nelson C, Qin AR, Watkins TR, Othman AA. Pharmacokinetics a
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 0.183).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 0.183); t6_deviations.**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — fenofibrate: Cmax 2.72e+03 ng/mL, tmax 3 h, t1/2z 21.3 h, CL 1.1 mL/min/kg, tlag 8 hours.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -127,9 +127,10 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Fenofibric acid) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | pass | 18.3 | 21.3 | 1.164 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.5 | 0.1833 | 0.0733 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 18.3 | 21.3 | 1.164 | reported 18.3 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.5 | 0.1833 | 0.0733 | reported 2.5 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Apigenin’s CL/F of 225.0 L/h/kg and V/F of 2595.0 L/kg were rejected as implausibly large, consistent with a unit/scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Li2019_reference" status="rejected" stale="false" population="" measured-compound="apigenin" parameterization="apparent" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Li Y, Guang C, Zhao N, Feng X, Qiu F. LC-MS/MS Method for Simultaneous Determina
 
 ### Reviewer guidance
 
-**Apigenin’s CL/F of 225.0 L/h/kg and V/F of 2595.0 L/kg were rejected as implausibly large, consistent with a unit/scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record defines CL/F as total clearance after oral administration adjusted for bioavailability and gives 225.0 L/h/kg; it defines V/F as bioavailability-adjusted volume of distribution and gives 2595.0 L/kg. The review found the clearance and volume magnitudes physiologically implausible, attributing this to a unit/scale extraction error. Extracted — apigenin: CL/F 225 L/h/kg, V/F 2.6e+03 L/kg.
+Extracted — apigenin: CL/F 225 L/h/kg, V/F 2.6e+03 L/kg.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

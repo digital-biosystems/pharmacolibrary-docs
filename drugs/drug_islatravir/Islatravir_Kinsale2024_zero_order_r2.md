@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Islatravir&quot;,&quot;href&quot;:&quot;drugs/drug_islatravir/&quot;},{&quot;label&quot;:&quot;Kinsale_2024 \u00b7 zero_order_r2&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Islatravir_Kinsale2024_nlmixr2lib_rat&quot;,&quot;label&quot;:&quot;Kinsale_2024_nlmixr2lib_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 

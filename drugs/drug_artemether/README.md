@@ -21,7 +21,7 @@ Artemether belongs to the artemisinin class and treats malaria. It is given by m
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| artemether | parent | 298.375 | C16H26O5 | DrugBank | [68911](https://pubchem.ncbi.nlm.nih.gov/compound/68911) | Ding_2026, Hietala_2010, Hoglund_2015, Lohy_2018, Mosha_2014, Tarning_2012, Zaloumis_2012 |
+| artemether | parent | 298.375 | C16H26O5 | DrugBank | [68911](https://pubchem.ncbi.nlm.nih.gov/compound/68911) | Ding_2026, Ezzet_1998_PAGE, Hietala_2010, Hoglund_2015, Lohy_2018, Mosha_2014, Tarning_2012, Zaloumis_2012 |
 | artesunate | metabolite | 384.425 | C19H28O8 | PubChem | [6917864](https://pubchem.ncbi.nlm.nih.gov/compound/6917864) | Zaloumis_2012 |
 | desbutyl-lumefantrine | metabolite | 472.834 | C26H24Cl3NO | PubChem | [9934522](https://pubchem.ncbi.nlm.nih.gov/compound/9934522) | Hoglund_2015 |
 | desbutyllumefantrine | metabolite | — (mass units only) | — | — | — | — |
@@ -34,6 +34,7 @@ Artemether belongs to the artemisinin class and treats malaria. It is given by m
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, central_dihydroart</sub> | [Ding_2026_nlmixr2lib](drugs/drug_artemether/Artemether_Ding2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Ding J et al., Population pharmacokinetics of artemeth…, British journal of clinical… (2026) | [10.1002/bcp.70301](https://doi.org/10.1002/bcp.70301) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_artemether/Artemether_Ding2026_reference.md) | — | general linear (no model) | 25 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ezzet_1998_PAGE_reference](drugs/drug_artemether/Artemether_Ezzet1998_reference.md) | — | parent + metabolite (no model) | 1 | Farkad Ezzet, Population Pharmacokinetics And Therape…, PAGE (1998) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_dihydroart</sub> | [Hietala_2010_nlmixr2lib](drugs/drug_artemether/Artemether_Hietala2010_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hietala (2010) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_dihydroart, parasite_tinyrings…</sub> | [↳ nlmixr2lib_parasitemia](drugs/drug_artemether/Artemether_Hietala2010_nlmixr2lib_parasitemia.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, central_…</sub> | [Hoglund_2015_nlmixr2lib](drugs/drug_artemether/Artemether_Hoglund2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hoglund RM et al., Artemether-lumefantrine co-administrati…, British journal of clinical… (2015) | [10.1111/bcp.12529](https://doi.org/10.1111/bcp.12529) |
@@ -81,13 +82,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:00 | 0:02 | 9/2/0 | 8/0/0 | 0/0/0 | 2,250/154 | einfracz / qwen3.8-27b | 11 | 0/11 | 11/0 | 0 |
+| 2026-12-08 09:36 | 2:52 | 10/2/0 | 8/0/0 | 0/0/0 | 12,826/38,498 | einfracz / qwen3.8-27b | 11 | 0/11 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 74 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 11  ·  extracted 0  ·  needs review 9  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 12  ·  extracted 0  ·  needs review 10  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -96,9 +97,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `VanderWalt_2011_PAGE.pdf` | J-S van der Walt et al., The effect of nevirapine-based antiretr…, PAGE (2011) | popPK | 5 |  |  | The text reports specific numeric values for absorption parameters (mean transit time, transit compartments, IIV/IOV) and relative changes (66%, 87%) for artemether, but lacks explicit values for central clearance, volume of distribution, or the final population mean parameters for CL/V. |
+| `Ezzet_1998_PAGE.pdf` | Farkad Ezzet, Population Pharmacokinetics And Therape…, PAGE (1998) | popPK | 10 |  |  | The text explicitly reports quantitative PK parameters for artemether, including absorption half-life (1.9 h), terminal elimination half-life (0.84 h), and time to peak concentration (1.8 h), though specific values for clearance (CL) and volume are not numerically listed in this abstract. |
 
-<sub>queue written 2026-12-08 02:00 UTC</sub>
+<sub>queue written 2026-12-08 09:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +113,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Butler_2024_PAGE_2 | irrelevant | 0 | 0 | The study models drug partitioning into breast milk (M/P ratio) using physicochemical properties, but does not report pharmacokinetic disposition parameters (CL, V, ka) for artemether. |
 | popPK | Costa_2021 | irrelevant | 0 | 0 | This is an in-vitro virtual screening and molecular docking study identifying a novel compound with activity similar to artemether, not a pharmacokinetic study of artemether. |
 | PGx | Costa_2021 | not_relevant | 0 | 0 | The paper reports the discovery of a new antimalarial compound via virtual screening and in vitro activity, but contains no information regarding pharmacogenomics or genetic variants affecting artemether pharmacokinetics or pharmacodynamics. |
+| popPK | Elsherbiny_2006_PAGE | irrelevant | 2 | 0 | The study models the pharmacokinetics of S-mephenytoin (a probe drug) to quantify CYP induction by artemether; it does not report quantitative disposition parameters (CL, V, etc.) for artemether itself. |
+| PGx | Elsherbiny_2006_PAGE | not_relevant | 0 | 0 | The paper investigates how artemether affects the pharmacokinetics of a probe drug (S-mephenytoin), rather than how genetic variants affect the pharmacokinetics of artemether itself. |
 | popPK | Francis_2019_PAGE | relevant | 10 | 3 | The paper describes a population PK model for artemether and its metabolite, but only specific bioavailability percentages are provided in the text, while standard quantitative parameters (CL, V, Q, ka) are not explicitly listed. |
 | popPK | Francis_2020 | irrelevant | 1 | 0 | This is a population-PK meta-analysis of lumefantrine only; artemether is mentioned as the companion drug but no artemether (or DHA) disposition parameters are reported. |
 | popPK | Gendrot_2020 | irrelevant | 0 | 0 | In vitro SARS-CoV-2 study of antimalarials; artemether is only mentioned as a combination partner, with no PK disposition parameters for artemether reported. |
@@ -139,4 +142,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bartemether%5D&amp;body=Drug%3A%20artemether%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_artemether%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 05:52 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 09:34 UTC</sub>

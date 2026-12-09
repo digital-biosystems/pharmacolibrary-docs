@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Mepivacaine&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/&quot;},{&quot;label&quot;:&quot;Copeland_2008 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mepivacaine_Burm1997_reference&quot;,&quot;label&quot;:&quot;Burm_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Burm1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Copeland2008_reference&quot;,&quot;label&quot;:&quot;Copeland_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Mepivacaine_Duan2017_reference&quot;,&quot;label&quot;:&quot;Duan_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Duan2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Mather1991_reference&quot;,&quot;label&quot;:&quot;Mather_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Mather1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Simon2002_reference&quot;,&quot;label&quot;:&quot;Simon_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mepivacaine_Burm1997_reference&quot;,&quot;label&quot;:&quot;Burm_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Burm1997_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Copeland2008_reference&quot;,&quot;label&quot;:&quot;Copeland_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Mepivacaine_Duan2017_reference&quot;,&quot;label&quot;:&quot;Duan_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Duan2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Mather1991_reference&quot;,&quot;label&quot;:&quot;Mather_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Mather1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mepivacaine_Simon2002_reference&quot;,&quot;label&quot;:&quot;Simon_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_mepivacaine/Mepivacaine_Simon2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -50,7 +50,7 @@ Copeland SE, Ladd LA, Gu XQ, Mather LE. The effects of general anesthesia on who
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
@@ -110,10 +110,11 @@ Only the abstract was available, so reported summary statistics stand in for a f
 |---|---|---|---|---|
 | T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=Mepivacaine) | central.C | output must be the measured/analyte compartment |
+| T3_output_variable | pass | C_central (measured=Mepivacaine) | C_central | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -129,13 +130,13 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_modelica.zip" download>Mepivacaine_Copeland2008_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_modelica.zip" download>Mepivacaine_Copeland2008_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_fmi.zip" download>Mepivacaine_Copeland2008_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_matlab.zip" download>Mepivacaine_Copeland2008_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_matlab.zip" download>Mepivacaine_Copeland2008_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_matlab_simbio.zip" download>Mepivacaine_Copeland2008_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_sbml.zip" download>Mepivacaine_Copeland2008_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_cellml.zip" download>Mepivacaine_Copeland2008_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_sbml.zip" download>Mepivacaine_Copeland2008_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_cellml.zip" download>Mepivacaine_Copeland2008_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_mepivacaine/Mepivacaine_Copeland2008_reference/Mepivacaine_Copeland2008_reference_nlmixr2.zip" download>Mepivacaine_Copeland2008_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -155,7 +156,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 1.444e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0004714 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

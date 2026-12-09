@@ -27,6 +27,22 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">mouse</span> | [Wollin_2010_bronchodilatory_activity](drugs/drug_tiotropium/pd_Wollin_2010_bronchodilatory_activity.md) | bronchodilatory activity ← tiotropium · direct Emax (saturable) effect | — | Wollin L et al., Tiotropium bromide exerts anti-inflamma…, Pulmonary pharmacology & th… (2010) | [10.1016/j.pupt.2010.03.008](https://doi.org/10.1016/j.pupt.2010.03.008) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">mouse</span> | [Wollin_2010_pulmonary_neutrophilic_inflammation](drugs/drug_tiotropium/pd_Wollin_2010_pulmonary_neutrophilic_inflammation.md) | pulmonary neutrophilic inflammation ← tiotropium · direct Emax (saturable) effect | — | Wollin L et al., Tiotropium bromide exerts anti-inflamma…, Pulmonary pharmacology & th… (2010) | [10.1016/j.pupt.2010.03.008](https://doi.org/10.1016/j.pupt.2010.03.008) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tiotropium).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A4` substrate, `SLC22A5` substrate | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | `SLC22A4` substrate, `SLC22A5` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -39,7 +55,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:13 | 0:01 | 0/0/0 | 5/0/0 | 0/0/0 | 1,249/80 | einfracz / qwen3.8-27b | 28 | 1/27 | 27/1 | 0 |
+| 2026-12-07 21:47 | 0:01 | 0/0/0 | 5/0/0 | 0/0/0 | 1,158/76 | einfracz / qwen3.8-27b | 28 | 1/27 | 27/1 | 0 |
 
 ## Coverage
 
@@ -54,13 +70,13 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `ParraGuilln_2014_ACoP.pdf` | Z Parra-Guilln et al., Population Pharmacokinetic Analysis of… (2014) | popPK | 10 |  |  | The study is a population PK analysis of tiotropium in humans, but the specific central parameters (CL, V, Q) are not explicitly listed as numeric values in the text, only qualitative descriptors and absorption half-lives. |
+| `Weber_2015_PAGE.pdf` | Benjamin Weber et al., New Insights in the Pulmonary Fate of I…, PAGE (2015) | popPK | 9 |  |  | The study reports a quantitative PK model for tiotropium with specific parameter values (absorption half-life &gt;21h, pulmonary fraction 85%) in the text, but lacks detailed clearance/volume estimates. |
 | `Barton_2010.pdf` | Barton AK et al., Pharmacological studies of bronchial co…, Berliner und Munchener tier… (2010) | pd | 4 |  | [20496830](https://www.ncbi.nlm.nih.gov/pubmed/20496830) | metadata signals extractable PD data (EC50) |
 | `Calzetta_2017.pdf` | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | pd | 4 | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) | [28745522](https://www.ncbi.nlm.nih.gov/pubmed/28745522) | metadata signals extractable PD data (Emax) |
 | `Hegde_2014.pdf` | Hegde SS et al., Pharmacologic characterization of GSK-9…, The Journal of pharmacology… (2014) | pd | 4 | [10.1124/jpet.114.216861](https://doi.org/10.1124/jpet.114.216861) | [25100753](https://www.ncbi.nlm.nih.gov/pubmed/25100753) | metadata signals extractable PD data (EC50) |
 | `Keam_2004.pdf` | Keam SJ et al., Tiotropium bromide. A review of its use…, Treatments in respiratory m… (2004) | pgx | 7 | [10.2165/00151829-200403040-00005](https://doi.org/10.2165/00151829-200403040-00005) | [15350163](https://www.ncbi.nlm.nih.gov/pubmed/15350163) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-12-07 20:13 UTC</sub>
+<sub>queue written 2026-12-07 21:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,6 +144,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Taylor_2006 | irrelevant | 0 | 0 | The study focuses on the formulation and pharmacodynamics of ipratropium bromide, with tiotropium mentioned only as a clinical comparator for long-acting agents, and no PK parameters for tiotropium are reported. |
 | popPK | Trifilieff_2015 | relevant | 5 | 2 | Rat PK data for tiotropium were determined and used in an integrated model, but no numeric PK parameter values (CL, V, etc.) appear in the evidence, likely in supplementary material. |
 | popPK | Voskrebenzev_2026 | irrelevant | 0 | 0 | This is a lung MRI imaging study of tiotropium/olodaterol bronchodilator effects in COPD; no PK parameters (CL, V, ka, half-life, or population-PK model) for tiotropium are reported. |
+| popPK | Weber_2015_PAGE | relevant | 9 | 3 | The study reports a quantitative PK model for tiotropium with specific parameter values (absorption half-life &gt;21h, pulmonary fraction 85%) in the text, but lacks detailed clearance/volume estimates. |
 | popPK | Wilson_2018 | irrelevant | 0 | 0 | The paper describes a computational method (PathFX) for drug safety and efficacy phenotyping and does not contain any pharmacokinetic data for tiotropium. |
 | popPK | Wollin_2010 | irrelevant | 0 | 0 | The study investigates the anti-inflammatory and bronchodilatory efficacy of tiotropium in a mouse model, reporting pharmacodynamic endpoints (IC50, mediator levels) rather than pharmacokinetic disposition parameters (CL, V, t1/2). |
 | popPK | Zhang_2021 | irrelevant | 0 | 0 | This is a systematic review of clinical efficacy (FEV1) and safety for revefenacin, where tiotropium is used only as a comparator drug, and no pharmacokinetic parameters are reported. |

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03D&quot;,&quot;href&quot;:&quot;atc/R03D.md&quot;},{&quot;label&quot;:&quot;reslizumab&quot;,&quot;href&quot;:&quot;drugs/drug_reslizumab/&quot;},{&quot;label&quot;:&quot;Passarell_2020 \u00b7 PD Asthma Control Questionnaire&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Reslizumab_Haguet2026_reference&quot;,&quot;label&quot;:&quot;Haguet_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Asthma Control Questionnaire — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Desloratadine&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/&quot;},{&quot;label&quot;:&quot;Zhang_2021 \u00b7 mean_con_in_beagles_dl_tablet_10_mg_39&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desloratadine_Wang2015_reference&quot;,&quot;label&quot;:&quot;Wang_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Wang2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_dl_tablet_10_mg_39&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_4&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_dl_tablet_10_mg_41&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_4.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_ltd_tablet_10_mg_40&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desloratadine_Wang2015_reference&quot;,&quot;label&quot;:&quot;Wang_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Wang2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_dl_tablet_10_mg_39&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_beagles_ltd_tablet_10_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_beagles_ltd_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_4&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_dl_tablet_10_mg_41&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_humans_dl_tablet_10_mg_4.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desloratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg&quot;,&quot;label&quot;:&quot;Zhang_2021_mean_con_in_humans_ltd_tablet_10_mg_40&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desloratadine/Desloratadine_Zhang2021_mean_con_in_humans_ltd_tablet_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (+1 more).
+> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (+2 more).
 
 <div class="pk-model-meta" hidden drug="Desloratadine" model-id="Desloratadine_Zhang2021_mean_con_in_beagles_dl_tablet_10_mg" status="needs_review" stale="false" population="nine male beagle dogs" measured-compound="Desloratadine" parameterization="mechanistic" topology="retention"></div>
 
@@ -59,11 +59,11 @@ Zhang Y, Zhang J, Xu Q, Wang Y, Wu W, Wang W et al. Simultaneous Determination o
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (+1 more).**
+**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — desloratadine: Cmax 393 ng/mL, AUCt 6.29e+03 ng. h/mL, AUC∞ 6.51e+03 ng. h/mL, tmax 3.2 h, t1/2z 11.2 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -131,31 +131,32 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Desloratadine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9961 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9961 |  | non-numeric value |
-| T1_cmax | reference | fail | 0.000472 | 0.9961 | 2110 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.717e-06 | 0.9961 | 2.68e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.717e-06 | 0.9961 | 2.68e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.914e-06 | 0.9961 | 2.545e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.777e-06 | 0.9961 | 2.637e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000472 | 0.9961 | 2110 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004465 | 0.9961 | 2231 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004969 | 0.9961 | 2005 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | skipped |  | 0.9961 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9961 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9961 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9961 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 0.000472 | 0.9961 | 2110 | reported 472.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.717e-06 | 0.9961 | 2.68e+05 | reported 3.717 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.717e-06 | 0.9961 | 2.68e+05 | reported 3.717 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.914e-06 | 0.9961 | 2.545e+05 | reported 3.914 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.777e-06 | 0.9961 | 2.637e+05 | reported 3.777 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000472 | 0.9961 | 2110 | reported 472.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004465 | 0.9961 | 2231 | reported 446.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004969 | 0.9961 | 2005 | reported 496.9 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped |  | 0.9961 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9961 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 40 | 0.9961 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 24 | 0.9961 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_terminal | reference | skipped |  | 11.19 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 10.54 | 11.19 | 1.062 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 7.554 | 11.19 | 1.481 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 54 | 11.19 | 0.2072 | →SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1443 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.1443 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.389 | 0.1443 | 0.3709 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.795 | 0.1443 | 0.1815 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.225 | 0.1443 | 0.1178 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.812 | 0.1443 | 0.0513 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 11.19 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 10.54 | 11.19 | 1.062 | reported 10.541 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.554 | 11.19 | 1.481 | reported 7.554 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 54 | 11.19 | 0.2072 | reported 54.0 →SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1443 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.1443 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.389 | 0.1443 | 0.3709 | reported 0.389 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.795 | 0.1443 | 0.1815 | reported 0.795 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.225 | 0.1443 | 0.1178 | reported 1.225 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.812 | 0.1443 | 0.0513 | reported 2.812 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

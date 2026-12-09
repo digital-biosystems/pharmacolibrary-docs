@@ -21,7 +21,7 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| dabigatran | parent | 471.521 | C25H25N7O3 | DrugBank | — | Eaton_2025, Fuhr_2020, Kong_2025, Liesenfeld_2006, Liesenfeld_2013, Liesenfeld_2013_PAGE, Yang_2024 |
+| dabigatran | parent | 471.521 | C25H25N7O3 | DrugBank | — | Eaton_2025, Fuhr_2020, Kong_2025, Liesenfeld_2006, Liesenfeld_2013, Liesenfeld_2013_PAGE, Tillmann_2003_PAGE, Yang_2024 |
 
 ## Start here
 
@@ -47,7 +47,15 @@
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [↳ nlmixr2lib_ect](drugs/drug_dabigatran/Dabigatran_Liesenfeld2006_nlmixr2lib_ect.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates BFR, DFR</sub> | [Liesenfeld_2013_nlmixr2lib](drugs/drug_dabigatran/Dabigatran_Liesenfeld2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Liesenfeld (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Liesenfeld_2013_PAGE_reference](drugs/drug_dabigatran/Dabigatran_Liesenfeld2013_reference.md) | — | 1-compartment (no model) | 2 | Karl-Heinz Liesenfeld et al., Pharmacometric Characterization of the…, PAGE (2013) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Tillmann_2003_PAGE_reference](drugs/drug_dabigatran/Dabigatran_Tillmann2003_reference.md) | — | 1-compartment (no model) | 2 | C.Tillmann et al., Population pharmacokinetic analysis of…, PAGE (2003) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [GonzálezSales_2017_ACoP_reference](drugs/drug_dabigatran/Dabigatran_GonzlezSales2017ACoP_reference.md) | — | 1-compartment (no model) | 0 | Mario González-Sales et al., Population Pharmacokinetic Analysis of… (2017) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Stangier_2003_PAGE_ECT](drugs/drug_dabigatran/pd_Stangier_2003_PAGE_ECT.md) | ecarin clotting time ← dabigatran · direct linear effect | — | Joachim Stangier et al., Population pharmacokinetics/-dynamics o…, PAGE (2003) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Stangier_2003_PAGE_aPTT](drugs/drug_dabigatran/pd_Stangier_2003_PAGE_aPTT.md) | activated partial thromboplastin time ← dabigatran · direct Emax (saturable) effect | — | Joachim Stangier et al., Population pharmacokinetics/-dynamics o…, PAGE (2003) | — |
 
 ## ADME sites
 
@@ -70,13 +78,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:46 | 0:29 | 8/1/0 | 0/0/0 | 0/0/0 | 6,676/3,736 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 08:00 | 0:59 | 9/1/0 | 2/0/0 | 0/0/0 | 19,481/10,983 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 278 matched, 10 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 9  ·  extracted 2  ·  needs review 6  ·  rejected 1  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 10  ·  extracted 2  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -85,9 +93,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `GonzálezSales_2017_ACoP.pdf` | Mario González-Sales et al., Population Pharmacokinetic Analysis of… (2017) | popPK | 10 |  |  | The paper reports a population PK model for dabigatran in humans with quantitative values for oral clearance (109 L/h) and apparent volume of distribution (786.9 L) directly in the abstract. |
+| `Tillmann_2003_PAGE.pdf` | C.Tillmann et al., Population pharmacokinetic analysis of…, PAGE (2003) | popPK | 10 |  |  | The text explicitly reports quantitative population PK parameters (CL/F, V, Q, KA) for dabigatran in humans. |
 
-<sub>queue written 2026-12-08 02:46 UTC</sub>
+<sub>queue written 2026-12-08 07:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,10 +104,11 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | GonzalezSales_2017_ACoP | irrelevant | 1 | 1 | The study reports coefficients of variation (CV) for Cmax and AUC in the context of bioequivalence, not specific PK disposition parameters like CL, V, ka, or half-life. |
 | popPK | Lang_2021_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for dabigatran but the specific quantitative PK parameter values (CL, V, ka) are not explicitly listed in the provided text, only implied through model inputs and simulation results. |
 | popPK | Liesenfeld_2011_PAGE | relevant | 9 | 4 | The paper details the modeling and simulation of dabigatran PK including specific dialysis clearance values and resulting concentration changes, providing quantitative parameters for the drug in humans. |
+| popPK | Stangier_2003_PAGE | relevant | 10 | 0 | The paper describes a population PK study for dabigatran, but no specific numeric parameter values (CL, V, KA, etc.) are provided in the extracted evidence. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdabigatran%5D&amp;body=Drug%3A%20dabigatran%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dabigatran%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-08 02:46 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 07:59 UTC</sub>

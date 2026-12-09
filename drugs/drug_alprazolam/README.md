@@ -60,8 +60,11 @@ Alprazolam is a triazolobenzodiazepine tranquilizer used to treat anxiety disord
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kroboth_1988_SE](drugs/drug_alprazolam/pd_Kroboth_1988_SE.md) | spectral edge of the EEG ← alprazolam · direct Emax (saturable) effect | — | Kroboth PD et al., Tolerance to alprazolam after intraveno…, Clinical pharmacology and t… (1988) | [10.1038/clpt.1988.32](https://doi.org/10.1038/clpt.1988.32) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Lau_1997_shorter_response_rate](drugs/drug_alprazolam/pd_Lau_1997_shorter_response_rate.md) | shorter-response rate ← alprazolam · direct sigmoid Emax (Hill) effect | — | Lau CE et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1997) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Lau_1997_shorter_response_rate_2](drugs/drug_alprazolam/pd_Lau_1997_shorter_response_rate_2.md) | shorter-response rate ← alprazolam · direct sigmoid Emax (Hill) effect | — | Lau CE et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1997) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Valle_2004_PAGE_relative_alpha](drugs/drug_alprazolam/pd_Valle_2004_PAGE_relative_alpha.md) | relative alpha ← alprazolam · direct sigmoid Emax (Hill) effect | — | M Valle et al., Population pharmacokinetic/pharmacodyna…, PAGE (2004) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Valle_2004_PAGE_relative_beta](drugs/drug_alprazolam/pd_Valle_2004_PAGE_relative_beta.md) | relative beta ← alprazolam · direct sigmoid Emax (Hill) effect | — | M Valle et al., Population pharmacokinetic/pharmacodyna…, PAGE (2004) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Venkatakrishnan_2005_DSST](drugs/drug_alprazolam/pd_Venkatakrishnan_2005_DSST.md) | performance on the Digit Symbol Substitution Test (DSST) ← alprazolam · inhibition effect | — | Venkatakrishnan K et al., Kinetics and dynamics of intravenous ad…, Journal of clinical pharmac… (2005) | [10.1177/0091270004269105](https://doi.org/10.1177/0091270004269105) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Venkatakrishnan_2005_beta_EEG](drugs/drug_alprazolam/pd_Venkatakrishnan_2005_beta_EEG.md) | electroencephalographic (EEG) activity in the beta (12-30 Hz) range ← alprazolam · direct sigmoid Emax (Hill) effect | — | Venkatakrishnan K et al., Kinetics and dynamics of intravenous ad…, Journal of clinical pharmac… (2005) | [10.1177/0091270004269105](https://doi.org/10.1177/0091270004269105) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Iavarone_2007_PAGE_ACTH](drugs/drug_alprazolam/pd_Iavarone_2007_PAGE_ACTH.md) | ACTH ← Alprazolam · indirect response — drug inhibits the production of ACTH | model (no simulator) | L. Iavarone et al., Population PK/PD of Alprazolam in the A…, PAGE (2007) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Lau_1997_reinforcement_rate](drugs/drug_alprazolam/pd_Lau_1997_reinforcement_rate.md) | reinforcement rate ← alprazolam · indirect response — drug inhibits the production of reinforcement rate | model (no simulator) | Lau CE et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1997) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Witt_2026_RGR](drugs/drug_alprazolam/pd_Witt_2026_RGR.md) | relative growth rate ← alprazolam · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Witt NGPM et al., Ecotoxicological Effects of Psychoactiv…, Toxics (2026) | [10.3390/toxics14050420](https://doi.org/10.3390/toxics14050420) |
 
@@ -92,7 +95,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:23 | 0:01 | 6/2/0 | 10/0/0 | 0/0/0 | 1,368/78 | einfracz / qwen3.8-27b | 15 | 2/10 | 13/2 | 0 |
+| 2026-12-08 07:44 | 0:13 | 6/2/0 | 13/0/0 | 0/0/0 | 6,465/1,423 | einfracz / qwen3.8-27b | 15 | 2/10 | 13/2 | 0 |
 
 ## Coverage
 
@@ -100,16 +103,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Abduljalil_2017_ACoP.pdf` | Khaled Abduljalil et al., Development and Integration of a Dynami… (2017) | popPK | 6 |  |  | The study reports model-predicted and observed AUC values for alprazolam in a PBPK validation context, but specific compartmental PK parameters (CL, V, etc.) are not explicitly listed in the evidence. |
-
-<sub>queue written 2026-12-08 02:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -196,6 +189,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Hu_2005 | not_relevant | 0 | 10 | The paper reviews herb-drug interactions and explicitly states that Siberian ginseng did not alter the pharmacokinetics of alprazolam, containing no pharmacogenomic data. |
 | popPK | Huang_2018 | relevant | 4 | 2 | The study reports in vivo alprazolam PK in rats (Cmax changes and concentration vs time), but lacks explicit clearance/volume values or compartmental model parameters. |
 | PGx | Huang_2018 | not_relevant | 0 | 0 | The paper investigates the interaction of ethanol with alprazolam metabolism, not the effect of a gene variant/genotype (pharmacogenomics). |
+| popPK | Iavarone_2007_PAGE | irrelevant | 1 | 1 | The paper reports a PD parameter (IC50) for alprazolam's effect on ACTH but provides no quantitative PK disposition parameters (CL, V, t1/2) for the drug itself. |
 | popPK | Inganäs_2025 | irrelevant | 0 | 0 | This is a PROTAC membrane-permeability/conformational chemistry study with no alprazolam PK data or parameters. |
 | popPK | Izzo_2009 | irrelevant | 0 | 0 | This is a review of herbal medicine interactions; alprazolam is only mentioned as a probe drug in a cited study (Ref 80) to test garlic's effect on CYP3A4, with no original PK parameter values (CL, V, etc.) provided in this text. |
 | PGx | Izzo_2009 | not_relevant | 0 | 0 | The paper reports on herbal-drug interactions involving alprazolam (kava) but does not investigate the effects of genetic variants (pharmacogenomics) on its PK/PD. |
@@ -284,6 +278,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Söderpalm_1987 | not_relevant | 0 | 0 | The paper describes general pharmacology and animal tolerance mechanisms for alprazolam but does not report pharmacogenomic effects (gene variant/genotype) on PK or PD parameters. |
 | popPK | Teboul_1991 | irrelevant | 2 | 0 | The paper is a qualitative clinical review discussing benzodiazepine selection principles without reporting specific quantitative pharmacokinetic parameter values for alprazolam. |
 | PGx | Teboul_1991 | not_relevant | 0 | 0 | The text is a general clinical review on benzodiazepine selection and does not discuss pharmacogenomics or gene variants. |
+| popPK | Valle_2004_PAGE | irrelevant | 3 | 0 | The study reports alprazolam is one of several drugs in a comparative PK/PD analysis and describes the model structure but does not provide specific numeric parameter values (CL, V, ka) in the text. |
 | popPK | Venkatakrishnan_2000 | irrelevant | 0 | 0 | This is a review article discussing drug-drug interactions, and alprazolam is only mentioned as a substrate for CYP3A4; no original quantitative PK parameters for alprazolam are reported. |
 | PGx | Venkatakrishnan_2000 | not_relevant | 0 | 0 | The paper reviews drug-drug interactions involving antifungal agents and alprazolam but does not report pharmacogenomic effects of gene variants on alprazolam PK/PD. |
 | PGx | Venkatakrishnan_2005 | not_relevant | 0 | 0 | The study describes standard PK/PD in healthy volunteers and does not investigate the influence of gene variants or genotypes on alprazolam pharmacokinetics or pharmacodynamics. |

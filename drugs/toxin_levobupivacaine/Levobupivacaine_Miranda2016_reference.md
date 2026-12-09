@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record contains abstract-derived summary statistics rather than fitted model parameters, with a t1/2ka of 4.22 h and kabs of 0.18 /min for levobupivacaine.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Levobupivacaine" model-id="Levobupivacaine_Miranda2016_reference" status="rejected" stale="false" population="11 volunteers" measured-compound="Levobupivacaine" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,11 +50,11 @@ Miranda P, Corvetto MA, Altermatt FR, Araneda A, Echevarría GC, Cortínez LI. L
 
 ### Reviewer guidance
 
-**The record contains abstract-derived summary statistics rather than fitted model parameters, with a t1/2ka of 4.22 h and kabs of 0.18 /min for levobupivacaine.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The data originates from an abstract-only source, meaning reported summary statistics were substituted for a fitted pharmacokinetic model. Consequently, the extraction captured descriptive values like an absorption half-life of 4.22 h and a rate constant of 0.18 /min instead of estimated structural parameters. Extracted — levobupivacaine: t1/2ka 4.22 h, kabs 0.18 /min.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levobupivacaine: t1/2ka 4.22 h, kabs 0.18 /min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

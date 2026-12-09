@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;belimumab&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/&quot;},{&quot;label&quot;:&quot;Struemper_2013_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Belimumab_Wu2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Wu2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Belimumab_Zhou2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhou_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Zhou2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Belimumab_Dimelow2023_reference&quot;,&quot;label&quot;:&quot;Dimelow_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Dimelow2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Belimumab_Struemper2013_reference&quot;,&quot;label&quot;:&quot;Struemper_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Struemper2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Belimumab_Struemper2013_reference&quot;,&quot;label&quot;:&quot;Struemper_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Struemper2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Wu_2025_SRI&quot;,&quot;label&quot;:&quot;Wu_2025 \u00b7 SRI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/pd_Wu_2025_SRI.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;belimumab&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/&quot;},{&quot;label&quot;:&quot;Struemper_2013 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Belimumab_Struemper2013_reference&quot;,&quot;label&quot;:&quot;Struemper_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Struemper2013_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Belimumab_Wu2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Wu2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Belimumab_Zhou2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhou_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Zhou2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Belimumab_Dimelow2023_reference&quot;,&quot;label&quot;:&quot;Dimelow_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Dimelow2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Belimumab_Struemper2013_reference&quot;,&quot;label&quot;:&quot;Struemper_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/Belimumab_Struemper2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Wu_2025_SRI&quot;,&quot;label&quot;:&quot;Wu_2025 \u00b7 SRI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_belimumab/pd_Wu_2025_SRI.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,16 +7,17 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T6_deviations.
+> The clearance plausibility check could not be computed.
 
-<div class="pk-model-meta" hidden drug="belimumab" model-id="Belimumab_Struemper2013_reference" status="needs_review" stale="false" population="adults with systemic lupus erythematosus" measured-compound="belimumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="belimumab" model-id="Belimumab_Struemper2013_reference" status="needs_review" stale="false" population="patients with systemic lupus erythematosus" measured-compound="belimumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-Herbert Struemper, Wendy Cai. Population pharmacokinetics of belimumab in systemic lupus erythematosus: insights for monoclonal antibody covariate modeling from a large data set. PAGE 22 (2013) (2013).
+Struemper H, Chen C, Cai W. Population pharmacokinetics of belimumab following intravenous administration in patients with systemic lupus erythematosus. Journal of clinical pharmacology 53(7):711–720 (2013).
+  ·  DOI: [10.1002/jcph.104](https://doi.org/10.1002/jcph.104)
 
 ## Population and dosing
 
-**Population:** adults with systemic lupus erythematosus · age group adult.
+**Population:** patients with systemic lupus erythematosus · condition systemic lupus erythematosus · age group adult.
 
 ## Model
 
@@ -30,19 +31,19 @@ Herbert Struemper, Wendy Cai. Population pharmacokinetics of belimumab in system
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_belimumab vss_belimumab t1_2z_belimumab"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_belimumab vss_belimumab cl_belimumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL | CL | 0.22 | L/day |
-| Vss | Vss | 5.3 | L |
-| terminal half life | t1/2z | 19 | days |
+| terminal half-life | t1/2z | 19.4 | days |
+| steady-state volume of distribution (Vss) | Vss | 5.29 | L |
+| CL | CL | 215 | mL/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.556). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,21 +53,21 @@ Herbert Struemper, Wendy Cai. Population pharmacokinetics of belimumab in system
 
 ### Reviewer guidance
 
-**T6_deviations.**
+**The clearance plausibility check could not be computed.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — belimumab: CL 0.22 L/day, Vss 5.3 L, t1/2z 19 days.
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — belimumab: t1/2z 19.4 days, Vss 5.29 L, CL 215 mL/day.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 215, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL | `Q22` · CL | 0.22 | L/day | 2.546e-09 | m3/s | l/d | exact (1) | Struemper_2013_PAGE:abstract |
-| Vss | `Q65` · Vss | 5.3 | L | 0.0053 | m3 | l | exact (1) | Struemper_2013_PAGE:abstract |
-| terminal half life | `Q57` · t1/2z | 19 | days | 1.642e+06 | s | d | half_life_rule (0.95) | Struemper_2013_PAGE:abstract |
+| terminal half-life | `Q57` · t1/2z | 19.4 | days | 1.676e+06 | s | d | llm (0.6) | Struemper_2013:abstract |
+| steady-state volume of distribution (Vss) | `Q65` · Vss | 5.29 | L | 0.00529 | m3 | l | llm_corrected (0.6) | Struemper_2013:abstract |
+| CL | `Q22` · CL | 215 | mL/day | 2.488e-09 | m3/s | ml/d | exact (1) | Struemper_2013:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,24 +80,35 @@ Independently confirmed by `gpt-oss-120b`.
 - `vss_as_v`: Vss (Q65) used as the distribution volume — no Vc/V reported
 
 **Interpretation flags:**
-- dropped PD-category row 'slope' → Q335 (slope, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Struemper_2013_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=belimumab
 - molar mass: none found for 'belimumab' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- dropped PD-category row 'slope' → Q335 (slope, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Struemper_2013_PAGE:abstract'])
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Struemper_2013_PAGE_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Struemper_2013_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (7/7 fields) | none |
+| `gpt-oss-120b` | partly confirmed | 0.556 (5/9 fields) | 4 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>4 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl]` | 215 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[estimated cl]` |  | 215 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[estimated population terminal half-life]` |  | 19.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[terminal half-life]` | 19.4 |  | only_one_extracted |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -111,25 +123,13 @@ _All readers agree on the compared fields of this record._
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Struemper_2013_PAGE:abstract'] |
-| C5_dimension_Q57 | pass | [time] |  | ['Struemper_2013_PAGE:abstract'] |
-| C5_dimension_Q65 | pass | [length] ** 3 |  | ['Struemper_2013_PAGE:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.22 | ['Struemper_2013_PAGE:abstract'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Struemper_2013:abstract'] |
+| C5_dimension_Q57 | pass | [time] |  | ['Struemper_2013:abstract'] |
+| C5_dimension_Q65 | pass | [length] ** 3 |  | ['Struemper_2013:abstract'] |
+| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 215 | ['Struemper_2013:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00917 L/h | ['Struemper_2013_PAGE:abstract'] |
-| C9_phys_window_Q65 | pass | volume within physiological range | 5.3 L | ['Struemper_2013_PAGE:abstract'] |
-
-**Reviewer per-scenario checks:**
-
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=belimumab) | C_central |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | deviation_id vss_as_v: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (7 of 7 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00896 L/h | ['Struemper_2013:abstract'] |
+| C9_phys_window_Q65 | pass | volume within physiological range | 5.29 L | ['Struemper_2013:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -145,7 +145,7 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_modelica.zip" download>Belimumab_Struemper2013_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_modelica.zip" download>Belimumab_Struemper2013_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_fmi.zip" download>Belimumab_Struemper2013_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_matlab.zip" download>Belimumab_Struemper2013_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_matlab_simbio.zip" download>Belimumab_Struemper2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
@@ -180,7 +180,7 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
-**Source paper** (the parameters are its): Herbert Struemper, Wendy Cai. Population pharmacokinetics of belimumab in systemic lupus erythematosus: insights for monoclonal antibody covariate modeling from a large data set. PAGE 22 (2013) (2013).
+**Source paper** (the parameters are its): Struemper H, Chen C, Cai W. Population pharmacokinetics of belimumab following intravenous administration in patients with systemic lupus erythematosus. Journal of clinical pharmacology 53(7):711–720 (2013). [doi:10.1002/jcph.104](https://doi.org/10.1002/jcph.104)
 
 **This record:** Pharmacolibrary, model `Belimumab_Struemper2013_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_belimumab/Belimumab_Struemper2013_reference>
 
@@ -189,6 +189,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Belimumab_Struemper2013_reference}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_belimumab/Belimumab_Struemper2013_reference},
+  note   = {Parameters from doi:10.1002/jcph.104},
 }
 ```
 
@@ -205,5 +206,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D%20Belimumab_Struemper2013_reference&amp;body=Drug%3A%20belimumab%0ARecord%3A%20Belimumab_Struemper2013_reference%0APaper%3A%20Struemper_2013_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2FBelimumab_Struemper2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-12-07 23:17 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D%20Belimumab_Struemper2013_reference&amp;body=Drug%3A%20belimumab%0ARecord%3A%20Belimumab_Struemper2013_reference%0APaper%3A%20Struemper_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2FBelimumab_Struemper2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-10-06 23:30 UTC</sub>

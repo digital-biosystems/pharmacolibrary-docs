@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Guaifenesin&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/&quot;},{&quot;label&quot;:&quot;Thompson_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Guaifenesin_Abdelgawad2022_reference&quot;,&quot;label&quot;:&quot;Abdelgawad_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Abdelgawad2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Guaifenesin_Knych2016_reference&quot;,&quot;label&quot;:&quot;Knych_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Knych2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Guaifenesin_Thompson2016_reference&quot;,&quot;label&quot;:&quot;Thompson_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Thompson2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Guaifenesin_Abdelgawad2022_reference&quot;,&quot;label&quot;:&quot;Abdelgawad_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Abdelgawad2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Guaifenesin_Knych2016_reference&quot;,&quot;label&quot;:&quot;Knych_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Knych2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Guaifenesin_Thompson2016_reference&quot;,&quot;label&quot;:&quot;Thompson_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Thompson2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Reconstruction failed to match reported tmax (0.5 vs 1.38 hours) and terminal half-life, as absorption rate ka was left at library defaults.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 1.38); the model does not reproduce the paper's terminal half-life (+2 more).
 
 <div class="pk-model-meta" hidden drug="Guaifenesin" model-id="Guaifenesin_Thompson2016_reference" status="needs_review" stale="false" population="Children aged 2 to 17 years" measured-compound="Guaifenesin" parameterization="apparent" topology="1C"></div>
 
@@ -60,11 +60,11 @@ Thompson GA, Solomon G, Albrecht HH, Reitberg DP, Guenin E. Guaifenesin Pharmaco
 
 ### Reviewer guidance
 
-**Reconstruction failed to match reported tmax (0.5 vs 1.38 hours) and terminal half-life, as absorption rate ka was left at library defaults.**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 1.38); the model does not reproduce the paper's terminal half-life (+2 more).**
 
-Simulated tmax was 1.38 hours against the reported 0.5 hours, and the terminal half-life mismatched reported values of 0.6 to 4.0 hours. The absorption rate ka and lag time Tlag were not extracted from the source and relied on library placeholders. This lack of specific absorption parameters for guaifenesin prevented the model from accurately reproducing the observed pharmacokinetic profile. Extracted — guaifenesin: Cmax 1.17e+03 ng/mL, tmax 0.5 hours, AUC 1.73e+03 ng · h/mL, CL 57.9 L/h, CLnorm 178 L/h, V/F 50.1 L, Vnorm/F 3.2 L/kg, t1/2z 0.6 hours.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — guaifenesin: Cmax 1.17e+03 ng/mL, tmax 0.5 hours, AUC 1.73e+03 ng · h/mL, CL 57.9 L/h, CLnorm 178 L/h, V/F 50.1 L, Vnorm/F 3.2 L/kg, t1/2z 0.6 hours.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -140,17 +140,18 @@ Simulated tmax was 1.38 hours against the reported 0.5 hours, and the terminal h
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 0.0288 | 0.0004559 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.45 | 0.0004559 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.7 | 0.0004559 |  | unresolved concentration unit (exp 'hours', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 1.362 |  | non-numeric value |
-| T1_t_half_beta | reference | fail | 0.8 | 1.362 | 1.702 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 1.362 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 0.557 | 1.362 | 2.445 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.04 | 1.362 | 1.31 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 1.362 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 4 | 1.362 | 0.3405 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 1.381 | 2.763 | hours→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 1.378 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 0.8 | 1.378 | 1.723 | reported 0.8 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 1.378 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.557 | 1.378 | 2.474 | reported 0.557 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.04 | 1.378 | 1.325 | reported 1.04 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 1.378 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 4 | 1.378 | 0.3446 | reported 4.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 1.381 | 2.763 | reported 0.5 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

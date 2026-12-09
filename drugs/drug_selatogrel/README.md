@@ -24,7 +24,16 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hsin_2022_PAGE_IPA](drugs/drug_selatogrel/pd_Hsin_2022_PAGE_IPA.md) | %IPA ← selatogrel · indirect response — drug inhibits the loss of %IPA | — | Chih-hsuan Hsin et al., Hepatic impairment affects pharmacokine…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hsin_2022_PAGE_IPA](drugs/drug_selatogrel/pd_Hsin_2022_PAGE_IPA.md) | %IPA ← selatogrel · indirect response — drug inhibits the loss of %IPA | — | Chih-hsuan Hsin et al., Hepatic impairment affects pharmacokine…, PAGE (2022) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=selatogrel).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: P2RY12 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

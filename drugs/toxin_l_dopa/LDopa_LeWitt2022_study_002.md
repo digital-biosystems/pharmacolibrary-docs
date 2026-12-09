@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> L-Dopa terminal half-life is recorded as 120 min, representing a midpoint imputed from a printed range rather than a distinct fitted parameter.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="L-Dopa" model-id="LDopa_LeWitt2022_study_002" status="needs_review" stale="false" population="Healthy volunteers and patients with Parkinson&#39;s disease" measured-compound="L-Dopa (Levodopa)" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,11 +50,11 @@ LeWitt PA, Stocchi F, Arkadir D, Caraco Y, Adar L, Perlstein I et al. The pharma
 
 ### Reviewer guidance
 
-**L-Dopa terminal half-life is recorded as 120 min, representing a midpoint imputed from a printed range rather than a distinct fitted parameter.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The record contains abstract-derived summary statistics for L-Dopa, including a mean Cmax of 487 ng/ml. The terminal elimination half-life is listed as 120 min, but this value is flagged as a midpoint substituted for an original reported range. Since the model relies on a range midpoint instead of a specifically estimated parameter, the record was not accepted. Extracted — l dopa: Cmax 487 ng/ml; L-Dopa (Levodopa): t1/2z 120 min.
+Extracted — l dopa: Cmax 487 ng/ml; L-Dopa (Levodopa): t1/2z 120 min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04B&quot;,&quot;href&quot;:&quot;atc/J04B.md&quot;},{&quot;label&quot;:&quot;clofazimine&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/&quot;},{&quot;label&quot;:&quot;Abdewahab_2019_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clofazimine_Zhang2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/Clofazimine_Zhang2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clofazimine_Abdewahab2019_reference&quot;,&quot;label&quot;:&quot;Abdewahab_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Abdelwahab_2021_QTcF&quot;,&quot;label&quot;:&quot;Abdelwahab_2021 \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Abdelwahab_2021_QTcF.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_PAGE_QTcF&quot;,&quot;label&quot;:&quot;Zou_2025_PAGE \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zou_2025_PAGE_QTcF.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abdelwahab_2021_PAGE_QTcF&quot;,&quot;label&quot;:&quot;Abdelwahab_2021_PAGE \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Abdelwahab_2021_PAGE_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abdelwahab_2022_PAGE_QTc&quot;,&quot;label&quot;:&quot;Abdelwahab_2022_PAGE \u00b7 QTc&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Abdelwahab_2022_PAGE_QTc.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abdelwahab_2026_QTcF&quot;,&quot;label&quot;:&quot;Abdelwahab_2026 \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Abdelwahab_2026_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_Rate_of_reduction_in_daily_oocyst_counts&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 Rate of reduction in daily oocyst counts&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_Rate_of_reduction_in_daily_oocyst_counts.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_Rate_of_reduction_in_daily_oocyst_counts_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 Rate of reduction in daily oocyst counts&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_Rate_of_reduction_in_daily_oocyst_counts_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_Time_to_90_oocyst_reduction&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 Time to &gt;90% oocyst reduction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_Time_to_90_oocyst_reduction.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_Time_to_90_oocyst_reduction_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 Time to &gt;90% oocyst reduction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_Time_to_90_oocyst_reduction_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_clinical_evaluation_score_AUC24_192&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 clinical evaluation score AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_clinical_evaluation_score_AUC24_192.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_clinical_evaluation_score_AUC24_192_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 clinical evaluation score AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_clinical_evaluation_score_AUC24_192_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_fecal_consistency_score_AUC0_192&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 fecal consistency score AUC0-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_fecal_consistency_score_AUC0_192.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_fecal_consistency_score_AUC0_192_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 fecal consistency score AUC0-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_fecal_consistency_score_AUC0_192_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_fecal_vol_AUC24_192&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 fecal vol AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_fecal_vol_AUC24_192.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_fecal_vol_AUC24_192_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 fecal vol AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_fecal_vol_AUC24_192_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_oocyst_count_AUC24_192&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 oocyst count AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_oocyst_count_AUC24_192.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_oocyst_count_AUC24_192_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 oocyst count AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_oocyst_count_AUC24_192_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_urine_vol_AUC24_192&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 urine vol AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_urine_vol_AUC24_192.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_urine_vol_AUC24_192_2&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 urine vol AUC24-192&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_urine_vol_AUC24_192_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_RR&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 RR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_RR.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2022_TTE&quot;,&quot;label&quot;:&quot;Zhang_2022 \u00b7 TTE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clofazimine/pd_Zhang_2022_TTE.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # clofazimine — `Clofazimine_Abdewahab2019_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> cross_check_disputed; x1_cross_check.
 
-<div class="pk-model-meta" hidden drug="clofazimine" model-id="Clofazimine_Abdewahab2019_reference" status="extracted" stale="false" population="adult patients with drug-resistant tuberculosis" measured-compound="clofazimine" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="clofazimine" model-id="Clofazimine_Abdewahab2019_reference" status="needs_review" stale="false" population="adult patients with drug-resistant tuberculosis" measured-compound="clofazimine" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Mahmoud Tareq Abdewahab, Sean Wasserman, James CM Brust, Gary Maartens, Paolo Denti. Clofazimine population pharmacokinetics in South African patients with drug resistant tuberculosis. PAGE 28 (2019) (2019).
@@ -19,12 +20,16 @@ Mahmoud Tareq Abdewahab, Sean Wasserman, James CM Brust, Gary Maartens, Paolo De
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 5 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference.svg" alt="Clofazimine_Abdewahab2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_clofazimine v1_clofazimine q_clofazimine v2_clofazimine t1_2z_clofazimine"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +44,7 @@ Mahmoud Tareq Abdewahab, Sean Wasserman, James CM Brust, Gary Maartens, Paolo De
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.308). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.308). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +54,13 @@ Mahmoud Tareq Abdewahab, Sean Wasserman, James CM Brust, Gary Maartens, Paolo De
 
 ### Reviewer guidance
 
+**cross_check_disputed; x1_cross_check.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — clofazimine: CL 9.25 L/hr, V1 1.09e+03 L, Q 13.8 L/h, V2 7.26e+03 L, t1/2z 40 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of central clearance: this record has 9.25, the second reading none; it also differs on 8 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -128,6 +137,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C9_phys_window_Q63 | pass | volume within physiological range | 1.09e+03 L | ['Abdewahab_2019_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 7.26e+03 L | ['Abdewahab_2019_PAGE:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=clofazimine) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.308 (4 of 13 compared fields agree, 9 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.308 | cross-check agreement 0.308 is below 0.5: verdict partial; agreement 0.308 (4 of 13 compared fields agree, 9 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -142,19 +163,66 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_modelica.zip" download>Clofazimine_Abdewahab2019_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_fmi.zip" download>Clofazimine_Abdewahab2019_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_matlab.zip" download>Clofazimine_Abdewahab2019_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_matlab_simbio.zip" download>Clofazimine_Abdewahab2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_sbml.zip" download>Clofazimine_Abdewahab2019_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_cellml.zip" download>Clofazimine_Abdewahab2019_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_nlmixr2.zip" download>Clofazimine_Abdewahab2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.4734 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 1e-05 | kg |
+| input | model | `Cl` | 2.569e-06 | m3/s |
+| input | model | `VdPerKg` | 0.01557 | m3/kg |
+| input | model | `VdpPerKg` | 0.1037 | m3/kg |
+| input | model | `k12` | 3.833e-06 | m3/s |
+| input | model | `k21` | 3.833e-06 | m3/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Mahmoud Tareq Abdewahab, Sean Wasserman, James CM Brust, Gary Maartens, Paolo Denti. Clofazimine population pharmacokinetics in South African patients with drug resistant tuberculosis. PAGE 28 (2019) (2019).
+
+**This record:** Pharmacolibrary, model `Clofazimine_Abdewahab2019_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference>
+
+```bibtex
+@misc{pharmacolibrary_ClofazimineAbdewahab2019reference,
+  title  = {{Pharmacolibrary model Clofazimine_Abdewahab2019_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
+
+<dbs-fmusim paramsurl="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_clofazimine/Clofazimine_Abdewahab2019_reference/Clofazimine_Abdewahab2019_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Clofazimine_Abdewahab2019_reference_params.json` · controls `Clofazimine_Abdewahab2019_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

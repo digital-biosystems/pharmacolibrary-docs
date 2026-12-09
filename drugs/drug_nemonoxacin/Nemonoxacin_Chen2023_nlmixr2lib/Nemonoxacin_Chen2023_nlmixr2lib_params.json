@@ -1,0 +1,99 @@
+{
+ "dose_source": "library default",
+ "model_id": "Nemonoxacin_Chen2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.371437
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 0.151
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 7.32
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 4.9
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 16.3
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 90.0
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 0.0005
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 0.000125
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 0.00025
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 74.0
+   },
+   {
+    "source": "Chen_2023:other_prose",
+    "value_si": 83.0
+   },
+   {
+    "source": "Chen_2023:discussion_prose",
+    "value_si": 12.0
+   },
+   {
+    "source": "Chen_2023:discussion_prose",
+    "value_si": 56.7
+   },
+   {
+    "source": "Chen_2023:discussion_prose",
+    "value_si": 22.3
+   },
+   {
+    "source": "Chen_2023:discussion_prose",
+    "value_si": 73.0
+   },
+   {
+    "source": "Chen_2023:discussion_prose",
+    "value_si": 25.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 3.5833333333333335e-06,
+  "F": 1.0,
+  "MM": 0.371437,
+  "Tlag": 684.0,
+  "VdPerKg": 0.0014714285714285714,
+  "VdpPerKg": 0.0004919999999999999,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5.555555555555555e-07,
+  "k21": 5.555555555555555e-07,
+  "ka": 0.0006111111111111112,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5837.893533224748
+ },
+ "reference_peaks": {
+  "C_central": 0.0008017764755279958
+ },
+ "stop_time": 108000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

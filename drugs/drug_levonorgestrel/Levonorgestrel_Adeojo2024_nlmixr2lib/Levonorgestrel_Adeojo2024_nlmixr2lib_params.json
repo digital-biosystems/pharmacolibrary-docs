@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 1.5 mg oral (G03AD01)",
+ "model_id": "Levonorgestrel_Adeojo2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3124458
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.627777777777778e-06,
+  "F": 0.837,
+  "MM": 0.3124458,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0007071428571428571,
+  "VdpPerKg": 0.0015,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-06,
+  "k12": 2.833333333333333e-06,
+  "k21": 2.833333333333333e-06,
+  "ka": 0.001152777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2813.627254509018
+ },
+ "reference_peaks": {
+  "C_central": 2.045439617471382e-05
+ },
+ "stop_time": 108000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

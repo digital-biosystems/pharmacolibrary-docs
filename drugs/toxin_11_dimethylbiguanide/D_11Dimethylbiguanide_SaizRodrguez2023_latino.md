@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Metformin dose-normalized AUC and Cmax have incompatible dimensions, and their non-SI units prevented valid numerical conversion.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng·h·kg/mL·mg ([mass] ** 3 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q174 unit ng·kg/mL·mg ([mass] ** 3 / [length] ** 3) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_SaizRodrguez2023_latino" status="rejected" stale="false" population="healthy volunteers" measured-compound="Metformin" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Saiz-Rodríguez M, Ochoa D, Zubiaur P, Navares-Gómez M, Román M, Camargo-Maman
 
 ### Reviewer guidance
 
-**Metformin dose-normalized AUC and Cmax have incompatible dimensions, and their non-SI units prevented valid numerical conversion.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng·h·kg/mL·mg ([mass] ** 3 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q174 unit ng·kg/mL·mg ([mass] ** 3 / [length] ** 3) vs [mass] / [length] ** 3.**
 
-The reported units for AUC/dose and Cmax/dose imply mass cubed in the numerator, conflicting with the expected mass dimensions for these exposure metrics. Additionally, the specific mass units provided could not be translated into standard SI units, leaving the parameters without usable numerical values for modeling. Extracted — 11 dimethylbiguanide: AUC 1.33e+04 ng·h/mL, AUC/dose 936 ng·h·kg/mL·mg, Cmax 1.54e+03 ng/mL, Cmax/dose 109 ng·kg/mL·mg, tmax 4.2 h, t1/2z 4.3 h, V/F 6.77e+03 mL/kg, CL/F 1.05e+03 mL/h·kg.
+A reported unit could not be converted (AUC/dose and Cmax/dose), so that value has no SI equivalent. Extracted — 11 dimethylbiguanide: AUC 1.33e+04 ng·h/mL, AUC/dose 936 ng·h·kg/mL·mg, Cmax 1.54e+03 ng/mL, Cmax/dose 109 ng·kg/mL·mg, tmax 4.2 h, t1/2z 4.3 h, V/F 6.77e+03 mL/kg, CL/F 1.05e+03 mL/h·kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L02B&quot;,&quot;href&quot;:&quot;atc/L02B.md&quot;},{&quot;label&quot;:&quot;camizestrant&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Camizestrant_IrurzunArana2023_reference&quot;,&quot;label&quot;:&quot;IrurzunArana_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_camizestrant/Camizestrant_IrurzunArana2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # camizestrant
 
@@ -20,13 +21,29 @@ Camizestrant is an oral anti-estrogen drug used to treat breast cancer. It is ad
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| camizestrant | parent | 476.524 | C24H28F4N6 | DrugBank | — | IrurzunArana_2023_PAGE |
+| camizestrant | parent | 476.524 | C24H28F4N6 | DrugBank | — | IrurzunArana_2023_PAGE, Richardson_2025 |
+
+## Start here
+
+> **IrurzunArana_2023_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> post-menopausal women with ER+/HER2- advanced breast cancer. [Run it in the simulator](drugs/drug_camizestrant/Camizestrant_IrurzunArana2023_reference.md?tab=Simulation) · [record](drugs/drug_camizestrant/Camizestrant_IrurzunArana2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [IrurzunArana_2023_PAGE_reference](drugs/drug_camizestrant/Camizestrant_IrurzunArana2023_reference.md) | — | 2-compartment (no model) | 5 | Itziar Irurzun-Arana et al., Population PK modelling of camizestrant…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [IrurzunArana_2023_PAGE_reference](drugs/drug_camizestrant/Camizestrant_IrurzunArana2023_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Itziar Irurzun-Arana et al., Population PK modelling of camizestrant…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3</sub> | [Richardson_2025_nlmixr2lib](drugs/drug_camizestrant/Camizestrant_Richardson2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Richardson (2025) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=camizestrant).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: ESR1 (degradation).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +57,13 @@ Camizestrant is an oral anti-estrogen drug used to treat breast cancer. It is ad
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 08:12 | 0:21 | 1/0/0 | 0/0/0 | 0/0/0 | 8,355/3,807 | einfracz / qwen3.8-27b | 6 | 0/0 | 6/0 | 0 |
+| 2026-12-07 08:12 | 0:21 | 2/0/0 | 0/0/0 | 0/0/0 | 8,355/3,807 | einfracz / qwen3.8-27b | 6 | 0/0 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

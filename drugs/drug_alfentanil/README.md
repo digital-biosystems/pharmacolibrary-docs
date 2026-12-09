@@ -111,7 +111,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:34 | 0:01 | 9/3/0 | 2/0/0 | 0/0/8 | 1,229/80 | einfracz / qwen3.8-27b | 46 | 34/8 | 19/27 | 0 |
+| 2026-12-08 04:03 | 0:01 | 9/3/0 | 2/0/0 | 0/0/8 | 1,333/87 | einfracz / qwen3.8-27b | 46 | 34/8 | 19/27 | 0 |
 
 ## Coverage
 
@@ -119,16 +119,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 17  ·  **relevant:** 17
 - **records:** 12  ·  extracted 0  ·  needs review 9  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Hanke_2017_PAGE.pdf` | Nina Hanke et al., Physiologically-based pharmacokinetic (…, PAGE (2017) | popPK | 8 |  |  | The paper describes a PBPK model for alfentanil based on human clinical data, but no specific numeric PK parameter values (CL, V, etc.) are reported in the provided text, only qualitative descriptions and DDI fold changes. |
-
-<sub>queue written 2026-12-07 17:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -174,6 +164,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Lötsch_2005 | not_relevant | 2 | 0 | The text is a review article describing general PK/PD modeling principles and citing historical studies, but it does not report new population PD model fitting or estimated parameters for alfentanil. |
 | PGx | Lötsch_2005_2 | not_relevant | 6 | 5 | The abstract describes an association between an m-opioid receptor polymorphism and higher pain relief demands for alfentanil, but it does not report specific quantitative pharmacokinetic (PK) or pharmacodynamic (PD) effect sizes (e.g., fitted IC50, clearance, etc.). |
 | popPK | Maharaj_2025 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of remifentanil, not alfentanil. |
+| popPK | Marsot_2009_PAGE | irrelevant | 4 | 0 | The study evaluates a population PK model for alfentanil in obese patients, but the evidence only provides validation performance metrics (MDPE/MDAPE) and references a prior model without listing the specific numeric PK parameter values (CL, V, etc.) required for extraction. |
 | popPK | Mertens_2004 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of propofol, using alfentanil as a co-administered agent to study interactions rather than as the subject of PK parameter estimation. |
 | PGx | Meuldermans_1988 | not_relevant | 2 | 10 | The paper explicitly states there was no evidence for a metabolic deficiency in the debrisoquine poor metabolizer subject, reporting similar PK parameters among subjects. |
 | PGx | Miller_1995 | not_relevant | 0 | 0 | The study investigates the dose of edrophonium needed to reverse mivacurium-induced block and contains no data on genetic variants or pharmacogenomics. |

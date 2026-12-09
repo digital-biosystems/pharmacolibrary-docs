@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Imipenem_Wang2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.299346
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.638888888888889e-06,
+  "F": 1.0,
+  "MM": 0.299346,
+  "VdPerKg": 0.00016714285714285716,
+  "VdpPerKg": 0.0004185714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 3.3055555555555558e-06,
+  "k21": 3.3055555555555558e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662019
+ },
+ "reference_peaks": {
+  "C_central": 0.0007204271959022748
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -23,7 +23,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:49 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,392/98 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 23:23 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,238/72 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -38,15 +38,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Guidi_2016_PAGE.pdf` | M. Guidi et al., Population pharmacokinetic analysis of…, PAGE (2016) | popPK | 9 |  |  | The paper describes a population PK model for Debio 1143 and its metabolite in humans, but specific numeric parameter values (like median CL, V, etc.) are not explicitly listed in the abstract text provided, though relative changes (e.g., 22% decrease in CLM) are mentioned. |
+| `Rouits_2013_PAGE.pdf` | E.Rouits et al., Population pharmacokinetic model for De…, PAGE (2013) | popPK | 9 |  |  | The paper reports a population PK model for debio_1143 but the text describes the model structure qualitatively without providing the specific numeric estimates for clearance, volume, or absorption rates. |
 
-<sub>queue written 2026-12-07 18:49 UTC</sub>
+<sub>queue written 2026-12-07 23:23 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Guidi_2016_PAGE | relevant | 9 | 2 | The paper describes a population PK model for Debio 1143 and its metabolite in humans, but specific numeric parameter values (like median CL, V, etc.) are not explicitly listed in the abstract text provided, though relative changes (e.g., 22% decrease in CLM) are mentioned. |
+| popPK | Rouits_2013_PAGE | relevant | 9 | 2 | The paper reports a population PK model for debio_1143 but the text describes the model structure qualitatively without providing the specific numeric estimates for clearance, volume, or absorption rates. |
 
 
 </details>

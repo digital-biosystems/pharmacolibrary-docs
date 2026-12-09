@@ -20,7 +20,7 @@ Ticarcillin is a carboxypenicillin antibiotic used to treat sepsis, urinary trac
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ticarcillin | parent | 384.427 | C15H16N2O6S2 | DrugBank | [36921](https://pubchem.ncbi.nlm.nih.gov/compound/36921) | Economou_2019, Höffken_1985, Höffken_1986, Watt_2019 |
+| ticarcillin | parent | 384.427 | C15H16N2O6S2 | DrugBank | [36921](https://pubchem.ncbi.nlm.nih.gov/compound/36921) | Economou_2019, Höffken_1985, Höffken_1986, LopezArguello_2023, Watt_2019 |
 
 ## Parameters across studies
 
@@ -35,6 +35,7 @@ Ticarcillin is a carboxypenicillin antibiotic used to treat sepsis, urinary trac
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Economou_2019_reference](drugs/drug_ticarcillin/Ticarcillin_Economou2019_reference.md) | held back | 2-compartment, IV | 3 | Economou CJP et al., Population pharmacokinetics of ticarcil…, International journal of an… (2019) | [10.1016/j.ijantimicag.2019.06.027](https://doi.org/10.1016/j.ijantimicag.2019.06.027) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Höffken_1985_reference](drugs/drug_ticarcillin/Ticarcillin_Hffken1985_reference.md) | — | 1-compartment (no model) | 2 | Höffken G et al., Pharmacokinetics and serum bactericidal…, The Journal of antimicrobia… (1985) | [10.1093/jac/16.6.763](https://doi.org/10.1093/jac/16.6.763) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Höffken_1986_reference](drugs/drug_ticarcillin/Ticarcillin_Hffken1986_reference.md) | — | 1-compartment (no model) | 2 | Höffken G et al., The pharmacokinetics of ticarcillin, cl…, The Journal of antimicrobia… (1986) | [10.1093/jac/17.suppl_c.47](https://doi.org/10.1093/jac/17.suppl_c.47) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states npbp1a, npbp1b, npbp2, npbp3, npbp4, n…</sub> | [LopezArguello_2023_nlmixr2lib_qsp](drugs/drug_ticarcillin/Ticarcillin_LopezArguello2023_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | LopezArguello (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Watt_2019_reference](drugs/drug_ticarcillin/Ticarcillin_Watt2019_reference.md) | — | 1-compartment (no model) | 1 | Watt KM et al., Pharmacokinetics of ticarcillin-clavula…, British journal of clinical… (2019) | [10.1111/bcp.13882](https://doi.org/10.1111/bcp.13882) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Davies_1982_reference](drugs/drug_ticarcillin/Ticarcillin_Davies1982_reference.md) | — | 1-compartment (no model) | 0 | Davies BE et al., Pharmacokinetics of ticarcillin in man, European journal of clinica… (1982) | [10.1007/BF00545973](https://doi.org/10.1007/BF00545973) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jacobs_1985_reference](drugs/drug_ticarcillin/Ticarcillin_Jacobs1985_reference.md) | — | 1-compartment (no model) | 0 | Jacobs RF et al., Ticarcillin/clavulanic acid pharmacokin…, The Journal of pediatrics (1985) | [10.1016/s0022-3476(85)80258-4](https://doi.org/10.1016/s0022-3476(85)80258-4) |
@@ -58,13 +59,13 @@ Ticarcillin is a carboxypenicillin antibiotic used to treat sepsis, urinary trac
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:09 | 14:29 | 4/2/0 | 2/0/0 | 0/0/0 | 510,817/19,089 | einfracz / qwen3.8-27b | 13 | 0/13 | 13/0 | 0 |
+| 2026-10-07 11:09 | 14:29 | 5/2/0 | 2/0/0 | 0/0/0 | 510,817/19,089 | einfracz / qwen3.8-27b | 13 | 0/13 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 111 matched, 75 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -20,7 +20,7 @@ Fusidic acid is an antibiotic used to treat bacterial infections of the skin, ey
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| fusidic acid (fusidic_acid) | parent | 516.709 | C31H48O6 | DrugBank | [3000226](https://pubchem.ncbi.nlm.nih.gov/compound/3000226) | Bulitta_2013, Munkholm_1994 |
+| fusidic acid (fusidic_acid) | parent | 516.709 | C31H48O6 | DrugBank | [3000226](https://pubchem.ncbi.nlm.nih.gov/compound/3000226) | Bulitta_2013, Maggs_2026, Munkholm_1994 |
 
 ## Parameters across studies
 
@@ -33,6 +33,7 @@ Fusidic acid is an antibiotic used to treat bacterial infections of the skin, ey
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Bulitta_2013_reference](drugs/drug_fusidic_acid/FusidicAcid_Bulitta2013_reference.md) | — | 1-compartment (no model) | 2 | Bulitta JB et al., Population pharmacokinetics of fusidic…, Antimicrobial agents and ch… (2013) | [10.1128/AAC.01354-12](https://doi.org/10.1128/AAC.01354-12) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates T_FIRSTDOSE</sub> | [Maggs_2026_nlmixr2lib](drugs/drug_fusidic_acid/FusidicAcid_Maggs2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Maggs (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Munkholm_1994_reference](drugs/drug_fusidic_acid/FusidicAcid_Munkholm1994_reference.md) | — | 1-compartment (no model) | 3 | Munkholm P et al., Antibiotic activity in serum following…, European journal of drug me… (1994) | [10.1007/BF03188860](https://doi.org/10.1007/BF03188860) |
 
 ## Pharmacodynamics (PD)
@@ -40,7 +41,23 @@ Fusidic acid is an antibiotic used to treat bacterial infections of the skin, ey
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Brosche_2010_protein_biosynthesis_activity](drugs/drug_fusidic_acid/pd_Brosche_2010_protein_biosynthesis_activity.md) | protein biosynthesis activity ← fusidic acid · inhibition effect | — | Brosche S et al., Toxicity of five protein synthesis inhi…, Aquatic toxicology (Amsterd… (2010) | [10.1016/j.aquatox.2010.06.008](https://doi.org/10.1016/j.aquatox.2010.06.008) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Phee_2019_cfu](drugs/drug_fusidic_acid/pd_Phee_2019_cfu.md) | A. baumannii cfu ← fusidic acid · direct sigmoid Emax (Hill) effect | — | Phee LM et al., Pharmacokinetic-pharmacodynamic modelli…, The Journal of antimicrobia… (2019) | [10.1093/jac/dky524](https://doi.org/10.1093/jac/dky524) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Phee_2019_cfu](drugs/drug_fusidic_acid/pd_Phee_2019_cfu.md) | A. baumannii cfu ← fusidic acid · direct sigmoid Emax (Hill) effect | — | Phee LM et al., Pharmacokinetic-pharmacodynamic modelli…, The Journal of antimicrobia… (2019) | [10.1093/jac/dky524](https://doi.org/10.1093/jac/dky524) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fusidic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCC2` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | testis | `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `SLCO1B1` inhibitor, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | kidney | `ABCC2` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB11` inhibitor, `ABCC2` inhibitor, `ABCG2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +71,13 @@ Fusidic acid is an antibiotic used to treat bacterial infections of the skin, ey
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:06 | 0:00 | 2/0/0 | 2/0/0 | 0/0/0 | 3,294/29 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 21:03 | 0:03 | 3/0/0 | 2/0/0 | 0/0/0 | 3,755/103 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -81,6 +98,7 @@ Fusidic acid is an antibiotic used to treat bacterial infections of the skin, ey
 | popPK | Marsot_2020 | irrelevant | 0 | 0 | The paper focuses on the population pharmacokinetic model of rifampicin; fusidic acid is only mentioned as a co-administered drug for PK/PD target evaluation, with no PK parameters reported for it. |
 | PGx | Marsot_2020 | not_relevant | 0 | 0 | The paper evaluates rifampicin dosing in osteoarticular infections and mentions fusidic acid only as a co-medication affecting rifampicin's PK/PD targets, with no data on genetic variants affecting fusidic acid pharmacokinetics or pharmacodynamics. |
 | PGx | Munkholm_1994 | not_relevant | 0 | 0 | The paper describes standard pharmacokinetics in a healthy volunteer cohort without investigating the impact of any gene variant, genotype, or phenotype on the PK parameters. |
+| popPK | Phee_2015_PAGE | irrelevant | 0 | 0 | This is an abstract for a study on antimicrobial synergy and pharmacodynamics using colistin and fusidic acid, with no quantitative pharmacokinetic parameters for fusidic acid reported. |
 | popPK | Phee_2019 | irrelevant | 1 | 0 | This is an in vitro antibacterial PK/PD study, and no quantitative fusidic-acid disposition parameters are reported. |
 | popPK | Sherertz_1993 | irrelevant | 2 | 0 | The study is an in vivo efficacy trial in rabbits using catheter coatings, and the abstract reports half-lives for clindamycin/dicloxacillin/chlorhexidine but provides no specific quantitative PK parameters (CL, V, t1/2) for fusidic acid. |
 | PGx | Sherertz_1993 | not_relevant | 0 | 0 | The paper evaluates the efficacy of antibiotic-coated catheters in rabbits and does not report any pharmacogenomic effects on PK or PD parameters for fusidic acid. |

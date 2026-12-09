@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Cigarette toxins&quot;,&quot;href&quot;:&quot;toxins/CIG.md&quot;},{&quot;label&quot;:&quot;Benzo[a]pyrene&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/&quot;},{&quot;label&quot;:&quot;Vermillion_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzoapyrene_Cardoso2024_reference&quot;,&quot;label&quot;:&quot;Cardoso_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Cardoso2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzoapyrene_Vermillion2023_reference&quot;,&quot;label&quot;:&quot;Vermillion_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Vermillion2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzoapyrene_Weyand1986_reference&quot;,&quot;label&quot;:&quot;Weyand_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Weyand1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzoapyrene_Vermillion2022_reference&quot;,&quot;label&quot;:&quot;Vermillion_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Vermillion2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzoapyrene_Cardoso2024_reference&quot;,&quot;label&quot;:&quot;Cardoso_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Cardoso2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzoapyrene_Vermillion2022_reference&quot;,&quot;label&quot;:&quot;Vermillion_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Vermillion2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Benzoapyrene_Vermillion2023_reference&quot;,&quot;label&quot;:&quot;Vermillion_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Vermillion2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzoapyrene_Weyand1986_reference&quot;,&quot;label&quot;:&quot;Weyand_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoapyrene/Benzoapyrene_Weyand1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Benzo[a]pyrene model fails peak time validation (0.5 vs 7.35 hours) and uses unreported default absorption rate and lag time parameters.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 7.35); ka use library defaults, not estimates from this paper (+1 more).
 
 <div class="pk-model-meta" hidden drug="Benzo[a]pyrene" model-id="Benzoapyrene_Vermillion2022_reference" status="needs_review" stale="false" population="human volunteers" measured-compound="Benzo[a]pyrene" parameterization="apparent" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Vermillion Maier ML, Siddens LK, Pennington JM, Uesugi SL, Anderson KA, Tidwell 
 
 ### Reviewer guidance
 
-**Benzo[a]pyrene model fails peak time validation (0.5 vs 7.35 hours) and uses unreported default absorption rate and lag time parameters.**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 7.35); ka use library defaults, not estimates from this paper (+1 more).**
 
-The simulated time to peak is 7.35 hours, exceeding the reported 0.5 hours. The absorption rate constant and lag time were not extracted from the source but left at library defaults. This unreported absorption parameterization causes the significant deviation in peak timing. Extracted — benzoapyrene: V/F 15 L, t1/2z 46.5 hours.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — benzoapyrene: V/F 15 L, t1/2z 46.5 hours.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -131,15 +131,16 @@ The simulated time to peak is 7.35 hours, exceeding the reported 0.5 hours. The 
 | T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 2.51 | 0.005984 |  | unresolved concentration unit (exp 'fg BaP/mL', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 13.8 | 0.005984 |  | unresolved concentration unit (exp 'fg BaP/mL)', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.005984 |  | non-numeric value |
+| T1_cmax | reference | skipped |  | 0.005984 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 5.7 | 0.005984 |  | unresolved concentration unit (exp 'fg/mL)', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 46.5 | 46.49 | 0.9998 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 7.35 | 14.7 | hours→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 7.35 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 7.35 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 7.35 |  | non-numeric value |
+| T1_t_half_terminal | reference | pass | 46.5 | 46.49 | 0.9998 | reported 46.5 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 7.35 | 14.7 | reported 0.5 hours→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 7.35 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 7.35 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 7.35 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

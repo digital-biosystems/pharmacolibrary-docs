@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract.
 
 <div class="pk-model-meta" hidden drug="vamikibart" model-id="Vamikibart_Brizzi2024_reference" status="needs_review" stale="false" population="patients with diabetic and uveitic macular edema" measured-compound="vamikibart" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Francesco Brizzi, Tamara van Donge, Daniela Willen, Vincent Buchheit, Denise Sic
 
 ### Reviewer guidance
 
+**C9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vamikibart: CL 4.32 L/day, t1/2z 7.2 days, V 4.5 mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ah cmax accumulation: this record has 1.08, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -138,6 +142,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

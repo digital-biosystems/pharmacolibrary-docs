@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 1200 mg oral (J01XX08)",
+ "model_id": "Linezolid_Zhang2022_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3373461
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.5555555555555556e-06,
+  "F": 1.0,
+  "MM": 0.3373461,
+  "Tlag": 2160.0,
+  "VdPerKg": 0.0005114285714285714,
+  "VdpPerKg": 0.0008371428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0012,
+  "k12": 2.5000000000000004e-07,
+  "k21": 2.5000000000000004e-07,
+  "ka": 0.0005555555555555556,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 7282.618659598647
+ },
+ "reference_peaks": {
+  "C_central": 0.02637292479761124
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

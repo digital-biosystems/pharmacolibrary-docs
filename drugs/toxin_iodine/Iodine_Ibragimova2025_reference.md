@@ -129,11 +129,12 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 2.438 | 0.9973 | 0.4091 | μg/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | skipped |  | 21.1 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 21.1 | 21.1 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 21 | 21.1 | 1.005 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.1833 | 0.0458 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 2.438 | 0.9973 | 0.4091 | reported 2437.8 μg/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | skipped |  | 21.1 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 21.1 | 21.1 | 0.9999 | reported 21.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 21 | 21.1 | 1.005 | reported 21.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.1833 | 0.0458 | reported 4.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

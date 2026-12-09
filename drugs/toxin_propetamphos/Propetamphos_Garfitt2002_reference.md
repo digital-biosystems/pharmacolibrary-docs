@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Propetamphos&quot;,&quot;href&quot;:&quot;drugs/toxin_propetamphos/&quot;},{&quot;label&quot;:&quot;Garfitt_2002 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propetamphos_Garfitt2002_reference&quot;,&quot;label&quot;:&quot;Garfitt_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propetamphos_Garfitt2002_reference&quot;,&quot;label&quot;:&quot;Garfitt_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Propetamphos — `Propetamphos_Garfitt2002_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Propetamphos" model-id="Propetamphos_Garfitt2002_reference" status="simulated" stale="false" population="human volunteers" measured-compound="MEPT" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Propetamphos" model-id="Propetamphos_Garfitt2002_reference" status="needs_review" stale="false" population="human volunteers" measured-compound="MEPT" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Garfitt SJ, Jones K, Mason HJ, Cocker J. Development of a urinary biomarker for exposure to the organophosphate propetamphos: data from an oral and dermal human volunteer study. Biomarkers : biochemical indicators of exposure, response, and susceptibility to chemicals 7(2):113–122 (2002).
@@ -27,6 +29,8 @@ Garfitt SJ, Jones K, Mason HJ, Cocker J. Development of a urinary biomarker for 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="equation_variable_mept t1_2z_mept"></div>
 
 | label | parameter | value | unit |
@@ -38,7 +42,7 @@ Garfitt SJ, Jones K, Mason HJ, Cocker J. Development of a urinary biomarker for 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +52,13 @@ Garfitt SJ, Jones K, Mason HJ, Cocker J. Development of a urinary biomarker for 
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is propetamphos's own; they describe MEPT.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is propetamphos's own; they describe MEPT. Extracted — MEPT: t1/2z 1.7 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of propetamphos dose: this record has 10, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -133,7 +137,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable | pass | retainedFraction (measured=MEPT) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
 | X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
@@ -156,7 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference/Propetamphos_Garfitt2002_reference_sbml.zip" download>Propetamphos_Garfitt2002_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference/Propetamphos_Garfitt2002_reference_cellml.zip" download>Propetamphos_Garfitt2002_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference/Propetamphos_Garfitt2002_reference_nlmixr2.zip" download>Propetamphos_Garfitt2002_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -1,0 +1,30 @@
+{
+ "dose_source": "library default",
+ "model_id": "Imipenem_Yoshizawa2013_nlmixr2lib_neonates",
+ "molar_masses": {
+  "C_central": 0.299346
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.7604416666666668e-07,
+  "F": 1.0,
+  "MM": 0.299346,
+  "VdPerKg": 1.9505428571428573e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662029
+ },
+ "reference_peaks": {
+  "C_central": 0.00704784102032169
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

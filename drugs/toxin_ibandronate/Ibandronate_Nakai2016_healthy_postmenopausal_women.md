@@ -134,54 +134,55 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 9.02e-06 | 0.9969 | 1.105e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.43e-05 | 0.9969 | 4.103e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4.72e-05 | 0.9969 | 2.112e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 8.6e-05 | 0.9969 | 1.159e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.29e-05 | 0.9969 | 7.728e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.66e-05 | 0.9969 | 6.006e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.65e-05 | 0.9969 | 2.731e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.12e-05 | 0.9969 | 3.195e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.6e-05 | 0.9969 | 1.038e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000111 | 0.9969 | 8981 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000272 | 0.9969 | 3665 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000254 | 0.9969 | 3925 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.05e-05 | 0.9969 | 1.648e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000117 | 0.9969 | 8521 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000186 | 0.9969 | 5360 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000388 | 0.9969 | 2569 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | skipped |  | 0.9969 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 9.02e-06 | 0.9969 | 1.105e+05 | reported 9.02 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.43e-05 | 0.9969 | 4.103e+04 | reported 24.3 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.72e-05 | 0.9969 | 2.112e+04 | reported 47.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 8.6e-05 | 0.9969 | 1.159e+04 | reported 86.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.29e-05 | 0.9969 | 7.728e+04 | reported 12.9 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.66e-05 | 0.9969 | 6.006e+04 | reported 16.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.65e-05 | 0.9969 | 2.731e+04 | reported 36.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.12e-05 | 0.9969 | 3.195e+04 | reported 31.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.6e-05 | 0.9969 | 1.038e+04 | reported 96.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000111 | 0.9969 | 8981 | reported 111.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000272 | 0.9969 | 3665 | reported 272.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000254 | 0.9969 | 3925 | reported 254.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.05e-05 | 0.9969 | 1.648e+04 | reported 60.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000117 | 0.9969 | 8521 | reported 117.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000186 | 0.9969 | 5360 | reported 186.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000388 | 0.9969 | 2569 | reported 388.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped |  | 0.9969 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 0.75 | 0.9969 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.19 | 0.9969 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 14.4 | 14.4 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 20.4 | 14.4 | 0.7059 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 21.5 | 14.4 | 0.6698 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 23 | 14.4 | 0.6261 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 9.59 | 14.4 | 1.502 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 21.3 | 14.4 | 0.6761 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 16 | 14.4 | 0.9 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 19.6 | 14.4 | 0.7347 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 15.9 | 14.4 | 0.9057 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 16.1 | 14.4 | 0.8944 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 17 | 14.4 | 0.8471 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 18.9 | 14.4 | 0.7619 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 18.7 | 14.4 | 0.77 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 18.5 | 14.4 | 0.7784 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 18.5 | 14.4 | 0.7784 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 18.9 | 14.4 | 0.7619 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 14.4 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.98 | 0.1443 | 0.1472 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.19 | 0.1443 | 0.1213 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.19 | 0.1443 | 0.1213 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.75 | 0.1443 | 0.1924 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.917 | 0.1443 | 0.1573 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.837 | 0.1443 | 0.1724 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.75 | 0.1443 | 0.1924 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.917 | 0.1443 | 0.1573 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.75 | 0.1443 | 0.1924 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.917 | 0.1443 | 0.1573 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.08 | 0.1443 | 0.1336 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 14.4 | 14.4 | 1 | reported 14.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 20.4 | 14.4 | 0.7059 | reported 20.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 21.5 | 14.4 | 0.6698 | reported 21.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 23 | 14.4 | 0.6261 | reported 23.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 9.59 | 14.4 | 1.502 | reported 9.59 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 21.3 | 14.4 | 0.6761 | reported 21.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 16 | 14.4 | 0.9 | reported 16.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 19.6 | 14.4 | 0.7347 | reported 19.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.9 | 14.4 | 0.9057 | reported 15.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 16.1 | 14.4 | 0.8944 | reported 16.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 17 | 14.4 | 0.8471 | reported 17.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18.9 | 14.4 | 0.7619 | reported 18.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18.7 | 14.4 | 0.7701 | reported 18.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18.5 | 14.4 | 0.7784 | reported 18.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18.5 | 14.4 | 0.7784 | reported 18.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18.9 | 14.4 | 0.7619 | reported 18.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 14.4 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.98 | 0.1443 | 0.1472 | reported 0.98 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.19 | 0.1443 | 0.1213 | reported 1.19 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.19 | 0.1443 | 0.1213 | reported 1.19 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.75 | 0.1443 | 0.1924 | reported 0.75 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.917 | 0.1443 | 0.1573 | reported 0.917 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.837 | 0.1443 | 0.1724 | reported 0.837 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.75 | 0.1443 | 0.1924 | reported 0.75 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.917 | 0.1443 | 0.1573 | reported 0.917 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.75 | 0.1443 | 0.1924 | reported 0.75 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.917 | 0.1443 | 0.1573 | reported 0.917 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.08 | 0.1443 | 0.1336 | reported 1.08 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -199,11 +200,11 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_modelica.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_fmi.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_matlab.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_matlab.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_sbml.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_cellml.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_sbml.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_cellml.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Nakai2016_healthy_postmenopausal_women/Ibandronate_Nakai2016_healthy_postmenopausal_women_nlmixr2.zip" download>Ibandronate_Nakai2016_healthy_postmenopausal_women_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

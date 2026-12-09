@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record for dihydroergotamine was rejected because it lacks kinetic parameters, containing only summary statistics for Cmax (3063.0 pg/mL) and tmax (9.2 minutes).
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Noveck2013_map0004_1_0_mg_second_dose_2" status="rejected" stale="false" population="healthy adults" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Noveck RJ, Douglas PS, Chow SC, Mangum B, Kori S, Kellerman DJ. Assessing acute 
 
 ### Reviewer guidance
 
-**The record for dihydroergotamine was rejected because it lacks kinetic parameters, containing only summary statistics for Cmax (3063.0 pg/mL) and tmax (9.2 minutes).**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model record contains only observed exposure metrics rather than fitted pharmacokinetic parameters. Specifically, it lists a mean Cmax of 3063.0 pg/mL and a tmax of 9.2 minutes. No clearance, volume, or rate constants were extracted, classifying the source as an exposure/outcome paper unsuitable for PK modeling. Extracted — dihydroergotamine: Cmax 3.06e+03 pg/mL, tmax 9.2 minutes.
+Extracted — dihydroergotamine: Cmax 3.06e+03 pg/mL, tmax 9.2 minutes.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

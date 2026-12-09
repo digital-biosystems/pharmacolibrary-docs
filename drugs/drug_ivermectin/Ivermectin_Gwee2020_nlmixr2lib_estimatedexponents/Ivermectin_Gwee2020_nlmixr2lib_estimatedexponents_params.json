@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 12 mg oral (P02CF01)",
+ "model_id": "Ivermectin_Gwee2020_nlmixr2lib_estimatedexponents",
+ "molar_masses": {
+  "C_central": 1.7361849999999999
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.8694444444444447e-06,
+  "F": 1.0,
+  "MM": 1.7361849999999999,
+  "Tlag": 0.0,
+  "VdPerKg": 0.002285714285714286,
+  "VdpPerKg": 0.006385714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.2e-05,
+  "k12": 8.194444444444446e-07,
+  "k21": 8.194444444444446e-07,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 18007.21442885771
+ },
+ "reference_peaks": {
+  "C_central": 5.611589033017042e-05
+ },
+ "stop_time": 345600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

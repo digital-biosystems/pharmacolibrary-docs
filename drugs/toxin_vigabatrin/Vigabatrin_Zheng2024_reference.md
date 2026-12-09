@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Vigabatrin&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/&quot;},{&quot;label&quot;:&quot;Zheng_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vigabatrin_Bachmann1996_reference&quot;,&quot;label&quot;:&quot;Bachmann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Bachmann1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Jacob2016_reference&quot;,&quot;label&quot;:&quot;Jacob_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Jacob2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Ounissi2019_reference&quot;,&quot;label&quot;:&quot;Ounissi_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Ounissi2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Rey1992_reference&quot;,&quot;label&quot;:&quot;Rey_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Rey1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_r_vgb_in_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_r_vgb_in_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_r_vgb_in_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_reference&quot;,&quot;label&quot;:&quot;Zheng_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vigabatrin_Bachmann1996_reference&quot;,&quot;label&quot;:&quot;Bachmann_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Bachmann1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Jacob2016_reference&quot;,&quot;label&quot;:&quot;Jacob_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Jacob2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Ounissi2019_reference&quot;,&quot;label&quot;:&quot;Ounissi_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Ounissi2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Rey1992_reference&quot;,&quot;label&quot;:&quot;Rey_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Rey1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_r_vgb_in_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_r_vgb_in_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_r_vgb_in_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_reference&quot;,&quot;label&quot;:&quot;Zheng_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_r_vgb_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_r_vgb_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_single_enantiomer_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_single_enantiomer_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_r_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_r_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_r_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vigabatrin_Zheng2024_vgb_racemate_s_vgb&quot;,&quot;label&quot;:&quot;Zheng_2024_vgb_racemate_s_vgb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_s_vgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The one-compartment model fails to reproduce vigabatrin tmax and Cmax because the absorption rate constant was not extracted from the source.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.406, model 2.63); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0404, model 0.00941) (+3 more).
 
 <div class="pk-model-meta" hidden drug="Vigabatrin" model-id="Vigabatrin_Zheng2024_reference" status="needs_review" stale="false" population="male Sprague-Dawley rats" measured-compound="R-Vigabatrin; S-Vigabatrin" parameterization="apparent" topology="1C"></div>
 
@@ -59,11 +59,11 @@ Zheng Q, He S, Xu SL, Ma MD, Fan M, Ge JF. Pharmacokinetics and tissue distribut
 
 ### Reviewer guidance
 
-**The one-compartment model fails to reproduce vigabatrin tmax and Cmax because the absorption rate constant was not extracted from the source.**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.406, model 2.63); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0404, model 0.00941) (+3 more).**
 
-The absorption rate constant and lag time were left at library defaults rather than being estimated, as they were not reported in the paper. Simulated time to peak was 2.6273720775033915 h, whereas reported values ranged from 0.27 to 0.906 h. Simulated peak concentration was 0.009411703301670859 kg/m3, falling below reported values of 0.018632000000000003 to 0.17481800000000003 kg/m3. The model builder also assumed complete bioavailability, which lacks explicit support in the source. Extracted — R-Vigabatrin; S-Vigabatrin: t1/2z 2.29 h, V/F 2.44 L/kg, CL/F 0.751 L/h/kg.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. None of the extracted parameters is vigabatrin's own; they describe R-Vigabatrin; S-Vigabatrin. Extracted — R-Vigabatrin; S-Vigabatrin: t1/2z 2.29 h, V/F 2.44 L/kg, CL/F 0.751 L/h/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -143,72 +143,73 @@ The absorption rate constant and lag time were left at library defaults rather t
 | T3_output_variable |  | pass | C_central (measured=R-Vigabatrin; S-Vigabatrin) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.04036 | 0.009412 | 0.2332 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.03442 | 0.009412 | 0.2734 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.02757 | 0.009412 | 0.3414 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.02512 | 0.009412 | 0.3747 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.02103 | 0.009412 | 0.4475 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.01863 | 0.009412 | 0.5051 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.1748 | 0.009412 | 0.0538 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.08325 | 0.009412 | 0.113 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.1255 | 0.009412 | 0.075 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.08638 | 0.009412 | 0.109 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.06788 | 0.009412 | 0.1387 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0291 | 0.009412 | 0.3234 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.04036 | 0.009412 | 0.2332 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.1255 | 0.009412 | 0.075 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.03442 | 0.009412 | 0.2734 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.08638 | 0.009412 | 0.109 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.02757 | 0.009412 | 0.3414 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.06788 | 0.009412 | 0.1387 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.02512 | 0.009412 | 0.3747 | mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0291 | 0.009412 | 0.3234 | mg/L→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.04036 | 0.009412 | 0.2332 | reported 40.362 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.03442 | 0.009412 | 0.2734 | reported 34.421 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.02757 | 0.009412 | 0.3414 | reported 27.566 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.02512 | 0.009412 | 0.3747 | reported 25.121 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.02103 | 0.009412 | 0.4475 | reported 21.033 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.01863 | 0.009412 | 0.5051 | reported 18.632 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.1748 | 0.009412 | 0.0538 | reported 174.818 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.08325 | 0.009412 | 0.113 | reported 83.254 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.1255 | 0.009412 | 0.075 | reported 125.499 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.08638 | 0.009412 | 0.109 | reported 86.382 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.06788 | 0.009412 | 0.1387 | reported 67.88 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0291 | 0.009412 | 0.3234 | reported 29.098 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.04036 | 0.009412 | 0.2332 | reported 40.362 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.1255 | 0.009412 | 0.075 | reported 125.499 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.03442 | 0.009412 | 0.2734 | reported 34.421 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.08638 | 0.009412 | 0.109 | reported 86.382 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.02757 | 0.009412 | 0.3414 | reported 27.566 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.06788 | 0.009412 | 0.1387 | reported 67.88 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.02512 | 0.009412 | 0.3747 | reported 25.121 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0291 | 0.009412 | 0.3234 | reported 29.098 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.5 | 0.009412 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 6 | 0.009412 |  | unresolved concentration unit (exp '–8 h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1 | 0.009412 |  | unresolved concentration unit (exp '–2 h', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 2.285 | 2.289 | 1.002 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.269 | 2.289 | 1.009 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.035 | 2.289 | 0.7543 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.836 | 2.289 | 0.8072 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.705 | 2.289 | 0.8463 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.94 | 2.289 | 1.18 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.327 | 2.289 | 0.6881 | →SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.063 | 2.289 | 1.11 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.909 | 2.289 | 0.787 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.799 | 2.289 | 1.272 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.301 | 2.289 | 0.9949 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.796 | 2.289 | 1.275 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.268 | 2.289 | 1.009 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.285 | 2.289 | 1.002 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.799 | 2.289 | 1.272 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.269 | 2.289 | 1.009 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.301 | 2.289 | 0.9949 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.035 | 2.289 | 0.7543 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.796 | 2.289 | 1.275 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.836 | 2.289 | 0.8072 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.268 | 2.289 | 1.009 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped | 2 | 2.289 |  | unresolved time unit '–3 h' |
-| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.719 | 2.627 | 3.654 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.468 | 2.627 | 5.614 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 2.627 | 5.255 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.437 | 2.627 | 6.012 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.438 | 2.627 | 5.999 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.906 | 2.627 | 2.9 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.344 | 2.627 | 7.638 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.76 | 2.627 | 3.457 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.27 | 2.627 | 9.731 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.594 | 2.627 | 4.423 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.344 | 2.627 | 7.638 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.719 | 2.627 | 3.654 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.76 | 2.627 | 3.457 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.468 | 2.627 | 5.614 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.27 | 2.627 | 9.731 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.594 | 2.627 | 4.423 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.285 | 2.286 | 1 | reported 2.285 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.269 | 2.286 | 1.007 | reported 2.269 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.035 | 2.286 | 0.7531 | reported 3.035 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.836 | 2.286 | 0.806 | reported 2.836 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.705 | 2.286 | 0.845 | reported 2.705 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.94 | 2.286 | 1.178 | reported 1.94 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.327 | 2.286 | 0.687 | reported 3.327 →SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.063 | 2.286 | 1.108 | reported 2.063 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.909 | 2.286 | 0.7857 | reported 2.909 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.799 | 2.286 | 1.27 | reported 1.799 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.301 | 2.286 | 0.9934 | reported 2.301 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.796 | 2.286 | 1.273 | reported 1.796 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.268 | 2.286 | 1.008 | reported 2.268 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.285 | 2.286 | 1 | reported 2.285 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.799 | 2.286 | 1.27 | reported 1.799 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.269 | 2.286 | 1.007 | reported 2.269 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.301 | 2.286 | 0.9934 | reported 2.301 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.035 | 2.286 | 0.7531 | reported 3.035 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.796 | 2.286 | 1.273 | reported 1.796 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.836 | 2.286 | 0.806 | reported 2.836 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.268 | 2.286 | 1.008 | reported 2.268 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped | 2 | 2.286 |  | unresolved time unit '–3 h' |
+| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | reported 0.406 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.719 | 2.627 | 3.654 | reported 0.719 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.468 | 2.627 | 5.614 | reported 0.468 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | reported 0.406 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 2.627 | 5.255 | reported 0.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.437 | 2.627 | 6.012 | reported 0.437 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.438 | 2.627 | 5.999 | reported 0.438 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.906 | 2.627 | 2.9 | reported 0.906 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.344 | 2.627 | 7.638 | reported 0.344 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.76 | 2.627 | 3.457 | reported 0.76 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.27 | 2.627 | 9.731 | reported 0.27 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.594 | 2.627 | 4.423 | reported 0.594 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | reported 0.406 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.344 | 2.627 | 7.638 | reported 0.344 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.719 | 2.627 | 3.654 | reported 0.719 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.76 | 2.627 | 3.457 | reported 0.76 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.468 | 2.627 | 5.614 | reported 0.468 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.27 | 2.627 | 9.731 | reported 0.27 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.406 | 2.627 | 6.471 | reported 0.406 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.594 | 2.627 | 4.423 | reported 0.594 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

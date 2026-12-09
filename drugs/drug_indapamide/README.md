@@ -24,6 +24,21 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_indapamide/pd_Croixmarie_2025_PAGE_SBP.md) | systolic blood pressure ← indapamide · indirect response — drug inhibits the production of systolic blood pressure | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=indapamide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `EPHX1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: Erythrocyte (binder), KCNQ1 (blocker), SLC12A3 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -36,7 +51,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:30 | 0:07 | 0/0/0 | 1/0/0 | 0/0/0 | 8,972/1,304 | einfracz / qwen3.8-27b | 6 | 3/7 | 6/0 | 0 |
+| 2026-12-08 10:24 | 0:00 | 0/0/0 | 1/0/0 | 0/0/0 | 1,099/73 | einfracz / qwen3.8-27b | 6 | 3/7 | 6/0 | 0 |
 
 ## Coverage
 
@@ -51,7 +66,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Croixmarie_2025_PAGE.pdf` | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK model for indapamide (two-compartment, first-order absorption) in healthy volunteers, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
+| `Laveille_1993_PAGE.pdf` | C. Laveille et al., Indapamide Population Phamacokinetics V…, PAGE (1993) | popPK | 10 |  |  | The paper describes a population pharmacokinetic modeling study for indapamide, but the specific numeric parameter values are not present in the text (likely in the original presentation slides or figures not included). |
 | `Khalifa_1999.pdf` | Khalifa M et al., Block of potassium currents in guinea p…, The Journal of pharmacology… (1999) | pd | 5 |  | [9918600](https://www.ncbi.nlm.nih.gov/pubmed/9918600) | metadata signals extractable PD data (IC50) |
 | `Nazaret_1987.pdf` | Nazaret C et al., Inhibition of the Cl-/NaCO3- anion exch…, European journal of pharmac… (1987) | pd | 5 | [10.1016/0014-2999(87)90388-8](https://doi.org/10.1016/0014-2999(87)90388-8) | [3440481](https://www.ncbi.nlm.nih.gov/pubmed/3440481) | metadata signals extractable PD data (IC50) |
 | `Chu_2007.pdf` | Chu XY et al., Transport of the dipeptidyl peptidase-4…, The Journal of pharmacology… (2007) | pd | 4 | [10.1124/jpet.106.116517](https://doi.org/10.1124/jpet.106.116517) | [17314201](https://www.ncbi.nlm.nih.gov/pubmed/17314201) | metadata signals extractable PD data (IC50) |
@@ -60,7 +75,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Wang_2014.pdf` | Wang TH et al., Genetic polymorphisms of metabolic enzy…, The AAPS journal (2014) | pgx | 8 | [10.1208/s12248-013-9535-x](https://doi.org/10.1208/s12248-013-9535-x) | [24357089](https://www.ncbi.nlm.nih.gov/pubmed/24357089) | metadata signals extractable PGX data (CYP2A6, PK/PD-context) |
 | `Anfinogenova_2026.pdf` | Anfinogenova ND et al., Pharmacogenetic Drug Administration and…, Archives of medical research (2026) | pgx | 5 | [10.1016/j.arcmed.2025.103307](https://doi.org/10.1016/j.arcmed.2025.103307) | [40997434](https://www.ncbi.nlm.nih.gov/pubmed/40997434) | metadata signals extractable PGX data (CYP3A5) |
 
-<sub>queue written 2026-12-07 02:30 UTC</sub>
+<sub>queue written 2026-12-08 10:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +111,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Jespersen_1983 | not_relevant | 1 | 0 | The text is an abstract discussing the methodological challenges of using drinking water for drug administration in rats, noting that stability and intake control are needed to establish dose-response relationships, but it does not report any specific numeric PD parameters or concentration-effect data for indapamide. |
 | popPK | Khalifa_1999 | irrelevant | 0 | 0 | no_text gate: only 167 chars of text extracted (&lt; 400) |
 | PD | Khalifa_1999 | not_relevant | 0 | 0 | The paper investigates diphenhydramine, not indapamide. |
+| popPK | Laveille_1993_PAGE | irrelevant | 10 | 0 | The paper describes a population pharmacokinetic modeling study for indapamide, but the specific numeric parameter values are not present in the text (likely in the original presentation slides or figures not included). |
 | popPK | Leenen_1983 | irrelevant | 0 | 0 | The study reports hemodynamic and clinical effects (blood pressure, volume) rather than pharmacokinetic parameters (CL, V, t1/2). |
 | popPK | Leenen_1988 | irrelevant | 0 | 0 | The study focuses on cardiovascular effects and dose-response for blood pressure, reporting no pharmacokinetic parameters such as clearance, volume, or half-life for indapamide. |
 | popPK | Lu_1998 | irrelevant | 0 | 0 | no_text gate: only 124 chars of text extracted (&lt; 400) |

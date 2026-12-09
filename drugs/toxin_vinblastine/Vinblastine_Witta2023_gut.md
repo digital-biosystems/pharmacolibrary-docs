@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> The AUC value 3467 nM × h for vinblastine has a unit dimension incompatible with structural parameters, and the unit lacks SI conversion data.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_gut" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**The AUC value 3467 nM × h for vinblastine has a unit dimension incompatible with structural parameters, and the unit lacks SI conversion data.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.**
 
-The record lists a vinblastine AUC of 3467 nM × h, where the nanomolar concentration creates a dimension conflicting with the mass-time-length requirements of structural parameters. Additionally, the nM × h unit is not convertible to SI, preventing a valid numerical representation. Extracted — vinblastine: AUCt 3.47e+03 nM × h, t1/2z 1.27 h, V 13.4 L/kg.
+A reported unit could not be converted (AUCt), so that value has no SI equivalent. Extracted — vinblastine: AUCt 3.47e+03 nM × h, t1/2z 1.27 h, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

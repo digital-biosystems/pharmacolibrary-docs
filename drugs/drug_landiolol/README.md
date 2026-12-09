@@ -31,7 +31,7 @@ Landiolol is a beta blocker used to control fast heart rhythms like atrial fibri
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kunisawa_2015 · CL ·/kg</text><circle cx="244.2" cy="30.0" r="4" fill="#ef6c00"><title>Kunisawa_2015 · CL ·/kg: 142.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kunisawa_2015_2 · CL ·/kg</text><circle cx="255.4" cy="46.0" r="4" fill="#ef6c00"><title>Kunisawa_2015_2 · CL ·/kg: 153.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kunisawa_2015 · V1 ·/kg</text><circle cx="441.9" cy="30.0" r="4" fill="#ef6c00"><title>Kunisawa_2015 · V1 ·/kg: 5.243 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kunisawa_2015_2 · V1 ·/kg</text><circle cx="487.3" cy="46.0" r="4" fill="#ef6c00"><title>Kunisawa_2015_2 · V1 ·/kg: 7.07 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kunisawa_2015_2 · CL</text><circle cx="228.6" cy="30.0" r="4" fill="#ef6c00"><title>Kunisawa_2015_2 · CL: 128.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kunisawa_2015 · CL ·/kg</text><circle cx="244.2" cy="46.0" r="4" fill="#ef6c00"><title>Kunisawa_2015 · CL ·/kg: 142.8 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kunisawa_2015_2 · CL ·/kg</text><circle cx="255.4" cy="62.0" r="4" fill="#ef6c00"><title>Kunisawa_2015_2 · CL ·/kg: 153.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kunisawa_2015_2 · V1</text><circle cx="420.3" cy="30.0" r="4" fill="#ef6c00"><title>Kunisawa_2015_2 · V1: 4.55 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kunisawa_2015 · V1 ·/kg</text><circle cx="441.9" cy="46.0" r="4" fill="#ef6c00"><title>Kunisawa_2015 · V1 ·/kg: 5.243 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kunisawa_2015_2 · V1 ·/kg</text><circle cx="487.3" cy="62.0" r="4" fill="#ef6c00"><title>Kunisawa_2015_2 · V1 ·/kg: 7.07 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -40,8 +40,23 @@ Landiolol is a beta blocker used to control fast heart rhythms like atrial fibri
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Kunisawa_2015_reference](drugs/drug_landiolol/Landiolol_Kunisawa2015_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Kunisawa T et al., Target-controlled infusion and populati…, Journal of anesthesia (2015) | [10.1007/s00540-014-1908-5](https://doi.org/10.1007/s00540-014-1908-5) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Kunisawa_2015_2_reference](drugs/drug_landiolol/Landiolol_Kunisawa2015v2_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Kunisawa T et al., Target-controlled infusion and populati…, Therapeutics and clinical r… (2015) | [10.2147/TCRM.S74867](https://doi.org/10.2147/TCRM.S74867) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Kunisawa_2015_2_nlmixr2lib](drugs/drug_landiolol/Landiolol_Kunisawa2015v2_nlmixr2lib.md) | — | nonlinear / manual (no model) | 4 | Kunisawa T et al., Target-controlled infusion and populati…, Therapeutics and clinical r… (2015) | [10.2147/TCRM.S74867](https://doi.org/10.2147/TCRM.S74867) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [↳ reference](drugs/drug_landiolol/Landiolol_Kunisawa2015v2_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Honda_2008_reference](drugs/drug_landiolol/Landiolol_Honda2008_reference.md) | — | 1-compartment (no model) | 0 | Honda N et al., Population pharmacokinetics of landiolo…, Drug metabolism and pharmac… (2008) | [10.2133/dmpk.23.447](https://doi.org/10.2133/dmpk.23.447) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=landiolol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | blood | `BCHE` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `BCHE` substrate, `CES2` substrate, `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CES2` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +70,13 @@ Landiolol is a beta blocker used to control fast heart rhythms like atrial fibri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:05 | 11:15 | 2/1/0 | 0/0/0 | 0/0/0 | 230,237/27,814 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 5/2 | 9/0 | 0 |
+| 2026-10-07 00:05 | 11:15 | 3/1/0 | 0/0/0 | 0/0/0 | 230,237/27,814 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 5/2 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 23 matched, 16 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

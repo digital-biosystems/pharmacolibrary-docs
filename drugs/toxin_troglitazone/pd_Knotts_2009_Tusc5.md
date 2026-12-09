@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Troglitazone stimulates Tusc5 mRNA abundance in 3T3-L1 adipocytes via PPARγ receptor binding and subsequent promoter interaction, resulting in over 200% induction of mRNA levels. The drug has an EC50 approximately 50 times higher than that of GW1929, though specific potency values or rate constants are not provided.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Knotts_2009`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

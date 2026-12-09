@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Dimethyltryptamine&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/&quot;},{&quot;label&quot;:&quot;VanLeuken_2024_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Eckern_s_2022_WCoP_alpha_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022_WCoP \u00b7 alpha power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_WCoP_alpha_power.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2022_WCoP_beta_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022_WCoP \u00b7 beta power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_WCoP_beta_power.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2022_WCoP_signal_diversity&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022_WCoP \u00b7 signal diversity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_WCoP_signal_diversity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2022_psychedelic_intensity&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022 \u00b7 psychedelic intensity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_psychedelic_intensity.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_LZc&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 LZc&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_LZc.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_alpha_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 alpha power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_alpha_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_beta_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 beta power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_beta_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="Dimethyltryptamine" model-id="Dimethyltryptamine_VanLeuken2024_reference" status="needs_review" stale="false" population="healthy smokers and non-smokers" measured-compound="dimethyltryptamine" parameterization="mechanistic" topology="1C"></div>
 
@@ -48,9 +49,13 @@ Marloes B. van Leuken, Marije E. Otto, Katelijne V. van der Heijden, Gabriël E.
 
 ### Reviewer guidance
 
+**Only volume was extracted — no clearance.**
+
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dimethyltryptamine: V2 38.4 L, Q 63.3 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dimethyltryptamine, the second reading N,N-dimethyltryptamine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -136,6 +141,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

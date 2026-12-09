@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;delamanid&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Delamanid_Sawe2026_reference&quot;,&quot;label&quot;:&quot;Sawe_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_delamanid/Delamanid_Sawe2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # delamanid
 
@@ -20,12 +21,18 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| delamanid | parent | 534.492 | C25H25F3N4O6 | DrugBank | — | Sawe_2026_PAGE, Tanneau_2021_PAGE, Wang_2020 |
+| delamanid | parent | 534.492 | C25H25F3N4O6 | DrugBank | — | Sasaki_2022, Sawe_2026_PAGE, Tanneau_2021_PAGE, Wang_2020 |
 | DM-6705 | metabolite | — (mass units only) | — | — | — | — |
+
+## Start here
+
+> **Sawe_2026_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> lactating women with rifampicin-resistant tuberculosis. [Run it in the simulator](drugs/drug_delamanid/Delamanid_Sawe2026_reference.md?tab=Simulation) · [record](drugs/drug_delamanid/Delamanid_Sawe2026_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · CL</text><circle cx="450.2" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL: 17 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sawe_2026_PAGE · CL</text><circle cx="477.3" cy="46.0" r="4" fill="#78909c"><title>Sawe_2026_PAGE · CL: 29 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wang_2020 · CL/F</text><circle cx="306.7" cy="62.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL/F: 1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · V</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · V: 13 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sawe_2026_PAGE · V</text><circle cx="449.0" cy="46.0" r="4" fill="#78909c"><title>Sawe_2026_PAGE · V: 302 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · CL</text><circle cx="450.2" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL: 17 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sawe_2026_PAGE · CL</text><circle cx="477.3" cy="46.0" r="4" fill="#ef6c00"><title>Sawe_2026_PAGE · CL: 29 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wang_2020 · CL/F</text><circle cx="306.7" cy="62.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL/F: 1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · V</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · V: 13 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sawe_2026_PAGE · V</text><circle cx="449.0" cy="46.0" r="4" fill="#ef6c00"><title>Sawe_2026_PAGE · V: 302 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -33,11 +40,26 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sawe_2026_PAGE_reference](drugs/drug_delamanid/Delamanid_Sawe2026_reference.md) | — | 1-compartment (no model) | 4 | Sharon Sawe et al., POPULATION PHARMACOKINETICS OF DELAMANI…, PAGE (2026) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q95 — no SI value to build from</sub> | [Wang_2020_reference](drugs/drug_delamanid/Delamanid_Wang2020_reference.md) | — | 2-compartment (no model) | 10 (+3 cov.) | Wang X et al., Population Pharmacokinetic Analysis of…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.01202-20](https://doi.org/10.1128/AAC.01202-20) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sasaki_2022_reference](drugs/drug_delamanid/Delamanid_Sasaki2022_reference.md) | — | parent + metabolite (no model) | 0 | Sasaki T et al., Population Pharmacokinetic and Concentr…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01608-21](https://doi.org/10.1128/AAC.01608-21) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, central_…</sub> | [Sasaki_2022_nlmixr2lib](drugs/drug_delamanid/Delamanid_Sasaki2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sasaki T et al., Population Pharmacokinetic and Concentr…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01608-21](https://doi.org/10.1128/AAC.01608-21) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_qtc_dm6705](drugs/drug_delamanid/Delamanid_Sasaki2022_nlmixr2lib_qtc_dm6705.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_qtc_parent](drugs/drug_delamanid/Delamanid_Sasaki2022_nlmixr2lib_qtc_parent.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_delamanid/Delamanid_Sasaki2022_reference.md) | — | parent + metabolite (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Sawe_2026_PAGE_reference](drugs/drug_delamanid/Delamanid_Sawe2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Sharon Sawe et al., POPULATION PHARMACOKINETICS OF DELAMANI…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Wang_2020_nlmixr2lib](drugs/drug_delamanid/Delamanid_Wang2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wang X et al., Population Pharmacokinetic Analysis of…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.01202-20](https://doi.org/10.1128/AAC.01202-20) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q95 — no SI value to build from</sub> | [↳ reference](drugs/drug_delamanid/Delamanid_Wang2020_reference.md) | — | 2-compartment (no model) | 10 (+3 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Tanneau_2021_PAGE_reference](drugs/drug_delamanid/Delamanid_Tanneau2021_reference.md) | — | 1-compartment (no model) | 5 | Lénaïg Tanneau et al., Population pharmacokinetics of delamani…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tanneau_2022_reference](drugs/drug_delamanid/Delamanid_Tanneau2022_reference.md) | — | 1-compartment (no model) | 0 | Tanneau L et al., Population Pharmacokinetics of Delamani…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01133-2](https://doi.org/10.1007/s40262-022-01133-2) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=delamanid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,13 +73,13 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 11:56 | 1:03 | 2/3/0 | 0/0/0 | 0/0/0 | 21,483/6,802 | einfracz / qwen3.8-27b | 8 | 8/0 | 8/0 | 0 |
+| 2026-12-07 11:56 | 1:03 | 6/3/0 | 0/0/0 | 0/0/0 | 21,483/6,802 | einfracz / qwen3.8-27b | 8 | 8/0 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 6  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'Kaf' 19.6 h-1 ≠ Q95.
 
 <div class="pk-model-meta" hidden drug="budesonide" model-id="Budesonide_Soulele2017_reference" status="needs_review" stale="false" population="asthma patients" measured-compound="budesonide" parameterization="apparent" topology="2C"></div>
 
@@ -51,9 +51,13 @@ Konstantina Soulele, Panos Macheras, Vangelis Karalis. Population pharmacokineti
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'Kaf' 19.6 h-1 ≠ Q95.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — budesonide: kabs 0.11 h-1, V1/F 271 L, V2/F 218 L, Q/F 305 L/h, CL/F 185 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of kaf: this record has none, the second reading 19.6; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

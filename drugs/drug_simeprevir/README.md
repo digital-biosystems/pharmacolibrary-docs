@@ -39,6 +39,26 @@ Simeprevir is a protease inhibitor antiviral medication used for hepatitis C and
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Pham_2019_EC50](drugs/drug_simeprevir/pd_Pham_2019_EC50.md) | median effective concentration (EC50) ← simeprevir · inhibition effect | — | Pham LV et al., HCV genotype 1-6 NS3 residue 80 substit…, Journal of hepatology (2019) | [10.1016/j.jhep.2018.10.031](https://doi.org/10.1016/j.jhep.2018.10.031) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Valade_2018_odasir_apparent_clearance](drugs/drug_simeprevir/pd_Valade_2018_odasir_apparent_clearance.md) | odasir apparent clearance ← simeprevir · direct Emax (saturable) effect | — | Valade E et al., Characterizing the Pharmacokinetic Inte…, The AAPS journal (2018) | [10.1208/s12248-018-0271-0](https://doi.org/10.1208/s12248-018-0271-0) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=simeprevir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor/substrate, `ABCG2` inhibitor/substrate, `SLCO2B1` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP3A4` inhibitor/substrate, `SLC10A1` inhibitor, `SLCO1B1` inhibitor/substrate, `SLCO1B3` inhibitor/substrate, `SLCO2B1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` inhibitor, `ABCC2` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: Genome polyprotein (modulator).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -51,7 +71,7 @@ Simeprevir is a protease inhibitor antiviral medication used for hepatitis C and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:43 | 0:01 | 0/1/0 | 6/0/0 | 0/0/0 | 2,609/31 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 21:43 | 0:00 | 0/1/0 | 6/0/0 | 0/0/0 | 1,258/98 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -66,9 +86,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Valade_2017_PAGE.pdf` | E. Valade et al., Population Pharmacokinetic Modeling of…, PAGE (2017) | popPK | 9 |  |  | The paper describes a population PK model for simeprevir and reports specific interaction parameters (Frel change, Km doubling, Imax, IC50) in the abstract, but the standard quantitative disposition parameters (CL, V, Q, ka) are not explicitly listed with numeric values in the provided text. |
+| `Viberg_2015_PAGE.pdf` | Anders Viberg et al., A Population PK Model for Simeprevir in…, PAGE (2015) | popPK | 10 |  |  | The paper describes a population PK model for simeprevir, but the evidence provided only contains summary exposure metrics (AUC, C0h) and qualitative model descriptions, lacking the specific numeric parameter values (CL, V, Ka, etc.) which are likely in the full poster or supplementary material not included here. |
 
-<sub>queue written 2026-12-07 18:19 UTC</sub>
+<sub>queue written 2026-12-07 21:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,6 +114,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Valade_2018 | not_relevant | 0 | 0 | The paper describes a pharmacokinetic drug-drug interaction (DDI) between simeprevir and odalasvir, not a pharmacogenomic effect based on gene variants or genotypes. |
 | popPK | Valade_2018_2 | irrelevant | 1 | 0 | The study focuses on the population PK of AL-335 and its metabolites, with simeprevir acting only as a co-administered interaction probe. |
 | PGx | Valade_2018_2 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of AL-335 and its drug-drug interaction with simeprevir, containing no data on genetic variants or pharmacogenomic effects on simeprevir's PK/PD. |
+| popPK | Viberg_2015_PAGE | relevant | 10 | 2 | The paper describes a population PK model for simeprevir, but the evidence provided only contains summary exposure metrics (AUC, C0h) and qualitative model descriptions, lacking the specific numeric parameter values (CL, V, Ka, etc.) which are likely in the full poster or supplementary material not included here. |
 | popPK | Wang_2015 | irrelevant | 0 | 0 | The paper describes the discovery of NS4B inhibitors and their synergistic effects with simeprevir in vitro, but does not report any pharmacokinetic parameters (CL, V, t1/2, etc.) for simeprevir. |
 | PGx | Wang_2015 | not_relevant | 0 | 0 | The study reports on the discovery of a new HCV NS4B inhibitor and its synergistic effects with simeprevir, but it does not contain any pharmacogenomic data or genotype-specific PK/PD parameters for simeprevir. |
 | popPK | Zhai_2018 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of a new compound (GP205), with simeprevir serving only as a comparator/reference agent for which no quantitative PK parameters are reported. |

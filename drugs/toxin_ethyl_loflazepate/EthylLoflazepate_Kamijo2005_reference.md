@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The t1/2z for N-desethyllorazepam is a range midpoint derived from abstract-only data rather than a fitted model parameter.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Ethyl loflazepate" model-id="EthylLoflazepate_Kamijo2005_reference" status="needs_review" stale="false" population="elderly patients who died of asphyxia associated with benzodiazepine-related toxicity" measured-compound="N-desethyllorazepam" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Kamijo Y, Hayashi I, Nishikawa T, Yoshimura K, Soma K. Pharmacokinetics of the a
 
 ### Reviewer guidance
 
-**The t1/2z for N-desethyllorazepam is a range midpoint derived from abstract-only data rather than a fitted model parameter.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The terminal half-life for N-desethyllorazepam is listed as 81 h, which is recorded as the midpoint of a reported range rather than a precise fitted value. The record was constructed solely from the paper's abstract, causing reported summary statistics to substitute for actual model-fitted parameters. This prevents the determination of the exact parameter estimate required for reliable simulation. Extracted — ethyl loflazepate: t1/2β 124 h; Benzodiazepine receptor binding equivalents: t1/2β 75 h; N-desethyllorazepam: t1/2z 81 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ethyl loflazepate: t1/2β 124 h; Benzodiazepine receptor binding equivalents: t1/2β 75 h; N-desethyllorazepam: t1/2z 81 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

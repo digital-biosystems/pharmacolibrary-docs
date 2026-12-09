@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> Record rejected due to implausible volume of distribution (0.28 mL) and clearance scaling from abstract-only data for azelastine.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Azelastine" model-id="Azelastine_Adusumalli1992_reference" status="rejected" stale="false" population="guinea pigs" measured-compound="Azelastine" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Adusumalli VE, Wong KK, Kucharczyk N, Sofia RD. Pharmacokinetics of azelastine a
 
 ### Reviewer guidance
 
-**Record rejected due to implausible volume of distribution (0.28 mL) and clearance scaling from abstract-only data for azelastine.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The volume of distribution is recorded as 0.28 mL, which is physiologically impossible for a systemic volume. The record relies solely on abstract summary statistics rather than fitted model parameters, leading to unverified values. A clearance and volume check failed because these extracted magnitudes fall outside the physiological window, indicating a likely unit or scale extraction error. Extracted — azelastine: Fab 0.19 AZ, V 0.28 mL, kabs 100 h−1, tlag 6.51 days.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — azelastine: Fab 0.19 AZ, V 0.28 mL, kabs 100 h−1, tlag 6.51 days.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

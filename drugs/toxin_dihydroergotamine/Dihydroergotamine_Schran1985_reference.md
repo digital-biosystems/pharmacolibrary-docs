@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The record is quarantined because clearance, volume of distribution, absorption rate constant, and lag time lack explicit values.
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd (+1 more).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Schran1985_reference" status="model_quarantined" stale="false" population="six healthy volunteers" measured-compound="Dihydroergotamine" parameterization="apparent" topology="1C"></div>
 
@@ -56,11 +56,11 @@ Schran HF, Tse FL. Pharmacokinetics of dihydroergotamine following subcutaneous 
 
 ### Reviewer guidance
 
-**The record is quarantined because clearance, volume of distribution, absorption rate constant, and lag time lack explicit values.**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd (+1 more).**
 
-The absorption rate constant was invented rather than estimated, as it was not reported in the source. Additionally, the model was derived only from the abstract, using summary statistics instead of a fitted model. Although covariate effects were recorded, only the reference individual was simulated, leaving those effects unverified. Extracted — dihydroergotamine: Vm,norm/F 14.6 l/kg, CLm/F 1.81e+03 ml/min, CLR 91 ml/min.
+The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydroergotamine: Vm,norm/F 14.6 l/kg, CLm/F 1.81e+03 ml/min, CLR 91 ml/min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -122,7 +122,8 @@ The absorption rate constant was invented rather than estimated, as it was not r
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
 | T3_param_coverage |  | skipped |  |  | no structural disposition parameters in record |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable; not_a_result: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

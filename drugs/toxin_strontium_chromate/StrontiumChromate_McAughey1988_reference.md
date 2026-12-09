@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Strontium chromate&quot;,&quot;href&quot;:&quot;drugs/toxin_strontium_chromate/&quot;},{&quot;label&quot;:&quot;McAughey_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;StrontiumChromate_McAughey1988_reference&quot;,&quot;label&quot;:&quot;McAughey_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;StrontiumChromate_McAughey1988_reference&quot;,&quot;label&quot;:&quot;McAughey_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Strontium chromate — `StrontiumChromate_McAughey1988_reference`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-<div class="pk-model-meta" hidden drug="Strontium chromate" model-id="StrontiumChromate_McAughey1988_reference" status="curated_candidate" stale="false" population="occupational exposure in the chromate pigment production industry" measured-compound="Hexavalent chromium" parameterization="mechanistic" topology="retention"></div>
+> paper_subject_is_other_drug; t0_analyte_identity.
+
+<div class="pk-model-meta" hidden drug="Strontium chromate" model-id="StrontiumChromate_McAughey1988_reference" status="rejected" stale="false" population="occupational exposure in the chromate pigment production industry" measured-compound="Hexavalent chromium" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 McAughey JJ, Samuel AM, Baxter PJ, Smith NJ. Biological monitoring of occupational exposure in the chromate pigment production industry. The Science of the total environment 71(3):317–322 (1988).
@@ -27,6 +29,8 @@ McAughey JJ, Samuel AM, Baxter PJ, Smith NJ. Biological monitoring of occupation
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_hexavalent_chromium"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ McAughey JJ, Samuel AM, Baxter PJ, Smith NJ. Biological monitoring of occupation
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,11 +51,11 @@ McAughey JJ, Samuel AM, Baxter PJ, Smith NJ. Biological monitoring of occupation
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**paper_subject_is_other_drug; t0_analyte_identity.**
 
-None of the extracted parameters is strontium chromate's own; they describe Hexavalent chromium.
+None of the extracted parameters is strontium chromate's own; they describe Hexavalent chromium. Extracted — Hexavalent chromium: t1/2z 24 days.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -97,13 +101,14 @@ None of the extracted parameters is strontium chromate's own; they describe Hexa
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | strontium_chromate (or metabolite) | paper about another drug |  | paper subject is not strontium_chromate: the screen says the paper does not model this drug: The paper reports a quantitative half-life of 24 ± 4 days for the elimination of chromium in whole blood following occupational exposure to |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=Hexavalent chromium) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 576 | 576 | 1 | days→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 576 | 576 | 1 | reported 24.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -115,58 +120,9 @@ None of the extracted parameters is strontium chromate's own; they describe Hexa
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference/StrontiumChromate_McAughey1988_reference_modelica.zip" download>StrontiumChromate_McAughey1988_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference/StrontiumChromate_McAughey1988_reference_fmi.zip" download>StrontiumChromate_McAughey1988_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference/StrontiumChromate_McAughey1988_reference_matlab.zip" download>StrontiumChromate_McAughey1988_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference/StrontiumChromate_McAughey1988_reference_sbml.zip" download>StrontiumChromate_McAughey1988_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference/StrontiumChromate_McAughey1988_reference_cellml.zip" download>StrontiumChromate_McAughey1988_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.052 | kg/mol |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 2.074e+06 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): McAughey JJ, Samuel AM, Baxter PJ, Smith NJ. Biological monitoring of occupational exposure in the chromate pigment production industry. The Science of the total environment 71(3):317–322 (1988). [doi:10.1016/0048-9697(88)90203-3](https://doi.org/10.1016/0048-9697(88)90203-3)
-
-**This record:** Pharmacolibrary, model `StrontiumChromate_McAughey1988_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference>
-
-```bibtex
-@misc{pharmacolibrary_StrontiumChromateMcAughey1988reference,
-  title  = {{Pharmacolibrary model StrontiumChromate_McAughey1988_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_strontium_chromate/StrontiumChromate_McAughey1988_reference},
-  note   = {Parameters from doi:10.1016/0048-9697(88)90203-3},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

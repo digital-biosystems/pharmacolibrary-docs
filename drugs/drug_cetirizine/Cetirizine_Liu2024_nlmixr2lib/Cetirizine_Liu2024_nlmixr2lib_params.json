@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 10 mg oral (R06AE07)",
+ "model_id": "Cetirizine_Liu2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.38888799999999996
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.072777777777777e-07,
+  "F": 1.0,
+  "MM": 0.38888799999999996,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0004586114285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "ka": 0.000616475,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5973.547094188377
+ },
+ "reference_peaks": {
+  "C_central": 0.0002752598103741583
+ },
+ "stop_time": 165600.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

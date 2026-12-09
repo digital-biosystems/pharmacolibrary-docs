@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; c8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).
 
 <div class="pk-model-meta" hidden drug="naphthalene" model-id="Naphthalene_Park2026_reference" status="needs_review" stale="false" population="zebrafish embryos" measured-compound="naphthalene" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -49,9 +49,13 @@ Seongwon Park, Chang Seon Ryu, Sangwoo Lee, Woo-Keun Kim, Soyoung Lee, Hwi-yeol 
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; c8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — naphthalene: kmet 7.1 1/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of estimated metabolic rate constant: this record has 7.1, the second reading none. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -136,6 +140,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

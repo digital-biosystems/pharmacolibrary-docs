@@ -21,7 +21,7 @@ Fexuprazan is a potassium-competitive acid blocker used to treat gastroesophagea
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| fexuprazan | parent | 410.41 | C19H17F3N2O3S | DrugBank | — | Jung_2026 |
+| fexuprazan | parent | 410.41 | C19H17F3N2O3S | DrugBank | — | Jeong_2021, Jung_2026 |
 
 ## Start here
 
@@ -33,6 +33,7 @@ Fexuprazan is a potassium-competitive acid blocker used to treat gastroesophagea
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states adipose, adrenal, brain, heart, kidney…</sub> | [Jeong_2021_nlmixr2lib_pbpk](drugs/drug_fexuprazan/Fexuprazan_Jeong2021_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Jeong (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Kim_2022_reference](drugs/drug_fexuprazan/Fexuprazan_Kim2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Kim MS et al., Model-Based Prediction of Acid Suppress…, Pharmaceuticals (Basel, Swi… (2022) | [10.3390/ph15060709](https://doi.org/10.3390/ph15060709) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jung_2026_reference](drugs/drug_fexuprazan/Fexuprazan_Jung2026_reference.md) | — | general linear (no model) | 0 | Jung W et al., A Mechanism-Based Multi-Level Populatio…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70181](https://doi.org/10.1002/psp4.70181) |
 
@@ -58,13 +59,13 @@ Fexuprazan is a potassium-competitive acid blocker used to treat gastroesophagea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:29 | 1:08 | 1/1/0 | 5/0/0 | 0/0/0 | 121,386/12,697 | einfracz / qwen3.8-27b | 7 | 0/9 | 7/0 | 0 |
+| 2026-10-07 19:29 | 1:08 | 2/1/0 | 5/0/0 | 0/0/0 | 121,386/12,697 | einfracz / qwen3.8-27b | 7 | 0/9 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 23 matched, 23 returned
 - **screened:** 6  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

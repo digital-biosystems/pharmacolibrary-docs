@@ -20,15 +20,19 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| iron | parent | 55.845 | Fe | DrugBank | [23925](https://pubchem.ncbi.nlm.nih.gov/compound/23925) | Fan_2025 |
+| iron | parent | 55.845 | Fe | DrugBank | [23925](https://pubchem.ncbi.nlm.nih.gov/compound/23925) | Cao_2025, Fan_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prol, bfue, cfue, nor, ret, rbc, hb, m…</sub> | [Cao_2025_nlmixr2lib_ferriccarboxymaltose_rat](drugs/drug_iron/Iron_Cao2025_nlmixr2lib_ferriccarboxymaltose_rat.md) | — | nonlinear / manual (no model) | 0 | Cao (2025) | — |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, bone, gut, heart, kidney, musc…</sub> | [Fan_2025_nlmixr2lib_mouse_ironadequate_pbpk](drugs/drug_iron/Iron_Fan2025_nlmixr2lib_mouse_ironadequate_pbpk.md) | — | nonlinear / manual (no model) | 0 | Fan X et al., A whole-body mechanistic physiologicall…, Drug delivery and translati… (2025) | [10.1007/s13346-024-01675-x](https://doi.org/10.1007/s13346-024-01675-x) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, bone, gut, heart, kidney, musc…</sub> | [↳ nlmixr2lib_mouse_irondeficient_pbpk](drugs/drug_iron/Iron_Fan2025_nlmixr2lib_mouse_irondeficient_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, bone, gut, heart, kidney, musc…</sub> | [↳ nlmixr2lib_mouse_ironloaded_pbpk](drugs/drug_iron/Iron_Fan2025_nlmixr2lib_mouse_ironloaded_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_iron/Iron_Fan2025_reference.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q23, Q22 — no SI value to build from</sub> | [Phatruengdet_2022_reference](drugs/drug_iron/Iron_Phatruengdet2022_reference.md) | — | parent + metabolite (no model) | 2 | Phatruengdet T et al., Pharmacokinetic/Pharmacodynamic Determi…, Nanotheranostics (2022) | [10.7150/ntno.63310](https://doi.org/10.7150/ntno.63310) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fan_2024_PAGE_reference](drugs/drug_iron/Iron_Fan2024_reference.md) | — | general linear (no model) | 0 | Xiaoqing Fan et al., A Whole-body Mechanistic Physiologicall…, PAGE (2024) | — |
-| <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fan_2025_reference](drugs/drug_iron/Iron_Fan2025_reference.md) | — | nonlinear / manual (no model) | 0 | Fan X et al., A whole-body mechanistic physiologicall…, Drug delivery and translati… (2025) | [10.1007/s13346-024-01675-x](https://doi.org/10.1007/s13346-024-01675-x) |
 
 ## Pharmacodynamics (PD)
 
@@ -36,7 +40,7 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Angeli_2016_Hepcidin](drugs/drug_iron/pd_Angeli_2016_Hepcidin.md) | serum hepcidin ← iron · indirect response — drug stimulates the production of serum hepcidin | — | Angeli A et al., Joint Model of Iron and Hepcidin During…, The AAPS journal (2016) | [10.1208/s12248-016-9875-4](https://doi.org/10.1208/s12248-016-9875-4) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bart_2018_Pulmonary_vascular_response_to_sustained_hypoxia](drugs/drug_iron/pd_Bart_2018_Pulmonary_vascular_response_to_sustained_hypoxia.md) | Pulmonary vascular response to sustained hypoxia ← iron · direct linear effect | — | Bart NK et al., Effects of modest iron loading on iron…, Journal of applied physiolo… (2018) | [10.1152/japplphysiol.00339.2018](https://doi.org/10.1152/japplphysiol.00339.2018) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bart_2018_ferritin](drugs/drug_iron/pd_Bart_2018_ferritin.md) | Serum ferritin ← iron · direct linear effect | — | Bart NK et al., Effects of modest iron loading on iron…, Journal of applied physiolo… (2018) | [10.1152/japplphysiol.00339.2018](https://doi.org/10.1152/japplphysiol.00339.2018) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bart_2018_ferritin](drugs/drug_iron/pd_Bart_2018_ferritin.md) | Serum ferritin ← iron · direct linear effect | — | Bart NK et al., Effects of modest iron loading on iron…, Journal of applied physiolo… (2018) | [10.1152/japplphysiol.00339.2018](https://doi.org/10.1152/japplphysiol.00339.2018) |
 
 ## Pharmacogenomics (PGx)
 
@@ -54,6 +58,21 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=iron).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCC2` transport | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | liver | `CYP2D6` metabolism, `UGT1A1` safety_allele, `UGT1A3` metabolism | PGx paper |
+| metabolism | small intestine | `UGT1A1` safety_allele | PGx paper |
+| excretion | kidney | `ABCC2` transport | PGx paper |
+| excretion | liver | `ABCC2` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: AHSP (unknown), CP (unknown), EGLN1 (unknown), FEN1 (unknown), FTH1 (unknown), FXN (unknown), HBA1 (activator), HDAC8 (cofactor), NEIL1 (unknown), NEIL2 (unknown), POLB (unknown), TF (unknown), TFRC (unknown).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -66,13 +85,13 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:28 | 0:23 | 1/2/0 | 3/0/0 | 1/0/3 | 7,183/2,279 | einfracz / qwen3.8-27b | 42 | 10/38 | 36/6 | 1 |
+| 2026-12-07 06:28 | 0:23 | 5/2/0 | 3/0/0 | 1/0/3 | 7,183/2,279 | einfracz / qwen3.8-27b | 42 | 10/38 | 36/6 | 4 |
 
 ## Coverage
 
 - **PubMed hits:** 5916 matched, 250 returned
 - **screened:** 5  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -144,7 +144,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 23:25 | 0:03 | 9/4/0 | 7/0/0 | 1/0/32 | 3,915/95 | einfracz / qwen3.8-27b | 74 | 51/32 | 24/50 | 0 |
+| 2026-12-08 04:21 | 0:02 | 9/4/0 | 7/0/0 | 1/0/32 | 2,660/30 | einfracz / qwen3.8-27b | 74 | 51/32 | 24/50 | 0 |
 
 ## Coverage
 
@@ -155,10 +155,11 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Ramusovic_2010_PAGE.pdf` | Ramusovic et al., An integrated whole-body physiology bas…, PAGE (2010) | popPK | 9 |  |  | The paper describes a quantitative physiological pharmacokinetic (PBPK) model for enalapril and its metabolite enalaprilate in humans, but specific numerical parameter values (clearance, volume, rate constants) are not explicitly listed in the text provided, only model simulation results compared to literature data. |
 | `Donnelly_1990.pdf` | Donnelly R et al., Kinetic-dynamic relations and individua…, Hypertension (Dallas, Tex.… (1990) | pd | 5 | [10.1161/01.hyp.15.3.301](https://doi.org/10.1161/01.hyp.15.3.301) | [2154407](https://www.ncbi.nlm.nih.gov/pubmed/2154407) | metadata signals extractable PD data (Emax) |
 | `Edeki_1994.pdf` | Edeki T et al., Enalapril pharmacokinetics and ACE inhi…, International journal of cl… (1994) | pd | 5 |  | [8205376](https://www.ncbi.nlm.nih.gov/pubmed/8205376) | metadata signals extractable PD data (Emax) |
 | `Inglessis_1995.pdf` | Inglessis N et al., Comparison of the angiotensin II antago…, Journal of cardiovascular p… (1995) | pd | 5 | [10.1097/00005344-199506000-00019](https://doi.org/10.1097/00005344-199506000-00019) | [7564346](https://www.ncbi.nlm.nih.gov/pubmed/7564346) | metadata signals extractable PD data (EC50) |
@@ -179,7 +180,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Sychev_2023.pdf` | Sychev IV et al., Pharmacogenetic predictors of developme…, Drug metabolism and persona… (2023) | pgx | 5 | [10.1515/dmpt-2023-0008](https://doi.org/10.1515/dmpt-2023-0008) | [37201212](https://www.ncbi.nlm.nih.gov/pubmed/37201212) | metadata signals extractable PGX data (SLCO1B1) |
 | `Sychev_2024.pdf` | Sychev IV et al., Pharmacogenetic markers of development…, The International journal o… (2024) | pgx | 5 | [10.3233/JRS-230006](https://doi.org/10.3233/JRS-230006) | [37742663](https://www.ncbi.nlm.nih.gov/pubmed/37742663) | metadata signals extractable PGX data (SLCO1B1) |
 
-<sub>queue written 2026-12-07 23:25 UTC</sub>
+<sub>queue written 2026-12-08 03:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -309,6 +310,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Pérez-Castrillón_2003 | not_relevant | 2 | 5 | The study reports a pharmacodynamic effect (BMD response) associated with ACE genotype, but it does not report a pharmacokinetic parameter or a standard PD parameter (like blood pressure) for enalapril specifically in a pharmacogenomic context; the BMD finding is a secondary outcome and the primary focus is bone metabolism. |
 | PGx | Qin_2012 | not_relevant | 0 | 0 | The study investigates the pharmacogenomic effect of MTHFR/MTR polymorphisms on the efficacy of folic acid (homocysteine lowering), not on the pharmacokinetics or pharmacodynamics of enalapril. |
 | PGx | Qin_2020 | not_relevant | 0 | 0 | The paper investigates the interaction of MTHFR genotypes with folate/B12 levels on stroke risk, not the pharmacokinetics or pharmacodynamics of enalapril. |
+| popPK | Ramusovic_2010_PAGE | relevant | 9 | 2 | The paper describes a quantitative physiological pharmacokinetic (PBPK) model for enalapril and its metabolite enalaprilate in humans, but specific numerical parameter values (clearance, volume, rate constants) are not explicitly listed in the text provided, only model simulation results compared to literature data. |
 | popPK | Reid_1990 | irrelevant | 2 | 0 | The study focuses on pharmacodynamic parameters (Emax, C50) and clinical response rather than reporting quantitative pharmacokinetic disposition parameters (CL, V, ka) for enalapril. |
 | popPK | Reid_1993 | irrelevant | 0 | 0 | no_text gate: only 134 chars of text extracted (&lt; 400) |
 | popPK | Reinhart_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacology of BI 685509, and enalapril is used only as a comparator drug in animal models without any PK parameter reporting. |

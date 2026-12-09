@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 5 mg oral (A10BH07)",
+ "model_id": "Evogliptin_Kim2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.40143
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.138888888888889e-06,
+  "F": 1.0,
+  "MM": 0.40143,
+  "Tlag": 0.0,
+  "VdPerKg": 0.011842857142857145,
+  "VdpPerKg": 0.006642857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-06,
+  "k12": 1.2861111111111112e-05,
+  "k21": 1.2861111111111112e-05,
+  "ka": 0.00035,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 9349.899799599198
+ },
+ "reference_peaks": {
+  "C_central": 5.02338035104208e-06
+ },
+ "stop_time": 518400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

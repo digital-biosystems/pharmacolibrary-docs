@@ -14,9 +14,45 @@ Pitavastatin is a statin, an HMG-CoA reductase inhibitor used to lower blood cho
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q412677](https://www.wikidata.org/wiki/Q412677), [Wikipedia](https://en.wikipedia.org/wiki/Pitavastatin?oldid=1334235016) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| pitavastatin | parent | 421.461 | C25H24FNO4 | DrugBank | [5282452](https://pubchem.ncbi.nlm.nih.gov/compound/5282452) | Carter_2020, Kakara_2014, Kong_2025, Li_2026 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states medium, transporter_bound, intracellul…</sub> | [Carter_2020_nlmixr2lib_eltrombopag_invitro](drugs/drug_pitavastatin/Pitavastatin_Carter2020_nlmixr2lib_eltrombopag_invitro.md) | — | nonlinear / manual (no model) | 0 | Carter (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, gut_lumen, is_liver, int_live…</sub> | [↳ nlmixr2lib_eltrombopag_pbpk](drugs/drug_pitavastatin/Pitavastatin_Carter2020_nlmixr2lib_eltrombopag_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states ldl</sub> | [Kakara_2014_nlmixr2lib](drugs/drug_pitavastatin/Pitavastatin_Kakara2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kakara M et al., Population pharmacodynamic analysis of…, British journal of clinical… (2014) | [10.1111/bcp.12405](https://doi.org/10.1111/bcp.12405) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates GUT_VEILLON…</sub> | [Kong_2025_nlmixr2lib](drugs/drug_pitavastatin/Pitavastatin_Kong2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kong W et al., Microdose Cocktail Study Reveals the Ac…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3546](https://doi.org/10.1002/cpt.3546) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Li_2026_nlmixr2lib](drugs/drug_pitavastatin/Pitavastatin_Li2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Li (2026) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pitavastatin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` substrate, `ABCC2` substrate, `ABCG2` substrate, `SLCO2B1` substrate | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | kidney | `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` substrate, `CYP2C9` substrate, `SLC10A1` substrate, `SLCO1B1` inhibitor/substrate, `SLCO1B3` substrate, `SLCO2B1` substrate, `UGT1A3` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCB11` substrate, `ABCC2` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HMGCR (inhibitor), ITGAL (inhibitory allosteric modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +66,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:51 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,388/83 | einfracz / qwen3.8-27b | 22 | 4/6 | 10/0 | 0 |
+| 2026-12-07 06:51 | 0:00 | 5/0/0 | 0/0/0 | 0/0/0 | 1,388/83 | einfracz / qwen3.8-27b | 22 | 4/6 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 16 matched, 15 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -72,4 +108,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpitavastatin%5D&amp;body=Drug%3A%20pitavastatin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pitavastatin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 11:48 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Benzylideneacetone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997v2_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylideneacetone_Sauer1997v2_reference&quot;,&quot;label&quot;:&quot;Sauer_1997_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Benzylideneacetone
 
@@ -28,7 +28,7 @@ Benzylideneacetone is a flavouring ingredient. Benzylideneacetone is present in 
 
 ## Start here
 
-> **Sauer_1997_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> female B6C3F1 mice. [Run it in the simulator](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md?tab=Simulation) · [record](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md)
+> **Sauer_1997_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> female B6C3F1 mice. [Run it in the simulator](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md?tab=Simulation) · [record](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,8 +36,8 @@ Benzylideneacetone is a flavouring ingredient. Benzylideneacetone is present in 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Sauer_1997_reference](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Sauer JM et al., Absorption, disposition, and metabolism…, Drug metabolism and disposi… (1997) | — |
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Sauer_1997_2_reference](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md) | ▶ model + simulator | retention, 1 pool | 4 | Sauer JM et al., Oral and topical absorption, dispositio…, Drug metabolism and disposi… (1997) | — |
+| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: T1_t_half_terminal</sub> | [Sauer_1997_reference](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Sauer JM et al., Absorption, disposition, and metabolism…, Drug metabolism and disposi… (1997) | — |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T6_deviations</sub> | [Sauer_1997_2_reference](drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md) | ▶ model + simulator | retention, 1 pool | 4 | Sauer JM et al., Oral and topical absorption, dispositio…, Drug metabolism and disposi… (1997) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Benzylideneacetone is a flavouring ingredient. Benzylideneacetone is present in 
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

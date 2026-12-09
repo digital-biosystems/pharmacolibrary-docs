@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record refused because the paper's abstract-only source lacks fitted pharmacokinetic parameters for methylparaben, and a derived value for PrP-d4 has an invalid unit.
 
 <div class="pk-model-meta" hidden drug="Methylparaben" model-id="Methylparaben_Shin2023_reference" status="needs_review" stale="false" population="male volunteers" measured-compound="Deuterated methylparaben (MeP-d4)" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,9 +50,13 @@ Shin MY, Choi JW, Lee S, Kim S, Kho Y, Choi K et al. Pharmacokinetics of transde
 
 ### Reviewer guidance
 
+**Record refused because the paper's abstract-only source lacks fitted pharmacokinetic parameters for methylparaben, and a derived value for PrP-d4 has an invalid unit.**
+
+The record is abstract-only, meaning the reported tmax (7.8 h) and half-life (12.2 h) for MeP-d4 are summary statistics rather than estimates from a fitted model. A specific finding noted a parameter for PrP-d4 with a unit of hours that does not match the expected dimension for that quantity, causing a unit mismatch failure. Additionally, a second reader disagreed on whether the 7.8 h and 12.2 h values apply to the individual methylparaben compound or are only reported as pooled values for multiple parabens. Extracted — methylparaben: tmax 7.8 h, t1/2z 12.2 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Deuterated methylparaben (MeP-d4), the second reading methylparaben-d4; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

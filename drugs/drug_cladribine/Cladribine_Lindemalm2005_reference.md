@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 16, model 16.2); t3_topology_template (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 16, model 16.3); t3_topology_template (+1 more).
 
 <div class="pk-model-meta" hidden drug="cladribine" model-id="Cladribine_Lindemalm2005_reference" status="needs_review" stale="false" population="patients with B- and T-cell lymphoid malignancies" measured-compound="cladribine" parameterization="mechanistic" topology="2C"></div>
 
@@ -60,7 +60,7 @@ Lindemalm S, Savic RM, Karlsson MO, Juliusson G, Liliemark J, Albertioni F. Appl
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 16, model 16.2); t3_topology_template (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 16, model 16.3); t3_topology_template (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — cladribine: CL 39.3 L/h, V1 71.7 L, Q 51.1 L/h, V2 475 L, Q3 105 L/h, V3 73.6 L, kabs 1.31 h-1, fe 0.353.
 
@@ -185,9 +185,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.929 (13 of 14 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.929 | cross-check contradicted by a second reader: verdict disputed; agreement 0.929 (13 of 14 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_alpha | reference | skipped | 0.2 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 1.3 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | pass | 16 | 16.24 | 1.015 | reported 16.0 hours→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 58 | 16.24 | 0.28 | reported 58.0 hours→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 5 | 16.24 | 3.248 | reported 5.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 16 | 16.25 | 1.016 | reported 16.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 58 | 16.25 | 0.2802 | reported 58.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5 | 16.25 | 3.251 | reported 5.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -209,6 +209,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cladribine/Cladribine_Lindemalm2005_reference/Cladribine_Lindemalm2005_reference_matlab_simbio.zip" download>Cladribine_Lindemalm2005_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cladribine/Cladribine_Lindemalm2005_reference/Cladribine_Lindemalm2005_reference_sbml.zip" download>Cladribine_Lindemalm2005_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cladribine/Cladribine_Lindemalm2005_reference/Cladribine_Lindemalm2005_reference_cellml.zip" download>Cladribine_Lindemalm2005_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cladribine/Cladribine_Lindemalm2005_reference/Cladribine_Lindemalm2005_reference_nlmixr2.zip" download>Cladribine_Lindemalm2005_reference_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

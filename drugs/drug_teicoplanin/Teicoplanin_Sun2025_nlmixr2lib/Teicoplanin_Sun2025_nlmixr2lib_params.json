@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg parenteral (J01XA02)",
+ "model_id": "Teicoplanin_Sun2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 1.8796700000000002
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.722222222222222e-07,
+  "F": 1.0,
+  "MM": 1.8796700000000002,
+  "VdPerKg": 0.0015527142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662104
+ },
+ "reference_peaks": {
+  "C_central": 0.003677427561903687
+ },
+ "stop_time": 1468800.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Oxazepam&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/&quot;},{&quot;label&quot;:&quot;Wang_2022 \u00b7 tg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxazepam_Malgorn2004_reference&quot;,&quot;label&quot;:&quot;Malgorn_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Malgorn2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxazepam_Greenblatt1981_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Greenblatt1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxazepam_Wang2022_og&quot;,&quot;label&quot;:&quot;Wang_2022_og&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Wang2022_og.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxazepam_Wang2022_tg&quot;,&quot;label&quot;:&quot;Wang_2022_tg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Wang2022_tg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxazepam_Greenblatt1981_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Greenblatt1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxazepam_Malgorn2004_reference&quot;,&quot;label&quot;:&quot;Malgorn_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Malgorn2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxazepam_Wang2022_og&quot;,&quot;label&quot;:&quot;Wang_2022_og&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Wang2022_og.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxazepam_Wang2022_tg&quot;,&quot;label&quot;:&quot;Wang_2022_tg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxazepam/Oxazepam_Wang2022_tg.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Oxazepam — `Oxazepam_Wang2022_tg`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax).
+> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (+4 more).
 
-<div class="pk-model-meta" hidden drug="Oxazepam" model-id="Oxazepam_Wang2022_tg" status="needs_review" stale="false" population="healthy Chinese volunteers" measured-compound="oxazepam glucuronide" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Oxazepam" model-id="Oxazepam_Wang2022_tg" status="rejected" stale="false" population="healthy Chinese volunteers" measured-compound="oxazepam glucuronide" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam and Its Metabolites in Urine of Chinese Participants. Drugs in R&D 22(1):43–50 (2022).
@@ -31,7 +31,7 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="auct_oxazepam_glucuronide t1_2z_oxazepam_glucuronide tmax_oxazepam_glucuronide cmax_oxazepam_glucuronide"></div>
 
@@ -46,7 +46,7 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.875). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.875). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +56,13 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax).**
+**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (+4 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — oxazepam: AUCt 1.62e+04 µg/L*h, t1/2z 200 h, tmax 41.1 h, Cmax 146 µg/L.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which molecule was measured: this record has oxazepam glucuronide, the second reading diazepam. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -148,21 +148,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | oxazepam (or metabolite) | paper about another drug |  | paper subject is not oxazepam: the screen says the paper does not model this drug: The paper reports numeric urinary pharmacokinetic parameters (t½, Tmax, Cmax, AUC) for oxazepam glucuronide (536.44 ± 999.86 h half-life) af |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=oxazepam glucuronide) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9997 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 200.1 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 119.6 | 200.1 | 1.674 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 310.6 | 200.1 | 0.6444 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 200.2 | 200.1 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 536.4 | 200.1 | 0.3731 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 536.4 | 200.1 | 0.3731 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | fail | 11 | 0.1833 | 0.0167 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.875 (7 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | cross-check contradicted by a second reader: verdict disputed; agreement 0.875 (7 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.9997 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 200.1 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 119.6 | 200.1 | 1.674 | reported 119.58 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 310.6 | 200.1 | 0.6444 | reported 310.58 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 200.2 | 200.1 | 0.9999 | reported 200.17 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 536.4 | 200.1 | 0.3731 | reported 536.44 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 536.4 | 200.1 | 0.3731 | reported 536.44 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 11 | 0.1833 | 0.0167 | reported 11.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -174,58 +175,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxazepam/Oxazepam_Wang2022_tg/Oxazepam_Wang2022_tg_modelica.zip" download>Oxazepam_Wang2022_tg_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxazepam/Oxazepam_Wang2022_tg/Oxazepam_Wang2022_tg_fmi.zip" download>Oxazepam_Wang2022_tg_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_oxazepam/Oxazepam_Wang2022_tg/Oxazepam_Wang2022_tg_matlab.zip" download>Oxazepam_Wang2022_tg_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_oxazepam/Oxazepam_Wang2022_tg/Oxazepam_Wang2022_tg_sbml.zip" download>Oxazepam_Wang2022_tg_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_oxazepam/Oxazepam_Wang2022_tg/Oxazepam_Wang2022_tg_cellml.zip" download>Oxazepam_Wang2022_tg_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 5e-06 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 7.206e+05 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam and Its Metabolites in Urine of Chinese Participants. Drugs in R&D 22(1):43–50 (2022). [doi:10.1007/s40268-021-00375-y](https://doi.org/10.1007/s40268-021-00375-y)
-
-**This record:** Pharmacolibrary, model `Oxazepam_Wang2022_tg`. <https://pharmacolibrary.github.io/#/drugs/toxin_oxazepam/Oxazepam_Wang2022_tg>
-
-```bibtex
-@misc{pharmacolibrary_OxazepamWang2022tg,
-  title  = {{Pharmacolibrary model Oxazepam_Wang2022_tg}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_oxazepam/Oxazepam_Wang2022_tg},
-  note   = {Parameters from doi:10.1007/s40268-021-00375-y},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

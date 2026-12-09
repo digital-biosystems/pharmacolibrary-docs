@@ -78,7 +78,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:37 | 0:01 | 7/4/0 | 10/0/0 | 0/0/0 | 1,264/78 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-08 05:05 | 0:03 | 7/4/0 | 10/0/0 | 0/0/0 | 3,930/107 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
@@ -93,9 +93,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Wilkins_2017_ACoP_2.pdf` | Justin Wilkins et al., Population pharmacokinetic analysis of… (2017) | popPK | 9 |  |  | The study is a population PK analysis of avelumab in humans reporting a two-compartment model, but only baseline clearance is explicitly provided in the text, with other parameters likely in figures or supplementary material not fully shown. |
+| `Vugmeyster_2018_ACoP.pdf` | Yulia Vugmeyster et al., Exposure–response analysis of avelumab… (2018) | popPK | 6 |  |  | The paper describes a population PK model for avelumab used for exposure-response analysis, but specific quantitative PK parameter values (e.g., CL, Vc) are not provided in the extracted evidence. |
 
-<sub>queue written 2026-12-08 02:37 UTC</sub>
+<sub>queue written 2026-12-08 05:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -110,6 +110,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Mjaess_2026 | not_relevant | 0 | 0 | The paper analyzes surgical outcomes and complication rates in bladder cancer patients and contains no data on gene variants or pharmacokinetic/pharmacodynamic parameters of avelumab. |
 | popPK | Nikitich_2021_PAGE | irrelevant | 2 | 0 | The paper presents a PBPK model validation using only receptor occupancy percentages and binding affinities, without reporting quantitative population pharmacokinetic parameters (CL, V, half-life) for avelumab. |
 | popPK | Novakovic_2018_PAGE | irrelevant | 4 | 0 | The paper reports a simulation study using population PK models, but it does not provide the primary quantitative disposition parameters (CL, V, etc.) for avelumab itself, only weight exponents and exposure metrics. |
+| popPK | Vugmeyster_2018_ACoP | relevant | 6 | 0 | The paper describes a population PK model for avelumab used for exposure-response analysis, but specific quantitative PK parameter values (e.g., CL, Vc) are not provided in the extracted evidence. |
 | popPK | Vugmeyster_2019 | irrelevant | 1 | 0 | This human exposure–QTc analysis reports no quantitative avelumab disposition parameters. |
 | popPK | Warmuth_2021 | irrelevant | 1 | 0 | Avelumab is only an in-vitro comparator; the reported half-life is for NM21-1480. |
 | popPK | Wilkins_2017_ACoP_2 | relevant | 9 | 4 | The study is a population PK analysis of avelumab in humans reporting a two-compartment model, but only baseline clearance is explicitly provided in the text, with other parameters likely in figures or supplementary material not fully shown. |

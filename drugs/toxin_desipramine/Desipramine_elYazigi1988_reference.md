@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Desipramine&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/&quot;},{&quot;label&quot;:&quot;el-Yazigi_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desipramine_Antal1982_reference&quot;,&quot;label&quot;:&quot;Antal_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Antal1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desipramine_Benet2010_reference&quot;,&quot;label&quot;:&quot;Benet_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Benet2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desipramine_Fadel2024_reference&quot;,&quot;label&quot;:&quot;Fadel_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Fadel2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desipramine_Gueorguieva2010_reference&quot;,&quot;label&quot;:&quot;Gueorguieva_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Gueorguieva2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desipramine_Antal1982_reference&quot;,&quot;label&quot;:&quot;Antal_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Antal1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desipramine_Benet2010_reference&quot;,&quot;label&quot;:&quot;Benet_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Benet2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desipramine_Fadel2024_reference&quot;,&quot;label&quot;:&quot;Fadel_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Fadel2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desipramine_Gueorguieva2010_reference&quot;,&quot;label&quot;:&quot;Gueorguieva_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_desipramine/Desipramine_Gueorguieva2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Dose-normalized steady-state concentrations have units of inverse volume instead of concentration per dose, rendering the desipramine parameters dimensionally invalid.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng.ml-1/mg.kg-1 (1 / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q34 unit ng.ml-1/mg.kg-1 (1 / [length] ** 3) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Desipramine" model-id="Desipramine_elYazigi1988_reference" status="rejected" stale="false" population="Saudi patients" measured-compound="Desipramine" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ el-Yazigi A, Chaleby K. Steady-state kinetics of doxepin and imipramine in Saudi
 
 ### Reviewer guidance
 
-**Dose-normalized steady-state concentrations have units of inverse volume instead of concentration per dose, rendering the desipramine parameters dimensionally invalid.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng.ml-1/mg.kg-1 (1 / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q34 unit ng.ml-1/mg.kg-1 (1 / [length] ** 3) vs [mass] / [length] ** 3.**
 
-The dose-normalized area under the curve and steady-state concentration parameters are recorded with units of ng·mL⁻¹·mg⁻¹·kg⁻¹, which simplify to inverse volume rather than the required mass·time/volume or mass/volume dimensions. This dimensional mismatch prevents correct pharmacokinetic interpretation. Additionally, the model is based solely on abstract summary statistics rather than a fitted mathematical model. Extracted — desipramine: AUC/dose 25.8 ng.ml-1/mg.kg-1, kel 2.53 1.h-1.kg-1, Css 68.3 ng.ml-1/mg.kg-1, fm 0.489.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — desipramine: AUC/dose 25.8 ng.ml-1/mg.kg-1, kel 2.53 1.h-1.kg-1, Css 68.3 ng.ml-1/mg.kg-1, fm 0.489.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

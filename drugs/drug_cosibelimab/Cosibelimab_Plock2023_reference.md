@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).
 
 <div class="pk-model-meta" hidden drug="Cosibelimab" model-id="Cosibelimab_Plock2023_reference" status="needs_review" stale="false" population="subjects with advanced cancers" measured-compound="cosibelimab" parameterization="mechanistic" topology="2C"></div>
 
@@ -50,9 +50,13 @@ Nele Plock, Huub Jan Kleijn, Lauren Neighbours, James Oliviero. Population Pharm
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cosibelimab: CL 0.238 L/day, V1 3.58 L, V2 2.31 L, t1/2z 17.4 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has none, the second reading 33.1; it also differs on 8 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -146,6 +150,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C07A&quot;,&quot;href&quot;:&quot;atc/C07A.md&quot;},{&quot;label&quot;:&quot;esmolol&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Esmolol_Barrett2004_reference&quot;,&quot;label&quot;:&quot;Barrett_2004_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_esmolol/Esmolol_Barrett2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # esmolol
 
@@ -14,9 +15,38 @@ Esmolol is a cardioselective beta-blocking agent used to treat myocardial infarc
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q418139](https://www.wikidata.org/wiki/Q418139), [Wikipedia](https://en.wikipedia.org/wiki/Esmolol?oldid=1378073305) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| esmolol | parent | 295.374 | C16H25NO4 | DrugBank | [59768](https://pubchem.ncbi.nlm.nih.gov/compound/59768) | Barrett_2004_PAGE |
+
+## Start here
+
+> **Barrett_2004_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> critically-ill pediatric patients. [Run it in the simulator](drugs/drug_esmolol/Esmolol_Barrett2004_reference.md?tab=Simulation) · [record](drugs/drug_esmolol/Esmolol_Barrett2004_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Barrett_2004_PAGE_reference](drugs/drug_esmolol/Esmolol_Barrett2004_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | JS Barrett et al., Esmolol Population Pharmacokinetics in…, PAGE (2004) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=esmolol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | blood | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,28 +60,29 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:56 | 2:06 | 0/0/0 | 0/0/0 | 0/0/0 | 96,279/1,492 | ollama / qwen3.8:27b-mtp-q8_0 | 17 | 21/3 | 6/0 | 0 |
+| 2026-12-08 07:45 | 0:27 | 1/0/0 | 0/0/0 | 0/0/0 | 10,368/2,738 | einfracz / qwen3.8-27b | 17 | 21/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 80 matched, 72 returned
-- **screened:** 15  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 16  ·  **relevant:** 3
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Barrett_2004_PAGE.pdf` | JS Barrett et al., Esmolol Population Pharmacokinetics in…, PAGE (2004) | popPK | 10 |  |  | The paper reports population pharmacokinetic parameters (CL 10.2 L/hr, Vd 9.96 L) for esmolol in pediatric patients with values explicitly stated in the results. |
 | `Grémain_2021.pdf` | Grémain V et al., Massive suicidal ingestion of caffeine:…, Clinical toxicology (Philad… (2021) | pd | 5 | [10.1080/15563650.2021.1891243](https://doi.org/10.1080/15563650.2021.1891243) | [33688777](https://www.ncbi.nlm.nih.gov/pubmed/33688777) | metadata signals extractable PD data (sigmoid) |
 | `Haidar_1997.pdf` | Haidar SH et al., The pharmacokinetics and electroencepha…, Pharmaceutical research (1997) | pd | 5 | [10.1023/a:1012156502624](https://doi.org/10.1023/a:1012156502624) | [9453074](https://www.ncbi.nlm.nih.gov/pubmed/9453074) | metadata signals extractable PD data (sigmoid) |
 | `Deng_2006.pdf` | Deng CY et al., Esmolol inhibits Na+ current in rat ven…, Methods and findings in exp… (2006) | pd | 4 | [10.1358/mf.2006.28.10.1037498](https://doi.org/10.1358/mf.2006.28.10.1037498) | [17235414](https://www.ncbi.nlm.nih.gov/pubmed/17235414) | metadata signals extractable PD data (IC50) |
 | `Sidi_2008.pdf` | Sidi A et al., Administration of milrinone before isch…, Acta anaesthesiologica Scan… (2008) | pd | 4 | [10.1111/j.1399-6576.2007.01554.x](https://doi.org/10.1111/j.1399-6576.2007.01554.x) | [18269389](https://www.ncbi.nlm.nih.gov/pubmed/18269389) | metadata signals extractable PD data (Emax) |
 | `Tanahashi_2009.pdf` | Tanahashi S et al., Comparative effects of ultra-short-acti…, European journal of anaesth… (2009) | pd | 4 | [10.1097/EJA.0b013e32831ac268](https://doi.org/10.1097/EJA.0b013e32831ac268) | [19237982](https://www.ncbi.nlm.nih.gov/pubmed/19237982) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-10-07 01:54 UTC</sub>
+<sub>queue written 2026-12-08 07:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -153,4 +184,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Besmolol%5D&amp;body=Drug%3A%20esmolol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_esmolol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 07:45 UTC</sub>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V03A&quot;,&quot;href&quot;:&quot;atc/V03A.md&quot;},{&quot;label&quot;:&quot;deferiprone&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Deferiprone_Bellanti2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bellanti_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Deferiprone_Bellanti2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bellanti_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/Deferiprone_Bellanti2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Borella_2022_FERRITIN&quot;,&quot;label&quot;:&quot;Borella_2022 \u00b7 FERRITIN&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/pd_Borella_2022_FERRITIN.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # deferiprone
 
@@ -22,20 +23,47 @@ Deferiprone is an iron chelating agent used to treat thalassemia and other condi
 |---|---|---|---|---|---|---|
 | deferiprone | parent | 139.152 | C7H9NO2 | DrugBank | [2972](https://pubchem.ncbi.nlm.nih.gov/compound/2972) | Abbas_2012, Bellanti_2014, Bellanti_2016, Bellanti_2017 |
 
+## Start here
+
+> **Bellanti_2014_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adult subjects, n = 55. [Run it in the simulator](drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bellanti_2017 · CL/F</text><circle cx="350.8" cy="30.0" r="4" fill="#66bb6a"><title>Bellanti_2017 · CL/F: 8.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bellanti_2014 · CL/F</text><circle cx="450.5" cy="46.0" r="4" fill="#66bb6a"><title>Bellanti_2014 · CL/F: 30.8 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bellanti_2017 · V1/F</text><circle cx="285.1" cy="30.0" r="4" fill="#66bb6a"><title>Bellanti_2017 · V1/F: 18.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bellanti_2014 · V1/F</text><circle cx="503.0" cy="46.0" r="4" fill="#66bb6a"><title>Bellanti_2014 · V1/F: 78.4 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Bellanti_2014_nlmixr2lib](drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 4 | Bellanti F et al., Population pharmacokinetics of deferipr…, British journal of clinical… (2014) | [10.1111/bcp.12473](https://doi.org/10.1111/bcp.12473) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_deferiprone/Deferiprone_Bellanti2014_reference.md) | — | 1-compartment (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Bellanti_2017_nlmixr2lib](drugs/drug_deferiprone/Deferiprone_Bellanti2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bellanti F et al., Population pharmacokinetics and dosing…, British journal of clinical… (2017) | [10.1111/bcp.13134](https://doi.org/10.1111/bcp.13134) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_deferiprone/Deferiprone_Bellanti2017_reference.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Abbas_2012_reference](drugs/drug_deferiprone/Deferiprone_Abbas2012_reference.md) | — | 1-compartment (no model) | 2 | Abbas M et al., Quantitative determination of deferipro…, Pakistan journal of pharmac… (2012) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Bellanti_2014_reference](drugs/drug_deferiprone/Deferiprone_Bellanti2014_reference.md) | — | 1-compartment (no model) | 3 | Bellanti F et al., Population pharmacokinetics of deferipr…, British journal of clinical… (2014) | [10.1111/bcp.12473](https://doi.org/10.1111/bcp.12473) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Bellanti_2016_reference](drugs/drug_deferiprone/Deferiprone_Bellanti2016_reference.md) | — | 1-compartment (no model) | 2 | Bellanti F et al., Sampling Optimization in Pharmacokineti…, Journal of clinical pharmac… (2016) | [10.1002/jcph.708](https://doi.org/10.1002/jcph.708) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Bellanti_2017_reference](drugs/drug_deferiprone/Deferiprone_Bellanti2017_reference.md) | — | 1-compartment (no model) | 1 | Bellanti F et al., Population pharmacokinetics and dosing…, British journal of clinical… (2017) | [10.1111/bcp.13134](https://doi.org/10.1111/bcp.13134) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Borella_2022_FERRITIN](drugs/drug_deferiprone/pd_Borella_2022_FERRITIN.md) | serum ferritin ← deferiprone · indirect response — drug stimulates the loss of serum ferritin | — | Borella E et al., Characterisation of individual ferritin…, British journal of clinical… (2022) | [10.1111/bcp.15290](https://doi.org/10.1111/bcp.15290) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Borella_2022_FERRITIN](drugs/drug_deferiprone/pd_Borella_2022_FERRITIN.md) | serum ferritin ← deferiprone · indirect response — drug stimulates the loss of serum ferritin | ▶ model + simulator | Borella E et al., Characterisation of individual ferritin…, British journal of clinical… (2022) | [10.1111/bcp.15290](https://doi.org/10.1111/bcp.15290) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=deferiprone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `UGT1A6` substrate | DrugBank actor |
+| metabolism | small intestine | `UGT1A6` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: Iron (chelator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,22 +77,34 @@ Deferiprone is an iron chelating agent used to treat thalassemia and other condi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:44 | 0:01 | 0/4/0 | 1/0/0 | 0/0/0 | 5,535/104 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 01:02 | 0:01 | 2/4/0 | 1/0/0 | 0/0/0 | 1,213/89 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 5  ·  **relevant:** 3
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **records:** 6  ·  extracted 2  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Bellanti_2012_PAGE.pdf` | Francesco Bellanti et al., Deferiprone sampling optimisation in a…, PAGE (2012) | popPK | 9 |  |  | The paper reports a population PK modeling approach for deferiprone in humans with specific covariate structures (weight/allometry on CL/F and Vd/F) and provides quantitative AUC and Cmax values, though primary clearance and volume parameter estimates are not explicitly listed in the text. |
+
+<sub>queue written 2026-12-08 01:02 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Abbas_2012 | not_relevant | 0 | 0 | The paper reports standard pharmacokinetic parameters for deferiprone but does not investigate the influence of any gene variants or genotypes. |
+| popPK | Bellanti_2012_PAGE | relevant | 9 | 4 | The paper reports a population PK modeling approach for deferiprone in humans with specific covariate structures (weight/allometry on CL/F and Vd/F) and provides quantitative AUC and Cmax values, though primary clearance and volume parameter estimates are not explicitly listed in the text. |
 | popPK | Bellanti_2014 | relevant | 10 | 3 | The paper describes a population PK study of deferiprone in humans, but specific parameter values (CL, V, Q, ka) are not listed in the provided text, only exposure metrics like AUC and Cmax. |
 | PGx | Bellanti_2014 | not_relevant | 0 | 0 | The study assesses demographic (gender, age, weight) and physiological (CLcr) covariates, not genetic variants or phenotypes. |
+| popPK | Bellanti_2014_PAGE | relevant | 9 | 4 | The paper describes a population PK study for deferiprone in humans with a one-compartment model, but specific numeric parameter values (CL, V, ka) are not explicitly listed in the evidence, only qualitative descriptions (e.g., 20% gender difference in V). |
 | PGx | Bellanti_2016 | not_relevant | 0 | 0 | The paper focuses on optimizing sampling designs for a pharmacokinetic bridging study in children and does not investigate the impact of genetic variants or genotypes on deferiprone PK or PD parameters. |
 | PGx | Bellanti_2017 | not_relevant | 0 | 0 | The paper focuses on developmental pharmacokinetics in children (body weight/age) and does not report any pharmacogenomic effects on deferiprone PK parameters. |
 | popPK | Borella_2017_PAGE | irrelevant | 3 | 2 | The study focuses on deferasirox (DFX) PK models and deferiprone (DFP) as a non-inferiority comparator, with no quantitative PK parameter values reported for deferiprone. |

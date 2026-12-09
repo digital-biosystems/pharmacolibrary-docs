@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Bupropion&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/&quot;},{&quot;label&quot;:&quot;Piscitelli_2024 \u00b7 bupropion_encorafenib_at_steady_state&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bupropion_Bryant1983_reference&quot;,&quot;label&quot;:&quot;Bryant_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Bryant1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Laizure1985_reference&quot;,&quot;label&quot;:&quot;Laizure_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Laizure1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Chen2018_reference&quot;,&quot;label&quot;:&quot;Chen_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Chen2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Findlay1981_reference&quot;,&quot;label&quot;:&quot;Findlay_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Findlay1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Lai1983_reference&quot;,&quot;label&quot;:&quot;Lai_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Lai1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta&quot;,&quot;label&quot;:&quot;Piscitelli_2024_bupropion_encorafenib_at_steady_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_bupropion_encorafenib_single_dose&quot;,&quot;label&quot;:&quot;Piscitelli_2024_bupropion_encorafenib_single_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_single_dose.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_at_ste&quot;,&quot;label&quot;:&quot;Piscitelli_2024_hydroxybupropion_encorafenib_at_steady_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_at_ste.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_single&quot;,&quot;label&quot;:&quot;Piscitelli_2024_hydroxybupropion_encorafenib_single_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_single.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Sweet1995_reference&quot;,&quot;label&quot;:&quot;Sweet_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Sweet1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_erythrohydrobupropion_value&quot;,&quot;label&quot;:&quot;Xue_2017_erythrohydrobupropion_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_erythrohydrobupropion_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_hydroxybupropion_value&quot;,&quot;label&quot;:&quot;Xue_2017_hydroxybupropion_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_hydroxybupropion_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_threohydrobupropion_value&quot;,&quot;label&quot;:&quot;Xue_2017_threohydrobupropion_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_threohydrobupropion_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_value&quot;,&quot;label&quot;:&quot;Xue_2017_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bupropion_Bryant1983_reference&quot;,&quot;label&quot;:&quot;Bryant_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Bryant1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Chen2018_reference&quot;,&quot;label&quot;:&quot;Chen_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Chen2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Findlay1981_reference&quot;,&quot;label&quot;:&quot;Findlay_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Findlay1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Lai1983_reference&quot;,&quot;label&quot;:&quot;Lai_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Lai1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Laizure1985_reference&quot;,&quot;label&quot;:&quot;Laizure_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Laizure1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta&quot;,&quot;label&quot;:&quot;Piscitelli_2024_bupropion_encorafenib_at_steady_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_bupropion_encorafenib_single_dose&quot;,&quot;label&quot;:&quot;Piscitelli_2024_bupropion_encorafenib_single_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_single_dose.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_at_ste&quot;,&quot;label&quot;:&quot;Piscitelli_2024_hydroxybupropion_encorafenib_at_steady_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_at_ste.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_single&quot;,&quot;label&quot;:&quot;Piscitelli_2024_hydroxybupropion_encorafenib_single_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Piscitelli2024_hydroxybupropion_encorafenib_single.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Sweet1995_reference&quot;,&quot;label&quot;:&quot;Sweet_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Sweet1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_erythrohydrobupropion_value&quot;,&quot;label&quot;:&quot;Xue_2017_erythrohydrobupropion_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_erythrohydrobupropion_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_hydroxybupropion_value&quot;,&quot;label&quot;:&quot;Xue_2017_hydroxybupropion_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_hydroxybupropion_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_threohydrobupropion_value&quot;,&quot;label&quot;:&quot;Xue_2017_threohydrobupropion_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_threohydrobupropion_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bupropion_Xue2017_value&quot;,&quot;label&quot;:&quot;Xue_2017_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bupropion/Bupropion_Xue2017_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 2.4, model 0.0481) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 2.4, model 0.0481) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Bupropion" model-id="Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta" status="needs_review" stale="false" population="healthy adult volunteers in a clinical DDI study" measured-compound="Bupropion" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,13 +51,13 @@ Piscitelli J, Reddy MB, Wollenberg L, Del Frari L, Gong J, Wood L et al. Clinica
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 2.4, model 0.0481) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 2.4, model 0.0481) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bupropion: t1/2z 3.25 h, kabs 2.82 /h, tlag 0.24 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of t1/2, h, gm (cv%), rosuvastatin, without encorafenib: this record has 3.25, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -146,70 +146,71 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Bupropion) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9967 |  | non-numeric value |
-| T1_cmax | reference | fail | 6.98e-06 | 0.9967 | 1.428e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.03e-05 | 0.9967 | 3.289e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.87e-05 | 0.9967 | 5.33e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.4e-05 | 0.9967 | 1.06e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.09e-05 | 0.9967 | 1.406e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.1e-05 | 0.9967 | 1.404e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000181 | 0.9967 | 5506 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000189 | 0.9967 | 5273 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000256 | 0.9967 | 3893 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 5.5e-06 | 0.9967 | 1.812e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.95e-05 | 0.9967 | 3.378e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.26e-05 | 0.9967 | 4.41e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 8.86e-05 | 0.9967 | 1.125e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.58e-05 | 0.9967 | 1.315e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.59e-05 | 0.9967 | 1.512e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000213 | 0.9967 | 4679 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00021 | 0.9967 | 4746 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000285 | 0.9967 | 3497 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9967 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 6.98e-06 | 0.9967 | 1.428e+05 | reported 6.98 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.03e-05 | 0.9967 | 3.289e+04 | reported 30.3 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.87e-05 | 0.9967 | 5.33e+04 | reported 18.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.4e-05 | 0.9967 | 1.06e+04 | reported 94.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.09e-05 | 0.9967 | 1.406e+04 | reported 70.9 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.1e-05 | 0.9967 | 1.404e+04 | reported 71.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000181 | 0.9967 | 5506 | reported 181.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000189 | 0.9967 | 5273 | reported 189.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000256 | 0.9967 | 3893 | reported 256.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.5e-06 | 0.9967 | 1.812e+05 | reported 5.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.95e-05 | 0.9967 | 3.378e+04 | reported 29.5 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.26e-05 | 0.9967 | 4.41e+04 | reported 22.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 8.86e-05 | 0.9967 | 1.125e+04 | reported 88.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.58e-05 | 0.9967 | 1.315e+04 | reported 75.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.59e-05 | 0.9967 | 1.512e+04 | reported 65.9 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000213 | 0.9967 | 4679 | reported 213.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00021 | 0.9967 | 4746 | reported 210.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000285 | 0.9967 | 3497 | reported 285.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 1.8 | 0.9967 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 2.51 | 0.9967 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.38 | 0.9967 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 2.19 | 0.9967 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 2.63 | 0.9967 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.31 | 0.9967 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.00606 | 0.9967 | 164.5 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00294 | 0.9967 | 339 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.98e-06 | 0.9967 | 1.428e+05 | ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00606 | 0.9967 | 164.5 | reported 6060.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00294 | 0.9967 | 339 | reported 2940.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.98e-06 | 0.9967 | 1.428e+05 | reported 6.98 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 4.3 | 0.9967 |  | unresolved concentration unit (exp '-fold', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 2.7 | 0.9967 |  | unresolved concentration unit (exp '-fold', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 3.25 | 3.25 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.13 | 3.25 | 1.526 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.86 | 3.25 | 1.747 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.81 | 3.25 | 1.157 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.24 | 3.25 | 1.003 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.75 | 3.25 | 1.182 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 3.76 | 3.25 | 0.8643 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.14 | 3.25 | 1.518 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.84 | 3.25 | 1.766 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.84 | 3.25 | 1.144 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.36 | 3.25 | 0.9672 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.54 | 3.25 | 1.279 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 3.25 |  | non-numeric value |
-| T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.85 | 0.0481 | 0.026 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.4 | 0.0481 | 0.0344 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.87 | 0.0481 | 0.0257 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.93 | 0.0481 | 0.0249 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.92 | 0.0481 | 0.0251 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 7.68 | 0.0481 | 0.0063 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3.94 | 0.0481 | 0.0122 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
+| T1_t_half_terminal | reference | pass | 3.25 | 3.25 | 0.9999 | reported 3.25 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.13 | 3.25 | 1.526 | reported 2.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.86 | 3.25 | 1.747 | reported 1.86 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.81 | 3.25 | 1.157 | reported 2.81 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.24 | 3.25 | 1.003 | reported 3.24 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.75 | 3.25 | 1.182 | reported 2.75 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 3.76 | 3.25 | 0.8643 | reported 3.76 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.14 | 3.25 | 1.518 | reported 2.14 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.84 | 3.25 | 1.766 | reported 1.84 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.84 | 3.25 | 1.144 | reported 2.84 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.36 | 3.25 | 0.9672 | reported 3.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.54 | 3.25 | 1.279 | reported 2.54 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 3.25 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | reported 2.4 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.85 | 0.0481 | 0.026 | reported 1.85 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.4 | 0.0481 | 0.0344 | reported 1.4 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.87 | 0.0481 | 0.0257 | reported 1.87 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.93 | 0.0481 | 0.0249 | reported 1.93 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.92 | 0.0481 | 0.0251 | reported 1.92 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | reported 4.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 7.68 | 0.0481 | 0.0063 | reported 7.68 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3.94 | 0.0481 | 0.0122 | reported 3.94 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | reported 4.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -227,11 +228,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_modelica.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_modelica.zip</a> <span class="pk-size">(5.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_fmi.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_matlab.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_matlab.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_sbml.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_cellml.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_sbml.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_sbml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_cellml.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_bupropion/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta/Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_nlmixr2.zip" download>Bupropion_Piscitelli2024_bupropion_encorafenib_at_steady_sta_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

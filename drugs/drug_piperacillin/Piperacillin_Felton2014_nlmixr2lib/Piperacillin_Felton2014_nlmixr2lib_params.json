@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 14000 mg parenteral (J01CA12)",
+ "model_id": "Piperacillin_Felton2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.517555
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.119444444444445e-06,
+  "F": 1.0,
+  "MM": 0.517555,
+  "VdPerKg": 0.00018314285714285714,
+  "VdpPerKg": 0.00013505285714285713,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.014,
+  "k12": 2.400188888888889e-05,
+  "k21": 2.400188888888889e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662019
+ },
+ "reference_peaks": {
+  "C_central": 0.7306711562221738
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

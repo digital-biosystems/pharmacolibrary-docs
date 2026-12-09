@@ -80,7 +80,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:15 | 0:03 | 2/1/0 | 12/0/0 | 0/0/0 | 2,768/30 | einfracz / qwen3.8-27b | 45 | 8/37 | 44/1 | 0 |
+| 2026-12-08 06:23 | 0:02 | 2/1/0 | 12/0/0 | 0/0/0 | 3,914/97 | einfracz / qwen3.8-27b | 45 | 8/37 | 44/1 | 0 |
 
 ## Coverage
 
@@ -88,16 +88,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 5  ·  **relevant:** 2
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Jin_2015_PAGE.pdf` | Feng Jin et al., Population Pharmacokinetic Modeling of…, PAGE (2015) | popPK | 10 |  |  | This is a human population PK study for sofosbuvir reporting quantitative central parameters (CL, V, ka) and covariate effects. |
-
-<sub>queue written 2026-12-07 21:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -310,6 +300,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Tseng_2017 | not_relevant | 0 | 0 | The paper investigates the antiviral mechanism of celastrol and its combination with sofosbuvir, but it does not report any pharmacogenomic effects on the pharmacokinetic or pharmacodynamic parameters of sofosbuvir. |
 | popPK | Turki_2024 | irrelevant | 0 | 0 | The paper is about biomedical relation classification using MeSH keywords and machine learning, not pharmacokinetics. |
 | PGx | Turki_2024 | not_relevant | 0 | 0 | The paper describes a machine learning method for biomedical relation classification using MeSH keywords and does not investigate pharmacogenomic effects on sofosbuvir. |
+| popPK | VandenBerg_2018_ACoP | irrelevant | 0 | 0 | The paper concerns MK-3682 (Dasabuvir), a different drug, and does not report pharmacokinetic parameters for sofosbuvir. |
 | popPK | Vicenti_2018 | irrelevant | 0 | 0 | The study is an in vitro virology assay evaluating anti-Zika virus compounds, not a pharmacokinetic study of sofosbuvir. |
 | PGx | Vicenti_2018 | not_relevant | 0 | 0 | The paper focuses on Zika virus cell culture assays and does not investigate genetic variants affecting the pharmacokinetics or pharmacodynamics of sofosbuvir. |
 | popPK | Wang_2015 | irrelevant | 0 | 0 | The paper focuses on the discovery and synergy of HCV NS4B inhibitors, where sofosbuvir is only mentioned as a co-administered comparator for synergy testing, with no PK parameters reported. |

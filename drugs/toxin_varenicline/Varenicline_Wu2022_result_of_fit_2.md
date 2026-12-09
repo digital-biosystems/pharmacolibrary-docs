@@ -121,29 +121,30 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 2.384e-07 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 2.384e-07 |  | non-numeric value |
-| T1_cmax | reference | fail | 1.6e-07 | 2.384e-07 | 1.49 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.6e-07 | 2.384e-07 | 1.49 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.6e-07 | 2.384e-07 | 0.6622 | ng/ml→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 2.384e-07 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 2.384e-07 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 1.6e-07 | 2.384e-07 | 1.49 | reported 0.16 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | reported 7983.76 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.6e-07 | 2.384e-07 | 1.49 | reported 0.16 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | reported 7983.76 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.6e-07 | 2.384e-07 | 0.6622 | reported 0.36 ng/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 2.25 | 2.384e-07 |  | unresolved concentration unit (exp 'systemic, Americans', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.2e-07 | 2.384e-07 | 0.745 | ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | reported 7983.94 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.2e-07 | 2.384e-07 | 0.745 | reported 0.32 ng/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 2 | 2.384e-07 |  | unresolved concentration unit (exp 'systemic, Chinese', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | ng/ml→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped |  | 11.63 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 15.4 | 11.63 | 0.7552 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 15.37 | 11.63 | 0.7567 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 13.37 | 11.63 | 0.8699 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 13.36 | 11.63 | 0.8705 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 15.39 | 11.63 | 0.7557 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 15.38 | 11.63 | 0.7562 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 13.36 | 11.63 | 0.8705 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 13.35 | 11.63 | 0.8712 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 3.174 |  | non-numeric value |
-| T1_tmax | reference | fail | 2 | 3.174 | 1.587 | h→SI vs simulated h |
+| T1_cmax | reference | fail | 0.007984 | 2.384e-07 | 0 | reported 7983.91 ng/ml→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | skipped |  | 11.63 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 15.4 | 11.63 | 0.7551 | reported 15.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.37 | 11.63 | 0.7566 | reported 15.37 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 13.37 | 11.63 | 0.8697 | reported 13.37 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 13.36 | 11.63 | 0.8704 | reported 13.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.39 | 11.63 | 0.7556 | reported 15.39 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15.38 | 11.63 | 0.7561 | reported 15.38 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 13.36 | 11.63 | 0.8704 | reported 13.36 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 13.35 | 11.63 | 0.8711 | reported 13.35 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 3.174 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 2 | 3.174 | 1.587 | reported 2.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

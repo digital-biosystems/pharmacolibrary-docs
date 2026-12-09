@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract.
 
 <div class="pk-model-meta" hidden drug="cannabidiol" model-id="Cannabidiol_Hamacher2019_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="cannabidiol" parameterization="apparent" topology="2C"></div>
 
@@ -54,9 +54,13 @@ Stefanie Hamacher, F. Markus Leweke, Martin Hellmich, Christian Queckenberg, Uwe
 
 ### Reviewer guidance
 
+**C9 clearance/volume outside the adult human window — check the species, the route (a local volume) or a per-kg unit in the abstract.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cannabidiol: Fab 1 fixed, CL/F 4.12e+03 l/h, V1/F 6e+04 l, V2 1.42e+05 l, Q/F 8.53e+03 l/h, tlag 0.48 h, D1 1.2 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of % dose splitting ratio (1st fraction : 2nd fraction) - 1st fraction: this record has none, the second reading 81.7; it also differs on 10 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -166,6 +170,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

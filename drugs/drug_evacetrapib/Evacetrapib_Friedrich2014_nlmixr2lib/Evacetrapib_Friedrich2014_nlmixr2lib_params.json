@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Evacetrapib_Friedrich2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.638659
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.254472222222222e-06,
+  "F": 1.0,
+  "MM": 0.638659,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0032571428571428573,
+  "VdpPerKg": 0.011814285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.7194444444444446e-06,
+  "k21": 2.7194444444444446e-06,
+  "ka": 8.333333333333333e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 19698.84351822081
+ },
+ "reference_peaks": {
+  "C_central": 0.0002461017435755673
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

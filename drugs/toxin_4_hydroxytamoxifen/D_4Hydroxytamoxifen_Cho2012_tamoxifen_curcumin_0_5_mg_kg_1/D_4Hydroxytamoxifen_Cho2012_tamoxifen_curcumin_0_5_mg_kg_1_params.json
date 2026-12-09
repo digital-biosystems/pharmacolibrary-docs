@@ -13,6 +13,42 @@
   140.0,
   630.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 126.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 146.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 175.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 215.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.3
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.5
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.7
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.9
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.371524,

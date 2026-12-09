@@ -33,7 +33,7 @@ Pseudoephedrine is a sympathomimetic decongestant used to treat nasal congestion
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Palamanda_2010_reference](drugs/drug_pseudoephedrine/Pseudoephedrine_Palamanda2010_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Palamanda JR et al., Pharmacokinetics of pseudoephedrine in…, Drug metabolism letters (2010) | [10.2174/187231210791292762](https://doi.org/10.2174/187231210791292762) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T1_t_half_terminal</sub> | [Palamanda_2010_reference](drugs/drug_pseudoephedrine/Pseudoephedrine_Palamanda2010_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Palamanda JR et al., Pharmacokinetics of pseudoephedrine in…, Drug metabolism letters (2010) | [10.2174/187231210791292762](https://doi.org/10.2174/187231210791292762) |
 
 ## Pharmacodynamics (PD)
 
@@ -41,6 +41,23 @@ Pseudoephedrine is a sympathomimetic decongestant used to treat nasal congestion
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Palamanda_2010_nasal_congestion](drugs/drug_pseudoephedrine/pd_Palamanda_2010_nasal_congestion.md) | nasal congestion ← pseudoephedrine · direct sigmoid Emax (Hill) effect | — | Palamanda JR et al., Pharmacokinetics of pseudoephedrine in…, Drug metabolism letters (2010) | [10.2174/187231210791292762](https://doi.org/10.2174/187231210791292762) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Vansal_1999_adenylyl_cyclase_stimulation_associated_with_cyclic_AMP_accumulations](drugs/drug_pseudoephedrine/pd_Vansal_1999_adenylyl_cyclase_stimulation_associated_with_cyc.md) | adenylyl cyclase stimulation associated with cyclic AMP accumulations ← 1S,2S-pseudoephedrine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Vansal SS et al., Direct effects of ephedrine isomers on…, Biochemical pharmacology (1999) | [10.1016/s0006-2952(99)00152-5](https://doi.org/10.1016/s0006-2952(99)00152-5) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pseudoephedrine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | brain | `MAOA` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `MAOA` inhibitor | DrugBank actor |
+| metabolism | small intestine | `MAOA` inhibitor | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA2A (target), ADRB1 (partial agonist), ADRB1 (target), ADRB2 (partial agonist), ATF1 (inhibitor), DRD2 (stimulator), IL2 (inhibitor), NFATC1 (inhibitor), NFKB1 (inhibitor), SLC6A2 (inhibitor), SLC6A3 (inhibitor), TNF (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

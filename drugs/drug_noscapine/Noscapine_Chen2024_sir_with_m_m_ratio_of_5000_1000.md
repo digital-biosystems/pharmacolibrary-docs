@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.196); the model does not reproduce the paper's terminal half-life (paper 8.42, model 1.77) (+6 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.196); the model does not reproduce the paper's terminal half-life (paper 8.42, model 1.61) (+6 more).
 
 <div class="pk-model-meta" hidden drug="noscapine" model-id="Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000" status="model_quarantined" stale="false" population="healthy adults" measured-compound="noscapine" parameterization="apparent" topology="1C"></div>
 
@@ -62,7 +62,7 @@ Chen Z, Taubert M, Chen C, Boland J, Dong Q, Bilal M et al. A Semi-Mechanistic P
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.196); the model does not reproduce the paper's terminal half-life (paper 8.42, model 1.77) (+6 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 0.196); the model does not reproduce the paper's terminal half-life (paper 8.42, model 1.61) (+6 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — noscapine: D1 0.0663 h, CL/F 939 L/h, V1/F 49.6 L, Q/F 18.8 L/h, Q2/F 25.8 L/h, V3/F 31.2 L, Fab 83.1, ktr 13 1/h.
 
@@ -206,8 +206,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.071 (2 of 28 compared fields agree, 24 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.071 | cross-check contradicted by a second reader: verdict disputed; agreement 0.071 (2 of 28 compared fields agree, 24 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | fail | 3.68e-05 | 0.0002303 | 6.259 | reported 36.8 μg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 4.69e-05 | 0.0002303 | 4.911 | reported 46.9 μg/L→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 8.42 | 1.767 | 0.2098 | reported 8.42 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 8.29 | 1.767 | 0.2131 | reported 8.29 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8.42 | 1.605 | 0.1906 | reported 8.42 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8.29 | 1.605 | 0.1936 | reported 8.29 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.5 | 0.1957 | 0.3915 | reported 0.5 h→SI vs simulated h |
 | T1_tmax | reference | fail | 0.5 | 0.1957 | 0.3915 | reported 0.5 h→SI vs simulated h |
 
@@ -225,33 +225,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_modelica.zip" download>Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_modelica.zip</a> <span class="pk-size">(5.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_fmi.zip" download>Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_fmi.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_matlab.zip" download>Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_matlab.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_matlab_simbio.zip" download>Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_matlab_simbio.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_sbml.zip" download>Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_cellml.zip" download>Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Chen Z, Taubert M, Chen C, Boland J, Dong Q, Bilal M et al. A Semi-Mechanistic Population Pharmacokinetic Model of Noscapine in Healthy Subjects Considering Hepatic First-Pass Extraction and CYP2C9 Genotypes. Drugs in R&D 24(2):187–199 (2024). [doi:10.1007/s40268-024-00466-6](https://doi.org/10.1007/s40268-024-00466-6)
-
-**This record:** Pharmacolibrary, model `Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000`. <https://pharmacolibrary.github.io/#/drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000>
-
-```bibtex
-@misc{pharmacolibrary_NoscapineChen2024sirwithmmratioof50001000,
-  title  = {{Pharmacolibrary model Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000},
-  note   = {Parameters from doi:10.1007/s40268-024-00466-6},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

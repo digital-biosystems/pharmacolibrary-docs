@@ -15,14 +15,27 @@ Interferon alfa-2a is an immunostimulant that treats chronic hepatitis C. It is 
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, effect</sub> | [Jeon_2013_nlmixr2lib](drugs/drug_interferon_alfa_2a/InterferonAlfa2a_Jeon2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jeon S et al., Saturable human neopterin response to i…, Journal of translational me… (2013) | [10.1186/1479-5876-11-240](https://doi.org/10.1186/1479-5876-11-240) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Jeon_2013_neopterin](drugs/drug_interferon_alfa_2a/pd_Jeon_2013_neopterin.md) | neopterin ← interferon_alfa_2a · direct sigmoid Emax (Hill) effect | — | Jeon S et al., Saturable human neopterin response to i…, Journal of translational me… (2013) | [10.1186/1479-5876-11-240](https://doi.org/10.1186/1479-5876-11-240) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Adiwijaya_2012_HCV_RNA](drugs/drug_interferon_alfa_2a/pd_Adiwijaya_2012_HCV_RNA.md) | HCV RNA ← peginterferon alfa-2a · disease-progression model | — | Adiwijaya BS et al., A viral dynamic model for treatment reg…, PLoS computational biology (2012) | [10.1371/journal.pcbi.1002339](https://doi.org/10.1371/journal.pcbi.1002339) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Jeon_2013_neopterin](drugs/drug_interferon_alfa_2a/pd_Jeon_2013_neopterin.md) | neopterin ← interferon_alfa_2a · direct sigmoid Emax (Hill) effect | — | Jeon S et al., Saturable human neopterin response to i…, Journal of translational me… (2013) | [10.1186/1479-5876-11-240](https://doi.org/10.1186/1479-5876-11-240) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=interferon_alfa_2a).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: IFNAR1 (unknown), IFNAR2 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +49,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:55 | 15:27 | 0/0/0 | 0/2/0 | 0/0/0 | 385,294/15,757 | einfracz / qwen3.8-27b | 22 | 2/18 | 22/0 | 0 |
+| 2026-10-06 22:55 | 15:27 | 1/0/0 | 1/1/0 | 0/0/0 | 385,294/15,757 | einfracz / qwen3.8-27b | 22 | 2/18 | 22/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 121 matched, 85 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -125,4 +138,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binterferon_alfa_2a%5D&amp;body=Drug%3A%20interferon_alfa_2a%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_interferon_alfa_2a%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-06 22:53 UTC</sub>

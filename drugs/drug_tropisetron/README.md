@@ -41,6 +41,23 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tropisetron).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2D6` metabolism, `SLC22A1` transport | PGx paper |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ERBB2 (binder), HTR3A (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -53,7 +70,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 15:00 | 4:26 | 0/0/0 | 2/0/0 | 0/0/4 | 102,197/8,441 | ollama / qwen3.8:27b-mtp-q8_0 | 20 | 2/13 | 5/1 | 0 |
+| 2026-12-08 10:27 | 0:01 | 0/0/0 | 2/0/0 | 0/0/4 | 1,187/66 | einfracz / qwen3.8-27b | 20 | 2/13 | 5/1 | 0 |
 
 ## Coverage
 
@@ -68,7 +85,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Huang_1999_2.pdf` | Huang CT et al., Measurement and pharmacokinetic study o…, International journal of ph… (1999) | popPK | 9 | [10.1016/s0378-5173(99)00079-4](https://doi.org/10.1016/s0378-5173(99)00079-4) | [10341312](https://pubmed.ncbi.nlm.nih.gov/10341312) | The study reports a two-compartment PK model for tropisetron in rats, but specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
+| `Ebelin_1992_PAGE.pdf` | M.-E. Ebelin et al., Experience With NONMEM For Analysis Of…, PAGE (1992) | popPK | 9 |  |  | The paper describes a population PK analysis of tropisetron using NONMEM with compartmental models, but the specific numeric parameter values are not listed in the provided text. |
 | `Abedini_2025.pdf` | Abedini F et al., Repurposing serotonergic drugs for gast…, Molecular biology reports (2025) | pd | 4 | [10.1007/s11033-025-10474-7](https://doi.org/10.1007/s11033-025-10474-7) | [40202572](https://www.ncbi.nlm.nih.gov/pubmed/40202572) | metadata signals extractable PD data (IC50) |
 | `Bachy_1993.pdf` | Bachy A et al., SR 57227A: a potent and selective agoni…, European journal of pharmac… (1993) | pd | 4 | [10.1016/0014-2999(93)90282-m](https://doi.org/10.1016/0014-2999(93)90282-m) | [7689975](https://www.ncbi.nlm.nih.gov/pubmed/7689975) | metadata signals extractable PD data (IC50) |
 | `González_1997.pdf` | González AA et al., Ondansetron facilitates neuromuscular t…, European journal of pharmac… (1997) | pd | 4 | [10.1016/s0014-2999(97)83046-4](https://doi.org/10.1016/s0014-2999(97)83046-4) | [9218702](https://www.ncbi.nlm.nih.gov/pubmed/9218702) | metadata signals extractable PD data (EC50) |
@@ -92,7 +109,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Kaiser_2002.pdf` | Kaiser R et al., Patient-tailored antiemetic treatment w…, Journal of clinical oncolog… (2002) | pgx | 5 | [10.1200/JCO.2002.09.064](https://doi.org/10.1200/JCO.2002.09.064) | [12065557](https://www.ncbi.nlm.nih.gov/pubmed/12065557) | metadata signals extractable PGX data (CYP2D6) |
 | `Späth_2004.pdf` | Späth M et al., Treatment of fibromyalgia with tropiset…, Scandinavian journal of rhe… (2004) | pgx | 5 | [10.1080/03009740410007087](https://doi.org/10.1080/03009740410007087) | [15515418](https://www.ncbi.nlm.nih.gov/pubmed/15515418) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-04 14:57 UTC</sub>
+<sub>queue written 2026-12-08 10:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -114,6 +131,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Callahan_2017 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics and electrophysiology of tropisetron at nicotinic receptors, not on its pharmacokinetic disposition parameters. |
 | popPK | Downie_1995 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological and binding assay investigating the interaction of trichloroethanol with 5-HT3 receptors, where tropisetron is used only as a competitive antagonist ligand, not as the subject of pharmacokinetic analysis. |
 | PD | Downie_1995 | not_relevant | 0 | 0 | The paper investigates the interaction of trichloroethanol with 5-HT3 receptors and mentions tropisetron only as a control antagonist in binding assays, without reporting any pharmacodynamic or exposure-response relationship for tropisetron itself. |
+| popPK | Ebelin_1992_PAGE | relevant | 9 | 1 | The paper describes a population PK analysis of tropisetron using NONMEM with compartmental models, but the specific numeric parameter values are not listed in the provided text. |
 | popPK | Felt_2024 | irrelevant | 0 | 0 | The paper describes structural biology (cryo-EM) and molecular dynamics of 5-HT3A receptors, not pharmacokinetic parameters for tropisetron. |
 | PD | Felt_2024 | not_relevant | 0 | 0 | The paper is a structural biology study (cryo-EM) of 5-HT3A receptors and does not report pharmacokinetic or pharmacodynamic exposure-response modeling or numeric PD parameters for tropisetron. |
 | PGx | Fischer_1994 | not_relevant | 2 | 5 | The study demonstrates CYP2D6 involvement in tropisetron metabolism using inhibitors and recombinant systems, but it does not report pharmacogenomic effects (genotype-based differences) on PK or PD parameters in humans. |

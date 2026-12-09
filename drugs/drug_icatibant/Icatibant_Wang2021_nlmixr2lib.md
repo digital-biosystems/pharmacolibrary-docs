@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.212, model 3.12); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.212, model 3.12); the covariate scenarios were not simulated.
 
 <div class="pk-model-meta" hidden drug="icatibant" model-id="Icatibant_Wang2021_nlmixr2lib" status="needs_review" stale="false" population="pediatric and adult patients with hereditary angioedema and healthy adults" measured-compound="icatibant" parameterization="apparent" topology="2C"></div>
 
@@ -64,11 +64,11 @@ Wang Y, Jomphe C, Marier JF, Martin P. Population Pharmacokinetics and Exposure-
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.212, model 3.12); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.212, model 3.12); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — icatibant: CL/F 15.4 L/h, V1/F 22.6 L, Q/F 0.398 L/h, V2/F 1.75 L, kabs 3.27 1/h, tlag 0.0426 h.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -132,12 +132,12 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | C_central (measured=icatibant) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | deviation_id=apparent_assumption: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 42 | 0.002898 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
 | T1_nlmixr2lib_auc | reference | pass | 6.493 | 6.491 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 2.898 | 2.898 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | fail | 0.2117 | 3.118 | 14.73 | reported 12.7 minutes→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.2117 | 3.123 | 14.75 | reported 12.7 minutes→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

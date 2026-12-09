@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="paracetamol" model-id="Paracetamol_Owens2012_reference" status="needs_review" stale="false" population="adult patients undergoing major surgery" measured-compound="paracetamol" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -50,9 +50,13 @@ K. Owens, P. Murphy, N. Medlicott, J. Kennedy, M. Zacharias, N. Curran et al. Th
 
 ### Reviewer guidance
 
+**Only volume was extracted — no clearance.**
+
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paracetamol: V1 12.4 L/70kg, V2 28.3 L/70kg, Q 30 L/h/70kg.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

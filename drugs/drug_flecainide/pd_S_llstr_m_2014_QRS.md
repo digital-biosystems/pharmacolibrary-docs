@@ -56,9 +56,9 @@ Sällström J et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of pha
 | parameter | value (paper units) | SI |
 |---|---|---|
 | E0 | 36.4 ms | 0.0364 s |
-| slope | 3.3 %/μM | 3.3e+04 1 / meter |
+| slope | 3.3 %/μM | 33 meter ** 3 / mole |
 
-Closed-form check points (response, SI): `at_0` = 0.0364, `per_exposure_unit` = 3.3e+04
+Closed-form check points (response, SI): `at_0` = 0.0364, `per_exposure_unit` = 33
 
 ## Review
 
@@ -108,6 +108,7 @@ Primary extraction: `ollama:qwen3.8:27b-mtp-q8_0`; retained regardless of cross-
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_flecainide/Flecainide_Sllstrm2014_PD_qrs/Flecainide_Sllstrm2014_PD_qrs_sbml.zip" download>Flecainide_Sllstrm2014_PD_qrs_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_flecainide/Flecainide_Sllstrm2014_PD_qrs/Flecainide_Sllstrm2014_PD_qrs_cellml.zip" download>Flecainide_Sllstrm2014_PD_qrs_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_LinearSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -121,8 +122,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | model | `E0` | 0.0364 |  |
-| input | model | `exposure_per_s` | 1 |  |
-| input | model | `slope` | 3.3e+04 |  |
+| input | model | `exposure_per_s` | 0.001 |  |
+| input | model | `slope` | 33 |  |
 | output | concentration | `response` |  | kg/m3 |
 
 ## Tested with

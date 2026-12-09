@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for asenapine's volume of distribution and absorption lag time; t6_deviations (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 16, model 9.33); t3_topology_template (+1 more).
 
-<div class="pk-model-meta" hidden drug="asenapine" model-id="Asenapine_Dogterom2018_reference" status="model_quarantined" stale="false" population="pediatric patients with schizophrenia or bipolar I disorder" measured-compound="asenapine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="asenapine" model-id="Asenapine_Dogterom2018_reference" status="needs_review" stale="false" population="pediatric patients with schizophrenia or bipolar I disorder" measured-compound="asenapine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. Asenapine pharmacokinetics and tolerability in a pediatric population. Drug design, development and therapy 12:2677–2693 (2018).
@@ -57,9 +57,9 @@ Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. 
 
 ### Reviewer guidance
 
-**No value for asenapine's volume of distribution and absorption lag time; t6_deviations (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 16, model 9.33); t3_topology_template (+1 more).**
 
-The model was built, but asenapine's volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — asenapine: CL/F 296 L/h, V2/F 2.74e+03 L, Q/F 120 L/h, V3/F 2.49e+03 L, kabs 2.98 1/h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — asenapine: CL/F 296 L/h, V2/F 2.74e+03 L, Q/F 120 L/h, V3/F 2.49e+03 L, kabs 2.98 1/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].value`: this record has 296, the second reading 3.09; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -163,21 +163,22 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=asenapine) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.778 (7 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.778 | cross-check contradicted by a second reader: verdict disputed; agreement 0.778 (7 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | skipped | 45 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 18 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 11 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 16 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 32 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 45 | 3.107e-07 |  | unresolved concentration unit (exp '%CV', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 18 | 3.107e-07 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 11 | 3.107e-07 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 16 | 9.331 | 0.5832 | reported 16.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 32 | 9.331 | 0.2916 | reported 32.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 9.331 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 1.154 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

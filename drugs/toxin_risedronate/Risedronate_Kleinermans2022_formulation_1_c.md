@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record is rejected because it contains only exposure metrics for risedronate, lacking essential kinetic parameters like half-life, rate constants, volume, or clearance.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Risedronate" model-id="Risedronate_Kleinermans2022_formulation_1_c" status="rejected" stale="false" population="Healthy male and female participants" measured-compound="Risedronic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Kleinermans D, Joyson A, Wray H. An open-label randomized study of the relative 
 
 ### Reviewer guidance
 
-**The record is rejected because it contains only exposure metrics for risedronate, lacking essential kinetic parameters like half-life, rate constants, volume, or clearance.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted parameters are the fraction of dose excreted unchanged (0.161) and a food effect ratio (0.731), which are outcome measures rather than kinetic inputs. No rate constants, volumes of distribution, or clearance values were identified in the paper's abstract, confirming it as an exposure/outcome study without a fitted compartmental model. Extracted — risedronate: Ae 0.161, AUC ratio 0.731.
+Extracted — risedronate: Ae 0.161, AUC ratio 0.731.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

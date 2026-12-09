@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The pentachlorophenol record was rejected because it contains only a tmax value of 5 h and lacks any kinetic quantity such as half-life or clearance.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Pentachlorophenol" model-id="Pentachlorophenol_Tjeerdema1992_reference" status="rejected" stale="false" population="red abalone" measured-compound="pentachlorophenol" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,13 +51,13 @@ Tjeerdema RS, Crosby DG. Disposition and biotransformation of pentachlorophenol 
 
 ### Reviewer guidance
 
-**The pentachlorophenol record was rejected because it contains only a tmax value of 5 h and lacks any kinetic quantity such as half-life or clearance.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The only parameter in this record is a time-to-maximum concentration (tmax) of 5 hours for pentachlorophenol, which is not a kinetic quantity. The record was built from the abstract alone, so it contains no half-life, rate constant, volume, or clearance. A second reader disagreed with the record's null values for exposed to and recovery period, but the primary cause of rejection remains the absence of kinetic parameters. Extracted — pentachlorophenol: tmax 5 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pentachlorophenol: tmax 5 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of exposed to: this record has none, the second reading 1.2; it also differs on 2 more fields. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

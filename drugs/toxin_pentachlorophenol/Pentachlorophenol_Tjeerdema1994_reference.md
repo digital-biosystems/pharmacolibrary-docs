@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> Absorption and elimination rate constants for pentachlorophenol were recorded with hour units instead of inverse hours, causing a dimensional mismatch.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit h ([time]) vs 1 / [time]; Q47 unit h ([time]) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Pentachlorophenol" model-id="Pentachlorophenol_Tjeerdema1994_reference" status="rejected" stale="false" population="purple sea urchin (Strongylocentrotus purpuratus)" measured-compound="Pentachlorophenol" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,13 +54,13 @@ Tjeerdema RS, Lukrich KL, Stevens EM. Toxicokinetics and biotransformation of pe
 
 ### Reviewer guidance
 
-**Absorption and elimination rate constants for pentachlorophenol were recorded with hour units instead of inverse hours, causing a dimensional mismatch.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit h ([time]) vs 1 / [time]; Q47 unit h ([time]) vs 1 / [time].**
 
-The absorption rate constant (0.12) and elimination rate constant (0.43) are labeled with unit 'h', which conflicts with the required dimension of 1/[time] for rate parameters. A second reader could not independently verify any of the four extracted parameter values, reporting them as null. Because the record relied solely on abstract statistics rather than fitted model data, these inconsistencies led to rejection. Extracted — pentachlorophenol: kabs 0.12 h, kel 0.43 h, t1/2z 1.6 h, fe 17.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pentachlorophenol: kabs 0.12 h, kel 0.43 h, t1/2z 1.6 h, fe 17.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate constant: this record has 0.12, the second reading none; it also differs on 6 more fields. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

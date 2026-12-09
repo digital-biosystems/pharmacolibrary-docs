@@ -29,7 +29,16 @@ Donanemab is an anti-dementia drug used to treat Alzheimer disease. It is author
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gueorguieva_2025_amyloid_plaque](drugs/drug_donanemab/pd_Gueorguieva_2025_amyloid_plaque.md) | amyloid plaque level ← donanemab · indirect response — drug stimulates the loss of amyloid plaque level | — | Gueorguieva I et al., Donanemab exposure-response in early sy…, Alzheimer's & dementia : th… (2025) | [10.1002/alz.70491](https://doi.org/10.1002/alz.70491) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gueorguieva_2025_iADRS](drugs/drug_donanemab/pd_Gueorguieva_2025_iADRS.md) | integrated Alzheimer's Disease Rating Scale ← donanemab · disease-progression model | — | Gueorguieva I et al., Donanemab exposure-response in early sy…, Alzheimer's & dementia : th… (2025) | [10.1002/alz.70491](https://doi.org/10.1002/alz.70491) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanMaanen_2025_PAGE_SUVR](drugs/drug_donanemab/pd_VanMaanen_2025_PAGE_SUVR.md) | amyloid plaque ← donanemab · indirect response — drug inhibits the loss of amyloid plaque | — | Eline Van Maanen et al., Joint Exposure-Response Analysis of PET…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_2025_amyloid_plaque](drugs/drug_donanemab/pd_van_2025_amyloid_plaque.md) | amyloid plaque burden ← donanemab · indirect response — drug stimulates the loss of amyloid plaque burden | — | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [van_2025_amyloid_plaque](drugs/drug_donanemab/pd_van_2025_amyloid_plaque.md) | amyloid plaque burden ← donanemab · indirect response — drug stimulates the loss of amyloid plaque burden | — | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=donanemab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: Beta amyloid plaque (antibody), Beta amyloid plaque (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

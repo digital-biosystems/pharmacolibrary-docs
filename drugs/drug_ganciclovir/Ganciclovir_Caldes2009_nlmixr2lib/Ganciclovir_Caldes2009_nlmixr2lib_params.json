@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg oral (J05AB06)",
+ "model_id": "Ganciclovir_Caldes2009_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.25523060000000003
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.0805555555555556e-06,
+  "F": 0.825,
+  "MM": 0.25523060000000003,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0004557142857142857,
+  "VdpPerKg": 0.00045714285714285713,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 2.833333333333333e-06,
+  "k21": 2.833333333333333e-06,
+  "ka": 0.0002486111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6014.16617443144
+ },
+ "reference_peaks": {
+  "C_central": 0.03722147303325518
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

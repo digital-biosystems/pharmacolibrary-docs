@@ -165,14 +165,14 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=pomalidomide) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=pomalidomide) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 0.3353 | 0.3353 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 3 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.03795 | 0.03795 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 3 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | pass | 7.5 | 6.045 | 0.806 | reported 7.5 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 7.5 | 6.093 | 0.8124 | reported 7.5 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -220,7 +220,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `k21` | 2.806e-07 | m3/s |
 | input | model | `ka` | 0.0003472 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

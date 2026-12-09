@@ -41,6 +41,7 @@ Eliglustat is an enzyme inhibitor indicated for the treatment of Gaucher's disea
 | status | gene | affects | mechanism | detail | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q88` · Exposure Parameters | metabolism | [Deyme_2024_PAGE](drugs/drug_eliglustat/pgx_Deyme_2024_PAGE_CYP2D6_Q88.md) | Laure Deyme et al., Population pharmacokinetic analysis of…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q22` · clearance (CL) (clearance (CL))<br>`Q40` · bioavailability (F) (bioavailability (F)) | metabolism | [Lu_2018_ACoP_2](drugs/drug_eliglustat/pgx_Lu_2018_ACoP_2_CYP2D6_Q22.md) | Qiang Lu et al., Population pharmacokinetics of eliglust… (2018) | — |
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -48,6 +49,27 @@ Eliglustat is an enzyme inhibitor indicated for the treatment of Gaucher's disea
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=eliglustat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor/metabolism/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: UGCG (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +83,7 @@ Eliglustat is an enzyme inhibitor indicated for the treatment of Gaucher's disea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:06 | 0:02 | 2/1/0 | 0/0/0 | 0/0/1 | 2,476/129 | einfracz / qwen3.8-27b | 19 | 12/1 | 10/0 | 0 |
+| 2026-12-08 05:32 | 0:02 | 2/1/0 | 0/0/0 | 0/0/2 | 2,184/127 | einfracz / qwen3.8-27b | 19 | 12/1 | 10/0 | 0 |
 
 ## Coverage
 
@@ -76,9 +98,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Deyme_2024_PAGE.pdf` | Laure Deyme et al., Population pharmacokinetic analysis of…, PAGE (2024) | popPK | 10 |  |  | The paper describes a population PK model for eliglustat but does not provide the numeric parameter estimates (CL, V, etc.) in the text provided. |
+| `Lu_2018_ACoP_2.pdf` | Qiang Lu et al., Population pharmacokinetics of eliglust… (2018) | popPK | 10 |  |  | The paper describes a population PK model for eliglustat but provides no specific numeric parameter values (CL, V, ka, etc.) in the evidence, only qualitative descriptions. |
 
-<sub>queue written 2026-12-07 06:06 UTC</sub>
+<sub>queue written 2026-12-08 05:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +108,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Deyme_2024_PAGE | relevant | 10 | 0 | The paper describes a population PK model for eliglustat but does not provide the numeric parameter estimates (CL, V, etc.) in the text provided. |
 | popPK | Fowler_2017 | irrelevant |  |  | The paper is a review that discusses a PBPK model for eliglustat as a case study but does not report extractable quantitative pharmacokinetic parameters. |
+| popPK | Lu_2018_ACoP_2 | irrelevant | 10 | 0 | The paper describes a population PK model for eliglustat but provides no specific numeric parameter values (CL, V, ka, etc.) in the evidence, only qualitative descriptions. |
 | popPK | Marshall_2010 | irrelevant |  |  | The paper reports only pharmacodynamic efficacy and disease biomarkers in a mouse model, with no quantitative pharmacokinetic parameters or modeling for eliglustat. |
 | popPK | Reddy_2025 | irrelevant |  |  | Eliglustat is used only as a probe substrate in PBPK simulations to evaluate rifampin DDI predictions, with no original quantitative PK parameters reported. |
 | popPK | Vykoukal_2025 | irrelevant |  |  | The paper investigates the mechanistic anti-tumor effects of eliglustat in cell lines and mouse models but contains no quantitative pharmacokinetic data or population-PK modeling. |

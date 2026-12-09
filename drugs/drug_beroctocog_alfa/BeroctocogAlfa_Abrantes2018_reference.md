@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Beroctocog alfa&quot;,&quot;href&quot;:&quot;drugs/drug_beroctocog_alfa/&quot;},{&quot;label&quot;:&quot;Abrantes_2018_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BeroctocogAlfa_Hazendonk2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hazendonk_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_beroctocog_alfa/BeroctocogAlfa_Hazendonk2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BeroctocogAlfa_Valke2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Valke_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_beroctocog_alfa/BeroctocogAlfa_Valke2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> CL, V and kel have no unit.
 
 <div class="pk-model-meta" hidden drug="Beroctocog alfa" model-id="BeroctocogAlfa_Abrantes2018_reference" status="needs_review" stale="false" population="haemophilia A patients" measured-compound="factor VIII" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +52,13 @@ João A. Abrantes, Alexander Solms, Dirk Garmann, Elisabet I. Nielsen, Siv Jöns
 
 ### Reviewer guidance
 
+**CL, V and kel have no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — beroctocog alfa: CL 5.7, V 1.5, kel 11.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has factor VIII, the second reading FVIII activity. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

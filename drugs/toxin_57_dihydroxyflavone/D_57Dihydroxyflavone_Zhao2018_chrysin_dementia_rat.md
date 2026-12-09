@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was rejected because chrysin’s CL/F is reported as 3.702 L·kg/h, whose mass factor conflicts with the clearance dimension.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q27 unit L·kg/h ([length] ** 3 * [mass] / [time]) vs [length] ** 3 / [time].
 
 <div class="pk-model-meta" hidden drug="5,7-Dihydroxyflavone" model-id="D_57Dihydroxyflavone_Zhao2018_chrysin_dementia_rat" status="rejected" stale="false" population="normal and dementia-model rats" measured-compound="chrysin" parameterization="apparent" topology="1C"></div>
 
@@ -60,11 +60,11 @@ Zhao X, Su X, Liu C, Jia Y. Simultaneous Determination of Chrysin and Tectochrys
 
 ### Reviewer guidance
 
-**The record was rejected because chrysin’s CL/F is reported as 3.702 L·kg/h, whose mass factor conflicts with the clearance dimension.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q27 unit L·kg/h ([length] ** 3 * [mass] / [time]) vs [length] ** 3 / [time].**
 
-CL/F is total clearance after oral administration adjusted for bioavailability, but the reported unit has dimensions of volume times mass per time rather than volume per time. The unit could not be converted to SI, so the parameter reached assessment without an SI value. Extracted — 57 dihydroxyflavone: AUCt 131 ng h/mL, AUC∞ 135 ng h/mL, Cmax 29.3 ng/mL, t1/2z 4.22 h, MRT 7.45 h, CL/F 3.7 L·kg/h.
+A reported unit could not be converted (CL/F), so that value has no SI equivalent. Extracted — 57 dihydroxyflavone: AUCt 131 ng h/mL, AUC∞ 135 ng h/mL, Cmax 29.3 ng/mL, t1/2z 4.22 h, MRT 7.45 h, CL/F 3.7 L·kg/h.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

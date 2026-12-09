@@ -21,7 +21,7 @@ Procainamide is a class Ia antiarrhythmic medication used to treat cardiac arrhy
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| procainamide | parent | 235.325 | C13H21N3O | DrugBank | [4913](https://pubchem.ncbi.nlm.nih.gov/compound/4913) | Ellis_1994, Grasela_1984, Kamath_1981, Kharidia_1996, Papich_1986 |
+| procainamide | parent | 235.325 | C13H21N3O | DrugBank | [4913](https://pubchem.ncbi.nlm.nih.gov/compound/4913) | Ellis_1994, Grasela_1984, Kamath_1981, Kharidia_1996, Mohamed_2013, Papich_1986 |
 | N-acetylprocainamide | metabolite | 277.368 | C15H23N3O2 | PubChem | [4342](https://pubchem.ncbi.nlm.nih.gov/compound/4342) | Ellis_1994, Kamath_1981, Kharidia_1996, Papich_1986 |
 
 ## Start here
@@ -45,6 +45,7 @@ Procainamide is a class Ia antiarrhythmic medication used to treat cardiac arrhy
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ ii_pseudo_three_compartment_modela](drugs/drug_procainamide/Procainamide_Kamath1981_ii_pseudo_three_compartment_modela.md) | — | parent + metabolite (no model) | 7 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ ii_two_compartment_open_modelb](drugs/drug_procainamide/Procainamide_Kamath1981_ii_two_compartment_open_modelb.md) | — | parent + metabolite (no model) | 7 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ mean](drugs/drug_procainamide/Procainamide_Kamath1981_mean.md) | — | parent + metabolite (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_napa</sub> | [Mohamed_2013_nlmixr2lib](drugs/drug_procainamide/Procainamide_Mohamed2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Mohamed (2013) | — |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Ellis_1994_reference](drugs/drug_procainamide/Procainamide_Ellis1994_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Ellis EJ et al., The pharmacokinetics and pharmacodynami…, Journal of veterinary pharm… (1994) | [10.1111/j.1365-2885.1994.tb00243.x](https://doi.org/10.1111/j.1365-2885.1994.tb00243.x) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gole_1991_reference](drugs/drug_procainamide/Procainamide_Gole1991_reference.md) | — | 1-compartment (no model) | 0 | Gole DJ et al., Effects of chronic ethanol ingestion on…, Journal of pharmaceutical s… (1991) | [10.1002/jps.2600800309](https://doi.org/10.1002/jps.2600800309) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kharidia_1996_n_acetylprocainamide_a_100_mg_kg](drugs/drug_procainamide/Procainamide_Kharidia1996_n_acetylprocainamide_a_100_mg_kg.md) | — | parent + metabolite (no model) | 5 | Kharidia J et al., Application of computer-assisted radiot…, Journal of pharmaceutical s… (1996) | [10.1021/js950473h](https://doi.org/10.1021/js950473h) |
@@ -80,6 +81,25 @@ Procainamide is a class Ia antiarrhythmic medication used to treat cardiac arrhy
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=procainamide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | placenta | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| metabolism | blood | `BCHE` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `BCHE` inhibitor, `CYP2D6` metabolism/substrate, `NAT2` metabolism, `SLC22A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `NAT2` metabolism | PGx paper |
+| excretion | kidney | `SLC22A2` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor, `SLC47A1` substrate, `SLC47A2` substrate | DrugBank actor |
+| excretion | liver | `SLC47A1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DNMT1 (other), KCNH2 (inhibitor), SCN5A (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -92,13 +112,13 @@ Procainamide is a class Ia antiarrhythmic medication used to treat cardiac arrhy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 20:56 | 36:44 | 2/11/0 | 4/1/0 | 0/0/4 | 449,887/106,600 | ollama / qwen3.8:27b-mtp-q8_0 | 30 | 25/4 | 3/27 | 0 |
+| 2026-10-08 20:56 | 36:44 | 3/11/0 | 4/1/0 | 0/0/4 | 449,887/106,600 | ollama / qwen3.8:27b-mtp-q8_0 | 30 | 25/4 | 3/27 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 80 matched, 60 returned
 - **screened:** 30  ·  **relevant:** 6
-- **records:** 13  ·  extracted 0  ·  needs review 2  ·  rejected 11  ·  stale 0
+- **records:** 14  ·  extracted 0  ·  needs review 3  ·  rejected 11  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

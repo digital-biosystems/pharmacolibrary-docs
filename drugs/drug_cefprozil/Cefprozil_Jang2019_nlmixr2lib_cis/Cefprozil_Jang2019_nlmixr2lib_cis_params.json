@@ -1,0 +1,48 @@
+{
+ "dose_source": "WHO ATC DDD 1000 mg oral (J01DC10)",
+ "model_id": "Cefprozil_Jang2019_nlmixr2lib_cis",
+ "molar_masses": {
+  "C_central": 0.389426
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Jang_2019:discussion_prose",
+    "value_si": 0.015
+   },
+   {
+    "source": "Jang_2019:discussion_prose",
+    "value_si": 0.00163
+   },
+   {
+    "source": "Jang_2019:discussion_prose",
+    "value_si": 0.0166
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 4.764083333333334e-06,
+  "F": 1.0,
+  "MM": 0.389426,
+  "Tlag": 1267.1999999999998,
+  "VdPerKg": 0.0002044014285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "ka": 0.00011916666666666666,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6440.169513372684
+ },
+ "reference_peaks": {
+  "C_central": 0.01409903971801865
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

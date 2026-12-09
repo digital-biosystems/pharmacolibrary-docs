@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because Cmax (547 ng/mL) and t1/2z (3.4 h) units are mislabeled as standard deviations, creating impossible time-squared and mass/volume dimensions for PK parameters.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit S.D. ([time] ** 2) vs [mass] / [length] ** 3; Q57 unit S.D. ([time] ** 2) vs [time].
 
 <div class="pk-model-meta" hidden drug="Triazolam" model-id="Triazolam_Berton2023_non_obese_individuals_predicted_mean" status="rejected" stale="false" population="Obese individuals (BMI &gt;= 30 kg/m2) and non-obese individuals" measured-compound="Triazolam" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Berton M, Bettonte S, Stader F, Battegay M, Marzolini C. Physiologically Based P
 
 ### Reviewer guidance
 
-**The record was rejected because Cmax (547 ng/mL) and t1/2z (3.4 h) units are mislabeled as standard deviations, creating impossible time-squared and mass/volume dimensions for PK parameters.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit S.D. ([time] ** 2) vs [mass] / [length] ** 3; Q57 unit S.D. ([time] ** 2) vs [time].**
 
-The values 547 and 3.4 are reported with the unit label 'S.D.', which implies dimensions of time squared rather than the required mass/volume and time. Consequently, these parameters could not be converted to standard SI units because the unit definition was unrecognized, leaving the model without valid concentration and half-life values. Extracted — triazolam: Cmax 547 S.D., t1/2z 3.4 S.D..
+A reported unit could not be converted (Cmax and t1/2z), so that value has no SI equivalent. Extracted — triazolam: Cmax 547 S.D., t1/2z 3.4 S.D..
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

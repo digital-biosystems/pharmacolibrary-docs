@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Dexfenfluramine&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/&quot;},{&quot;label&quot;:&quot;Boyd_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexfenfluramine_Fracasso1988_reference&quot;,&quot;label&quot;:&quot;Fracasso_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Fracasso1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Richards1989_reference&quot;,&quot;label&quot;:&quot;Richards_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Boyd2019_reference&quot;,&quot;label&quot;:&quot;Boyd_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexfenfluramine_Boyd2019_reference&quot;,&quot;label&quot;:&quot;Boyd_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dexfenfluramine_Fracasso1988_reference&quot;,&quot;label&quot;:&quot;Fracasso_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Fracasso1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Richards1989_reference&quot;,&quot;label&quot;:&quot;Richards_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 6.24e-05, model 0.998); the model does not reproduce the paper's terminal half-life (paper 20.1, model 23.5).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 6.24e-05, model 0.998); the model does not reproduce the paper's terminal half-life (paper 20.1, model 23.5) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Dexfenfluramine" model-id="Dexfenfluramine_Boyd2019_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="Fenfluramine" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Boyd B, Smith S, Gammaitoni A, Galer BS, Farfel GM. A phase I, randomized, open-
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 6.24e-05, model 0.998); the model does not reproduce the paper's terminal half-life (paper 20.1, model 23.5).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 6.24e-05, model 0.998); the model does not reproduce the paper's terminal half-life (paper 20.1, model 23.5) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — dexfenfluramine: tmax 3 h, t1/2z 23.5 hours; Norfenfluramine: AUCt 804 ng×h/mL.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -129,36 +129,37 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Fenfluramine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 6.24e-05 | 0.9975 | 1.599e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.57e-05 | 0.9975 | 1.318e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.64e-05 | 0.9975 | 6.083e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.02e-05 | 0.9975 | 9.78e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.24e-05 | 0.9975 | 1.599e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.57e-05 | 0.9975 | 1.318e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.64e-05 | 0.9975 | 6.083e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.02e-05 | 0.9975 | 9.78e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00328 | 0.9975 | 304.1 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00369 | 0.9975 | 270.3 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000231 | 0.9975 | 4318 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000216 | 0.9975 | 4618 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.74e-05 | 0.9975 | 1.024e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.48e-05 | 0.9975 | 1.052e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.1 | 0.9975 | 9.976 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.107 | 0.9975 | 9.323 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | pass | 23.5 | 23.5 | 0.9999 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 20.1 | 23.5 | 1.169 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 22.6 | 23.5 | 1.04 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 23.5 | 23.5 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 23.5 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 16 | 23.5 | 1.469 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 16.7 | 23.5 | 1.407 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 28.9 | 23.5 | 0.8131 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 25.6 | 23.5 | 0.9179 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 23.5 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 23.5 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 15 | 23.5 | 1.567 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 14.8 | 23.5 | 1.588 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 6.24e-05 | 0.9975 | 1.599e+04 | reported 62.4 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.57e-05 | 0.9975 | 1.318e+04 | reported 75.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.64e-05 | 0.9975 | 6.083e+04 | reported 16.4 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.02e-05 | 0.9975 | 9.78e+04 | reported 10.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.24e-05 | 0.9975 | 1.599e+04 | reported 62.4 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.57e-05 | 0.9975 | 1.318e+04 | reported 75.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.64e-05 | 0.9975 | 6.083e+04 | reported 16.4 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.02e-05 | 0.9975 | 9.78e+04 | reported 10.2 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00328 | 0.9975 | 304.1 | reported 3280.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00369 | 0.9975 | 270.3 | reported 3690.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000231 | 0.9975 | 4318 | reported 231.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000216 | 0.9975 | 4618 | reported 216.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.74e-05 | 0.9975 | 1.024e+04 | reported 97.4 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.48e-05 | 0.9975 | 1.052e+04 | reported 94.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.1 | 0.9975 | 9.976 | reported 100000.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.107 | 0.9975 | 9.323 | reported 107000.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | pass | 23.5 | 23.5 | 0.9999 | reported 23.5 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 20.1 | 23.5 | 1.169 | reported 20.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 22.6 | 23.5 | 1.04 | reported 22.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 23.5 | 23.5 | 0.9999 | reported 23.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 23.5 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 16 | 23.5 | 1.469 | reported 16.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 16.7 | 23.5 | 1.407 | reported 16.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 28.9 | 23.5 | 0.8131 | reported 28.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 25.6 | 23.5 | 0.9179 | reported 25.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 23.5 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 23.5 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 15 | 23.5 | 1.567 | reported 15.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 14.8 | 23.5 | 1.588 | reported 14.8 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,11 +177,11 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_modelica.zip" download>Dexfenfluramine_Boyd2019_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_fmi.zip" download>Dexfenfluramine_Boyd2019_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_matlab.zip" download>Dexfenfluramine_Boyd2019_reference_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_matlab.zip" download>Dexfenfluramine_Boyd2019_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_sbml.zip" download>Dexfenfluramine_Boyd2019_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_cellml.zip" download>Dexfenfluramine_Boyd2019_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_sbml.zip" download>Dexfenfluramine_Boyd2019_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_cellml.zip" download>Dexfenfluramine_Boyd2019_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference/Dexfenfluramine_Boyd2019_reference_nlmixr2.zip" download>Dexfenfluramine_Boyd2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

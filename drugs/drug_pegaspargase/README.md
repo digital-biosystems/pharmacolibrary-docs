@@ -13,10 +13,17 @@ Pegaspargase is an antineoplastic agent, specifically a PEGylated form of aspara
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q7160547](https://www.wikidata.org/wiki/Q7160547), [Wikipedia](https://en.wikipedia.org/wiki/Pegaspargase?oldid=1352779245) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Würthwein_2021 · CL</text><circle cx="274.8" cy="30.0" r="4" fill="#ef6c00"><title>Würthwein_2021 · CL: 0.05334 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Borghorst_2011_PAGE · CL</text><circle cx="521.6" cy="46.0" r="4" fill="#ef6c00"><title>Borghorst_2011_PAGE · CL: 6.95 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Borghorst_2011_PAGE_reference](drugs/drug_pegaspargase/Pegaspargase_Borghorst2011_reference.md) | — | 1-compartment (no model) | 2 | S. Borghorst et al., Age Dependent Volume of Distribution of…, PAGE (2011) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Dam_2024_reference](drugs/drug_pegaspargase/Pegaspargase_Dam2024_reference.md) | — | 1-compartment (no model) | 1 | Dam M et al., Increase in peg-asparaginase clearance…, Leukemia (2024) | [10.1038/s41375-024-02153-6](https://doi.org/10.1038/s41375-024-02153-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q61 — no SI value to build from</sub> | [Kloos_2021_reference](drugs/drug_pegaspargase/Pegaspargase_Kloos2021_reference.md) | — | 1-compartment (no model) | 2 | Kloos RQH et al., Individualized dosing guidelines for PE…, Haematologica (2021) | [10.3324/haematol.2019.242289](https://doi.org/10.3324/haematol.2019.242289) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'CLinitial [L/day…</sub><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Würthwein_2021_reference](drugs/drug_pegaspargase/Pegaspargase_Wrthwein2021_reference.md) | — | 1-compartment (no model) | 5 (+1 cov.) | Würthwein G et al., Population Pharmacokinetics of PEGylate…, European journal of drug me… (2021) | [10.1007/s13318-021-00670-8](https://doi.org/10.1007/s13318-021-00670-8) |
@@ -49,13 +56,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:15 | 0:02 | 3/3/0 | 0/0/0 | 0/0/0 | 1,238/76 | einfracz / qwen3.8-27b | 26 | 1/24 | 24/2 | 0 |
+| 2026-12-08 07:01 | 0:01 | 4/3/0 | 0/0/0 | 0/0/0 | 2,530/28 | einfracz / qwen3.8-27b | 26 | 1/24 | 24/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 150 matched, 72 returned
-- **screened:** 7  ·  **relevant:** 7
-- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
+- **screened:** 8  ·  **relevant:** 8
+- **records:** 7  ·  extracted 0  ·  needs review 4  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -64,9 +71,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Würthwein_2017_PAGE.pdf` | Gudrun Würthwein et al., Population Pharmacokinetics to model th…, PAGE (2017) | popPK | 10 |  |  | The paper describes a population PK model for pegaspargase with time-varying clearance, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the abstract or evidence text. |
+| `Borghorst_2011_PAGE.pdf` | S. Borghorst et al., Age Dependent Volume of Distribution of…, PAGE (2011) | popPK | 10 |  |  | The paper reports specific numeric values for volume of distribution (Vi) and clearance (Cl) for pegaspargase in a population pharmacokinetic study. |
 
-<sub>queue written 2026-12-07 18:15 UTC</sub>
+<sub>queue written 2026-12-08 02:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -116,4 +123,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpegaspargase%5D&amp;body=Drug%3A%20pegaspargase%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pegaspargase%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 09:18 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 02:48 UTC</sub>

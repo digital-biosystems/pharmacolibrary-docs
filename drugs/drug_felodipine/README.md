@@ -20,14 +20,17 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| felodipine | parent | 384.254 | C18H19Cl2NO4 | DrugBank | [3333](https://pubchem.ncbi.nlm.nih.gov/compound/3333) | Fuhr_2022, Yang_1998 |
+| felodipine | parent | 384.254 | C18H19Cl2NO4 | DrugBank | [3333](https://pubchem.ncbi.nlm.nih.gov/compound/3333) | Fuhr_2022, Gu_2025, Henin_2012, Yang_1998 |
 | dehydrofelodipine | metabolite | 382.237 | C18H17Cl2NO4 | PubChem | [62970](https://pubchem.ncbi.nlm.nih.gov/compound/62970) | Fuhr_2022 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Fuhr_2022_reference](drugs/drug_felodipine/Felodipine_Fuhr2022_reference.md) | — | parent + metabolite (no model) | 3 (+3 cov.) | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Fuhr_2022_nlmixr2lib](drugs/drug_felodipine/Felodipine_Fuhr2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_felodipine/Felodipine_Fuhr2022_reference.md) | — | parent + metabolite (no model) | 3 (+3 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, cec…</sub> | [Gu_2025_nlmixr2lib_pbpk](drugs/drug_felodipine/Felodipine_Gu2025_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Gu (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fundus, antrum, proximal_si, distal_si…</sub> | [Henin_2012_nlmixr2lib](drugs/drug_felodipine/Felodipine_Henin2012_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Henin (2012) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Yang_1998_reference](drugs/drug_felodipine/Felodipine_Yang1998_reference.md) | — | 1-compartment (no model) | 5 | Yang L et al., [Determination of felodipine concentrat…, Yao xue xue bao = Acta phar… (1998) | — |
 
 ## Pharmacodynamics (PD)
@@ -35,10 +38,32 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Blychert_1992_2_BP](drugs/drug_felodipine/pd_Blychert_1992_2_BP.md) | blood pressure ← felodipine · direct Emax (saturable) effect | — | Blychert E, Felodipine pharmacokinetics and plasma…, Blood pressure. Supplement (1992) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fuhr_2022_DBP](drugs/drug_felodipine/pd_Fuhr_2022_DBP.md) | diastolic blood pressure ← felodipine · direct sigmoid Emax (Hill) effect | — | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fuhr_2022_HR](drugs/drug_felodipine/pd_Fuhr_2022_HR.md) | heart rate ← felodipine · direct sigmoid Emax (Hill) effect | — | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fuhr_2022_PAGE_Fel](drugs/drug_felodipine/pd_Fuhr_2022_PAGE_Fel.md) | felodipine plasma concentration ← felodipine · inhibition effect | — | Laura Maria Fuhr et al., Peeling the grapefruit – investigating…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Fuhr_2022_DBP](drugs/drug_felodipine/pd_Fuhr_2022_DBP.md) | diastolic blood pressure ← felodipine · direct sigmoid Emax (Hill) effect | — | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Fuhr_2022_HR](drugs/drug_felodipine/pd_Fuhr_2022_HR.md) | heart rate ← felodipine · direct sigmoid Emax (Hill) effect | — | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [van_2001_forearm_blood_flow](drugs/drug_felodipine/pd_van_2001_forearm_blood_flow.md) | forearm blood flow ← felodipine · direct Emax (saturable) effect | — | van der Lee R et al., Comparison of the time courses and pote…, Blood pressure (2001) | [10.1080/08037050152669738](https://doi.org/10.1080/08037050152669738) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=felodipine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCB11` substrate | DrugBank actor |
+| excretion | placenta | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CACNA1C (inhibitor), CACNA1D (inhibitor), CACNA1H (inhibitor), CACNA1S (inhibitor), CACNA2D1 (inhibitor), CACNA2D2 (inhibitor), CACNB2 (inhibitor), CALM1 (other), NR3C2 (target), PDE1A (inhibitor), PDE1B (inhibitor), TNNC1 (other), TNNC2 (other).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,21 +77,22 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:25 | 0:03 | 2/0/0 | 5/0/0 | 0/0/0 | 8,043/425 | einfracz / qwen3.8-27b | 9 | 4/5 | 9/0 | 0 |
+| 2026-12-08 05:26 | 0:01 | 5/0/0 | 5/0/0 | 0/0/0 | 1,748/87 | einfracz / qwen3.8-27b | 9 | 4/5 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 341 matched, 139 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_36 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_37 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Bergstrand_2008_PAGE.pdf` | Martin Bergstrand et al., Modeling of gastro-intestinal tablet tr…, PAGE (2008) | popPK | 9 |  |  | The study is a mechanistic PK/PD modeling study for felodipine in humans, but the specific quantitative parameter values (CL, V, ka, etc.) are described qualitatively or by percentage changes rather than listed as explicit numeric estimates in the provided text. |
 | `Blychert_1992.pdf` | Blychert E et al., Plasma concentration--effect relationsh…, Clinical pharmacology and t… (1992) | pd | 5 | [10.1038/clpt.1992.105](https://doi.org/10.1038/clpt.1992.105) | [1385566](https://www.ncbi.nlm.nih.gov/pubmed/1385566) | metadata signals extractable PD data (Emax) |
 | `Ericsson_1999.pdf` | Ericsson H et al., Pharmacokinetics of new calcium channel…, Drug metabolism and disposi… (1999) | pd | 5 |  | [10220482](https://www.ncbi.nlm.nih.gov/pubmed/10220482) | metadata signals extractable PD data (Emax) |
 | `Larsson_1990.pdf` | Larsson R et al., Acute and steady-state pharmacokinetics…, Journal of clinical pharmac… (1990) | pd | 5 | [10.1002/j.1552-4604.1990.tb03589.x](https://doi.org/10.1002/j.1552-4604.1990.tb03589.x) | [2243149](https://www.ncbi.nlm.nih.gov/pubmed/2243149) | metadata signals extractable PD data (Emax) |
@@ -104,7 +130,7 @@ _36 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Walsky_2004.pdf` | Walsky RL et al., Validated assays for human cytochrome P…, Drug metabolism and disposi… (2004) | pgx | 7 | [10.1124/dmd.32.6.647](https://doi.org/10.1124/dmd.32.6.647) | [15155557](https://www.ncbi.nlm.nih.gov/pubmed/15155557) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 10:25 UTC</sub>
+<sub>queue written 2026-12-08 05:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -121,6 +147,7 @@ _36 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Barham_1994 | not_relevant | 0 | 0 | The paper evaluates CYP2D1 activity in rats using metoprolol as a probe; felodipine is only mentioned as a probe for other CYP isoforms showing no difference between strains, and no pharmacogenomic effect on felodipine PK/PD is reported. |
 | PGx | Benet_2003 | not_relevant | 0 | 0 | The paper investigates transporter-enzyme interactions (P-gp/CYP3A4) and drug-drug interactions, not pharmacogenomic effects of gene variants on felodipine PK/PD. |
 | PGx | Benet_2004 | not_relevant | 0 | 0 | The paper investigates transporter-enzyme interactions using inhibitors and cell models, not the effect of genetic variants on felodipine pharmacokinetics. |
+| popPK | Bergstrand_2008_PAGE | relevant | 9 | 3 | The study is a mechanistic PK/PD modeling study for felodipine in humans, but the specific quantitative parameter values (CL, V, ka, etc.) are described qualitatively or by percentage changes rather than listed as explicit numeric estimates in the provided text. |
 | popPK | Blychert_1992 | irrelevant | 0 | 0 | no_text gate: only 74 chars of text extracted (&lt; 400) |
 | popPK | Blychert_1992_2 | relevant | 8 | 2 | The study reports qualitative PK trends (increased half-life, decreased clearance with age) and Emax model parameters, but specific numeric PK values (CL, V, t1/2) are not present in the provided abstract text. |
 | popPK | Brochot_2024_PAGE | irrelevant | 0 | 0 | The paper is a methodological study comparing modeling approaches using simulated PBPK data, and felodipine is used only as one of six simulated compounds to test the methodology, not as the subject of original PK parameter estimation. |
@@ -152,6 +179,7 @@ _36 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Harris_2003 | not_relevant | 0 | 0 | The paper discusses dietary effects (food-drug interactions) on drug metabolism, not pharmacogenomic effects (gene variants) on PK/PD parameters. |
 | PGx | Henriot_2025 | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of CYP3A4 expression and mucosal permeability, not on the impact of specific gene variants or genotypes on pharmacokinetic parameters. |
 | PGx | Hisaka_2009 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (DDIs) involving CYP3A4 inhibitors, not pharmacogenomic effects of gene variants on felodipine pharmacokinetics. |
+| popPK | HÉNIN_2009_PAGE | irrelevant | 0 | 0 | The study is a methodological investigation into deriving GI tablet position using MCM data and explicitly states that PK parameters were estimated "elsewhere" (reference 2), with no quantitative felodipine PK parameter values provided in this text. |
 | PD | Ide_1994 | not_relevant | 0 | 0 | The provided text is metadata for the GROBID software and does not contain any scientific content regarding felodipine or pharmacodynamics. |
 | PGx | Jalava_1997 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (CYP3A4 inhibition by itraconazole) rather than a pharmacogenomic effect based on a specific gene variant or genotype. |
 | PGx | Jing_2016 | not_relevant | 0 | 0 | The paper reports formulation effects on bioavailability, not pharmacogenomic effects. |

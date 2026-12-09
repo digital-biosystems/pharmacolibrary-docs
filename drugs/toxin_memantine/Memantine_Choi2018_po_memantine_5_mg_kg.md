@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> All memantine pharmacokinetic parameters, including clearance and half-life, carry the dose unit mg/kg instead of proper concentration or rate units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit mg/kg ([mass]) vs [mass] / [length] ** 3; Q56 unit mg/kg ([mass]) vs [time]; Q17 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Memantine" model-id="Memantine_Choi2018_po_memantine_5_mg_kg" status="rejected" stale="false" population="rats" measured-compound="Memantine" parameterization="apparent" topology="1C"></div>
 
@@ -59,11 +59,11 @@ Choi YA, Song IS, Choi MK. Pharmacokinetic Drug-Drug Interaction and Responsible
 
 ### Reviewer guidance
 
-**All memantine pharmacokinetic parameters, including clearance and half-life, carry the dose unit mg/kg instead of proper concentration or rate units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit mg/kg ([mass]) vs [mass] / [length] ** 3; Q56 unit mg/kg ([mass]) vs [time]; Q17 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.**
 
-The record assigns the unit mg/kg to Cmax, tmax, AUC, t1/2, and CL/F, creating fundamental dimension mismatches for time, area, and clearance. Additionally, the absorption rate constant kabs was misattributed with a value and label from a different drug's elderly population study. Extracted — memantine: Cmax 293 mg/kg, tmax 0.35 mg/kg, AUC∞ 811 mg/kg, t1/2z 4.51 mg/kg, CL/F 108 mg/kg, V/F 10.9 L/kg, kabs 0.022 min−1.
+A reported unit could not be converted (Cmax, tmax, AUC∞ and t1/2z), so that value has no SI equivalent. Extracted — memantine: Cmax 293 mg/kg, tmax 0.35 mg/kg, AUC∞ 811 mg/kg, t1/2z 4.51 mg/kg, CL/F 108 mg/kg, V/F 10.9 L/kg, kabs 0.022 min−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

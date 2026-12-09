@@ -31,7 +31,8 @@ Diamorphine is a morphinan opioid used to relieve severe pain during childbirth 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Cai_2025_reference](drugs/drug_diamorphine/Diamorphine_Cai2025_reference.md) | — | general linear (no model) | 8 | Cai L et al., Intranasal diamorphine population pharm…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13186](https://doi.org/10.1002/psp4.13186) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, central_6mam, central_morphine…</sub> | [Cai_2025_nlmixr2lib](drugs/drug_diamorphine/Diamorphine_Cai2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Cai L et al., Intranasal diamorphine population pharm…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13186](https://doi.org/10.1002/psp4.13186) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ reference](drugs/drug_diamorphine/Diamorphine_Cai2025_reference.md) | — | general linear (no model) | 8 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Rook_2006_reference](drugs/drug_diamorphine/Diamorphine_Rook2006_reference.md) | — | general linear (no model) | 3 | Rook EJ et al., Population pharmacokinetics of heroin a…, Clinical pharmacokinetics (2006) | [10.2165/00003088-200645040-00005](https://doi.org/10.2165/00003088-200645040-00005) |
 
 ## Pharmacodynamics (PD)
@@ -42,6 +43,18 @@ Diamorphine is a morphinan opioid used to relieve severe pain during childbirth 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Prottengeier_2014_p24_2](drugs/drug_diamorphine/pd_Prottengeier_2014_p24_2.md) | HIV reactivation (p24-positive cells) ← morphine · direct sigmoid Emax (Hill) effect | — | Prottengeier J et al., The effects of opioids on HIV reactivat…, AIDS research and therapy (2014) | [10.1186/1742-6405-11-17](https://doi.org/10.1186/1742-6405-11-17) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [McLeod_2005_effective_analgesia](drugs/drug_diamorphine/pd_McLeod_2005_effective_analgesia.md) | effective analgesia ← diamorphine · categorical (graded) response model | — | McLeod GA et al., Is the clinical efficacy of epidural di…, British journal of anaesthe… (2005) | [10.1093/bja/aei029](https://doi.org/10.1093/bja/aei029) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zünkler_2010_hERG](drugs/drug_diamorphine/pd_Z_nkler_2010_hERG.md) | hERG currents ← heroin (3,6-diacetylmorphine) · direct sigmoid Emax (Hill) effect | — | Zünkler BJ et al., Comparison of the effects of methadone…, Cardiovascular toxicology (2010) | [10.1007/s12012-010-9074-y](https://doi.org/10.1007/s12012-010-9074-y) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=diamorphine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CES1` unknown | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: OPRD1 (target), OPRK1 (target), OPRM1 (target), SERPINA7 (inducer).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +68,13 @@ Diamorphine is a morphinan opioid used to relieve severe pain during childbirth 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 09:09 | 25:56 | 1/1/0 | 3/1/0 | 0/0/0 | 76,322/16,701 | einfracz / qwen3.8-27b | 9 | 1/8 | 8/1 | 0 |
+| 2026-11-24 09:09 | 25:56 | 2/1/0 | 3/1/0 | 0/0/0 | 76,322/16,701 | einfracz / qwen3.8-27b | 9 | 1/8 | 8/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 48 matched, 19 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

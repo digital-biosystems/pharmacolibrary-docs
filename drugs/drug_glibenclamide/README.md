@@ -67,6 +67,7 @@ Glibenclamide is a sulfonylurea antidiabetic medication primarily used to manage
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Rambiritch_2016_full_glucose_profile_2](drugs/drug_glibenclamide/pd_Rambiritch_2016_full_glucose_profile_2.md) | full glucose profile ← glibenclamide · direct Emax (saturable) effect | ▶ model + simulator | Rambiritch V et al., Glibenclamide population pharmacokineti…, Clinical pharmacology : adv… (2016) | [10.2147/CPAA.S102674](https://doi.org/10.2147/CPAA.S102674) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rambiritch_2016_mean_glucose_concentration](drugs/drug_glibenclamide/pd_Rambiritch_2016_mean_glucose_concentration.md) | mean glucose concentration ← glibenclamide · direct Emax (saturable) effect | — | Rambiritch V et al., Glibenclamide population pharmacokineti…, Clinical pharmacology : adv… (2016) | [10.2147/CPAA.S102674](https://doi.org/10.2147/CPAA.S102674) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Rambiritch_2016_mean_glucose_concentration_2](drugs/drug_glibenclamide/pd_Rambiritch_2016_mean_glucose_concentration_2.md) | mean glucose concentration ← glibenclamide · direct Emax (saturable) effect | ▶ model + simulator | Rambiritch V et al., Glibenclamide population pharmacokineti…, Clinical pharmacology : adv… (2016) | [10.2147/CPAA.S102674](https://doi.org/10.2147/CPAA.S102674) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Choy_2011_PAGE_insulin_production](drugs/drug_glibenclamide/pd_Choy_2011_PAGE_insulin_production.md) | insulin production ← Glibenclamide and its active metabolites · direct Emax (saturable) effect | — | Steve Choy et al., Application of an integrated glucose-in…, PAGE (2011) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Rambiritch_2016_FBG](drugs/drug_glibenclamide/pd_Rambiritch_2016_FBG.md) | fasting blood glucose ← glibenclamide · direct Emax (saturable) effect | — | Rambiritch V et al., Glibenclamide population pharmacokineti…, Clinical pharmacology : adv… (2016) | [10.2147/CPAA.S102674](https://doi.org/10.2147/CPAA.S102674) |
 
 ## ADME sites
@@ -104,7 +105,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 09:57 | 7:13 | 16/3/0 | 6/0/0 | 0/0/0 | 218,346/15,979 | einfracz / qwen3.8-27b | 19 | 15/4 | 6/0 | 0 |
+| 2026-12-08 07:45 | 0:00 | 16/3/0 | 7/0/0 | 0/0/0 | 1,123/86 | einfracz / qwen3.8-27b | 19 | 15/4 | 6/0 | 0 |
 
 ## Coverage
 
@@ -115,20 +116,20 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ahmad_2015.pdf` | Ahmad A et al., Effects of Thymoquinone on the Pharmaco…, Natural product communicati… (2015) | popPK | 9 |  | [26434126](https://pubmed.ncbi.nlm.nih.gov/26434126) | The study reports non-compartmental pharmacokinetic parameters for glibenclamide in rats, but only percent changes relative to control are provided in the abstract, lacking specific numeric values for CL, V, or absolute AUC. |
-| `Savic_2007_2.pdf` | Savic RM et al., Implementation of a transit compartment…, Journal of pharmacokinetics… (2007) | popPK | 8 | [10.1007/s10928-007-9066-0](https://doi.org/10.1007/s10928-007-9066-0) | [17653836](https://pubmed.ncbi.nlm.nih.gov/17653836) | The study is a population pharmacokinetic analysis of glibenclamide involving disposition parameters, but specific numeric values are not present in the provided evidence, likely residing in figures or tables not included. |
+| `Savic_2004_PAGE.pdf` | Radojka Savic et al., Evaluation of a transit compartment mod…, PAGE (2004) | popPK | 8 |  |  | The paper presents a population PK analysis of glibenclamide comparing absorption models, reporting the estimated number of transit compartments (22.9), but does not provide explicit numeric values for standard PK parameters (CL, V, half-life) in the text. |
 
-<sub>queue written 2026-10-22 09:51 UTC</sub>
+<sub>queue written 2026-12-08 07:45 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Ahmad_2015 | relevant | 9 | 2 | The study reports non-compartmental pharmacokinetic parameters for glibenclamide in rats, but only percent changes relative to control are provided in the abstract, lacking specific numeric values for CL, V, or absolute AUC. |
+| popPK | Choy_2011_PAGE | irrelevant | 0 | 0 | The study focuses on pharmacodynamics (glucose and insulin response) using an integrated glucose-insulin model, and does not report specific population pharmacokinetic disposition parameters (CL, V, ka, t1/2) for glibenclamide. |
 | popPK | Devineni_2015 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of canagliflozin, not glibenclamide (which is only mentioned as a comparator drug in drug-drug interactions). |
 | PD | Devineni_2015 | not_relevant | 0 | 0 | The paper describes the PK/PD profile of canagliflozin, not glibenclamide, and only provides qualitative descriptions of dose-dependent effects without numeric PD parameters. |
 | popPK | Guerciolini_1997 | irrelevant | 0 | 0 | The paper discusses the pharmacokinetics of orlistat and its effect on other drugs, with no quantitative PK parameters for glibenclamide (or glyburide) provided. |
@@ -142,6 +143,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Rambiritch_2016 | relevant | 6 | 2 | The paper is a PKPD study that relies on a "previously reported population PK model" for glibenclamide clearance, providing only a single static CL/f value (2.16 L/h) rather than a full compartmental or new population PK parameter set in this specific evidence. |
 | popPK | Saqib_2022 | irrelevant | 0 | 0 | Glibenclamide is used solely as a mechanistic control (ATP-dependent K+ channel blocker) in a pharmacological study of Panicum miliaceum, not as the subject of pharmacokinetic analysis. |
 | PD | Saqib_2022 | not_relevant | 0 | 0 | The paper reports PD parameters (EC50) for the plant extract Panicum miliaceum, not for glibenclamide, which is used only as a mechanistic control agent. |
+| popPK | Savic_2004_PAGE | relevant | 8 | 2 | The paper presents a population PK analysis of glibenclamide comparing absorption models, reporting the estimated number of transit compartments (22.9), but does not provide explicit numeric values for standard PK parameters (CL, V, half-life) in the text. |
 | popPK | Savic_2007_2 | relevant | 8 | 2 | The study is a population pharmacokinetic analysis of glibenclamide involving disposition parameters, but specific numeric values are not present in the provided evidence, likely residing in figures or tables not included. |
 | popPK | Vorasayan_2019 | irrelevant | 0 | 0 | The study is a clinical trial analysis of glibenclamide's therapeutic effect on brain edema in stroke patients and does not report pharmacokinetic parameters. |
 | popPK | Zaima_2025 | relevant | 4 | 0 | The study performs an in-vivo PK evaluation of glibenclamide nanosponges, but no specific quantitative PK parameters (CL, V, ka, etc.) are provided in the evidence, likely located in figures or tables not included. |

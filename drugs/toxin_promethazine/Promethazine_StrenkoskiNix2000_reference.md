@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Promethazine&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/&quot;},{&quot;label&quot;:&quot;Strenkoski-Nix_2000 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Promethazine_Taylor1983_reference&quot;,&quot;label&quot;:&quot;Taylor_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Taylor1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Promethazine_Wasfi1999_reference&quot;,&quot;label&quot;:&quot;Wasfi_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Wasfi1999_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Promethazine_Taylor1983_reference&quot;,&quot;label&quot;:&quot;Taylor_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Taylor1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Promethazine_Wasfi1999_reference&quot;,&quot;label&quot;:&quot;Wasfi_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Wasfi1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record contains no kinetic parameters like half-life, volume, or clearance, making it an exposure summary rather than a pharmacokinetic model.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Promethazine" model-id="Promethazine_StrenkoskiNix2000_reference" status="rejected" stale="false" population="healthy volunteers (adults)" measured-compound="Promethazine" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,11 +51,11 @@ Strenkoski-Nix LC, Ermer J, DeCleene S, Cevallos W, Mayer PR. Pharmacokinetics o
 
 ### Reviewer guidance
 
-**The record contains no kinetic parameters like half-life, volume, or clearance, making it an exposure summary rather than a pharmacokinetic model.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted values are limited to Cmax and t1/2z, which are observed summary statistics rather than estimated model parameters. Because the data was derived from an abstract only, no kinetic quantities such as clearance, volume of distribution, or rate constants could be determined. This absence of fundamental structural parameters prevents the construction of a valid pharmacokinetic model. Extracted — promethazine: Cmax 19.3 ng/mL.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — promethazine: Cmax 19.3 ng/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 3.2, model 1.07); x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 3.2, model 1.05); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="bleomycin" model-id="Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa" status="needs_review" stale="false" population="children" measured-compound="bleomycin" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,7 +58,7 @@ Yee GC, Crom WR, Lee FH, Smyth RD, Evans WE. Bleomycin disposition in children w
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 3.2, model 1.07); x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 3.2, model 1.05); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bleomycin: t1/2α 0.3 hr, t1/2β 3.1 hr, V 4.1 l/m², Vss 9.7 l/m², CL 44.8 ml/min/m², CLR 34.7 ml/min/m².
 
@@ -154,11 +154,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.3 (3 of 10 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.3 | cross-check contradicted by a second reader: verdict disputed; agreement 0.3 (3 of 10 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 3.2 | 1.07 | 0.3343 | reported 3.2 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.5 | 1.07 | 0.3056 | reported 3.5 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.1 | 1.07 | 0.345 | reported 3.1 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6 | 1.07 | 0.1783 | reported 6.0 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.1 | 1.07 | 0.5093 | reported 2.1 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.2 | 1.052 | 0.3287 | reported 3.2 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.5 | 1.052 | 0.3005 | reported 3.5 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.1 | 1.052 | 0.3393 | reported 3.1 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6 | 1.052 | 0.1753 | reported 6.0 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.1 | 1.052 | 0.5009 | reported 2.1 hr→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -180,6 +180,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bleomycin/Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa/Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa_matlab_simbio.zip" download>Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bleomycin/Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa/Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa_sbml.zip" download>Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bleomycin/Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa/Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa_cellml.zip" download>Bleomycin_Yee1983_cumulative_cisplatin_dosage_of_300_mg_m_pa_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

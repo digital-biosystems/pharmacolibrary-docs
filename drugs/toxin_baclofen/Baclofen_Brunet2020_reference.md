@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record double-counts bioavailability by extracting both absolute bioavailability (0.61) and an apparent volume of distribution (16.5 L) as fitted parameters.
+> C7 apparent-parameter coherence violated (double correction).
 
 <div class="pk-model-meta" hidden drug="Baclofen" model-id="Baclofen_Brunet2020_reference" status="rejected" stale="false" population="patients with severe self-poisoning by baclofen with normal kidney function" measured-compound="Baclofen" parameterization="apparent" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Brunet M, Léger M, Billat PA, Lelièvre B, Lerolle N, Boels D et al. Baclofen s
 
 ### Reviewer guidance
 
-**The record double-counts bioavailability by extracting both absolute bioavailability (0.61) and an apparent volume of distribution (16.5 L) as fitted parameters.**
+**C7 apparent-parameter coherence violated (double correction).**
 
-The model specifies an absolute bioavailability of 0.61 while simultaneously extracting a volume of distribution of 16.5 L labeled as V/F. This creates an inconsistency because V/F is an apparent parameter that already incorporates bioavailability, making the explicit separation into true volume and fraction absorbed redundant and mathematically invalid for a single-parameter set. Extracted — baclofen: Fab 0.61, kabs 0.71 1/h, kel 0.32 1/h, V/F 16.5 L, tlag 1.58 h.
+Extracted — baclofen: Fab 0.61, kabs 0.71 1/h, kel 0.32 1/h, V/F 16.5 L, tlag 1.58 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

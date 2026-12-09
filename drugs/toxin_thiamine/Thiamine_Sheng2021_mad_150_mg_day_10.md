@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Thiamine's clearance, volume of distribution, absorption rate, and lag time lacked extracted values, forcing library defaults for these critical parameters.
+> No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time; t3_param_coverage (+1 more).
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Sheng2021_mad_150_mg_day_10" status="model_quarantined" stale="false" population="healthy subjects" measured-compound="thiamine" parameterization="apparent" topology="1C"></div>
 
@@ -59,11 +59,11 @@ Sheng L, Cao W, Lin P, Chen W, Xu H, Zhong C et al. Safety, Tolerability and Pha
 
 ### Reviewer guidance
 
-**Thiamine's clearance, volume of distribution, absorption rate, and lag time lacked extracted values, forcing library defaults for these critical parameters.**
+**No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time; t3_param_coverage (+1 more).**
 
-The record lists summary statistics for metabolites but provides no specific fitted parameters for the parent thiamine compound. Consequently, clearance, volume of distribution, absorption rate constant, and lag time were assigned default library placeholders rather than reported values. Additionally, an absorption rate constant was invented for the first-order depot input despite not being reported in the source. Extracted — thiamine: Q 3.8e+03 L/h; thiamine monophosphate: Cmax 624 ng/mL, tmax 1.5 h, t1/2z 29 h, CL/F 61.2 L/h, V/F 2.61e+03 L; thiamine diphosphate: AUCt 3.69e+03 ng·h/mL.
+The model was built, but thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — thiamine: Q 3.8e+03 L/h; thiamine monophosphate: Cmax 624 ng/mL, tmax 1.5 h, t1/2z 29 h, CL/F 61.2 L/h, V/F 2.61e+03 L; thiamine diphosphate: AUCt 3.69e+03 ng·h/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -131,7 +131,8 @@ The record lists summary statistics for metabolites but provides no specific fit
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
 | T3_param_coverage |  | fail | 3 scholar param(s) emitted or defaulted | 2 covered | neither emitted nor in defaulted[]: ['Q'] |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | invented_absorption: not acceptable; input_model: not acceptable; defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |

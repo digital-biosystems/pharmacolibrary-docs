@@ -23,7 +23,7 @@ Magnesium sulfate is a mineral supplement and osmotically acting laxative that a
 |---|---|---|---|---|---|---|
 | magnesium sulfate | parent | 120.368 | MgO4S | DrugBank | [24083](https://pubchem.ncbi.nlm.nih.gov/compound/24083) | Easterling_2018 |
 | magnesium | metabolite | 24.305 | Mg | PubChem | [5462224](https://pubchem.ncbi.nlm.nih.gov/compound/5462224) | Brookfield_2021, Du_2019 |
-| magnesium_sulfate | metabolite | 120.368 | MgO4S | DrugBank | [24083](https://pubchem.ncbi.nlm.nih.gov/compound/24083) | Brookfield_2016, Brookfield_2021, Chuan_2001, Deng_2024, Du_2019, Rower_2017, da_2020 |
+| magnesium_sulfate | metabolite | 120.368 | MgO4S | DrugBank | [24083](https://pubchem.ncbi.nlm.nih.gov/compound/24083) | Brookfield_2016, Brookfield_2021, CHARLES_2001_PAGE, Chuan_2001, Deng_2024, Du_2019, Rower_2017, da_2020 |
 
 ## Start here
 
@@ -44,6 +44,7 @@ Magnesium sulfate is a mineral supplement and osmotically acting laxative that a
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [da_2020_reference](drugs/drug_magnesium_sulfate/MagnesiumSulfate_da2020_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | da Costa TX et al., Population Pharmacokinetics of Magnesiu…, Drugs in R&D (2020) | [10.1007/s40268-020-00315-2](https://doi.org/10.1007/s40268-020-00315-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Brookfield_2016_reference](drugs/drug_magnesium_sulfate/MagnesiumSulfate_Brookfield2016_reference.md) | — | 1-compartment (no model) | 2 | Brookfield KF et al., Pharmacokinetics and placental transfer…, American journal of obstetr… (2016) | [10.1016/j.ajog.2015.12.060](https://doi.org/10.1016/j.ajog.2015.12.060) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [Brookfield_2021_reference](drugs/drug_magnesium_sulfate/MagnesiumSulfate_Brookfield2021_reference.md) | held back | 2-compartment, oral | 6 (+3 cov.) | Brookfield K et al., Magnesium sulfate pharmacokinetics afte…, AJOG global reports (2021) | [10.1016/j.xagr.2021.100018](https://doi.org/10.1016/j.xagr.2021.100018) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'B' 0.811 mmol/L…</sub> | [CHARLES_2001_PAGE_reference](drugs/drug_magnesium_sulfate/MagnesiumSulfate_CHARLES2001_reference.md) | — | 1-compartment (no model) | 3 | CHARLES Bruce et al., Population Pharmacokinetics Of Intraven…, PAGE (2001) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Chuan_2001_reference](drugs/drug_magnesium_sulfate/MagnesiumSulfate_Chuan2001_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Chuan FS et al., Population pharmacokinetics of magnesiu…, American journal of obstetr… (2001) | [10.1067/mob.2001.116726](https://doi.org/10.1067/mob.2001.116726) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [Du_2019_reference](drugs/drug_magnesium_sulfate/MagnesiumSulfate_Du2019_reference.md) | held back | 2-compartment, IV | 4 (+3 cov.) | Du L et al., Population Pharmacokinetic Modeling to…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1328](https://doi.org/10.1002/jcph.1328) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%,…</sub> | [Easterling_2018_nlmixr2lib](drugs/drug_magnesium_sulfate/MagnesiumSulfate_Easterling2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 2 | Easterling (2018) | — |
@@ -75,29 +76,24 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:52 | 7:21 | 7/4/0 | 0/0/0 | 0/0/0 | 282,060/53,703 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
+| 2026-12-08 08:49 | 0:25 | 8/4/0 | 0/0/0 | 0/0/0 | 12,553/3,952 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 28 matched, 20 returned
-- **screened:** 10  ·  **relevant:** 10
-- **records:** 11  ·  extracted 1  ·  needs review 6  ·  rejected 4  ·  stale 0
+- **screened:** 11  ·  **relevant:** 11
+- **records:** 12  ·  extracted 1  ·  needs review 7  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Brookfield_2016.pdf` | Brookfield KF et al., Pharmacokinetics and placental transfer…, American journal of obstetr… (2016) | popPK | 10 | [10.1016/j.ajog.2015.12.060](https://doi.org/10.1016/j.ajog.2015.12.060) | [26767791](https://pubmed.ncbi.nlm.nih.gov/26767791) | The study reports specific quantitative pharmacokinetic parameters for magnesium sulfate (clearance values for preeclamptic and non-preeclamptic women and steady-state concentrations) in the abstract. |
-| `Chuan_2001.pdf` | Chuan FS et al., Population pharmacokinetics of magnesiu…, American journal of obstetr… (2001) | popPK | 10 | [10.1067/mob.2001.116726](https://doi.org/10.1067/mob.2001.116726) | [11568783](https://pubmed.ncbi.nlm.nih.gov/11568783) | The study reports quantitative population PK parameters (CL, V, t1/2) for magnesium sulfate in humans, with all values explicitly listed in the abstract. |
-| `Lu_2002.pdf` | Lu J et al., Pharmacokinetic-pharmacodynamic modelli…, Clinical pharmacokinetics (2002) | popPK | 10 | [10.2165/00003088-200241130-00007](https://doi.org/10.2165/00003088-200241130-00007) | [12403646](https://pubmed.ncbi.nlm.nih.gov/12403646) | The paper reports specific population pharmacokinetic parameter estimates (CL, Vc, Vp, Q) for magnesium sulfate in a two-compartment model. |
-| `Rower_2017.pdf` | Rower JE et al., Clinical pharmacokinetics of magnesium…, European journal of clinica… (2017) | popPK | 10 | [10.1007/s00228-016-2165-3](https://doi.org/10.1007/s00228-016-2165-3) | [27909740](https://pubmed.ncbi.nlm.nih.gov/27909740) | The paper describes a population PK study of magnesium sulfate in children and reports key parameters such as half-life (2.7 h) and baseline concentration, but detailed compartmental values (CL, V) are likely in the full text or tables not fully shown in the evidence snippet. |
-| `Rui_1996.pdf` | Rui JZ et al., [Population pharmacokinetics/pharmacody…, Yao xue xue bao = Acta phar… (1996) | popPK | 10 |  | [8762465](https://pubmed.ncbi.nlm.nih.gov/8762465) | The paper reports quantitative population PK parameters (K10, K12, K21, Vc) and values for magnesium sulfate in humans. |
-| `Chen_1991.pdf` | Chen G et al., [Pharmacokinetic-pharmacodynamic model…, Zhongguo yao li xue bao = A… (1991) | popPK | 8 |  | [1781283](https://pubmed.ncbi.nlm.nih.gov/1781283) | The paper describes a PK-PD model for magnesium sulfate and provides specific PD parameters (Kco, Emax), but the primary PK disposition values (CL, V) are not explicitly listed in the text, likely residing in unprovided tables or figures. |
+| `CHARLES_2001_PAGE.pdf` | CHARLES Bruce et al., Population Pharmacokinetics Of Intraven…, PAGE (2001) | popPK | 10 |  |  | The paper reports quantitative population PK parameters (CL, V, half-life) for magnesium sulfate in humans. |
 
-<sub>queue written 2026-10-07 19:45 UTC</sub>
+<sub>queue written 2026-12-08 08:49 UTC</sub>
 
 ## Screened and excluded
 
@@ -118,4 +114,4 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmagnesium_sulfate%5D&amp;body=Drug%3A%20magnesium_sulfate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_magnesium_sulfate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 19:49 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 08:49 UTC</sub>

@@ -20,7 +20,7 @@ Colecalciferol, known as vitamin D3, is a supplement and medication used to trea
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| colecalciferol | parent | 384.638 | C27H44O | DrugBank | [5280795](https://pubchem.ncbi.nlm.nih.gov/compound/5280795) | Hidiroglou_1979 |
+| colecalciferol | parent | 384.638 | C27H44O | DrugBank | [5280795](https://pubchem.ncbi.nlm.nih.gov/compound/5280795) | Hidiroglou_1979, Wan_2022 |
 | 25-hydroxycholecalciferol | metabolite | 400.647 | C27H44O2 | PubChem | [5283731](https://pubchem.ncbi.nlm.nih.gov/compound/5283731) | Hidiroglou_1979 |
 
 ## popPK records
@@ -28,6 +28,24 @@ Colecalciferol, known as vitamin D3, is a supplement and medication used to trea
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Hidiroglou_1979_reference](drugs/drug_colecalciferol/Colecalciferol_Hidiroglou1979_reference.md) | — | 1-compartment (no model) | 2 | Hidiroglou M et al., Pharmacokinetics and amounts of 25-hydr…, Journal of dairy science (1979) | [10.3168/jds.S0022-0302(79)83291-9](https://doi.org/10.3168/jds.S0022-0302(79)83291-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 100.0%…</sub> | [Wan_2022_nlmixr2lib](drugs/drug_colecalciferol/Colecalciferol_Wan2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 3 | Wan M et al., Population pharmacokinetics and dose op…, British journal of clinical… (2022) | [10.1111/bcp.15064](https://doi.org/10.1111/bcp.15064) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=colecalciferol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | heart | `CYP2J2` substrate | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP3A4` substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inhibitor, `CYP2J2` substrate, `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CYP11A1 (substrate), CYP27A1 (substrate), CYP2R1 (substrate), GC (unknown), VDR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,13 +59,13 @@ Colecalciferol, known as vitamin D3, is a supplement and medication used to trea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 08:01 | 26:11 | 1/0/0 | 0/0/0 | 0/0/0 | 530,989/57,898 | ollama / qwen3.8:27b-mtp-q8_0 | 24 | 5/24 | 24/0 | 0 |
+| 2026-10-05 08:01 | 26:11 | 2/0/0 | 0/0/0 | 0/0/0 | 530,989/57,898 | ollama / qwen3.8:27b-mtp-q8_0 | 24 | 5/24 | 24/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9645 matched, 70 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Satralizumab_Gibiansky2021_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.944444444444445e-10,
+  "F": 0.854,
+  "Tlag": 0.0,
+  "VdPerKg": 4.942857142857143e-05,
+  "VdpPerKg": 2.9571428571428568e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.888888888888889e-09,
+  "k21": 3.888888888888889e-09,
+  "ka": 2.9050925925925925e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 718497.6952444061
+ },
+ "reference_peaks": {
+  "C_central": 0.01455107451532388
+ },
+ "stop_time": 14515200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

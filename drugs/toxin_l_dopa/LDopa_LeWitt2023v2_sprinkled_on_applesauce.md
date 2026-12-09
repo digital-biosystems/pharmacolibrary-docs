@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00277, model 0.995); the model does not reproduce the paper's time of the peak (tmax) (paper 1.5, model 0.0481) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00277, model 0.995); the model does not reproduce the paper's time of the peak (tmax) (paper 1.5, model 0.0481) (+2 more).
 
 <div class="pk-model-meta" hidden drug="L-Dopa" model-id="LDopa_LeWitt2023v2_sprinkled_on_applesauce" status="needs_review" stale="false" population="patients with PD and healthy subjects" measured-compound="Levodopa" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ LeWitt P, Ellenbogen A, Burdick D, Gunzler S, Gil R, Dhall R et al. Improving le
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00277, model 0.995); the model does not reproduce the paper's time of the peak (tmax) (paper 1.5, model 0.0481) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00277, model 0.995); the model does not reproduce the paper's time of the peak (tmax) (paper 1.5, model 0.0481) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — l dopa: Cmax 1.63e+03 ng/mL, tmax 0.5 h, AUCt 8.33e+03 h ⋅ ng/mL, t1/2z 2.02 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -123,40 +123,41 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Levodopa) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.002768 | 0.9946 | 359.3 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.002768 | 0.9946 | 359.3 | reported 2768.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.54 | 0.9946 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.41 | 0.9946 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 6.2 | 0.9946 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.9 | 0.9946 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.002768 | 0.9946 | 359.3 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.002357 | 0.9946 | 422 | ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.002768 | 0.9946 | 359.3 | reported 2768.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.002357 | 0.9946 | 422 | reported 2357.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 6.2 | 0.9946 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.9 | 0.9946 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.000479 | 0.9946 | 2076 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000146 | 0.9946 | 6813 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000146 | 0.9946 | 6813 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000479 | 0.9946 | 2076 | ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000479 | 0.9946 | 2076 | reported 479.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000146 | 0.9946 | 6813 | reported 146.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000146 | 0.9946 | 6813 | reported 146.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000479 | 0.9946 | 2076 | reported 479.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 20 | 0.9946 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 64 | 0.9946 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 0.002186 | 0.9946 | 455.1 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.001827 | 0.9946 | 544.4 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0001408 | 0.9946 | 7064 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004036 | 0.9946 | 2464 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 1.79 | 2.021 | 1.129 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2 | 2.021 | 1.011 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.86 | 2.021 | 0.5237 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.9 | 2.021 | 0.5183 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.5 | 0.0481 | 0.0321 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.5 | 0.0481 | 0.0192 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3 | 0.0481 | 0.016 | h→SI vs simulated h |
+| T1_cmax | reference | fail | 0.002186 | 0.9946 | 455.1 | reported 2185.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.001827 | 0.9946 | 544.4 | reported 1826.9 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0001408 | 0.9946 | 7064 | reported 140.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004036 | 0.9946 | 2464 | reported 403.6 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 1.79 | 2.022 | 1.129 | reported 1.79 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2 | 2.022 | 1.011 | reported 2.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.86 | 2.022 | 0.5237 | reported 3.86 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.9 | 2.022 | 0.5183 | reported 3.9 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.5 | 0.0481 | 0.0321 | reported 1.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | reported 0.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.5 | 0.0481 | 0.0192 | reported 2.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | reported 4.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | reported 4.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3 | 0.0481 | 0.016 | reported 3.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

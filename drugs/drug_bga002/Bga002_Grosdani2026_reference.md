@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'Clearance estimates' 40 kg ≠ Q22.
 
 <div class="pk-model-meta" hidden drug="BGA002" model-id="Bga002_Grosdani2026_reference" status="needs_review" stale="false" population="paediatric oncology patients" measured-compound="BGA002" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Stefano Grosdani, Pietro Laddomada, Oscar Della Pasqua. Translational pharmacolo
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'Clearance estimates' 40 kg ≠ Q22.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — bga002: AUC 350 h·ng/mL, CL 4.4 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of bga002 auc levels: this record has 350, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -139,6 +143,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

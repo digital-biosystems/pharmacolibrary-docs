@@ -48,9 +48,9 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nicol_2015_explants_2](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_explants_2.md) | HIV-1 viral replication (vaginal tissue explants) ← tenofovir diphosphate · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Duwal_2015_PAGE_HIV_1](drugs/drug_tenofovir_disoproxil/pd_Duwal_2015_PAGE_HIV_1.md) | HIV-1 viral load ← tenofovir disoproxil fumarate · direct Emax (saturable) effect | — | Sulav Duwal et al., Systematic in silico analysis of the ef…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Jayachandran_2021_p24](drugs/drug_tenofovir_disoproxil/pd_Jayachandran_2021_p24.md) | cumulative p24 antigen expression (ex vivo HIV-1 infection of rectal explants) ← tenofovir-diphosphate (TFVdp) in rectal mononuclear cells (MMCs) · direct linear effect | — | Jayachandran P et al., A Mechanistic In Vivo/Ex Vivo Pharmacok…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12583](https://doi.org/10.1002/psp4.12583) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Nicol_2015_TZM_bl](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_TZM_bl.md) | HIV-1 viral replication (TZM-bl cells) ← TFV · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Nicol_2015_explants](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_explants.md) | HIV-1 viral replication (vaginal tissue explants) ← TFV · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Jayachandran_2021_p24](drugs/drug_tenofovir_disoproxil/pd_Jayachandran_2021_p24.md) | cumulative p24 antigen expression (ex vivo HIV-1 infection of rectal explants) ← tenofovir-diphosphate (TFVdp) in rectal mononuclear cells (MMCs) · direct linear effect | — | Jayachandran P et al., A Mechanistic In Vivo/Ex Vivo Pharmacok…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12583](https://doi.org/10.1002/psp4.12583) |
 
 ## ADME sites
 
@@ -79,7 +79,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:43 | 0:02 | 3/6/0 | 4/1/0 | 0/0/0 | 3,883/108 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 03:48 | 0:01 | 3/6/0 | 5/0/0 | 0/0/0 | 1,330/79 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -87,6 +87,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 6  ·  **relevant:** 5
 - **records:** 9  ·  extracted 0  ·  needs review 3  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Greene_2017_ACoP.pdf` | Stephen A. Greene et al., Population Pharmacokinetics of Tenofovi… (2017) | popPK | 9 |  |  | The paper describes a population PK model for tenofovir (metabolite of tenofovir disoproxil) but the specific numeric parameter values are contained in Figure 1, which is not included in the evidence. |
+
+<sub>queue written 2026-12-08 03:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -106,6 +116,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Duwal_2015_PAGE | irrelevant | 4 | 1 | The paper describes an in silico PK-PD modeling study and does not contain specific numeric disposition parameters for tenofovir disoproxil fumarate within the provided text. |
 | popPK | Garrett_2018 | relevant | 9 | 2 | The paper describes a population PK model for TDF, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | PGx | Garrett_2018 | not_relevant | 0 | 0 | The paper reports pharmacokinetic/pharmacodynamic modeling for TDF/TAF but does not report any pharmacogenomic effects or gene variant impacts on these parameters. |
+| popPK | Greene_2017_ACoP | relevant | 9 | 1 | The paper describes a population PK model for tenofovir (metabolite of tenofovir disoproxil) but the specific numeric parameter values are contained in Figure 1, which is not included in the evidence. |
 | popPK | Ibrahim_2020 | irrelevant | 0 | 0 | The study reports estimated glomerular filtration rate (eGFR) slopes as a renal safety endpoint, not pharmacokinetic disposition parameters (CL, V, ka) for tenofovir disoproxil. |
 | PGx | Ibrahim_2020 | not_relevant | 0 | 0 | The paper reports clinical outcomes (eGFR slopes) regarding TDF vs TAF switching but does not mention any gene variants or genotypes, thus it is not pharmacogenomic. |
 | popPK | Ibrahim_2021 | irrelevant | 5 | 2 | The study models the metabolite TFV-DP using a one-compartment model, but specific numeric PK parameter values (CL, V) are not provided in the text, only benchmark concentrations. |

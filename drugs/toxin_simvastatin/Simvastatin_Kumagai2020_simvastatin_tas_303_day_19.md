@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Simvastatin&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/&quot;},{&quot;label&quot;:&quot;Kumagai_2020 \u00b7 simvastatin_tas_303_day_19&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Simvastatin_Kumagai2020_simvastatin_tas_303_day_19&quot;,&quot;label&quot;:&quot;Kumagai_2020_simvastatin_tas_303_day_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Kumagai2020_simvastatin_tas_303_day_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Simvastatin_Wu2016_reference&quot;,&quot;label&quot;:&quot;Wu_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Wu2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Simvastatin_Kumagai2020_simvastatin_tas_303_day_19&quot;,&quot;label&quot;:&quot;Kumagai_2020_simvastatin_tas_303_day_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Kumagai2020_simvastatin_tas_303_day_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Simvastatin_Wu2016_reference&quot;,&quot;label&quot;:&quot;Wu_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_simvastatin/Simvastatin_Wu2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 36, model 2.41); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.8e-07, model 1.86e-07) (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 36, model 2.4); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.8e-07, model 1.86e-07) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Simvastatin" model-id="Simvastatin_Kumagai2020_simvastatin_tas_303_day_19" status="needs_review" stale="false" population="12 healthy participants" measured-compound="Simvastatin" parameterization="apparent" topology="1C"></div>
 
@@ -60,7 +60,7 @@ Kumagai Y, Fujita T, Maeda M, Sasaki Y, Nagaoka M, Huang J et al. A Drug-Drug In
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 36, model 2.41); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.8e-07, model 1.86e-07) (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 36, model 2.4); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.8e-07, model 1.86e-07) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUCt and AUC∞), so that value has no SI equivalent. Extracted — simvastatin: Cmax 1.22 ng/mL, tmax 1.75 h, AUCt 4.53 ng·h/mL, AUC∞ 4.88 ng·h/mL, t1/2z 2.8 h, CL/F 1.2e+03 L/h, V/F 4.45e+03 L, kabs 4.23 h−1.
 
@@ -139,14 +139,15 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 9.8e-07 | 1.858e-07 | 0.1896 | ng/mL→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 9.8e-07 | 1.858e-07 | 0.1896 | reported 0.98 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 1.326 | 1.858e-07 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 36 | 2.409 | 0.0669 | hours→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 23 | 2.409 | 0.1047 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.136 | 2.409 | 2.12 | →SI vs simulated h |
-| T1_t_half_terminal | reference | skipped | 1.136 | 2.409 |  | unresolved time unit 'null' |
-| T1_tmax | reference | pass | 1 | 0.8176 | 0.8176 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 1.75 | 0.8176 | 0.4672 | hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 36 | 2.4 | 0.0667 | reported 36.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 23 | 2.4 | 0.1044 | reported 23.0 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.136 | 2.4 | 2.113 | reported 1.136 →SI vs simulated h |
+| T1_t_half_terminal | reference | skipped | 1.136 | 2.4 |  | unresolved time unit 'null' |
+| T1_tmax | reference | pass | 1 | 0.8176 | 0.8176 | reported 1.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 1.75 | 0.8176 | 0.4672 | reported 1.75 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

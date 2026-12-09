@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 2400 mg oral (J05AE02)",
+ "model_id": "Indinavir_Dubois2008_reference",
+ "molar_masses": {
+  "C_central": 0.6137895
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.2611111111111113e-05,
+  "F": 1.0,
+  "MM": 0.6137895,
+  "Tlag": 1368.0,
+  "VdPerKg": 0.0008900000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0024,
+  "ka": 0.0005694444444444444,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4557.693253427165
+ },
+ "reference_peaks": {
+  "C_central": 0.02173845988962648
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

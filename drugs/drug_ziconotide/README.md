@@ -15,7 +15,19 @@ Ziconotide is a non-opioid analgesic and calcium channel blocker derived from a 
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_choroid_plexus_v…</sub> | [Hirasawa_2022_nlmixr2lib_rat_pbpk](drugs/drug_ziconotide/Ziconotide_Hirasawa2022_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 | Hirasawa M et al., Revisiting Cerebrospinal Fluid Flow Dir…, Pharmaceutics (2022) | [10.3390/pharmaceutics14091764](https://doi.org/10.3390/pharmaceutics14091764) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ziconotide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CACNA1A (inhibitor), CACNA1B (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +41,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:18 | 0:37 | 0/0/0 | 0/0/0 | 0/0/0 | 60,212/1,284 | einfracz / qwen3.8-27b | 4 | 2/5 | 4/0 | 0 |
+| 2026-10-07 06:18 | 0:37 | 1/0/0 | 0/0/0 | 0/0/0 | 60,212/1,284 | einfracz / qwen3.8-27b | 4 | 2/5 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 35 matched, 35 returned
 - **screened:** 5  ·  **relevant:** 3
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -107,4 +119,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bziconotide%5D&amp;body=Drug%3A%20ziconotide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ziconotide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 06:18 UTC</sub>

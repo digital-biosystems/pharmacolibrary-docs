@@ -67,7 +67,7 @@ Verdict <span class="pk-badge pk-badge--red">Rejected</span> · route to `schola
 |---|---|---|
 | `T0_driver` | pass | driver is the drug, a synonym or one of its metabolites (or unnamed) |
 | `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
-| `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
+| `T1b_fmu` | pass | shared PD_IndirectTurnoverSweep FMU reproduces the reference points (worst 1.91%) |
 | `T2_direction` | pass | the response falls, as IDR-IV predicts |
 | `T3_plausibility` | fail | gamma 20 outside 0.1–10 |
 | `T4_defaults` | fail | a core parameter took a library default: E0 |

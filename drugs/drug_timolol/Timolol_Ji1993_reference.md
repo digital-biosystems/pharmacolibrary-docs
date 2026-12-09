@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for timolol's clearance; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="timolol" model-id="Timolol_Ji1993_reference" status="model_quarantined" stale="false" population="healthy volunteers" measured-compound="timolol" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,9 @@ Ji XF, Ping QN, Liu GJ, Yu ST. [The bioavailability of transdermal therapeutic s
 
 ### Reviewer guidance
 
-**No value for timolol's clearance; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).**
 
-The model was built, but timolol's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — timolol: tmax 18.8 h, Cmax 11.2 ng/ml, AUC 266 ng/ml.h, Vss 120 L, kel 0.084 h-1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — timolol: tmax 18.8 h, Cmax 11.2 ng/ml, AUC 266 ng/ml.h, Vss 120 L, kel 0.084 h-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has timolol, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -143,7 +143,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.143 (2 of 14 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.143 | cross-check contradicted by a second reader: verdict disputed; agreement 0.143 (2 of 14 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
@@ -166,6 +166,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

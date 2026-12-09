@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 8.1, model 8); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0802) (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 8.1, model 8); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0802) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Fipronil" model-id="Fipronil_Roques2012_fipronil" status="needs_review" stale="false" population="THX 1 T3 rats and euthyroid-like rats" measured-compound="Fipronil" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,13 +55,13 @@ Roques BB, Lacroix MZ, Puel S, Gayrard V, Picard-Hagen N, Jouanin I et al. CYP45
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 8.1, model 8); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0802) (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 8.1, model 8); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0802) (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is fipronil's own; they describe Fipronil sulfone. Extracted — Fipronil sulfone: t1/2z 8 h, tmax 1.6 h, Cmax 32.1 ng/ml.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -133,7 +133,7 @@ _All readers agree on the compared fields of this record._
 | T3_output_variable |  | pass | retainedFraction (measured=Fipronil) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (7 of 7 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_cmax | reference | fail | 1.55e-08 | 0.9973 | 6.434e+07 | reported 15.5 pg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 7.9e-09 | 0.9973 | 1.262e+08 | reported 7.9 pg/ml→SI vs simulated kg/m3 |

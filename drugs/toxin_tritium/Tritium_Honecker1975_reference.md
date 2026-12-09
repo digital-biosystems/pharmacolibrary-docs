@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Tritium&quot;,&quot;href&quot;:&quot;drugs/toxin_tritium/&quot;},{&quot;label&quot;:&quot;Honecker_1975 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tritium_Honecker1975_reference&quot;,&quot;label&quot;:&quot;Honecker_1975_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tritium/Tritium_Honecker1975_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tritium_Honecker1975_reference&quot;,&quot;label&quot;:&quot;Honecker_1975_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tritium/Tritium_Honecker1975_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Tritium — `Tritium_Honecker1975_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1, model 1.27).
+> The model does not reproduce the paper's terminal half-life (paper 1.25, model 1); paper_subject_is_other_drug (+1 more).
 
-<div class="pk-model-meta" hidden drug="Tritium" model-id="Tritium_Honecker1975_reference" status="needs_review" stale="false" population="young adult and old male rats" measured-compound="Amphetamine, p-hydroxyamphetamine, p-hydroxynorephedrine" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Tritium" model-id="Tritium_Honecker1975_reference" status="rejected" stale="false" population="young adult and old male rats" measured-compound="Amphetamine, p-hydroxyamphetamine, p-hydroxynorephedrine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Honecker H, Coper H. Kinetics and metabolism of amphetamine in the brain of rats of different ages. Naunyn-Schmiedeberg's archives of pharmacology 291(2):111–121 (1975).
@@ -33,7 +33,7 @@ Honecker H, Coper H. Kinetics and metabolism of amphetamine in the brain of rats
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="t1_2z_amphetamine_p_hydroxyamphetamine_p_hydroxynorephedrine"></div>
 
@@ -45,7 +45,7 @@ Honecker H, Coper H. Kinetics and metabolism of amphetamine in the brain of rats
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,11 +55,11 @@ Honecker H, Coper H. Kinetics and metabolism of amphetamine in the brain of rats
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1, model 1.27).**
+**The model does not reproduce the paper's terminal half-life (paper 1.25, model 1); paper_subject_is_other_drug (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is tritium's own; they describe Amphetamine, p-hydroxyamphetamine, p-hydroxynorephedrine. Extracted — Amphetamine, p-hydroxyamphetamine, p-hydroxynorephedrine: t1/2z 60 min.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -109,16 +109,17 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | tritium (or metabolite) | paper about another drug |  | paper subject is not tritium: the screen says the paper does not model this drug: The paper reports quantitative kinetic parameters (half-lives, tissue:blood ratios) for tritium-labeled amphetamine and its metabolites in r |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=Amphetamine, p-hydroxyamphetamine, p-hydroxynorephedrine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | fail | 1 | 1.269 | 1.269 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.25 | 1.269 | 1.016 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.633 | 1.269 | 0.7772 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 20 | 1.269 | 0.0635 | hrs→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 1 | 1.001 | 1.001 | reported 60.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.25 | 1.001 | 0.8005 | reported 75.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.633 | 1.001 | 0.6126 | reported 98.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 1.001 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -130,57 +131,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_tritium/Tritium_Honecker1975_reference/Tritium_Honecker1975_reference_modelica.zip" download>Tritium_Honecker1975_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_tritium/Tritium_Honecker1975_reference/Tritium_Honecker1975_reference_fmi.zip" download>Tritium_Honecker1975_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_tritium/Tritium_Honecker1975_reference/Tritium_Honecker1975_reference_matlab.zip" download>Tritium_Honecker1975_reference_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tritium/Tritium_Honecker1975_reference/Tritium_Honecker1975_reference_sbml.zip" download>Tritium_Honecker1975_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tritium/Tritium_Honecker1975_reference/Tritium_Honecker1975_reference_cellml.zip" download>Tritium_Honecker1975_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.00035 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 3600 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Honecker H, Coper H. Kinetics and metabolism of amphetamine in the brain of rats of different ages. Naunyn-Schmiedeberg's archives of pharmacology 291(2):111–121 (1975). [doi:10.1007/BF00500043](https://doi.org/10.1007/BF00500043)
-
-**This record:** Pharmacolibrary, model `Tritium_Honecker1975_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_tritium/Tritium_Honecker1975_reference>
-
-```bibtex
-@misc{pharmacolibrary_TritiumHonecker1975reference,
-  title  = {{Pharmacolibrary model Tritium_Honecker1975_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_tritium/Tritium_Honecker1975_reference},
-  note   = {Parameters from doi:10.1007/BF00500043},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

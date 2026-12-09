@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01M&quot;,&quot;href&quot;:&quot;atc/J01M.md&quot;},{&quot;label&quot;:&quot;gatifloxacin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tasso_2011_bactericidal_activity&quot;,&quot;label&quot;:&quot;Tasso_2011 \u00b7 bactericidal activity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Smythe2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Smythe_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Smythe2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tasso_2011_bactericidal_activity&quot;,&quot;label&quot;:&quot;Tasso_2011 \u00b7 bactericidal activity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # gatifloxacin
 
@@ -21,17 +21,17 @@ Gatifloxacin is a fluoroquinolone antibiotic used for various bacterial infectio
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| gatifloxacin | parent | 375.394 | C19H22FN3O4 | DrugBank | [5379](https://pubchem.ncbi.nlm.nih.gov/compound/5379) | Ambrose_2007, Peloquin_2008, Rubino_2007 |
+| gatifloxacin | parent | 375.394 | C19H22FN3O4 | DrugBank | [5379](https://pubchem.ncbi.nlm.nih.gov/compound/5379) | Ambrose_2007, Peloquin_2008, Rubino_2007, Sarathy_2019, Smythe_2013 |
 
 ## Start here
 
-> **Peloquin_2008_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> adults with pulmonary tuberculosis. [Run it in the simulator](drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md?tab=Simulation) · [record](drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md)
+> **Smythe_2013_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Newly diagnosed drug-sensitive pulmonary tuberculosis; antiretroviral-naive at enrolment in HIV-positive subjects., n = 169. [Run it in the simulator](drugs/drug_gatifloxacin/Gatifloxacin_Smythe2013_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_gatifloxacin/Gatifloxacin_Smythe2013_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Peloquin_2008 · V</text><circle cx="349.0" cy="30.0" r="4" fill="#78909c"><title>Peloquin_2008 · V: 81 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rubino_2007 · V/F ·/kg</text><circle cx="396.1" cy="46.0" r="4" fill="#ef6c00"><title>Rubino_2007 · V/F ·/kg: 150.5 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ambrose_2007 · V1/F ·/kg</text><circle cx="215.6" cy="62.0" r="4" fill="#ef6c00"><title>Ambrose_2007 · V1/F ·/kg: 14 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Peloquin_2008 · V</text><circle cx="349.0" cy="30.0" r="4" fill="#78909c"><title>Peloquin_2008 · V: 81 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rubino_2007 · V/F ·/kg</text><circle cx="396.1" cy="46.0" r="4" fill="#ef6c00"><title>Rubino_2007 · V/F ·/kg: 150.5 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ambrose_2007 · V1/F ·/kg</text><circle cx="215.6" cy="62.0" r="4" fill="#ef6c00"><title>Ambrose_2007 · V1/F ·/kg: 14 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Smythe_2013 · V1/F</text><circle cx="391.1" cy="78.0" r="4" fill="#66bb6a"><title>Smythe_2013 · V1/F: 141 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -40,14 +40,27 @@ Gatifloxacin is a fluoroquinolone antibiotic used for various bacterial infectio
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Peloquin_2008_reference](drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Peloquin CA et al., Population pharmacokinetics of levoflox…, Antimicrobial agents and ch… (2008) | [10.1128/AAC.01036-07](https://doi.org/10.1128/AAC.01036-07) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Smythe_2013_nlmixr2lib](drugs/drug_gatifloxacin/Gatifloxacin_Smythe2013_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Smythe W et al., Evaluation of initial and steady-state…, Antimicrobial agents and ch… (2013) | [10.1128/AAC.00479-13](https://doi.org/10.1128/AAC.00479-13) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Ambrose_2007_reference](drugs/drug_gatifloxacin/Gatifloxacin_Ambrose2007_reference.md) | held back | 2-compartment, oral | 5 | Ambrose PG et al., Pharmacokinetics-pharmacodynamics of ga…, Antimicrobial agents and ch… (2007) | [10.1128/AAC.00251-07](https://doi.org/10.1128/AAC.00251-07) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27 — no SI value to build from</sub> | [Rubino_2007_reference](drugs/drug_gatifloxacin/Gatifloxacin_Rubino2007_reference.md) | — | 1-compartment (no model) | 3 | Rubino CM et al., Population pharmacokinetic model for ga…, Antimicrobial agents and ch… (2007) | [10.1128/AAC.00685-06](https://doi.org/10.1128/AAC.00685-06) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states lung, lesion, caseum</sub> | [Sarathy_2019_nlmixr2lib_rabbit](drugs/drug_gatifloxacin/Gatifloxacin_Sarathy2019_nlmixr2lib_rabbit.md) | — | nonlinear / manual (no model) | 0 | Sarathy (2019) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.95).">in vitro</span> | [Tasso_2011_bactericidal_activity](drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md) | bactericidal activity ← gatifloxacin · direct Emax (saturable) effect | ▶ model + simulator | Tasso L et al., Pharmacokinetic/pharmacodynamic modelli…, International journal of an… (2011) | [10.1016/j.ijantimicag.2011.05.015](https://doi.org/10.1016/j.ijantimicag.2011.05.015) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gatifloxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` other/unknown | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,13 +74,13 @@ Gatifloxacin is a fluoroquinolone antibiotic used for various bacterial infectio
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:40 | 39:13 | 3/0/0 | 1/0/0 | 0/0/0 | 647,762/113,152 | ollama / qwen3.8:27b-mtp-q8_0 | 19 | 3/16 | 18/1 | 0 |
+| 2026-10-13 12:40 | 39:13 | 5/0/0 | 1/0/0 | 0/0/0 | 647,762/113,152 | ollama / qwen3.8:27b-mtp-q8_0 | 19 | 3/16 | 18/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 197 matched, 91 returned
 - **screened:** 20  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 2  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

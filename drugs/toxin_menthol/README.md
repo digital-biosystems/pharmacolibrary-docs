@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Menthol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Menthol_Shulman2022_reference&quot;,&quot;label&quot;:&quot;Shulman_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/Menthol_Shulman2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Menthol_Shulman2022_reference&quot;,&quot;label&quot;:&quot;Shulman_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_menthol/Menthol_Shulman2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Menthol
 
@@ -35,7 +35,7 @@ LD50: 10001 mg/kg (oral, rat)
 
 ## Start here
 
-> **Shulman_2022_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> children ages 7-12 years with functional abdominal pain, n = 30. [Run it in the simulator](drugs/toxin_menthol/Menthol_Shulman2022_reference.md?tab=Simulation) · [record](drugs/toxin_menthol/Menthol_Shulman2022_reference.md)
+> **Shulman_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> children ages 7-12 years with functional abdominal pain, n = 30. [Run it in the simulator](drugs/toxin_menthol/Menthol_Shulman2022_reference.md?tab=Simulation) · [record](drugs/toxin_menthol/Menthol_Shulman2022_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -43,7 +43,7 @@ LD50: 10001 mg/kg (oral, rat)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Shulman_2022_reference](drugs/toxin_menthol/Menthol_Shulman2022_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Shulman RJ et al., Randomised trial: Peppermint oil (menth…, British journal of clinical… (2022) | [10.1111/bcp.15076](https://doi.org/10.1111/bcp.15076) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Shulman_2022_reference](drugs/toxin_menthol/Menthol_Shulman2022_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Shulman RJ et al., Randomised trial: Peppermint oil (menth…, British journal of clinical… (2022) | [10.1111/bcp.15076](https://doi.org/10.1111/bcp.15076) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Cmax (ng/mL per…</sub> | [Kearns_2015_reference](drugs/toxin_menthol/Menthol_Kearns2015_reference.md) | — | 1-compartment (no model) | 8 | Kearns GL et al., Systemic exposure to menthol following…, BMJ open (2015) | [10.1136/bmjopen-2015-008375](https://doi.org/10.1136/bmjopen-2015-008375) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Nolen_1994_reference](drugs/toxin_menthol/Menthol_Nolen1994_reference.md) | — | 1-compartment (no model) | 1 | Nolen HW et al., Menthol-beta-D-glucuronide: a potential…, Pharmaceutical research (1994) | [10.1023/a:1018950930134](https://doi.org/10.1023/a:1018950930134) |
 
@@ -51,7 +51,7 @@ LD50: 10001 mg/kg (oral, rat)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kai_2021_growth_of_the_silkworm_Bombyx_mori](drugs/toxin_menthol/pd_Kai_2021_growth_of_the_silkworm_Bombyx_mori.md) | growth of the silkworm Bombyx mori ← menthol · inhibition effect | — | Kai ZP et al., Effects of fragrance compounds on growt…, PeerJ (2021) | [10.7717/peerj.11620](https://doi.org/10.7717/peerj.11620) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Kai_2021_growth_of_the_silkworm_Bombyx_mori](drugs/toxin_menthol/pd_Kai_2021_growth_of_the_silkworm_Bombyx_mori.md) | growth of the silkworm Bombyx mori ← menthol · inhibition effect | — | Kai ZP et al., Effects of fragrance compounds on growt…, PeerJ (2021) | [10.7717/peerj.11620](https://doi.org/10.7717/peerj.11620) |
 
 ## ADME sites
 
@@ -82,7 +82,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 - **PubMed hits:** 212 matched, 155 returned
 - **screened:** 9  ·  **relevant:** 9
-- **records:** 3  ·  extracted 1  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

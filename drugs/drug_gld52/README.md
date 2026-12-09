@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;gld52&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gld52_Zhang2018_reference&quot;,&quot;label&quot;:&quot;Zhang_2018_PAGE_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gld52/Gld52_Zhang2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # gld52
 
@@ -7,11 +8,17 @@
 - **DrugBank:** none · **PubChem:** none
 - **groups:** not captured
 
+## Start here
+
+> **Zhang_2018_PAGE_3_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with progressive multiple sclerosis. [Run it in the simulator](drugs/drug_gld52/Gld52_Zhang2018_reference.md?tab=Simulation) · [record](drugs/drug_gld52/Gld52_Zhang2018_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2018_PAGE_3_reference](drugs/drug_gld52/Gld52_Zhang2018_reference.md) | — | 1-compartment (no model) | 2 | Li Zhang et al., Mechanism-based Population PK/PD modeli…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [Zhang_2018_PAGE_3_reference](drugs/drug_gld52/Gld52_Zhang2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Li Zhang et al., Mechanism-based Population PK/PD modeli…, PAGE (2018) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -32,13 +39,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:19 | 2:59 | 1/0/0 | 2/0/0 | 0/0/0 | 17,137/6,122 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:42 | 0:01 | 1/0/0 | 2/0/0 | 0/0/0 | 3,737/100 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -47,9 +54,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zhang_2018_PAGE_3.pdf` | Li Zhang et al., Mechanism-based Population PK/PD modeli…, PAGE (2018) | popPK | 10 |  |  | The study reports a population PK model for gld52 in humans with explicit numeric values for clearance (0.66 L/day) and volume of distribution (8.96 L) in the results text. |
+| `Zhang_2018_ACoP_2.pdf` | Li Zhang et al., Mechanism-based Population PK/PD modeli… (2018) | popPK | 10 |  |  | The paper reports a population PK model for gld52, but no numeric parameter values (CL, V, ka, etc.) are present in the provided evidence. |
 
-<sub>queue written 2026-12-07 16:16 UTC</sub>
+<sub>queue written 2026-12-08 05:42 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Zhang_2018_ACoP_2 | relevant | 10 | 0 | The paper reports a population PK model for gld52, but no numeric parameter values (CL, V, ka, etc.) are present in the provided evidence. |
 
 
 </details>

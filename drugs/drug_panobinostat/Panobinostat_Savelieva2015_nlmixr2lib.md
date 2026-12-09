@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 37, model 14.7); the covariate scenarios were not simulated.
+> The model does not reproduce the paper's terminal half-life (paper 37, model 15.2); the covariate scenarios were not simulated.
 
 <div class="pk-model-meta" hidden drug="panobinostat" model-id="Panobinostat_Savelieva2015_nlmixr2lib" status="needs_review" stale="false" population="patients with hematologic and solid tumors" measured-compound="panobinostat" parameterization="mechanistic" topology="3C"></div>
 
@@ -66,7 +66,7 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 37, model 14.7); the covariate scenarios were not simulated.**
+**The model does not reproduce the paper's terminal half-life (paper 37, model 15.2); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — panobinostat: CL 33.1 L/h, V1 24.8 L, Q 45 L/h, V2 88.7 L, Q2 35.4 L/h, V3 884 L, kabs 0.321 1/h, Fab 0.214.
 
@@ -166,7 +166,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 0.4043 | 0.4043 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.05291 | 0.05292 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
-| T1_t_half_beta | reference | fail | 37 | 14.73 | 0.398 | reported 37.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 37 | 15.18 | 0.4103 | reported 37.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

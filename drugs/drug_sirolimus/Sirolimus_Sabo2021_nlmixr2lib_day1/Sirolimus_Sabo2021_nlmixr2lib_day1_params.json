@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 3 mg oral (L04AH01)",
+ "model_id": "Sirolimus_Sabo2021_nlmixr2lib_day1",
+ "molar_masses": {
+  "C_central": 0.914187
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.638888888888888e-06,
+  "F": 1.0,
+  "MM": 0.914187,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0022119428571428577,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3e-06,
+  "ka": 0.0001277777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 13180.76152304609
+ },
+ "reference_peaks": {
+  "C_central": 1.116132390580357e-05
+ },
+ "stop_time": 104400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

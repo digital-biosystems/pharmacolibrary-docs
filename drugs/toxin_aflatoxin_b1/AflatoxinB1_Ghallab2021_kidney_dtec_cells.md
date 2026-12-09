@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Aflatoxin B1&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/&quot;},{&quot;label&quot;:&quot;Ghallab_2021 \u00b7 kidney_dtec_cells&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AflatoxinB1_Fukayama1985_reference&quot;,&quot;label&quot;:&quot;Fukayama_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Plakas1991_reference&quot;,&quot;label&quot;:&quot;Plakas_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Qian2013_reference&quot;,&quot;label&quot;:&quot;Qian_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Qian2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Feng2025_cow&quot;,&quot;label&quot;:&quot;Feng_2025_cow&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AflatoxinB1_Feng2025_cow&quot;,&quot;label&quot;:&quot;Feng_2025_cow&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Fukayama1985_reference&quot;,&quot;label&quot;:&quot;Fukayama_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_dtec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_dtec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_dtec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_cells&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_cells&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_cells.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Ghallab2021_kidney_ptec_lumen&quot;,&quot;label&quot;:&quot;Ghallab_2021_kidney_ptec_lumen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Ghallab2021_kidney_ptec_lumen.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Plakas1991_reference&quot;,&quot;label&quot;:&quot;Plakas_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AflatoxinB1_Qian2013_reference&quot;,&quot;label&quot;:&quot;Qian_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aflatoxin_b1/AflatoxinB1_Qian2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 0.005, model 0.0481).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.005, model 0.0481); the model does not reproduce the paper's terminal half-life.
 
 <div class="pk-model-meta" hidden drug="Aflatoxin B1" model-id="AflatoxinB1_Ghallab2021_kidney_dtec_cells" status="needs_review" stale="false" population="anesthetized mice" measured-compound="Aflatoxin B1" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,9 +52,9 @@ Ghallab A, Hassan R, Myllys M, Albrecht W, Friebel A, Hoehme S et al. Subcellula
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 0.005, model 0.0481).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.005, model 0.0481); the model does not reproduce the paper's terminal half-life.**
 
-Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — aflatoxin b1: tmax 8.4 min, t1/2z 2.3 min.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — aflatoxin b1: tmax 8.4 min, t1/2z 2.3 min.
 
 Independently confirmed by `gpt-oss:120b`.
 
@@ -127,55 +127,56 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 0.4 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 2.8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 22.3 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 0.5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 0.5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 0.4 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 1 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 1 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 18 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 4 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 63 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 144 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 48 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 14 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 63 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 12.9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 4 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 63 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | fail | 0.005 | 0.0481 | 9.619 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.005 | 0.0481 | 9.619 | min→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.14 | 0.0481 | 0.3435 | min→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.0481 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.1533 | 0.0481 | 0.3137 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.02 | 0.0481 | 2.405 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.02333 | 0.0481 | 2.061 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.02667 | 0.0481 | 1.804 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.155 | 0.0481 | 0.3103 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.02333 | 0.0481 | 2.061 | min→SI vs simulated h |
-| T1_tmax | reference | pass | 0.05 | 0.0481 | 0.9619 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.02167 | 0.0481 | 2.22 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.03167 | 0.0481 | 1.519 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.115 | 0.0481 | 0.4182 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.03667 | 0.0481 | 1.312 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.1367 | 0.0481 | 0.3519 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.02 | 0.0481 | 2.405 | min→SI vs simulated h |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (6 of 6 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_t_half_terminal | reference | skipped |  | 0.03838 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.006667 | 0.03838 | 5.757 | reported 0.4 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.04667 | 0.03838 | 0.8225 | reported 2.8 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.3717 | 0.03838 | 0.1033 | reported 22.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.008333 | 0.03838 | 4.606 | reported 0.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.008333 | 0.03838 | 4.606 | reported 0.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.006667 | 0.03838 | 5.757 | reported 0.4 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.01667 | 0.03838 | 2.303 | reported 1.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.01667 | 0.03838 | 2.303 | reported 1.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 0.03838 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 0.03838 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 0.03838 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.3 | 0.03838 | 0.1279 | reported 18.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.06667 | 0.03838 | 0.5757 | reported 4.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.15 | 0.03838 | 0.2559 | reported 9.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.05 | 0.03838 | 0.0366 | reported 63.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.08333 | 0.03838 | 0.4606 | reported 5.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.4 | 0.03838 | 0.016 | reported 144.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1333 | 0.03838 | 0.2879 | reported 8.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.15 | 0.03838 | 0.2559 | reported 9.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.8 | 0.03838 | 0.048 | reported 48.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.2333 | 0.03838 | 0.1645 | reported 14.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.08333 | 0.03838 | 0.4606 | reported 5.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.05 | 0.03838 | 0.0366 | reported 63.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.15 | 0.03838 | 0.2559 | reported 9.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.215 | 0.03838 | 0.1785 | reported 12.9 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.06667 | 0.03838 | 0.5757 | reported 4.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.15 | 0.03838 | 0.2559 | reported 9.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.05 | 0.03838 | 0.0366 | reported 63.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.005 | 0.0481 | 9.619 | reported 0.3 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.005 | 0.0481 | 9.619 | reported 0.3 min→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.14 | 0.0481 | 0.3435 | reported 8.4 min→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.1533 | 0.0481 | 0.3137 | reported 9.2 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.02 | 0.0481 | 2.405 | reported 1.2 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.02333 | 0.0481 | 2.061 | reported 1.4 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.02667 | 0.0481 | 1.804 | reported 1.6 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.155 | 0.0481 | 0.3103 | reported 9.3 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.02333 | 0.0481 | 2.061 | reported 1.4 min→SI vs simulated h |
+| T1_tmax | reference | pass | 0.05 | 0.0481 | 0.9619 | reported 3.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.02167 | 0.0481 | 2.22 | reported 1.3 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.03167 | 0.0481 | 1.519 | reported 1.9 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.115 | 0.0481 | 0.4182 | reported 6.9 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.03667 | 0.0481 | 1.312 | reported 2.2 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.1367 | 0.0481 | 0.3519 | reported 8.2 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.02 | 0.0481 | 2.405 | reported 1.2 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

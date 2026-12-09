@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J02A&quot;,&quot;href&quot;:&quot;atc/J02A.md&quot;},{&quot;label&quot;:&quot;ibrexafungerp&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ibrexafungerp_Wang2025_reference&quot;,&quot;label&quot;:&quot;Wang_2025_PAGE_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibrexafungerp/Ibrexafungerp_Wang2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # ibrexafungerp
 
@@ -22,11 +23,34 @@ Ibrexafungerp is an antifungal medication used to treat vaginal yeast infections
 |---|---|---|---|---|---|---|
 | ibrexafungerp | parent | 730.051 | C44H67N5O4 | DrugBank | [46871657](https://pubchem.ncbi.nlm.nih.gov/compound/46871657) | Wang_2025_PAGE_3 |
 
+## Start here
+
+> **Wang_2025_PAGE_3_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy volunteers. [Run it in the simulator](drugs/drug_ibrexafungerp/Ibrexafungerp_Wang2025_reference.md?tab=Simulation) · [record](drugs/drug_ibrexafungerp/Ibrexafungerp_Wang2025_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wang_2025_PAGE_3_reference](drugs/drug_ibrexafungerp/Ibrexafungerp_Wang2025_reference.md) | — | 2-compartment (no model) | 6 | Qianwen Wang et al., Population Pharmacokinetics Modelling o…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Wang_2025_PAGE_3_reference](drugs/drug_ibrexafungerp/Ibrexafungerp_Wang2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 6 | Qianwen Wang et al., Population Pharmacokinetics Modelling o…, PAGE (2025) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ibrexafungerp).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate/transporter | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate/transporter | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate/transporter | DrugBank actor |
+| distribution | testis | `ABCB1` substrate/transporter | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP3A4` inhibitor/substrate, `SLCO1B3` inhibitor, `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate/transporter | DrugBank actor |
+| excretion | liver | `ABCB1` substrate/transporter | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

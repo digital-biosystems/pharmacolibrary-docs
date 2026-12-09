@@ -138,8 +138,8 @@ _All readers agree on the compared fields of this record._
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
-| T1_t_half_terminal | reference | pass | 1.8 | 2.037 | 1.131 | reported 1.8 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 2.38 | 2.037 | 0.8557 | reported 2.38 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.8 | 2.036 | 1.131 | reported 1.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.38 | 2.036 | 0.8557 | reported 2.38 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -161,6 +161,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cefalexin/Cefalexin_Prados2014_final/Cefalexin_Prados2014_final_matlab_simbio.zip" download>Cefalexin_Prados2014_final_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cefalexin/Cefalexin_Prados2014_final/Cefalexin_Prados2014_final_sbml.zip" download>Cefalexin_Prados2014_final_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cefalexin/Cefalexin_Prados2014_final/Cefalexin_Prados2014_final_cellml.zip" download>Cefalexin_Prados2014_final_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

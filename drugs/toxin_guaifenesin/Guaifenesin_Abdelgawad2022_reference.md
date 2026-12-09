@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Guaifenesin&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/&quot;},{&quot;label&quot;:&quot;Abdelgawad_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Guaifenesin_Abdelgawad2022_reference&quot;,&quot;label&quot;:&quot;Abdelgawad_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Abdelgawad2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Guaifenesin_Knych2016_reference&quot;,&quot;label&quot;:&quot;Knych_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Knych2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Guaifenesin_Thompson2016_reference&quot;,&quot;label&quot;:&quot;Thompson_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Thompson2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Guaifenesin_Abdelgawad2022_reference&quot;,&quot;label&quot;:&quot;Abdelgawad_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Abdelgawad2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Guaifenesin_Knych2016_reference&quot;,&quot;label&quot;:&quot;Knych_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Knych2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Guaifenesin_Thompson2016_reference&quot;,&quot;label&quot;:&quot;Thompson_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_guaifenesin/Guaifenesin_Thompson2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Guaifenesin — `Guaifenesin_Abdelgawad2022_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Guaifenesin" model-id="Guaifenesin_Abdelgawad2022_reference" status="simulated" stale="false" population="" measured-compound="guaifenesin" parameterization="mechanistic" topology="1C"></div>
+> param_derived: model built from the paper's reported values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="Guaifenesin" model-id="Guaifenesin_Abdelgawad2022_reference" status="needs_review" stale="false" population="" measured-compound="guaifenesin" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Abdelgawad MA, Elmowafy M, Musa A, Al-Sanea MM, Nayl AA, Ghoneim MM et al. Development and Greenness Assessment of HPLC Method for Studying the Pharmacokinetics of Co-Administered Metformin and Papaya Extract. Molecules (Basel, Switzerland) 27(2) (2022).
@@ -29,6 +31,8 @@ Abdelgawad MA, Elmowafy M, Musa A, Al-Sanea MM, Nayl AA, Ghoneim MM et al. Devel
 <figure class="pk-models-diagram"><img src="drugs/toxin_guaifenesin/Guaifenesin_Abdelgawad2022_reference/Guaifenesin_Abdelgawad2022_reference.svg" alt="Guaifenesin_Abdelgawad2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_guaifenesin v_guaifenesin"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +44,7 @@ Abdelgawad MA, Elmowafy M, Musa A, Al-Sanea MM, Nayl AA, Ghoneim MM et al. Devel
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +54,11 @@ Abdelgawad MA, Elmowafy M, Musa A, Al-Sanea MM, Nayl AA, Ghoneim MM et al. Devel
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**param_derived: model built from the paper's reported values, not a model the paper fitted.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — guaifenesin: CL 5.7 L/h, V 24.2 L.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -98,6 +104,7 @@ Abdelgawad MA, Elmowafy M, Musa A, Al-Sanea MM, Nayl AA, Ghoneim MM et al. Devel
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

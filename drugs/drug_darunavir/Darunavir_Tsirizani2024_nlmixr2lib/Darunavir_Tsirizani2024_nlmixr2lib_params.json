@@ -1,0 +1,47 @@
+{
+ "dose_source": "WHO ATC DDD 1200 mg oral (J05AE10)",
+ "model_id": "Darunavir_Tsirizani2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.547664
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Tsirizani_2024:other_prose",
+    "value_si": 0.0091
+   },
+   {
+    "source": "Tsirizani_2024:other_prose",
+    "value_si": 0.0055
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.2361111111111115e-06,
+  "F": 1.0,
+  "MM": 0.547664,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0006614285714285715,
+  "VdpPerKg": 0.0011799999999999998,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0012,
+  "k12": 2.1638888888888887e-06,
+  "k21": 2.1638888888888887e-06,
+  "ka": 0.00015305555555555556,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8954.011375779552
+ },
+ "reference_peaks": {
+  "C_central": 0.01209691239692798
+ },
+ "stop_time": 93600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;delamanid&quot;,&quot;href&quot;:&quot;drugs/drug_delamanid/&quot;},{&quot;label&quot;:&quot;Tanneau_2021_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Delamanid_Sawe2026_reference&quot;,&quot;label&quot;:&quot;Sawe_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_delamanid/Delamanid_Sawe2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit L ([length] ** 3) vs [length] ** 3 / [mass] / [time].
 
 <div class="pk-model-meta" hidden drug="delamanid" model-id="Delamanid_Tanneau2021_reference" status="rejected" stale="false" population="patients with multidrug resistant tuberculosis" measured-compound="delamanid" parameterization="apparent" topology="1C"></div>
 
@@ -51,9 +52,13 @@ Lénaïg Tanneau, Mats O Karlsson, Andreas H Diacon, Justin Shenje, Jorge De Los
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit L ([length] ** 3) vs [length] ** 3 / [mass] / [time].**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — delamanid: MAT 1.39 h, CL 28.8 L/h, CLint 636 L, CL/F 81.4 L/h, V 2.21e+04 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading delamanid → dm-6705 (metabolism); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -20,12 +20,14 @@ Nilotinib is a protein kinase inhibitor used to treat chronic myelogenous leukem
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| nilotinib | parent | 529.516 | C28H22F3N7O | DrugBank | [644241](https://pubchem.ncbi.nlm.nih.gov/compound/644241) | Larson_2012 |
+| nilotinib | parent | 529.516 | C28H22F3N7O | DrugBank | [644241](https://pubchem.ncbi.nlm.nih.gov/compound/644241) | Larson_2012, Mauro_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Mauro_2025_nlmixr2lib](drugs/drug_nilotinib/Nilotinib_Mauro2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Mauro M et al., Pharmacokinetic profile of novel reduce…, Cancer chemotherapy and pha… (2025) | [10.1007/s00280-025-04777-6](https://doi.org/10.1007/s00280-025-04777-6) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [↳ nlmixr2lib_lowfat](drugs/drug_nilotinib/Nilotinib_Mauro2025_nlmixr2lib_lowfat.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Larson_2012_reference](drugs/drug_nilotinib/Nilotinib_Larson2012_reference.md) | — | 1-compartment (no model) | 1 | Larson RA et al., Population pharmacokinetic and exposure…, European journal of clinica… (2012) | [10.1007/s00228-011-1200-7](https://doi.org/10.1007/s00228-011-1200-7) |
 
 ## Pharmacodynamics (PD)
@@ -37,6 +39,25 @@ Nilotinib is a protein kinase inhibitor used to treat chronic myelogenous leukem
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sy_2025_BCR_ABL1](drugs/drug_nilotinib/pd_Sy_2025_BCR_ABL1.md) | BCR::ABL1 ← nilotinib · disease-progression model | — | Sy SKB et al., Population modelling of nilotinib expos…, British journal of clinical… (2025) | [10.1111/bcp.16381](https://doi.org/10.1111/bcp.16381) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Xia_2020_TR4](drugs/drug_nilotinib/pd_Xia_2020_TR4.md) | TR4 transactivation activity ← nilotinib · inhibition effect | — | Xia L et al., Identification of Small-Molecule Regula…, ACS omega (2020) | [10.1021/acsomega.0c04623](https://doi.org/10.1021/acsomega.0c04623) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Mauro_2025_BCR_ABL1_autophosphorylation](drugs/drug_nilotinib/pd_Mauro_2025_BCR_ABL1_autophosphorylation.md) | BCR-ABL1 autophosphorylation biomarker turnover ← nilotinib | — | Mauro M et al., Pharmacokinetic profile of novel reduce…, Cancer chemotherapy and pha… (2025) | [10.1007/s00280-025-04777-6](https://doi.org/10.1007/s00280-025-04777-6) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=nilotinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C8` inducer/inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `SLCO1B1` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABL1 (inhibitor), CSF3R (inhibitor), DDR2 (inhibitor), KIT (inhibitor), PDGFRA (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,24 +71,14 @@ Nilotinib is a protein kinase inhibitor used to treat chronic myelogenous leukem
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:25 | 0:16 | 0/1/0 | 5/0/0 | 0/0/0 | 6,618/1,719 | einfracz / qwen3.8-27b | 7 | 1/6 | 6/1 | 0 |
+| 2026-12-08 05:56 | 0:01 | 2/1/0 | 5/0/0 | 0/0/0 | 2,499/28 | einfracz / qwen3.8-27b | 7 | 1/6 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 17 returned
 - **screened:** 1  ·  **relevant:** 0
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Sy_2025.pdf` | Sy SKB et al., Population modelling of nilotinib expos…, British journal of clinical… (2025) | popPK | 6 | [10.1111/bcp.16381](https://doi.org/10.1111/bcp.16381) | [39739907](https://pubmed.ncbi.nlm.nih.gov/39739907) | The study utilizes empirical Bayes estimates from a population PK model for nilotinib, but the specific numeric PK parameter values (CL, V, etc.) are not reported in the provided abstract or evidence text. |
-
-<sub>queue written 2026-11-24 02:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -88,6 +99,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ji_2009 | irrelevant | 0 | 0 | This is an in-vitro transcriptional dose-response study and reports no nilotinib disposition parameters. |
 | popPK | Larson_2012 | relevant | 10 | 2 | The paper describes a population PK study of nilotinib in humans, but the abstract only provides relative bioavailability and exposure differences, lacking specific numeric values for CL, V, or Ka. |
 | PGx | Larson_2012 | not_relevant | 0 | 0 | The paper analyzes population pharmacokinetics and exposure-response relationships but explicitly states that demographics did not affect pharmacokinetics and does not report any genetic variant or genotype analysis. |
+| popPK | Li_2012_PAGE | irrelevant | 2 | 1 | This is a simulation study using hypothetical patients; while it mentions food effects on clearance, it does not report original quantitative PK parameter values (like specific CL, V, or ka numbers) for nilotinib, but rather the bias and precision of detecting those effects in a trial design. |
 | popPK | Li_2015 | irrelevant | 3 | 0 | The study is a simulation using known PK parameters to evaluate trial design, not a primary study reporting new quantitative disposition parameters or models for nilotinib, and no numeric PK values for nilotinib are provided in the evidence. |
 | PGx | Li_2015 | not_relevant | 0 | 0 | The paper is a methodological simulation study on trial design for PK analysis and does not report any pharmacogenomic effects or genetic variants. |
 | popPK | Mauro_2025 | relevant | 9 | 3 | The study presents a PopPK model for nilotinib in humans, but the specific numeric parameter values (CL, V, etc.) are explicitly stated to be in the Supplemental Information, Table 2, which is not included in the evidence. |

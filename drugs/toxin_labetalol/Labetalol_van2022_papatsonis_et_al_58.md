@@ -140,23 +140,24 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.000178 | 2.132e-05 | 0.1198 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | skipped |  | 2.074 |  | non-numeric value |
-| T1_t_half_beta | reference | fail | 1.35 | 2.074 | 1.536 | min→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 2.074 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 2.074 |  | non-numeric value |
-| T1_t_half_beta | reference | skipped |  | 2.074 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.68 | 2.074 | 1.234 | h→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 2.074 |  | non-numeric value |
-| T1_t_half_beta | reference | pass | 1.7 | 2.074 | 1.22 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 5.8 | 2.074 | 0.3576 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.3338 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.3338 |  | non-numeric value |
-| T1_tmax | reference | fail | 1.2 | 0.3338 | 0.2781 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.3338 |  | non-numeric value |
-| T1_tmax | reference | fail | 1 | 0.3338 | 0.3338 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.3338 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.3338 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000178 | 2.132e-05 | 0.1198 | reported 178.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | skipped |  | 2.074 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 1.35 | 2.074 | 1.537 | reported 81.0 min→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 2.074 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 2.074 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 2.074 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.68 | 2.074 | 1.235 | reported 1.68 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 2.074 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 1.7 | 2.074 | 1.22 | reported 1.7 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 5.8 | 2.074 | 0.3577 | reported 5.8 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.3338 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.3338 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1.2 | 0.3338 | 0.2781 | reported 1.2 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.3338 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1 | 0.3338 | 0.3338 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.3338 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.3338 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

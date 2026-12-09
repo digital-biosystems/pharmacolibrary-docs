@@ -21,7 +21,7 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| kanamycin | parent | 484.499 | C18H36N4O11 | DrugBank | [6032](https://pubchem.ncbi.nlm.nih.gov/compound/6032) | Strydom_2019_2 |
+| kanamycin | parent | 484.499 | C18H36N4O11 | DrugBank | [6032](https://pubchem.ncbi.nlm.nih.gov/compound/6032) | Humphries_2021, Strydom_2019_2 |
 
 ## Start here
 
@@ -40,6 +40,7 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Dijkstra_2015_reference](drugs/drug_kanamycin/Kanamycin_Dijkstra2015_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Dijkstra JA et al., Limited sampling strategies for therape…, International journal of an… (2015) | [10.1016/j.ijantimicag.2015.06.008](https://doi.org/10.1016/j.ijantimicag.2015.06.008) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states lung_rt_fluid, lung_rt_mass, lung_rt_b…</sub> | [Humphries_2021_nlmixr2lib](drugs/drug_kanamycin/Kanamycin_Humphries2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Humphries (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Strydom_2019_2_cfz](drugs/drug_kanamycin/Kanamycin_Strydom2019v2_cfz.md) | ▶ model + simulator | 1-compartment, oral | 3 | Strydom N et al., Tuberculosis drugs' distribution and em…, PLoS medicine (2019) | [10.1371/journal.pmed.1002773](https://doi.org/10.1371/journal.pmed.1002773) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ kan](drugs/drug_kanamycin/Kanamycin_Strydom2019v2_kan.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ lzd](drugs/drug_kanamycin/Kanamycin_Strydom2019v2_lzd.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
@@ -60,6 +61,15 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Wrześniok_2013_melanocytes_viability](drugs/drug_kanamycin/pd_Wrze_niok_2013_melanocytes_viability.md) | melanocytes viability ← kanamycin · direct Emax (saturable) effect | — | Wrześniok D et al., Impact of kanamycin on melanogenesis an…, Journal of cellular biochem… (2013) | [10.1002/jcb.24623](https://doi.org/10.1002/jcb.24623) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Lee_2023_resp](drugs/drug_kanamycin/pd_Lee_2023_resp.md) | net growth rate of bacteria ← kanamycin · direct sigmoid Emax (Hill) effect | — | Lee EB et al., A Pharmacodynamic Study of Aminoglycosi…, Pharmaceuticals (Basel, Swi… (2023) | [10.3390/ph17010027](https://doi.org/10.3390/ph17010027) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=kanamycin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -72,13 +82,13 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 09:00 | 0:03 | 6/2/0 | 7/0/0 | 0/0/0 | 2,798/35 | einfracz / qwen3.8-27b | 26 | 7/4 | 11/0 | 0 |
+| 2026-12-07 09:00 | 0:03 | 7/2/0 | 7/0/0 | 0/0/0 | 2,798/35 | einfracz / qwen3.8-27b | 26 | 7/4 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 28 matched, 28 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 7  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

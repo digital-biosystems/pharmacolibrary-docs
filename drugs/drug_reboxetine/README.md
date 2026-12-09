@@ -14,9 +14,20 @@ Reboxetine is an antidepressant used to treat depression. It is taken by mouth i
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q72506458](https://www.wikidata.org/wiki/Q72506458), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| reboxetine | parent | 313.397 | C19H23NO3 | DrugBank | [127151](https://pubchem.ncbi.nlm.nih.gov/compound/127151) | Benson_2010 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, tracer, complex, reboxetine, c…</sub> | [Benson_2010_nlmixr2lib_apparent_qsp](drugs/drug_reboxetine/Reboxetine_Benson2010_nlmixr2lib_apparent_qsp.md) | — | nonlinear / manual (no model) | 0 | Benson N et al., Estimation of binding rate constants us…, British journal of pharmaco… (2010) | [10.1111/j.1476-5381.2010.00719.x](https://doi.org/10.1111/j.1476-5381.2010.00719.x) |
+| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, tracer, complex, reboxetine_ss…</sub> | [↳ nlmixr2lib_qsp](drugs/drug_reboxetine/Reboxetine_Benson2010_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +36,24 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Arias_2013_Ca2_influx](drugs/drug_reboxetine/pd_Arias_2013_Ca2_influx.md) | (±)-epibatidine-induced Ca(2+) influx ← (-)-reboxetine · direct Emax (saturable) effect | — | Arias HR et al., (-)-Reboxetine inhibits muscle nicotini…, Neurochemistry international (2013) | [10.1016/j.neuint.2013.07.009](https://doi.org/10.1016/j.neuint.2013.07.009) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Witt_2023_FSCV_serotonin](drugs/drug_reboxetine/pd_Witt_2023_FSCV_serotonin.md) | evoked serotonin release ← reboxetine · inhibition effect | — | Witt CE et al., Serotonin is a common thread linking di…, Cell chemical biology (2023) | [10.1016/j.chembiol.2023.10.009](https://doi.org/10.1016/j.chembiol.2023.10.009) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Haenisch_2010_hPMAT_transport](drugs/drug_reboxetine/pd_Haenisch_2010_hPMAT_transport.md) | [3H]-MPP(+) transport by the human PMAT (hPMAT) ← reboxetine · inhibition effect | — | Haenisch B et al., Interaction of the human plasma membran…, Naunyn-Schmiedeberg's archi… (2010) | [10.1007/s00210-009-0479-8](https://doi.org/10.1007/s00210-009-0479-8) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=reboxetine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SLC6A2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +67,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:35 | 0:03 | 0/0/0 | 2/1/0 | 0/0/0 | 4,078/170 | einfracz / qwen3.8-27b | 13 | 4/9 | 13/0 | 0 |
+| 2026-11-24 05:35 | 0:03 | 2/0/0 | 2/1/0 | 0/0/0 | 4,078/170 | einfracz / qwen3.8-27b | 13 | 4/9 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 94 matched, 61 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -183,4 +212,4 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Breboxetine%5D&amp;body=Drug%3A%20reboxetine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_reboxetine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-11-24 05:32 UTC</sub>

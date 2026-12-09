@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 480 mg oral (J05AX18)",
  "model_id": "Letermovir_Prohn2021_nlmixr2lib_hsct",
  "molar_masses": {
-  "central.C": 0.572561
+  "C_central": 0.572561
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.3444444444444444e-06,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 8053.450088492858
+  "C_central": 8053.450088492858
  },
  "reference_peaks": {
-  "central.C": 0.01525910140220454
+  "C_central": 0.01525910140220454
  },
  "stop_time": 86400.0,
  "template": "PK_2C_enteral",

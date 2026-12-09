@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Bentracimab_Kathman2022_nlmixr2lib_pk",
+ "molar_masses": {
+  "C_central": 0.392483
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.226027777777778e-07,
+  "F": 1.0,
+  "MM": 0.392483,
+  "VdPerKg": 4.082357142857143e-05,
+  "VdpPerKg": 4.9365857142857145e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.2861472222222223e-07,
+  "k21": 1.2861472222222223e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662061
+ },
+ "reference_peaks": {
+  "C_central": 0.003271010056485061
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

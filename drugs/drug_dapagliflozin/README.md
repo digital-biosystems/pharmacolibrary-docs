@@ -135,7 +135,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:47 | 0:14 | 14/1/0 | 27/0/0 | 0/0/2 | 5,426/1,284 | einfracz / qwen3.8-27b | 20 | 4/16 | 17/3 | 0 |
+| 2026-12-08 05:21 | 0:06 | 14/1/0 | 27/0/0 | 0/0/2 | 2,755/28 | einfracz / qwen3.8-27b | 20 | 4/16 | 17/3 | 0 |
 
 ## Coverage
 

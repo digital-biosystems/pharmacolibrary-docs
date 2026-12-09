@@ -104,7 +104,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:21 | 0:39 | 12/7/0 | 6/3/0 | 0/0/0 | 14,385/4,854 | einfracz / qwen3.8-27b | 38 | 3/28 | 38/0 | 0 |
+| 2026-12-08 03:50 | 0:03 | 12/7/0 | 6/3/0 | 0/0/0 | 3,927/122 | einfracz / qwen3.8-27b | 38 | 3/28 | 38/0 | 0 |
 
 ## Coverage
 
@@ -119,15 +119,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chen_2016_ACoP_2.pdf` | Shang-Chiung Chen et al., Population pharmacokinetics of trastuzu… (2016) | popPK | 10 |  |  | The abstract explicitly reports quantitative population PK parameters (CL, Vc, Q, Vp, non-linear CL, KM) for trastuzumab emtansine in a two-compartment model. |
+| `Singh_2017_ACoP.pdf` | Aman P. Singh et al., Application of PK-PD Modeling in Unders… (2017) | popPK | 7 |  |  | The paper describes PK-PD modeling for T-DM1 (trastuzumab_emtansine) in an in vitro/in vivo xenograft context, but specific numeric disposition parameters (CL, V, etc.) are not present in the provided abstract or text. |
 
-<sub>queue written 2026-12-08 01:21 UTC</sub>
+<sub>queue written 2026-12-08 03:50 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Ait-Oudhia_2017 | relevant | 8 | 4 | The paper reports a compartmental PK model for T-DM1 (trastuzumab emtansine) with specific parameters like half-life and payload release rate, but lacks detailed clearance/volume values. |
+| popPK | Bender_2011_PAGE | relevant | 5 | 0 | The paper describes a population PKPD model for trastuzumab-emtansine that likely includes PK parameters, but the specific numeric values for clearance, volume, etc., are not present in the provided abstract or evidence text. |
 | popPK | Bender_2012 | irrelevant | 2 | 0 | The paper describes a PK/PD model of thrombocytopenia (platelet counts) rather than the quantitative disposition parameters (CL, V, t1/2) of the drug itself, and no numeric PK values are provided in the evidence. |
 | popPK | Bender_2014 | relevant | 8 | 2 | The paper describes a mechanistic PK model for T-DM1 in preclinical species (rats and monkeys) and mentions specific findings like 2-fold faster clearance, but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided evidence text. |
 | PGx | Bordeau_2022 | not_relevant | 0 | 0 | The paper focuses on competitive inhibition of antibody binding and PK/PD modeling in xenografts, with no mention of human gene variants or pharmacogenomics. |
@@ -173,6 +174,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Schindler_2018 | irrelevant | 0 | 0 | The paper is a pharmacometric analysis of patient-reported outcomes (quality of life) using Item Response Theory, not a pharmacokinetic study reporting quantitative disposition parameters for trastuzumab emtansine. |
 | popPK | Singh_2016_ACoP | irrelevant | 2 | 0 | The study is an in vitro mechanistic PK-PD modeling of the bystander effect in cell lines, not an in vivo population PK study reporting standard disposition parameters like CL or V. |
 | popPK | Singh_2017 | relevant | 8 | 0 | The paper describes a PK-PD model for T-DM1 and mentions allometric scaling of monkey PK to predict human PK, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
+| popPK | Singh_2017_ACoP | relevant | 7 | 0 | The paper describes PK-PD modeling for T-DM1 (trastuzumab_emtansine) in an in vitro/in vivo xenograft context, but specific numeric disposition parameters (CL, V, etc.) are not present in the provided abstract or text. |
 | PGx | Takegawa_2017 | not_relevant | 0 | 0 | The paper discusses drug resistance mechanisms (ABC transporter upregulation) and efficacy of a different drug (DS-8201a) in cell lines, but does not report pharmacogenomic effects on PK/PD parameters of trastuzumab emtansine. |
 | popPK | Talkington_2025 | irrelevant | 0 | 0 | The paper is a review of machine learning in PBPK modeling and does not report specific quantitative PK parameters for trastuzumab emtansine. |
 | popPK | Tan_2026_PAGE | irrelevant | 4 | 2 | The paper uses an external population PK model (sourced from EMA reports) for simulation and dosing optimization, but does not report original quantitative disposition parameters (CL, V, etc.) for trastuzumab emtansine within the provided text. |

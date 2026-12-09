@@ -15,6 +15,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Laouénan_2014_PAGE_viral_production](drugs/drug_pegylated_interferon/pd_Laou_nan_2014_PAGE_viral_production.md) | viral production ← pegylated interferon · direct Emax (saturable) effect | — | C. Laouénan et al., Using pharmacokinetic and viral kinetic…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Nguyen_2014_ACoP_2_HCV_RNA](drugs/drug_pegylated_interferon/pd_Nguyen_2014_ACoP_2_HCV_RNA.md) | viral load ← pegylated interferon · disease-progression model | — | Thi Huyen Tram Nguyen et al., Pharmacokinetic/Viral Kinetic Modeling… (2014) | — |
 
 <details class="legend">
@@ -29,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:57 | 0:10 | 0/0/0 | 1/0/0 | 0/0/0 | 6,884/1,322 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 22:40 | 0:01 | 0/0/0 | 2/0/0 | 0/0/0 | 5,954/101 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -42,7 +43,9 @@ _not available_
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Laouénan_2014_PAGE | irrelevant | 1 | 0 | The study models the antiviral effectiveness (viral kinetics) of Peg-IFN alongside protease inhibitors, but does not report pharmacokinetic disposition parameters (CL, V, t1/2) for Peg-IFN; trough concentrations were fitted with a generic exponential model without parameter extraction. |
 | popPK | Nguyen_2014_ACoP_2 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of alisporivir and viral kinetics, with pegylated interferon serving as a co-administered agent without specific quantitative PK parameters (CL, Vd) reported in the text. |
+| popPK | Nguyen_2014_PAGE | irrelevant | 0 | 0 | The paper focuses on viral kinetic modeling and statistical methods for handling below-quantification-limit data, using PK as a driving function but not reporting quantitative PK parameters for pegylated interferon. |
 
 
 </details>

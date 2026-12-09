@@ -21,6 +21,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Leding_2025_PAGE_reference](drugs/drug_tbaj_587/Tbaj587_Leding2025_reference.md) | — | general linear (no model) | 1 | Albin Leding et al., Early phase 2a dose recommendation for…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_m3, peripheral1_m3, peripheral…</sub> | [Leding_2026_nlmixr2lib](drugs/drug_tbaj_587/Tbaj587_Leding2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Leding (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -41,13 +42,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 11:11 | 0:17 | 1/0/0 | 2/0/0 | 0/0/0 | 7,954/2,586 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 11:11 | 0:17 | 2/0/0 | 2/0/0 | 0/0/0 | 7,954/2,586 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

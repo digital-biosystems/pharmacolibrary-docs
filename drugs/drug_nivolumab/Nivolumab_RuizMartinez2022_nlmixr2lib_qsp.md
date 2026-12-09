@@ -5,11 +5,11 @@
 
 # nivolumab — `Nivolumab_RuizMartinez2022_nlmixr2lib_qsp`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:30 UTC (Needs review), but the paper was screened again on , so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states q_V_C_T0, q_V_C_T1, q_V_C_nivo, q_V_C_durv, q_V_C_ipi, q_V_C_ENT, q_V_C_ENT_Buccal, q_V_C_ENT_GI … (+2 more).
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states q_V_C_T0, q_V_C_T1, q_V_C_nivo, q_V_C_durv, q_V_C_ipi, q_V_C_ENT, q_V_C_ENT_Buccal, q_V_C_ENT_GI … (+2 more).
 
-<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_RuizMartinez2022_nlmixr2lib_qsp" status="needs_review" stale="true" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_RuizMartinez2022_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem RuizMartinez_2022)
@@ -36,7 +36,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

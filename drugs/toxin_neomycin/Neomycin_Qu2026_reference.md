@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Neomycin&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/&quot;},{&quot;label&quot;:&quot;Qu_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Neomycin_Errecalde1990_reference&quot;,&quot;label&quot;:&quot;Errecalde_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Errecalde1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Liu2021_reference&quot;,&quot;label&quot;:&quot;Liu_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Liu2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_cattle&quot;,&quot;label&quot;:&quot;Qu_2026_cattle&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_cattle.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_intramuscular&quot;,&quot;label&quot;:&quot;Qu_2026_intramuscular&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_intramuscular.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_intravenous&quot;,&quot;label&quot;:&quot;Qu_2026_intravenous&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_intravenous.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_oral&quot;,&quot;label&quot;:&quot;Qu_2026_oral&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_oral.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_reference&quot;,&quot;label&quot;:&quot;Qu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Neomycin_Qu2026_sheep&quot;,&quot;label&quot;:&quot;Qu_2026_sheep&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_sheep.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_subcutaneous&quot;,&quot;label&quot;:&quot;Qu_2026_subcutaneous&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_subcutaneous.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_swine&quot;,&quot;label&quot;:&quot;Qu_2026_swine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_swine.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Neomycin_Errecalde1990_reference&quot;,&quot;label&quot;:&quot;Errecalde_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Errecalde1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Liu2021_reference&quot;,&quot;label&quot;:&quot;Liu_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Liu2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_cattle&quot;,&quot;label&quot;:&quot;Qu_2026_cattle&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_cattle.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_intramuscular&quot;,&quot;label&quot;:&quot;Qu_2026_intramuscular&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_intramuscular.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_intravenous&quot;,&quot;label&quot;:&quot;Qu_2026_intravenous&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_intravenous.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_oral&quot;,&quot;label&quot;:&quot;Qu_2026_oral&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_oral.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_reference&quot;,&quot;label&quot;:&quot;Qu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Neomycin_Qu2026_sheep&quot;,&quot;label&quot;:&quot;Qu_2026_sheep&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_sheep.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_subcutaneous&quot;,&quot;label&quot;:&quot;Qu_2026_subcutaneous&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_subcutaneous.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Neomycin_Qu2026_swine&quot;,&quot;label&quot;:&quot;Qu_2026_swine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_neomycin/Neomycin_Qu2026_swine.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The model does not reproduce the paper's time of the peak (tmax).
+> The model does not reproduce the paper's time of the peak (tmax); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Neomycin" model-id="Neomycin_Qu2026_reference" status="needs_review" stale="false" population="healthy male donkeys" measured-compound="Neomycin" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,13 +58,13 @@ Qu H, Wei Y, Liu S, Dong B, Feng Y, Huang S et al. Pharmacokinetics of neomycin 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax).**
+**The model does not reproduce the paper's time of the peak (tmax); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — neomycin: t1/2z 32.1 h, t1/2α 3.16 min, t1/2β 1.98 h, V 305 mL·kg−1.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of auc0-inf: this record has none, the second reading 42.04; it also differs on 9 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -158,17 +158,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | skipped |  | 0.09828 |  | non-numeric value |
+| X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.333 (5 of 15 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check agreement 0.333 is below 0.5: verdict partial; agreement 0.333 (5 of 15 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.09828 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 4.05 | 0.09828 |  | unresolved concentration unit (exp 'μg·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 59.41 | 0.09828 |  | unresolved concentration unit (exp 'μg·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 4.05 | 0.09828 |  | unresolved concentration unit (exp 'μg·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 4.05 | 0.09828 |  | unresolved concentration unit (exp 'μg·mL−1', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 32.13 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 32 | 32.13 | 1.004 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.85 | 0.1833 | 0.2157 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.92 | 0.1833 | 0.0955 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.85 | 0.1833 | 0.2157 | h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 32.13 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 32 | 32.13 | 1.004 | reported 32.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.85 | 0.1833 | 0.2157 | reported 0.85 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.92 | 0.1833 | 0.0955 | reported 1.92 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.85 | 0.1833 | 0.2157 | reported 0.85 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Methyleugenol model rejected for lacking kinetic parameters, incorrect topology, and a molecular weight mismatch.
 
 <div class="pk-model-meta" hidden drug="Methyleugenol" model-id="Methyleugenol_Paini2021_methyleugenol_target_19" status="rejected" stale="false" population="human" measured-compound="Methyleugenol" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -49,9 +49,13 @@ Paini A, Worth A, Kulkarni S, Ebbrell D, Madden J. Assessment of the predictive 
 
 ### Reviewer guidance
 
+**Methyleugenol model rejected for lacking kinetic parameters, incorrect topology, and a molecular weight mismatch.**
+
+The record contains no half-life, rate constant, volume, or clearance, as it is an exposure paper. The second reader identified the metabolism pathways as incorrect, arguing all metabolites form directly from methyleugenol rather than in series. Additionally, the molecular weight for 1'-hydroxymethyleugenol was recorded as 3.03 g/mol, but the second reader read it as 3.47 g/mol. Extracted — 1'-hydroxymethyleugenol: MW 3.03 g/mol.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has methyleugenol → 1'-hydroxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-sulfooxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-glucuronidymethyleugenol (metabolism), the second reading methyleugenol → 1′-hydroxy-methyleugenol (phase i oxidation); methyleugenol → sulfooxy-methyleugenol (phase ii sulfation); methyleugenol → glucuronide-methyleugenol (phase ii glucuronidation) …; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

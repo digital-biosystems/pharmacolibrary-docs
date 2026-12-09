@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> A second reader disputed the record for parathion, failing to confirm the extracted steady-state volume of distribution (1370 ml kg-1) and unbound fraction (1.23).
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Parathion" model-id="Parathion_Abbas1996_reference" status="needs_review" stale="false" population="rainbow trout" measured-compound="parathion" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,13 +58,13 @@ Abbas R, Schultz IR, Doddapaneni S, Hayton WL. Toxicokinetics of parathion and p
 
 ### Reviewer guidance
 
-**A second reader disputed the record for parathion, failing to confirm the extracted steady-state volume of distribution (1370 ml kg-1) and unbound fraction (1.23).**
+**cross_check_disputed; x1_cross_check.**
 
-The cross-check achieved only 0.364 agreement, with 6 of 11 compared fields extracted by only one reader. Specifically, the second reader contradicted the record on the steady-state volume of distribution, total body clearance, and unbound fraction, leaving those values null in their extraction. The record also relied on abstract-only data, meaning summary statistics stood in for a fitted model, and used steady-state volume as a substitution for central volume. Extracted — parathion: t1/2z 56.1 hr, Vss 1.37e+03 ml kg-1, CLb 21.4 ml hr-1 kg-1, fu 1.23.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — parathion: t1/2z 56.1 hr, Vss 1.37e+03 ml kg-1, CLb 21.4 ml hr-1 kg-1, fu 1.23.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has parathion and paraoxon, the second reading parathion; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -152,15 +152,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=parathion) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.364 (4 of 11 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.364 | cross-check contradicted by a second reader: verdict disputed; agreement 0.364 (4 of 11 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=parathion) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.364 (4 of 11 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.364 | cross-check contradicted by a second reader: verdict disputed; agreement 0.364 (4 of 11 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | pass | 56.1 | 44.36 | 0.7908 | reported 56.1 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,13 +177,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_modelica.zip" download>Parathion_Abbas1996_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_modelica.zip" download>Parathion_Abbas1996_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_fmi.zip" download>Parathion_Abbas1996_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_matlab.zip" download>Parathion_Abbas1996_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_matlab_simbio.zip" download>Parathion_Abbas1996_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_sbml.zip" download>Parathion_Abbas1996_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_cellml.zip" download>Parathion_Abbas1996_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_parathion/Parathion_Abbas1996_reference/Parathion_Abbas1996_reference_nlmixr2.zip" download>Parathion_Abbas1996_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -202,7 +203,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 4.161e-07 | m3/s |
 | input | model | `VdPerKg` | 0.00137 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

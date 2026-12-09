@@ -158,7 +158,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T1_cmax | reference | fail | 0.0101 | 0.004308 | 0.4265 | reported 10.1 μg/mL→SI vs simulated kg/m3 |
 | T1_nlmixr2lib_auc | reference | pass | 1758 | 1758 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 4.308 | 4.308 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | pass | 228 | 209 | 0.9167 | reported 9.5 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 228 | 210.8 | 0.9244 | reported 9.5 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

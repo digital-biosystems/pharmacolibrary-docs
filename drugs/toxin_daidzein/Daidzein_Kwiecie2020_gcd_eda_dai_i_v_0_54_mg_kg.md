@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> C0 value 63.11 ng/mL was rejected because the concentration unit could not be converted to the model's required volume-per-mass dimension.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit ng/mL ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Kwiecie2020_gcd_eda_dai_i_v_0_54_mg_kg" status="rejected" stale="false" population="rats (9 animals per time point for IV; 6 per time point for IP)" measured-compound="Daidzein" parameterization="apparent" topology="1C"></div>
 
@@ -60,11 +60,11 @@ Kwiecień A, Ruda-Kucerova J, Kamiński K, Babinska Z, Popiołek I, Szczubiałka
 
 ### Reviewer guidance
 
-**C0 value 63.11 ng/mL was rejected because the concentration unit could not be converted to the model's required volume-per-mass dimension.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit ng/mL ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The initial concentration for daidzein was reported in ng/mL, which defines a mass-per-volume dimension. The model structure expects a volume-per-mass dimension for this parameter, creating a fundamental dimensional conflict. Because the unit conversion mechanism failed to map ng/mL to the expected SI dimension, the parameter remained unprocessed. Extracted — daidzein: C0 63.1 ng/mL, t1/2z 380 min, MRT 299 min, V/F 38.6 L/kg, CL/F 84.1 mL/min/kg, Fab 82.4 %.
+A reported unit could not be converted (C0 and Fab), so that value has no SI equivalent. Extracted — daidzein: C0 63.1 ng/mL, t1/2z 380 min, MRT 299 min, V/F 38.6 L/kg, CL/F 84.1 mL/min/kg, Fab 82.4 %.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

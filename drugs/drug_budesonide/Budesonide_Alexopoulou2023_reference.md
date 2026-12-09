@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).
 
 <div class="pk-model-meta" hidden drug="budesonide" model-id="Budesonide_Alexopoulou2023_reference" status="needs_review" stale="false" population="healthy physically active males" measured-compound="budesonide" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -56,9 +56,13 @@ Eleni Alexopoulou, Evangelos Karakitsios, Ioanna Athanasiadou, Kostas Georgakopo
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — budesonide: tlag 1.42 h, kabs 0.0079 h-1, V 46.6 L, CL 14.5 L/h, ktr 1.2 h-1, MTT 3.12 h; 6β-hydroxy-budesonide: kabs 0.01 h-1, CL 9.01 L/h; 16α-hydroxy-prednisolone: kabs 0.46 h-1, CL 72.5 L/h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

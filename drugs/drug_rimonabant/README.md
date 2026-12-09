@@ -16,16 +16,29 @@ Rimonabant is a cannabinoid receptor antagonist that was indicated for the treat
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [MARTINEZ_2007_PAGE_reference](drugs/drug_rimonabant/Rimonabant_MARTINEZ2007_reference.md) | — | 1-compartment (no model) | 0 | Jean-Marie MARTINEZ et al., Population Pharmacokinetics of Rimonaba…, PAGE (2007) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Baur_2012_GABA_A_receptor_mediated_ionic_currents](drugs/drug_rimonabant/pd_Baur_2012_GABA_A_receptor_mediated_ionic_currents.md) | GABA(A) receptor-mediated ionic currents ← rimonabant · direct Emax (saturable) effect | — | Baur R et al., The cannabinoid CB1 receptor antagonist…, British journal of pharmaco… (2012) | [10.1111/j.1476-5381.2011.01405.x](https://doi.org/10.1111/j.1476-5381.2011.01405.x) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span> | [Guagnini_2006_EFS_induced_contractions](drugs/drug_rimonabant/pd_Guagnini_2006_EFS_induced_contractions.md) | electrically evoked contractions of longitudinal muscle from small intestine ← rimonabant · direct Emax (saturable) effect | — | Guagnini F et al., Tolerance to cannabinoid response on th…, British journal of pharmaco… (2006) | [10.1038/sj.bjp.0706813](https://doi.org/10.1038/sj.bjp.0706813) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span> | [Guagnini_2006_EFS_induced_contractions](drugs/drug_rimonabant/pd_Guagnini_2006_EFS_induced_contractions.md) | electrically evoked contractions of longitudinal muscle from small intestine ← rimonabant · direct Emax (saturable) effect | — | Guagnini F et al., Tolerance to cannabinoid response on th…, British journal of pharmaco… (2006) | [10.1038/sj.bjp.0706813](https://doi.org/10.1038/sj.bjp.0706813) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Guan_2016_VAS](drugs/drug_rimonabant/pd_Guan_2016_VAS.md) | visual analogue scale of feeling high ← rimonabant · categorical (graded) response model | — | Guan Z et al., Pharmacokinetic/pharmaco-dynamic modell…, British journal of clinical… (2016) | [10.1111/bcp.12852](https://doi.org/10.1111/bcp.12852) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Guan_2016_HR](drugs/drug_rimonabant/pd_Guan_2016_HR.md) | heart rate ← rimonabant · direct Emax (saturable) effect | — | Guan Z et al., Pharmacokinetic/pharmaco-dynamic modell…, British journal of clinical… (2016) | [10.1111/bcp.12852](https://doi.org/10.1111/bcp.12852) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rimonabant).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CNR1 (target), GPR55 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,27 +52,28 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 21:10 | 4:43 | 0/0/0 | 3/1/0 | 0/0/0 | 158,287/4,422 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 3/4 | 7/0 | 0 |
+| 2026-12-08 06:28 | 0:39 | 0/1/0 | 3/1/0 | 0/0/0 | 12,502/4,926 | einfracz / qwen3.8-27b | 7 | 3/4 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 113 matched, 74 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `MARTINEZ_2007_PAGE.pdf` | Jean-Marie MARTINEZ et al., Population Pharmacokinetics of Rimonaba…, PAGE (2007) | popPK | 8 |  |  | The paper reports a population pharmacokinetic model for rimonabant in humans, including specific numeric values for inter-individual variability, residual variability, and covariate effects (e.g., 1.75-fold clearance increase), though central estimates (e.g., typical CL) are not explicitly stated. |
 | `Ravula_2018.pdf` | Ravula A et al., Simultaneous quantification of cannabin…, Journal of pharmaceutical a… (2018) | pd | 5 | [10.1016/j.jpba.2018.07.004](https://doi.org/10.1016/j.jpba.2018.07.004) | [30077950](https://www.ncbi.nlm.nih.gov/pubmed/30077950) | metadata signals extractable PD data (exposure-response) |
 | `Kimura_2023.pdf` | Kimura M et al., Inhibitors of cannabinoid receptor 1 su…, Virology (2023) | pd | 4 | [10.1016/j.virol.2023.109867](https://doi.org/10.1016/j.virol.2023.109867) | [37633192](https://www.ncbi.nlm.nih.gov/pubmed/37633192) | metadata signals extractable PD data (IC50) |
 | `Mazeh_2021.pdf` | Mazeh AC et al., Pharmacological characterisation of the…, European journal of pharmac… (2021) | pd | 4 | [10.1016/j.ejphar.2021.174433](https://doi.org/10.1016/j.ejphar.2021.174433) | [34416240](https://www.ncbi.nlm.nih.gov/pubmed/34416240) | metadata signals extractable PD data (EC50) |
 | `Moise_2008.pdf` | Moise AM et al., An endocannabinoid signaling system mod…, Psychopharmacology (2008) | pd | 4 | [10.1007/s00213-008-1209-5](https://doi.org/10.1007/s00213-008-1209-5) | [18545985](https://www.ncbi.nlm.nih.gov/pubmed/18545985) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-10-04 21:08 UTC</sub>
+<sub>queue written 2026-12-08 06:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +97,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | González_2006 | irrelevant | 0 | 0 | The study is a pharmacodynamic investigation of rimonabant's motor effects in a rat model of Parkinson's disease and does not report any pharmacokinetic parameters. |
 | popPK | Grim_2017 | irrelevant | 0 | 0 | The study is a pharmacological analysis of receptor affinity (pA2/pKB) in mice, not a pharmacokinetic study reporting disposition parameters for rimonabant. |
 | popPK | Guagnini_2006 | irrelevant | 0 | 0 | The study is an in vitro pharmacological investigation of cannabinoid tolerance in intestinal muscle strips, reporting receptor affinity (pA2) and functional potency (IC50) rather than pharmacokinetic disposition parameters (CL, V, ka). |
+| popPK | Guan_2012_PAGE | relevant | 8 | 1 | The paper describes a population PK/PD study including rimonabant and mentions a two-compartment model, but specific numeric PK parameters (CL, V, Q, etc.) for rimonabant are not present in the text, only PD IC50 ranges for the group. |
 | popPK | Guan_2016 | irrelevant | 1 | 0 | The paper focuses on PK/PD modeling of THC and CB1 antagonists (likely including rimonabant as a comparator) in a challenge test, but the provided evidence contains no specific quantitative PK parameters (CL, V, ka) for rimonabant. |
 | popPK | Gustafsson_2014 | irrelevant | 0 | 0 | The study is an in-vitro toxicity assessment of rimonabant in cell lines and does not report pharmacokinetic disposition parameters. |
 | PD | Gustafsson_2014 | not_relevant | 0 | 0 | The paper discusses in vitro cytotoxicity (EC50) of rimonabant in cell lines to explain the lack of human liver injury, but does not report an in vivo pharmacodynamic (exposure-response or dose-response) relationship or numeric PD parameters for the drug in humans. |
@@ -162,4 +177,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brimonabant%5D&amp;body=Drug%3A%20rimonabant%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rimonabant%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:27 UTC</sub>

@@ -1,0 +1,49 @@
+{
+ "model_id": "Topiramate_Callisto2018_PD_accuracy",
+ "note": "Values for the shared PD_LinearSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "exposure_per_s": 0.001,
+  "slope": 36.3
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "0.0009999999999999998": 0.036300000000000006
+ },
+ "stop_time": 1000.0,
+ "subtitle": "accuracy on a modified Sternberg WM task (accuracy) against topiramate concentration",
+ "template": "PD_LinearSweep",
+ "template_fmu": "PD_LinearSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "exposure": {
+   "display_only": false,
+   "display_unit": "µg/mL",
+   "factor": 0.0009999999999999998,
+   "si_unit": "kg/m3"
+  },
+  "response_unit": "",
+  "slope": {
+   "display_only": false,
+   "display_unit": "% per µg/mL",
+   "factor": 10.000000000000004,
+   "si_unit": "meter ** 3 / kilogram"
+  }
+ },
+ "x_axis": {
+  "display_unit": "µg/mL",
+  "factor": 0.0009999999999999998,
+  "label": "topiramate concentration",
+  "per_s": 0.001,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "",
+  "factor": 1.0,
+  "label": "accuracy on a modified Sternberg WM task (accuracy)"
+ }
+}

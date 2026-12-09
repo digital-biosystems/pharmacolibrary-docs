@@ -21,7 +21,7 @@ Cefoxitin is a second-generation cephalosporin antibiotic used to treat bacteria
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cefoxitin | parent | 427.452 | C16H17N3O7S2 | DrugBank | [441199](https://pubchem.ncbi.nlm.nih.gov/compound/441199) | Isla_2012, Kang_2022, LopezArguello_2023, Novy_2024, Soback_1988 |
+| cefoxitin | parent | 427.452 | C16H17N3O7S2 | DrugBank | [441199](https://pubchem.ncbi.nlm.nih.gov/compound/441199) | A_2011_PAGE, Isla_2012, Kang_2022, LopezArguello_2023, Novy_2024, Soback_1988 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Cefoxitin is a second-generation cephalosporin antibiotic used to treat bacteria
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chabert_2022 · CL</text><circle cx="255.9" cy="30.0" r="4" fill="#ef6c00"><title>Chabert_2022 · CL: 2.38 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Novy_2024 · CL</text><circle cx="371.5" cy="46.0" r="4" fill="#78909c"><title>Novy_2024 · CL: 10.9 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Soback_1988 · CL ·/kg</text><circle cx="419.5" cy="62.0" r="4" fill="#ef6c00"><title>Soback_1988 · CL ·/kg: 20.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Isla_2012 · V</text><circle cx="217.7" cy="30.0" r="4" fill="#ef6c00"><title>Isla_2012 · V: 12 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chabert_2022 · V</text><circle cx="291.5" cy="46.0" r="4" fill="#ef6c00"><title>Chabert_2022 · V: 19.5 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Soback_1988 · V</text><circle cx="291.5" cy="62.0" r="4" fill="#ef6c00"><title>Soback_1988 · V: 19.5 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Novy_2024 · V</text><circle cx="319.2" cy="78.0" r="4" fill="#78909c"><title>Novy_2024 · V: 23.4 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chabert_2022 · CL</text><circle cx="255.9" cy="30.0" r="4" fill="#ef6c00"><title>Chabert_2022 · CL: 2.38 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Novy_2024 · CL</text><circle cx="371.5" cy="46.0" r="4" fill="#78909c"><title>Novy_2024 · CL: 10.9 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Soback_1988 · CL ·/kg</text><circle cx="419.5" cy="62.0" r="4" fill="#ef6c00"><title>Soback_1988 · CL ·/kg: 20.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Isla_2012 · V</text><circle cx="217.7" cy="30.0" r="4" fill="#ef6c00"><title>Isla_2012 · V: 12 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chabert_2022 · V</text><circle cx="291.5" cy="46.0" r="4" fill="#ef6c00"><title>Chabert_2022 · V: 19.5 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Soback_1988 · V</text><circle cx="291.5" cy="62.0" r="4" fill="#ef6c00"><title>Soback_1988 · V: 19.5 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Novy_2024 · V</text><circle cx="319.2" cy="78.0" r="4" fill="#78909c"><title>Novy_2024 · V: 23.4 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">A_2011_PAGE · V/F</text><circle cx="217.7" cy="94.0" r="4" fill="#ef6c00"><title>A_2011_PAGE · V/F: 12 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -40,6 +40,7 @@ Cefoxitin is a second-generation cephalosporin antibiotic used to treat bacteria
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Novy_2024_reference](drugs/drug_cefoxitin/Cefoxitin_Novy2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Novy E et al., Population pharmacokinetics of prophyla…, Anaesthesia, critical care… (2024) | [10.1016/j.accpm.2024.101376](https://doi.org/10.1016/j.accpm.2024.101376) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [A_2011_PAGE_reference](drugs/drug_cefoxitin/Cefoxitin_A2011_reference.md) | held back | 1-compartment, oral | 1 | Isla A et al., Population Pharmacokinetics of Cefoxiti…, PAGE (2011) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Chabert_2022_reference](drugs/drug_cefoxitin/Cefoxitin_Chabert2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Chabert P et al., Pharmacokinetics, efficacy and toleranc…, Annals of intensive care (2022) | [10.1186/s13613-022-01059-9](https://doi.org/10.1186/s13613-022-01059-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Isla_2012_reference](drugs/drug_cefoxitin/Cefoxitin_Isla2012_reference.md) | — | 1-compartment (no model) | 1 | Isla A et al., Population pharmacokinetics of prophyla…, European journal of clinica… (2012) | [10.1007/s00228-011-1206-1](https://doi.org/10.1007/s00228-011-1206-1) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Kang_2022_reference](drugs/drug_cefoxitin/Cefoxitin_Kang2022_reference.md) | — | 1-compartment (no model) | 0 (+4 cov.) | Kang HU et al., Predictive performance of pharmacokinet…, Clinical and experimental p… (2022) | [10.1111/1440-1681.13695](https://doi.org/10.1111/1440-1681.13695) |
@@ -79,14 +80,24 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:29 | 0:01 | 6/3/0 | 3/0/0 | 0/0/0 | 1,456/69 | einfracz / qwen3.8-27b | 27 | 2/18 | 27/0 | 0 |
+| 2026-12-08 02:06 | 0:33 | 7/3/0 | 3/0/0 | 0/0/0 | 10,041/3,580 | einfracz / qwen3.8-27b | 27 | 2/18 | 27/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 142 matched, 93 returned
-- **screened:** 8  ·  **relevant:** 8
-- **records:** 9  ·  extracted 1  ·  needs review 5  ·  rejected 3  ·  stale 0
+- **screened:** 9  ·  **relevant:** 9
+- **records:** 10  ·  extracted 1  ·  needs review 6  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `A_2011_PAGE.pdf` | Isla A et al., Population Pharmacokinetics of Cefoxiti…, PAGE (2011) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for cefoxitin in humans with specific numeric values for clearance (11.5 L/h scaled) and volume (12 L) provided in the text. |
+
+<sub>queue written 2026-12-08 02:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -152,4 +163,4 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefoxitin%5D&amp;body=Drug%3A%20cefoxitin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefoxitin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 10:54 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 02:05 UTC</sub>

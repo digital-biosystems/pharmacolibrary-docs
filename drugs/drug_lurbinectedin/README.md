@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;lurbinectedin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lurbinectedin_Fudio2021_reference&quot;,&quot;label&quot;:&quot;Fudio_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2021_QTcF&quot;,&quot;label&quot;:&quot;Fudio_2021 \u00b7 \u0394QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2021_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2023_ORR&quot;,&quot;label&quot;:&quot;Fudio_2023 \u00b7 ORR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2023_ORR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lurbinectedin_Lubomirov2018_reference&quot;,&quot;label&quot;:&quot;Lubomirov_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lurbinectedin_Lubomirov2022_reference&quot;,&quot;label&quot;:&quot;Lubomirov_2022_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lurbinectedin_Fudio2021_reference&quot;,&quot;label&quot;:&quot;Fudio_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2021_QTcF&quot;,&quot;label&quot;:&quot;Fudio_2021 \u00b7 \u0394QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2021_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2023_ORR&quot;,&quot;label&quot;:&quot;Fudio_2023 \u00b7 ORR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2023_ORR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # lurbinectedin
 
@@ -25,7 +25,7 @@ Lurbinectedin is a synthetic alkaloid analogue antineoplastic agent used to trea
 
 ## Start here
 
-> **Fudio_2021_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md?tab=Simulation) · [record](drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md)
+> **Lubomirov_2018_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> advanced cancer patients. [Run it in the simulator](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2018_reference.md?tab=Simulation) · [record](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2018_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,8 +39,8 @@ Lurbinectedin is a synthetic alkaloid analogue antineoplastic agent used to trea
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lubomirov_2018_PAGE_reference](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2018_reference.md) | — | 1-compartment (no model) | 3 | Rubin Lubomirov et al., Population pharmacokinetic-based target…, PAGE (2018) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lubomirov_2022_PAGE_reference](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2022_reference.md) | — | 1-compartment (no model) | 3 | Rubin Lubomirov et al., Population pharmacokinetic-based, two-s…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Lubomirov_2018_PAGE_reference](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Rubin Lubomirov et al., Population pharmacokinetic-based target…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Lubomirov_2022_PAGE_reference](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Rubin Lubomirov et al., Population pharmacokinetic-based, two-s…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Fernández-Teruel_2022_reference](drugs/drug_lurbinectedin/Lurbinectedin_FernndezTeruel2022_reference.md) | — | 1-compartment (no model) | 3 | Fernández-Teruel C et al., Integrated exposure-response analysis o…, Cancer chemotherapy and pha… (2022) | [10.1007/s00280-021-04366-3](https://doi.org/10.1007/s00280-021-04366-3) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Fudio_2021_reference](drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Fudio S et al., Effect of lurbinectedin on the QTc inte…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04153-6](https://doi.org/10.1007/s00280-020-04153-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: the record is a 2C model but reports no peripheral parameter…</sub> | [Lubomirov_2025_reference](drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2025_reference.md) | held back | 1-compartment, IV | 3 | Lubomirov R et al., CYP3A Genotype Is Associated With Varia…, Clinical and translational… (2025) | [10.1111/cts.70173](https://doi.org/10.1111/cts.70173) |
@@ -67,6 +67,28 @@ Lurbinectedin is a synthetic alkaloid analogue antineoplastic agent used to trea
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lurbinectedin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` metabolism, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DNA (adduct).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

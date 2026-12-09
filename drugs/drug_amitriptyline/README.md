@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;amitriptyline&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amitriptyline_Jovanovi2015PAGE_reference&quot;,&quot;label&quot;:&quot;Jovanovi\u0107_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/Amitriptyline_Jovanovi2015PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mayer_2016_inhibition_of_3H_QNB_binding&quot;,&quot;label&quot;:&quot;Mayer_2016 \u00b7 % inhibition of 3H-QNB binding&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amitriptyline_Jovanovi2015PAGE_reference&quot;,&quot;label&quot;:&quot;Jovanovi\u0107_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/Amitriptyline_Jovanovi2015PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amitriptyline_Vucicevic2007_reference&quot;,&quot;label&quot;:&quot;Vucicevic_2007_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/Amitriptyline_Vucicevic2007_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mayer_2016_inhibition_of_3H_QNB_binding&quot;,&quot;label&quot;:&quot;Mayer_2016 \u00b7 % inhibition of 3H-QNB binding&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # amitriptyline
 
@@ -21,8 +21,8 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| amitriptyline | parent | 277.403 | C20H23N | DrugBank | [2160](https://pubchem.ncbi.nlm.nih.gov/compound/2160) | Jovanović_2015_PAGE, Koh_2019, Nielsen-Kudsk_1980, Ratajczak-Enselme_2015, SanchezDengra_2021, Tylutki_2018 |
-| nortriptyline | metabolite | 263.384 | C19H21N | PubChem | [4543](https://pubchem.ncbi.nlm.nih.gov/compound/4543) | Koh_2019 |
+| amitriptyline | parent | 277.403 | C20H23N | DrugBank | [2160](https://pubchem.ncbi.nlm.nih.gov/compound/2160) | Jovanović_2015_PAGE, Koh_2019, Nielsen-Kudsk_1980, Ratajczak-Enselme_2015, SanchezDengra_2021, Tylutki_2018, Vucicevic_2007_PAGE |
+| nortriptyline | metabolite | 263.384 | C19H21N | PubChem | [4543](https://pubchem.ncbi.nlm.nih.gov/compound/4543) | Koh_2019, Vucicevic_2007_PAGE |
 
 ## Start here
 
@@ -43,6 +43,7 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 | <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Nielsen-Kudsk_1980_reference](drugs/drug_amitriptyline/Amitriptyline_NielsenKudsk1980_reference.md) | — | 1-compartment (no model) | 3 | Nielsen-Kudsk F et al., Myocardial pharmacokinetics of amitript…, Acta pharmacologica et toxi… (1980) | [10.1111/j.1600-0773.1980.tb02445.x](https://doi.org/10.1111/j.1600-0773.1980.tb02445.x) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">sheep</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Ratajczak-Enselme_2015_epidural_50_mg](drugs/drug_amitriptyline/Amitriptyline_RatajczakEnselme2015_epidural_50_mg.md) | — | 1-compartment (no model) | 3 | Ratajczak-Enselme M et al., Population Pharmacokinetics of Amitript…, Regional anesthesia and pai… (2015) | [10.1097/AAP.0000000000000322](https://doi.org/10.1097/AAP.0000000000000322) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">sheep</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ intravenous_10_mg](drugs/drug_amitriptyline/Amitriptyline_RatajczakEnselme2015_intravenous_10_mg.md) | — | 1-compartment (no model) | 4 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Vucicevic_2007_PAGE_reference](drugs/drug_amitriptyline/Amitriptyline_Vucicevic2007_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | K. Vucicevic et al., Population Pharmacokinetic Modelling of…, PAGE (2007) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -171,13 +172,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:30 | 0:46 | 5/4/0 | 4/0/0 | 2/0/67 | 6,843/3,292 | einfracz / qwen3.8-27b | 24 | 39/0 | 7/17 | 0 |
+| 2026-12-08 09:34 | 0:03 | 5/5/0 | 4/0/0 | 2/0/67 | 2,468/138 | einfracz / qwen3.8-27b | 24 | 39/0 | 7/17 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 553 matched, 55 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 9  ·  extracted 1  ·  needs review 4  ·  rejected 4  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 10  ·  extracted 1  ·  needs review 4  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -186,9 +187,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jovanović_2015_PAGE.pdf` | Jovanović M et al., Nonlinear mixed effects modelling appro…, PAGE (2015) | popPK | 10 |  |  | The paper provides explicit numeric values for CL/F, V/F, and ka from a population pharmacokinetic model of amitriptyline in humans. |
+| `Ghahramani_1998_PAGE.pdf` | P. Ghahramani et al., Use of NONMEM to determine the influenc…, PAGE (1998) | popPK | 10 |  |  | The study describes a population pharmacokinetic model for amitriptyline using NONMEM, but the abstract contains no quantitative numeric parameter values (CL, V, ka, etc.). |
 
-<sub>queue written 2026-12-07 20:30 UTC</sub>
+<sub>queue written 2026-12-08 09:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -222,6 +223,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Dorian_1983 | not_relevant | 2 | 1 | The paper reports a descriptive pharmacokinetic/pharmacodynamic interaction study in five subjects using statistical comparisons and simple correlations, but does not develop or estimate parameters for a population pharmacodynamic model (e.g., Emax, indirect response). |
 | PGx | Dorian_1983 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between amitriptyline and ethanol, not a pharmacogenomic effect (gene variant) on PK/PD parameters. |
 | popPK | Fuhr_2024_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for amitriptyline (human), which is relevant, but the specific quantitative disposition parameter values (CL, V, etc.) are not explicitly listed in the provided evidence, only model performance metrics (MRD, GMFE). |
+| popPK | Ghahramani_1998_PAGE | relevant | 10 | 1 | The study describes a population pharmacokinetic model for amitriptyline using NONMEM, but the abstract contains no quantitative numeric parameter values (CL, V, ka, etc.). |
 | PGx | Gorbenko_2026 | not_relevant | 0 | 0 | This is a drug-drug interaction study (CBD-amitriptyline), not a pharmacogenomic effect of a gene variant on PK/PD parameters. |
 | popPK | Haufroid_2015 | irrelevant | 1 | 0 | The paper is a review of CYP2D6 polymorphisms in toxicology that uses amitriptyline as an example substrate but does not provide original quantitative population pharmacokinetic parameters (CL, V, ka, etc.). |
 | PGx | Haufroid_2015 | not_relevant | 2 | 0 | This is a review article discussing toxicology and adverse effects, and it does not provide specific quantitative pharmacokinetic or pharmacodynamic parameters or fitted effect sizes for amitriptyline. |
@@ -289,4 +291,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamitriptyline%5D&amp;body=Drug%3A%20amitriptyline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amitriptyline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 20:30 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:01 UTC</sub>

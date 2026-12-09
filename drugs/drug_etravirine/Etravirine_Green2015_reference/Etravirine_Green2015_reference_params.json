@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg oral (J05AG04)",
+ "model_id": "Etravirine_Green2015_reference",
+ "molar_masses": {
+  "C_central": 0.43527699999999997
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.1583333333333333e-05,
+  "F": 1.0,
+  "MM": 0.43527699999999997,
+  "Tlag": 0.0,
+  "VdPerKg": 0.013885714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "ka": 0.0003222222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 11063.6926102315
+ },
+ "reference_peaks": {
+  "C_central": 0.0003625514823457852
+ },
+ "stop_time": 345600.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 500 mg parenteral (J01MA12)",
+ "model_id": "Levofloxacin_Lee2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3613675
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.7222222222222225e-06,
+  "F": 1.0,
+  "MM": 0.3613675,
+  "VdPerKg": 0.00049,
+  "VdpPerKg": 0.0009671428571428573,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0005,
+  "k12": 2.0222222222222222e-05,
+  "k21": 2.0222222222222222e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662099
+ },
+ "reference_peaks": {
+  "C_central": 0.01202969166155417
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

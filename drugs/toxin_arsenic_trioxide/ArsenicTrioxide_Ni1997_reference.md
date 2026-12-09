@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The arsenic trioxide model was quarantined because clearance was not extracted, leaving a placeholder value, and the record relies on abstract-only statistics.
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Ni1997_reference" status="model_quarantined" stale="false" population="8 relapsed acute promyelocytic leukemia (APL) patients" measured-compound="Arsenic trioxide" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,13 +52,13 @@ Ni J, Chen G, Shen Z, Li X, Liu H, Huang Y et al. [Pharmacokinetics of intraveno
 
 ### Reviewer guidance
 
-**The arsenic trioxide model was quarantined because clearance was not extracted, leaving a placeholder value, and the record relies on abstract-only statistics.**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).**
 
-The record lists Cmax (0.94 mg/L) and terminal half-life (12.13 hrs) but omits clearance, so no explicit estimate was available for the model. A second reader reported a clearance of 1.43 and a time to peak of 4, contradicting the missing values in this record. Since only the abstract was read, these summary statistics stand in for a fitted model. Extracted — arsenic trioxide: Cmax 0.94 mg/L, t1/2α 0.89 hrs, t1/2β 12.1 hrs, V 3.83 L, AUC 7.25 mg x h/L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — arsenic trioxide: Cmax 0.94 mg/L, t1/2α 0.89 hrs, t1/2β 12.1 hrs, V 3.83 L, AUC 7.25 mg x h/L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Arsenic trioxide, the second reading arsenic trioxide (As2O3); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -146,7 +146,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.636 (7 of 11 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.636 | cross-check contradicted by a second reader: verdict disputed; agreement 0.636 (7 of 11 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">

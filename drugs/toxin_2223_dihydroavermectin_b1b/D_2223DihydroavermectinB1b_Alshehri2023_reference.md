@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000164, model 4.77e-05); the covariate scenarios were not simulated.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000164, model 7.13e-05); the covariate scenarios were not simulated.
 
 <div class="pk-model-meta" hidden drug="22,23-dihydroavermectin b1b" model-id="D_2223DihydroavermectinB1b_Alshehri2023_reference" status="needs_review" stale="false" population="Wuchereria bancrofti-infected and uninfected adults in Côte d&#39;Ivoire" measured-compound="ivermectin" parameterization="apparent" topology="2C"></div>
 
@@ -64,7 +64,7 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000164, model 4.77e-05); the covariate scenarios were not simulated.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000164, model 7.13e-05); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — 2223 dihydroavermectin b1b: CL/F 7.02 L/h, Q/F 9.11 L/h, V1/F 138 L, V2/F 424 L, tlag 0.75 h, D1 3.73 h, kabs 0.71 1/h.
 
@@ -162,13 +162,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=ivermectin) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=ivermectin) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.0001645 | 4.768e-05 | 0.2899 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 8.224e-05 | 4.768e-05 | 0.5797 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | pass | 5.894e-05 | 4.768e-05 | 0.8089 | ng/ml→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.0001645 | 7.133e-05 | 0.4337 | reported 164.47 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | pass | 8.224e-05 | 7.133e-05 | 0.8673 | reported 82.24 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | pass | 5.894e-05 | 7.133e-05 | 1.21 | reported 58.94 ng/ml→SI vs simulated kg/m3 |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -184,13 +185,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_modelica.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_modelica.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_fmi.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_matlab.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_matlab.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_matlab_simbio.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_sbml.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_cellml.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_sbml.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_cellml.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Alshehri2023_reference/D_2223DihydroavermectinB1b_Alshehri2023_reference_nlmixr2.zip" download>D_2223DihydroavermectinB1b_Alshehri2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -210,11 +211,12 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1.4e-05 | kg |
 | input | model | `Cl` | 1.95e-06 | m3/s |
 | input | model | `VdPerKg` | 0.001971 | m3/kg |
-| input | model | `k12` | 1.834e-05 | m3/s |
-| input | model | `k21` | 5.964e-06 | m3/s |
+| input | model | `VdpPerKg` | 0.006062 | m3/kg |
+| input | model | `k12` | 2.531e-06 | m3/s |
+| input | model | `k21` | 2.531e-06 | m3/s |
 | input | model | `ka` | 0.0001972 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

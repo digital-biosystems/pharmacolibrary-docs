@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 3.08, model 0.397); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="coagulation factor VIIa" model-id="CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un" status="needs_review" stale="false" population="healthy volunteers, haemophilia patients, liver surgery, cirrhosis, FVII deficiency, bleeding, trauma" measured-compound="recombinant activated factor VII" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,9 +56,9 @@ Klitgaard T, Nielsen TG. Overview of the human pharmacokinetics of recombinant a
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 3.08, model 0.397); x1_cross_check.**
 
-Extracted — coagulation factor viia: CL 70 ml kg−1 h−1, Vss 174 ml kg−1, t1/2z 2.37 h, V 40 mL kg−1.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — coagulation factor viia: CL 70 ml kg−1 h−1, Vss 174 ml kg−1, t1/2z 2.37 h, V 40 mL kg−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has recombinant activated factor VII, the second reading rFVIIa; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -228,7 +228,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.714 (5 of 7 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.714 | cross-check contradicted by a second reader: verdict disputed; agreement 0.714 (5 of 7 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | pass | 3.08 | 2.637 | 0.8562 | reported 3.08 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.08 | 0.397 | 0.1289 | reported 3.08 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -250,6 +250,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_coagulation_factor_viia/CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un/CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un_matlab_simbio.zip" download>CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_coagulation_factor_viia/CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un/CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un_sbml.zip" download>CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_coagulation_factor_viia/CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un/CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un_cellml.zip" download>CoagulationFactorViia_Klitgaard2008_noncirrhotic_patients_un_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

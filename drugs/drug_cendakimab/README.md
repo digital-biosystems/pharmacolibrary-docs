@@ -15,13 +15,15 @@ Cendakimab is a monoclonal antibody and interleukin inhibitor developed to treat
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states latent_dysphagia_days</sub> | [Du_2026_nlmixr2lib](drugs/drug_cendakimab/Cendakimab_Du2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Du S et al., Latent Variable Indirect Response Model…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70199](https://doi.org/10.1002/psp4.70199) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Du_2026_DD](drugs/drug_cendakimab/pd_Du_2026_DD.md) | Dysphagia Days ← CEN · indirect response — drug inhibits the production of Dysphagia Days | — | Du S et al., Latent Variable Indirect Response Model…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70199](https://doi.org/10.1002/psp4.70199) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Du_2026_DD](drugs/drug_cendakimab/pd_Du_2026_DD.md) | Dysphagia Days ← CEN · indirect response — drug inhibits the production of Dysphagia Days | — | Du S et al., Latent Variable Indirect Response Model…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70199](https://doi.org/10.1002/psp4.70199) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,13 +37,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:58 | 0:11 | 0/0/0 | 1/0/0 | 0/0/0 | 20,182/849 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-10-06 23:58 | 0:11 | 1/0/0 | 1/0/0 | 0/0/0 | 20,182/849 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -56,4 +58,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcendakimab%5D&amp;body=Drug%3A%20cendakimab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cendakimab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-06 23:58 UTC</sub>

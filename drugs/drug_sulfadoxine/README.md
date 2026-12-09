@@ -21,7 +21,7 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sulfadoxine | parent | 310.329 | C12H14N4O4S | DrugBank | [17134](https://pubchem.ncbi.nlm.nih.gov/compound/17134) | Corvaisier_2004, Trenque_2004, de_2017, de_2018 |
+| sulfadoxine | parent | 310.329 | C12H14N4O4S | DrugBank | [17134](https://pubchem.ncbi.nlm.nih.gov/compound/17134) | Corvaisier_2004, Karunajeewa_2009, Odongo_2015, Trenque_2004, de_2017, de_2018 |
 
 ## Start here
 
@@ -40,9 +40,13 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Corvaisier_2004_reference](drugs/drug_sulfadoxine/Sulfadoxine_Corvaisier2004_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Corvaisier S et al., Population pharmacokinetics of pyrimeth…, Antimicrobial agents and ch… (2004) | [10.1128/AAC.48.10.3794-3800.2004](https://doi.org/10.1128/AAC.48.10.3794-3800.2004) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_nasdox</sub> | [Karunajeewa_2009_nlmixr2lib](drugs/drug_sulfadoxine/Sulfadoxine_Karunajeewa2009_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Karunajeewa (2009) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_pyra, central_pyra, peripheral1_…</sub> | [Odongo_2015_nlmixr2lib_sulfadoxinepyrimethamine](drugs/drug_sulfadoxine/Sulfadoxine_Odongo2015_nlmixr2lib_sulfadoxinepyrimethamine.md) | — | nonlinear / manual (no model) | 0 | Odongo (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Trenque_2004_reference](drugs/drug_sulfadoxine/Sulfadoxine_Trenque2004_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Trenque T et al., Population pharmacokinetics of pyrimeth…, British journal of clinical… (2004) | [10.1111/j.1365-2125.2004.02077.x](https://doi.org/10.1111/j.1365-2125.2004.02077.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [de_2017_reference](drugs/drug_sulfadoxine/Sulfadoxine_de2017_reference.md) | ▶ model + simulator | 2-compartment, oral | 9 | de Kock M et al., Pharmacokinetics of Sulfadoxine and Pyr…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12181](https://doi.org/10.1002/psp4.12181) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_cmax</sub> | [de_2018_reference](drugs/drug_sulfadoxine/Sulfadoxine_de2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+1 cov.) | de Kock M et al., Population Pharmacokinetic Properties o…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.01370-17](https://doi.org/10.1128/AAC.01370-17) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_pyra, central_pyra, peripheral1_…</sub> | [de_2017_nlmixr2lib_sulfadoxinepyrimethamine](drugs/drug_sulfadoxine/Sulfadoxine_de2017_nlmixr2lib_sulfadoxinepyrimethamine.md) | — | nonlinear / manual (no model) | 0 | de Kock M et al., Pharmacokinetics of Sulfadoxine and Pyr…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12181](https://doi.org/10.1002/psp4.12181) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ reference](drugs/drug_sulfadoxine/Sulfadoxine_de2017_reference.md) | ▶ model + simulator | 2-compartment, oral | 9 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_pyra, central_pyra</sub> | [de_2018_nlmixr2lib_sulfadoxinepyrimethamine](drugs/drug_sulfadoxine/Sulfadoxine_de2018_nlmixr2lib_sulfadoxinepyrimethamine.md) | — | nonlinear / manual (no model) | 0 | de Kock M et al., Population Pharmacokinetic Properties o…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.01370-17](https://doi.org/10.1128/AAC.01370-17) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_cmax</sub> | [↳ reference](drugs/drug_sulfadoxine/Sulfadoxine_de2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+1 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -50,6 +54,15 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Del_1994_Plasmodium_falciparum_parasitaemia](drugs/drug_sulfadoxine/pd_Del_1994_Plasmodium_falciparum_parasitaemia.md) | Plasmodium falciparum parasitaemia ← sulfadoxine · inhibition effect | — | Del Nero L et al., Sensitivity to antimalarial drugs by Pl…, Parassitologia (1994) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Nour_2006_Plasmodium_falciparum_schizont_maturation](drugs/drug_sulfadoxine/pd_Nour_2006_Plasmodium_falciparum_schizont_maturation.md) | Plasmodium falciparum schizont maturation ← sulfadoxine/pyrimethamine · direct linear effect | — | Nour BY et al., In vitro study assessing the response o…, Saudi medical journal (2006) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sulfadoxine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `MAOB` inhibitor | DrugBank actor |
+| metabolism | platelet | `MAOB` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,24 +76,14 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:45 | 0:02 | 4/0/0 | 2/0/0 | 0/0/0 | 1,295/70 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 09:28 | 0:00 | 8/0/0 | 2/0/0 | 0/0/0 | 1,167/73 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 41 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 8  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `DeKock_2016_PAGE.pdf` | M de Kock et al., Pharmacokinetics of Sulfadoxine and Pyr…, PAGE (2016) | popPK | 8 |  |  | The paper describes a population PK model for sulfadoxine, but specific numeric parameter values (CL, V, Q) are not provided in the text, only percentage changes in clearance. |
-
-<sub>queue written 2026-12-07 19:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -93,6 +96,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Bell_2011 | not_relevant | 0 | 0 | The study investigates population pharmacokinetics and correlates drug levels with treatment failure, but does not report any genetic variants or pharmacogenomic effects. |
 | popPK | Benito_1995 | irrelevant | 0 | 0 | The study reports in vitro drug susceptibility (MIC/EC50) for Plasmodium falciparum, not pharmacokinetic disposition parameters for sulfadoxine. |
 | PGx | Benito_1995 | not_relevant | 0 | 0 | The paper reports in vitro drug susceptibility of Plasmodium falciparum isolates to sulfadoxine, not pharmacogenomic effects of human genetic variants on the drug's pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Corvaisier_1999_PAGE | irrelevant | 2 | 0 | The paper is a poster describing the design of a future study and cites adult literature for sulfadoxine half-life, but does not report any new quantitative pharmacokinetic parameters from the measured newborn cohort. |
 | PGx | Corvaisier_2004 | not_relevant | 0 | 0 | The study analyzes population pharmacokinetics of sulfadoxine in children with congenital toxoplasmosis but does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | DeKock_2016_PAGE | relevant | 8 | 2 | The paper describes a population PK model for sulfadoxine, but specific numeric parameter values (CL, V, Q) are not provided in the text, only percentage changes in clearance. |
 | popPK | DeKock_2017_PAGE | relevant | 10 | 0 | The paper describes a population PK model for sulfadoxine, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract evidence. |

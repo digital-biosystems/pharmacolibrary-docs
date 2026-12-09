@@ -235,13 +235,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=donepezil) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; topology_from_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.9 (9 of 10 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.9 | a second reader did not contradict the extraction |
 | T1_cmax | reference | skipped | 1.012 | 3.77e-05 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped |  | 3.77e-05 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 3.77e-05 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | skipped |  | 6.298 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | skipped |  | 6.298 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 6.172 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | skipped |  | 6.172 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 6.463 |  | the transcribed record carries no number for this value |
 
 <details class="legend">

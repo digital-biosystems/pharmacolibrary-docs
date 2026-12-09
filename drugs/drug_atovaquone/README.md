@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01A&quot;,&quot;href&quot;:&quot;atc/P01A.md&quot;},{&quot;label&quot;:&quot;atovaquone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atovaquone_McGready2003_reference&quot;,&quot;label&quot;:&quot;McGready_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atovaquone/Atovaquone_McGready2003_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atovaquone_Pfaffendorf2022_reference&quot;,&quot;label&quot;:&quot;Pfaffendorf_2022_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atovaquone/Atovaquone_Pfaffendorf2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atovaquone_McGready2003_reference&quot;,&quot;label&quot;:&quot;McGready_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atovaquone/Atovaquone_McGready2003_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # atovaquone
 
@@ -24,11 +24,17 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 | atovaquone | parent | 366.837 | C22H19ClO3 | DrugBank | [74989](https://pubchem.ncbi.nlm.nih.gov/compound/74989) | Hussein_1997, McGready_2003, Pfaffendorf_2022_PAGE |
 | cycloguanil | metabolite | — (mass units only) | — | — | — | — |
 
+## Start here
+
+> **Pfaffendorf_2022_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> infants to adults. [Run it in the simulator](drugs/drug_atovaquone/Atovaquone_Pfaffendorf2022_reference.md?tab=Simulation) · [record](drugs/drug_atovaquone/Atovaquone_Pfaffendorf2022_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pfaffendorf_2022_PAGE_reference](drugs/drug_atovaquone/Atovaquone_Pfaffendorf2022_reference.md) | — | 1-compartment (no model) | 4 | Christoph Pfaffendorf et al., Population pharmacokinetic model of ato…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Pfaffendorf_2022_PAGE_reference](drugs/drug_atovaquone/Atovaquone_Pfaffendorf2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Christoph Pfaffendorf et al., Population pharmacokinetic model of ato…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hussein_1997_reference](drugs/drug_atovaquone/Atovaquone_Hussein1997_reference.md) | — | 1-compartment (no model) | 0 | Hussein Z et al., Population pharmacokinetics of atovaquo…, Clinical pharmacology and t… (1997) | [10.1016/S0009-9236(97)90132-6](https://doi.org/10.1016/S0009-9236(97)90132-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [McGready_2003_reference](drugs/drug_atovaquone/Atovaquone_McGready2003_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | McGready R et al., The pharmacokinetics of atovaquone and…, European journal of clinica… (2003) | [10.1007/s00228-003-0652-9](https://doi.org/10.1007/s00228-003-0652-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Na-Bangchang_2005_reference](drugs/drug_atovaquone/Atovaquone_NaBangchang2005_reference.md) | — | parent + metabolite (no model) | 0 | Na-Bangchang K et al., The pharmacokinetics and pharmacodynami…, European journal of clinica… (2005) | [10.1007/s00228-005-0969-7](https://doi.org/10.1007/s00228-005-0969-7) |
@@ -43,6 +49,25 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Batiha_2019_RFU_4](drugs/drug_atovaquone/pd_Batiha_2019_RFU_4.md) | Growth inhibition of B. caballi (relative fluorescence units) ← atovaquone · inhibition effect | — | Batiha GE et al., Evaluation of the inhibitory effect of…, Tropical medicine and health (2019) | [10.1186/s41182-019-0171-8](https://doi.org/10.1186/s41182-019-0171-8) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Batiha_2019_RFU_5](drugs/drug_atovaquone/pd_Batiha_2019_RFU_5.md) | Growth inhibition of T. equi (relative fluorescence units) ← atovaquone · inhibition effect | — | Batiha GE et al., Evaluation of the inhibitory effect of…, Tropical medicine and health (2019) | [10.1186/s41182-019-0171-8](https://doi.org/10.1186/s41182-019-0171-8) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Smith_2023_ratiometric_lum](drugs/drug_atovaquone/pd_Smith_2023_ratiometric_lum.md) | ratiometric lum ← atovaquone · direct sigmoid Emax (Hill) effect | — | Smith D et al., A High-Throughput Amenable Dual Lucifer…, Analytical chemistry (2023) | [10.1021/acs.analchem.2c02174](https://doi.org/10.1021/acs.analchem.2c02174) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Terranova_2012_PAGE_Protozoa_load_and_fraction_or_infected_human_erythrocytes](drugs/drug_atovaquone/pd_Terranova_2012_PAGE_Protozoa_load_and_fraction_or_infected_h.md) | Protozoa load and fraction or infected human erythrocytes ← atovaquone · direct Emax (saturable) effect | — | N. Terranova et al., Modelling of protozoa dynamics and drug…, PAGE (2012) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=atovaquone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2C9` inhibitor, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DHODH (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,14 +81,24 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 15:46 | 0:00 | 1/3/0 | 6/0/0 | 0/0/0 | 1,451/86 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 04:07 | 0:01 | 1/3/0 | 7/0/0 | 0/0/0 | 1,055/82 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 31 matched, 17 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Cella_2009_PAGE_2.pdf` | Massimo Cella et al., Scaling of fixed-dose combinations in c…, PAGE (2009) | popPK | 6 |  |  | The paper describes a population pharmacokinetic study for atovaquone (subject drug) in humans, but the specific numeric parameter estimates are not present in the evidence; only the model structure (one-compartment) and qualitative conclusions are provided. |
+
+<sub>queue written 2026-12-08 04:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,6 +107,9 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 | popPK | Abla_2018_PAGE | irrelevant | 4 | 0 | The paper describes the development of a PBPK model for atovaquone but does not report specific quantitative disposition parameters (CL, V, etc.) in the provided text, and the numerical values are likely contained in the software model or supplementary materials not included here. |
 | popPK | Batiha_2019 | irrelevant | 0 | 0 | This is an in-vitro/in-vivo efficacy study of ivermectin against Babesia/Theileria; atovaquone is only a comparator drug with IC50 values, no PK disposition parameters. |
 | popPK | Butler_2024_PAGE_2 | irrelevant | 0 | 0 | The study uses pharmacokinetic properties to predict milk-to-plasma ratios (partitioning) rather than reporting systemic disposition parameters (CL, V, etc.) for atovaquone. |
+| popPK | Cella_2009_PAGE | irrelevant | 8 | 0 | The paper is a methodological analysis of dose scaling strategies for atovaquone, but it does not report specific numeric PK parameter values (CL, V, etc.) in the provided text. |
+| popPK | Cella_2009_PAGE_2 | relevant | 6 | 0 | The paper describes a population pharmacokinetic study for atovaquone (subject drug) in humans, but the specific numeric parameter estimates are not present in the evidence; only the model structure (one-compartment) and qualitative conclusions are provided. |
+| popPK | Cella_2011_PAGE | irrelevant | 0 | 0 | The study is a simulation of an adaptive trial design using historical adult data, and no specific quantitative PK parameter values (CL, V, etc.) for atovaquone are reported in the evidence. |
 | popPK | Cella_2012_2 | irrelevant | 2 | 0 | The provided evidence describes a model-based simulation study but does not contain any specific quantitative PK parameter values for atovaquone. |
 | PGx | Cella_2012_2 | not_relevant | 1 | 0 | The paper discusses population PK and covariates like ethnicity and body weight, but does not report specific gene variants or genotypes affecting PK/PD parameters. |
 | popPK | Cherkaoui-Rbati_2023 | irrelevant | 0 | 0 | The PK/PD model and parameters (CL, Q1, EC50) all pertain to DSM265, not atovaquone, which is only mentioned as a comparator prophylactic. |
@@ -92,6 +130,7 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 | PGx | Smith_2023 | not_relevant | 0 | 0 | The paper describes a cell-based assay for Toxoplasma gondii bradyzoite viability and does not investigate human pharmacogenomics or pharmacokinetics/pharmacodynamics. |
 | popPK | Stevens_2019 | irrelevant | 1 | 0 | The paper describes in vitro efficacy and mechanism of action in AML cell lines and xenograft models without reporting quantitative PK parameters for atovaquone. |
 | PGx | Stevens_2019 | not_relevant | 0 | 0 | The paper describes the pharmacodynamic mechanism of atovaquone in AML cells but does not report any pharmacogenomic effects (genetic variants) on its pharmacokinetics or pharmacodynamics. |
+| popPK | Terranova_2012_PAGE | relevant | 8 | 0 | The study reports a compartmental PK model for atovaquone in mice, but specific numeric parameter values (CL, V, etc.) are not provided in the text. |
 | popPK | Thapar_2003 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic analysis of antimalarial synergy, not a pharmacokinetic study, and reports no disposition parameters. |
 | PGx | Thapar_2003 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions in vitro, not the effect of a gene variant on PK/PD. |
 | popPK | Yang_2020 | irrelevant | 0 | 0 | The paper is an in vitro antiviral screening study reporting EC50 values, not a pharmacokinetic study, and provides no PK parameters for atovaquone. |

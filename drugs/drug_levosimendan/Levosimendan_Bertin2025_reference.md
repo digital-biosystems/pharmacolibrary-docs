@@ -1,5 +1,4 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01C&quot;,&quot;href&quot;:&quot;atc/C01C.md&quot;},{&quot;label&quot;:&quot;levosimendan&quot;,&quot;href&quot;:&quot;drugs/drug_levosimendan/&quot;},{&quot;label&quot;:&quot;Bertin_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levosimendan_Bertin2025_reference&quot;,&quot;label&quot;:&quot;Bertin_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosimendan/Levosimendan_Bertin2025_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Levosimendan_Bertin2025_reference&quot;,&quot;label&quot;:&quot;Bertin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosimendan/Levosimendan_Bertin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01C&quot;,&quot;href&quot;:&quot;atc/C01C.md&quot;},{&quot;label&quot;:&quot;levosimendan&quot;,&quot;href&quot;:&quot;drugs/drug_levosimendan/&quot;},{&quot;label&quot;:&quot;Bertin_2025_PAGE \u00b7 reference&quot;}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,42 +6,43 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.
+> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
 
-<div class="pk-model-meta" hidden drug="levosimendan" model-id="Levosimendan_Bertin2025_reference" status="needs_review" stale="false" population="critically ill children on ECMO" measured-compound="levosimendan" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="levosimendan" model-id="Levosimendan_Bertin2025_reference" status="needs_review" stale="false" population="critically ill adults and children on ECMO" measured-compound="levosimendan" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
-Bertin S, Haefliger D, Perez MH, Guidi M, Decosterd LA, Chanez V et al. Pharmacokinetics of levosimendan in critically Ill children on extracorporeal membrane oxygenation: a prospective observational study. Frontiers in pediatrics 13:1542417 (2025).
-  ·  DOI: [10.3389/fped.2025.1542417](https://doi.org/10.3389/fped.2025.1542417)
+Stéphane Bertin, Monia Guidi, David Haefliger, Paul Thoueille, Carine Bardinet, Prof Laurent Arthur Decosterd et al. Population pharmacokinetics of levosimendan and its metabolites OR-1855 and OR-1896 in critically ill adults and children on ECMO. PAGE 33 (2025) (2025).
 
 ## Population and dosing
 
-**Population:** review reference.
+**Population:** critically ill adults and children on ECMO · condition critically ill on ECMO · age group mixed.
 
 ## Model
 
-**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
+**Structure:** 2-compartment general linear model (non-mammillary edges) — template `PK_General_Linear`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference.svg" alt="Levosimendan_Bertin2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Parameters:** 6 extracted.  
+**Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_levosimendan v_levosimendan"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_levosimendan v1_levosimendan v2_levosimendan q_levosimendan ktr_levosimendan kabs_levosimendan"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| total CL | CL | 5.99 | ml/min/kg |
-| Vd | V | 1.48 | L/kg |
+| CL | CL | 13.9 | L/h |
+| V1 | V1 | 15.9 | L |
+| V2 | V2 | 5.75 | L |
+| inter-compartmental clearance | Q | 0.5 | L/h |
+| ktransit | ktr | 0.013 | h-1 |
+| kM2 | kabs | 0.072 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.625). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.818). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Bertin S, Haefliger D, Perez MH, Guidi M, Decosterd LA, Chanez V et al. Pharmaco
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.**
+**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
-Extracted — levosimendan: CL 5.99 ml/min/kg, V 1.48 L/kg.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levosimendan: CL 13.9 L/h, V1 15.9 L, V2 5.75 L, Q 0.5 L/h, ktr 0.013 h-1, kabs 0.072 h-1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q31: this record has 0.82, the second reading none; it also differs on 5 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has levosimendan → or-1855 (metabolism); or-1855 → or-1896 (metabolism); or-1896 → or-1855 (interconversion), the second reading none; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -64,8 +64,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| total CL | `Q22` · CL | 5.99 | ml/min/kg | 6.988e-06 | m3/s | L/h | review (0.7) | Bertin_2025:review |
-| Vd | `Q61` · V | 1.48 | L/kg | 0.1036 | m3 | L | review (0.7) | Bertin_2025:review |
+| CL | `Q22` · CL | 13.9 | L/h | 3.861e-06 | m3/s | l/h | exact (1) | Bertin_2025_PAGE:abstract |
+| V1 | `Q63` · V1 | 15.9 | L | 0.0159 | m3 | l | exact (1) | Bertin_2025_PAGE:abstract |
+| V2 | `Q64` · V2 | 5.75 | L | 0.00575 | m3 | l | exact (1) | Bertin_2025_PAGE:abstract |
+| inter-compartmental clearance | `Q30` · Q | 0.5 | L/h | 1.389e-07 | m3/s | l/h | llm_confirmed (0.6) | Bertin_2025_PAGE:abstract |
+| ktransit | `Q306` · ktr | 0.013 | h-1 | 3.611e-06 | 1/s | 1/h | llm (0.6) | Bertin_2025_PAGE:abstract |
+| kM2 | `Q49` · kabs | 0.072 | h-1 | 2e-05 | 1/s | 1/h | llm (0.6) | Bertin_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -74,29 +78,37 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['F', 'Tlag']
+
 **Interpretation flags:**
-- built from REVIEW reference values (Bertin_2025) — secondary source
-- volume reported by review
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL); Q63 (V1); Q64 (V2); Q30 (inter-compartmental clearance)
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=levosimendan
+- topology: 3 first-order transfer(s) across 3 compounds → general_linear
+- template fit: none — a metabolite is formed from another metabolite (a chain)
+- row roles (LLM): model_class=compartmental; 6/6 row label(s) assigned, 4 linked by role; re-tagged levosimendan→parent ×5
+- molar mass: none of 1 PubChem candidate(s) is 'OR-1855' (LLM) — left in mass units
+- molar mass: none found for 'OR-1855' — its concentrations stay mass-only
+- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+
+**Extraction notes:**
+- no GROBID TEI available — transcribed from abstract in Bertin_2025_PAGE_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.625 (10/16 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.818 (9/11 fields) | 2 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q310]` |  | 48 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q31]` | 0.82 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q336]` |  | 0.05 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q356]` |  | 100 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q45]` |  | 5 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q47]` | 0.27 |  | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['levosimendan', 'or-1855', 'metabolism'], ['or-1855', 'or-1896', 'metabolism'], ['or-1896', 'or-1855', 'interconversion']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[km2].parameter_id` | Q49 | Q51 | mismatch |
 
 </details>
 
@@ -110,15 +122,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Bertin_2025:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Bertin_2025:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.99 | ['Bertin_2025:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Bertin_2025_PAGE:abstract'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Bertin_2025_PAGE:abstract'] |
+| C5_dimension_Q306 | pass | 1 / [time] |  | ['Bertin_2025_PAGE:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bertin_2025_PAGE:abstract'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Bertin_2025_PAGE:abstract'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Bertin_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 13.9 | ['Bertin_2025_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 25.2 L/h | ['Bertin_2025:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 104 L | ['Bertin_2025:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 13.9 L/h | ['Bertin_2025_PAGE:abstract'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 15.9 L | ['Bertin_2025_PAGE:abstract'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 5.75 L | ['Bertin_2025_PAGE:abstract'] |
 
 **Reviewer per-scenario checks:**
 
@@ -126,11 +143,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=levosimendan) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | pass |  | verdict partial; agreement 0.625 (10 of 16 compared fields agree, 6 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.625 | a second reader did not contradict the extraction |
+| T3_output_variable | pass | C_central (measured=levosimendan) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
+| T3_topology_template | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.818 (9 of 11 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.818 | cross-check contradicted by a second reader: verdict disputed; agreement 0.818 (9 of 11 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -146,43 +164,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_modelica.zip" download>Levosimendan_Bertin2025_reference_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_fmi.zip" download>Levosimendan_Bertin2025_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_matlab.zip" download>Levosimendan_Bertin2025_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_matlab_simbio.zip" download>Levosimendan_Bertin2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_sbml.zip" download>Levosimendan_Bertin2025_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_cellml.zip" download>Levosimendan_Bertin2025_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_modelica.zip" download>Levosimendan_Bertin2025_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_fmi.zip" download>Levosimendan_Bertin2025_reference_fmi.zip</a> <span class="pk-size">(1.2 MB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_matlab.zip" download>Levosimendan_Bertin2025_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_matlab_simbio.zip" download>Levosimendan_Bertin2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_sbml.zip" download>Levosimendan_Bertin2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_cellml.zip" download>Levosimendan_Bertin2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_nlmixr2.zip" download>Levosimendan_Bertin2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.2803 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1.1e-05 | kg |
-| input | model | `Cl` | 6.988e-06 | m3/s |
-| input | model | `VdPerKg` | 0.00148 | m3/kg |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
 ## How to cite
 
-**Source paper** (the parameters are its): Bertin S, Haefliger D, Perez MH, Guidi M, Decosterd LA, Chanez V et al. Pharmacokinetics of levosimendan in critically Ill children on extracorporeal membrane oxygenation: a prospective observational study. Frontiers in pediatrics 13:1542417 (2025). [doi:10.3389/fped.2025.1542417](https://doi.org/10.3389/fped.2025.1542417)
+**Source paper** (the parameters are its): Stéphane Bertin, Monia Guidi, David Haefliger, Paul Thoueille, Carine Bardinet, Prof Laurent Arthur Decosterd et al. Population pharmacokinetics of levosimendan and its metabolites OR-1855 and OR-1896 in critically ill adults and children on ECMO. PAGE 33 (2025) (2025).
 
 **This record:** Pharmacolibrary, model `Levosimendan_Bertin2025_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_levosimendan/Levosimendan_Bertin2025_reference>
 
@@ -191,7 +187,6 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Levosimendan_Bertin2025_reference}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_levosimendan/Levosimendan_Bertin2025_reference},
-  note   = {Parameters from doi:10.3389/fped.2025.1542417},
 }
 ```
 
@@ -199,14 +194,10 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 11 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 11 mg parenteral (C01CX08) (defined daily dose)._
-
-<dbs-fmusim paramsurl="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_levosimendan/Levosimendan_Bertin2025_reference/Levosimendan_Bertin2025_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Levosimendan_Bertin2025_reference_params.json` · controls `Levosimendan_Bertin2025_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no shared WebAssembly template. The **Models** tab provides the record-specific FMI archive._
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevosimendan%5D%20Levosimendan_Bertin2025_reference&amp;body=Drug%3A%20levosimendan%0ARecord%3A%20Levosimendan_Bertin2025_reference%0APaper%3A%20Bertin_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levosimendan%2FLevosimendan_Bertin2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 09:35 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevosimendan%5D%20Levosimendan_Bertin2025_reference&amp;body=Drug%3A%20levosimendan%0ARecord%3A%20Levosimendan_Bertin2025_reference%0APaper%3A%20Bertin_2025_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levosimendan%2FLevosimendan_Bertin2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 02:43 UTC</sub>

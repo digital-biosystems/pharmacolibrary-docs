@@ -21,7 +21,7 @@ Vinorelbine is a vinca alkaloid chemotherapy agent used to treat breast cancer, 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| vinorelbine | parent | 778.947 | C45H54N4O8 | DrugBank | [44424639](https://pubchem.ncbi.nlm.nih.gov/compound/44424639) | Gauvin_2002, Levêque_1996, Nguyen_2002, Puisset_2005, Pétain_2019, Variol_2002 |
+| vinorelbine | parent | 778.947 | C45H54N4O8 | DrugBank | [44424639](https://pubchem.ncbi.nlm.nih.gov/compound/44424639) | Gauvin_2002, Levêque_1996, Nguyen_1998_PAGE, Nguyen_2002, Puisset_2005, Pétain_2019, Variol_2002 |
 
 ## Start here
 
@@ -45,6 +45,7 @@ Vinorelbine is a vinca alkaloid chemotherapy agent used to treat breast cancer, 
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27, Q22 — no SI value to build from</sub> | [Pétain_2019_intravenous_vinorelbine](drugs/drug_vinorelbine/Vinorelbine_Ptain2019_intravenous_vinorelbine.md) | — | 1-compartment (no model) | 2 | Pétain A et al., Effect of ethnicity on vinorelbine phar…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03872-9](https://doi.org/10.1007/s00280-019-03872-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27, Q22 — no SI value to build from</sub> | [↳ oral_vinorelbine](drugs/drug_vinorelbine/Vinorelbine_Ptain2019_oral_vinorelbine.md) | — | 1-compartment (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Deporte-Fety_2004_reference](drugs/drug_vinorelbine/Vinorelbine_DeporteFety2004_reference.md) | — | 1-compartment (no model) | 0 | Deporte-Fety R et al., Population pharmacokinetics of short in…, Cancer chemotherapy and pha… (2004) | [10.1007/s00280-003-0729-2](https://doi.org/10.1007/s00280-003-0729-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nguyen_1998_PAGE_reference](drugs/drug_vinorelbine/Vinorelbine_Nguyen1998_reference.md) | — | 1-compartment (no model) | 0 | L.Nguyen et al., Population pharmacokinetics of Navelbin…, PAGE (1998) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nguyen_2002_reference](drugs/drug_vinorelbine/Vinorelbine_Nguyen2002_reference.md) | — | 1-compartment (no model) | 0 | Nguyen L et al., Population pharmacokinetics model and l…, British journal of clinical… (2002) | [10.1046/j.1365-2125.2002.01581.x](https://doi.org/10.1046/j.1365-2125.2002.01581.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Variol_2002_reference](drugs/drug_vinorelbine/Vinorelbine_Variol2002_reference.md) | — | 1-compartment (no model) | 1 | Variol P et al., A simultaneous oral/intravenous populat…, European journal of clinica… (2002) | [10.1007/s00228-002-0506-x](https://doi.org/10.1007/s00228-002-0506-x) |
 
@@ -62,6 +63,22 @@ Vinorelbine is a vinca alkaloid chemotherapy agent used to treat breast cancer, 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vinorelbine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2D6` inhibitor, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: BCL2 (downregulator), MAP4 (modulator), MAPK1 (activator), TP53 (unknown), TTN (unknown), TUBB (inhibitor), TUBB (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -74,27 +91,28 @@ Vinorelbine is a vinca alkaloid chemotherapy agent used to treat breast cancer, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:23 | 0:03 | 5/3/0 | 0/0/0 | 0/0/2 | 4,308/157 | einfracz / qwen3.8-27b | 9 | 4/5 | 7/2 | 0 |
+| 2026-12-08 09:40 | 0:49 | 5/4/0 | 0/0/0 | 0/0/2 | 19,404/6,587 | einfracz / qwen3.8-27b | 9 | 4/5 | 7/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 122 matched, 56 returned
-- **screened:** 9  ·  **relevant:** 8
-- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
+- **screened:** 10  ·  **relevant:** 9
+- **records:** 9  ·  extracted 0  ·  needs review 5  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Nguyen_1998_PAGE.pdf` | L.Nguyen et al., Population pharmacokinetics of Navelbin…, PAGE (1998) | popPK | 10 |  |  | The paper reports a population PK model for vinorelbine in humans with explicit numeric values for clearance equations and variance parameters. |
 | `Ferrero_2002.pdf` | Ferrero JM et al., The raltitrexed-vinorelbine combination…, Cancer chemotherapy and pha… (2002) | pd | 5 | [10.1007/s00280-002-0519-2](https://doi.org/10.1007/s00280-002-0519-2) | [12451472](https://www.ncbi.nlm.nih.gov/pubmed/12451472) | metadata signals extractable PD data (Emax) |
 | `Tan_2008.pdf` | Tan SH et al., Pharmacogenetics in breast cancer thera…, Clinical cancer research :… (2008) | pgx | 8 | [10.1158/1078-0432.CCR-08-0993](https://doi.org/10.1158/1078-0432.CCR-08-0993) | [19088019](https://www.ncbi.nlm.nih.gov/pubmed/19088019) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 | `Wong_2006.pdf` | Wong M et al., Predictors of vinorelbine pharmacokinet…, Journal of clinical oncolog… (2006) | pgx | 8 | [10.1200/JCO.2005.02.1295](https://doi.org/10.1200/JCO.2005.02.1295) | [16651648](https://www.ncbi.nlm.nih.gov/pubmed/16651648) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 | `Topletz_2013.pdf` | Topletz AR et al., The relative contributions of CYP3A4 an…, Drug metabolism and disposi… (2013) | pgx | 7 | [10.1124/dmd.113.051094](https://doi.org/10.1124/dmd.113.051094) | [23780963](https://www.ncbi.nlm.nih.gov/pubmed/23780963) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-11-24 06:23 UTC</sub>
+<sub>queue written 2026-12-08 09:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -142,6 +160,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Mamot_2005 | not_relevant | 0 | 0 | The paper reports on the efficacy of a targeted delivery vehicle (immunoliposomes) for vinorelbine but does not investigate the impact of genetic variants on pharmacokinetics or pharmacodynamics. |
 | popPK | Michaelis_2016 | irrelevant | 0 | 0 | The study investigates the effect of pirinixic acid derivatives on ABCB1-mediated transport of vinorelbine in vitro, rather than reporting pharmacokinetic disposition parameters for vinorelbine. |
 | PGx | Michaelis_2016 | not_relevant | 0 | 0 | The paper investigates the effect of pirinixic acid derivatives on ABCB1 transporters and does not report pharmacogenomic effects (gene variants) on the PK/PD of vinorelbine. |
+| popPK | NGUYEN_2001_PAGE | irrelevant | 6 | 3 | The study primarily focuses on the novel drug vinflunine, using vinorelbine only as a retrospective comparator to validate a scaling method; while allometric coefficients and some observed human clearance values for vinorelbine are provided, it is not a primary pharmacokinetic study of vinorelbine. |
 | PGx | Nguyen_2002 | not_relevant | 0 | 0 | The paper describes a population pharmacokinetic model based on clinical covariates (BSA, weight, etc.) and does not investigate any genetic variants or pharmacogenomic factors. |
 | popPK | Osawa_2009 | irrelevant | 0 | 0 | The paper is a review on pharmacogenetics and gene polymorphisms in NSCLC treatment, mentioning vinorelbine only as a chemotherapy agent without providing any pharmacokinetic data. |
 | PGx | Osawa_2009 | not_relevant | 0 | 0 | The paper mentions vinorelbine only in the context of standard combination therapy regimens and discusses pharmacogenomics for irinotecan, platinum agents, and EGFR inhibitors, but does not report any genetic effects on vinorelbine PK or PD. |
@@ -182,4 +201,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvinorelbine%5D&amp;body=Drug%3A%20vinorelbine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vinorelbine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 06:22 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 09:39 UTC</sub>

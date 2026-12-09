@@ -61,7 +61,7 @@ Indocyanine green is a diagnostic agent used to evaluate cardiac output, hepatic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:12 | 0:01 | 1/14/0 | 1/0/0 | 0/0/0 | 1,222/71 | einfracz / qwen3.8-27b | 52 | 3/47 | 51/1 | 0 |
+| 2026-12-08 09:51 | 0:01 | 1/14/0 | 1/0/0 | 0/0/0 | 877/74 | einfracz / qwen3.8-27b | 52 | 3/47 | 51/1 | 0 |
 
 ## Coverage
 
@@ -69,16 +69,6 @@ Indocyanine green is a diagnostic agent used to evaluate cardiac output, hepatic
 - **screened:** 12  ·  **relevant:** 11
 - **records:** 15  ·  extracted 0  ·  needs review 1  ·  rejected 14  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Sherer_2015_ACoP.pdf` | Eric A. Sherer et al., Real-Time Pharmacokinetic Analysis (2015) | popPK | 8 |  |  | The paper describes a population pharmacokinetic model for indocyanine green in mice, but specific numeric parameter values (CL, V, etc.) are not reported in the provided text. |
-
-<sub>queue written 2026-12-07 22:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -250,6 +240,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Sasaki_1995 | not_relevant | 0 | 0 | The study focuses on the pharmacokinetics and pharmacodynamics of CPT-11/SN-38 and does not report the pharmacogenomics of indocyanine green. |
 | popPK | Sathirakul_1994 | irrelevant | 2 | 1 | The study focuses on biliary transport mechanisms and interaction with other compounds, reporting inhibition constants (IC50) and saturation concentrations rather than standard population pharmacokinetic parameters (CL, V, t1/2) for ICG as the primary subject. |
 | PGx | Sathirakul_1994 | not_relevant | 0 | 0 | The paper describes transporter interactions and mechanisms for indocyanine green but does not report any genetic variants or pharmacogenomic effects. |
+| popPK | Schoemaker_1996_PAGE | irrelevant | 2 | 0 | ICG is used as a probe to assess liver blood flow and clearance, and no specific quantitative PK parameter values (CL, V, t1/2) for ICG are provided in the evidence. |
 | popPK | Seow_1981 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of chlormethiazole, and indocyanine green is only mentioned as a comparator for clearance. |
 | PGx | Seow_1981 | not_relevant | 0 | 0 | The paper studies the pharmacokinetics of chlormethiazole in healthy volunteers and only mentions indocyanine green for comparison of clearance, without reporting any genetic variants or pharmacogenomic effects. |
 | popPK | Sherer_2015_ACoP | relevant | 8 | 2 | The paper describes a population pharmacokinetic model for indocyanine green in mice, but specific numeric parameter values (CL, V, etc.) are not reported in the provided text. |

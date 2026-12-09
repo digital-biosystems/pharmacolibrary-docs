@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit h-1 (1 / [time]) vs [length] ** 3 / [mass] / [time].
 
 <div class="pk-model-meta" hidden drug="proguanil" model-id="Proguanil_Pfaffendorf2023_reference" status="rejected" stale="false" population="infants to adults with uncomplicated malaria" measured-compound="proguanil" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -56,9 +56,13 @@ Christoph Pfaffendorf, Johannes Mischlinger, Michael Ramharter, Sebastian G. Wic
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit h-1 (1 / [time]) vs [length] ** 3 / [mass] / [time].**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — proguanil: CL 35.9 L/h, V1 422 L, V2 361 L, Q 27.5 L/h, CLint 0.0286 h-1, t1/2ka 0.576; cycloguanil: kfm 0.462 1/h, CL 36.2 L/h, V 95.8 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has proguanil → cycloguanil (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

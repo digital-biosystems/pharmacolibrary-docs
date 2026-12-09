@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;natalizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Natalizumab_Kandadi2016_reference&quot;,&quot;label&quot;:&quot;Kandadi_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/Natalizumab_Kandadi2016_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kandadi_2016_PAGE_4_integrin_saturation&quot;,&quot;label&quot;:&quot;Kandadi_2016_PAGE \u00b7 \u03b14 integrin saturation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/pd_Kandadi_2016_PAGE_4_integrin_saturation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # natalizumab
 
@@ -13,27 +14,46 @@ Natalizumab is a humanized monoclonal antibody used to manage multiple sclerosis
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q386119](https://www.wikidata.org/wiki/Q386119), [Wikipedia](https://en.wikipedia.org/wiki/Natalizumab?oldid=1378637570) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Kandadi_2016_PAGE_reference** — <span class="pk-badge pk-badge--green">Reproduces paper</span> patients with multiple sclerosis. [Run it in the simulator](drugs/drug_natalizumab/Natalizumab_Kandadi2016_reference.md?tab=Simulation) · [record](drugs/drug_natalizumab/Natalizumab_Kandadi2016_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kandadi_2016_PAGE_reference](drugs/drug_natalizumab/Natalizumab_Kandadi2016_reference.md) | — | 1-compartment (no model) | 3 | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [van_2025_reference](drugs/drug_natalizumab/Natalizumab_van2025_reference.md) | — | 2-compartment (no model) | 6 (+2 cov.) | van den Berg SPH et al., Pharmacokinetic Model-Informed Precisio…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70014](https://doi.org/10.1002/psp4.70014) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Kandadi_2016_PAGE_reference](drugs/drug_natalizumab/Natalizumab_Kandadi2016_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Chang_2021_nlmixr2lib_cel](drugs/drug_natalizumab/Natalizumab_Chang2021_nlmixr2lib_cel.md) | — | nonlinear / manual (no model) | 0 | Chang I et al., Modeling the Efficacy of Natalizumab in…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1737](https://doi.org/10.1002/jcph.1737) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_cel_count](drugs/drug_natalizumab/Natalizumab_Chang2021_nlmixr2lib_cel_count.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_relapse](drugs/drug_natalizumab/Natalizumab_Chang2021_nlmixr2lib_relapse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [van_2025_nlmixr2lib](drugs/drug_natalizumab/Natalizumab_van2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | van den Berg SPH et al., Pharmacokinetic Model-Informed Precisio…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70014](https://doi.org/10.1002/psp4.70014) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_natalizumab/Natalizumab_van2025_reference.md) | — | 2-compartment (no model) | 6 (+2 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kandadi_2016_PAGE_4_integrin_saturation](drugs/drug_natalizumab/pd_Kandadi_2016_PAGE_4_integrin_saturation.md) | α4 integrin saturation ← natalizumab · direct sigmoid Emax (Hill) effect | — | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Muralidharan_2017_alpha_4_integrin_saturation](drugs/drug_natalizumab/pd_Muralidharan_2017_alpha_4_integrin_saturation.md) | alpha-4 integrin saturation ← natalizumab · direct sigmoid Emax (Hill) effect | — | Muralidharan KK et al., Population Pharmacokinetics and Target…, Journal of clinical pharmac… (2017) | [10.1002/jcph.894](https://doi.org/10.1002/jcph.894) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Serra_2021_RO](drugs/drug_natalizumab/pd_Serra_2021_RO.md) | occupancy of α4-integrin receptor ← natalizumab · direct linear effect | — | Serra López-Matencio JM et al., Evaluation of Natalizumab Pharmacokinet…, Frontiers in neurology (2021) | [10.3389/fneur.2021.716548](https://doi.org/10.3389/fneur.2021.716548) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Hanf_2014_Cytotoxicity](drugs/drug_natalizumab/pd_Hanf_2014_Cytotoxicity.md) | Cytotoxicity biomarker turnover ← endogenous kinetics | — | Hanf KJ et al., Antibody humanization by redesign of co…, Methods (San Diego, Calif.) (2014) | [10.1016/j.ymeth.2013.06.024](https://doi.org/10.1016/j.ymeth.2013.06.024) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Kandadi_2016_PAGE_4_integrin_saturation](drugs/drug_natalizumab/pd_Kandadi_2016_PAGE_4_integrin_saturation.md) | α4 integrin saturation ← natalizumab · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Wessels_2023_CD19_cell_counts](drugs/drug_natalizumab/pd_Wessels_2023_CD19_cell_counts.md) | CD19+ cell counts biomarker turnover ← natilizumab | — | Wessels H et al., Pharmacokinetic and pharmacodynamic sim…, Expert opinion on biologica… (2023) | [10.1080/14712598.2023.2290530](https://doi.org/10.1080/14712598.2023.2290530) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Wessels_2023_CD34_cells](drugs/drug_natalizumab/pd_Wessels_2023_CD34_cells.md) | CD34+ cells biomarker turnover ← natilizumab | — | Wessels H et al., Pharmacokinetic and pharmacodynamic sim…, Expert opinion on biologica… (2023) | [10.1080/14712598.2023.2290530](https://doi.org/10.1080/14712598.2023.2290530) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Wessels_2023_percentage_4_integrin_receptor_saturation](drugs/drug_natalizumab/pd_Wessels_2023_percentage_4_integrin_receptor_saturation.md) | percentage α4-integrin receptor saturation biomarker turnover ← natilizumab | — | Wessels H et al., Pharmacokinetic and pharmacodynamic sim…, Expert opinion on biologica… (2023) | [10.1080/14712598.2023.2290530](https://doi.org/10.1080/14712598.2023.2290530) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Wessels_2023_sMAdCAM_1](drugs/drug_natalizumab/pd_Wessels_2023_sMAdCAM_1.md) | sMAdCAM-1 biomarker turnover ← natilizumab | — | Wessels H et al., Pharmacokinetic and pharmacodynamic sim…, Expert opinion on biologica… (2023) | [10.1080/14712598.2023.2290530](https://doi.org/10.1080/14712598.2023.2290530) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Wessels_2023_sVCAM_1](drugs/drug_natalizumab/pd_Wessels_2023_sVCAM_1.md) | sVCAM-1 biomarker turnover ← natilizumab | — | Wessels H et al., Pharmacokinetic and pharmacodynamic sim…, Expert opinion on biologica… (2023) | [10.1080/14712598.2023.2290530](https://doi.org/10.1080/14712598.2023.2290530) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhovtis_2020_4_integrin](drugs/drug_natalizumab/pd_Zhovtis_2020_4_integrin.md) | α4-integrin receptor saturation biomarker turnover ← natalizumab | — | Zhovtis Ryerson L et al., Pharmacodynamics of natalizumab extende…, Neurology(R) neuroimmunolog… (2020) | [10.1212/NXI.0000000000000672](https://doi.org/10.1212/NXI.0000000000000672) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=natalizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: FCGR1A (target), FCGR3B (target), ICAM1 (target), ITGA4 (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +67,13 @@ Natalizumab is a humanized monoclonal antibody used to manage multiple sclerosis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:22 | 0:47 | 1/1/0 | 10/0/0 | 0/0/0 | 23,783/5,721 | einfracz / qwen3.8-27b | 47 | 9/25 | 46/1 | 0 |
+| 2026-12-08 02:39 | 0:02 | 5/1/0 | 10/0/0 | 0/0/0 | 2,625/34 | einfracz / qwen3.8-27b | 47 | 9/25 | 46/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 140 matched, 100 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 6  ·  extracted 1  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

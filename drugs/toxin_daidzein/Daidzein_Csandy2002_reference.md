@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Daidzein record lacks kinetic quantities like clearance, using only a tissue partition coefficient of 1.4.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Csandy2002_reference" status="rejected" stale="false" population="human tissues and serum" measured-compound="Daidzein" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,11 +49,11 @@ Csanády GA, Oberste-Frielinghaus HR, Semder B, Baur C, Schneider KT, Filser JG.
 
 ### Reviewer guidance
 
-**Daidzein record lacks kinetic quantities like clearance, using only a tissue partition coefficient of 1.4.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The record derives solely from the paper's abstract, so summary statistics substitute for a fitted model. It specifies a partition coefficient of 1.4 for daidzein in non-adipose tissues. No rate constants, volumes, or clearance values are provided to describe the drug's elimination. Extracted — daidzein: Kp 1.4 BA.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — daidzein: Kp 1.4 BA.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

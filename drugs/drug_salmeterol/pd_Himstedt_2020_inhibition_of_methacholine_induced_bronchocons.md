@@ -54,7 +54,7 @@ Himstedt A et al., Towards a Quantitative Mechanistic Unde…, Pharmaceutics (20
 |---|---|---|
 | E0 | 0 | — |
 | Emax | -100 % | -1 1 |
-| EC50 | 0.0271 nM | — |
+| EC50 | 0.0271 nM | 2.71e-08 mol/m3 |
 | gamma | 1 | — |
 
 Closed-form check points (response, SI): `at_0` = 0, `at_EC50` = -0.5, `at_inf` = -1
@@ -63,7 +63,6 @@ Deviations:
 
 - `defaulted_parameters` — E0, gamma
 - `pd_binding_imax_as_negative_emax` — Imax (Q323) enters SigmoidEmaxSweep as −Emax
-- `pd_binding_exposure_unit_unresolved` — 'nM' — the x axis is in the paper's unit, not SI
 
 ## Review
 
@@ -81,7 +80,6 @@ Verdict <span class="pk-badge pk-badge--orange">Needs review</span> · route to 
 Advisory:
 
 - defaulted: E0 — a row the paper has and the record lacks
-- exposure unit not resolved to SI — the x axis is in the paper's unit
 
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
@@ -117,10 +115,11 @@ Primary extraction: `ollama:glm-5.3-flash`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_modelica.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_fmi.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_fmi.zip</a> <span class="pk-size">(4.7 kB)</span><br><a href="models/fmu/PD_SigmoidEmaxSweep.fmu" download>PD_SigmoidEmaxSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_matlab.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_matlab.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_sbml.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_cellml.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_cellml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce/Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_cellml.zip" download>Salmeterol_Himstedt2020_PD_inhibition_of_methacholine_induce_cellml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_SigmoidEmaxSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -134,9 +133,9 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | model | `E0` | 0 |  |
-| input | model | `EC50` | 0.0271 |  |
+| input | model | `EC50` | 2.71e-08 |  |
 | input | model | `Emax` | -1 |  |
-| input | model | `exposure_per_s` | 1 |  |
+| input | model | `exposure_per_s` | 1e-06 |  |
 | input | model | `gamma` | 1 |  |
 | output | concentration | `response` |  | kg/m3 |
 

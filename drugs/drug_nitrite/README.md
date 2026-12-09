@@ -21,12 +21,13 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| nitrite | parent | 46.0055 | NO2 | DrugBank | [946](https://pubchem.ncbi.nlm.nih.gov/compound/946) | Ahmed_2014_ACoP_2 |
+| nitrite | parent | 46.0055 | NO2 | DrugBank | [946](https://pubchem.ncbi.nlm.nih.gov/compound/946) | Ahmed_2014_ACoP_2, VegaVilla_2013 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states nitrite_p, nitrite_r, nitrate_p, nitra…</sub> | [VegaVilla_2013_nlmixr2lib_sodium_qsp](drugs/drug_nitrite/Nitrite_VegaVilla2013_nlmixr2lib_sodium_qsp.md) | — | nonlinear / manual (no model) | 0 | VegaVilla (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Ahmed_2014_ACoP_2_reference](drugs/drug_nitrite/Nitrite_Ahmed2014_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Mariam Ahmed et al., Population PK/PD Modeling of Dietary Ni… (2014) | — |
 
 ## Pharmacodynamics (PD)
@@ -49,13 +50,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:50 | 3:17 | 0/1/0 | 3/0/0 | 0/0/0 | 17,251/7,967 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:50 | 3:17 | 1/1/0 | 3/0/0 | 0/0/0 | 17,251/7,967 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

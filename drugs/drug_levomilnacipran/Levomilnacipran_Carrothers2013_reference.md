@@ -172,6 +172,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference/Levomilnacipran_Carrothers2013_reference_matlab_simbio.zip" download>Levomilnacipran_Carrothers2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference/Levomilnacipran_Carrothers2013_reference_sbml.zip" download>Levomilnacipran_Carrothers2013_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference/Levomilnacipran_Carrothers2013_reference_cellml.zip" download>Levomilnacipran_Carrothers2013_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

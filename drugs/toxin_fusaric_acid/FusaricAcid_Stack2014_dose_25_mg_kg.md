@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Fusaric acid clearance is 5.4 min/ml-kg, an inverted unit preventing SI conversion, alongside an implausibly low 251 ml volume of distribution.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Fusaric Acid" model-id="FusaricAcid_Stack2014_dose_25_mg_kg" status="rejected" stale="false" population="Male Sprague-Dawley rats" measured-compound="Fusaric Acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,11 +56,11 @@ Stack BC, Ye J, Willis R, Hubbard M, Hendrickson HP. Determination of oral bioav
 
 ### Reviewer guidance
 
-**Fusaric acid clearance is 5.4 min/ml-kg, an inverted unit preventing SI conversion, alongside an implausibly low 251 ml volume of distribution.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The clearance is recorded with units of time per volume rather than the expected volume per time, which prevented standardization to SI units. The volume of distribution is listed as 251 ml, a magnitude inconsistent with physiological limits for a whole-body model. These unit and scale errors rendered the parameter estimates unusable for pharmacokinetic modeling. Extracted — fusaric acid: t1/2z 32.7 min, AUC∞ 2.64e+04 mol-min/L, V 251 ml, CL 5.4 min/ml-kg.
+A reported unit could not be converted (AUC∞ and CL), so that value has no SI equivalent. Extracted — fusaric acid: t1/2z 32.7 min, AUC∞ 2.64e+04 mol-min/L, V 251 ml, CL 5.4 min/ml-kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

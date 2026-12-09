@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Propofol_Bertin2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.1782707
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.888888888888889e-05,
+  "F": 1.0,
+  "MM": 0.1782707,
+  "VdPerKg": 0.0011714285714285715,
+  "VdpPerKg": 0.0014285714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 7.222222222222223e-06,
+  "k21": 7.222222222222223e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662043
+ },
+ "reference_peaks": {
+  "C_central": 0.000111050819295029
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

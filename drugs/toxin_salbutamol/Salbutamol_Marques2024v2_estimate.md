@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Salbutamol record quarantined because the peripheral volume of distribution lacks an estimated value, leaving the two-compartment model incomplete.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+1 more).
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Marques2024v2_estimate" status="model_quarantined" stale="false" population="virtual patients and clinical trial patients (asthma)" measured-compound="Salbutamol" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,13 +54,13 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 
 ### Reviewer guidance
 
-**Salbutamol record quarantined because the peripheral volume of distribution lacks an estimated value, leaving the two-compartment model incomplete.**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+1 more).**
 
-Although the structure is declared as one-compartment, the presence of a peripheral clearance value implies a two-compartment model. However, the corresponding peripheral volume of distribution was not extracted or provided, leaving that parameter undefined. Additionally, the bioavailability fraction and absorption lag time were not estimated from the data. Extracted — salbutamol: kabs 13.6 h−1, CL 34.9 L/h, Q 10.6 L/h, V 163 L.
+Extracted — salbutamol: kabs 13.6 h−1, CL 34.9 L/h, Q 10.6 L/h, V 163 L.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -141,7 +141,7 @@ _All readers agree on the compared fields of this record._
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | not_a_result: not acceptable; defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (12 of 12 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 
 <details class="legend">

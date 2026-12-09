@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;peginterferon alfa-2a&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PeginterferonAlfa2a_Bi2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bi_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # peginterferon alfa-2a
 
@@ -13,9 +14,17 @@ Peginterferon alfa-2a is a pegylated immunostimulant medication used to treat ch
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q420056](https://www.wikidata.org/wiki/Q420056), [Wikipedia](https://en.wikipedia.org/wiki/Peginterferon_alfa-2a?oldid=1335559740) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Bi_2017_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Chronic hepatitis B (HBsAg+, HBeAg+, Anti-HBeAg-, HBV DNA &gt;= 1e5 copies/mL, 2x ULN &lt;= ALT &lt;= 10x ULN, serum total bilirubin &lt;= 2x ULN). Disease grade either hepatitis (APRI &lt;= 2) or compensated cirrhosis (APRI &gt; 2)., n = 178. [Run it in the simulator](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Bi_2017_nlmixr2lib](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bi (2017) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +34,16 @@ _not available_
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hruska_2015_Grade_3_4_aminotransferase_or_bilirubin_elevations](drugs/drug_peginterferon_alfa_2a/pd_Hruska_2015_Grade_3_4_aminotransferase_or_bilirubin_elevatio.md) | Grade 3-4 aminotransferase or bilirubin elevations ← peginterferon lambda-1a · categorical (graded) response model | — | Hruska M et al., Derivation of Phase 3 dosing for pegint…, Journal of clinical pharmac… (2015) | [10.1002/jcph.361](https://doi.org/10.1002/jcph.361) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hruska_2015_Neutropenia](drugs/drug_peginterferon_alfa_2a/pd_Hruska_2015_Neutropenia.md) | Neutropenia ← peginterferon lambda-1a · categorical (graded) response model | — | Hruska M et al., Derivation of Phase 3 dosing for pegint…, Journal of clinical pharmac… (2015) | [10.1002/jcph.361](https://doi.org/10.1002/jcph.361) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hruska_2015_undetectable_HCV_RNA_at_Week_4](drugs/drug_peginterferon_alfa_2a/pd_Hruska_2015_undetectable_HCV_RNA_at_Week_4.md) | undetectable HCV-RNA at Week 4 ← peginterferon lambda-1a · categorical (graded) response model | — | Hruska M et al., Derivation of Phase 3 dosing for pegint…, Journal of clinical pharmac… (2015) | [10.1002/jcph.361](https://doi.org/10.1002/jcph.361) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=peginterferon_alfa_2a).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: IFNA2 (modulator), IFNAR1 (target), IFNAR2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,33 +57,21 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:07 | 0:16 | 0/0/0 | 4/0/0 | 0/0/0 | 26,918/1,583 | einfracz / qwen3.8-27b | 13 | 0/0 | 0/0 | 0 |
+| 2026-12-08 08:14 | 0:01 | 1/0/0 | 4/0/0 | 0/0/0 | 3,727/122 | einfracz / qwen3.8-27b | 13 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Brennan_2016.pdf` | Brennan BJ et al., Use of an integrated modelling and simu…, British journal of clinical… (2016) | popPK | 10 | [10.1111/bcp.12816](https://doi.org/10.1111/bcp.12816) | [26529640](https://pubmed.ncbi.nlm.nih.gov/26529640) | The paper describes a population PK model for peginterferon alfa-2a, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Jung_2018_2.pdf` | Jung YS et al., Population PK-PD Model of Pegylated Int…, Journal of pharmaceutical s… (2018) | popPK | 10 | [10.1016/j.xphs.2018.08.017](https://doi.org/10.1016/j.xphs.2018.08.017) | [30179597](https://pubmed.ncbi.nlm.nih.gov/30179597) | The paper reports a population PK model for the subject drug, but no quantitative parameter values are present in the provided text. |
-| `Silva_2006_2.pdf` | Silva M et al., A randomised trial to compare the pharm…, Journal of hepatology (2006) | popPK | 8 | [10.1016/j.jhep.2006.03.008](https://doi.org/10.1016/j.jhep.2006.03.008) | [16780997](https://pubmed.ncbi.nlm.nih.gov/16780997) | The study is a PK comparison trial for peginterferon alfa-2a, but the evidence only provides a qualitative fold-change in exposure ("approximately 16-fold") and lacks specific quantitative disposition parameters like clearance, volume, or half-life. |
-| `Zeuzem_2001.pdf` | Zeuzem S et al., Peginterferon alfa-2a (40 kDa) monother…, Expert opinion on investiga… (2001) | popPK | 6 | [10.1517/13543784.10.12.2201](https://doi.org/10.1517/13543784.10.12.2201) | [11772316](https://pubmed.ncbi.nlm.nih.gov/11772316) | The text describes qualitative pharmacokinetic properties (sustained absorption, reduced clearance) for peginterferon alfa-2a but contains no numeric parameter values. |
-
-<sub>queue written 2026-10-06 23:07 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Brennan_2016 | relevant | 10 | 0 | The paper describes a population PK model for peginterferon alfa-2a, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
+| popPK | Funaki_2003_PAGE | irrelevant | 2 | 0 | The paper describes a Computer-Assisted Trial Design (CATD) approach using a PK/PD model to predict efficacy, but it does not report original quantitative disposition parameters (CL, V, etc.) in the provided text; it states that a model from a previous healthy volunteer study was used. |
 | popPK | Hruska_2015 | irrelevant | 0 | 0 | The paper focuses on pharmacodynamic exposure-response analyses for peginterferon lambda-1a, using peginterferon alfa-2a only as a comparator/control, and does not report PK disposition parameters for peginterferon alfa-2a. |
 | popPK | Huang_2021_2 | irrelevant | 0 | 0 | The study evaluates ropeginterferon alfa-2b with peginterferon alfa-2a serving only as a comparator, and no quantitative PK parameters for peginterferon alfa-2a are reported. |
 | popPK | Jung_2018_2 | relevant | 10 | 0 | The paper reports a population PK model for the subject drug, but no quantitative parameter values are present in the provided text. |

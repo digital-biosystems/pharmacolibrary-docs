@@ -36,7 +36,22 @@ Temazepam is a benzodiazepine medication mainly used to treat severe insomnia. I
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Morino_1986_percent_anticonvulsant_effect](drugs/drug_temazepam/pd_Morino_1986_percent_anticonvulsant_effect.md) | percent anticonvulsant effect ← camazepam and its active metabolites · target-mediated drug disposition | — | Morino A et al., Receptor-mediated model relating antico…, Journal of pharmacokinetics… (1986) | [10.1007/BF01106709](https://doi.org/10.1007/BF01106709) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Morino_1986_percent_anticonvulsant_effect](drugs/drug_temazepam/pd_Morino_1986_percent_anticonvulsant_effect.md) | percent anticonvulsant effect ← camazepam and its active metabolites · target-mediated drug disposition | — | Morino A et al., Receptor-mediated model relating antico…, Journal of pharmacokinetics… (1986) | [10.1007/BF01106709](https://doi.org/10.1007/BF01106709) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=temazepam).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2B6` substrate, `CYP2C9` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: GABRA1 (positive allosteric modulator), GABRA1 (target), TSPO (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,7 +65,7 @@ Temazepam is a benzodiazepine medication mainly used to treat severe insomnia. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:14 | 0:03 | 1/4/0 | 0/1/0 | 0/0/0 | 3,950/164 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
+| 2026-12-08 09:30 | 0:03 | 1/4/0 | 1/0/0 | 0/0/0 | 3,523/101 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
@@ -69,6 +84,7 @@ Temazepam is a benzodiazepine medication mainly used to treat severe insomnia. I
 | popPK | Andersson_1994 | irrelevant | 0 | 0 | The study focuses on in-vitro metabolic kinetics of diazepam to form temazepam, not the pharmacokinetic disposition of temazepam itself. |
 | PGx | Andersson_1994 | not_relevant | 1 | 2 | The paper studies the in vitro metabolism of diazepam and does not report a pharmacogenomic effect of a gene variant on temazepam PK/PD parameters. |
 | PGx | Ghabrial_1986 | not_relevant | 0 | 0 | The study investigates the effects of age and liver disease on temazepam pharmacokinetics but does not involve genetic variants or pharmacogenomic factors. |
+| popPK | Karlsson_1999_PAGE_2 | irrelevant | 1 | 0 | This is a pharmacodynamic study modeling sleep stage transitions using temazepam concentration, and it does not report quantitative pharmacokinetic parameters (CL, V, etc.) for temazepam. |
 | popPK | Karlsson_2000 | irrelevant | 2 | 0 | The study focuses on pharmacodynamic modeling of sleep stages rather than quantitative pharmacokinetic parameter estimation, and no numeric PK values are provided. |
 | PGx | Karlsson_2000 | not_relevant | 0 | 0 | The paper describes a pharmacodynamic model for temazepam's effect on sleep but does not involve genetic variants or pharmacogenomics. |
 | popPK | Khan_2018 | irrelevant | 0 | 0 | This is an environmental occurrence study measuring concentrations in water, not a pharmacokinetic study reporting disposition parameters like clearance or volume for temazepam. |

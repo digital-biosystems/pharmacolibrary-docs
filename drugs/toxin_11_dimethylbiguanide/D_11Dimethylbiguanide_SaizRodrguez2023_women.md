@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The dose-normalized AUC and Cmax values for metformin carry incorrect unit dimensions due to unconvertible mass terms in their reported units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng·h·kg/mL·mg ([mass] ** 3 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q174 unit ng·kg/mL·mg ([mass] ** 3 / [length] ** 3) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_SaizRodrguez2023_women" status="rejected" stale="false" population="healthy volunteers" measured-compound="Metformin" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Saiz-Rodríguez M, Ochoa D, Zubiaur P, Navares-Gómez M, Román M, Camargo-Maman
 
 ### Reviewer guidance
 
-**The dose-normalized AUC and Cmax values for metformin carry incorrect unit dimensions due to unconvertible mass terms in their reported units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q189 unit ng·h·kg/mL·mg ([mass] ** 3 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q174 unit ng·kg/mL·mg ([mass] ** 3 / [length] ** 3) vs [mass] / [length] ** 3.**
 
-The dose-normalized exposure metric AUC/dose is reported with the unit ng·h·kg/mL·mg, which introduces an extra mass dimension compared to the expected pharmacokinetic dimension. Similarly, the dose-normalized peak concentration Cmax/dose is given as ng·kg/mL·mg, creating a mismatch against the required concentration-per-mass dimension. Because the specific units for these ratio parameters were absent from the standard conversion library, the system could not calculate valid SI values for them. Extracted — 11 dimethylbiguanide: AUC 1.35e+04 ng·h/mL, AUC/dose 885 ng·h·kg/mL·mg, Cmax 1.56e+03 ng/mL, Cmax/dose 102 ng·kg/mL·mg, tmax 4.1 h, t1/2z 4.5 h, V/F 7.5e+03 mL/kg, CL/F 1.14e+03 mL/h·kg.
+A reported unit could not be converted (AUC/dose and Cmax/dose), so that value has no SI equivalent. Extracted — 11 dimethylbiguanide: AUC 1.35e+04 ng·h/mL, AUC/dose 885 ng·h·kg/mL·mg, Cmax 1.56e+03 ng/mL, Cmax/dose 102 ng·kg/mL·mg, tmax 4.1 h, t1/2z 4.5 h, V/F 7.5e+03 mL/kg, CL/F 1.14e+03 mL/h·kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

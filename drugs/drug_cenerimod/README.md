@@ -33,7 +33,7 @@
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lott_2019_PAGE_TLC_healthy](drugs/drug_cenerimod/pd_Lott_2019_PAGE_TLC_healthy.md) | total lymphocyte count ← cenerimod · indirect response — drug inhibits the production of total lymphocyte count | — | Dominik Lott et al., Prediction of exposure and effect on to…, PAGE (2019) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lott_2019_PAGE_TLC_sle](drugs/drug_cenerimod/pd_Lott_2019_PAGE_TLC_sle.md) | total lymphocyte count ← cenerimod · indirect response — drug inhibits the production of total lymphocyte count | — | Dominik Lott et al., Prediction of exposure and effect on to…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Lott_2019_PAGE_TLC_sle](drugs/drug_cenerimod/pd_Lott_2019_PAGE_TLC_sle.md) | total lymphocyte count ← cenerimod · indirect response — drug inhibits the production of total lymphocyte count | — | Dominik Lott et al., Prediction of exposure and effect on to…, PAGE (2019) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

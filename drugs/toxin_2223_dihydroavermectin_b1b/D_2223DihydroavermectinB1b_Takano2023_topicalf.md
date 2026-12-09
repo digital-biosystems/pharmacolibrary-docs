@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 0.60).">dog</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life (paper 15, model 15).
+> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life (paper 15, model 15) (+1 more).
 
 <div class="pk-model-meta" hidden drug="22,23-dihydroavermectin b1b" model-id="D_2223DihydroavermectinB1b_Takano2023_topicalf" status="needs_review" stale="false" population="selected wildlife and domestic species treated for sarcoptic mange (e.g. wombats, koalas, dogs, humans)" measured-compound="ivermectin (dominated by 22,23-dihydroavermectin B1a; B1b is a minor component)" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,13 +57,13 @@ Takano K, de Hayr L, Carver S, Harvey RJ, Mounsey KE. Pharmacokinetic and pharma
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life (paper 15, model 15).**
+**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life (paper 15, model 15) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is 2223 dihydroavermectin b1b's own; they describe ivermectin (dominated by 22,23-dihydroavermectin B1a; B1b is a minor component). Extracted — ivermectin (dominated by 22,23-dihydroavermectin B1a; B1b is a minor component): Cmax 2.1 ng/ml, tmax 0.3 days, t1/2z 15 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has ivermectin (mixture of 22,23-dihydroavermectin B1a and B1b), the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -159,21 +159,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=ivermectin (dominated by 22,23-dihydroavermectin B1a; B1b is a minor component)) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9962 |  | non-numeric value |
-| T1_cmax | reference | fail | 2.87e-05 | 0.9962 | 3.471e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0001326 | 0.9962 | 7513 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.3e-06 | 0.9962 | 4.331e+05 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.86e-05 | 0.9962 | 1.01e+04 | ng/ml→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9962 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 2.87e-05 | 0.9962 | 3.471e+04 | reported 28.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0001326 | 0.9962 | 7513 | reported 132.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.3e-06 | 0.9962 | 4.331e+05 | reported 2.3 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.86e-05 | 0.9962 | 1.01e+04 | reported 98.6 ng/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 100 | 0.9962 |  | unresolved concentration unit (exp 'times lower than that of dogs and cats', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 15 | 15 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.04 | 15 | 2.976 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 198 | 15 | 0.0758 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 82.56 | 15 | 0.1817 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 120 | 15 | 0.125 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 288 | 15 | 0.0521 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 960 | 15 | 0.0156 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4008 | 15 | 0.0037 | days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15 | 15 | 1 | reported 15.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.04 | 15 | 2.976 | reported 0.21 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 198 | 15 | 0.0758 | reported 198.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 82.56 | 15 | 0.1817 | reported 3.44 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 120 | 15 | 0.125 | reported 5.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 288 | 15 | 0.0521 | reported 12.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 960 | 15 | 0.0156 | reported 40.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4008 | 15 | 0.0037 | reported 167.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -191,11 +192,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_modelica.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_fmi.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_matlab.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_matlab.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_sbml.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_cellml.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_sbml.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_cellml.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_topicalf/D_2223DihydroavermectinB1b_Takano2023_topicalf_nlmixr2.zip" download>D_2223DihydroavermectinB1b_Takano2023_topicalf_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 2.93, model 8.75); x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 2.93, model 8.81); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="dasatinib" model-id="Dasatinib_Wang2013_reference" status="needs_review" stale="false" population="patients with chronic myeloid leukemia in chronic phase across seven clinical studies" measured-compound="dasatinib" parameterization="apparent" topology="2C"></div>
 
@@ -57,7 +57,7 @@ Wang X, Roy A, Hochhaus A, Kantarjian HM, Chen TT, Shah NP. Differential effects
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 2.93, model 8.75); x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 2.93, model 8.81); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — dasatinib: CL/F 296 L/h, V1/F 1.23e+03 L, Q/F 119 L/h, V2/F 1.03e+03 L, kabs 2.1 1/h.
 
@@ -152,7 +152,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.933 (14 of 15 compared fields agree); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.933 | cross-check contradicted by a second reader: verdict disputed; agreement 0.933 (14 of 15 compared fields agree); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
 | T1_cmax | reference | skipped | 0.76 | 2.871e-05 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmin_ss | reference | skipped | 0.95 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | fail | 2.93 | 8.751 | 2.987 | reported 2.93 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.93 | 8.811 | 3.007 | reported 2.93 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -174,7 +174,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dasatinib/Dasatinib_Wang2013_reference/Dasatinib_Wang2013_reference_matlab_simbio.zip" download>Dasatinib_Wang2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dasatinib/Dasatinib_Wang2013_reference/Dasatinib_Wang2013_reference_sbml.zip" download>Dasatinib_Wang2013_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dasatinib/Dasatinib_Wang2013_reference/Dasatinib_Wang2013_reference_cellml.zip" download>Dasatinib_Wang2013_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dasatinib/Dasatinib_Wang2013_reference/Dasatinib_Wang2013_reference_nlmixr2.zip" download>Dasatinib_Wang2013_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 30 mg oral (N06AX11)",
+ "model_id": "Mirtazapine_Yan2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2653529
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.027777777777777e-06,
+  "F": 1.0,
+  "MM": 0.2653529,
+  "Tlag": 0.0,
+  "VdPerKg": 0.004428571428571428,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3e-05,
+  "ka": 0.0003333333333333333,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8657.314629258517
+ },
+ "reference_peaks": {
+  "C_central": 7.802477455025995e-05
+ },
+ "stop_time": 144000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

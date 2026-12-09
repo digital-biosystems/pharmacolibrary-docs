@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Rejected</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.13, model 4.94); ka use library defaults, not estimates from this paper (+5 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.13, model 4.93); ka use library defaults, not estimates from this paper (+5 more).
 
 <div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Thoueille2026_reference" status="rejected" stale="false" population="healthy participants, chronic asthmatics, and athletes" measured-compound="salmeterol" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -65,7 +65,7 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.13, model 4.94); ka use library defaults, not estimates from this paper (+5 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.13, model 4.93); ka use library defaults, not estimates from this paper (+5 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — salmeterol: V1/F 446 L, Q/F 1.49e+03 L/h, V2/F 871 L, CL/F 193 L/h, kel 0.00094 h −1; α-hydroxysalmeterol: kfm 0.3 h −1, CL/F 233 L/h, kel 0.015 h −1.
 
@@ -208,10 +208,10 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_rate_constant_conversion |  | pass | k13 (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_shared_parameters |  | pass | 3 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.5 (9 of 18 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (9 of 18 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 0.13 | 4.941 | 38.01 | reported 0.13 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 5 | 4.941 | 0.9883 | reported 5.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.13 | 4.93 | 37.93 | reported 0.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 5 | 4.93 | 0.9861 | reported 5.0 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 3.174 |  | the transcribed record carries no number for this value |
 
 <details class="legend">

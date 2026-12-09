@@ -180,10 +180,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | pass | 3.6e-06 | 3.939e-06 | 1.094 | reported 3.6 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 6.7e-06 | 3.939e-06 | 0.5878 | reported 6.7 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | pass | 3.05 | 3.055 | 1.002 | reported 3.05 h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 3.05 | 3.055 | 1.002 | reported 3.05 h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 3.05 | 3.055 | 1.002 | reported 3.05 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3 | 3.055 | 1.018 | reported 3.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 3.05 | 3.056 | 1.002 | reported 3.05 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 3.05 | 3.056 | 1.002 | reported 3.05 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 3.05 | 3.056 | 1.002 | reported 3.05 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3 | 3.056 | 1.019 | reported 3.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -205,11 +205,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tofacitinib/Tofacitinib_Vong2021_reference/Tofacitinib_Vong2021_reference_matlab_simbio.zip" download>Tofacitinib_Vong2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tofacitinib/Tofacitinib_Vong2021_reference/Tofacitinib_Vong2021_reference_sbml.zip" download>Tofacitinib_Vong2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tofacitinib/Tofacitinib_Vong2021_reference/Tofacitinib_Vong2021_reference_cellml.zip" download>Tofacitinib_Vong2021_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tofacitinib/Tofacitinib_Vong2021_reference/Tofacitinib_Vong2021_reference_nlmixr2.zip" download>Tofacitinib_Vong2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tofacitinib/Tofacitinib_Vong2021_reference/Tofacitinib_Vong2021_reference_nlmixr2.zip" download>Tofacitinib_Vong2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

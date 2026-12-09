@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Lobaplatin_Cheng2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.397338
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.3277777777777777e-07,
+  "F": 1.0,
+  "MM": 0.397338,
+  "VdPerKg": 0.0007342857142857143,
+  "VdpPerKg": 0.0028857142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 4.403055555555555e-06,
+  "k21": 4.403055555555555e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662033
+ },
+ "reference_peaks": {
+  "C_central": 0.0001895127567016615
+ },
+ "stop_time": 1382400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 1500 mg parenteral (J01XA04)",
  "model_id": "Dalbavancin_Cojutti2023_reference",
  "molar_masses": {
-  "central.C": 1.81671
+  "C_central": 1.81671
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.9444444444444446e-08,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662192
+  "C_central": 660.0000000662192
  },
  "reference_peaks": {
-  "central.C": 0.04119879252874103
+  "C_central": 0.04119879252874103
  },
  "stop_time": 4838400.0,
  "template": "PK_1C",

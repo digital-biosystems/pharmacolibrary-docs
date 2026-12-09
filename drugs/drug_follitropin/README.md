@@ -24,6 +24,11 @@ Follitropin is a gonadotropin used to treat infertility. It is administered via 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states drug_muscle, drug_pituitary, drug_othe…</sub> | [Nguyen_2020_nlmixr2lib_domagrozumab_qsp](drugs/drug_follitropin/Follitropin_Nguyen2020_nlmixr2lib_domagrozumab_qsp.md) | — | nonlinear / manual (no model) | 0 | Nguyen (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states drug_muscle, drug_pituitary, drug_othe…</sub> | [↳ nlmixr2lib_fseeefc_qsp](drugs/drug_follitropin/Follitropin_Nguyen2020_nlmixr2lib_fseeefc_qsp.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states drug_muscle, drug_pituitary, drug_othe…</sub> | [↳ nlmixr2lib_fseeefc_rat_qsp](drugs/drug_follitropin/Follitropin_Nguyen2020_nlmixr2lib_fseeefc_rat_qsp.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states drug_muscle, drug_pituitary, drug_othe…</sub> | [↳ nlmixr2lib_ramatercept_qsp](drugs/drug_follitropin/Follitropin_Nguyen2020_nlmixr2lib_ramatercept_qsp.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states drug_muscle, drug_pituitary, drug_othe…</sub> | [↳ nlmixr2lib_taldefgrobepalfa_qsp](drugs/drug_follitropin/Follitropin_Nguyen2020_nlmixr2lib_taldefgrobepalfa_qsp.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Rose_2016_reference](drugs/drug_follitropin/Follitropin_Rose2016_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Rose TH et al., Characterisation of Population Pharmaco…, Drugs in R&D (2016) | [10.1007/s40268-016-0126-z](https://doi.org/10.1007/s40268-016-0126-z) |
 
 ## Pharmacodynamics (PD)
@@ -31,6 +36,17 @@ Follitropin is a gonadotropin used to treat infertility. It is administered via 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Taketani_2010_Time_to_dominant_follicle_18_mm](drugs/drug_follitropin/pd_Taketani_2010_Time_to_dominant_follicle_18_mm.md) | Time to dominant follicle ≥18 mm ← follitropin · time-to-event model | — | Taketani Y et al., Recombinant follicle-stimulating hormon…, Reproductive medicine and b… (2010) | [10.1007/s12522-009-0044-7](https://doi.org/10.1007/s12522-009-0044-7) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=follitropin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: FSHR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -44,13 +60,13 @@ Follitropin is a gonadotropin used to treat infertility. It is administered via 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:54 | 3:32 | 1/0/0 | 1/0/0 | 0/0/0 | 188,534/7,305 | einfracz / qwen3.8-27b | 11 | 2/6 | 9/2 | 0 |
+| 2026-10-07 08:54 | 3:32 | 6/0/0 | 1/0/0 | 0/0/0 | 188,534/7,305 | einfracz / qwen3.8-27b | 11 | 2/6 | 9/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 40 matched, 24 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 6  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

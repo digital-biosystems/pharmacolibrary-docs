@@ -21,7 +21,7 @@ Indacaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chro
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| indacaterol | parent | 392.491 | C24H28N2O3 | DrugBank | [6918554](https://pubchem.ncbi.nlm.nih.gov/compound/6918554) | Bartels_2021 |
+| indacaterol | parent | 392.491 | C24H28N2O3 | DrugBank | [6918554](https://pubchem.ncbi.nlm.nih.gov/compound/6918554) | Bartels_2021, Renard_2011 |
 
 ## Start here
 
@@ -33,8 +33,10 @@ Indacaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chro
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Bartels_2021_nlmixr2lib](drugs/drug_indacaterol/Indacaterol_Bartels2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bartels C et al., Population Pharmacokinetic Analysis of…, European journal of drug me… (2021) | [10.1007/s13318-021-00689-x](https://doi.org/10.1007/s13318-021-00689-x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_indacaterol/Indacaterol_Bartels2021_reference.md) | — | 1-compartment (no model) | 1 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Jiang_2015_reference](drugs/drug_indacaterol/Indacaterol_Jiang2015_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Jiang J et al., Single- and multiple-dose pharmacokinet…, European journal of drug me… (2015) | [10.1007/s13318-014-0197-6](https://doi.org/10.1007/s13318-014-0197-6) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Bartels_2021_reference](drugs/drug_indacaterol/Indacaterol_Bartels2021_reference.md) | — | 1-compartment (no model) | 1 (+2 cov.) | Bartels C et al., Population Pharmacokinetic Analysis of…, European journal of drug me… (2021) | [10.1007/s13318-021-00689-x](https://doi.org/10.1007/s13318-021-00689-x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Renard_2011_nlmixr2lib](drugs/drug_indacaterol/Indacaterol_Renard2011_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Renard D et al., Characterization of the bronchodilatory…, Respiratory research (2011) | [10.1186/1465-9921-12-54](https://doi.org/10.1186/1465-9921-12-54) |
 
 ## Pharmacodynamics (PD)
 
@@ -50,6 +52,24 @@ Indacaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chro
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Renard_2011_FEV1_2](drugs/drug_indacaterol/pd_Renard_2011_FEV1_2.md) | trough FEV1 (patient-level, improvement over placebo) ← indacaterol · direct Emax (saturable) effect | ▶ model + simulator | Renard D et al., Characterization of the bronchodilatory…, Respiratory research (2011) | [10.1186/1465-9921-12-54](https://doi.org/10.1186/1465-9921-12-54) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gong_2022_trough_FEV1](drugs/drug_indacaterol/pd_Gong_2022_trough_FEV1.md) | change from baseline in trough FEV1 ← indacaterol/glycopyrronium · direct Emax (saturable) effect | — | Gong Y et al., Quantitative analysis of efficacy and s…, Therapeutic advances in res… (2022) | [10.1177/17534666211066068](https://doi.org/10.1177/17534666211066068) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=indacaterol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB2 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -62,14 +82,24 @@ Indacaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chro
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:23 | 0:06 | 1/1/0 | 8/1/0 | 0/0/0 | 3,367/174 | einfracz / qwen3.8-27b | 12 | 2/7 | 12/0 | 0 |
+| 2026-12-07 23:34 | 0:01 | 3/1/0 | 8/1/0 | 0/0/0 | 1,130/67 | einfracz / qwen3.8-27b | 12 | 2/7 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 64 matched, 64 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Bieth_2013_PAGE.pdf` | Bruno Bieth et al., Population Pharmacokinetics of QVA149,…, PAGE (2013) | popPK | 10 |  |  | The paper describes a population PK study for indacaterol, but no specific numeric parameter values (CL, V, etc.) are provided in the extracted evidence. |
+
+<sub>queue written 2026-12-07 23:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,6 +115,7 @@ Indacaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chro
 | PGx | Battram_2006 | not_relevant | 0 | 0 | The paper describes general preclinical pharmacology of indacaterol but contains no information on genetic variants or pharmacogenomic effects. |
 | popPK | Beeh_2011 | irrelevant | 0 | 0 | The study is a clinical pharmacodynamic/efficacy trial evaluating lung function (IC, FEV1) and does not report any pharmacokinetic disposition parameters (CL, V, t1/2) for indacaterol. |
 | PGx | Beeh_2011 | not_relevant | 0 | 0 | The study evaluates the clinical efficacy of indacaterol in COPD patients but does not involve pharmacogenomic analysis or genotype-based stratification. |
+| popPK | Bieth_2013_PAGE | relevant | 10 | 0 | The paper describes a population PK study for indacaterol, but no specific numeric parameter values (CL, V, etc.) are provided in the extracted evidence. |
 | popPK | Borghardt_2016 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of olodaterol, not indacaterol. |
 | PGx | Borghardt_2016 | not_relevant | 0 | 0 | The paper analyzes the pharmacokinetics of olodaterol, not indacaterol, and does not report any pharmacogenomic effects. |
 | popPK | Cazzola_2013_2 | irrelevant | 0 | 0 | This is a clinical pharmacodynamic study measuring FEV1 responses, not a pharmacokinetic study reporting clearance, volume, or half-life. |

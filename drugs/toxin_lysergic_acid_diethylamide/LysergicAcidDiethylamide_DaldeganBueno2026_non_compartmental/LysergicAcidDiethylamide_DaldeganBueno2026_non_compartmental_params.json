@@ -14,6 +14,14 @@
   0.008,
   0.02
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Daldegan-Bueno_2026:other_prose",
+    "value_si": 2.1166e-07
+   }
+  ]
+ },
  "parameters": {
   "Cl": 1.822222222222222e-06,
   "F": 1.0,

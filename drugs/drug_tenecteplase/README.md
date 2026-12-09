@@ -15,7 +15,7 @@ Tenecteplase is a fibrinolytic enzyme used to treat acute myocardial infarction,
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tang_2023 · CL</text><circle cx="448.5" cy="30.0" r="4" fill="#ef6c00"><title>Tang_2023 · CL: 5.478 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tang_2023 · CL</text><circle cx="460.8" cy="46.0" r="4" fill="#ef6c00"><title>Tang_2023 · CL: 5.94 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tang_2023 · CL</text><circle cx="438.6" cy="30.0" r="4" fill="#ef6c00"><title>Tang_2023 · CL: 5.133 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tang_2023 · CL</text><circle cx="448.5" cy="46.0" r="4" fill="#ef6c00"><title>Tang_2023 · CL: 5.478 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Tang_2023 · CL</text><circle cx="460.8" cy="62.0" r="4" fill="#ef6c00"><title>Tang_2023 · CL: 5.94 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tang_2023 · V1</text><circle cx="375.2" cy="30.0" r="4" fill="#ef6c00"><title>Tang_2023 · V1: 3.383 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tang_2023 · V1</text><circle cx="385.1" cy="46.0" r="4" fill="#ef6c00"><title>Tang_2023 · V1: 3.61 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -24,8 +24,18 @@ Tenecteplase is a fibrinolytic enzyme used to treat acute myocardial infarction,
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Tang_2023_final_model_value](drugs/drug_tenecteplase/Tenecteplase_Tang2023_final_model_value.md) | — | 2-compartment (no model) | 4 (+3 cov.) | Tang F et al., Population Pharmacokinetics of Tenectep…, Journal of clinical pharmac… (2023) | [10.1002/jcph.2164](https://doi.org/10.1002/jcph.2164) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%,…</sub> | [↳ nlmixr2lib](drugs/drug_tenecteplase/Tenecteplase_Tang2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ shr](drugs/drug_tenecteplase/Tenecteplase_Tang2023_shr.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Yang_2023_reference](drugs/drug_tenecteplase/Tenecteplase_Yang2023_reference.md) | — | 1-compartment (no model) | 3 | Yang Y et al., In Silico Study of Different Thrombolyt…, Pharmaceutics (2023) | [10.3390/pharmaceutics15030797](https://doi.org/10.3390/pharmaceutics15030797) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tenecteplase).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: PLG (activator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +49,13 @@ Tenecteplase is a fibrinolytic enzyme used to treat acute myocardial infarction,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:26 | 2:39 | 2/1/0 | 0/0/0 | 0/0/0 | 191,897/13,178 | einfracz / qwen3.8-27b | 13 | 2/19 | 12/1 | 0 |
+| 2026-10-07 18:26 | 2:39 | 3/1/0 | 0/0/0 | 0/0/0 | 191,897/13,178 | einfracz / qwen3.8-27b | 13 | 2/19 | 12/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 77 matched, 64 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T6_deviations; x1_cross_check.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="raltegravir" model-id="Raltegravir_Narongchartsopon2024_reference" status="needs_review" stale="false" population="pregnant and post-partum women" measured-compound="raltegravir" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -60,7 +60,7 @@ Supichaya Narongchartsopon, Tiago Antunes Paz, Alessandro Di Deo, Salvatore D’
 
 ### Reviewer guidance
 
-**T6_deviations; x1_cross_check.**
+**cross_check_disputed; x1_cross_check.**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — raltegravir: kabs 0.9 h-1, CL 40.2 L h-1, V1 66 L, Q 10 L h-1, V2 100 L, Frel 18; raltegravir glucuronide: V1 0.338 L, fm 0.01, CL 0.788 L h-1, V2 0.447 L, Q 5.25 L h-1.
 
@@ -167,7 +167,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 9 scholar param(s) emitted or defaulted | 9 covered |  | all structural parameters accounted for |
 | T3_shared_parameters | skipped |  |  |  | parent–metabolite template: every compound has its own slot |
 | T3_topology_template | pass | parent_metabolite_central → PK_3M_9C* | PK_3M_9C |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | deviation_id: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.824 (14 of 17 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.824 | cross-check contradicted by a second reader: verdict disputed; agreement 0.824 (14 of 17 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">

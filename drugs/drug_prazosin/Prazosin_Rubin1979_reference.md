@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
-> No value for prazosin's clearance; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="prazosin" model-id="Prazosin_Rubin1979_reference" status="model_quarantined" stale="false" population="dogs" measured-compound="prazosin" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,9 +54,9 @@ Rubin P, Yee YG, Anderson M, Blaschke T. Prazosin first-pass metabolism and hepa
 
 ### Reviewer guidance
 
-**No value for prazosin's clearance; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).**
 
-The model was built, but prazosin's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — prazosin: Fab 0.38, t1/2α 3.9 min, t1/2z 153 min, Vss 48.6 liters.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — prazosin: Fab 0.38, t1/2α 3.9 min, t1/2z 153 min, Vss 48.6 liters.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has prazosin, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -165,6 +165,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only volume was extracted — no clearance; cLint has no unit.
 
 <div class="pk-model-meta" hidden drug="cobicistat" model-id="Cobicistat_Overbeek2024_reference" status="needs_review" stale="false" population="healthy subjects, patients with HIV, RA, and cancer" measured-compound="cobicistat" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,9 +49,13 @@ Joanneke Overbeek, Angela Colbers, David Burger, Nielka van Erp, Rob ter Heine. 
 
 ### Reviewer guidance
 
+**Only volume was extracted — no clearance; cLint has no unit.**
+
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cobicistat: ktr 4.09 h-1, V 71.7 L, CLint 333 L.h-1.Lliver-1.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -131,6 +135,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

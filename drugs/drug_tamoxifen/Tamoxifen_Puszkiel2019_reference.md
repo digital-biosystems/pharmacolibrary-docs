@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="tamoxifen" model-id="Tamoxifen_Puszkiel2019_reference" status="rejected" stale="false" population="adults with breast cancer" measured-compound="tamoxifen" parameterization="mechanistic" topology="1C"></div>
 
@@ -42,9 +42,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading tamoxifen → n-desmethyl tam (metabolism); n-desmethyl tam → endoxifen (metabolism); tamoxifen → 4-hydroxy-tam (metabolism) …; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 

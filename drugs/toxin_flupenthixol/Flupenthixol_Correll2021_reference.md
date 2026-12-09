@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Flupenthixol&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/&quot;},{&quot;label&quot;:&quot;Correll_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flupenthixol_Correll2021_reference&quot;,&quot;label&quot;:&quot;Correll_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Correll2021_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Flupenthixol_Levron1987_reference&quot;,&quot;label&quot;:&quot;Levron_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Levron1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fasted_state&quot;,&quot;label&quot;:&quot;Wu_2019_fasted_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fasted_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fed_state&quot;,&quot;label&quot;:&quot;Wu_2019_fed_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fed_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_reference&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_test&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_test&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_test.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flupenthixol_Correll2021_reference&quot;,&quot;label&quot;:&quot;Correll_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Correll2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Flupenthixol_Levron1987_reference&quot;,&quot;label&quot;:&quot;Levron_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Levron1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fasted_state&quot;,&quot;label&quot;:&quot;Wu_2019_fasted_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fasted_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_fed_state&quot;,&quot;label&quot;:&quot;Wu_2019_fed_state&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_fed_state.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_reference&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flupenthixol_Wu2019_geometric_mean_test&quot;,&quot;label&quot;:&quot;Wu_2019_geometric_mean_test&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flupenthixol/Flupenthixol_Wu2019_geometric_mean_test.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Flupenthixol — `Flupenthixol_Correll2021_reference`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Flupenthixol" model-id="Flupenthixol_Correll2021_reference" status="curated_candidate" stale="false" population="adult patients with schizophrenia" measured-compound="Flupentixol" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="Flupenthixol" model-id="Flupenthixol_Correll2021_reference" status="needs_review" stale="false" population="adult patients with schizophrenia" measured-compound="Flupentixol" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Correll CU, Kim E, Sliwa JK, Hamm W, Gopal S, Mathews M et al. Pharmacokinetic Characteristics of Long-Acting Injectable Antipsychotics for Schizophrenia: An Overview. CNS drugs 35(1):39–59 (2021).
@@ -29,6 +31,8 @@ Correll CU, Kim E, Sliwa JK, Hamm W, Gopal S, Mathews M et al. Pharmacokinetic C
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_flupentixol"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Correll CU, Kim E, Sliwa JK, Hamm W, Gopal S, Mathews M et al. Pharmacokinetic C
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,11 +53,13 @@ Correll CU, Kim E, Sliwa JK, Hamm W, Gopal S, Mathews M et al. Pharmacokinetic C
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations; x1_cross_check.**
+
+Extracted — flupenthixol: t1/2z 3 weeks.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Flupentixol decanoate (LAI), oral flupentixol, IV flupentixol, the second reading flupentixol decanoate; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -145,13 +151,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Flupentixol) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9999 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.375 (3 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.375 | cross-check contradicted by a second reader: verdict disputed; agreement 0.375 (3 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.9999 |  | the transcribed record carries no number for this value |
 | T1_t_half_beta | reference | skipped | 3 | 504 |  | unresolved time unit 'weeks' |
-| T1_t_half_beta | reference | pass | 456 | 504 | 1.105 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 504 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 504 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 504 |  | non-numeric value |
+| T1_t_half_beta | reference | pass | 456 | 504 | 1.105 | reported 19.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 504 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 504 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 504 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

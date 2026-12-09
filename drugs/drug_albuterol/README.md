@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Albuterol&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Albuterol_DeWinter2015_reference&quot;,&quot;label&quot;:&quot;DeWinter_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albuterol/Albuterol_DeWinter2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Albuterol
 
@@ -24,11 +25,17 @@
 | albuterol | parent | 239.315 | C13H21NO3 | PubChem | [2083](https://pubchem.ncbi.nlm.nih.gov/compound/2083) | DeWinter_2015_PAGE |
 | R-albuterol | metabolite | 239.315 | C13H21NO3 | PubChem | [123600](https://pubchem.ncbi.nlm.nih.gov/compound/123600) | DeWinter_2015_PAGE |
 
+## Start here
+
+> **DeWinter_2015_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> children with status asthmaticus, n = 19. [Run it in the simulator](drugs/drug_albuterol/Albuterol_DeWinter2015_reference.md?tab=Simulation) · [record](drugs/drug_albuterol/Albuterol_DeWinter2015_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [DeWinter_2015_PAGE_reference](drugs/drug_albuterol/Albuterol_DeWinter2015_reference.md) | — | 1-compartment (no model) | 2 | Brenda C.M. de Winter et al., Population pharmacokinetics of intraven…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [DeWinter_2015_PAGE_reference](drugs/drug_albuterol/Albuterol_DeWinter2015_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Brenda C.M. de Winter et al., Population pharmacokinetics of intraven…, PAGE (2015) | — |
 
 ## ADME sites
 
@@ -65,7 +72,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

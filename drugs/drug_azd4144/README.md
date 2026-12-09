@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;azd4144&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azd4144_King2026_reference&quot;,&quot;label&quot;:&quot;King_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_azd4144/Azd4144_King2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # azd4144
 
@@ -7,11 +8,17 @@
 - **DrugBank:** none · **PubChem:** none
 - **groups:** not captured
 
+## Start here
+
+> **King_2026_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy adults. [Run it in the simulator](drugs/drug_azd4144/Azd4144_King2026_reference.md?tab=Simulation) · [record](drugs/drug_azd4144/Azd4144_King2026_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [King_2026_PAGE_reference](drugs/drug_azd4144/Azd4144_King2026_reference.md) | — | 2-compartment (no model) | 4 | Jasia King et al., Use of a population pharmacokinetic mod…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [King_2026_PAGE_reference](drugs/drug_azd4144/Azd4144_King2026_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Jasia King et al., Use of a population pharmacokinetic mod…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

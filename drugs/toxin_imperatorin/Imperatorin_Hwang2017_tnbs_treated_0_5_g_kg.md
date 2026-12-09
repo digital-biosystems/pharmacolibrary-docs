@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Imperatorin&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/&quot;},{&quot;label&quot;:&quot;Hwang_2017 \u00b7 tnbs_treated_0_5_g_kg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Liang2018_reference&quot;,&quot;label&quot;:&quot;Liang_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Liang2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Lili2013_reference&quot;,&quot;label&quot;:&quot;Lili_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Lili2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_normal_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_normal_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_normal_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_0_5_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg&quot;,&quot;label&quot;:&quot;Hwang_2017_tnbs_treated_1_0_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Hwang2017_tnbs_treated_1_0_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Liang2018_reference&quot;,&quot;label&quot;:&quot;Liang_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Liang2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imperatorin_Lili2013_reference&quot;,&quot;label&quot;:&quot;Lili_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_imperatorin/Imperatorin_Lili2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Imperatorin — `Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The record for imperatorin was held back because a second reader disputed the dose compound identification, creating a contradiction in the review agreement.
 
-<div class="pk-model-meta" hidden drug="Imperatorin" model-id="Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg" status="extracted" stale="false" population="normal and experimental colitis-induced rats" measured-compound="Imperatorin" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Imperatorin" model-id="Imperatorin_Hwang2017_tnbs_treated_0_5_g_kg" status="needs_review" stale="false" population="normal and experimental colitis-induced rats" measured-compound="Imperatorin" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Hwang YH, Yang HJ, Ma JY. Simultaneous Determination of Three Furanocoumarins by UPLC/MS/MS: Application to Pharmacokinetic Study of Angelica dahurica Radix after Oral Administration to Normal and Experimental Colitis-Induced Rats. Molecules (Basel, Switzerland) 22(3) (2017).
@@ -33,6 +33,8 @@ Hwang YH, Yang HJ, Ma JY. Simultaneous Determination of Three Furanocoumarins by
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_imperatorin tmax_imperatorin cmax_imperatorin auc_imperatorin mrt_imperatorin"></div>
 
 | label | parameter | value | unit |
@@ -47,7 +49,7 @@ Hwang YH, Yang HJ, Ma JY. Simultaneous Determination of Three Furanocoumarins by
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.889). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.889). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +59,13 @@ Hwang YH, Yang HJ, Ma JY. Simultaneous Determination of Three Furanocoumarins by
 
 ### Reviewer guidance
 
+**The record for imperatorin was held back because a second reader disputed the dose compound identification, creating a contradiction in the review agreement.**
+
+One reviewer identified the administered substance as 'Angelica dahurica Radix,' while a second reader specified 'Angelica dahurica Radix extract.' This discrepancy resulted in a cross-check agreement ratio of 0.889, with the second reader providing a contradiction on the dose field. The model structure used a single retention pool derived from a half-life of 91.9 minutes, but the conflicting identification of the input substance prevented a clear verdict. Extracted — imperatorin: t1/2z 91.9 min, tmax 54 min, Cmax 29 ng/mL, AUC∞ 7.74e+03 min·ng/mL, MRT 204 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Angelica dahurica Radix, the second reading Angelica dahurica Radix extract. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -134,6 +140,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q56 | pass | [time] |  | ['molecules-22-00416-t005:row4:col3', 'molecules-22-00416-t005:row10:col3', 'molecules-22-00416-t005:row16:col3'] |
 | C5_dimension_Q57 | pass | [time] |  | ['molecules-22-00416-t005:row3:col3', 'molecules-22-00416-t005:row9:col3', 'molecules-22-00416-t005:row15:col3'] |
 | C8_topology | pass |  |  |  |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Imperatorin) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | cross-check contradicted by a second reader: verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

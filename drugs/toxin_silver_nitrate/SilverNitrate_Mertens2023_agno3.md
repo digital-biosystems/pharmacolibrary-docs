@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Industrial and workplace toxins&quot;,&quot;href&quot;:&quot;toxins/IND.md&quot;},{&quot;label&quot;:&quot;Silver nitrate&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/&quot;},{&quot;label&quot;:&quot;Mertens_2023 \u00b7 agno3&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SilverNitrate_Khodaparast2023_reference&quot;,&quot;label&quot;:&quot;Khodaparast_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Khodaparast2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Santos2023_reference&quot;,&quot;label&quot;:&quot;Santos_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Santos2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Straub2001_reference&quot;,&quot;label&quot;:&quot;Straub_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Straub2001_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Andriamasinoro2023_reference&quot;,&quot;label&quot;:&quot;Andriamasinoro_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Andriamasinoro2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Mertens2023_agac&quot;,&quot;label&quot;:&quot;Mertens_2023_agac&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Mertens2023_agno3&quot;,&quot;label&quot;:&quot;Mertens_2023_agno3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agno3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SilverNitrate_Mertens2023_agnp&quot;,&quot;label&quot;:&quot;Mertens_2023_agnp&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agnp.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SilverNitrate_Khodaparast2023_reference&quot;,&quot;label&quot;:&quot;Khodaparast_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Khodaparast2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Andriamasinoro2023_reference&quot;,&quot;label&quot;:&quot;Andriamasinoro_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Andriamasinoro2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Mertens2023_agac&quot;,&quot;label&quot;:&quot;Mertens_2023_agac&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Mertens2023_agno3&quot;,&quot;label&quot;:&quot;Mertens_2023_agno3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agno3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SilverNitrate_Mertens2023_agnp&quot;,&quot;label&quot;:&quot;Mertens_2023_agnp&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agnp.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Santos2023_reference&quot;,&quot;label&quot;:&quot;Santos_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Santos2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SilverNitrate_Straub2001_reference&quot;,&quot;label&quot;:&quot;Straub_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver_nitrate/SilverNitrate_Straub2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 0.183).
+> T6_deviations.
 
 <div class="pk-model-meta" hidden drug="Silver nitrate" model-id="SilverNitrate_Mertens2023_agno3" status="needs_review" stale="false" population="male and female Sprague-Dawley rats" measured-compound="Silver (total Ag)" parameterization="mechanistic" topology="retention"></div>
 
@@ -60,11 +60,11 @@ Mertens J, Alami A, Arijs K. Comparative in vivo toxicokinetics of silver powder
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 0.183).**
+**T6_deviations.**
 
-Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — silver nitrate: Cmax 62.5 ng/mL, tmax 2.5 h, t1/2z 18.7 h, AUC 994 ng.h/mL, AUC/dose 311 ng.h/mL, AUCt 1.55e+03 ng.h/mL.
+Extracted — silver nitrate: Cmax 62.5 ng/mL, tmax 2.5 h, t1/2z 18.7 h, AUC 994 ng.h/mL, AUC/dose 311 ng.h/mL, AUCt 1.55e+03 ng.h/mL.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -145,15 +145,15 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Silver (total Ag)) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_cmax | reference | skipped | 64–68 | 0.9969 |  | unresolved concentration unit (exp 'ng Ag/mL', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 71–128 | 0.9969 |  | unresolved concentration unit (exp 'ng Ag/mL', sim 'kg/m3') |
-| T1_t_half_terminal | reference | skipped |  | 18.7 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 22 | 18.7 | 0.85 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 18 | 18.7 | 1.039 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2.5 | 0.1833 | 0.0733 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 15 | 0.1833 | 0.0122 | h→SI vs simulated h |
+| T1_cmax | reference | skipped |  | 0.9969 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9969 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 18.7 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 22 | 18.7 | 0.85 | reported 22.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18 | 18.7 | 1.039 | reported 18.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

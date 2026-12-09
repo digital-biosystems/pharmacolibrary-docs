@@ -1,0 +1,41 @@
+{
+ "dose_source": "WHO ATC DDD 10 mg parenteral (N05BA01)",
+ "model_id": "Diazepam_Ku2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.28474
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Ku_2018:other_prose",
+    "value_si": 0.00019999999999999998
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 6.555555555555556e-07,
+  "F": 1.0,
+  "MM": 0.28474,
+  "VdPerKg": 0.0006000000000000001,
+  "VdpPerKg": 0.0008071428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 6.277777777777778e-06,
+  "k21": 6.277777777777778e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662089
+ },
+ "reference_peaks": {
+  "C_central": 0.0002269063933009332
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

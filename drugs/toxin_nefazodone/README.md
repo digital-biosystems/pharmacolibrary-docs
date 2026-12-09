@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Nefazodone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nefazodone_Kaul1995_reference&quot;,&quot;label&quot;:&quot;Kaul_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nefazodone_Shukla1993_reference&quot;,&quot;label&quot;:&quot;Shukla_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nefazodone/Nefazodone_Shukla1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nefazodone_Kaul1995_reference&quot;,&quot;label&quot;:&quot;Kaul_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nefazodone_Shukla1993_reference&quot;,&quot;label&quot;:&quot;Shukla_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nefazodone/Nefazodone_Shukla1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Nefazodone
 
@@ -38,7 +38,7 @@ Nefazodone hydrochloride (trade name Serzone) is an antidepressant drug marketed
 
 ## Start here
 
-> **Kaul_1995_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy male volunteers, n = 36. [Run it in the simulator](drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md?tab=Simulation) · [record](drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md)
+> **Kaul_1995_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy male volunteers, n = 36. [Run it in the simulator](drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md?tab=Simulation) · [record](drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -46,7 +46,7 @@ Nefazodone hydrochloride (trade name Serzone) is an antidepressant drug marketed
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Kaul_1995_reference](drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kaul S et al., Nonlinear pharmacokinetics of nefazodon…, Journal of clinical pharmac… (1995) | [10.1002/j.1552-4604.1995.tb04127.x](https://doi.org/10.1002/j.1552-4604.1995.tb04127.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [Kaul_1995_reference](drugs/toxin_nefazodone/Nefazodone_Kaul1995_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kaul S et al., Nonlinear pharmacokinetics of nefazodon…, Journal of clinical pharmac… (1995) | [10.1002/j.1552-4604.1995.tb04127.x](https://doi.org/10.1002/j.1552-4604.1995.tb04127.x) |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q91 — no SI value to build from</sub> | [Shukla_1993_reference](drugs/toxin_nefazodone/Nefazodone_Shukla1993_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Shukla UA et al., Pharmacokinetics, absolute bioavailabil…, Drug metabolism and disposi… (1993) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Barbhaiya_1996_2_reference](drugs/toxin_nefazodone/Nefazodone_Barbhaiya1996v2_reference.md) | — | 1-compartment (no model) | 0 | Barbhaiya RH et al., Pharmacokinetics, absolute bioavailabil…, Drug metabolism and disposi… (1996) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Isbister_2003_reference](drugs/toxin_nefazodone/Nefazodone_Isbister2003_reference.md) | — | 1-compartment (no model) | 0 | Isbister GK et al., Nefazodone poisoning: toxicokinetics an…, Journal of toxicology. Clin… (2003) | [10.1081/clt-120019133](https://doi.org/10.1081/clt-120019133) |
@@ -90,7 +90,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 - **PubMed hits:** 218 matched, 137 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

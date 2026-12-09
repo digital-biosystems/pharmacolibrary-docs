@@ -52,6 +52,7 @@ Chloramphenicol is a broad-spectrum antibiotic that inhibits protein synthesis t
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Foerster_2016_resp](drugs/drug_chloramphenicol/pd_Foerster_2016_resp.md) | bacterial growth rate ← chloramphenicol · direct sigmoid Emax (Hill) effect | — | Foerster S et al., Time-kill curve analysis and pharmacody…, BMC microbiology (2016) | [10.1186/s12866-016-0838-9](https://doi.org/10.1186/s12866-016-0838-9) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">in vitro</span> | [Hethey_2015_PAGE_cellular_RNA_concentrations](drugs/drug_chloramphenicol/pd_Hethey_2015_PAGE_cellular_RNA_concentrations.md) | cellular RNA concentrations ← chloramphenicol · delayed effect through transit (transduction) compartments | — | Christoph Hethey et al., Mechanism-based pharmacodynamic modelli…, PAGE (2015) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other organism</span> | [Pan_2016_inhibition_of_root_elongation_in_carrot](drugs/drug_chloramphenicol/pd_Pan_2016_inhibition_of_root_elongation_in_carrot.md) | inhibition of root elongation in carrot ← chloramphenicol · direct linear effect | — | Pan M et al., Phytotoxicity of veterinary antibiotics…, Ecotoxicology and environme… (2016) | [10.1016/j.ecoenv.2015.12.027](https://doi.org/10.1016/j.ecoenv.2015.12.027) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other organism</span> | [Pan_2016_inhibition_of_root_elongation_in_cucumber](drugs/drug_chloramphenicol/pd_Pan_2016_inhibition_of_root_elongation_in_cucumber.md) | inhibition of root elongation in cucumber ← chloramphenicol · direct linear effect | — | Pan M et al., Phytotoxicity of veterinary antibiotics…, Ecotoxicology and environme… (2016) | [10.1016/j.ecoenv.2015.12.027](https://doi.org/10.1016/j.ecoenv.2015.12.027) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other organism</span> | [Pan_2016_inhibition_of_root_elongation_in_lettuce](drugs/drug_chloramphenicol/pd_Pan_2016_inhibition_of_root_elongation_in_lettuce.md) | inhibition of root elongation in lettuce ← chloramphenicol · direct linear effect | — | Pan M et al., Phytotoxicity of veterinary antibiotics…, Ecotoxicology and environme… (2016) | [10.1016/j.ecoenv.2015.12.027](https://doi.org/10.1016/j.ecoenv.2015.12.027) |
@@ -60,6 +61,21 @@ Chloramphenicol is a broad-spectrum antibiotic that inhibits protein synthesis t
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Verma_2025_ATP_2](drugs/drug_chloramphenicol/pd_Verma_2025_ATP_2.md) | ATP amount ratio ← Chloramphenicol + Astaxanthin · direct sigmoid Emax (Hill) effect | — | Verma BK et al., Mitigating Chloramphenicol induced live…, Scientific reports (2025) | [10.1038/s41598-025-08809-2](https://doi.org/10.1038/s41598-025-08809-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Verma_2025_ATP_3](drugs/drug_chloramphenicol/pd_Verma_2025_ATP_3.md) | ATP amount ratio ← Chloramphenicol + Quercetin · direct sigmoid Emax (Hill) effect | — | Verma BK et al., Mitigating Chloramphenicol induced live…, Scientific reports (2025) | [10.1038/s41598-025-08809-2](https://doi.org/10.1038/s41598-025-08809-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Wang_2021_CHL](drugs/drug_chloramphenicol/pd_Wang_2021_CHL.md) | Change in CFU counts from the initial, post-phagocytosis inoculum after 24 h of incubation ← chloramphenicol · direct sigmoid Emax (Hill) effect | — | Wang G et al., The Polyaminoisoprenyl Potentiator NV71…, Antimicrobial agents and ch… (2021) | [10.1128/AAC.02028-20](https://doi.org/10.1128/AAC.02028-20) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=chloramphenicol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `CYP3A5` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP3A4` inhibitor, `CYP3A5` inhibitor, `CYP3A7` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC22A6` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CD55 (other).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -73,7 +89,7 @@ Chloramphenicol is a broad-spectrum antibiotic that inhibits protein synthesis t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 08:17 | 0:03 | 3/4/0 | 9/0/0 | 0/0/0 | 2,823/36 | einfracz / qwen3.8-27b | 48 | 49/1 | 22/26 | 0 |
+| 2026-12-07 20:48 | 0:18 | 3/4/0 | 10/0/0 | 0/0/0 | 5,054/1,069 | einfracz / qwen3.8-27b | 48 | 49/1 | 22/26 | 0 |
 
 ## Coverage
 

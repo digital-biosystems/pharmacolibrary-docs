@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Paraoxon&quot;,&quot;href&quot;:&quot;drugs/toxin_paraoxon/&quot;},{&quot;label&quot;:&quot;Foxenberg_2007 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paraoxon_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraoxon/Paraoxon_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paraoxon_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraoxon/Paraoxon_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span>
 
-> Paraoxon's elimination rate constant was recorded as 0.61 microM instead of a time inverse unit.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q47 unit microM ([substance] / [length] ** 3) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Paraoxon" model-id="Paraoxon_Foxenberg2007_reference" status="rejected" stale="false" population="human liver microsomes" measured-compound="Paraoxon" parameterization="apparent" topology="retention"></div>
 
@@ -54,13 +54,13 @@ Foxenberg RJ, McGarrigle BP, Knaak JB, Kostyniak PJ, Olson JR. Human hepatic cyt
 
 ### Reviewer guidance
 
-**Paraoxon's elimination rate constant was recorded as 0.61 microM instead of a time inverse unit.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q47 unit microM ([substance] / [length] ** 3) vs 1 / [time].**
 
-The record incorrectly assigns the unit microM to the elimination rate constant, which requires a time dimension. This creates a structural conflict where the parameter's dimensions do not match its pharmacokinetic definition. Additionally, the model relies on summary statistics from the abstract rather than fitted data. Extracted — paraoxon: kel 0.61 microM, Vm/F 4.83e+03 pmol/min/nmol P450.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paraoxon: kel 0.61 microM, Vm/F 4.83e+03 pmol/min/nmol P450.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Parathion, the second reading parathion, chlorpyrifos. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

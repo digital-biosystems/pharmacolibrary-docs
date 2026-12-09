@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Apigenin’s apparent clearance (97.72 L/hr/kg) and bioavailability-adjusted volume (1483.5 L/kg) were rejected as physiologically implausible, consistent with a unit/scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Sato2024_apigenin_loaded_snedds_formulations_gtp307" status="rejected" stale="false" population="rats" measured-compound="Apigenin" parameterization="apparent" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Sato VH, Sato H, Sangfuang M, Nontakham J, Junyaprasert VB, Teeranachaideekul V 
 
 ### Reviewer guidance
 
-**Apigenin’s apparent clearance (97.72 L/hr/kg) and bioavailability-adjusted volume (1483.5 L/kg) were rejected as physiologically implausible, consistent with a unit/scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The record reports an apparent clearance of 97.72 L/hr/kg and a bioavailability-adjusted volume of 1483.5 L/kg, both flagged for implausible magnitude. A reported unit could not be converted to SI, but the findings do not identify which parameter had that unit. Extracted — apigenin: Cmax 13.9 ng/mL, tmax 0.9 hr, AUCt 394 µg ⋅hr/L, AUC∞ 531 µg ⋅hr/L, kel 0.0813 hr−1, t1/2z 10.1 hr, CLnorm/F 97.7 L/hr/kg, V/F 1.48e+03 L/kg, … (+1).
+A reported unit could not be converted (Frel), so that value has no SI equivalent. Extracted — apigenin: Cmax 13.9 ng/mL, tmax 0.9 hr, AUCt 394 µg ⋅hr/L, AUC∞ 531 µg ⋅hr/L, kel 0.0813 hr−1, t1/2z 10.1 hr, CLnorm/F 97.7 L/hr/kg, V/F 1.48e+03 L/kg, … (+1).
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

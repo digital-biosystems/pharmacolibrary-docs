@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Plutonium-239&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/&quot;},{&quot;label&quot;:&quot;Harrison_1980 \u00b7 241am&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Plutonium239_Harrison1980_239pu&quot;,&quot;label&quot;:&quot;Harrison_1980_239pu&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Harrison1980_239pu.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Harrison1980_241am&quot;,&quot;label&quot;:&quot;Harrison_1980_241am&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Harrison1980_241am.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Plutonium239_Watts1975_burro&quot;,&quot;label&quot;:&quot;Watts_1975_burro&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_burro.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_dog&quot;,&quot;label&quot;:&quot;Watts_1975_dog&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_dog.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_man&quot;,&quot;label&quot;:&quot;Watts_1975_man&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_man.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_sheep&quot;,&quot;label&quot;:&quot;Watts_1975_sheep&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_sheep.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Taylor1985_a&quot;,&quot;label&quot;:&quot;Taylor_1985_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Taylor1985_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Taylor1985_tb_days&quot;,&quot;label&quot;:&quot;Taylor_1985_tb_days&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Taylor1985_tb_days.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Plutonium239_Harrison1980_239pu&quot;,&quot;label&quot;:&quot;Harrison_1980_239pu&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Harrison1980_239pu.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_burro&quot;,&quot;label&quot;:&quot;Watts_1975_burro&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_burro.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_dog&quot;,&quot;label&quot;:&quot;Watts_1975_dog&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_dog.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Harrison1980_241am&quot;,&quot;label&quot;:&quot;Harrison_1980_241am&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Harrison1980_241am.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Plutonium239_Taylor1985_a&quot;,&quot;label&quot;:&quot;Taylor_1985_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Taylor1985_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Taylor1985_tb_days&quot;,&quot;label&quot;:&quot;Taylor_1985_tb_days&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Taylor1985_tb_days.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_man&quot;,&quot;label&quot;:&quot;Watts_1975_man&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_man.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plutonium239_Watts1975_sheep&quot;,&quot;label&quot;:&quot;Watts_1975_sheep&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_plutonium_239/Plutonium239_Watts1975_sheep.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Plutonium-239 — `Plutonium239_Harrison1980_241am`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Plutonium-239" model-id="Plutonium239_Harrison1980_241am" status="simulated" stale="false" population="hamsters and rats" measured-compound="Plutonium-239" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Plutonium-239" model-id="Plutonium239_Harrison1980_241am" status="needs_review" stale="false" population="hamsters and rats" measured-compound="Plutonium-239" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Harrison JD, David AJ, Stather JW. The wound clearance and distribution of plutonium, americium and curium in rodents. International journal of radiation biology and related studies in physics, chemistry, and medicine 37(5):505–512 (1980).
@@ -31,6 +33,8 @@ Harrison JD, David AJ, Stather JW. The wound clearance and distribution of pluto
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_plutonium_239 kabs_plutonium_239"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +46,7 @@ Harrison JD, David AJ, Stather JW. The wound clearance and distribution of pluto
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +56,11 @@ Harrison JD, David AJ, Stather JW. The wound clearance and distribution of pluto
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — plutonium 239: t1/2z 2.44e+04 year, kabs 2 day -1.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -117,10 +123,11 @@ Harrison JD, David AJ, Stather JW. The wound clearance and distribution of pluto
 | T3_output_variable |  | pass | retainedFraction (measured=Plutonium-239) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | skipped | 24390 | 2.138e+08 | unresolved time unit 'year' |
+| T6_deviations |  | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | skipped | 2.439e+04 | 2.138e+08 | unresolved time unit 'year' |
 | T1_t_half_terminal | reference | skipped | 458 | 2.138e+08 | unresolved time unit 'year' |
-| T1_t_half_terminal | reference | skipped |  | 2.138e+08 | non-numeric value |
+| T1_t_half_terminal | reference | skipped |  | 2.138e+08 | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

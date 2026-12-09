@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="tbaj587" model-id="Tbaj587_Leding2023_reference" status="rejected" stale="false" population="healthy adults" measured-compound="TBAJ587" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -41,9 +41,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tbaj587 → m2 (metabolism); tbaj587 → m3 (metabolism), the second reading tbaj587 → m3 (metabolism); tbaj587 → m2 (metabolism); it also differs on 5 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 

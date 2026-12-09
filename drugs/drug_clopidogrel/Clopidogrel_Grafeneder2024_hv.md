@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;clopidogrel&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/&quot;},{&quot;label&quot;:&quot;Grafeneder_2024 \u00b7 hv&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clopidogrel_Jung2024&quot;,&quot;label&quot;:&quot;Jung_2024_EM&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Jung2024_reference&quot;,&quot;label&quot;:&quot;Jung_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Ma2014_reference&quot;,&quot;label&quot;:&quot;Ma_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Ma2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jung_2024_PRU&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Jung_2024_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ernest_2008_MPA&quot;,&quot;label&quot;:&quot;Ernest_2008 \u00b7 MPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Ernest_2008_MPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pgx_Jung_2024_CYP2C19_Q45&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 CYP2C19&quot;,&quot;group&quot;:&quot;PGx&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pgx_Jung_2024_CYP2C19_Q45.md&quot;,&quot;status&quot;:&quot;Simulated \u00b7 quantitative&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clopidogrel_Jung2024&quot;,&quot;label&quot;:&quot;Jung_2024_EM&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Jung2024_reference&quot;,&quot;label&quot;:&quot;Jung_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Ma2014_reference&quot;,&quot;label&quot;:&quot;Ma_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Ma2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ernest_2008_MPA&quot;,&quot;label&quot;:&quot;Ernest_2008 \u00b7 MPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Ernest_2008_MPA.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jung_2024_PRU&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Jung_2024_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pgx_Jung_2024_CYP2C19_Q45&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 CYP2C19&quot;,&quot;group&quot;:&quot;PGx&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pgx_Jung_2024_CYP2C19_Q45.md&quot;,&quot;status&quot;:&quot;Simulated \u00b7 quantitative&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -236,28 +236,28 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | fail | 0.0187 | 0.00674 | 0.3605 | reported 18.7 μg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0032 | 0.00674 | 2.106 | reported 3.2 μg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0027 | 0.00674 | 2.497 | reported 2.7 μg/ml→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 1.458 | 1.053 | 0.7217 | reported 87.5 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.117 | 1.053 | 0.4973 | reported 127.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.5867 | 1.053 | 1.794 | reported 35.2 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.235 | 1.053 | 0.8522 | reported 74.1 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.28 | 1.053 | 0.8223 | reported 76.8 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.167 | 1.053 | 0.4858 | reported 130.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.458 | 1.053 | 0.7217 | reported 87.5 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.367 | 1.053 | 0.7701 | reported 82.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.183 | 1.053 | 0.4821 | reported 131.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.363 | 1.053 | 0.772 | reported 81.8 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.3 | 1.053 | 0.4576 | reported 138.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.55 | 1.053 | 1.914 | reported 33.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.72 | 1.053 | 1.462 | reported 43.2 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.4 | 1.053 | 2.631 | reported 24.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.82 | 1.053 | 1.284 | reported 49.2 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.283 | 1.053 | 0.3206 | reported 197.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.398 | 1.053 | 0.7527 | reported 83.9 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.155 | 1.053 | 0.9113 | reported 69.3 min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 0.955 | 1.053 | 1.102 | reported 57.3 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.25 | 1.053 | 0.3239 | reported 195.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.867 | 1.053 | 0.5639 | reported 112.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.167 | 1.053 | 0.4858 | reported 130.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.458 | 1.014 | 0.6954 | reported 87.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.117 | 1.014 | 0.4791 | reported 127.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.5867 | 1.014 | 1.729 | reported 35.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.235 | 1.014 | 0.8212 | reported 74.1 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.28 | 1.014 | 0.7923 | reported 76.8 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.167 | 1.014 | 0.4681 | reported 130.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.458 | 1.014 | 0.6954 | reported 87.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.367 | 1.014 | 0.7421 | reported 82.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.183 | 1.014 | 0.4645 | reported 131.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.363 | 1.014 | 0.7439 | reported 81.8 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.3 | 1.014 | 0.4409 | reported 138.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.55 | 1.014 | 1.844 | reported 33.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.72 | 1.014 | 1.409 | reported 43.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.4 | 1.014 | 2.535 | reported 24.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.82 | 1.014 | 1.237 | reported 49.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.283 | 1.014 | 0.3089 | reported 197.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.398 | 1.014 | 0.7252 | reported 83.9 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.155 | 1.014 | 0.878 | reported 69.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.955 | 1.014 | 1.062 | reported 57.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.25 | 1.014 | 0.312 | reported 195.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.867 | 1.014 | 0.5433 | reported 112.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.167 | 1.014 | 0.4681 | reported 130.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -279,6 +279,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

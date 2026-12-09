@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Sorafenib&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/&quot;},{&quot;label&quot;:&quot;Karovic_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sorafenib_Karovic2014_reference&quot;,&quot;label&quot;:&quot;Karovic_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Karovic2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Sorafenib_Huh2021_reference&quot;,&quot;label&quot;:&quot;Huh_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Huh2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sorafenib_Nogova2020_reference&quot;,&quot;label&quot;:&quot;Nogova_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Nogova2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sorafenib_Sheng2017_sorafenib_nanoparticles&quot;,&quot;label&quot;:&quot;Sheng_2017_sorafenib_nanoparticles&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Sheng2017_sorafenib_nanoparticles.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sorafenib_Huh2021_reference&quot;,&quot;label&quot;:&quot;Huh_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Huh2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sorafenib_Karovic2014_reference&quot;,&quot;label&quot;:&quot;Karovic_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Karovic2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Sorafenib_Nogova2020_reference&quot;,&quot;label&quot;:&quot;Nogova_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Nogova2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sorafenib_Sheng2017_sorafenib_nanoparticles&quot;,&quot;label&quot;:&quot;Sheng_2017_sorafenib_nanoparticles&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sorafenib/Sorafenib_Sheng2017_sorafenib_nanoparticles.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Sorafenib — `Sorafenib_Karovic2014_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Sorafenib" model-id="Sorafenib_Karovic2014_reference" status="simulated" stale="false" population="" measured-compound="sorafenib" parameterization="apparent" topology="1C"></div>
+> param_derived: model built from the paper's reported values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="Sorafenib" model-id="Sorafenib_Karovic2014_reference" status="needs_review" stale="false" population="" measured-compound="sorafenib" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Karovic S, Wen Y, Karrison TG, Bakris GL, Levine MR, House LK et al. Sorafenib dose escalation is not uniformly associated with blood pressure elevations in normotensive patients with advanced malignancies. Clinical pharmacology and therapeutics 96(1):27-35 (2014).
@@ -27,6 +29,8 @@ Karovic S, Wen Y, Karrison TG, Bakris GL, Levine MR, House LK et al. Sorafenib d
 <figure class="pk-models-diagram"><img src="drugs/toxin_sorafenib/Sorafenib_Karovic2014_reference/Sorafenib_Karovic2014_reference.svg" alt="Sorafenib_Karovic2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_sorafenib v_f_sorafenib kabs_sorafenib"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Karovic S, Wen Y, Karrison TG, Bakris GL, Levine MR, House LK et al. Sorafenib d
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss:120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss:120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +53,11 @@ Karovic S, Wen Y, Karrison TG, Bakris GL, Levine MR, House LK et al. Sorafenib d
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**param_derived: model built from the paper's reported values, not a model the paper fitted.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — sorafenib: CL/F 11 L/h, V/F 2.9e+03 L, kabs 1.3 1/h.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -119,6 +125,7 @@ _No second reader extracted anything for this record; it is not cross-checked._
 | T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

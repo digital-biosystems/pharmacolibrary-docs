@@ -51,7 +51,7 @@ Ito M, Aizawa K, Komiya I, Miyagi K, Fujita M, Umemura K. [Pharmacokinetics of t
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 None of the extracted parameters is ethyl loflazepate's own; they describe CM7116.
 
@@ -109,7 +109,8 @@ None of the extracted parameters is ethyl loflazepate's own; they describe CM711
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | pass | 132 | 132 | 0.9998 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 132 | 132 | 0.9998 | reported 132.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

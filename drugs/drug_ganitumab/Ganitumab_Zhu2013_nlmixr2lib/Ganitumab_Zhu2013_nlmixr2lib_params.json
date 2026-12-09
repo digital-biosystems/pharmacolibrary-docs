@@ -1,0 +1,29 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ganitumab_Zhu2013_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.858805555555555e-09,
+  "F": 1.0,
+  "VdPerKg": 5.5e-05,
+  "VdpPerKg": 4.871428571428572e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 7.245361111111112e-09,
+  "k21": 7.245361111111112e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.00000006621
+ },
+ "reference_peaks": {
+  "C_central": 0.002594348620622702
+ },
+ "stop_time": 1728000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

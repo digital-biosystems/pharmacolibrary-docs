@@ -4,11 +4,11 @@
 
 # Contezolid — `Contezolid_Wu2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> This record was reviewed on 2026-11-20 12:50 UTC (Rejected), but the paper was screened again on 2026-10-22 10:19 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters.
+> The paper reports none of the model's key parameters.
 
-<div class="pk-model-meta" hidden drug="Contezolid" model-id="Contezolid_Wu2026_reference" status="rejected" stale="true" population="adult patients with pneumonia" measured-compound="contezolid" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Contezolid" model-id="Contezolid_Wu2026_reference" status="rejected" stale="false" population="adult patients with pneumonia" measured-compound="contezolid" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Wu H, Cheng Z, Ding F, Hua J, Wang H, Meng X et al. Evaluation of the clinical efficacy, safety, and permeability in pulmonary epithelial lining fluid of contezolid, a novel oxazolidinone drug, in adult patients with pneumonia. Antimicrobial agents and chemotherapy 70(4):e0103325 (2026).
@@ -32,7 +32,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07B&quot;,&quot;href&quot;:&quot;atc/N07B.md&quot;},{&quot;label&quot;:&quot;nicotine&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/&quot;},{&quot;label&quot;:&quot;Olsson_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Olsson2021_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;Olsson_2021_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_PAGE_momentary_craving_reduction&quot;,&quot;label&quot;:&quot;Germovsek_2018_PAGE \u00b7 momentary craving (reduction)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_PAGE_momentary_craving_reduction.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Olsson2021_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;Olsson_2021_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_ACoP_craving_0_1h&quot;,&quot;label&quot;:&quot;Germovsek_2018_ACoP \u00b7 craving&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_ACoP_craving_0_1h.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_ACoP_craving_1_2h&quot;,&quot;label&quot;:&quot;Germovsek_2018_ACoP \u00b7 craving&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_ACoP_craving_1_2h.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_ACoP_craving_2_4h&quot;,&quot;label&quot;:&quot;Germovsek_2018_ACoP \u00b7 craving&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_ACoP_craving_2_4h.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_ACoP_craving_4_8h&quot;,&quot;label&quot;:&quot;Germovsek_2018_ACoP \u00b7 craving&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_ACoP_craving_4_8h.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_ACoP_craving_8h&quot;,&quot;label&quot;:&quot;Germovsek_2018_ACoP \u00b7 craving&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_ACoP_craving_8h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_PAGE_momentary_craving_reduction&quot;,&quot;label&quot;:&quot;Germovsek_2018_PAGE \u00b7 momentary craving (reduction)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_PAGE_momentary_craving_reduction.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Gomeni_2000_PAGE_craving_scores&quot;,&quot;label&quot;:&quot;Gomeni_2000_PAGE \u00b7 craving scores&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Gomeni_2000_PAGE_craving_scores.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template.
+> model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template (+1 more).
 
 <div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_reference" status="model_quarantined" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="mechanistic" topology="3C"></div>
 
@@ -55,7 +55,7 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 
 ### Reviewer guidance
 
-**model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template.**
+**model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template (+1 more).**
 
 Extracted — nicotine: CL 67.4 L/h, V1 117 L, Q 38.6 L/h, V2 130 L, V 4.3 L/kg.
 
@@ -174,7 +174,7 @@ Extracted — nicotine: CL 67.4 L/h, V1 117 L, Q 38.6 L/h, V2 130 L, V 4.3 L/kg.
 | T2_covariates |  | skipped |  |  | no covariate effects in record |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
 | T3_topology_template |  | fail | 3C → PK_3C* | PK_2C | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable; not_a_result: not acceptable | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_t_half_beta | reference | skipped | 4.5 |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_beta | reference | skipped | 4.5 |  | no simulated metric for this quantity (single reference sim) |

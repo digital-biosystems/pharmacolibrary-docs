@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="factor ix" model-id="FactorIx_Preijers2017_reference" status="needs_review" stale="false" population="hemophilia B patients" measured-compound="factor_ix" parameterization="mechanistic" topology="2C"></div>
 
@@ -52,9 +52,13 @@ T. Preijers, H.C.A.M. Hazendonk, R. Liesner, P. Chowdary, M.H.E. Driessens, D. H
 
 ### Reviewer guidance
 
+**The clearance plausibility check could not be computed.**
+
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — factor ix: CL 293 mL/h/70kg, V1 5.01e+03 mL/70kg, Q 102 mL/h/70kg, V2 4.78e+03 mL/70kg, Q3 1.31e+03 mL/h/70kg, V3 2.08e+03 mL/70kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has factor_ix, the second reading recombinant factor IX; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;esketamine&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Otto_2025_PAGE_VAS_Feeling_High&quot;,&quot;label&quot;:&quot;Otto_2025_PAGE \u00b7 VAS &#x27;Feeling High&#x27;&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_esketamine/pd_Otto_2025_PAGE_VAS_Feeling_High.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # esketamine
 
@@ -20,13 +21,13 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| esketamine (S-Ketamine) | parent | 237.73 | C13H16ClNO | DrugBank | [182137](https://pubchem.ncbi.nlm.nih.gov/compound/182137) | Ashraf_2017_PAGE, Ashraf_2018_PAGE |
+| esketamine (S-Ketamine) | parent | 237.73 | C13H16ClNO | DrugBank | [182137](https://pubchem.ncbi.nlm.nih.gov/compound/182137) | Ashraf_2017_PAGE, Ashraf_2018, Ashraf_2018_PAGE, Flint_2017, Otto_2021, PerezRuixo_2020, Simons_2022 |
 | esnorketamine | metabolite | — (mass units only) | — | — | — | — |
 | S-norketamine | metabolite | 223.7 | C12H14ClNO | PubChem | [11775775](https://pubchem.ncbi.nlm.nih.gov/compound/11775775) | Ashraf_2018_PAGE |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ashraf_2018_PAGE · CL</text><circle cx="288.6" cy="30.0" r="4" fill="#ef6c00"><title>Ashraf_2018_PAGE · CL: 0.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ashraf_2017_PAGE · CL</text><circle cx="435.0" cy="46.0" r="4" fill="#78909c"><title>Ashraf_2017_PAGE · CL: 12.6 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ashraf_2018_PAGE · CL</text><circle cx="288.6" cy="30.0" r="4" fill="#ef6c00"><title>Ashraf_2018_PAGE · CL: 0.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ashraf_2017_PAGE · CL</text><circle cx="435.0" cy="46.0" r="4" fill="#ef6c00"><title>Ashraf_2017_PAGE · CL: 12.6 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -34,8 +35,13 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ashraf_2017_PAGE_reference](drugs/drug_esketamine/Esketamine_Ashraf2017_reference.md) | — | 2-compartment (no model) | 6 | Muhammad Waqar Ashraf et al., A semi-mechanistic model to characteriz…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Ashraf_2017_PAGE_reference](drugs/drug_esketamine/Esketamine_Ashraf2017_reference.md) | held back | 3-compartment, oral | 6 | Muhammad Waqar Ashraf et al., A semi-mechanistic model to characteriz…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_snk, peripheral1_snk, depot_ti…</sub> | [Ashraf_2018_nlmixr2lib_ticlopidine](drugs/drug_esketamine/Esketamine_Ashraf2018_nlmixr2lib_ticlopidine.md) | — | nonlinear / manual (no model) | 0 | Ashraf MW et al., Semimechanistic Population Pharmacokine…, CPT: pharmacometrics & syst… (2018) | [10.1002/psp4.12346](https://doi.org/10.1002/psp4.12346) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ashraf_2018_PAGE_reference](drugs/drug_esketamine/Esketamine_Ashraf2018_reference.md) | — | parent + metabolite (no model) | 3 | Muhammad Waqar Ashraf et al., A semi-PBPK model to describe the mecha…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_snk</sub> | [Flint_2017_nlmixr2lib](drugs/drug_esketamine/Esketamine_Flint2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Flint (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_snk, peripheral1_snk</sub> | [Otto_2021_nlmixr2lib](drugs/drug_esketamine/Esketamine_Otto2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Otto (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, depot3, liver, central_snk, pe…</sub> | [PerezRuixo_2020_nlmixr2lib](drugs/drug_esketamine/Esketamine_PerezRuixo2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | PerezRuixo (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, transit1, transit1_snk, transi…</sub> | [Simons_2022_nlmixr2lib](drugs/drug_esketamine/Esketamine_Simons2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Simonini A et al., Advantages of ketamine in pediatric ane…, Open medicine (Warsaw, Pola… (2022) | [10.1515/med-2022-0509](https://doi.org/10.1515/med-2022-0509) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jonkman_2017_reference](drugs/drug_esketamine/Esketamine_Jonkman2017_reference.md) | — | parent + metabolite (no model) | 0 | Jonkman K et al., Pharmacokinetics and Bioavailability of…, Anesthesiology (2017) | [10.1097/ALN.0000000000001798](https://doi.org/10.1097/ALN.0000000000001798) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Otto_2024_PAGE_reference](drugs/drug_esketamine/Esketamine_Otto2024_reference.md) | — | 1-compartment (no model) | 0 | Marije E. Otto et al., Characterization of absorption kinetics…, PAGE (2024) | — |
 
@@ -47,11 +53,24 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Gao_2018_HCN_current](drugs/drug_esketamine/pd_Gao_2018_HCN_current.md) | HCN current ← ketamine · inhibition effect | — | Gao J et al., HCN channels contribute to the sensitiv…, Oncotarget (2018) | [10.18632/oncotarget.24408](https://doi.org/10.18632/oncotarget.24408) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Gao_2018_LORR](drugs/drug_esketamine/pd_Gao_2018_LORR.md) | loss-of-righting reflex (LORR) ← ketamine · direct sigmoid Emax (Hill) effect | — | Gao J et al., HCN channels contribute to the sensitiv…, Oncotarget (2018) | [10.18632/oncotarget.24408](https://doi.org/10.18632/oncotarget.24408) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goulooze_2019_PAGE_NRSwithdrawal](drugs/drug_esketamine/pd_Goulooze_2019_PAGE_NRSwithdrawal.md) | NRSwithdrawal ← esketamine · direct linear effect | — | Sebastiaan C. Goulooze et al., Novel pharmacometric techniques to quan…, PAGE (2019) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Otto_2025_PAGE_VAS_Feeling_High](drugs/drug_esketamine/pd_Otto_2025_PAGE_VAS_Feeling_High.md) | VAS ‘Feeling High’ ← esketamine · direct linear effect | — | Marije Otto et al., Quantification of subjective effects of…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Coulter_2014_CHOWSS_2](drugs/drug_esketamine/pd_Coulter_2014_CHOWSS_2.md) | Children's Hospital of Wisconsin Sedation Scale score of less than 2 ← ketamine · categorical (graded) response model | — | Coulter FL et al., Ketofol dosing simulations for procedur…, Pediatric emergency care (2014) | [10.1097/PEC.0000000000000222](https://doi.org/10.1097/PEC.0000000000000222) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Flores_2015_HFO](drugs/drug_esketamine/pd_Flores_2015_HFO.md) | HFO power ← ketamine · stimulation effect | — | Flores FJ et al., A PK-PD model of ketamine-induced high-…, Journal of neural engineeri… (2015) | [10.1088/1741-2560/12/5/056006](https://doi.org/10.1088/1741-2560/12/5/056006) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Ko_1997_KATP_channel_activity](drugs/drug_esketamine/pd_Ko_1997_KATP_channel_activity.md) | KATP channel activity ← ketamine · direct sigmoid Emax (Hill) effect | — | Ko SH et al., Blockade of myocardial ATP-sensitive po…, Anesthesiology (1997) | [10.1097/00000542-199707000-00010](https://doi.org/10.1097/00000542-199707000-00010) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kamp_2021_CO](drugs/drug_esketamine/pd_Kamp_2021_CO.md) | cardiac output ← S-ketamine · direct linear effect | — | Kamp J et al., Stereoselective ketamine effect on card…, British journal of anaesthe… (2021) | [10.1016/j.bja.2021.02.034](https://doi.org/10.1016/j.bja.2021.02.034) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Otto_2025_PAGE_VAS_Feeling_High](drugs/drug_esketamine/pd_Otto_2025_PAGE_VAS_Feeling_High.md) | VAS ‘Feeling High’ ← esketamine · direct linear effect | ▶ model + simulator | Marije Otto et al., Quantification of subjective effects of…, PAGE (2025) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=esketamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP2B6` inducer/substrate, `CYP2C19` substrate, `CYP2C9` substrate, `CYP3A4` inducer/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: BDNF (target), EEF2 (inhibitor), GRIN1 (target), GRIN2B (target), NTRK2 (upregulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,13 +84,13 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:49 | 0:35 | 2/2/0 | 8/1/0 | 0/0/0 | 12,140/3,622 | einfracz / qwen3.8-27b | 29 | 5/14 | 27/2 | 0 |
+| 2026-12-07 17:49 | 0:35 | 7/2/0 | 7/2/0 | 0/0/0 | 12,140/3,622 | einfracz / qwen3.8-27b | 29 | 5/14 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1245 matched, 186 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 7  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'elimination half-life of N-desmethyl-apalutamide' 4.6 days ≠ Q47.
 
 <div class="pk-model-meta" hidden drug="apalutamide" model-id="Apalutamide_PrezRuixo2019PAGE_reference" status="needs_review" stale="false" population="healthy males and CRPC/NM-CRPC subjects" measured-compound="apalutamide" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -49,9 +49,13 @@ Carlos Pérez-Ruixo, Jonás Samuel Pérez-Blanco, Caly Chien, Margaret Yu, Danie
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'elimination half-life of N-desmethyl-apalutamide' 4.6 days ≠ Q47.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — apalutamide: t1/2z 18 days, CL 1.31 L/h, t1/2z 4.2 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has apalutamide → n-desmethyl-apalutamide (metabolism), the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

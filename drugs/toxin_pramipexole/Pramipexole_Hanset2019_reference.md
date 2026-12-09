@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Dialysate flow rate Qd is mislabeled as concentration (10.9 µg/L) instead of volumetric flow, causing a dimensional mismatch between units and definition.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q364 unit µg/L ([mass] / [length] ** 3) vs [length] ** 3 / [time].
 
 <div class="pk-model-meta" hidden drug="Pramipexole" model-id="Pramipexole_Hanset2019_reference" status="rejected" stale="false" population="63-year-old man on chronic hemodialysis" measured-compound="Pramipexole" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Hanset N, Hantson P, Saint-Marcoux F, Devresse A, Jadoul M, Labriola L. Influenc
 
 ### Reviewer guidance
 
-**Dialysate flow rate Qd is mislabeled as concentration (10.9 µg/L) instead of volumetric flow, causing a dimensional mismatch between units and definition.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q364 unit µg/L ([mass] / [length] ** 3) vs [length] ** 3 / [time].**
 
-The parameter Qd, defined as dialysate flow rate, carries the unit µg/L (mass/volume) rather than volume/time. This conflict between the parameter's physical meaning and its reported unit prevented conversion to SI standards, leading to rejection of the model record. Extracted — pramipexole: Ct 10.6 µg/L, Qd 10.9 µg/L, CL 76.8 mL/min.
+A reported unit could not be converted (Qd), so that value has no SI equivalent. Extracted — pramipexole: Ct 10.6 µg/L, Qd 10.9 µg/L, CL 76.8 mL/min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

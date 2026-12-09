@@ -17,13 +17,23 @@ Odronextamab is a monoclonal antibody used to treat follicular lymphoma. The med
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Bravo_2026_reference](drugs/drug_odronextamab/Odronextamab_Bravo2026_reference.md) | — | 3-compartment (no model) | 4 | Bravo Padros M et al., Pharmacokinetics of Odronextamab, A Bis…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70162](https://doi.org/10.1002/psp4.70162) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Bravo_2026_nlmixr2lib](drugs/drug_odronextamab/Odronextamab_Bravo2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bravo Padros M et al., Pharmacokinetics of Odronextamab, A Bis…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70162](https://doi.org/10.1002/psp4.70162) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_odronextamab/Odronextamab_Bravo2026_reference.md) | — | 3-compartment (no model) | 4 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [BravoiPadrós_2026_PAGE_TS](drugs/drug_odronextamab/pd_BravoiPadr_s_2026_PAGE_TS.md) | tumor size ← odronextamab · direct Emax (saturable) effect | — | Marçal Bravo i Padrós et al., JOINT MODELING OF TUMOR SIZE AND PROGRE…, PAGE (2026) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=odronextamab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CD3D (binder), MS4A1 (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +47,13 @@ Odronextamab is a monoclonal antibody used to treat follicular lymphoma. The med
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:37 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 5,062/119 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
+| 2026-12-07 00:37 | 0:01 | 1/1/0 | 1/0/0 | 0/0/0 | 5,062/119 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

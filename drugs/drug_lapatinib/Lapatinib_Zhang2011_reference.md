@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> AUC has no unit.
 
 <div class="pk-model-meta" hidden drug="lapatinib" model-id="Lapatinib_Zhang2011_reference" status="needs_review" stale="false" population="cancer patients" measured-compound="lapatinib" parameterization="apparent" topology="2C"></div>
 
@@ -52,9 +52,13 @@ Jianping Zhang, Kevin Koch. Population Pharmacokinetics of Lapatinib in Cancer P
 
 ### Reviewer guidance
 
+**AUC has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lapatinib: CL/F 40.2 L/hr, V1/F 45 L, Q/F 10.9 L/hr, V2/F 338 L, AUC 72 % higher, Fab 28 % higher.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has 72, the second reading none. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

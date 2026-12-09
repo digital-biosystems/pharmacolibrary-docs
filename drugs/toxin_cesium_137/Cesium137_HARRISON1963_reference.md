@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Cesium-137&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/&quot;},{&quot;label&quot;:&quot;HARRISON_1963 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cesium137_HARRISON1963_reference&quot;,&quot;label&quot;:&quot;HARRISON_1963_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_HARRISON1963_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cesium137_Kirchner1994_reference&quot;,&quot;label&quot;:&quot;Kirchner_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Kirchner1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Pan2016_reference&quot;,&quot;label&quot;:&quot;Pan_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Pan2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Talbot1993_reference&quot;,&quot;label&quot;:&quot;Talbot_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Talbot1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Thomas2018_reference&quot;,&quot;label&quot;:&quot;Thomas_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Thomas2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Brown1995_reference&quot;,&quot;label&quot;:&quot;Brown_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Brown1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Dziuk1978_reference&quot;,&quot;label&quot;:&quot;Dziuk_1978_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Dziuk1978_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Jo2024_digestive_tract&quot;,&quot;label&quot;:&quot;Jo_2024_digestive_tract&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Jo2024_digestive_tract.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Jo2024_muscle_and_skin_tissues&quot;,&quot;label&quot;:&quot;Jo_2024_muscle_and_skin_tissues&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Jo2024_muscle_and_skin_tissues.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Quinlin2025_reference&quot;,&quot;label&quot;:&quot;Quinlin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Quinlin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cesium137_Pan2016_reference&quot;,&quot;label&quot;:&quot;Pan_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Pan2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Talbot1993_reference&quot;,&quot;label&quot;:&quot;Talbot_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Talbot1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Thomas2018_reference&quot;,&quot;label&quot;:&quot;Thomas_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Thomas2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Brown1995_reference&quot;,&quot;label&quot;:&quot;Brown_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Brown1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Dziuk1978_reference&quot;,&quot;label&quot;:&quot;Dziuk_1978_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Dziuk1978_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_HARRISON1963_reference&quot;,&quot;label&quot;:&quot;HARRISON_1963_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_HARRISON1963_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cesium137_Jo2024_digestive_tract&quot;,&quot;label&quot;:&quot;Jo_2024_digestive_tract&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Jo2024_digestive_tract.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Jo2024_muscle_and_skin_tissues&quot;,&quot;label&quot;:&quot;Jo_2024_muscle_and_skin_tissues&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Jo2024_muscle_and_skin_tissues.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Kirchner1994_reference&quot;,&quot;label&quot;:&quot;Kirchner_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Kirchner1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cesium137_Quinlin2025_reference&quot;,&quot;label&quot;:&quot;Quinlin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cesium_137/Cesium137_Quinlin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Cesium-137 — `Cesium137_HARRISON1963_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Cesium-137" model-id="Cesium137_HARRISON1963_reference" status="simulated" stale="false" population="human subjects" measured-compound="Cesium-137" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Cesium-137" model-id="Cesium137_HARRISON1963_reference" status="needs_review" stale="false" population="human subjects" measured-compound="Cesium-137" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 HARRISON J, MCNEILL KG. EFFECT OF CHLOROTHIAZIDE ON CESIUM-137 EXCRETION IN HUMAN SUBJECTS. Canadian Medical Association journal 89(25):1266–1269 (1963).
@@ -24,6 +26,8 @@ HARRISON J, MCNEILL KG. EFFECT OF CHLOROTHIAZIDE ON CESIUM-137 EXCRETION IN HUMA
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2_cesium_137"></div>
 
 | label | parameter | value | unit |
@@ -34,7 +38,7 @@ HARRISON J, MCNEILL KG. EFFECT OF CHLOROTHIAZIDE ON CESIUM-137 EXCRETION IN HUMA
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -44,11 +48,11 @@ HARRISON J, MCNEILL KG. EFFECT OF CHLOROTHIAZIDE ON CESIUM-137 EXCRETION IN HUMA
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cesium 137: t1/2γ 42 days.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -102,7 +106,8 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_output_variable | pass | retainedFraction (measured=Cesium-137) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

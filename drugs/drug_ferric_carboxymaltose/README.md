@@ -27,6 +27,8 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states ivip, plasma, bone, gut, heart, kidney…</sub> | [Fan_2025_nlmixr2lib_human_pbpk](drugs/drug_ferric_carboxymaltose/FerricCarboxymaltose_Fan2025_nlmixr2lib_human_pbpk.md) | — | nonlinear / manual (no model) | 0 | Fan (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states ivip, plasma, bone, gut, heart, kidney…</sub> | [↳ nlmixr2lib_rat_pbpk](drugs/drug_ferric_carboxymaltose/FerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [CAO_2025_PAGE_reference](drugs/drug_ferric_carboxymaltose/FerricCarboxymaltose_CAO2025_reference.md) | — | general linear (no model) | 0 | Kangna CAO et al., Predicting tissue iron distribution fol…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Cao_2024_PAGE_2_reference](drugs/drug_ferric_carboxymaltose/FerricCarboxymaltose_Cao2024_reference.md) | — | general linear (no model) | 0 | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
 
@@ -36,7 +38,15 @@
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_HGB](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_HGB.md) | hemoglobin (HGB) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_PLT](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_PLT.md) | platelet count (PLT) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_RBC](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_RBC.md) | red blood cell count (RBC) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_RBC](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_RBC.md) | red blood cell count (RBC) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ferric_carboxymaltose).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +60,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:10 | 0:00 | 0/2/0 | 3/0/0 | 0/0/0 | 1,618/95 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:10 | 0:00 | 2/2/0 | 3/0/0 | 0/0/0 | 1,618/95 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 2 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

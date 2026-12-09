@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Parathion record rejected as abstract-only, lacking kinetic parameters and containing unreachable metabolite compartments.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Parathion" model-id="Parathion_Gosselin2004_reference" status="rejected" stale="false" population="humans" measured-compound="Parathion" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -50,13 +50,13 @@ Gosselin NH, Bouchard M, Brunet RC, Dumoulin MJ, Carrier G. Toxicokinetic modeli
 
 ### Reviewer guidance
 
-**Parathion record rejected as abstract-only, lacking kinetic parameters and containing unreachable metabolite compartments.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c8 unreachable/orphan compartment or unlinked metabolite.**
 
-The record was built solely from the abstract, causing reported summary statistics to stand in for a fitted model. The metabolite compartments for p-nitrophenol and alkyl phosphates were identified as unreachable or orphan nodes. Second reader disagreements highlighted conflicting primary analyte identification and parameter extraction discrepancies. Extracted — parathion: kabs 0.085 h(-1); alkyl phosphates: MRT 30 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — parathion: kabs 0.085 h(-1); alkyl phosphates: MRT 30 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Parathion, the second reading p-nitrophenol (p-NP); it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

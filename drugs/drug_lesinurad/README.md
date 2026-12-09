@@ -51,7 +51,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:55 | 0:01 | 0/0/0 | 3/0/0 | 0/0/0 | 3,929/121 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 05:52 | 0:02 | 0/0/0 | 3/0/0 | 0/0/0 | 4,433/102 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -69,6 +69,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Ayyar_2019 | irrelevant | 0 | 0 | The paper describes a pharmacodynamic (PD) modeling framework for circadian rhythms and uses lesinurad only as a qualitative example of uricosuric effect, reporting no pharmacokinetic parameters. |
 | popPK | Hill-McManus_2018 | relevant | 6 | 0 | The paper uses a two-compartment PK model for lesinurad in a simulation study, but the specific numeric parameter values are not present in the provided evidence. |
 | popPK | HillMcManus_2018_PAGE | irrelevant | 2 | 0 | The study uses lesinurad PK models as inputs for a pharmacoeconomic simulation and does not report original quantitative PK parameter values for lesinurad in the evidence. |
+| popPK | Wang_2018_ACoP_4 | irrelevant | 4 | 1 | The paper reports qualitative PK changes (percentages of Cmax reduction) but lacks quantitative compartmental parameters (CL, V, Q, ka) for lesinurad in the provided text. |
 
 
 </details>

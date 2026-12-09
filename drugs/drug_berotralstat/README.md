@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B06A&quot;,&quot;href&quot;:&quot;atc/B06A.md&quot;},{&quot;label&quot;:&quot;berotralstat&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Berotralstat_Mathis2022_parameter_estimate_rse&quot;,&quot;label&quot;:&quot;Mathis_2022_parameter_estimate_rse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Berotralstat_Mathis2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mathis_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_berotralstat/Berotralstat_Mathis2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Berotralstat_Mathis2022_parameter_estimate_rse&quot;,&quot;label&quot;:&quot;Mathis_2022_parameter_estimate_rse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # berotralstat
 
@@ -25,20 +25,47 @@ Berotralstat is a plasma kallikrein inhibitor used to prevent attacks of heredit
 
 ## Start here
 
-> **Mathis_2022_parameter_estimate_rse** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy subjects and patients with hereditary angioedema. [Run it in the simulator](drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse.md?tab=Simulation) · [record](drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse.md)
+> **Mathis_2022_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adults (including 7 with severe renal impairment and 18 with Child-Pugh A-C hepatic impairment) and patients with hereditary angioedema (400 of 771, studies BCX7353-203, -204, -301 and -302); 16 subjects were 17 years or younger, n = 771. [Run it in the simulator](drugs/drug_berotralstat/Berotralstat_Mathis2022_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_berotralstat/Berotralstat_Mathis2022_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mathis_2022 · CL</text><circle cx="426.2" cy="30.0" r="4" fill="#ef6c00"><title>Mathis_2022 · CL: 47.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mathis_2022 · CL/F</text><circle cx="426.2" cy="46.0" r="4" fill="#66bb6a"><title>Mathis_2022 · CL/F: 47.3 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mathis_2022 · V</text><circle cx="266.1" cy="30.0" r="4" fill="#ef6c00"><title>Mathis_2022 · V: 1650 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mathis_2022 · V1/F</text><circle cx="266.1" cy="46.0" r="4" fill="#66bb6a"><title>Mathis_2022 · V1/F: 1650 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Mathis_2022_parameter_estimate_rse](drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse.md) | ▶ model + simulator | 1-compartment, oral | 7 | Mathis A et al., Population pharmacokinetic modeling and…, Clinical and translational… (2022) | [10.1111/cts.13233](https://doi.org/10.1111/cts.13233) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Mathis_2022_nlmixr2lib](drugs/drug_berotralstat/Berotralstat_Mathis2022_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, oral | 8 | Mathis A et al., Population pharmacokinetic modeling and…, Clinical and translational… (2022) | [10.1111/cts.13233](https://doi.org/10.1111/cts.13233) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [↳ parameter_estimate_rse](drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse.md) | ▶ model + simulator | 1-compartment, oral | 7 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ adolescents_12_18_years](drugs/drug_berotralstat/Berotralstat_Mathis2022_adolescents_12_18_years.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ low_weight_adults_60_80_kg](drugs/drug_berotralstat/Berotralstat_Mathis2022_low_weight_adults_60_80_kg.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ normal_weight_adults_80_100_kg](drugs/drug_berotralstat/Berotralstat_Mathis2022_normal_weight_adults_80_100_kg.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ overweight_adults_100_120_kg](drugs/drug_berotralstat/Berotralstat_Mathis2022_overweight_adults_100_120_kg.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ underweight_adults_40_60_kg](drugs/drug_berotralstat/Berotralstat_Mathis2022_underweight_adults_40_60_kg.md) | — | 1-compartment (no model) | 3 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=berotralstat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor, `CYP3A4` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: KLKB1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,13 +79,13 @@ Berotralstat is a plasma kallikrein inhibitor used to prevent attacks of heredit
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 00:57 | 5:33 | 1/5/0 | 0/0/0 | 0/0/0 | 151,574/15,215 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-10-06 00:57 | 5:33 | 2/5/0 | 0/0/0 | 0/0/0 | 151,574/15,215 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
+- **records:** 7  ·  extracted 1  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;4-Aminopyridine&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/&quot;},{&quot;label&quot;:&quot;Capacio_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Aminopyridine_Capacio1997_reference&quot;,&quot;label&quot;:&quot;Capacio_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Capacio1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_4Aminopyridine_Rupp1983_reference&quot;,&quot;label&quot;:&quot;Rupp_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Rupp1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_17_hour_incubation&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_17_hour_incubation_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_65_hour_incubation&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_65_hour_incubation_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Hayes2003_reference&quot;,&quot;label&quot;:&quot;Hayes_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Hayes2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Kitzman1984_reference&quot;,&quot;label&quot;:&quot;Kitzman_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Kitzman1984_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Weir2013v2_reference&quot;,&quot;label&quot;:&quot;Weir_2013_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Weir2013v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Aminopyridine_Rupp1983_reference&quot;,&quot;label&quot;:&quot;Rupp_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Rupp1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_17_hour_incubation&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_17_hour_incubation_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_65_hour_incubation&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac&quot;,&quot;label&quot;:&quot;Caggiano_2013_2_proportion_of_sample_radioactivity_65_hour_incubation_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Capacio1997_reference&quot;,&quot;label&quot;:&quot;Capacio_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Capacio1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_4Aminopyridine_Hayes2003_reference&quot;,&quot;label&quot;:&quot;Hayes_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Hayes2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Kitzman1984_reference&quot;,&quot;label&quot;:&quot;Kitzman_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Kitzman1984_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Aminopyridine_Weir2013v2_reference&quot;,&quot;label&quot;:&quot;Weir_2013_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_aminopyridine/D_4Aminopyridine_Weir2013v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 4-Aminopyridine — `D_4Aminopyridine_Capacio1997_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-<div class="pk-model-meta" hidden drug="4-Aminopyridine" model-id="D_4Aminopyridine_Capacio1997_reference" status="simulated" stale="false" population="awake chronically instrumented and uninstrumented guinea pigs" measured-compound="4-aminopyridine" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations; x1_cross_check.
+
+<div class="pk-model-meta" hidden drug="4-Aminopyridine" model-id="D_4Aminopyridine_Capacio1997_reference" status="needs_review" stale="false" population="awake chronically instrumented and uninstrumented guinea pigs" measured-compound="4-aminopyridine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Capacio BR, Chang FC, Spriggs D, Byers CE, Matthews RL, Benton BJ. Pharmacokinetics and pharmacodynamics of 4-aminopyridine in awake guinea pigs. Drug and chemical toxicology 20(3):151–172 (1997).
@@ -27,6 +29,8 @@ Capacio BR, Chang FC, Spriggs D, Byers CE, Matthews RL, Benton BJ. Pharmacokinet
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_4_aminopyridine"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Capacio BR, Chang FC, Spriggs D, Byers CE, Matthews RL, Benton BJ. Pharmacokinet
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss:120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +51,13 @@ Capacio BR, Chang FC, Spriggs D, Byers CE, Matthews RL, Benton BJ. Pharmacokinet
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — 4 aminopyridine: t1/2z 65 min.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of duration of action: this record has none, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -134,14 +138,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | retainedFraction (measured=4-aminopyridine) | retainedFraction | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
-| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=4-aminopyridine) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.444 (4 of 9 compared fields agree, 5 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check agreement 0.444 is below 0.5: verdict partial; agreement 0.444 (4 of 9 compared fields agree, 5 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

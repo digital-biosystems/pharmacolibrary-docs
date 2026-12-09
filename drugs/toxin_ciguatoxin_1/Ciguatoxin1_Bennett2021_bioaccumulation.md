@@ -115,12 +115,13 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 2328 | 2328 | 1 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1800 | 2328 | 1.293 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3432 | 2328 | 0.6783 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3552 | 2328 | 0.6554 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3432 | 2328 | 0.6783 | d→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3768 | 2328 | 0.6178 | d→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 2328 | 2328 | 1 | reported 97.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1800 | 2328 | 1.293 | reported 75.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3432 | 2328 | 0.6783 | reported 143.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3552 | 2328 | 0.6554 | reported 148.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3432 | 2328 | 0.6783 | reported 143.0 d→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3768 | 2328 | 0.6178 | reported 157.0 d→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -138,11 +139,11 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_modelica.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_fmi.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_matlab.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_matlab.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_sbml.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_cellml.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_sbml.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_cellml.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Bennett2021_bioaccumulation/Ciguatoxin1_Bennett2021_bioaccumulation_nlmixr2.zip" download>Ciguatoxin1_Bennett2021_bioaccumulation_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

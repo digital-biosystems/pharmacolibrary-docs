@@ -35,9 +35,9 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Gupta_2020_Mpro_activity](drugs/drug_cangrelor/pd_Gupta_2020_Mpro_activity.md) | Mpro activity biomarker turnover ← cangrelor | — | Gupta A et al., Structure-Based Virtual Screening and B…, ACS omega (2020) | [10.1021/acsomega.0c04808](https://doi.org/10.1021/acsomega.0c04808) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Laddomada_2025_PAGE_PAI](drugs/drug_cangrelor/pd_Laddomada_2025_PAGE_PAI.md) | platelet aggregation inhibition ← cangrelor · indirect response — drug inhibits the production of platelet aggregation inhibition | — | Pietro Laddomada et al., In vitro-in vivo differences in the rel…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vargas_2021_LTA](drugs/drug_cangrelor/pd_Vargas_2021_LTA.md) | maximal platelet aggregation ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vargas_2021_MF](drugs/drug_cangrelor/pd_Vargas_2021_MF.md) | thrombus growth ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Gupta_2020_Mpro_binding](drugs/drug_cangrelor/pd_Gupta_2020_Mpro_binding.md) | Mpro binding biomarker turnover ← cangrelor | — | Gupta A et al., Structure-Based Virtual Screening and B…, ACS omega (2020) | [10.1021/acsomega.0c04808](https://doi.org/10.1021/acsomega.0c04808) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vargas_2021_LTA](drugs/drug_cangrelor/pd_Vargas_2021_LTA.md) | maximal platelet aggregation ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vargas_2021_MF](drugs/drug_cangrelor/pd_Vargas_2021_MF.md) | thrombus growth ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 
 ## Pharmacogenomics (PGx)
 
@@ -51,6 +51,18 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cangrelor).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: P2RY12 (inhibitor), P2RY12 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

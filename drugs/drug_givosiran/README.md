@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A16A&quot;,&quot;href&quot;:&quot;atc/A16A.md&quot;},{&quot;label&quot;:&quot;givosiran&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Givosiran_Sten2023_nlmixr2lib_aip&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_aip&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_givosiran/Givosiran_Sten2023_nlmixr2lib_aip.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Givosiran_Sten2023_nlmixr2lib_che&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_che&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_givosiran/Givosiran_Sten2023_nlmixr2lib_che.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # givosiran
 
@@ -13,12 +14,37 @@ Givosiran is a small interfering RNA medication used to treat adults with acute 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q56297041](https://www.wikidata.org/wiki/Q56297041), [Wikipedia](https://en.wikipedia.org/wiki/Givosiran?oldid=1328964097) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Sten_2023_nlmixr2lib_aip** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Acute intermittent porphyria with recurrent neurovisceral attacks, n = 12. [Run it in the simulator](drugs/drug_givosiran/Givosiran_Sten2023_nlmixr2lib_aip.md?tab=Simulation) · [record](drugs/drug_givosiran/Givosiran_Sten2023_nlmixr2lib_aip.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="321.8" cy="30.0" r="4" fill="#ef6c00"><title>Sten_2023 · CL/F: 23.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="365.4" cy="46.0" r="4" fill="#2e7d32"><title>Sten_2023 · CL/F: 31.7 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="420.3" cy="62.0" r="4" fill="#2e7d32"><title>Sten_2023 · CL/F: 45.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="361.2" cy="30.0" r="4" fill="#2e7d32"><title>Sten_2023 · V1/F: 9.51 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="410.1" cy="46.0" r="4" fill="#ef6c00"><title>Sten_2023 · V1/F: 18.1 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="441.6" cy="62.0" r="4" fill="#2e7d32"><title>Sten_2023 · V1/F: 27.4 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: model_quarantined: Cl, Vd, Tlag, k13, k31 left at base-class defaults</sub> | [Sten_2023_model_fitted_to_olpasiran_data_only_estimate_se](drugs/drug_givosiran/Givosiran_Sten2023_model_fitted_to_olpasiran_data_only_estim.md) | held back | 3-compartment, oral | 6 | Sten S et al., Plasma Pharmacokinetics of N-Acetylgala…, Clinical pharmacokinetics (2023) | [10.1007/s40262-023-01314-7](https://doi.org/10.1007/s40262-023-01314-7) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Sten_2023_nlmixr2lib_aip](drugs/drug_givosiran/Givosiran_Sten2023_nlmixr2lib_aip.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten S et al., Plasma Pharmacokinetics of N-Acetylgala…, Clinical pharmacokinetics (2023) | [10.1007/s40262-023-01314-7](https://doi.org/10.1007/s40262-023-01314-7) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [↳ nlmixr2lib_che](drugs/drug_givosiran/Givosiran_Sten2023_nlmixr2lib_che.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: model_quarantined: Cl, Vd, Tlag, k13, k31 left at base-class defaults</sub> | [↳ model_fitted_to_olpasiran_data_only_estimate_se](drugs/drug_givosiran/Givosiran_Sten2023_model_fitted_to_olpasiran_data_only_estim.md) | held back | 3-compartment, oral | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [↳ model_simultaneously_fitted_to_all_data_estimate_se](drugs/drug_givosiran/Givosiran_Sten2023_model_simultaneously_fitted_to_all_data_e.md) | held back | 3-compartment, oral | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from keyword rules on the title and abstract — no LLM answer yet).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_asn1, target, complex, complex…</sub> | [Ayyar_2024_nlmixr2lib](drugs/drug_givosiran/Givosiran_Ayyar2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Ayyar VS et al., Mechanistic Pharmacokinetics and Pharma…, Journal of pharmaceutical s… (2024) | [10.1016/j.xphs.2023.10.026](https://doi.org/10.1016/j.xphs.2023.10.026) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=givosiran).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ALAS1 (inhibitor), ALAS1 mRNA (cleavage).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -32,13 +58,13 @@ Givosiran is a small interfering RNA medication used to treat adults with acute 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 10:42 | 4:55 | 2/0/0 | 0/0/0 | 0/0/0 | 97,172/12,959 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 1/5 | 3/1 | 0 |
+| 2026-10-05 10:42 | 4:55 | 5/0/0 | 0/0/0 | 0/0/0 | 97,172/12,959 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 1/5 | 3/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 37 matched, 35 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 2  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

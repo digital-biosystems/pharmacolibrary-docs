@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;iclaprim&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iclaprim_Lodise2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Lodise_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # iclaprim
 
@@ -14,9 +15,34 @@ Iclaprim is an investigational trimethoprim derivative antibiotic designed to tr
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q907480](https://www.wikidata.org/wiki/Q907480), [Wikipedia](https://en.wikipedia.org/wiki/Iclaprim?oldid=1335570756) (CC BY-SA 4.0) and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| iclaprim | parent | 354.41 | C19H22N4O3 | DrugBank | — | Lodise_2018 |
+
+## Start here
+
+> **Lodise_2018_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adult patients with complicated skin and skin-structure infections (cSSSI). Patients with BMI &gt; 40 and estimated creatinine clearance &lt; 30 mL/min were excluded from the ASSIST studies. cSSSI severity (severe vs not severe) was retained as a covariate on inter-compartmental clearance Q in the final m, n = 470. [Run it in the simulator](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Lodise_2018_nlmixr2lib](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Lodise TP et al., Pharmacokinetic and Pharmacodynamic Ana…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.01184-17](https://doi.org/10.1128/AAC.01184-17) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=iclaprim).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: DHFR (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +56,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:36 | 1:48 | 0/0/0 | 0/0/0 | 0/0/0 | 15,864/419 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-10-07 10:36 | 1:48 | 1/0/0 | 0/0/0 | 0/0/0 | 15,864/419 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 13 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -64,4 +90,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biclaprim%5D&amp;body=Drug%3A%20iclaprim%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iclaprim%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 10:36 UTC</sub>

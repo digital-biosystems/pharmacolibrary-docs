@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Zanamivir_Zuo2020_base",
  "molar_masses": {
-  "central.C": 0.3323098
+  "C_central": 0.3323098
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -29,10 +29,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662054
+  "C_central": 660.0000000662054
  },
  "reference_peaks": {
-  "central.C": 0.007429459102555695
+  "C_central": 0.007429459102555695
  },
  "stop_time": 86400.0,
  "template": "PK_2C",

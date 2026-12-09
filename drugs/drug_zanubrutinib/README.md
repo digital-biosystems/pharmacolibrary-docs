@@ -21,7 +21,7 @@ Zanubrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell l
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| zanubrutinib | parent | 471.561 | C27H29N5O3 | DrugBank | — | Ou_2021 |
+| zanubrutinib | parent | 471.561 | C27H29N5O3 | DrugBank | — | Demin_2025, Ou_2021 |
 
 ## Start here
 
@@ -33,7 +33,27 @@ Zanubrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell l
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub><br><sub>blocking: T1_t_half_beta</sub> | [Ou_2021_reference](drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Ou YC et al., Population Pharmacokinetic Analysis of…, Clinical and translational… (2021) | [10.1111/cts.12948](https://doi.org/10.1111/cts.12948) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states gut_zan, depot_zan, central_zan, perip…</sub> | [Demin_2025_nlmixr2lib_acalabrutinib_ibrutinib_qsp](drugs/drug_zanubrutinib/Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs.md) | — | nonlinear / manual (no model) | 0 | Demin (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Ou_2021_nlmixr2lib](drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Ou YC et al., Population Pharmacokinetic Analysis of…, Clinical and translational… (2021) | [10.1111/cts.12948](https://doi.org/10.1111/cts.12948) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub><br><sub>blocking: T1_t_half_beta</sub> | [↳ reference](drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=zanubrutinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: BLK (inhibitor), BMX (inhibitor), BTK (inhibitor), EGFR (inhibitor), ERBB2 (inhibitor), ERBB4 (inhibitor), FGR (inhibitor), FRK (inhibitor), ITK (inhibitor), JAK2 (inhibitor), JAK3 (inhibitor), LCK (inhibitor), PTK6 (inhibitor), TEC (inhibitor), TXK (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +67,13 @@ Zanubrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:26 | 0:03 | 1/0/0 | 0/0/0 | 0/0/0 | 3,624/177 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-11-24 07:26 | 0:03 | 3/0/0 | 0/0/0 | 0/0/0 | 3,624/177 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because the abstract-only extraction yielded only bioavailability and half-life for 1,1-dimethylbiguanide, lacking essential kinetic parameters like clearance or volume.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_Scheen1996_reference" status="rejected" stale="false" population="healthy volunteers and diabetic patients" measured-compound="1,1-Dimethylbiguanide" parameterization="mechanistic" topology="1C"></div>
 
@@ -43,11 +43,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The record was rejected because the abstract-only extraction yielded only bioavailability and half-life for 1,1-dimethylbiguanide, lacking essential kinetic parameters like clearance or volume.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The model record, derived solely from an abstract, lists absolute oral bioavailability and mean plasma elimination half-life as the only kinetic inputs. It lacks fundamental pharmacokinetic parameters such as clearance, volume of distribution, or rate constants required for structural modeling. Consequently, the abstract summary statistics cannot serve as a substitute for a properly fitted compartmental model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 

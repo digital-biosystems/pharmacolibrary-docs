@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's terminal half-life; model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) (+2 more).
+> The model does not reproduce the paper's terminal half-life; model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) (+3 more).
 
 <div class="pk-model-meta" hidden drug="sulfamethoxazole" model-id="Sulfamethoxazole_Ekstrand2026_reference" status="model_quarantined" stale="false" population="Beagle dogs" measured-compound="sulfamethoxazole" parameterization="mechanistic" topology="3C"></div>
 
@@ -59,7 +59,7 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life; model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) (+2 more).**
+**The model does not reproduce the paper's terminal half-life; model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) (+3 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — sulfamethoxazole: CL 0.43 L/h/kg, V1 0.37 L/kg, V2 0.09 L/kg, Q 0.14 L/h/kg, kabs 3.69 1/h, Fab 0.94, V 2.62 L/kg.
 
@@ -169,19 +169,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | C_central (measured=sulfamethoxazole) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 3C → PK_3C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.85 (17 of 20 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.85 | cross-check contradicted by a second reader: verdict disputed; agreement 0.85 (17 of 20 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | skipped |  | 0.5957 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | fail | 7.5 | 0.5957 | 0.0794 | reported 7.5 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 12.6 | 0.5957 | 0.0473 | reported 12.6 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 4.2 | 0.5957 | 0.1418 | reported 4.2 h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 0.5957 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | fail | 0.1 | 0.5957 | 5.957 | reported 0.1 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.1 | 0.5957 | 0.5416 | reported 1.1 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.39 | 0.5957 | 1.528 | reported 0.39 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 0.61 | 0.5957 | 0.9766 | reported 0.61 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.19 | 0.5957 | 3.135 | reported 0.19 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.2 | 0.5957 | 0.1418 | reported 4.2 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 0.8883 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 7.5 | 0.8883 | 0.1184 | reported 7.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 12.6 | 0.8883 | 0.0705 | reported 12.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4.2 | 0.8883 | 0.2115 | reported 4.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 0.8883 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.1 | 0.8883 | 8.883 | reported 0.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.1 | 0.8883 | 0.8075 | reported 1.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.39 | 0.8883 | 2.278 | reported 0.39 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.61 | 0.8883 | 1.456 | reported 0.61 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.19 | 0.8883 | 4.675 | reported 0.19 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.2 | 0.8883 | 0.2115 | reported 4.2 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 0.5333 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 0.5333 |  | the transcribed record carries no number for this value |
 

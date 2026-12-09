@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Methotrimeprazine&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/&quot;},{&quot;label&quot;:&quot;ter_2003 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methotrimeprazine_Bagli1995_reference&quot;,&quot;label&quot;:&quot;Bagli_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Bagli1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Dahl1976_reference&quot;,&quot;label&quot;:&quot;Dahl_1976_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Dahl1976_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Hals1982_reference&quot;,&quot;label&quot;:&quot;Hals_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Hals1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_ter2003_reference&quot;,&quot;label&quot;:&quot;ter_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methotrimeprazine_Bagli1995_reference&quot;,&quot;label&quot;:&quot;Bagli_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Bagli1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Dahl1976_reference&quot;,&quot;label&quot;:&quot;Dahl_1976_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Dahl1976_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_Hals1982_reference&quot;,&quot;label&quot;:&quot;Hals_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_Hals1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methotrimeprazine_ter2003_reference&quot;,&quot;label&quot;:&quot;ter_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record uses a midpoint value for V/F because the source printed only a range, and it relies solely on abstract summary statistics rather than a fitted model.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Methotrimeprazine" model-id="Methotrimeprazine_ter2003_reference" status="needs_review" stale="false" population="unknown" measured-compound="Levomepromazine" parameterization="apparent" topology="1C"></div>
 
@@ -53,11 +53,11 @@ ter Horst PG, Foudraine NA, Cuypers G, van Dijk EA, Oldenhof NJ. Simultaneous de
 
 ### Reviewer guidance
 
-**The record uses a midpoint value for V/F because the source printed only a range, and it relies solely on abstract summary statistics rather than a fitted model.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The apparent volume of distribution is recorded as 4.1 L, but the source text indicates this value was derived as the midpoint of a reported range rather than a specific point estimate. Additionally, the model structure is limited because it was constructed exclusively from the abstract, meaning the listed clearance and half-life are summary statistics standing in for a full population pharmacokinetic fit. Extracted — methotrimeprazine: V/F 4.1 L, CL 309 L/h, t1/2z 1.5 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — methotrimeprazine: V/F 4.1 L, CL 309 L/h, t1/2z 1.5 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -134,11 +134,11 @@ The apparent volume of distribution is recorded as 4.1 L, but the source text in
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_modelica.zip" download>Methotrimeprazine_ter2003_reference_modelica.zip</a> <span class="pk-size">(5.2 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_fmi.zip" download>Methotrimeprazine_ter2003_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_matlab.zip" download>Methotrimeprazine_ter2003_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_matlab.zip" download>Methotrimeprazine_ter2003_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_matlab_simbio.zip" download>Methotrimeprazine_ter2003_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_sbml.zip" download>Methotrimeprazine_ter2003_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_cellml.zip" download>Methotrimeprazine_ter2003_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_sbml.zip" download>Methotrimeprazine_ter2003_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_cellml.zip" download>Methotrimeprazine_ter2003_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_methotrimeprazine/Methotrimeprazine_ter2003_reference/Methotrimeprazine_ter2003_reference_nlmixr2.zip" download>Methotrimeprazine_ter2003_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -160,7 +160,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 5.857e-05 | m3/kg |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

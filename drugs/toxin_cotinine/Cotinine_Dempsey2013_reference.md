@@ -49,7 +49,7 @@ Dempsey DA, Sambol NC, Jacob P, Hoffmann E, Tyndale RF, Fuentes-Afflick E et al.
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -109,8 +109,9 @@ Dempsey DA, Sambol NC, Jacob P, Hoffmann E, Tyndale RF, Fuentes-Afflick E et al.
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 17.9 | 17.9 | 1 | hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 19.5 | 17.9 | 0.918 | hr→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 17.9 | 17.9 | 1 | reported 17.9 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 19.5 | 17.9 | 0.918 | reported 19.5 hr→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

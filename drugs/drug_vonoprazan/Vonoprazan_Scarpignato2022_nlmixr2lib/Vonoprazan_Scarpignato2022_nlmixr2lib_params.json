@@ -1,0 +1,51 @@
+{
+ "dose_source": "library default",
+ "model_id": "Vonoprazan_Scarpignato2022_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.34539
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Scarpignato_2022:other_prose",
+    "value_si": 42.3
+   },
+   {
+    "source": "Scarpignato_2022:other_prose",
+    "value_si": 71.3
+   },
+   {
+    "source": "Scarpignato_2022:discussion_prose",
+    "value_si": 1.8
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 3.305555555555556e-05,
+  "F": 1.0,
+  "MM": 0.34539,
+  "Tlag": 810.0,
+  "VdPerKg": 0.014814285714285714,
+  "VdpPerKg": 0.0040870285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.4e-05,
+  "k21": 1.4e-05,
+  "ka": 0.0005563833333333333,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6223.981071390239
+ },
+ "reference_peaks": {
+  "C_central": 7.749610205204674e-05
+ },
+ "stop_time": 115200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

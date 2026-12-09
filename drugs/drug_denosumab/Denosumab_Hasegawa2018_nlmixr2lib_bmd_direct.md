@@ -5,11 +5,11 @@
 
 # denosumab — `Denosumab_Hasegawa2018_nlmixr2lib_bmd_direct`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:03 UTC (Needs review), but the paper was screened again on , so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target.
 
-<div class="pk-model-meta" hidden drug="denosumab" model-id="Denosumab_Hasegawa2018_nlmixr2lib_bmd_direct" status="needs_review" stale="true" population="" measured-compound="denosumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="denosumab" model-id="Denosumab_Hasegawa2018_nlmixr2lib_bmd_direct" status="needs_review" stale="false" population="" measured-compound="denosumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Hasegawa_2018)
@@ -36,7 +36,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

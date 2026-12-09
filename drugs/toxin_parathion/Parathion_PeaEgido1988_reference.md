@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The record lacks clear kinetic parameters, relying on abstract-only data where absorption rate constant was 33 h-1.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Parathion" model-id="Parathion_PeaEgido1988_reference" status="rejected" stale="false" population="rabbits" measured-compound="Parathion" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,13 +51,13 @@ Peña-Egido MJ, Rivas-Gonzalo JC, Mariño-Hernandez EL. Toxicokinetics of parath
 
 ### Reviewer guidance
 
-**The record lacks clear kinetic parameters, relying on abstract-only data where absorption rate constant was 33 h-1.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The paper only provided summary statistics because only the abstract was analyzed. A second reader disagreed on dose (1.5) and slow disposition half-life (5.08), which were missing from the original extraction. The absence of comprehensive kinetic data led to the rejection. Extracted — parathion: kabs 33 h-1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — parathion: kabs 33 h-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of dose: this record has none, the second reading 1.5; it also differs on 1 more field. That field does not shape the model.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

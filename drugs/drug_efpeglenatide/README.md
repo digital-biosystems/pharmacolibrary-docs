@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Efpeglenatide&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efpeglenatide_Choi2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Choi_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Efpeglenatide
 
@@ -13,18 +14,34 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB15650">DrugBank DB15650</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Start here
+
+> **Choi_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Type 2 diabetes mellitus (293 participants, 58.84%) or non-diabetic obesity (205 participants, 41.16%), n = 498. [Run it in the simulator](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Choi_2025_reference](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_reference.md) | — | 2-compartment (no model) | 4 | Choi S et al., Population pharmacokinetics of efpeglen…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1715585](https://doi.org/10.3389/fphar.2025.1715585) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Choi_2025_nlmixr2lib](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Choi S et al., Population pharmacokinetics of efpeglen…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1715585](https://doi.org/10.3389/fphar.2025.1715585) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_reference.md) | — | 2-compartment (no model) | 4 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ma_2018_PAGE_HbA1c](drugs/drug_efpeglenatide/pd_Ma_2018_PAGE_HbA1c.md) | glycated hemoglobin A1c (HbA1c) ← efpeglenatide · indirect response — drug inhibits the production of glycated hemoglobin A1c (HbA1c) | — | Lei Ma et al., Efpeglenatide dose selection for a phas…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Seo_2025_PAGE_Nausea_and_Vomiting](drugs/drug_efpeglenatide/pd_Seo_2025_PAGE_Nausea_and_Vomiting.md) | Nausea and Vomiting ← efpeglenatide · inhibition effect | — | Jiyoung Seo et al., Repeated time-to-events model of Nausea…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Ma_2018_PAGE_HbA1c](drugs/drug_efpeglenatide/pd_Ma_2018_PAGE_HbA1c.md) | glycated hemoglobin A1c (HbA1c) ← efpeglenatide · indirect response — drug inhibits the production of glycated hemoglobin A1c (HbA1c) | model (no simulator) | Lei Ma et al., Efpeglenatide dose selection for a phas…, PAGE (2018) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=efpeglenatide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: GLP1R (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +55,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:10 | 0:12 | 0/1/0 | 2/0/0 | 0/0/0 | 8,056/1,897 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 16:10 | 0:12 | 1/1/0 | 2/0/0 | 0/0/0 | 8,056/1,897 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

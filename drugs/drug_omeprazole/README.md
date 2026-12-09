@@ -207,7 +207,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:25 | 0:13 | 49/9/0 | 14/1/0 | 5/0/34 | 3,514/32 | einfracz / qwen3.8-27b | 140 | 78/54 | 64/76 | 0 |
+| 2026-12-08 06:06 | 0:03 | 49/9/0 | 14/1/0 | 5/0/34 | 1,310/86 | einfracz / qwen3.8-27b | 140 | 78/54 | 64/76 | 0 |
 
 ## Coverage
 
@@ -233,7 +233,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Anfinogenova_2026.pdf` | Anfinogenova ND et al., Pharmacogenetic Drug Administration and…, Archives of medical research (2026) | pgx | 5 | [10.1016/j.arcmed.2025.103307](https://doi.org/10.1016/j.arcmed.2025.103307) | [40997434](https://www.ncbi.nlm.nih.gov/pubmed/40997434) | metadata signals extractable PGX data (CYP3A5) |
 | `Rost_1995.pdf` | Rost KL et al., Phenocopies of poor metabolizers of ome…, Journal of hepatology (1995) | pgx | 5 |  | [8550990](https://www.ncbi.nlm.nih.gov/pubmed/8550990) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-12-08 01:25 UTC</sub>
+<sub>queue written 2026-12-08 06:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -267,6 +267,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Birkett_1995 | irrelevant | 0 | 0 | This is a market uptake/economic modeling study analyzing sales data (DDD), not a pharmacokinetic study reporting disposition parameters like clearance or volume for omeprazole. |
 | PD | Birkett_1995 | not_relevant | 0 | 0 | The paper models market uptake (utilization over time) using a sigmoidal curve, not pharmacodynamic exposure-response or dose-response relationships for omeprazole. |
 | PGx | Blanco_2020 | not_relevant | 6 | 5 | The study focuses on the effect of omeprazole on voriconazole PK, not the pharmacogenomics of omeprazole itself; the CYP2C19 data is used to adjust for voriconazole variability. |
+| popPK | Bordin_2009_PAGE | irrelevant | 2 | 0 | The study reports non-compartmental parameters (AUC, Cmax, Tmax) and explicitly notes that clearance (CL) and volume (V) were not estimated; no specific numeric values for these parameters are provided in the text, only qualitative comparisons. |
 | PD | Bouziana_2015 | not_relevant | 1 | 0 | The text is a qualitative review of the clinical interaction between clopidogrel and omeprazole, mentioning that PD studies suggest attenuation of antiplatelet effect, but it does not report any numeric PD parameters, concentration-effect curves, or dose-response data. |
 | popPK | Brayden_1994 | irrelevant | 0 | 0 | The study is an electrophysiological analysis of rabbit Peyer's patches where omeprazole is used only as a non-affecting control agent, not for PK parameter estimation. |
 | PD | Brayden_1994 | not_relevant | 0 | 0 | The paper studies electrophysiology in rabbit intestine; omeprazole is only mentioned as an ineffective inhibitor of a cholinomimetic response, with no PK/PD modeling or dose-response analysis for omeprazole. |
@@ -397,6 +398,8 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Mulford_2026 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) model for vonoprazan, not omeprazole, and contains no pharmacodynamic (PD) or exposure-response analysis. |
 | popPK | Na_2021 | irrelevant | 3 | 0 | The study reports PK parameters (AUC ratios) but lacks the specific quantitative disposition parameters (CL, V, Ka, t1/2) and population model estimates required for extraction. |
 | popPK | Nagase_2020 | irrelevant | 0 | 0 | The study analyzes the population pharmacokinetics of esomeprazole, which is a distinct drug (the S-enantiomer of omeprazole), not omeprazole itself. |
+| popPK | Nakamaru_2017_ACoP | irrelevant | 3 | 1 | Omeprazole is used as a positive control/inducer for CYP1A2 assessment, not as the primary subject of a PK parameter study, and specific quantitative disposition parameters (CL, V, etc.) are not reported. |
+| PGx | Nakamaru_2017_ACoP | not_relevant | 0 | 0 | The paper models CYP1A2 induction and drug-drug interactions (edaravone/caffeine) using omeprazole as a model inducer, but does not report a pharmacogenomic effect on omeprazole's own PK/PD parameters. |
 | PGx | Nazir_2015 | not_relevant | 0 | 0 | The study investigates the effect of the menstrual cycle (hormonal levels) on pharmacokinetics, not the effect of a specific gene variant or genotype. |
 | PGx | Nguyen_2022 | not_relevant | 0 | 0 | The paper reports on clinician adherence to clinical decision support alerts and does not present primary data on the pharmacokinetic or pharmacodynamic effects of gene variants on omeprazole. |
 | PGx | Niwa_2005 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (antifungals inhibiting CYP enzymes) affecting omeprazole PK, rather than pharmacogenomic effects (gene variants/genotypes) on omeprazole PK/PD. |
@@ -452,6 +455,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | VandeKreeke_2024_PAGE | irrelevant | 0 | 0 | Omeprazole is used only as a CYP2C19 probe drug in a PBPK sensitivity analysis, and no specific quantitative PK parameters (CL, V, etc.) for omeprazole are reported in the text. |
 | popPK | Velickovic-Radovanovic_2010 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of tacrolimus, and omeprazole is mentioned only as a co-medication. |
 | popPK | Veličković-Radovanović_2015 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of mycophenolic acid, and omeprazole is only listed as a co-administered covariate. |
+| popPK | VenkateshPillaReddy_2017_ACoP | irrelevant | 1 | 0 | Omeprazole is used only as a probe substrate to characterize CYP enzyme abundance in cancer patients for PBPK model validation, and no specific quantitative PK parameters (CL, V, etc.) are reported in the text. |
 | popPK | Walzer_2012 | irrelevant | 0 | 0 | Omeprazole is used only as a CYP2C19 inhibitor probe to study clobazam pharmacokinetics, not as the subject drug. |
 | PGx | Walzer_2012 | not_relevant | 0 | 0 | The study reports a drug-drug interaction (DDI) where omeprazole affects the pharmacokinetics of clobazam, not a pharmacogenomic effect where a genetic variant affects omeprazole's pharmacokinetics or pharmacodynamics. |
 | popPK | Wang_2021 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of voriconazole, and omeprazole is only mentioned as a covariate affecting voriconazole's elimination, not as the subject drug for PK modeling. |
@@ -468,6 +472,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Wołowiec_2025 | not_relevant | 2 | 0 | The paper is a general review of PPIs discussing mechanisms and clinical effects qualitatively, without providing specific numeric PD parameters (e.g., Emax, EC50) or concentration-effect curves for omeprazole. |
 | PGx | Xiaodong_1994 | not_relevant | 0 | 0 | The paper assesses the drug-drug interaction between omeprazole and phenacetin, not how a specific genetic variant alters omeprazole's PK/PD parameters. |
 | popPK | Xu_2008 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for infliximab, not omeprazole, which is only mentioned as a concomitant medication. |
+| popPK | Xu_2018_ACoP_3 | irrelevant | 1 | 0 | The paper focuses on a PBPK model for sarilumab's effect on CYP enzymes, using omeprazole only as a virtual probe substrate to predict exposure changes due to disease, rather than deriving omeprazole's intrinsic pharmacokinetic parameters. |
 | PD | Xu_2022 | not_relevant | 2 | 1 | The paper reports qualitative comparisons of pharmacodynamic effects (platelet aggregation, thrombus formation) and PK parameters (AUC) between clopidogrel and deuterium clopidogrel when co-administered with omeprazole, but it does not provide numeric PD parameters (e.g., Emax, EC50) or an exposure-response curve for omeprazole itself. |
 | PGx | Xu_2022 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction between deuterium clopidogrel and omeprazole, not a pharmacogenomic effect (gene variant) on omeprazole. |
 | PD | Yang_2025 | not_relevant | 0 | 0 | The paper focuses on the PK/PD of ET-26 and its drug-drug interactions; omeprazole is only a co-administered probe drug for DDI assessment, and no PD parameters or exposure-response relationships for omeprazole are reported. |

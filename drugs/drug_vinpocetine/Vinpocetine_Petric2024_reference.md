@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model); parameter(s) whose unit cannot belong to their code left out: 'Tk0' 0.91 h ≠ Q49; 'Q/F' 17.67 L ≠ Q69.
 
 <div class="pk-model-meta" hidden drug="vinpocetine" model-id="Vinpocetine_Petric2024_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="apovincaminic acid" parameterization="apparent" topology="2C"></div>
 
@@ -52,9 +52,13 @@ Zvonimir Petric, Paulo Paixão, Augusto Filipe, Jose Guimarães Morais. Populati
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model); parameter(s) whose unit cannot belong to their code left out: 'Tk0' 0.91 h ≠ Q49; 'Q/F' 17.67 L ≠ Q69.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinpocetine: tlag 0.2 h, CLm/F 53.4 L/h, V1/F 57.1 L, V2/F 103 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has apovincaminic acid, the second reading unknown. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -145,6 +149,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

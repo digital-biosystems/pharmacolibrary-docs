@@ -47,7 +47,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:29 | 2:00 | 0/0/0 | 9/4/0 | 0/0/0 | 126,312/16,602 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-08 03:33 | 0:02 | 0/0/0 | 9/4/0 | 0/0/0 | 4,242/96 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
@@ -55,17 +55,6 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Jung_2018.pdf` | Jung YS et al., Population PK-PD Model of Pegylated Int…, Journal of pharmaceutical s… (2018) | popPK | 10 | [10.1016/j.xphs.2018.08.017](https://doi.org/10.1016/j.xphs.2018.08.017) | [30179597](https://pubmed.ncbi.nlm.nih.gov/30179597) | The paper describes a population PK model for interferon, but specific numeric parameter values are not provided in the text evidence. |
-| `Scheinin_2022.pdf` | Scheinin M et al., A randomized pharmacokinetic-pharmacody…, Expert opinion on biologica… (2022) | popPK | 9 | [10.1080/14712598.2021.1895745](https://doi.org/10.1080/14712598.2021.1895745) | [33678097](https://pubmed.ncbi.nlm.nih.gov/33678097) | The paper is a pharmacokinetic study of interferon beta-1a in humans, but the specific numeric parameter values are not present in the provided evidence. |
-
-<sub>queue written 2026-10-07 18:28 UTC</sub>
 
 ## Screened and excluded
 
@@ -87,6 +76,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Savic_2017 | irrelevant | 0 | 0 | The study analyzes the pharmacokinetics of cladribine, and interferon beta-1a is only a co-administered drug in a drug-drug interaction assessment, not the subject of the PK modeling. |
 | popPK | Scheinin_2022 | relevant | 9 | 0 | The paper is a pharmacokinetic study of interferon beta-1a in humans, but the specific numeric parameter values are not present in the provided evidence. |
 | popPK | Sharma_1998 | irrelevant | 0 | 0 | The paper is a review of pharmacodynamic (PD) modeling principles, using interferon only as an example for PD, not reporting quantitative pharmacokinetic (PK) disposition parameters for interferon. |
+| popPK | Smirnov_2010_PAGE | irrelevant | 4 | 0 | The text describes the development of a systems pharmacology model for Interferon therapy but contains no extracted numeric quantitative parameters (CL, V, etc.) in the provided evidence. |
 | popPK | Tang_2023 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for anifrolumab (an anti-interferon receptor antibody), not for interferon itself. |
 | popPK | Wang_2023 | irrelevant | 0 | 0 | The paper is about the physicochemical properties of a STING-activating polymer (PCKA/PC7A) and does not report pharmacokinetic parameters for interferon. |
 | popPK | Yu_2021 | irrelevant | 0 | 0 | The study focuses on the synthesis and biological evaluation of calcitroic acid (a vitamin D receptor ligand), and interferon is only mentioned as a stimulation agent for macrophages, not as the subject of pharmacokinetic analysis. |

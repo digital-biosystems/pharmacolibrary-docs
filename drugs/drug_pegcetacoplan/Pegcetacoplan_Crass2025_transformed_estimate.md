@@ -158,10 +158,10 @@ _All readers agree on the compared fields of this record._
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (9 of 9 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_cmax | reference | fail | 2.2 | 0.000389 | 0.0002 | reported 2.2 mg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.5 | 0.000389 | 0.0003 | reported 1.5 mg/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | fail | 108.2 | 315.4 | 2.914 | reported 4.51 days→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 108.2 | 315.4 | 2.914 | reported 4.51 days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 314.4 | 315.4 | 1.003 | reported 13.1 days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 314.4 | 315.4 | 1.003 | reported 13.1 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 108.2 | 315.3 | 2.913 | reported 4.51 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 108.2 | 315.3 | 2.913 | reported 4.51 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 314.4 | 315.3 | 1.003 | reported 13.1 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 314.4 | 315.3 | 1.003 | reported 13.1 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -183,6 +183,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2025_transformed_estimate/Pegcetacoplan_Crass2025_transformed_estimate_matlab_simbio.zip" download>Pegcetacoplan_Crass2025_transformed_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2025_transformed_estimate/Pegcetacoplan_Crass2025_transformed_estimate_sbml.zip" download>Pegcetacoplan_Crass2025_transformed_estimate_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2025_transformed_estimate/Pegcetacoplan_Crass2025_transformed_estimate_cellml.zip" download>Pegcetacoplan_Crass2025_transformed_estimate_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2025_transformed_estimate/Pegcetacoplan_Crass2025_transformed_estimate_nlmixr2.zip" download>Pegcetacoplan_Crass2025_transformed_estimate_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

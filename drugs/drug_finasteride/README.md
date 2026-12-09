@@ -47,6 +47,23 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=finasteride).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism/substrate, `CYP3A7` substrate, `SULT1A1` formation | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism/substrate, `SULT1A1` formation | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | liver | `SRD5A1` inhibitor/metabolism | DrugBank actor |
+| — | prostate gland | `SRD5A1` inhibitor/metabolism, `SRD5A2` inhibitor/metabolism | DrugBank actor |
+| — | skin | `SRD5A1` inhibitor/metabolism | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACE (target), AKR1D1 (inhibitor), PTGDR2 (target), PTGES2 (target), PTGFR (target), SRD5A3 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -59,7 +76,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:10 | 19:48 | 0/0/0 | 2/1/0 | 0/0/9 | 862,542/8,987 | einfracz / qwen3.8-27b | 29 | 1/27 | 29/0 | 0 |
+| 2026-12-08 09:43 | 0:07 | 0/0/0 | 2/1/0 | 0/0/9 | 4,013/112 | einfracz / qwen3.8-27b | 29 | 1/27 | 29/0 | 0 |
 
 ## Coverage
 
@@ -70,16 +87,11 @@ _not available_
 
 ## Full-text requests
 
-_23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kim_2024.pdf` | Kim H et al., A Phase I, Open-Label, Sequential, Sing…, Advances in therapy (2024) | popPK | 9 | [10.1007/s12325-024-02890-1](https://doi.org/10.1007/s12325-024-02890-1) | [38833144](https://pubmed.ncbi.nlm.nih.gov/38833144) | The study is a Phase I clinical trial evaluating the PK of a finasteride formulation, but the abstract lacks specific numeric parameter values (CL, V, half-life), which are likely in the full text or supplementary tables not provided. |
-| `Olsson_1999.pdf` | Olsson Gisleskog P et al., Validation of a population pharmacokine…, European journal of pharmac… (1999) | popPK | 8 | [10.1016/s0928-0987(99)00024-x](https://doi.org/10.1016/s0928-0987(99)00024-x) | [10425379](https://pubmed.ncbi.nlm.nih.gov/10425379) | The study validates a population PK/PD model for finasteride, but the abstract does not provide specific numeric parameter values (CL, V, etc.) for finasteride, referring instead to general validation metrics. |
-| `Samara_1996.pdf` | Samara EE et al., Assessment of the pharmacokinetic-pharm…, Journal of clinical pharmac… (1996) | popPK | 8 | [10.1002/j.1552-4604.1996.tb04172.x](https://doi.org/10.1002/j.1552-4604.1996.tb04172.x) | [9013375](https://pubmed.ncbi.nlm.nih.gov/9013375) | Although the study involves finasteride PK, the provided evidence text contains no specific quantitative parameter values (CL, V, etc.) for finasteride. |
-| `Kang_2021.pdf` | Kang DW et al., Pharmacokinetic-pharmacodynamic modelin…, International journal of ph… (2021) | popPK | 7 | [10.1016/j.ijpharm.2021.120527](https://doi.org/10.1016/j.ijpharm.2021.120527) | [33781881](https://pubmed.ncbi.nlm.nih.gov/33781881) | The paper describes a PK-PD modeling study in beagle dogs but provides no specific numeric PK parameter values (CL, V, half-life) in the abstract or evidence; results are summarized qualitatively as model predictions. |
-| `Almeida_2005.pdf` | Almeida A et al., Bioequivalence study of two different c…, Arzneimittel-Forschung (2005) | popPK | 5 | [10.1055/s-0031-1296848](https://doi.org/10.1055/s-0031-1296848) | [15901045](https://pubmed.ncbi.nlm.nih.gov/15901045) | Study is a human bioequivalence analysis using non-compartmental methods (AUC, Cmax), which are PK parameters, but specific individual or group mean values for clearance, volume, or half-life are not explicitly listed in the provided text, only confidence intervals for the ratio of metrics. |
-| `Kim_2016.pdf` | Kim SE et al., Compartmental approach to assess bioequ…, International journal of cl… (2016) | popPK | 5 | [10.5414/CP202525](https://doi.org/10.5414/CP202525) | [27087152](https://pubmed.ncbi.nlm.nih.gov/27087152) | While finasteride is a subject drug, the paper is a methodological comparison of bioequivalence analysis techniques and does not report the specific quantitative PK parameter values (CL, V, etc.) for finasteride. |
+| `Olsson_1997_PAGE.pdf` | Olsson et al., A Population PK/PD model for the irreve…, PAGE (1997) | popPK | 5 |  |  | The study reports a mechanistic PK/PD model for the drug's effect on DHT and states a compartmental structure was used, but no specific numeric values for clearance, volume, or half-life are present in the provided evidence. |
 | `Suzuki_2010.pdf` | Suzuki R et al., Saturable binding of finasteride to ste…, Drug metabolism and pharmac… (2010) | pd | 5 | [10.2133/dmpk.25.208](https://doi.org/10.2133/dmpk.25.208) | [20460827](https://www.ncbi.nlm.nih.gov/pubmed/20460827) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Berthaut_1997.pdf` | Berthaut I et al., Pharmacological and molecular evidence…, The Prostate (1997) | pd | 4 | [10.1002/(sici)1097-0045(19970801)32:3&lt;155::aid-pros1&gt;3.0.co;2-k](https://doi.org/10.1002/(sici)1097-0045(19970801)32:3<155::aid-pros1>3.0.co;2-k) | [9254894](https://www.ncbi.nlm.nih.gov/pubmed/9254894) | metadata signals extractable PD data (IC50) |
 | `Boudon_1995.pdf` | Boudon C et al., 5 alpha-reductase activity in cultured…, Cellular and molecular biol… (1995) | pd | 4 |  | [8747081](https://www.ncbi.nlm.nih.gov/pubmed/8747081) | metadata signals extractable PD data (IC50) |
@@ -98,7 +110,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Price_2016.pdf` | Price DK et al., Association of androgen metabolism gene…, Cancer (2016) | pgx | 5 | [10.1002/cncr.30071](https://doi.org/10.1002/cncr.30071) | [27164191](https://www.ncbi.nlm.nih.gov/pubmed/27164191) | metadata signals extractable PGX data (CYP1B1) |
 | `Tang_2011.pdf` | Tang L et al., Repeat polymorphisms in estrogen metabo…, Carcinogenesis (2011) | pgx | 5 | [10.1093/carcin/bgr139](https://doi.org/10.1093/carcin/bgr139) | [21771722](https://www.ncbi.nlm.nih.gov/pubmed/21771722) | metadata signals extractable PGX data (CYP11A1) |
 
-<sub>queue written 2026-10-07 08:06 UTC</sub>
+<sub>queue written 2026-12-08 09:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -144,6 +156,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Ngampanya_2021 | irrelevant | 4 | 0 | The study develops a PBPK model but the abstract only describes the methodology and validation strategy without providing the specific numeric disposition parameter values (CL, V, etc.) required for extraction. |
 | popPK | Novotná_2023 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of glutamine antagonist prodrugs (DON derivatives) in mice, not finasteride. |
 | popPK | Ollivier_2019 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of ceftriaxone, not finasteride. |
+| popPK | Olsson_1997_PAGE | irrelevant | 5 | 0 | The study reports a mechanistic PK/PD model for the drug's effect on DHT and states a compartmental structure was used, but no specific numeric values for clearance, volume, or half-life are present in the provided evidence. |
 | popPK | Olsson_1999 | relevant | 8 | 0 | The study validates a population PK/PD model for finasteride, but the abstract does not provide specific numeric parameter values (CL, V, etc.) for finasteride, referring instead to general validation metrics. |
 | popPK | Panel_2026 | irrelevant | 0 | 0 | The paper describes small-molecule agonists for neurotensin receptors and does not involve finasteride. |
 | PGx | Perezcano_2026 | not_relevant | 3 | 2 | The paper discusses the association between CYP2D6 genotypes and suicide risk (an adverse event/outcome) in finasteride users, rather than reporting changes in PK or PD parameters (e.g., Cmax, AUC, testosterone levels). |

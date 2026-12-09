@@ -1,0 +1,30 @@
+{
+ "dose_source": "library default",
+ "model_id": "Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv",
+ "molar_masses": {
+  "C_central": 0.381372
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.722222222222222e-07,
+  "F": 1.0,
+  "MM": 0.381372,
+  "VdPerKg": 6.671428571428571e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.000000066203
+ },
+ "reference_peaks": {
+  "C_central": 0.002051463317904191
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

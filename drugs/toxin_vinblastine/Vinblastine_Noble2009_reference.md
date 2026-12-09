@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Clearance of 2.6 ml/h and volume of 70.5 ml for vinblastine in rats fall outside physiological windows, indicating a unit or scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Noble2009_reference" status="rejected" stale="false" population="Sprague Dawley rats" measured-compound="Vinblastine" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Noble CO, Guo Z, Hayes ME, Marks JD, Park JW, Benz CC et al. Characterization of
 
 ### Reviewer guidance
 
-**Clearance of 2.6 ml/h and volume of 70.5 ml for vinblastine in rats fall outside physiological windows, indicating a unit or scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The extracted clearance of 2.6 ml/h and volume of 70.5 ml are implausibly low for Sprague Dawley rats. These magnitudes suggest a failure to convert units to SI or a scale error, as such values represent negligible physiological volumes and flows. Extracted — vinblastine: t1/2z 18.8 h, CLb 2.6 ml/h, V 70.5 ml, MRT 27.1 h.
+Extracted — vinblastine: t1/2z 18.8 h, CLb 2.6 ml/h, V 70.5 ml, MRT 27.1 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

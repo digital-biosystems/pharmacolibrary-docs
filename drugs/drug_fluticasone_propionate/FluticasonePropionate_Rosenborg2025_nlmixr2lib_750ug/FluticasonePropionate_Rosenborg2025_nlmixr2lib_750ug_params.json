@@ -1,0 +1,38 @@
+{
+ "dose_source": "library default",
+ "model_id": "FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug",
+ "molar_masses": {
+  "C_central": 0.500571
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 0.00017177777777777778,
+  "F": 1.0,
+  "MM": 0.500571,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0036471428571428575,
+  "Vdp2PerKg": 0.06742857142857142,
+  "VdpPerKg": 0.0006734285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 0.0003941666666666667,
+  "k13": 9.880555555555557e-05,
+  "k21": 0.0003941666666666667,
+  "k31": 9.880555555555557e-05,
+  "ka": 7.013888888888888e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3636.072144288577
+ },
+ "reference_peaks": {
+  "C_central": 2.102952646063357e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

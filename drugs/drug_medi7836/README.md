@@ -12,6 +12,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [GonzálezGarcía_2019_PAGE_reference](drugs/drug_medi7836/Medi7836_GonzlezGarca2019PAGE_reference.md) | — | general linear (no model) | 1 | Ignacio González-García et al., Pharmacokinetic/Pharmacodynamic Modelli…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, complex, complex_peripheral</sub> | [Hood_2021_nlmixr2lib](drugs/drug_medi7836/Medi7836_Hood2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hood (2021) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -25,13 +26,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:46 | 0:26 | 1/0/0 | 0/0/0 | 0/0/0 | 15,283/3,942 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 14:46 | 0:26 | 2/0/0 | 0/0/0 | 0/0/0 | 15,283/3,942 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

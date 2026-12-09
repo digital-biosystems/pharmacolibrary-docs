@@ -152,13 +152,13 @@ The check had no reference to compare the clearance against, so the value is unv
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_modelica.zip" download>Ibandronate_Klawitter2025_ib_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_modelica.zip" download>Ibandronate_Klawitter2025_ib_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_matlab.zip" download>Ibandronate_Klawitter2025_ib_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_matlab.zip" download>Ibandronate_Klawitter2025_ib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_matlab_simbio.zip" download>Ibandronate_Klawitter2025_ib_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_sbml.zip" download>Ibandronate_Klawitter2025_ib_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_cellml.zip" download>Ibandronate_Klawitter2025_ib_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_sbml.zip" download>Ibandronate_Klawitter2025_ib_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_cellml.zip" download>Ibandronate_Klawitter2025_ib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_ibandronate/Ibandronate_Klawitter2025_ib/Ibandronate_Klawitter2025_ib_nlmixr2.zip" download>Ibandronate_Klawitter2025_ib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>

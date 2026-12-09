@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Glycopyrronium_Bartels2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3184305
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.472222222222222e-05,
+  "F": 1.0,
+  "MM": 0.3184305,
+  "VdPerKg": 0.006285714285714286,
+  "VdpPerKg": 0.018571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 9.722222222222223e-05,
+  "k21": 9.722222222222223e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662023
+ },
+ "reference_peaks": {
+  "C_central": 2.095877449219879e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

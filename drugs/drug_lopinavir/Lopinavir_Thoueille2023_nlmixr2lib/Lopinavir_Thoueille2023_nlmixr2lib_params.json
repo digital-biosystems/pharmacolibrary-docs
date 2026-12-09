@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Lopinavir_Thoueille2023_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.6288007999999999
+  "C_central": 0.6288007999999999
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.1166666666666664e-06,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 14116.70274720172
+  "C_central": 14116.70274720172
  },
  "reference_peaks": {
-  "central.C": 0.001043675030035913
+  "C_central": 0.001043675030035913
  },
  "stop_time": 259200.0,
  "template": "PK_1C_enteral",

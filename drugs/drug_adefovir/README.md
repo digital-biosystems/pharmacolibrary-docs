@@ -41,7 +41,7 @@ _Introductory text not cached; see the linked source._
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 07:51 | 0:46 | 1/0/0 | 0/0/0 | 0/0/0 | 20,996/7,478 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 20:27 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 2,530/34 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Norethindrone&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/&quot;},{&quot;label&quot;:&quot;Van_2013 \u00b7 treatment_a_oc_alonea&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Norethindrone_Atrio2014_reference&quot;,&quot;label&quot;:&quot;Atrio_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Atrio2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Sang1991_reference&quot;,&quot;label&quot;:&quot;Sang_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Sang1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Arkenau2022_ne&quot;,&quot;label&quot;:&quot;Arkenau_2022_ne&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Arkenau2022_ne.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Lukes2023_net&quot;,&quot;label&quot;:&quot;Lukes_2023_net&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Lukes2023_net.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Ravinder1997_reference&quot;,&quot;label&quot;:&quot;Ravinder_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Ravinder1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Norethindrone_Atrio2014_reference&quot;,&quot;label&quot;:&quot;Atrio_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Atrio2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Arkenau2022_ne&quot;,&quot;label&quot;:&quot;Arkenau_2022_ne&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Arkenau2022_ne.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Lukes2023_net&quot;,&quot;label&quot;:&quot;Lukes_2023_net&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Lukes2023_net.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Ravinder1997_reference&quot;,&quot;label&quot;:&quot;Ravinder_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Ravinder1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Sang1991_reference&quot;,&quot;label&quot;:&quot;Sang_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Sang1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_a_oc_alonea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_a_oc_alonea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_a_oc_alonea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethindrone_Van2013_treatment_b_oc_prucalopridea_2&quot;,&quot;label&quot;:&quot;Van_2013_treatment_b_oc_prucalopridea_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-08, model 0.996) (+1 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-08, model 0.996) (+3 more).
 
 <div class="pk-model-meta" hidden drug="Norethindrone" model-id="Norethindrone_Van2013_treatment_a_oc_alonea" status="needs_review" stale="false" population="healthy women aged 18-45 years" measured-compound="norethisterone" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,13 +58,13 @@ Van de Velde V, Vandeplassche L, Hoppenbrouwers M, Boterman M, Ausma J. Effect o
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-08, model 0.996) (+1 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's peak concentration (Cmax) (paper 9.05e-08, model 0.996) (+3 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — norethindrone: tmax 1 h, Cmax 12.6 ng/mL, AUC 61.1 ng·h/mL, Cmin 0.93 ng/mL, AUCt 105 ng·h/mL, t1/2z 10.2 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has norethisterone (norethindrone) oral contraceptive, the second reading norethisterone; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -167,23 +167,24 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=norethisterone) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 9.05e-08 | 0.9957 | 1.1e+07 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.03e-07 | 0.9957 | 9.667e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.3e-07 | 0.9957 | 7.659e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.23e-07 | 0.9957 | 8.095e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.32e-07 | 0.9957 | 7.543e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.26e-07 | 0.9957 | 7.902e+06 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.26e-05 | 0.9957 | 7.902e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.24e-05 | 0.9957 | 8.03e+04 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.364 (4 of 11 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.364 | cross-check contradicted by a second reader: verdict disputed; agreement 0.364 (4 of 11 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | fail | 9.05e-08 | 0.9957 | 1.1e+07 | reported 90.5 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.03e-07 | 0.9957 | 9.667e+06 | reported 103.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.3e-07 | 0.9957 | 7.659e+06 | reported 130.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.23e-07 | 0.9957 | 8.095e+06 | reported 123.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.32e-07 | 0.9957 | 7.543e+06 | reported 132.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.26e-07 | 0.9957 | 7.902e+06 | reported 126.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.26e-05 | 0.9957 | 7.902e+04 | reported 12.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.24e-05 | 0.9957 | 8.03e+04 | reported 12.4 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 94.14 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.4845 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 1.71e-05 | 0.9957 | 5.823e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.7e-05 | 0.9957 | 5.857e+04 | ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.71e-05 | 0.9957 | 5.823e+04 | reported 17.1 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.7e-05 | 0.9957 | 5.857e+04 | reported 17.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 98.07 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.7434 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 1.7e-05 | 0.9957 | 5.857e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.71e-05 | 0.9957 | 5.823e+04 | ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.7e-05 | 0.9957 | 5.857e+04 | reported 17.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.71e-05 | 0.9957 | 5.823e+04 | reported 17.1 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 99 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 0.8801 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 94.14 | 0.9957 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
@@ -192,42 +193,42 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmin_ss | reference | skipped | 17.8 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 19.4 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 19.3 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmin_ss | reference | skipped | 0.93 ± 0.45 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmin_ss | reference | skipped | 0.92 ± 0.50 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmin_ss | reference | skipped | 0.93 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmin_ss | reference | skipped | 0.92 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 73.92 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 0.2125 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmin_ss | reference | skipped | 0.97 ± 0.45 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmin_ss | reference | skipped | 1.00 ± 0.44 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmin_ss | reference | skipped | 0.97 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmin_ss | reference | skipped | 1 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 97.94 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 0.8059 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | fail | 17.1 | 10.2 | 0.5964 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 15 | 10.2 | 0.6799 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 17.4 | 10.2 | 0.5862 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 15.3 | 10.2 | 0.6666 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 10.2 | 10.2 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 9.8 | 10.2 | 1.041 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1858 | 10.2 | 54.89 | →SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 10.3 | 10.2 | 0.9902 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 9.9 | 10.2 | 1.03 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1637 | 10.2 | 62.3 | →SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0 | 0.1443 |  | →SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 17.1 | 10.2 | 0.5964 | reported 17.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 15 | 10.2 | 0.6799 | reported 15.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 17.4 | 10.2 | 0.5862 | reported 17.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 15.3 | 10.2 | 0.6666 | reported 15.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 10.2 | 10.2 | 0.9999 | reported 10.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 9.8 | 10.2 | 1.041 | reported 9.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1858 | 10.2 | 54.89 | reported 0.1858 →SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 10.3 | 10.2 | 0.9902 | reported 10.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 9.9 | 10.2 | 1.03 | reported 9.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1637 | 10.2 | 62.3 | reported 0.1637 →SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0 | 0.1443 |  | reported 0.0 →SI vs simulated h |
 | T1_tmax | reference | skipped | 0.321 | 0.1443 |  | unresolved time unit 'Day 1' |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0 | 0.1443 |  | →SI vs simulated h |
-| T1_tmax | reference | fail | 0.7261 | 0.1443 | 0.1987 | →SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0 | 0.1443 |  | →SI vs simulated h |
-| T1_tmax | reference | fail | 0.6 | 0.1443 | 0.2405 | →SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0 | 0.1443 |  | reported 0.0 →SI vs simulated h |
+| T1_tmax | reference | fail | 0.7261 | 0.1443 | 0.1987 | reported 0.7261 →SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0 | 0.1443 |  | reported 0.0 →SI vs simulated h |
+| T1_tmax | reference | fail | 0.6 | 0.1443 | 0.2405 | reported 0.6 →SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -26,6 +26,26 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hunyady_2015_2_SVR](drugs/drug_boceprevir/pd_Hunyady_2015_2_SVR.md) | Sustained viral response ← boceprevir · stimulation effect | — | Hunyady B et al., [Not Available], Orvosi hetilap 156 Suppl (2015) | [10.1556/OH.2015.30107](https://doi.org/10.1556/OH.2015.30107) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Laouénan_2014_VL](drugs/drug_boceprevir/pd_Laou_nan_2014_VL.md) | HCV RNA viral load (viral production blocking effectiveness) ← boceprevir · direct Emax (saturable) effect | — | Laouénan C et al., Using pharmacokinetic and viral kinetic…, Antimicrobial agents and ch… (2014) | [10.1128/AAC.02611-14](https://doi.org/10.1128/AAC.02611-14) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Alugubelli_2022_Sub3_hydrolysis_rate](drugs/drug_boceprevir/pd_Alugubelli_2022_Sub3_hydrolysis_rate.md) | fluorescent product formation biomarker turnover ← boceprevir | — | Alugubelli YR et al., A systematic exploration of boceprevir-…, European journal of medicin… (2022) | [10.1016/j.ejmech.2022.114596](https://doi.org/10.1016/j.ejmech.2022.114596) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Laouénan_2014_PAGE_HCV_RNA](drugs/drug_boceprevir/pd_Laou_nan_2014_PAGE_HCV_RNA.md) | viral production ← boceprevir · indirect response — drug inhibits the production of viral production | — | C. Laouénan et al., Using pharmacokinetic and viral kinetic…, PAGE (2014) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=boceprevir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: Genome polyprotein (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,7 +59,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:51 | 0:01 | 0/0/0 | 4/0/0 | 0/0/0 | 202/62 | einfracz / qwen3.8-27b | 30 | 4/22 | 29/1 | 0 |
+| 2026-12-07 22:02 | 0:11 | 0/0/0 | 5/0/0 | 0/0/0 | 7,524/1,586 | einfracz / qwen3.8-27b | 30 | 4/22 | 29/1 | 0 |
 
 ## Coverage
 
@@ -140,6 +160,7 @@ _not available_
 | popPK | Lam_2012 | irrelevant | 0 | 0 | This is a clinical review of efficacy and safety without quantitative population pharmacokinetic parameters or compartmental model values. |
 | PGx | Lam_2012 | not_relevant | 0 | 0 | The paper is a general review of boceprevir's pharmacology, efficacy, and safety, and does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Laouénan_2014 | irrelevant | 2 | 3 | This is a PK-viral kinetic modeling study of HCV response; boceprevir PK is only a constant trough-concentration (Css) model with no disposition parameters (CL, V, ka, half-life with volume), and the reported values are viral kinetic (c, δ, EC50) rather than drug disposition parameters. |
+| popPK | Laouénan_2014_PAGE | relevant | 4 | 2 | The paper uses a compartmental PK model for boceprevir, but reports antiviral effectiveness (EC50) and viral kinetics parameters rather than explicit numeric PK values (CL, V, half-life), which are likely not present in the text. |
 | popPK | Laouénan_2015 | irrelevant | 0 | 0 | The study focuses on the PK/PD of ribavirin and pegylated interferon to model hemoglobin and platelet changes; boceprevir is only a co-administered drug in the cohort, and no pharmacokinetic parameters (CL, V, etc.) for boceprevir itself are reported. |
 | PGx | Laouénan_2015 | not_relevant | 0 | 0 | The paper focuses on PK/PD modeling for Ribavirin and Peg-IFN to manage anemia and thrombocytopenia, and does not report any pharmacogenomic effects or genetic variants affecting boceprevir pharmacokinetics or pharmacodynamics. |
 | popPK | Larrat_2015 | irrelevant | 0 | 0 | The paper investigates the prevalence of genetic resistance variants and clinical treatment outcomes, providing no quantitative pharmacokinetic or disposition parameters for boceprevir. |

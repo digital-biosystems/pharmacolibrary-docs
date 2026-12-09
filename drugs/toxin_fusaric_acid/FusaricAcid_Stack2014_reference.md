@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (paper 0.472, model 0.183).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 0.472, model 0.183).
 
 <div class="pk-model-meta" hidden drug="Fusaric Acid" model-id="FusaricAcid_Stack2014_reference" status="needs_review" stale="false" population="Male Sprague-Dawley rats" measured-compound="Fusaric Acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,9 +57,9 @@ Stack BC, Ye J, Willis R, Hubbard M, Hendrickson HP. Determination of oral bioav
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life; the model does not reproduce the paper's time of the peak (tmax) (paper 0.472, model 0.183).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 0.472, model 0.183).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — fusaric acid: t1/2z 33 min, V 262 ml/kg, CL 6.09 ml/min/kg.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — fusaric acid: t1/2z 33 min, V 262 ml/kg, CL 6.09 ml/min/kg.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -131,23 +131,24 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 3022 | 0.08514 |  | unresolved concentration unit (exp 'µM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 9.63 | 0.08514 |  | unresolved concentration unit (exp 'µM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 6.34 | 0.08514 |  | unresolved concentration unit (exp 'µM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 161 | 0.08514 |  | unresolved concentration unit (exp 'µM', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.08514 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.08514 |  | non-numeric value |
+| T1_cmax | reference | skipped |  | 0.08514 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.08514 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped | 290 | 0.08514 |  | unresolved concentration unit (exp 'µM', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 0.343 |  | non-numeric value |
-| T1_t_half_beta | reference | fail | 0.55 | 0.343 | 0.6236 | min→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 0.4 | 0.343 | 0.8574 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.4717 | 0.1833 | 0.3887 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.0805 | 0.1833 | 2.277 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 2.8 | 0.1833 | 0.0655 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.08583 | 0.1833 | 2.136 | min→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
-| T1_tmax | reference | fail | 0.3167 | 0.1833 | 0.5789 | min→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 0.4979 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | pass | 0.55 | 0.4979 | 0.9053 | reported 33.0 min→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 0.4 | 0.4979 | 1.245 | reported 24.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.4717 | 0.1833 | 0.3887 | reported 28.3 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.0805 | 0.1833 | 2.277 | reported 4.83 min→SI vs simulated h |
+| T1_tmax | reference | fail | 2.8 | 0.1833 | 0.0655 | reported 168.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.08583 | 0.1833 | 2.136 | reported 5.15 min→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 0.3167 | 0.1833 | 0.5789 | reported 19.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

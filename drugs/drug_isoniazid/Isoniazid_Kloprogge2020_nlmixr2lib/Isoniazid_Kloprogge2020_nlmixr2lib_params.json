@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 300 mg oral (J04AC01)",
+ "model_id": "Isoniazid_Kloprogge2020_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.1371393
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.8055555555555556e-06,
+  "F": 1.0,
+  "MM": 0.1371393,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0005671428571428572,
+  "VdpPerKg": 0.0002357142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "k12": 8.055555555555555e-07,
+  "k21": 8.055555555555555e-07,
+  "ka": 0.00016666666666666666,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 7690.804456427335
+ },
+ "reference_peaks": {
+  "C_central": 0.003328725200769521
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

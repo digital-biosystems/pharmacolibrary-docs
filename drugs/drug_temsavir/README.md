@@ -20,23 +20,28 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| temsavir | parent | 473.493 | C24H23N7O4 | DrugBank | — | Parasrampuria_2025 |
+| temsavir | parent | 473.493 | C24H23N7O4 | DrugBank | — | Lagishetty_2020, Parasrampuria_2025 |
 | fostemsavir | metabolite | 583.498 | C25H26N7O8P | PubChem | [11319217](https://pubchem.ncbi.nlm.nih.gov/compound/11319217) | Parasrampuria_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Parasrampuria_2025_reference](drugs/drug_temsavir/Temsavir_Parasrampuria2025_reference.md) | — | 1-compartment (no model) | 5 | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Lagishetty_2020_nlmixr2lib](drugs/drug_temsavir/Temsavir_Lagishetty2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lagishetty C et al., Effects of Temsavir, Active Moiety of A…, Clinical and translational… (2020) | [10.1111/cts.12763](https://doi.org/10.1111/cts.12763) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Parasrampuria_2025_nlmixr2lib](drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_hivrna_day8](drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib_hivrna_day8.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_resp05log_day8](drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib_resp05log_day8.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_resp1log_day8](drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib_resp1log_day8.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_temsavir/Temsavir_Parasrampuria2025_reference.md) | — | 1-compartment (no model) | 5 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lagishetty_2020_ddQTcF](drugs/drug_temsavir/pd_Lagishetty_2020_ddQTcF.md) | ddQTcF ← temsavir · direct linear effect | — | Lagishetty C et al., Effects of Temsavir, Active Moiety of A…, Clinical and translational… (2020) | [10.1111/cts.12763](https://doi.org/10.1111/cts.12763) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Parasrampuria_2025_HIV_1_RNA_change](drugs/drug_temsavir/pd_Parasrampuria_2025_HIV_1_RNA_change.md) | Change in plasma HIV-1 RNA from Day 1 to Day 8 ← temsavir · direct Emax (saturable) effect | — | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Parasrampuria_2025_Proportion_0_5_log10_decrease](drugs/drug_temsavir/pd_Parasrampuria_2025_Proportion_0_5_log10_decrease.md) | Proportion of subjects with &gt;0.5 log10 decrease in plasma HIV-1 RNA on Day 8 ← temsavir · direct Emax (saturable) effect | — | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Parasrampuria_2025_Proportion_1_log10_decrease](drugs/drug_temsavir/pd_Parasrampuria_2025_Proportion_1_log10_decrease.md) | Proportion of subjects with &gt;1 log10 decrease in plasma HIV-1 RNA on Day 8 ← temsavir · direct Emax (saturable) effect | — | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Parasrampuria_2025_Proportion_0_5_log10_decrease](drugs/drug_temsavir/pd_Parasrampuria_2025_Proportion_0_5_log10_decrease.md) | Proportion of subjects with &gt;0.5 log10 decrease in plasma HIV-1 RNA on Day 8 ← temsavir · direct Emax (saturable) effect | — | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Parasrampuria_2025_Proportion_1_log10_decrease](drugs/drug_temsavir/pd_Parasrampuria_2025_Proportion_1_log10_decrease.md) | Proportion of subjects with &gt;1 log10 decrease in plasma HIV-1 RNA on Day 8 ← temsavir · direct Emax (saturable) effect | — | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Lagishetty_2020_ddQTcF](drugs/drug_temsavir/pd_Lagishetty_2020_ddQTcF.md) | ddQTcF ← temsavir · direct linear effect | — | Lagishetty C et al., Effects of Temsavir, Active Moiety of A…, Clinical and translational… (2020) | [10.1111/cts.12763](https://doi.org/10.1111/cts.12763) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Parasrampuria_2025_HIV_1_RNA_change](drugs/drug_temsavir/pd_Parasrampuria_2025_HIV_1_RNA_change.md) | Change in plasma HIV-1 RNA from Day 1 to Day 8 ← temsavir · direct Emax (saturable) effect | — | Parasrampuria R et al., Population pharmacokinetics and exposur…, Pharmacology research & per… (2025) | [10.1002/prp2.70023](https://doi.org/10.1002/prp2.70023) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +55,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:28 | 0:33 | 0/1/0 | 4/0/0 | 0/0/0 | 55,046/2,934 | einfracz / qwen3.8-27b | 8 | 0/4 | 8/0 | 0 |
+| 2026-10-22 10:28 | 0:33 | 5/1/0 | 3/1/0 | 0/0/0 | 55,046/2,934 | einfracz / qwen3.8-27b | 8 | 0/4 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 22 matched, 21 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 5  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

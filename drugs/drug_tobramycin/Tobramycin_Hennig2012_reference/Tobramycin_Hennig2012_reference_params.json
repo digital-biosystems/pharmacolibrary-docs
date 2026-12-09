@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 240 mg parenteral (J01GB01)",
+ "model_id": "Tobramycin_Hennig2012_reference",
+ "molar_masses": {
+  "C_central": 0.4675145
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.0555555555555555e-06,
+  "F": 1.0,
+  "MM": 0.4675145,
+  "VdPerKg": 0.0003057142857142857,
+  "VdpPerKg": 7.000000000000001e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00024,
+  "k12": 1.35e-07,
+  "k21": 1.35e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662149
+ },
+ "reference_peaks": {
+  "C_central": 0.01087761262880557
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

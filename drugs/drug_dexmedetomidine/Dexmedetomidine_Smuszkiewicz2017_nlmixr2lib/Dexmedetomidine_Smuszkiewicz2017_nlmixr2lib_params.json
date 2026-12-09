@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1 mg parenteral (N05CM18)",
+ "model_id": "Dexmedetomidine_Smuszkiewicz2017_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2002795
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.0694444444444444e-05,
+  "F": 1.0,
+  "MM": 0.2002795,
+  "VdPerKg": 0.0003857142857142857,
+  "VdpPerKg": 0.0012514285714285713,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-06,
+  "k12": 1.2888888888888887e-05,
+  "k21": 1.2888888888888887e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662016
+ },
+ "reference_peaks": {
+  "C_central": 2.894394851016045e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

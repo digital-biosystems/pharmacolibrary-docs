@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.615, model 0.383); x1_cross_check.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="potassium salicylate" model-id="PotassiumSalicylate_Kotschwar2009_period_2" status="needs_review" stale="false" population="bovine calves" measured-compound="salicylate" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,9 +58,9 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.615, model 0.383); x1_cross_check.**
+**cross_check_disputed; x1_cross_check.**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — potassium salicylate: V 0.2 L/kg, CLb 4.3 mL/min/kg.
+Extracted — potassium salicylate: V 0.2 L/kg, CLb 4.3 mL/min/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 1: this record has none, the second reading 6; it also differs on 5 more fields. That field does not shape the model.
 
@@ -150,8 +150,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.4 (4 of 10 compared fields agree, 6 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.4 | cross-check agreement 0.4 is below 0.5: verdict partial; agreement 0.4 (4 of 10 compared fields agree, 6 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 0.615 | 0.3835 | 0.6235 | reported 36.9 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.63 | 0.3835 | 0.6087 | reported 0.63 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.615 | 0.5376 | 0.8742 | reported 36.9 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.63 | 0.5376 | 0.8534 | reported 0.63 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,6 +173,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2/PotassiumSalicylate_Kotschwar2009_period_2_matlab_simbio.zip" download>PotassiumSalicylate_Kotschwar2009_period_2_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2/PotassiumSalicylate_Kotschwar2009_period_2_sbml.zip" download>PotassiumSalicylate_Kotschwar2009_period_2_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2/PotassiumSalicylate_Kotschwar2009_period_2_cellml.zip" download>PotassiumSalicylate_Kotschwar2009_period_2_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

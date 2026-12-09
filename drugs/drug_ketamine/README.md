@@ -21,7 +21,7 @@ Ketamine is a dissociative general anesthetic and NMDA receptor antagonist used 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ketamine | parent | 237.725 | C13H16ClNO | DrugBank | [3821](https://pubchem.ncbi.nlm.nih.gov/compound/3821) | Baggot_1976, Herd_2007, Hornik_2018, Kaka_1980, Liu_2024_PAGE_2, Schwieger_1991 |
+| ketamine | parent | 237.725 | C13H16ClNO | DrugBank | [3821](https://pubchem.ncbi.nlm.nih.gov/compound/3821) | Abuhelwa_2022, Baggot_1976, Herd_2007, Hornik_2018, Kaka_1980, Liu_2024_PAGE_2, Schwieger_1991 |
 | cyclohexene metabolite | metabolite | — (mass units only) | — | — | — | — |
 | norketamine (N-demethylketamine) | metabolite | 223.7 | C12H14ClNO | PubChem | [123767](https://pubchem.ncbi.nlm.nih.gov/compound/123767) | Herd_2007, Kaka_1980 |
 
@@ -35,6 +35,10 @@ Ketamine is a dissociative general anesthetic and NMDA receptor antagonist used 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_nk, peripheral1_nk</sub> | [Abuhelwa_2022_nlmixr2lib](drugs/drug_ketamine/Ketamine_Abuhelwa2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Abuhelwa (2022) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_nk, peripheral1_nk</sub> | [↳ nlmixr2lib_hr](drugs/drug_ketamine/Ketamine_Abuhelwa2022_nlmixr2lib_hr.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_nk, peripheral1_nk, madrs</sub> | [↳ nlmixr2lib_madrs](drugs/drug_ketamine/Ketamine_Abuhelwa2022_nlmixr2lib_madrs.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_nk, peripheral1_nk</sub> | [↳ nlmixr2lib_map](drugs/drug_ketamine/Ketamine_Abuhelwa2022_nlmixr2lib_map.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="cat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Baggot_1976_reference](drugs/drug_ketamine/Ketamine_Baggot1976_reference.md) | — | 1-compartment (no model) | 2 | Baggot JD et al., Disposition kinetics of ketamine in the…, Archives internationales de… (1976) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Liu_2024_PAGE_2_reference](drugs/drug_ketamine/Ketamine_Liu2024_reference.md) | — | parent + metabolite (no model) | 2 | Chenyao Liu et al., Population Pharmacokinetic of ketamine…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Schwieger_1991_reference](drugs/drug_ketamine/Ketamine_Schwieger1991_reference.md) | — | 1-compartment (no model) | 2 | Schwieger IM et al., The pharmacokinetics and pharmacodynami…, Journal of pharmacokinetics… (1991) | [10.1007/BF01073866](https://doi.org/10.1007/BF01073866) |
@@ -46,9 +50,10 @@ Ketamine is a dissociative general anesthetic and NMDA receptor antagonist used 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Abuhelwa_2019_PAGE_MADRS](drugs/drug_ketamine/pd_Abuhelwa_2019_PAGE_MADRS.md) | Montgomery–Asberg Depression Rating Scale ← ketamine · indirect response — drug inhibits the production of Montgomery–Asberg Depression Rating Scale | — | Ahmad Y Abuhelwa et al., Population pharmacokinetic and pharmaco…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Abuhelwa_2019_PAGE_blood_pressure](drugs/drug_ketamine/pd_Abuhelwa_2019_PAGE_blood_pressure.md) | blood pressure ← ketamine · direct Emax (saturable) effect | — | Ahmad Y Abuhelwa et al., Population pharmacokinetic and pharmaco…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Abuhelwa_2019_PAGE_heart_rate](drugs/drug_ketamine/pd_Abuhelwa_2019_PAGE_heart_rate.md) | heart rate ← ketamine · direct Emax (saturable) effect | — | Ahmad Y Abuhelwa et al., Population pharmacokinetic and pharmaco…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">rat</span> | [Bergmann_2012_PAGE_3_number_of_closed_entries](drugs/drug_ketamine/pd_Bergmann_2012_PAGE_3_number_of_closed_entries.md) | number of closed entries ← ketamine · direct sigmoid Emax (Hill) effect | — | Kirsten Bergmann et al., Quantification of Antidepressant and Se…, PAGE (2012) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">rat</span> | [Bergmann_2012_PAGE_3_number_of_open_entries](drugs/drug_ketamine/pd_Bergmann_2012_PAGE_3_number_of_open_entries.md) | number of open entries ← ketamine · direct Emax (saturable) effect | — | Kirsten Bergmann et al., Quantification of Antidepressant and Se…, PAGE (2012) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bottemanne_2021_OCD](drugs/drug_ketamine/pd_Bottemanne_2021_OCD.md) | Obsessive-compulsive disorder symptoms ← ketamine · model not identified | — | Bottemanne H et al., Ketamine Augmentation of Exposure Respo…, Innovations in clinical neu… (2021) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Douglas_2025_PAIN_SCORE](drugs/drug_ketamine/pd_Douglas_2025_PAIN_SCORE.md) | pain score ← ketamine · direct Emax (saturable) effect | ▶ model + simulator | Douglas C et al., Mucositis Pain and Its Temporal Relatio…, Paediatric anaesthesia (2025) | [10.1111/pan.15063](https://doi.org/10.1111/pan.15063) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Faraj_2022_PAGE_MADRS](drugs/drug_ketamine/pd_Faraj_2022_PAGE_MADRS.md) | MADRS score ← ketamine · indirect response — drug stimulates the loss of MADRS score | — | Alan Faraj et al., A joint ketamine and esketamine exposur…, PAGE (2022) | — |
@@ -66,6 +71,8 @@ Ketamine is a dissociative general anesthetic and NMDA receptor antagonist used 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sneyd_2004_analgesia](drugs/drug_ketamine/pd_Sneyd_2004_analgesia.md) | analgesia ← ketamine · inhibition effect | — | Sneyd JR, Recent advances in intravenous anaesthe…, British journal of anaesthe… (2004) | [10.1093/bja/aeh253](https://doi.org/10.1093/bja/aeh253) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sneyd_2004_hypnosis](drugs/drug_ketamine/pd_Sneyd_2004_hypnosis.md) | hypnosis ← ketamine · inhibition effect | — | Sneyd JR, Recent advances in intravenous anaesthe…, British journal of anaesthe… (2004) | [10.1093/bja/aeh253](https://doi.org/10.1093/bja/aeh253) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Todorovic_1998_T_current](drugs/drug_ketamine/pd_Todorovic_1998_T_current.md) | T-type Ca2+ current ← ketamine · direct Emax (saturable) effect | — | Todorovic SM et al., Pharmacological properties of T-type Ca…, Journal of neurophysiology (1998) | [10.1152/jn.1998.79.1.240](https://doi.org/10.1152/jn.1998.79.1.240) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">mouse</span> | [Wallsten_2012_PAGE_gamma_EEG](drugs/drug_ketamine/pd_Wallsten_2012_PAGE_gamma_EEG.md) | gamma EEG ← ketamine · indirect response — drug stimulates the production of gamma EEG | — | Carin Wallsten et al., Quantification of the Drug Effect and E…, PAGE (2012) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Abuhelwa_2019_PAGE_MADRS](drugs/drug_ketamine/pd_Abuhelwa_2019_PAGE_MADRS.md) | Montgomery–Asberg Depression Rating Scale ← ketamine · indirect response — drug inhibits the production of Montgomery–Asberg Depression Rating Scale | model (no simulator) | Ahmad Y Abuhelwa et al., Population pharmacokinetic and pharmaco…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Dahan_2011_pain_score](drugs/drug_ketamine/pd_Dahan_2011_pain_score.md) | pain score ← S(+)-ketamine · inhibition effect | — | Dahan A et al., Population pharmacokinetic-pharmacodyna…, European journal of pain (L… (2011) | [10.1016/j.ejpain.2010.06.016](https://doi.org/10.1016/j.ejpain.2010.06.016) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span> | [Pedersen_1993_isometric_contractile_force](drugs/drug_ketamine/pd_Pedersen_1993_isometric_contractile_force.md) | isometric contractile force biomarker turnover ← ketamine | — | Pedersen CM et al., Smooth muscle relaxant effects of propo…, European journal of pharmac… (1993) | [10.1016/0014-2999(93)90507-e](https://doi.org/10.1016/0014-2999(93)90507-e) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Schüttler_1987_EEG_median_frequency](drugs/drug_ketamine/pd_Sch_ttler_1987_EEG_median_frequency.md) | median frequency ← R(-)-ketamine · direct sigmoid Emax (Hill) effect | — | Schüttler J et al., Pharmacodynamic modeling of the EEG eff…, Journal of pharmacokinetics… (1987) | [10.1007/BF01066320](https://doi.org/10.1007/BF01066320) |
@@ -89,6 +96,22 @@ Ketamine is a dissociative general anesthetic and NMDA receptor antagonist used 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ketamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | blood | `BCHE` inhibitor | DrugBank actor |
+| metabolism | liver | `BCHE` inhibitor, `CYP2B6` metabolism/substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` inducer/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CHRM1 (binder), CHRNA7 (target), DRD2 (partial agonist), DRD2 (target), GRIN3A (target), HTR1A (target), HTR2A (target), HTR3A (potentiator), NOS1 (inhibitor), OPRD1 (binder), OPRK1 (target), OPRM1 (binder), PTGS1 (substrate), SLC6A2 (inhibitor), TACR1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -101,13 +124,13 @@ Ketamine is a dissociative general anesthetic and NMDA receptor antagonist used 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:43 | 0:47 | 3/3/0 | 25/4/0 | 0/0/1 | 7,380/8,210 | einfracz / qwen3.8-27b | 58 | 2/45 | 56/2 | 0 |
+| 2026-12-08 01:18 | 0:19 | 7/3/0 | 28/4/0 | 0/0/1 | 5,307/1,296 | einfracz / qwen3.8-27b | 58 | 2/45 | 56/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1565 matched, 217 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
+- **records:** 10  ·  extracted 0  ·  needs review 7  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -116,9 +139,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Abuhelwa_2019_PAGE.pdf` | Ahmad Y Abuhelwa et al., Population pharmacokinetic and pharmaco…, PAGE (2019) | popPK | 8 |  |  | The study reports population PK parameters and model structure (2-compartment, allometric scaling) but does not list specific numeric values for CL, V, Q, or ka in the provided text. |
+| `Trcóniz_2014_PAGE.pdf` | Iñaki F. Trocóniz et al., Population Pharmacokinetic (PK) Modelli…, PAGE (2014) | popPK | 9 |  |  | The paper describes a population PK model for ketamine in rats but the evidence text contains no specific numeric parameter values (CL, V, Ka, etc.), only qualitative descriptions. |
 
-<sub>queue written 2026-12-07 14:42 UTC</sub>
+<sub>queue written 2026-12-07 22:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -258,6 +281,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Sukhram_2026 | not_relevant | 1 | 1 | The paper is a scoping review discussing the need for future pharmacogenomic studies (CYP2B6/CYP3A4) but does not report any primary results, data, or quantitative estimates of pharmacogenomic effects on ketamine's PK or PD parameters. |
 | popPK | Timcenko_1995 | relevant | 9 | 1 | The study is a population PK analysis of ketamine in humans, but the abstract only describes the method and scope without listing the specific numeric parameter values (CL, V, etc.). |
 | popPK | Todorovic_1998 | irrelevant | 0 | 0 | The paper reports electrophysiological parameters (EC50 for T-type calcium channel block) in rat neurons, not pharmacokinetic parameters. |
+| popPK | Trcóniz_2014_PAGE | relevant | 9 | 1 | The paper describes a population PK model for ketamine in rats but the evidence text contains no specific numeric parameter values (CL, V, Ka, etc.), only qualitative descriptions. |
+| PGx | Trcóniz_2014_PAGE | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic modeling study in rats and does not investigate gene variants or genotypes (pharmacogenomics). |
 | popPK | Tucciarone_2026 | irrelevant | 0 | 0 | The study is a clinical trial evaluating the efficacy of buprenorphine after ketamine treatment, focusing on suicidal ideation scores rather than reporting pharmacokinetic parameters for ketamine. |
 | PGx | Turpeinen_2012 | not_relevant | 2 | 5 | General review of CYP2B6 mentioning ketamine as a substrate, but lacking specific pharmacogenomic data on PK/PD parameters for ketamine. |
 | popPK | Utami_2026 | irrelevant | 0 | 0 | The study investigates the hepatorenal protective effects of Holothuria atra in a malaria model, and ketamine is used only as an euthanasia agent, not as the subject drug for PK analysis. |

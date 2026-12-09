@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 1200 mg oral (J04AK02)",
+ "model_id": "Ethambutol_Rao2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.20430979999999999
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.4333333333333334e-05,
+  "F": 1.0,
+  "MM": 0.20430979999999999,
+  "Tlag": 1440.0,
+  "VdPerKg": 0.001073857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0012,
+  "ka": 4.1666666666666665e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 12004.80961923848
+ },
+ "reference_peaks": {
+  "C_central": 0.002279701536435832
+ },
+ "stop_time": 93600.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

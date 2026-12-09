@@ -52,7 +52,7 @@ Helfer VE, Medina-Aymerich L, Muller WJ, Meyer M, Al-Uzri A, McCulloh R et al. P
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -114,8 +114,9 @@ Helfer VE, Medina-Aymerich L, Muller WJ, Meyer M, Al-Uzri A, McCulloh R et al. P
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_t_half_terminal | reference | pass | 25.5 | 19.41 | 0.7612 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 22.5 | 19.41 | 0.8627 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 25.5 | 19.41 | 0.7612 | reported 25.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 22.5 | 19.41 | 0.8627 | reported 22.5 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -20,7 +20,7 @@ Ponatinib is a multi-targeted tyrosine-kinase inhibitor used to treat chronic my
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ponatinib | parent | 532.559 | C29H27F3N6O | DrugBank | [24826799](https://pubchem.ncbi.nlm.nih.gov/compound/24826799) | Hanley_2022 |
+| ponatinib | parent | 532.559 | C29H27F3N6O | DrugBank | [24826799](https://pubchem.ncbi.nlm.nih.gov/compound/24826799) | Hanley_2022, Wan_2025 |
 
 ## popPK records
 
@@ -28,6 +28,7 @@ Ponatinib is a multi-targeted tyrosine-kinase inhibitor used to treat chronic my
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q71 — no SI value to build from</sub> | [Hanley_2022_daily_ponatinib_dose](drugs/drug_ponatinib/Ponatinib_Hanley2022_daily_ponatinib_dose.md) | — | 1-compartment (no model) | 2 | Hanley MJ et al., Population Pharmacokinetics of Ponatini…, Journal of clinical pharmac… (2022) | [10.1002/jcph.1990](https://doi.org/10.1002/jcph.1990) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ estimate](drugs/drug_ponatinib/Ponatinib_Hanley2022_estimate.md) | — | 1-compartment (no model) | 1 (+2 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, transit1, transit2, fnor, finj…</sub> | [Wan_2025_nlmixr2lib_qsp](drugs/drug_ponatinib/Ponatinib_Wan2025_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Wan (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -46,6 +47,27 @@ Ponatinib is a multi-targeted tyrosine-kinase inhibitor used to treat chronic my
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hanley_2025_lipase_increase](drugs/drug_ponatinib/pd_Hanley_2025_lipase_increase.md) | lipase increase ← ponatinib · categorical (graded) response model | — | Hanley MJ et al., Population Pharmacokinetic and Exposure…, Clinical and translational… (2025) | [10.1111/cts.70175](https://doi.org/10.1111/cts.70175) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hanley_2025_thrombocytopenia](drugs/drug_ponatinib/pd_Hanley_2025_thrombocytopenia.md) | thrombocytopenia ← ponatinib · categorical (graded) response model | — | Hanley MJ et al., Population Pharmacokinetic and Exposure…, Clinical and translational… (2025) | [10.1111/cts.70175](https://doi.org/10.1111/cts.70175) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ponatinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABL1 (inhibitor), BCR (inhibitor), FGFR1 (inhibitor), FGFR2 (inhibitor), FGFR3 (inhibitor), FGFR4 (inhibitor), FLT3 (inhibitor), KDR (inhibitor), KIT (inhibitor), LCK (inhibitor), LYN (inhibitor), PDGFRA (inhibitor), RET (inhibitor), SRC (inhibitor), TEK (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -58,13 +80,13 @@ Ponatinib is a multi-targeted tyrosine-kinase inhibitor used to treat chronic my
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:35 | 0:05 | 1/1/0 | 12/0/0 | 0/0/0 | 4,033/165 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-11-24 03:35 | 0:05 | 2/1/0 | 12/0/0 | 0/0/0 | 4,033/165 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

@@ -128,7 +128,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:18 | 0:17 | 16/8/0 | 28/0/0 | 0/0/0 | 5,692/1,633 | einfracz / qwen3.8-27b | 70 | 35/14 | 20/50 | 1 |
+| 2026-12-08 07:03 | 0:01 | 16/8/0 | 28/0/0 | 0/0/0 | 1,292/71 | einfracz / qwen3.8-27b | 70 | 35/14 | 20/50 | 1 |
 
 ## Coverage
 
@@ -136,6 +136,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 12  ·  **relevant:** 11
 - **records:** 24  ·  extracted 1  ·  needs review 15  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `LopezPintor_2006_PAGE.pdf` | Lopez-Pintor E et al., Population pharmacokinetics approach fo…, PAGE (2006) | popPK | 10 |  |  | The paper describes a population PK study for salbutamol in rats, but the specific quantitative parameter values are stated to be presented in a poster and are not included in the provided text. |
+
+<sub>queue written 2026-12-08 07:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -203,6 +213,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Leemans_2012 | irrelevant | 0 | 0 | The paper is an in-vitro study on feline bronchi reporting pharmacodynamic potency (EC50) and efficacy, not pharmacokinetic disposition parameters (CL, V, t1/2) for salbutamol. |
 | popPK | Leung_1992 | irrelevant | 0 | 0 | The study is a mechanistic pharmacological investigation of adrenoceptor-mediated chloride secretion in rat tissue, reporting functional parameters (EC50, pKB) rather than pharmacokinetic disposition parameters (CL, Vd, t1/2). |
 | popPK | Lindén_1993 | irrelevant | 0 | 0 | This is an in-vitro pharmacodynamic study on guinea pig trachea comparing receptor potency and agonism, reporting no pharmacokinetic parameters (CL, V, ka, t1/2). |
+| popPK | LopezPintor_2006_PAGE | relevant | 10 | 0 | The paper describes a population PK study for salbutamol in rats, but the specific quantitative parameter values are stated to be presented in a poster and are not included in the provided text. |
 | popPK | Luck_1991 | irrelevant | 0 | 0 | This is an in vitro mechanistic study on bovine granulosa cells examining adrenoceptor-mediated oxytocin secretion, not a pharmacokinetic study of salbutamol disposition. |
 | popPK | Mainguy-Seers_2026 | irrelevant | 0 | 0 | The study investigates exercise-induced bronchodilation in horses, using salbutamol only as a comparator for lung function effects, and reports no pharmacokinetic parameters. |
 | popPK | Maltais_2020 | irrelevant | 0 | 0 | The paper is a clinical trial subgroup analysis regarding bronchodilator efficacy in COPD and does not report any pharmacokinetic parameters for salbutamol. |

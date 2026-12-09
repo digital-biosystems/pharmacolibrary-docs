@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;rilpivirine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rilpivirine_Aouri2017_reference&quot;,&quot;label&quot;:&quot;Aouri_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rilpivirine_Aouri2017_reference&quot;,&quot;label&quot;:&quot;Aouri_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rilpivirine_Tan2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tan_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Tan2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rilpivirine_Aouri2014_reference&quot;,&quot;label&quot;:&quot;Aouri_2014_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Aouri2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rilpivirine_Nant2018PAGE_reference&quot;,&quot;label&quot;:&quot;N\u00e9ant_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Nant2018PAGE_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 # rilpivirine
 
@@ -21,17 +21,17 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| rilpivirine | parent | 366.418 | C22H18N6 | DrugBank | [6451164](https://pubchem.ncbi.nlm.nih.gov/compound/6451164) | Aouri_2017, Néant_2018_PAGE, Thoueille_2024 |
+| rilpivirine | parent | 366.418 | C22H18N6 | DrugBank | [6451164](https://pubchem.ncbi.nlm.nih.gov/compound/6451164) | Aouri_2014_PAGE, Aouri_2017, Néant_2018_PAGE, Tan_2025, Thoueille_2024 |
 
 ## Start here
 
-> **Aouri_2017_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> HIV-1-infected individuals. [Run it in the simulator](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md?tab=Simulation) · [record](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md)
+> **Aouri_2014_PAGE_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> HIV-1 infected individuals. [Run it in the simulator](drugs/drug_rilpivirine/Rilpivirine_Aouri2014_reference.md?tab=Simulation) · [record](drugs/drug_rilpivirine/Rilpivirine_Aouri2014_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="335.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 6.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · CL: 11.7 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Néant_2018_PAGE · CL/F</text><circle cx="357.0" cy="62.0" r="4" fill="#78909c"><title>Néant_2018_PAGE · CL/F: 9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Néant_2018_PAGE · V</text><circle cx="367.3" cy="30.0" r="4" fill="#78909c"><title>Néant_2018_PAGE · V: 321 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · V</text><circle cx="401.1" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · V: 401 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="335.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 6.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · CL: 11.7 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Aouri_2014_PAGE · CL</text><circle cx="378.2" cy="62.0" r="4" fill="#78909c"><title>Aouri_2014_PAGE · CL: 11.9 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Tan_2025 · CL/F</text><circle cx="340.5" cy="78.0" r="4" fill="#ef6c00"><title>Tan_2025 · CL/F: 7.24 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Néant_2018_PAGE · CL/F</text><circle cx="357.0" cy="94.0" r="4" fill="#78909c"><title>Néant_2018_PAGE · CL/F: 9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Aouri_2014_PAGE · V</text><circle cx="444.6" cy="30.0" r="4" fill="#78909c"><title>Aouri_2014_PAGE · V: 285 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Néant_2018_PAGE · V</text><circle cx="453.6" cy="46.0" r="4" fill="#78909c"><title>Néant_2018_PAGE · V: 321 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Aouri_2017 · V</text><circle cx="470.6" cy="62.0" r="4" fill="#ef6c00"><title>Aouri_2017 · V: 401 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Tan_2025 · V1/F</text><circle cx="354.0" cy="78.0" r="4" fill="#ef6c00"><title>Tan_2025 · V1/F: 86.5 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,9 +39,13 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_reference](drugs/drug_rilpivirine/Rilpivirine_Nant2018PAGE_reference.md) | — | 1-compartment (no model) | 3 | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Aouri_2017_reference](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Aouri M et al., Population Pharmacokinetics and Pharmac…, Antimicrobial agents and ch… (2017) | [10.1128/AAC.00899-16](https://doi.org/10.1128/AAC.00899-16) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Thoueille_2024_reference](drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference.md) | held back | 2-compartment, oral | 6 | Thoueille P et al., Population pharmacokinetics of rilpivir…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1437400](https://doi.org/10.3389/fphar.2024.1437400) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Aouri_2017_nlmixr2lib](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Aouri M et al., Population Pharmacokinetics and Pharmac…, Antimicrobial agents and ch… (2017) | [10.1128/AAC.00899-16](https://doi.org/10.1128/AAC.00899-16) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ reference](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_nlmixr2lib_auc</sub> | [Tan_2025_nlmixr2lib](drugs/drug_rilpivirine/Rilpivirine_Tan2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Tan (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Thoueille_2024_nlmixr2lib](drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Thoueille P et al., Population pharmacokinetics of rilpivir…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1437400](https://doi.org/10.3389/fphar.2024.1437400) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [↳ reference](drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference.md) | held back | 2-compartment, oral | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Aouri_2014_PAGE_reference](drugs/drug_rilpivirine/Rilpivirine_Aouri2014_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Manel Aouri et al., Population pharmacokinetics and pharmac…, PAGE (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_reference](drugs/drug_rilpivirine/Rilpivirine_Nant2018PAGE_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -51,6 +55,27 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_CD4](drugs/drug_rilpivirine/pd_N_ant_2018_PAGE_CD4.md) | CD4 cells counts ← rilpivirine · disease-progression model | — | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_VL](drugs/drug_rilpivirine/pd_N_ant_2018_PAGE_VL.md) | Viral Load ← rilpivirine · disease-progression model | — | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2019_HIV_1_RNA](drugs/drug_rilpivirine/pd_N_ant_2019_HIV_1_RNA.md) | HIV-1 viral load ← rilpivirine · disease-progression model | — | Néant N et al., Concentration-response model of rilpivi…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz141](https://doi.org/10.1093/jac/dkz141) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rilpivirine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2C19` inhibitor/substrate, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP2E1` inhibitor, `CYP3A4` inducer/inhibitor/substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: NR1I2 (target), SCN10A (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,13 +89,13 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:00 | 0:47 | 3/0/0 | 4/0/0 | 0/0/0 | 18,873/5,112 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 22:45 | 0:44 | 7/0/0 | 4/0/0 | 0/0/0 | 18,755/4,843 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 56 matched, 20 returned
-- **screened:** 5  ·  **relevant:** 4
-- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 6  ·  **relevant:** 5
+- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -79,9 +104,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Néant_2018_PAGE.pdf` | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | popPK | 10 |  |  | The paper reports a population PK model for rilpivirine in humans with explicit numeric values for clearance (9 L/h), volume (321 L), and half-life (25.2 h) present in the text. |
+| `Aouri_2014_PAGE.pdf` | Manel Aouri et al., Population pharmacokinetics and pharmac…, PAGE (2014) | popPK | 10 |  |  | The evidence explicitly reports numeric population pharmacokinetic parameters (CL 11.9 L/h, V 285 L, tlag 4.5 h) for rilpivirine in human patients. |
 
-<sub>queue written 2026-12-07 16:59 UTC</sub>
+<sub>queue written 2026-12-07 22:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,4 +153,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brilpivirine%5D&amp;body=Drug%3A%20rilpivirine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rilpivirine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 16:59 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:44 UTC</sub>

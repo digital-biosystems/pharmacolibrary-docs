@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Clobetasol propionate&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ClobetasolPropionate_Duong2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Duong_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Clobetasol propionate
 
@@ -20,9 +21,39 @@ The ophthalmic suspension of clobetasol propionate is indicated for the treatmen
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB01013">DrugBank DB01013</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| clobetasol propionate | parent | 466.97 | C25H32ClFO5 | DrugBank | [32798](https://pubchem.ncbi.nlm.nih.gov/compound/32798) | Duong_2025 |
+
+## Start here
+
+> **Duong_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy adult male volunteers (intravenous Study A)., n = 6. [Run it in the simulator](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Duong_2025_nlmixr2lib](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Duong (2025) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=clobetasol_propionate).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inducer | DrugBank actor |
+| metabolism | liver | `CYP3A4` inducer/substrate, `CYP3A5` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ANXA1 (inducer), NR3C1 (target), NR3C2 (target), SERPINA6 (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +67,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 08:19 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,691/78 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 08:19 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,691/78 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 7 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

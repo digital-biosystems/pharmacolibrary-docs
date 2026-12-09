@@ -4,11 +4,11 @@
 
 # N-acetylmannosamine — `NAcetylmannosamine_VanWart2017_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t3_topology_template (+2 more).
 
-<div class="pk-model-meta" hidden drug="N-acetylmannosamine" model-id="NAcetylmannosamine_VanWart2017_reference" status="extracted" stale="false" population="GNE myopathy subjects" measured-compound="ManNAc" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="N-acetylmannosamine" model-id="NAcetylmannosamine_VanWart2017_reference" status="model_quarantined" stale="false" population="GNE myopathy subjects" measured-compound="ManNAc" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Scott Van Wart, Marjan Huizing, Hootan Khatami, Nuria Carrillo, Donald E. Mager. Semi-Mechanistic Pharmacokinetic Model for MaNAc and Sialic Acid in GNE Myopathy Subjects (2017).
@@ -25,6 +25,8 @@ Scott Van Wart, Marjan Huizing, Hootan Khatami, Nuria Carrillo, Donald E. Mager.
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_neu5ac v1_f_neu5ac"></div>
 
 | label | parameter | value | unit |
@@ -36,7 +38,7 @@ Scott Van Wart, Marjan Huizing, Hootan Khatami, Nuria Carrillo, Donald E. Mager.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,9 +48,13 @@ Scott Van Wart, Marjan Huizing, Hootan Khatami, Nuria Carrillo, Donald E. Mager.
 
 ### Reviewer guidance
 
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t3_topology_template (+2 more).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is n acetylmannosamine's own; they describe Neu5Ac. Extracted — Neu5Ac: CL/F 645 L/hr, V1/F 526 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ManNAc, the second reading N-acetylmannosamine; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -117,6 +123,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 645 L/h | ['VanWart_2017_ACoP:abstract'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 526 L | ['VanWart_2017_ACoP:abstract'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | deviation_id: not acceptable; defaulted_parameters: not acceptable; apparent_assumption: not acceptable; invented_absorption: not acceptable; input_model: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.375 (3 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.375 | cross-check contradicted by a second reader: verdict disputed; agreement 0.375 (3 of 8 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

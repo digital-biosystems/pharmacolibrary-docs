@@ -3,7 +3,7 @@
  "model_id": "Dupilumab_Zhang2019_reference",
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.388888888888889e-09,
@@ -15,10 +15,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662037
+  "C_central": 660.0000000662037
  },
  "reference_peaks": {
-  "central.C": 0.004896558284884145
+  "C_central": 0.004896558284884145
  },
  "stop_time": 11491200.0,
  "template": "PK_1C",

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'Vm' 0.0926 ng/mL/h ≠ Q66.
 
 <div class="pk-model-meta" hidden drug="bortezomib" model-id="Bortezomib_Kuan2012_reference" status="needs_review" stale="false" population="cancer patients" measured-compound="bortezomib" parameterization="mechanistic" topology="2C"></div>
 
@@ -54,9 +54,13 @@ H.S. Kuan, N. Gupta, K. Venkatakrishnan, A. Milton, S. Girgis, I. Poggesi et al.
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'Vm' 0.0926 ng/mL/h ≠ Q66.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — bortezomib: CL 10.8 L/h, V1 14.1 L, V2 349 L, V3 895 L, Q 46.3 L/h, Km 0.06 ng/mL, Q3 51.7 L/h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

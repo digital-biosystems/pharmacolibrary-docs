@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Glasdegib_Lin2020v2_nlmixr2lib_healthy",
+ "molar_masses": {
+  "C_central": 0.374448
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.8055555555555555e-06,
+  "F": 1.0,
+  "MM": 0.374448,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0016,
+  "VdpPerKg": 0.0007642857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5.333333333333333e-07,
+  "k21": 5.333333333333333e-07,
+  "ka": 0.00021944444444444444,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 10962.9607122332
+ },
+ "reference_peaks": {
+  "C_central": 0.0006532179881315051
+ },
+ "stop_time": 154800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

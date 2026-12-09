@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Copper(I) oxide&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/&quot;},{&quot;label&quot;:&quot;Areecheewakul_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CopperiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CopperiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> A second reader disagreed with the dosing and analyte labels for copper oxide in the mouse copperi oxide record.
+> T6_deviations; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Copper(I) oxide" model-id="CopperiOxide_Areecheewakul2022_reference" status="needs_review" stale="false" population="BALB/c mice" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,13 +55,13 @@ Areecheewakul S, Adamcakova-Dodd A, Haque E, Jing X, Meyerholz DK, O'Shaughnessy
 
 ### Reviewer guidance
 
-**A second reader disagreed with the dosing and analyte labels for copper oxide in the mouse copperi oxide record.**
+**T6_deviations; x1_cross_check.**
 
-The second reader identified the administered dose as Copper(I) oxide nanoparticles, while the current record labels it simply as Copper oxide nanoparticles. The primary analyte was recorded as Copper, whereas the second reader specified Copper (Cu). These specific field disagreements reduced the overall agreement to 0.6, resulting in a disputed verdict. Extracted — Copper: t1/2z 6.5 days.
+None of the extracted parameters is copperi oxide's own; they describe Copper. Extracted — Copper: t1/2z 6.5 days.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Copper oxide nanoparticles (CuO NPs), the second reading Copper(I) oxide nanoparticles (CuO NPs); it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -137,7 +137,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Copper) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.6 (3 of 5 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.6 | cross-check contradicted by a second reader: verdict disputed; agreement 0.6 (3 of 5 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_beta | reference | pass | 156 | 156 | 0.9998 | reported 6.5 days→SI vs simulated h |
 

@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Alpha-Tocopherol&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/&quot;},{&quot;label&quot;:&quot;Chen_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AlphaTocopherol_Chen2018_reference&quot;,&quot;label&quot;:&quot;Chen_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AlphaTocopherol_Gao2019_reference&quot;,&quot;label&quot;:&quot;Gao_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Gao2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Hidiroglou1994_reference&quot;,&quot;label&quot;:&quot;Hidiroglou_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Hidiroglou1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_1_admet_predictor_vales&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_2_experimental_data&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_2_experimental_data&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_2_experimental_data.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_3&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AlphaTocopherol_Chen2018_reference&quot;,&quot;label&quot;:&quot;Chen_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AlphaTocopherol_Gao2019_reference&quot;,&quot;label&quot;:&quot;Gao_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Gao2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Hidiroglou1994_reference&quot;,&quot;label&quot;:&quot;Hidiroglou_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Hidiroglou1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_1_admet_predictor_vales&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_2_experimental_data&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_2_experimental_data&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_2_experimental_data.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_3&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Alpha-Tocopherol — `AlphaTocopherol_Chen2018_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Alpha-Tocopherol" model-id="AlphaTocopherol_Chen2018_reference" status="simulated" stale="false" population="" measured-compound="alpha_tocopherol" parameterization="mechanistic" topology="1C"></div>
+> param_derived: model built from the paper's reported values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="Alpha-Tocopherol" model-id="AlphaTocopherol_Chen2018_reference" status="needs_review" stale="false" population="" measured-compound="alpha_tocopherol" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Chen D, Pan X, Xie F, Lu Y, Zou H, Yin C et al. Codelivery of doxorubicin and elacridar to target both liver cancer cells and stem cells by polylactide-co-glycolide/d-alpha-tocopherol polyethylene glycol 1000 succinate nanoparticles. International journal of nanomedicine 13:6855–6870 (2018).
@@ -29,6 +31,8 @@ Chen D, Pan X, Xie F, Lu Y, Zou H, Yin C et al. Codelivery of doxorubicin and el
 <figure class="pk-models-diagram"><img src="drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2018_reference/AlphaTocopherol_Chen2018_reference.svg" alt="AlphaTocopherol_Chen2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_alpha_tocopherol v_alpha_tocopherol"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +44,7 @@ Chen D, Pan X, Xie F, Lu Y, Zou H, Yin C et al. Codelivery of doxorubicin and el
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +54,11 @@ Chen D, Pan X, Xie F, Lu Y, Zou H, Yin C et al. Codelivery of doxorubicin and el
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**param_derived: model built from the paper's reported values, not a model the paper fitted.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — alpha tocopherol: CL 8.15 L/h/kg, V 9.08 L/kg.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -98,6 +104,7 @@ Chen D, Pan X, Xie F, Lu Y, Zou H, Yin C et al. Codelivery of doxorubicin and el
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

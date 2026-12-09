@@ -3,7 +3,7 @@
  "model_id": "Midazolam_Kim2026_final",
  "molar_masses": {
   "C_M1": 0.34176999999999996,
-  "central.C": 0.325767
+  "C_central": 0.325767
  },
  "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observable_labels": {
@@ -11,7 +11,7 @@
   "C_central": "midazolam"
  },
  "observables": [
-  "central.C",
+  "C_central",
   "C_M1"
  ],
  "parameters": {
@@ -36,12 +36,12 @@
   "qm12_m11": 3.1666666666666667e-07
  },
  "reference_peak_times": {
-  "C_M1": 4822.300444968237,
-  "central.C": 4578.604305545599
+  "C_M1": 4822.289368620653,
+  "C_central": 4578.593312021947
  },
  "reference_peaks": {
-  "C_M1": 3.168328359976368e-05,
-  "central.C": 0.0003207382843120757
+  "C_M1": 3.168331210968149e-05,
+  "C_central": 0.0003207385732264602
  },
  "stop_time": 86400.0,
  "template": "PK_3M_9C",

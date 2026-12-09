@@ -14,9 +14,19 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB15170">DrugBank DB15170</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| evobrutinib | parent | 429.524 | C25H27N5O2 | DrugBank | — | Papasouliotis_2022 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target</sub> | [Papasouliotis_2022_nlmixr2lib](drugs/drug_evobrutinib/Evobrutinib_Papasouliotis2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Papasouliotis (2022) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +35,15 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Papasouliotis_2021_PAGE_ARR](drugs/drug_evobrutinib/pd_Papasouliotis_2021_PAGE_ARR.md) | annualized relapse rate (ARR) at Week 48 ← evobrutinib AUC0-24,SS · inhibition effect | — | Orestis Papasouliotis et al., Phase III dose selection for evobrutini…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Papasouliotis_2021_PAGE_T1_Gd_lesions](drugs/drug_evobrutinib/pd_Papasouliotis_2021_PAGE_T1_Gd_lesions.md) | total number of gadolinium-enhancing (Gd+) lesions identified on T1-weighted magnetic resonance imaging (MRI) at Weeks 12 to 24 ← evobrutinib AUC0-24,SS · inhibition effect | — | Orestis Papasouliotis et al., Phase III dose selection for evobrutini…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Papasouliotis_2021_PAGE_T2_lesions](drugs/drug_evobrutinib/pd_Papasouliotis_2021_PAGE_T2_lesions.md) | total number of new or enlarging T2 lesions at Weeks 12 to 24 ← evobrutinib AUC0-24,SS · inhibition effect | — | Orestis Papasouliotis et al., Phase III dose selection for evobrutini…, PAGE (2021) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=evobrutinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: BTK (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +57,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:03 | 0:17 | 0/0/0 | 0/3/0 | 0/0/0 | 7,927/2,193 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 12:03 | 0:17 | 1/0/0 | 0/3/0 | 0/0/0 | 7,927/2,193 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

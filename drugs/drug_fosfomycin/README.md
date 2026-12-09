@@ -92,7 +92,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:12 | 0:03 | 17/4/0 | 4/0/0 | 0/0/0 | 2,483/79 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-08 04:22 | 0:01 | 17/4/0 | 4/0/0 | 0/0/0 | 1,138/88 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -107,9 +107,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Busse_2021_PAGE.pdf` | David Busse et al., Body composition and drug exposure in a…, PAGE (2021) | popPK | 7 |  |  | The study is a pharmacokinetic analysis of fosfomycin in humans, but specific quantitative parameter values (CL, V, etc.) are not explicitly listed in the provided text, only relative improvements in variability and AIC. |
+| `Kjellsson_2009_PAGE.pdf` | Maria C. Kjellsson et al., Modeling the permeability of Fosfomycin…, PAGE (2009) | popPK | 8 |  |  | The paper describes a population PK model for fosfomycin including a specific compartment for abscess fluid penetration, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the text, likely reserved for the poster presentation or the original citation. |
 
-<sub>queue written 2026-12-07 12:12 UTC</sub>
+<sub>queue written 2026-12-08 04:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -122,6 +122,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Farooq_2025 | irrelevant | 1 | 0 | The study is an in vitro PK/PD interaction model for antibiotic combinations, not a pharmacokinetic study reporting disposition parameters (CL, V, etc.) for fosfomycin. |
 | popPK | Farooq_2026 | irrelevant | 2 | 0 | This is an in vitro pharmacodynamic (PD) study that simulates PK using published models, but it does not report new quantitative PK parameters (CL, V, etc.) for fosfomycin derived from subject data. |
 | popPK | Fransen_2017 | irrelevant | 0 | 0 | The study describes in vitro pharmacodynamics (time-kill assays and resistance emergence) of bacteria, not pharmacokinetic parameters (CL, V, t1/2) of fosfomycin in a host. |
+| popPK | Kjellsson_2009_PAGE | relevant | 8 | 2 | The paper describes a population PK model for fosfomycin including a specific compartment for abscess fluid penetration, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the text, likely reserved for the poster presentation or the original citation. |
 | popPK | Kroemer_2023 | irrelevant | 0 | 0 | This is an in vitro pharmacodynamic study of antibiotic combinations, not a pharmacokinetic study of fosfomycin disposition. |
 | popPK | Kroemer_2024 | irrelevant | 1 | 0 | The study is an in vitro PK/PD analysis in a hollow fiber model focusing on drug interactions and bacterial killing, not a quantitative PK study of fosfomycin in a biological host, and no intrinsic PK parameters (CL, V, Q, ka) are reported. |
 | popPK | Martins_2021 | irrelevant | 4 | 0 | The paper is a PBPK/PD modeling study that builds upon previously published PK data for fosfomycin but does not report new quantitative disposition parameters or specific numeric PK values for fosfomycin in the provided evidence. |

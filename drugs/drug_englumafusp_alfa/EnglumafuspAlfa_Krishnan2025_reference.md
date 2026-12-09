@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model); parameter(s) whose unit cannot belong to their code left out: 'Vm' 0.781 L/day ≠ Q66; 'Km' 0.167 mg/day ≠ Q1.
 
 <div class="pk-model-meta" hidden drug="Englumafusp alfa" model-id="EnglumafuspAlfa_Krishnan2025_reference" status="needs_review" stale="false" population="patients with relapsed/refractory aggressive Non Hodgkin Lymphoma" measured-compound="englumafusp_alfa" parameterization="mechanistic" topology="2C"></div>
 
@@ -49,9 +49,13 @@ Sreenath Krishnan, Koorosh Korfi, Sylvia Herter, Marie-Helene Wasmer, Isabel Pri
 
 ### Reviewer guidance
 
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model); parameter(s) whose unit cannot belong to their code left out: 'Vm' 0.781 L/day ≠ Q66; 'Km' 0.167 mg/day ≠ Q1.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — englumafusp alfa: CL 0.186 L/day, V1 3.4 L, V2 2.82 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has englumafusp_alfa, the second reading englumafusp alfa; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -155,6 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

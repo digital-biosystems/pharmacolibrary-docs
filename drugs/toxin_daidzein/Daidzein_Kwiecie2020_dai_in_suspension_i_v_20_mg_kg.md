@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Daidzein's apparent volume of distribution (6.2 L/kg) was rejected due to a dimensional mismatch with the associated concentration unit ng/mL.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit ng/mL ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Kwiecie2020_dai_in_suspension_i_v_20_mg_kg" status="rejected" stale="false" population="rats (9 animals per time point for IV; 6 per time point for IP)" measured-compound="Daidzein" parameterization="apparent" topology="1C"></div>
 
@@ -60,11 +60,11 @@ Kwiecień A, Ruda-Kucerova J, Kamiński K, Babinska Z, Popiołek I, Szczubiałka
 
 ### Reviewer guidance
 
-**Daidzein's apparent volume of distribution (6.2 L/kg) was rejected due to a dimensional mismatch with the associated concentration unit ng/mL.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit ng/mL ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The record lists the parameter meaning as volume of distribution but pairs it with a concentration unit of ng/mL, creating a dimensional conflict between mass per volume and volume. This mismatch prevented the parameter from being resolved into standard volume units, leaving it undefined for the model. Extracted — daidzein: C0 6.16e+03 ng/mL, t1/2z 230 min, MRT 257 min, V/F 6.2 L/kg, CL/F 211 mL/min/kg, Fab 28.2 %.
+A reported unit could not be converted (C0 and Fab), so that value has no SI equivalent. Extracted — daidzein: C0 6.16e+03 ng/mL, t1/2z 230 min, MRT 257 min, V/F 6.2 L/kg, CL/F 211 mL/min/kg, Fab 28.2 %.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -39,6 +39,21 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=milnacipran).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2D6` metabolism, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | brain | `SLC6A4` inhibitor/target | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor/target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA2A (target), FGF2 (unknown), GRIN1 (inhibitor), HTR1A (target), HTR2A (target), SLC6A2 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -51,7 +66,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:48 | 1:11 | 0/0/0 | 0/0/0 | 0/0/9 | 91,359/2,933 | einfracz / qwen3.8-27b | 23 | 5/7 | 11/0 | 0 |
+| 2026-12-07 23:44 | 0:02 | 0/0/0 | 0/0/0 | 0/0/9 | 4,191/105 | einfracz / qwen3.8-27b | 23 | 5/7 | 11/0 | 0 |
 
 ## Coverage
 
@@ -62,20 +77,16 @@ _not available_
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Puozzo_1998_2.pdf` | Puozzo C et al., Pharmacokinetics of milnacipran in rena…, European journal of drug me… (1998) | popPK | 10 | [10.1007/BF03189352](https://doi.org/10.1007/BF03189352) | [9725494](https://pubmed.ncbi.nlm.nih.gov/9725494) | The study is a direct PK analysis of milnacipran in humans, but the evidence provided (abstract) describes qualitative changes (e.g., 3x half-life) and correlations without reporting specific numeric parameter values (CL, V, t1/2) in the text. |
-| `Ruan_2016_2.pdf` | Ruan CJ et al., Single- and Multiple-Dose Milnacipran P…, Clinical pharmacokinetics (2016) | popPK | 10 | [10.1007/s40262-015-0355-2](https://doi.org/10.1007/s40262-015-0355-2) | [26663198](https://pubmed.ncbi.nlm.nih.gov/26663198) | The study is a PK study of milnacipran in humans, but specific quantitative values for clearance, volume, or ka are absent from the provided text; only half-life is reported. |
-| `Puozzo_1998.pdf` | Puozzo C et al., Pharmacokinetics of milnacipran in live…, European journal of drug me… (1998) | popPK | 8 | [10.1007/BF03189351](https://doi.org/10.1007/BF03189351) | [9725493](https://pubmed.ncbi.nlm.nih.gov/9725493) | The study describes a PK comparison in humans but the provided evidence only contains qualitative trends and percentages, lacking specific quantitative parameters like CL or V. |
-| `Puozzo_2005.pdf` | Puozzo C et al., Lack of interaction of milnacipran with…, Clinical pharmacokinetics (2005) | popPK | 6 | [10.2165/00003088-200544090-00007](https://doi.org/10.2165/00003088-200544090-00007) | [16122284](https://pubmed.ncbi.nlm.nih.gov/16122284) | The study reports qualitative metabolic outcomes and the lack of interaction, but no quantitative PK parameter values (such as clearance, volume, or half-life) are present in the evidence. |
 | `Aboukaoud_2026.pdf` | Aboukaoud M et al., A pharmacometric framework for norepine…, Journal of psychopharmacolo… (2026) | pd | 5 | [10.1177/02698811261470450](https://doi.org/10.1177/02698811261470450) | [42549822](https://www.ncbi.nlm.nih.gov/pubmed/42549822) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Moret_1985.pdf` | Moret C et al., Biochemical profile of midalcipran (F 2…, Neuropharmacology (1985) | pd | 4 | [10.1016/0028-3908(85)90157-1](https://doi.org/10.1016/0028-3908(85)90157-1) | [3005901](https://www.ncbi.nlm.nih.gov/pubmed/3005901) | metadata signals extractable PD data (IC50) |
 | `Caccia_1998.pdf` | Caccia S, Metabolism of the newer antidepressants…, Clinical pharmacokinetics (1998) | pgx | 8 | [10.2165/00003088-199834040-00002](https://doi.org/10.2165/00003088-199834040-00002) | [9571301](https://www.ncbi.nlm.nih.gov/pubmed/9571301) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Grzesiak_2000.pdf` | Grzesiak M et al., [Pharmacokinetics of second generation…, Psychiatria polska (2000) | pgx | 8 |  | [11059258](https://www.ncbi.nlm.nih.gov/pubmed/11059258) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-10-07 18:47 UTC</sub>
+<sub>queue written 2026-12-07 23:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,6 +103,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Di_2017 | not_relevant | 1 | 0 | The paper is a narrative review of alpha-2 adrenoceptor modulation in neuropathic pain and mentions milnacipran only as an example of an SNRI without providing any specific pharmacokinetic or pharmacodynamic data, models, or numeric parameters. |
 | PD | Dyck_2008 | not_relevant | 3 | 2 | The paper reports in vitro IC50 values and qualitative efficacy in a pain model, but lacks a formal PK/PD model or quantitative exposure-response/dose-response curve analysis for milnacipran. |
 | PGx | Eugene_2020 | not_relevant | 0 | 0 | This study analyzes adverse drug reaction reports regarding somnolence and does not investigate pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Ghahramani_2013_PAGE_2 | irrelevant | 0 | 0 | The paper reports population pharmacodynamic (PD) parameters (BP/HR effects) and references an external PK model without reporting the quantitative pharmacokinetic parameters (CL, V, ka) in the text. |
 | popPK | Grzesiak_2000 | irrelevant | 1 | 0 | The paper is a review of metabolic pathways and CYP interactions that provides no quantitative pharmacokinetic parameter values for milnacipran. |
 | PGx | Grzesiak_2000 | not_relevant | 0 | 0 | The paper provides a general overview of pharmacokinetics and mentions the concept of CYP450 genetic polymorphisms but does not report any specific genetic data or quantitative pharmacogenomic effect sizes for milnacipran. |
 | PGx | Higuchi_2010 | not_relevant | 6 | 8 | The study reports an association between a NET gene polymorphism and a clinical response (MADRS score) to milnacipran, but does not measure or report pharmacokinetic or pharmacodynamic parameters of the drug itself. |

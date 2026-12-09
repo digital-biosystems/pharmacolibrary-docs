@@ -22,10 +22,29 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mandema_2005_pain_free](drugs/drug_eletriptan/pd_Mandema_2005_pain_free.md) | pain free ← eletriptan · direct Emax (saturable) effect | — | Mandema JW et al., Therapeutic benefit of eletriptan compa…, Cephalalgia : an internatio… (2005) | [10.1111/j.1468-2982.2004.00939.x](https://doi.org/10.1111/j.1468-2982.2004.00939.x) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mandema_2005_pain_relief](drugs/drug_eletriptan/pd_Mandema_2005_pain_relief.md) | pain relief ← eletriptan · direct Emax (saturable) effect | — | Mandema JW et al., Therapeutic benefit of eletriptan compa…, Cephalalgia : an internatio… (2005) | [10.1111/j.1468-2982.2004.00939.x](https://doi.org/10.1111/j.1468-2982.2004.00939.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tokuoka_2015_1B](drugs/drug_eletriptan/pd_Tokuoka_2015_1B.md) | serotonin 5-HT1B receptor occupancy (Φ1B) ← eletriptan · direct linear effect | — | Tokuoka K et al., Theoretical analysis of headache recurr…, The journal of headache and… (2015) | [10.1186/s10194-015-0558-9](https://doi.org/10.1186/s10194-015-0558-9) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tokuoka_2015_1D](drugs/drug_eletriptan/pd_Tokuoka_2015_1D.md) | serotonin 5-HT1D receptor occupancy (Φ1D) ← eletriptan · direct linear effect | — | Tokuoka K et al., Theoretical analysis of headache recurr…, The journal of headache and… (2015) | [10.1186/s10194-015-0558-9](https://doi.org/10.1186/s10194-015-0558-9) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mandema_2005_pain_free](drugs/drug_eletriptan/pd_Mandema_2005_pain_free.md) | pain free ← eletriptan · direct Emax (saturable) effect | — | Mandema JW et al., Therapeutic benefit of eletriptan compa…, Cephalalgia : an internatio… (2005) | [10.1111/j.1468-2982.2004.00939.x](https://doi.org/10.1111/j.1468-2982.2004.00939.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mandema_2005_pain_relief](drugs/drug_eletriptan/pd_Mandema_2005_pain_relief.md) | pain relief ← eletriptan · direct Emax (saturable) effect | — | Mandema JW et al., Therapeutic benefit of eletriptan compa…, Cephalalgia : an internatio… (2005) | [10.1111/j.1468-2982.2004.00939.x](https://doi.org/10.1111/j.1468-2982.2004.00939.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Marshall_2006_PAGE_PR](drugs/drug_eletriptan/pd_Marshall_2006_PAGE_PR.md) | pain relief ← eletriptan · categorical (graded) response model | — | Marshall et al., Application of PK/PD modelling in the d…, PAGE (2006) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=eletriptan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2A6` inducer, `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR1A (partial agonist), HTR1B (target), HTR1D (target), HTR1E (modulator), HTR1F (target), HTR2B (modulator), HTR7 (modulator), PTGS1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,7 +58,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:32 | 2:27 | 0/0/0 | 4/0/0 | 0/0/0 | 131,345/6,207 | einfracz / qwen3.8-27b | 8 | 6/7 | 7/1 | 0 |
+| 2026-12-08 06:47 | 0:11 | 0/0/0 | 5/0/0 | 0/0/0 | 6,596/1,649 | einfracz / qwen3.8-27b | 8 | 6/7 | 7/1 | 0 |
 
 ## Coverage
 
@@ -50,22 +69,16 @@ _not available_
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kashif_2022.pdf` | Kashif MUR et al., Chitosan/guar gum-based thermoreversibl…, International journal of bi… (2022) | popPK | 8 | [10.1016/j.ijbiomac.2022.06.161](https://doi.org/10.1016/j.ijbiomac.2022.06.161) | [35779651](https://pubmed.ncbi.nlm.nih.gov/35779651) | The study reports in-vivo pharmacokinetic parameters (MRT, AUC) for eletriptan, specifically focusing on a novel delivery system, with numeric values present in the abstract. |
-| `Patel_2017.pdf` | Patel H et al., One should avoid retro-orbital pharmaco…, European journal of pharmac… (2017) | popPK | 8 | [10.1016/j.ejps.2017.05.044](https://doi.org/10.1016/j.ejps.2017.05.044) | [28549679](https://pubmed.ncbi.nlm.nih.gov/28549679) | The study reports quantitative pharmacokinetic parameters (Cmax, AUC, T1/2) for eletriptan in rats, but the specific numeric values are not explicitly listed in the provided abstract text. |
-| `Patel_2019.pdf` | Patel H et al., Differential pharmacokinetic drug-drug…, Xenobiotica; the fate of fo… (2019) | popPK | 8 | [10.1080/00498254.2018.1540805](https://doi.org/10.1080/00498254.2018.1540805) | [30588869](https://pubmed.ncbi.nlm.nih.gov/30588869) | Study reports non-compartmental PK parameters (Cmax, AUC) for eletriptan in rats, but lacks specific clearance/volume values and compartmental modeling required for population-PK extraction. |
-| `Safhi_2023.pdf` | Safhi AY et al., Statistically Optimized Polymeric Bucca…, Pharmaceuticals (Basel, Swi… (2023) | popPK | 8 | [10.3390/ph16111551](https://doi.org/10.3390/ph16111551) | [38004417](https://pubmed.ncbi.nlm.nih.gov/38004417) | The paper reports in vivo PK parameters (Cmax, AUC, t1/2) for eletriptan, but specific values for clearance, volume, and half-life are not explicitly listed in the text provided, only Cmax comparisons. |
-| `Shah_2001.pdf` | Shah AK et al., Pharmacokinetics and safety of oral ele…, Journal of clinical pharmac… (2001) | popPK | 7 | [10.1177/00912700122012922](https://doi.org/10.1177/00912700122012922) | [11762561](https://pubmed.ncbi.nlm.nih.gov/11762561) | The paper is a pharmacokinetic study in humans reporting quantitative parameters (Cmax, Tmax, AUC, kel, t1/2) for eletriptan, although compartmental parameters like CL and V are not explicitly listed in the provided text. |
-| `Shah_2002.pdf` | Shah AK et al., The pharmacokinetics and safety of sing…, Journal of clinical pharmac… (2002) | popPK | 7 | [10.1177/00912700222011571](https://doi.org/10.1177/00912700222011571) | [12017346](https://pubmed.ncbi.nlm.nih.gov/12017346) | The study reports key pharmacokinetic parameters for eletriptan (tmax, half-life) in humans, but specific numeric values for clearance (CL) or volume of distribution (V) are not explicitly provided in the extracted text. |
-| `Milton_2002.pdf` | Milton KA et al., Pharmacokinetics, pharmacodynamics, and…, Journal of clinical pharmac… (2002) | popPK | 5 | [10.1177/00912700222011580](https://doi.org/10.1177/00912700222011580) | [12017347](https://pubmed.ncbi.nlm.nih.gov/12017347) | The abstract reports qualitative PK trends and a range for half-life (4-5 h) and bioavailability (~50%), but does not provide specific numeric values for clearance (CL), volume of distribution (V), or other disposition parameters. |
+| `Marshall_2006_PAGE.pdf` | Marshall et al., Application of PK/PD modelling in the d…, PAGE (2006) | popPK | 9 |  |  | The paper describes a PK/PD modeling study for eletriptan involving quantitative disposition parameters, but the specific numeric values are not reported in the provided text. |
 | `Hou_2019.pdf` | Hou M et al., Efficacy of triptans for the treatment…, European journal of clinica… (2019) | pd | 4 | [10.1007/s00228-019-02748-4](https://doi.org/10.1007/s00228-019-02748-4) | [31446449](https://www.ncbi.nlm.nih.gov/pubmed/31446449) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Evans_2003.pdf` | Evans DC et al., Eletriptan metabolism by human hepatic…, Drug metabolism and disposi… (2003) | pgx | 7 | [10.1124/dmd.31.7.861](https://doi.org/10.1124/dmd.31.7.861) | [12814962](https://www.ncbi.nlm.nih.gov/pubmed/12814962) | metadata signals extractable PGX data (CYP450, PK/PD-context) |
 | `Mathew_2003.pdf` | Mathew NT et al., Tolerability and safety of eletriptan i…, Headache (2003) | pgx | 7 | [10.1046/j.1526-4610.2003.03188.x](https://doi.org/10.1046/j.1526-4610.2003.03188.x) | [14511273](https://www.ncbi.nlm.nih.gov/pubmed/14511273) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 06:32 UTC</sub>
+<sub>queue written 2026-12-08 06:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -106,6 +119,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Kim_2018 | irrelevant | 0 | 0 | no_text gate: only 87 chars of text extracted (&lt; 400) |
 | popPK | MaassenVanDenBrink_2000 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic assessment of craniovascular selectivity in isolated human blood vessels, not a pharmacokinetic study. |
 | popPK | Mandema_2005 | irrelevant | 0 | 0 | The paper is a meta-analysis of clinical efficacy (pain relief/pain free) and dose-response modeling, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
+| popPK | Marshall_2006_PAGE | relevant | 9 | 0 | The paper describes a PK/PD modeling study for eletriptan involving quantitative disposition parameters, but the specific numeric values are not reported in the provided text. |
 | PGx | Mathew_2003 | not_relevant | 0 | 0 | The paper is a general safety review of eletriptan and mentions CYP3A4 metabolism, but it does not report any gene variants, genotypes, or pharmacogenomic effects on PK or PD parameters. |
 | popPK | Millson_2000 | irrelevant | 1 | 0 | The paper is a qualitative clinical review of triptans that discusses pharmacokinetic properties conceptually but does not report specific quantitative disposition parameters (CL, V, ka, etc.) for eletriptan. |
 | popPK | Milton_2002 | relevant | 5 | 1 | The abstract reports qualitative PK trends and a range for half-life (4-5 h) and bioavailability (~50%), but does not provide specific numeric values for clearance (CL), volume of distribution (V), or other disposition parameters. |

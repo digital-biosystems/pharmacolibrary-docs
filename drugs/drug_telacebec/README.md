@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Telacebec&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Boles_2025_PAGE_EBA&quot;,&quot;label&quot;:&quot;Boles_2025_PAGE \u00b7 EBA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_telacebec/pd_Boles_2025_PAGE_EBA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Telacebec
 
@@ -20,13 +21,13 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Boles_2025_PAGE_reference](drugs/drug_telacebec/Telacebec_Boles2025_reference.md) | — | 1-compartment (no model) | 5 | Laura Boles et al., A translational PKPD framework for the…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Boles_2025_PAGE_reference](drugs/drug_telacebec/Telacebec_Boles2025_reference.md) | held back | 3-compartment, IV | 5 | Laura Boles et al., A translational PKPD framework for the…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Boles_2025_PAGE_EBA](drugs/drug_telacebec/pd_Boles_2025_PAGE_EBA.md) | bacterial killing ← telacebec · direct Emax (saturable) effect | — | Laura Boles et al., A translational PKPD framework for the…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Boles_2025_PAGE_EBA](drugs/drug_telacebec/pd_Boles_2025_PAGE_EBA.md) | bacterial killing ← telacebec · direct Emax (saturable) effect | ▶ model + simulator | Laura Boles et al., A translational PKPD framework for the…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,7 +47,7 @@
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

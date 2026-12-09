@@ -21,8 +21,8 @@ Aminophylline is a bronchodilator and phosphodiesterase inhibitor used for asthm
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| aminophylline | parent | 420.426 | C16H24N10O4 | DrugBank | [9433](https://pubchem.ncbi.nlm.nih.gov/compound/9433) | Chrzanowski_1977, El-Yazigi_1981, Frymoyer_2020, Goetz_1989, Jameson_1990, Kuze_1988, Li_1991, Loughnan_1976, McKiernan_1983, Moore_1989, Shi_2013, Shiu_1989, Tornatore_1982 |
-| theophylline | metabolite | 180.167 | C7H8N4O2 | PubChem | [2153](https://pubchem.ncbi.nlm.nih.gov/compound/2153) | Chrzanowski_1977, El-Yazigi_1981, Frymoyer_2020, Goetz_1989, Kuze_1988, Li_1991, Loughnan_1976, McKiernan_1983, Moore_1989, Shiu_1989, Tornatore_1982 |
+| aminophylline | parent | 420.426 | C16H24N10O4 | DrugBank | [9433](https://pubchem.ncbi.nlm.nih.gov/compound/9433) | Chrzanowski_1977, El-Yazigi_1981, Frymoyer_2020, Goetz_1989, Jameson_1990, Kim_2011_PAGE, Kuze_1988, Li_1991, Loughnan_1976, McKiernan_1983, Moore_1989, Mulla_2002_PAGE, Shi_2013, Shiu_1989, Tornatore_1982 |
+| theophylline | metabolite | 180.167 | C7H8N4O2 | PubChem | [2153](https://pubchem.ncbi.nlm.nih.gov/compound/2153) | Chrzanowski_1977, El-Yazigi_1981, Frymoyer_2020, Goetz_1989, Kim_2011_PAGE, Kuze_1988, Li_1991, Loughnan_1976, McKiernan_1983, Moore_1989, Mulla_2002_PAGE, Shiu_1989, Tornatore_1982 |
 
 ## Start here
 
@@ -38,8 +38,10 @@ Aminophylline is a bronchodilator and phosphodiesterase inhibitor used for asthm
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Frymoyer_2020_reference](drugs/drug_aminophylline/Aminophylline_Frymoyer2020_reference.md) | — | 1-compartment (no model) | 1 (+1 cov.) | Frymoyer A et al., Theophylline dosing and pharmacokinetic…, Pediatric research (2020) | [10.1038/s41390-020-01140-8](https://doi.org/10.1038/s41390-020-01140-8) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Goetz_1989_reference](drugs/drug_aminophylline/Aminophylline_Goetz1989_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Goetz TE et al., Pharmacokinetic disposition of an immed…, Journal of veterinary pharm… (1989) | [10.1111/j.1365-2885.1989.tb00687.x](https://doi.org/10.1111/j.1365-2885.1989.tb00687.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Jameson_1990_reference](drugs/drug_aminophylline/Aminophylline_Jameson1990_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Jameson JP et al., Theophylline pharmacokinetics in black…, Therapeutic drug monitoring (1990) | [10.1097/00007691-199001000-00010](https://doi.org/10.1097/00007691-199001000-00010) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [Kim_2011_PAGE_reference](drugs/drug_aminophylline/Aminophylline_Kim2011_reference.md) | held back | 1-compartment, oral | 3 | Sung Eun Kim et al., Population Pharmacokinetics of Theophyl…, PAGE (2011) | — |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Li_1991_reference](drugs/drug_aminophylline/Aminophylline_Li1991_reference.md) | — | 1-compartment (no model) | 4 | Li JH et al., The effects of atropine on pharmacokine…, Drug metabolism and drug in… (1991) | [10.1515/dmdi.1991.9.2.115](https://doi.org/10.1515/dmdi.1991.9.2.115) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Moore_1989_reference](drugs/drug_aminophylline/Aminophylline_Moore1989_reference.md) | — | 1-compartment (no model) | 1 | Moore ES et al., The population pharmacokinetics of theo…, Journal of pharmacokinetics… (1989) | [10.1007/BF01059087](https://doi.org/10.1007/BF01059087) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Mulla_2002_PAGE_reference](drugs/drug_aminophylline/Aminophylline_Mulla2002_reference.md) | — | 1-compartment (no model) | 1 | Hussain Mulla et al., Population Pharmacokinetics of Theophyl…, PAGE (2002) | — |
 | <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: cross_check_disputed</sub> | [Shiu_1989_reference](drugs/drug_aminophylline/Aminophylline_Shiu1989_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Shiu GK et al., The beagle dog as an animal model for a…, Pharmaceutical research (1989) | [10.1023/a:1015926403959](https://doi.org/10.1023/a:1015926403959) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [El-Yazigi_1981_reference](drugs/drug_aminophylline/Aminophylline_ElYazigi1981_reference.md) | — | 1-compartment (no model) | 2 | El-Yazigi A et al., Theophylline absorption and disposition…, Journal of pharmaceutical s… (1981) | [10.1002/jps.2600700429](https://doi.org/10.1002/jps.2600700429) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Frymoyer_2016_reference](drugs/drug_aminophylline/Aminophylline_Frymoyer2016_reference.md) | — | 1-compartment (no model) | 0 | Frymoyer A et al., Theophylline Population Pharmacokinetic…, Journal of clinical pharmac… (2016) | [10.1002/jcph.697](https://doi.org/10.1002/jcph.697) |
@@ -53,6 +55,17 @@ Aminophylline is a bronchodilator and phosphodiesterase inhibitor used for asthm
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Shi_2013_reference](drugs/drug_aminophylline/Aminophylline_Shi2013_reference.md) | — | 1-compartment (no model) | 3 | Shi J et al., [Investigation on pharmacokinetics of a…, Sichuan da xue xue bao. Yi… (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Tornatore_1982_reference](drugs/drug_aminophylline/Aminophylline_Tornatore1982_reference.md) | — | general linear (no model) | 2 | Tornatore KM et al., Effect of chronic oral contraceptive st…, European journal of clinica… (1982) | [10.1007/BF00545966](https://doi.org/10.1007/BF00545966) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=aminophylline).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` substrate, `CYP2E1` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADORA1 (target), ADORA3 (target), HDAC2 (activator), PDE3A (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -65,13 +78,13 @@ Aminophylline is a bronchodilator and phosphodiesterase inhibitor used for asthm
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:46 | 0:08 | 7/11/0 | 0/0/0 | 0/0/0 | 6,848/589 | einfracz / qwen3.8-27b | 19 | 2/14 | 19/0 | 0 |
+| 2026-12-08 08:22 | 0:36 | 9/11/0 | 0/0/0 | 0/0/0 | 10,005/4,203 | einfracz / qwen3.8-27b | 19 | 2/14 | 19/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 309 matched, 137 returned
-- **screened:** 21  ·  **relevant:** 21
-- **records:** 18  ·  extracted 0  ·  needs review 7  ·  rejected 11  ·  stale 0
+- **screened:** 23  ·  **relevant:** 23
+- **records:** 20  ·  extracted 0  ·  needs review 9  ·  rejected 11  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -80,9 +93,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yu_2002.pdf` | Yu SY et al., Effects of acute renal failure induced…, The Journal of pharmacy and… (2002) | popPK | 10 | [10.1211/002235702333](https://doi.org/10.1211/002235702333) | [12542900](https://pubmed.ncbi.nlm.nih.gov/12542900) | The study reports quantitative pharmacokinetic parameters (AUC) for theophylline (the active moiety of aminophylline) in rats following intravenous aminophylline administration. |
+| `Mulla_2002_PAGE.pdf` | Hussain Mulla et al., Population Pharmacokinetics of Theophyl…, PAGE (2002) | popPK | 10 |  |  | The study reports quantitative population PK parameters (clearance and volume of distribution) for theophylline (the active metabolite of aminophylline) with specific numeric values and model equations provided in the text. |
 
-<sub>queue written 2026-11-23 18:46 UTC</sub>
+<sub>queue written 2026-12-08 08:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -261,4 +274,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baminophylline%5D&amp;body=Drug%3A%20aminophylline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aminophylline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 18:43 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 08:21 UTC</sub>

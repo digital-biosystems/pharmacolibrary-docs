@@ -14,24 +14,53 @@ Isoprenaline is a non-selective beta-adrenergic agonist used to treat bronchospa
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q415550](https://www.wikidata.org/wiki/Q415550), [Wikipedia](https://en.wikipedia.org/wiki/Isoprenaline?oldid=1366255840) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| isoprenaline | parent | 211.258 | C11H17NO3 | DrugBank | [3779](https://pubchem.ncbi.nlm.nih.gov/compound/3779) | van_2007 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [van_2007_nlmixr2lib_rat](drugs/drug_isoprenaline/Isoprenaline_van2007_nlmixr2lib_rat.md) | — | 2-compartment (no model) | 4 | van Steeg TJ et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2007) | [10.1038/sj.bjp.0707234](https://doi.org/10.1038/sj.bjp.0707234) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Jamet_2015_RFU](drugs/drug_isoprenaline/pd_Jamet_2015_RFU.md) | isoprenaline-induced calcium response ← isoprenaline · direct Emax (saturable) effect | — | Jamet S et al., In Vitro Mutational Analysis of the β2…, PloS one (2015) | [10.1371/journal.pone.0141696](https://doi.org/10.1371/journal.pone.0141696) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Madders_2025_cAMP_i](drugs/drug_isoprenaline/pd_Madders_2025_cAMP_i.md) | cytosolic cAMP ← isoprenaline · direct Emax (saturable) effect | — | Madders GWP et al., Distinct functions of cardiac β-adrener…, eLife (2025) | [10.7554/elife.84243](https://doi.org/10.7554/elife.84243) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [van_2007_HR](drugs/drug_isoprenaline/pd_van_2007_HR.md) | heart rate ← isoprenaline · direct sigmoid Emax (Hill) effect | — | van Steeg TJ et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2007) | [10.1038/sj.bjp.0707234](https://doi.org/10.1038/sj.bjp.0707234) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Graves_1993_relaxation_of_rat_mesenteric_resistance_arteries_pre_contracted_with_K](drugs/drug_isoprenaline/pd_Graves_1993_relaxation_of_rat_mesenteric_resistance_arteries.md) | relaxation of rat mesenteric resistance arteries pre-contracted with K+ ← isoprenaline · direct Emax (saturable) effect | — | Graves J et al., Beta-adrenoceptor agonist mediated rela…, British journal of pharmaco… (1993) | [10.1111/j.1476-5381.1993.tb12853.x](https://doi.org/10.1111/j.1476-5381.1993.tb12853.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Jamet_2015_RFU](drugs/drug_isoprenaline/pd_Jamet_2015_RFU.md) | isoprenaline-induced calcium response ← isoprenaline · direct Emax (saturable) effect | — | Jamet S et al., In Vitro Mutational Analysis of the β2…, PloS one (2015) | [10.1371/journal.pone.0141696](https://doi.org/10.1371/journal.pone.0141696) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Lacerda-Júnior_2025_uterine_relaxation](drugs/drug_isoprenaline/pd_Lacerda_J_nior_2025_uterine_relaxation.md) | uterine relaxation ← isoprenaline · direct Emax (saturable) effect | — | Lacerda-Júnior FF et al., Primary Dysmenorrhea Induced Using Diet…, Pharmaceuticals (Basel, Swi… (2025) | [10.3390/ph18081191](https://doi.org/10.3390/ph18081191) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Madders_2025_cAMP_i](drugs/drug_isoprenaline/pd_Madders_2025_cAMP_i.md) | cytosolic cAMP ← isoprenaline · direct Emax (saturable) effect | — | Madders GWP et al., Distinct functions of cardiac β-adrener…, eLife (2025) | [10.7554/elife.84243](https://doi.org/10.7554/elife.84243) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Cullum_2023_cAMP](drugs/drug_isoprenaline/pd_Cullum_2023_cAMP.md) | cAMP GloSensor™ luminescence (peak response) ← isoprenaline · direct sigmoid Emax (Hill) effect | — | Cullum SA et al., Kinetic analysis of endogenous β2 -adre…, British journal of pharmaco… (2023) | [10.1111/bph.16008](https://doi.org/10.1111/bph.16008) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Cullum_2023_cAMP_2](drugs/drug_isoprenaline/pd_Cullum_2023_cAMP_2.md) | cAMP GloSensor™ luminescence (initial rate) ← isoprenaline · direct sigmoid Emax (Hill) effect | — | Cullum SA et al., Kinetic analysis of endogenous β2 -adre…, British journal of pharmaco… (2023) | [10.1111/bph.16008](https://doi.org/10.1111/bph.16008) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Graves_1993_relaxation_of_rat_mesenteric_resistance_arteries_pre_contracted_with_K](drugs/drug_isoprenaline/pd_Graves_1993_relaxation_of_rat_mesenteric_resistance_arteries.md) | relaxation of rat mesenteric resistance arteries pre-contracted with K+ ← isoprenaline · direct Emax (saturable) effect | — | Graves J et al., Beta-adrenoceptor agonist mediated rela…, British journal of pharmaco… (1993) | [10.1111/j.1476-5381.1993.tb12853.x](https://doi.org/10.1111/j.1476-5381.1993.tb12853.x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Gunasekera_1990_relaxation_of_phenylephrine_induced_contraction](drugs/drug_isoprenaline/pd_Gunasekera_1990_relaxation_of_phenylephrine_induced_contract.md) | relaxation of phenylephrine-induced contraction ← isoprenaline · direct sigmoid Emax (Hill) effect | — | Gunasekera RD et al., The influence of thyroid states upon re…, British journal of pharmaco… (1990) | [10.1111/j.1476-5381.1990.tb12965.x](https://doi.org/10.1111/j.1476-5381.1990.tb12965.x) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Lacerda-Júnior_2025_uterine_relaxation](drugs/drug_isoprenaline/pd_Lacerda_J_nior_2025_uterine_relaxation.md) | uterine relaxation ← isoprenaline · direct Emax (saturable) effect | — | Lacerda-Júnior FF et al., Primary Dysmenorrhea Induced Using Diet…, Pharmaceuticals (Basel, Swi… (2025) | [10.3390/ph18081191](https://doi.org/10.3390/ph18081191) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Saleem_2020_force](drugs/drug_isoprenaline/pd_Saleem_2020_force.md) | force ← isoprenaline · direct sigmoid Emax (Hill) effect | — | Saleem U et al., Regulation of ICa,L and force by PDEs i…, British journal of pharmaco… (2020) | [10.1111/bph.15032](https://doi.org/10.1111/bph.15032) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [van_2007_HR](drugs/drug_isoprenaline/pd_van_2007_HR.md) | heart rate ← isoprenaline · direct sigmoid Emax (Hill) effect | — | van Steeg TJ et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2007) | [10.1038/sj.bjp.0707234](https://doi.org/10.1038/sj.bjp.0707234) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by qwen3.8:27b-mtp-q8_0, p(non-human) 1.00).">rat</span> | [van_2008_HR](drugs/drug_isoprenaline/pd_van_2008_HR.md) | heart rate ← isoprenaline · stimulation effect | — | van Steeg TJ et al., Mechanism-based pharmacodynamic modelin…, The Journal of pharmacology… (2008) | [10.1124/jpet.107.131680](https://doi.org/10.1124/jpet.107.131680) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=isoprenaline).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | blood | `BCHE` inhibitor | DrugBank actor |
+| metabolism | brain | `COMT` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate | DrugBank actor |
+| metabolism | liver | `BCHE` inhibitor, `COMT` substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer/inhibitor, `CYP1B1` inducer | DrugBank actor |
+| metabolism | skin | `CYP1B1` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer/inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target), ADRB3 (target), IL12B (modulator), SOD1 (stabilization).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,13 +74,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 09:35 | 12:35 | 0/0/0 | 2/8/0 | 0/0/0 | 559,136/12,949 | ollama / qwen3.8:27b-mtp-q8_0 | 30 | 14/30 | 30/0 | 0 |
+| 2026-10-06 09:35 | 12:35 | 0/1/0 | 5/5/0 | 0/0/0 | 559,136/12,949 | ollama / qwen3.8:27b-mtp-q8_0 | 30 | 14/30 | 30/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1325 matched, 190 returned
 - **screened:** 10  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -234,4 +263,4 @@ _27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D&amp;body=Drug%3A%20isoprenaline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isoprenaline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-06 09:25 UTC</sub>

@@ -5,11 +5,11 @@
 
 # necitumumab — `Necitumumab_Long2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:29 UTC (Needs review), but the paper was screened again on 2026-10-07 17:23 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
 
-<div class="pk-model-meta" hidden drug="necitumumab" model-id="Necitumumab_Long2017_nlmixr2lib" status="needs_review" stale="true" population="cancer patients" measured-compound="necitumumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="necitumumab" model-id="Necitumumab_Long2017_nlmixr2lib" status="needs_review" stale="false" population="cancer patients" measured-compound="necitumumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Long A, Chigutsa E, Wallin J. Population Pharmacokinetics of Necitumumab in Cancer Patients. Clinical pharmacokinetics 56(5):505–514 (2017).
@@ -37,7 +37,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

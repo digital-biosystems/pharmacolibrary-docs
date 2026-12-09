@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was refused because the Cmax of 290 µM for fusaric acid has a unit dimension incompatible with mass concentration.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit µM ([length]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Fusaric Acid" model-id="FusaricAcid_Stack2014_average" status="rejected" stale="false" population="Male Sprague-Dawley rats" measured-compound="Fusaric Acid" parameterization="apparent" topology="2C"></div>
 
@@ -60,11 +60,11 @@ Stack BC, Ye J, Willis R, Hubbard M, Hendrickson HP. Determination of oral bioav
 
 ### Reviewer guidance
 
-**The record was refused because the Cmax of 290 µM for fusaric acid has a unit dimension incompatible with mass concentration.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit µM ([length]) vs [mass] / [length] ** 3.**
 
-The Cmax value of 290 µM was flagged for a unit dimension conflict, as micromolar concentration does not align with the required mass-per-volume dimension. Consequently, the unit could not be converted to SI units, preventing proper model construction. No other parameter values are cited as causes for the rejection. Extracted — fusaric acid: t1/2β 33 min, t1/2z 24 min, V 251 ml/kg, V/F 182 ml/kg, CL 5.4 ml/min/kg, tmax 19 min, Cmax 290 µM, AUC 2.64e+04 mol-min/L.
+A reported unit could not be converted (Cmax and AUC), so that value has no SI equivalent. Extracted — fusaric acid: t1/2β 33 min, t1/2z 24 min, V 251 ml/kg, V/F 182 ml/kg, CL 5.4 ml/min/kg, tmax 19 min, Cmax 290 µM, AUC 2.64e+04 mol-min/L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

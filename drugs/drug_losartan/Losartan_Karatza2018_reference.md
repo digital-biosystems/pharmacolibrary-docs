@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'tau1' 0.131 h ≠ Q68; 'tau2' 0.281 h ≠ Q68.
 
 <div class="pk-model-meta" hidden drug="losartan" model-id="Losartan_Karatza2018_reference" status="needs_review" stale="false" population="healthy men and women" measured-compound="losartan" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -55,9 +55,13 @@ Eleni Karatza, Vangelis Karalis. Mathematical modeling of gastric emptying: a jo
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'tau1' 0.131 h ≠ Q68; 'tau2' 0.281 h ≠ Q68.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — EXP-3174: kfm 3.98 h-1, kel 0.455 h-1, V1/F 16.4 L, CL/F 4.14 L/h; losartan: kabs 1.38 h-1, V1/F 50.3 L, V2/F 211 L, CL/F 125 L/h, Q/F 165 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of tau1: this record has none, the second reading 0.131; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

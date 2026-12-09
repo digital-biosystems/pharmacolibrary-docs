@@ -33,7 +33,16 @@ Oxitriptan is an amino acid and serotonin precursor used as an antidepressant to
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Guan_2020_cortisol](drugs/drug_oxitriptan/pd_Guan_2020_cortisol.md) | serum cortisol ← 5-HTP · direct linear effect | — | Guan Z et al., PK/PD modeling of 5-hydroxytryptophan (…, Pharmacology research & per… (2020) | [10.1002/prp2.574](https://doi.org/10.1002/prp2.574) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Guan_2020_cortisol](drugs/drug_oxitriptan/pd_Guan_2020_cortisol.md) | serum cortisol ← 5-HTP · direct linear effect | — | Guan Z et al., PK/PD modeling of 5-hydroxytryptophan (…, Pharmacology research & per… (2020) | [10.1002/prp2.574](https://doi.org/10.1002/prp2.574) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Guan_2011_PAGE_cortisol](drugs/drug_oxitriptan/pd_Guan_2011_PAGE_cortisol.md) | cortisol ← 5-HTP · direct linear effect | — | Z. Guan et al., Population pharmacokinetic and pharmaco…, PAGE (2011) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=oxitriptan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,7 +56,7 @@ Oxitriptan is an amino acid and serotonin precursor used as an antidepressant to
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:53 | 0:48 | 1/1/0 | 0/1/0 | 0/0/0 | 61,154/3,094 | einfracz / qwen3.8-27b | 5 | 5/7 | 5/0 | 0 |
+| 2026-12-08 02:47 | 0:12 | 1/1/0 | 2/0/0 | 0/0/0 | 6,349/1,705 | einfracz / qwen3.8-27b | 5 | 5/7 | 5/0 | 0 |
 
 ## Coverage
 
@@ -67,7 +76,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Bischoff_1988.pdf` | Bischoff S et al., Interaction of the D1 receptor antagoni…, Journal of receptor research (1988) | pd | 4 | [10.3109/10799898809048981](https://doi.org/10.3109/10799898809048981) | [3290470](https://www.ncbi.nlm.nih.gov/pubmed/3290470) | metadata signals extractable PD data (IC50) |
 | `Keithahn_2005.pdf` | Keithahn C et al., 5-hydroxytryptophan is a more potent in…, Journal of pineal research (2005) | pd | 4 | [10.1111/j.1600-079X.2004.00177.x](https://doi.org/10.1111/j.1600-079X.2004.00177.x) | [15617538](https://www.ncbi.nlm.nih.gov/pubmed/15617538) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-10-07 18:53 UTC</sub>
+<sub>queue written 2026-12-08 02:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +108,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Gomes_1998 | not_relevant | 0 | 0 | The paper studies the uptake kinetics of L-DOPA and L-5-HTP in opossum kidney cells and does not mention oxitriptan or report any pharmacodynamic exposure-response relationship for it. |
 | popPK | Green_1983 | irrelevant | 0 | 0 | The paper is a behavioral pharmacology study in rodents focusing on antidepressant treatments and receptor mechanisms, with no mention of oxitriptan or pharmacokinetic parameters. |
 | PD | Green_1983 | not_relevant | 0 | 0 | The paper does not mention oxitriptan and focuses on the effects of ECS, desmethylimipramine, and clenbuterol on 5-HT and dopamine behaviors. |
+| popPK | Guan_2011_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of 5-HTP and cortisol, not oxitriptan. |
 | popPK | Guan_2020 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for 5-HTP (5-hydroxytryptophan), not oxitriptan. |
 | popPK | Handa_2021 | irrelevant | 0 | 0 | The paper focuses on thyroid peroxidase inhibition and PBPK modeling for propylthiouracil and methimazole in rats, with no mention of oxitriptan. |
 | PD | Handa_2021 | not_relevant | 0 | 0 | The paper focuses on a computational PBPK/PD framework for thyroid hormones using propylthiouracil, methimazole, and ethylenethiourea, and does not mention or analyze oxitriptan. |

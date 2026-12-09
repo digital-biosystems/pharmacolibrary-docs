@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Quinone&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/&quot;},{&quot;label&quot;:&quot;Fasinu_2022 \u00b7 spq&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinone_Fasinu2022_spq&quot;,&quot;label&quot;:&quot;Fasinu_2022_spq&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Fasinu2022_spq.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Quinone_Silva2024_reference&quot;,&quot;label&quot;:&quot;Silva_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_quinone/Quinone_Silva2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00105, model 0.994); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00105, model 0.994); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Quinone" model-id="Quinone_Fasinu2022_spq" status="needs_review" stale="false" population="male Albino ND4 Swiss mice" measured-compound="Primaquine" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Fasinu PS, Chaurasiya ND, Dhammika Nanayakkara NP, Wang YH, Bandara Herath HMT, 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00105, model 0.994); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00105, model 0.994); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.0481) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — quinone: tlag 0 h, Cmax 1.05 µg/mL, tmax 1 h, AUClast 1.58 µg h/mL, t1/2z 1.9 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -121,14 +121,15 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Primaquine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.00105 | 0.9943 | 946.9 | µg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00072 | 0.9943 | 1381 | µg/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 1.9 | 1.902 | 1.001 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.45 | 1.902 | 4.226 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | min→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.00105 | 0.9943 | 946.9 | reported 1.05 µg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00072 | 0.9943 | 1381 | reported 0.72 µg/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 1.9 | 1.902 | 1.001 | reported 1.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.45 | 1.902 | 4.226 | reported 0.45 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | reported 0.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | reported 30.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;phenytoin&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/&quot;},{&quot;label&quot;:&quot;Alvariza_2016_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phenytoin_Alvariza2016_reference&quot;,&quot;label&quot;:&quot;Alvariza_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Alvariza2016_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phenytoin_Guk2017_reference&quot;,&quot;label&quot;:&quot;Guk_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Guk2017_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenytoin_Hennig2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hennig_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Hennig2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenytoin_Tanaka2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tanaka_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Tanaka2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenytoin_Matcha2021_reference&quot;,&quot;label&quot;:&quot;Matcha_2021_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Matcha2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phenytoin_Guk2017_reference&quot;,&quot;label&quot;:&quot;Guk_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Guk2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenytoin_Hennig2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hennig_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Hennig2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenytoin_Tanaka2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tanaka_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Tanaka2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenytoin_Alvariza2016_reference&quot;,&quot;label&quot;:&quot;Alvariza_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Alvariza2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phenytoin_Matcha2021_reference&quot;,&quot;label&quot;:&quot;Matcha_2021_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_phenytoin/Phenytoin_Matcha2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # phenytoin — `Phenytoin_Alvariza2016_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> T6_deviations.
 
-<div class="pk-model-meta" hidden drug="phenytoin" model-id="Phenytoin_Alvariza2016_reference" status="extracted" stale="false" population="healthy adults" measured-compound="phenytoin" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="phenytoin" model-id="Phenytoin_Alvariza2016_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="phenytoin" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Alvariza S, Ibarra M, Vázquez M, Fagiolino P. Autoinduction of phenytoin hepatobiliary secretion as a mechanism for its nonlinear pharmacokinetics. PAGE 25 (2016) (2016).
@@ -28,6 +28,8 @@ Alvariza S, Ibarra M, Vázquez M, Fagiolino P. Autoinduction of phenytoin hepato
 <figure class="pk-models-diagram"><img src="drugs/drug_phenytoin/Phenytoin_Alvariza2016_reference/Phenytoin_Alvariza2016_reference.svg" alt="Phenytoin_Alvariza2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_phenytoin v_phenytoin kabs_phenytoin cl_f_p_hydroxy_phenytoin v_p_hydroxy_phenytoin"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +44,7 @@ Alvariza S, Ibarra M, Vázquez M, Fagiolino P. Autoinduction of phenytoin hepato
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +54,13 @@ Alvariza S, Ibarra M, Vázquez M, Fagiolino P. Autoinduction of phenytoin hepato
 
 ### Reviewer guidance
 
+**T6_deviations.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenytoin: CL/F 1.35 L/h, V 61.8 L, kabs 0.388 h-1; p-hydroxy-phenytoin: CL/F 101 L/h, V 2.45e+03 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of fraction of hpph produced by pht elimination: this record has none, the second reading 1. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -132,6 +138,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C9_phys_window_Q27 | pass | clearance within physiological range | 101 L/h | ['Alvariza_2016_PAGE:abstract'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 61.8 L | ['Alvariza_2016_PAGE:abstract'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 2.45e+03 L | ['Alvariza_2016_PAGE:abstract'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_metabolite_built[p-hydroxy-phenytoin] | pass | own V, CL and formation clearance &gt; 0 | {'V': 2.45, 'CL': 2.8055555555555557e-05, 'formation': 3.75e-07} |  | p-hydroxy-phenytoin = compartment M1 with its own numbers |
+| T3_metabolite_output[p-hydroxy-phenytoin] | pass |  | 3.361e-05 |  | C_M1 (p-hydroxy-phenytoin) must rise above 0 when the parent is dosed |
+| T3_molar_mass[p-hydroxy-phenytoin] | pass |  | {'MW': 0.252268, 'MW_m1': 0.268272} |  | formation is molecule-for-molecule |
+| T3_output_variable | pass | C_central (measured=phenytoin) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_shared_parameters | skipped |  |  |  | parent–metabolite template: every compound has its own slot |
+| T3_topology_template | pass | parent_metabolite_central → PK_3M_9C* | PK_3M_9C |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | deviation_id=defaulted_parameters: not acceptable; deviation_id=apparent_assumption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict partial; agreement 0.9 (9 of 10 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.9 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>

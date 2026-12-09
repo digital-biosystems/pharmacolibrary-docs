@@ -20,13 +20,14 @@ Perindopril is a long-acting ACE inhibitor prescribed for arterial hypertension,
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| perindopril | parent | 368.468 | C19H32N2O5 | DrugBank | [107807](https://pubchem.ncbi.nlm.nih.gov/compound/107807) | Parker_2005 |
+| perindopril | parent | 368.468 | C19H32N2O5 | DrugBank | [107807](https://pubchem.ncbi.nlm.nih.gov/compound/107807) | Luo_2024, Parker_2005 |
 | perindoprilat | metabolite | 340.42 | C17H28N2O5 | PubChem | [72022](https://pubchem.ncbi.nlm.nih.gov/compound/72022) | Parker_2005 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, wal…</sub> | [Luo_2024_nlmixr2lib_pbpk](drugs/drug_perindopril/Perindopril_Luo2024_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Luo (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Meyrier_1998_reference](drugs/drug_perindopril/Perindopril_Meyrier1998_reference.md) | — | parent + metabolite (no model) | 0 | Meyrier A et al., Fixed low-dose perindopril-indapamide c…, American journal of hyperte… (1998) | [10.1016/s0895-7061(98)00128-9](https://doi.org/10.1016/s0895-7061(98)00128-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Parker_2005_model_1](drugs/drug_perindopril/Perindopril_Parker2005_model_1.md) | — | 1-compartment (no model) | 4 | Parker E et al., The pharmacokinetics of perindoprilat i…, European journal of pharmac… (2005) | [10.1016/j.ejps.2005.05.006](https://doi.org/10.1016/j.ejps.2005.05.006) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ model_2](drugs/drug_perindopril/Perindopril_Parker2005_model_2.md) | — | 1-compartment (no model) | 5 |  |  |
@@ -37,8 +38,8 @@ Perindopril is a long-acting ACE inhibitor prescribed for arterial hypertension,
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bellissant_1990_CEA](drugs/drug_perindopril/pd_Bellissant_1990_CEA.md) | plasma converting enzyme activity ← perindoprilat · delayed effect through an effect compartment | — | Bellissant E et al., [Modeling of the relation between plasm…, Archives des maladies du co… (1990) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_perindopril/pd_Croixmarie_2025_PAGE_SBP.md) | systolic BP ← Perindoprilat · indirect response — drug inhibits the production of systolic BP | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bellissant_1990_CEA](drugs/drug_perindopril/pd_Bellissant_1990_CEA.md) | plasma converting enzyme activity ← perindoprilat · delayed effect through an effect compartment | — | Bellissant E et al., [Modeling of the relation between plasm…, Archives des maladies du co… (1990) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -74,6 +75,21 @@ Perindopril is a long-acting ACE inhibitor prescribed for arterial hypertension,
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=perindopril).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC15A1` substrate | DrugBank actor |
+| metabolism | blood | `BCHE` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `BCHE` inhibitor, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `SLCO1B1` transport | DrugBank actor |
+| excretion | kidney | `SLC15A2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACE (inhibitor), ACE (target), ADRB1 (target), AGT (target), AGTR1 (target), APOC1 (unknown), APOE (unknown), ATP6AP2 ((PRO)RENIN RECEPTOR) (target), BDKR (target), BDKRB1 (target), CETP (unknown), CLMN (unknown), HMGCR (target), PTGS1 (COX-1) (target), SFRP4 (inhibitor), VKORC1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -86,13 +102,13 @@ Perindopril is a long-acting ACE inhibitor prescribed for arterial hypertension,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:03 | 0:07 | 0/5/0 | 2/0/0 | 1/0/21 | 9,077/1,105 | einfracz / qwen3.8-27b | 19 | 15/3 | 5/14 | 0 |
+| 2026-12-08 06:26 | 0:00 | 1/5/0 | 2/0/0 | 1/0/21 | 1,255/81 | einfracz / qwen3.8-27b | 19 | 15/3 | 5/14 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 32 matched, 32 returned
 - **screened:** 20  ·  **relevant:** 3
-- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -101,12 +117,12 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Croixmarie_2025_PAGE.pdf` | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | popPK | 10 |  |  | The paper is a population PK/PD study for perindopril (via its active metabolite perindoprilat), but the abstract describes the model structure without providing specific numeric parameter values (CL, V, etc.). |
+| `Laffont_2007_PAGE.pdf` | Laffont CM et al., Population pharmacokinetic analysis of…, PAGE (2007) | popPK | 9 |  |  | The study reports a population PK model for perindoprilat with qualitative descriptions of parameters (CL/F, V/F relationships to body weight) but contains no specific numeric values for clearance, volume, or rate constants in the provided text. |
 | `Bellissant_2001.pdf` | Bellissant E et al., Pharmacokinetic-pharmacodynamic model f…, British journal of clinical… (2001) | pd | 5 | [10.1046/j.0306-5251.2001.01410.x](https://doi.org/10.1046/j.0306-5251.2001.01410.x) | [11453887](https://www.ncbi.nlm.nih.gov/pubmed/11453887) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Sennesael_1992.pdf` | Sennesael J et al., The pharmacokinetics of perindopril and…, British journal of clinical… (1992) | pd | 5 | [10.1111/j.1365-2125.1992.tb04006.x](https://doi.org/10.1111/j.1365-2125.1992.tb04006.x) | [1311597](https://www.ncbi.nlm.nih.gov/pubmed/1311597) | metadata signals extractable PD data (IC50) |
 | `Zhou_2012.pdf` | Zhou X et al., Modeling of angiotensin II-angiotensin-…, Pharmacological research (2012) | pd | 4 | [10.1016/j.phrs.2012.04.001](https://doi.org/10.1016/j.phrs.2012.04.001) | [22513176](https://www.ncbi.nlm.nih.gov/pubmed/22513176) | metadata signals extractable PD data (turnovermodel) |
 
-<sub>queue written 2026-12-07 03:02 UTC</sub>
+<sub>queue written 2026-12-08 06:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -123,6 +139,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Ding_2000 | not_relevant | 2 | 0 | The paper is a review discussing ethnic differences and mentions the ACE I/D polymorphism, but it does not report specific pharmacogenomic effect sizes for perindopril PK/PD parameters. |
 | PGx | Duke_2003 | not_relevant | 0 | 0 | The study is an animal model investigation of drug efficacy and cardiovascular structure, containing no human genetic data or pharmacogenomic analysis. |
 | popPK | Fang_1996 | irrelevant | 0 | 0 | The study is a pharmacodynamic investigation of endothelial reactivity in rat aorta, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Laffont_2007_PAGE | relevant | 9 | 1 | The study reports a population PK model for perindoprilat with qualitative descriptions of parameters (CL/F, V/F relationships to body weight) but contains no specific numeric values for clearance, volume, or rate constants in the provided text. |
 | popPK | Lees_1987 | relevant | 9 | 2 | The study reports the pharmacokinetics of S-9780 (the active metabolite of perindopril) using a three-compartment model and provides a terminal half-life, but specific clearance and volume values are not explicitly listed in the text. |
 | PGx | Luzum_2016 | not_relevant | 2 | 0 | The paper discusses pharmacogenetic risk scores and cost-effectiveness but does not report specific gene variant effects on perindopril PK/PD parameters. |
 | popPK | Morgan_1997 | irrelevant | 1 | 0 | The paper is a clinical review discussing blood pressure control strategies and mentions perindopril's pharmacokinetics qualitatively (T:P ratio) but provides no quantitative PK parameter values. |

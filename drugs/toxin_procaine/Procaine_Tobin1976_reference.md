@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Procaine&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/&quot;},{&quot;label&quot;:&quot;Tobin_1976 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Procaine_Uboh2000_reference&quot;,&quot;label&quot;:&quot;Uboh_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Uboh2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Procaine_Seifen1979_reference&quot;,&quot;label&quot;:&quot;Seifen_1979_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Seifen1979_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Procaine_Seifen1979_reference&quot;,&quot;label&quot;:&quot;Seifen_1979_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Seifen1979_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Procaine_Uboh2000_reference&quot;,&quot;label&quot;:&quot;Uboh_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_procaine/Procaine_Uboh2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The record was held for review because the retention model lacks the necessary A1 and A2 distribution coefficients, preventing parameter extraction for procaine.
+> disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Procaine" model-id="Procaine_Tobin1976_reference" status="needs_review" stale="false" population="thoroughbred mares" measured-compound="Procaine" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Tobin T, Blake JW. A review of the pharmacology, pharmacokinetics and behavioral
 
 ### Reviewer guidance
 
-**The record was held for review because the retention model lacks the necessary A1 and A2 distribution coefficients, preventing parameter extraction for procaine.**
+**disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.**
 
-The record is based solely on the paper's abstract, meaning reported summary statistics like the 5-minute and 50.2-minute half-lives stand in for a fitted model. The disposition structure is classified as retention, but it is incomplete because the A1 and A2 coefficients required to define the distribution function are missing. Consequently, the absorption rate constant of 0.035 per hour and elimination constant of 0.048 per minute cannot be fully integrated into a solvable retention framework. Extracted — procaine: t1/2α 5 min, t1/2β 50.2 min, Cmax 400 ng/ml, t1/2z 75 minutes, kel 0.048 min-1, kabs 0.035 1/h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — procaine: t1/2α 5 min, t1/2β 50.2 min, Cmax 400 ng/ml, t1/2z 75 minutes, kel 0.048 min-1, kabs 0.035 1/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ceftolozane_Sime2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.66669
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.9055555555555558e-06,
+  "F": 1.0,
+  "MM": 0.66669,
+  "VdPerKg": 0.0002914285714285714,
+  "VdpPerKg": 0.0003437357142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.6066666666666666e-06,
+  "k21": 2.6066666666666666e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662114
+ },
+ "reference_peaks": {
+  "C_central": 0.0004594358764705506
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

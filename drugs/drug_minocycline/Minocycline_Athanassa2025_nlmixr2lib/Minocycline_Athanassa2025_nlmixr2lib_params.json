@@ -1,0 +1,40 @@
+{
+ "dose_source": "WHO ATC DDD 1 mg oral (A01AB23)",
+ "model_id": "Minocycline_Athanassa2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4574764
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Athanassa_2025:discussion_prose",
+    "value_si": 0.00123
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.8194444444444445e-06,
+  "F": 1.0,
+  "MM": 0.4574764,
+  "Tlag": 0.0,
+  "VdPerKg": 0.002618571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-06,
+  "ka": 0.0004611111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8657.314629258517
+ },
+ "reference_peaks": {
+  "C_central": 5.013663568274755e-06
+ },
+ "stop_time": 432000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

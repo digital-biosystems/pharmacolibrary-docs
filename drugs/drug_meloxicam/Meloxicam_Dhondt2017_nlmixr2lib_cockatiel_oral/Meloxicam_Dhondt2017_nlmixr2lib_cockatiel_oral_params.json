@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg oral (M01AC06)",
+ "model_id": "Meloxicam_Dhondt2017_nlmixr2lib_cockatiel_oral",
+ "molar_masses": {
+  "C_central": 0.351401
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.388888888888888e-07,
+  "F": 1.0,
+  "MM": 0.351401,
+  "Tlag": 828.0,
+  "VdPerKg": 6.285714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "ka": 0.00033055555555555556,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4932.468247792824
+ },
+ "reference_peaks": {
+  "C_central": 0.001534671762267659
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -21,11 +21,19 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 |---|---|---|---|---|---|---|
 | octreotide | parent | 1019.25 | C49H66N10O10S2 | PubChem | [448601](https://pubchem.ncbi.nlm.nih.gov/compound/448601) | Ding_2004, Ma_2005, Zhou_2000 |
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ma_2005 · CL/F</text><circle cx="348.0" cy="30.0" r="4" fill="#ef6c00"><title>Ma_2005 · CL/F: 8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kapralos_2021 · CL/F</text><circle cx="455.0" cy="46.0" r="4" fill="#ef6c00"><title>Kapralos_2021 · CL/F: 32.7 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ding_2004_reference](drugs/drug_octreotide/Octreotide_Ding2004_reference.md) | — | 1-compartment (no model) | 5 | Ding JS et al., [Determination of octreotide in human p…, Yao xue xue bao = Acta phar… (2004) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, depot3</sub> | [Glatard_2025_nlmixr2lib](drugs/drug_octreotide/Octreotide_Glatard2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Glatard A et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01522-3](https://doi.org/10.1007/s40262-025-01522-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 15463.…</sub> | [Kapralos_2021_nlmixr2lib](drugs/drug_octreotide/Octreotide_Kapralos2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 3 | Kapralos I et al., Population Pharmacokinetic Modelling of…, Pharmaceutics (2021) | [10.3390/pharmaceutics13101578](https://doi.org/10.3390/pharmaceutics13101578) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ma_2005_reference](drugs/drug_octreotide/Octreotide_Ma2005_reference.md) | — | 1-compartment (no model) | 1 | Ma P et al., Pharmacokinetic-pharmacodynamic compari…, Clinical pharmacology and t… (2005) | [10.1016/j.clpt.2005.04.003](https://doi.org/10.1016/j.clpt.2005.04.003) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Zhou_2000_reference](drugs/drug_octreotide/Octreotide_Zhou2000_reference.md) | — | 1-compartment (no model) | 1 | Zhou H et al., Population PK and PK/PD modelling of mi…, British journal of clinical… (2000) | [10.1046/j.1365-2125.2000.00297.x](https://doi.org/10.1046/j.1365-2125.2000.00297.x) |
 
@@ -35,6 +43,25 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ma_2005_GH](drugs/drug_octreotide/pd_Ma_2005_GH.md) | growth hormone ← octreotide · direct Emax (saturable) effect | — | Ma P et al., Pharmacokinetic-pharmacodynamic compari…, Clinical pharmacology and t… (2005) | [10.1016/j.clpt.2005.04.003](https://doi.org/10.1016/j.clpt.2005.04.003) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhou_2000_IGF_1](drugs/drug_octreotide/pd_Zhou_2000_IGF_1.md) | serum IGF-1 ← octreotide · direct Emax (saturable) effect | — | Zhou H et al., Population PK and PK/PD modelling of mi…, British journal of clinical… (2000) | [10.1046/j.1365-2125.2000.00297.x](https://doi.org/10.1046/j.1365-2125.2000.00297.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=octreotide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCC2` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC2` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCC2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: MPO (inhibitor), SSTR2 (binder), Somatostatin receptor (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +75,13 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:51 | 0:00 | 2/1/0 | 2/0/0 | 0/0/0 | 1,681/56 | einfracz / qwen3.8-27b | 27 | 4/22 | 27/0 | 0 |
+| 2026-12-07 14:51 | 0:00 | 4/1/0 | 2/0/0 | 0/0/0 | 1,681/56 | einfracz / qwen3.8-27b | 27 | 4/22 | 27/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 319 matched, 119 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

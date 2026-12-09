@@ -15,7 +15,27 @@ Corifollitropin alfa is a gonadotropin used to treat ovulation disorders and for
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states endo_fsh</sub> | [Zandvliet_2016_nlmixr2lib](drugs/drug_corifollitropin_alfa/CorifollitropinAlfa_Zandvliet2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Zandvliet AS et al., Impact of patient characteristics on th…, British journal of clinical… (2016) | [10.1111/bcp.12939](https://doi.org/10.1111/bcp.12939) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Zandvliet_2008_PAGE_ktr](drugs/drug_corifollitropin_alfa/pd_Zandvliet_2008_PAGE_ktr.md) | Transit rate constants ktr representing follicular growth ← corifollitropin alfa · direct Emax (saturable) effect | — | Anthe Zandvliet et al., PK-PD model of multiple follicular deve…, PAGE (2008) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=corifollitropin_alfa).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: FSHR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,30 +49,21 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:50 | 0:08 | 0/0/0 | 0/0/0 | 0/0/0 | 12,079/278 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 05:18 | 0:12 | 1/0/0 | 1/0/0 | 0/0/0 | 6,778/1,427 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zandvliet_2016.pdf` | Zandvliet AS et al., Impact of patient characteristics on th…, British journal of clinical… (2016) | popPK | 9 | [10.1111/bcp.12939](https://doi.org/10.1111/bcp.12939) | [26991902](https://pubmed.ncbi.nlm.nih.gov/26991902) | The paper describes a population PK analysis of corifollitropin alfa and reports specific quantitative effects of covariates (e.g., ~89% higher exposure at 50 kg vs 90 kg), but absolute parameter estimates (CL, V) are not explicitly listed in the provided text. |
-
-<sub>queue written 2026-10-07 08:50 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Weiss_2026 | irrelevant | 1 | 1 | This is a clinical study analyzing embryo morphokinetics and pregnancy outcomes, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.) for corifollitropin alfa. |
+| popPK | Zandvliet_2008_PAGE | irrelevant | 3 | 0 | The paper describes a PK-PD model of corifollitropin alfa but the extracted evidence does not contain any specific numeric PK parameter values (CL, V, etc.), only the statement that a 3-compartmental model was used. |
 | popPK | Zandvliet_2016 | relevant | 9 | 3 | The paper describes a population PK analysis of corifollitropin alfa and reports specific quantitative effects of covariates (e.g., ~89% higher exposure at 50 kg vs 90 kg), but absolute parameter estimates (CL, V) are not explicitly listed in the provided text. |
 | popPK | Zhang_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and bioactivity of a novel FSH agonist KN015, using corifollitropin alfa only as a comparator or context for half-life, not as the subject drug for PK parameter extraction. |
 
@@ -61,4 +72,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcorifollitropin_alfa%5D&amp;body=Drug%3A%20corifollitropin_alfa%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_corifollitropin_alfa%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 08:50 UTC</sub>

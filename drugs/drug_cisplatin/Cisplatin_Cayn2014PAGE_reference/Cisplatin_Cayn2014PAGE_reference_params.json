@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "Cisplatin_Cayn2014PAGE_reference",
+ "molar_masses": {
+  "C_central": 0.30005000000000004
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.0666666666666666e-06,
+  "F": 0.9,
+  "MM": 0.30005000000000004,
+  "Tlag": 0.0,
+  "VdPerKg": 5.9428571428571434e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 0.0006944444444444445,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2072.451230451882
+ },
+ "reference_peaks": {
+  "C_central": 0.009274534886679993
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

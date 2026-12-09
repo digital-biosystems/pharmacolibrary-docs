@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Olokizumab_Zhudenkov2026_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.083333333333333e-09,
+  "F": 0.9,
+  "Tlag": 0.0,
+  "VdPerKg": 5.857142857142856e-05,
+  "VdpPerKg": 3.3285714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 6.828703703703704e-09,
+  "k21": 6.828703703703704e-09,
+  "ka": 2.546296296296296e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 691859.9999308181
+ },
+ "reference_peaks": {
+  "C_central": 0.01067650135918154
+ },
+ "stop_time": 8467200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

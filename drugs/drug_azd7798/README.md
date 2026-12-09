@@ -15,7 +15,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lund_2026_PAGE_CCR9_T_cells](drugs/drug_azd7798/pd_Lund_2026_PAGE_CCR9_T_cells.md) | CCR9+ T cells in blood ← AZD7798 · indirect response — drug stimulates the loss of CCR9+ T cells in blood | — | Julia Lund et al., popPKPD modeling of AZD7798-mediated de…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Lund_2026_PAGE_CCR9_T_cells](drugs/drug_azd7798/pd_Lund_2026_PAGE_CCR9_T_cells.md) | CCR9+ T cells in blood ← AZD7798 · indirect response — drug stimulates the loss of CCR9+ T cells in blood | — | Julia Lund et al., popPKPD modeling of AZD7798-mediated de…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Rivipansel&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rivipansel_Tammara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tammara_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rivipansel/Rivipansel_Tammara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Rivipansel
 
@@ -14,9 +15,35 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB12778">DrugBank DB12778</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| rivipansel | parent | 1447.42 | C58H74N6O31S3 | DrugBank | — | Nayak_2021, Tammara_2017 |
+
+## Start here
+
+> **Tammara_2017_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled cohort across three rivipansel phase I studies (studies 101 and 102 in healthy adult volunteers, study 103 NCT00911495 in adults with SCD not in vaso-occlusive crisis) and the rivipansel phase II study (NCT01119833; Telen 2015 Blood 125:2656-2664) in adolescents and adults with SCD hospitaliz, n = 109. [Run it in the simulator](drugs/drug_rivipansel/Rivipansel_Tammara2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_rivipansel/Rivipansel_Tammara2017_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Tammara_2017_nlmixr2lib](drugs/drug_rivipansel/Rivipansel_Tammara2017_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Tammara (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states urine</sub> | [Nayak_2021_nlmixr2lib](drugs/drug_rivipansel/Rivipansel_Nayak2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Nayak (2021) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rivipansel).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: SELE (inhibitor), SELL (inhibitor), SELP (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +57,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 15:15 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,595/92 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 15:15 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 1,595/92 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

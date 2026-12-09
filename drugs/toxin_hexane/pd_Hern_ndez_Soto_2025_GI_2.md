@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The hexane extract acts on mycelial growth inhibition (% GI) via a direct Emax mechanism, characterized by a Probit-derived EC50 of 2676 mg L−1 for the specific strain or condition described. The paper does not provide kinetic rate parameters such as ke0, kin, or kout.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Hernández-Soto_2025`
 - **model family:** `emax`
 - **driver:** `not_resolved`

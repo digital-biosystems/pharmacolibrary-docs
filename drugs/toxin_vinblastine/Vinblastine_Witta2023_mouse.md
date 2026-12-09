@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> The biliary partition coefficient lacks a value, and Michaelis-Menten parameters for vinblastine report substance-based units instead of required mass-based dimensions.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit umol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q66 unit nmol/L/h ([substance] / [length] ** 3 / [time]) vs [mass] / [time]; Q410 unit mg/ml ([mass] / [length] ** 3) vs dimensionless.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_mouse" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,11 +55,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**The biliary partition coefficient lacks a value, and Michaelis-Menten parameters for vinblastine report substance-based units instead of required mass-based dimensions.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit umol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q66 unit nmol/L/h ([substance] / [length] ** 3 / [time]) vs [mass] / [time]; Q410 unit mg/ml ([mass] / [length] ** 3) vs dimensionless.**
 
-The biliary partition coefficient has no extracted value, causing the record to be rejected for missing data. Additionally, the Michaelis-Menten affinity (11.6 umol/L) and maximum metabolic rate (928.8 nmol/L/h) are reported in substance-based units rather than the required mass-based dimensions. This unit incompatibility prevents valid dimensionless scaling for the partition coefficient and mass-flow consistency for the enzyme kinetics. Extracted — vinblastine: Km 11.6 umol/L, Vmax 929 nmol/L/h, V 13.4 L/kg.
+A reported unit could not be converted (Km and Vmax), so that value has no SI equivalent. Extracted — vinblastine: Km 11.6 umol/L, Vmax 929 nmol/L/h, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

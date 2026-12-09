@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Promethazine&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/&quot;},{&quot;label&quot;:&quot;Wasfi_1999 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Promethazine_Taylor1983_reference&quot;,&quot;label&quot;:&quot;Taylor_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Taylor1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Promethazine_Wasfi1999_reference&quot;,&quot;label&quot;:&quot;Wasfi_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Wasfi1999_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Promethazine_Taylor1983_reference&quot;,&quot;label&quot;:&quot;Taylor_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Taylor1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Promethazine_Wasfi1999_reference&quot;,&quot;label&quot;:&quot;Wasfi_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_promethazine/Promethazine_Wasfi1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Promethazine — `Promethazine_Wasfi1999_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (camelid), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">camelid</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (camelid), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">camelid</span>
 
-<div class="pk-model-meta" hidden drug="Promethazine" model-id="Promethazine_Wasfi1999_reference" status="simulated" stale="false" population="seven camels (Camelus dromedarius)" measured-compound="Promethazine" parameterization="mechanistic" topology="1C"></div>
+> The model does not reproduce the paper's terminal half-life (paper 5.62, model 4.19).
+
+<div class="pk-model-meta" hidden drug="Promethazine" model-id="Promethazine_Wasfi1999_reference" status="needs_review" stale="false" population="seven camels (Camelus dromedarius)" measured-compound="Promethazine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Wasfi IA, Barezaiq IM, Alkatheeri N, Hadi AA, Boni NS, Almuhrami AM et al. The pharmacokinetics of promethazine after intravenous administration in camels. Research in veterinary science 66(2):159–160 (1999).
@@ -29,6 +31,8 @@ Wasfi IA, Barezaiq IM, Alkatheeri N, Hadi AA, Boni NS, Almuhrami AM et al. The p
 <figure class="pk-models-diagram"><img src="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference.svg" alt="Promethazine_Wasfi1999_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_promethazine vss_promethazine cl_promethazine clr_promethazine"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +46,7 @@ Wasfi IA, Barezaiq IM, Alkatheeri N, Hadi AA, Boni NS, Almuhrami AM et al. The p
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (camelid), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">camelid</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (camelid), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">camelid</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +56,9 @@ Wasfi IA, Barezaiq IM, Alkatheeri N, Hadi AA, Boni NS, Almuhrami AM et al. The p
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**The model does not reproduce the paper's terminal half-life (paper 5.62, model 4.19).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — promethazine: t1/2z 5.62 h, Vss 8.9 L kg-1, CL 24.5 ml kg-1 min-1, CLR 4.81 ml kg-1 min-1.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -110,14 +114,16 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=Promethazine) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Promethazine) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 5.62 | 4.195 | 0.7464 | reported 5.62 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -133,13 +139,13 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_modelica.zip" download>Promethazine_Wasfi1999_reference_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_modelica.zip" download>Promethazine_Wasfi1999_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_fmi.zip" download>Promethazine_Wasfi1999_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_matlab.zip" download>Promethazine_Wasfi1999_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_matlab_simbio.zip" download>Promethazine_Wasfi1999_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_sbml.zip" download>Promethazine_Wasfi1999_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_cellml.zip" download>Promethazine_Wasfi1999_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_matlab.zip" download>Promethazine_Wasfi1999_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_matlab_simbio.zip" download>Promethazine_Wasfi1999_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_sbml.zip" download>Promethazine_Wasfi1999_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_cellml.zip" download>Promethazine_Wasfi1999_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_promethazine/Promethazine_Wasfi1999_reference/Promethazine_Wasfi1999_reference_nlmixr2.zip" download>Promethazine_Wasfi1999_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -159,7 +165,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 2.858e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0089 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

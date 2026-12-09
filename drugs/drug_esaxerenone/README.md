@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Esaxerenone&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Esaxerenone_Fukae2019_reference&quot;,&quot;label&quot;:&quot;Fukae_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_esaxerenone/Esaxerenone_Fukae2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Esaxerenone
 
@@ -22,11 +23,17 @@
 |---|---|---|---|---|---|---|
 | esaxerenone | parent | 466.48 | C22H21F3N2O4S | DrugBank | — | Fukae_2019_PAGE |
 
+## Start here
+
+> **Fukae_2019_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> Japanese subjects. [Run it in the simulator](drugs/drug_esaxerenone/Esaxerenone_Fukae2019_reference.md?tab=Simulation) · [record](drugs/drug_esaxerenone/Esaxerenone_Fukae2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fukae_2019_PAGE_reference](drugs/drug_esaxerenone/Esaxerenone_Fukae2019_reference.md) | — | 1-compartment (no model) | 3 | Masato Fukae et al., Population pharmacokinetic modeling of…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Fukae_2019_PAGE_reference](drugs/drug_esaxerenone/Esaxerenone_Fukae2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Masato Fukae et al., Population pharmacokinetic modeling of…, PAGE (2019) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

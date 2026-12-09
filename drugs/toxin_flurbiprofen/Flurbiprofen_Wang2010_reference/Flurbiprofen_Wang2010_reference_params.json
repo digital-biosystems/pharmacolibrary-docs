@@ -2,29 +2,30 @@
  "dose_source": "library default",
  "model_id": "Flurbiprofen_Wang2010_reference",
  "molar_masses": {
-  "central.C": 0.24426499999999998
+  "C_central": 0.24426499999999998
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.555555555555556e-07,
   "F": 1.0,
   "MM": 0.24426499999999998,
   "VdPerKg": 7.185714285714286e-05,
+  "VdpPerKg": 6.271428571428571e-05,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 1e-05,
-  "k12": 0.00046940578749723875,
-  "k21": 0.0005378385218931916,
+  "k12": 2.361111111111111e-06,
+  "k21": 2.361111111111111e-06,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662016
+  "C_central": 660.0000000662099
  },
  "reference_peaks": {
-  "central.C": 0.000195908744147389
+  "C_central": 0.001721874116303437
  },
  "stop_time": 86400.0,
  "template": "PK_2C",

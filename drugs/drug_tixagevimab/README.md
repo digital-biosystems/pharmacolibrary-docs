@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J06B&quot;,&quot;href&quot;:&quot;atc/J06B.md&quot;},{&quot;label&quot;:&quot;Tixagevimab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tixagevimab_Clegg2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Clegg_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Tixagevimab
 
@@ -13,9 +14,17 @@ Tixagevimab is an antiviral monoclonal antibody used to treat SARS-CoV-2 infecti
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q105908740](https://www.wikidata.org/wiki/Q105908740), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Start here
+
+> **Clegg_2024_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> Mixed prophylaxis and treatment populations: healthy adults (three phase I studies and one Chinese phase II study), adults at increased risk of inadequate response to COVID-19 vaccination or of SARS-CoV-2 exposure (PROVENT), adults exposed to SARS-CoV-2 within 8 days (STORM CHASER), and outpatients, n = 4940. [Run it in the simulator](drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_nlmixr2lib_auc</sub> | [Clegg_2024_nlmixr2lib](drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Clegg LE et al., Accelerating therapeutics development d…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01587-23](https://doi.org/10.1128/aac.01587-23) |
 
 ## Pharmacodynamics (PD)
 
@@ -24,6 +33,15 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gidari_2024_PRNT50](drugs/drug_tixagevimab/pd_Gidari_2024_PRNT50.md) | virus neutralization (plaque reduction) ← tixagevimab/cilgavimab · direct sigmoid Emax (Hill) effect | — | Gidari A et al., Tixagevimab/Cilgavimab: Still a Valid P…, Viruses (2024) | [10.3390/v16030354](https://doi.org/10.3390/v16030354) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Edge_2025_symptomatic_COVID_19](drugs/drug_tixagevimab/pd_Edge_2025_symptomatic_COVID_19.md) | symptomatic COVID-19 ← tixagevimab-cilgavimab · time-to-event model | — | Edge R et al., A SARS-CoV-2 variant‑adjusted threshold…, Nature communications (2025) | [10.1038/s41467-025-63972-4](https://doi.org/10.1038/s41467-025-63972-4) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Stadler_2023_efficacy](drugs/drug_tixagevimab/pd_Stadler_2023_efficacy.md) | protection from symptomatic SARS-CoV-2 infection ← cilgavimab/tixagevimab · direct Emax (saturable) effect | — | Stadler E et al., Monoclonal antibody levels and protecti…, Nature communications (2023) | [10.1038/s41467-023-40204-1](https://doi.org/10.1038/s41467-023-40204-1) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tixagevimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +55,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 07:30 | 0:00 | 0/0/0 | 2/1/0 | 0/0/0 | 1,796/78 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
+| 2026-12-07 07:30 | 0:00 | 1/0/0 | 2/1/0 | 0/0/0 | 1,796/78 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 50 matched, 44 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -89,4 +107,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btixagevimab%5D&amp;body=Drug%3A%20tixagevimab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tixagevimab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 15:05 UTC</sub>

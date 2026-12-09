@@ -1,0 +1,38 @@
+{
+ "dose_source": "library default",
+ "model_id": "Cefalotin_Kuroda2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.396438
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.1608333333333334e-05,
+  "F": 0.997,
+  "MM": 0.396438,
+  "Tlag": 0.0,
+  "VdPerKg": 8.3e-05,
+  "Vdp2PerKg": 5.4e-05,
+  "VdpPerKg": 6.000000000000001e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.061111111111111e-06,
+  "k13": 3.5000000000000004e-07,
+  "k21": 2.061111111111111e-06,
+  "k31": 3.5000000000000004e-07,
+  "ka": 0.0002972222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1465.247986168743
+ },
+ "reference_peaks": {
+  "C_central": 0.00160581384063054
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

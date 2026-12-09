@@ -20,7 +20,7 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| spironolactone | parent | 416.573 | C24H32O4S | DrugBank | [5833](https://pubchem.ncbi.nlm.nih.gov/compound/5833) | Lass_2024, Tatipalli_2021 |
+| spironolactone | parent | 416.573 | C24H32O4S | DrugBank | [5833](https://pubchem.ncbi.nlm.nih.gov/compound/5833) | Lass_2024, Meid_2024, Tatipalli_2021 |
 | 7 alphathiomethylspironolactone | metabolite | 388.6 | — | the paper | — | Lass_2024 |
 | canrenone | metabolite | 340.5 | — | the paper | — | Lass_2024, Tatipalli_2021 |
 
@@ -37,6 +37,7 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Chaiben_2026_reference](drugs/drug_spironolactone/Spironolactone_Chaiben2026_reference.md) | — | 2-compartment (no model) | 4 | Chaiben S et al., Blood Never Lies: The PopPK-Based Lie D…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01652-2](https://doi.org/10.1007/s40262-026-01652-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Lass_2024_model_1](drugs/drug_spironolactone/Spironolactone_Lass2024_model_1.md) | — | general linear (no model) | 2 | Lass J et al., Pharmacokinetics of oral spironolactone…, European journal of clinica… (2024) | [10.1007/s00228-023-03599-w](https://doi.org/10.1007/s00228-023-03599-w) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: CLelim[central]</sub> | [↳ model_2](drugs/drug_spironolactone/Spironolactone_Lass2024_model_2.md) | held back | 1-compartment general linear | 2 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, k_ecf, intracellul…</sub> | [Meid_2024_nlmixr2lib_qsp](drugs/drug_spironolactone/Spironolactone_Meid2024_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Meid (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Tatipalli_2021_12_years_female](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_12_years_female.md) | — | parent + metabolite (no model) | 12 | Tatipalli M et al., Model-Informed Optimization of a Pediat…, Pharmaceutics (2021) | [10.3390/pharmaceutics13060849](https://doi.org/10.3390/pharmaceutics13060849) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 12_years_male](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_12_years_male.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 17_years_female](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_17_years_female.md) | — | parent + metabolite (no model) | 12 |  |  |
@@ -46,6 +47,27 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 6_years_female](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_6_years_female.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 6_years_male](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_6_years_male.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ adults](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_adults.md) | — | parent + metabolite (no model) | 12 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=spironolactone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer, `ABCC2` inducer, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer | DrugBank actor |
+| distribution | testis | `ABCB1` inducer | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2C8` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer, `ABCC2` inducer | DrugBank actor |
+| excretion | liver | `ABCB1` inducer, `ABCB11` substrate, `ABCC2` inducer | DrugBank actor |
+| — | adrenal gland | `CYP11B1` inducer | DrugBank actor |
+| — | prostate gland | `AR` target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CACNA1C (inhibitor), CYP11B2 (inhibitor), ESR1 (target), NR1I2 (target), NR3C1 (target), NR3C2 (target), PGR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +81,13 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:52 | 0:01 | 12/0/0 | 0/0/0 | 0/0/0 | 4,490/130 | einfracz / qwen3.8-27b | 8 | 3/5 | 8/0 | 0 |
+| 2026-12-07 00:52 | 0:01 | 13/0/0 | 0/0/0 | 0/0/0 | 4,490/130 | einfracz / qwen3.8-27b | 8 | 3/5 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 46 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 12  ·  extracted 0  ·  needs review 12  ·  rejected 0  ·  stale 0
+- **records:** 13  ·  extracted 0  ·  needs review 13  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

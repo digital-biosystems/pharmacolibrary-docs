@@ -1,0 +1,28 @@
+{
+ "dose_source": "library default",
+ "model_id": "Etanercept_Ling2024_nlmixr2lib",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.1222222222222221e-08,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00011085714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 1.1000000000000001e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 212104.2084168337
+ },
+ "reference_peaks": {
+  "C_central": 0.009478873859899515
+ },
+ "stop_time": 3024000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

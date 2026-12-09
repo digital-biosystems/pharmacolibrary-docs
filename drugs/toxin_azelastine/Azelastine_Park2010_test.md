@@ -51,7 +51,7 @@ Park YS, Kim SH, Kim YJ, Yang SC, Lee MH, Shaw LM et al. Determination of Azelas
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -122,12 +122,13 @@ Park YS, Kim SH, Kim YJ, Yang SC, Lee MH, Shaw LM et al. Determination of Azelas
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 1.02 | 0.9973 |  | unresolved concentration unit (exp 'ng/mL, h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.1 | 0.9973 |  | unresolved concentration unit (exp 'ng/mL, h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.083 | 0.9973 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 21.39 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 20.4 | 21.39 | 1.049 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 21.4 | 21.39 | 0.9996 | h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 21.39 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 20.4 | 21.39 | 1.049 | reported 20.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 21.4 | 21.39 | 0.9996 | reported 21.4 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

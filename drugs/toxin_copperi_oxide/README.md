@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Copper(I) oxide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CopperiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CopperiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Copper(I) oxide
 
@@ -37,7 +37,7 @@ Intermediate Oral: 0.01 mg/kg/day
 
 ## Start here
 
-> **Hirano_1993_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> rats, n = 24. [Run it in the simulator](drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md?tab=Simulation) · [record](drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md)
+> **Hirano_1993_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> rats, n = 24. [Run it in the simulator](drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md?tab=Simulation) · [record](drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,8 +45,8 @@ Intermediate Oral: 0.01 mg/kg/day
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Hirano_1993_reference](drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Hirano S et al., Pulmonary clearance and toxicity of int…, Archives of toxicology (1993) | [10.1007/BF01973701](https://doi.org/10.1007/BF01973701) |
-| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: cross_check_disputed</sub> | [Areecheewakul_2022_reference](drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Areecheewakul S et al., Time course of pulmonary inflammation a…, Particle and fibre toxicolo… (2022) | [10.1186/s12989-022-00480-z](https://doi.org/10.1186/s12989-022-00480-z) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: T6_deviations</sub> | [Areecheewakul_2022_reference](drugs/toxin_copperi_oxide/CopperiOxide_Areecheewakul2022_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Areecheewakul S et al., Time course of pulmonary inflammation a…, Particle and fibre toxicolo… (2022) | [10.1186/s12989-022-00480-z](https://doi.org/10.1186/s12989-022-00480-z) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T6_deviations</sub> | [Hirano_1993_reference](drugs/toxin_copperi_oxide/CopperiOxide_Hirano1993_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Hirano S et al., Pulmonary clearance and toxicity of int…, Archives of toxicology (1993) | [10.1007/BF01973701](https://doi.org/10.1007/BF01973701) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,7 +66,7 @@ Intermediate Oral: 0.01 mg/kg/day
 
 - **PubMed hits:** 31 matched, 31 returned
 - **screened:** 4  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

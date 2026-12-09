@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> Vinblastine's area under the curve is reported as 181 nM × h, a unit incompatible with mass-time-over-volume dimensions required for volume of distribution derivation.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_serum" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**Vinblastine's area under the curve is reported as 181 nM × h, a unit incompatible with mass-time-over-volume dimensions required for volume of distribution derivation.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.**
 
-The area under the curve value of 181 nM × h exhibits a dimensional mismatch against the expected mass-time-over-volume units for volume of distribution calculations. The specific unit combination could not be transformed into standard SI units, leaving the parameter without a usable value. This dimensional conflict and the resulting inability to compute a valid value led to the record's rejection. Extracted — vinblastine: AUC 181 nM × h, t1/2z 1.6 h, V 13.4 L/kg.
+A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — vinblastine: AUC 181 nM × h, t1/2z 1.6 h, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

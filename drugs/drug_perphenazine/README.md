@@ -34,6 +34,20 @@ Perphenazine is a typical antipsychotic drug used to treat schizophrenia and oth
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Otręba_2018_U87_MG_cell_viability](drugs/drug_perphenazine/pd_Otr_ba_2018_U87_MG_cell_viability.md) | U87-MG cell viability ← perphenazine · direct sigmoid Emax (Hill) effect | — | Otręba M et al., Perphenazine and prochlorperazine induc…, Die Pharmazie (2018) | [10.1691/ph.2018.7806](https://doi.org/10.1691/ph.2018.7806) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=perphenazine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` regulator | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CALM1 (inhibitor), CYP2C18 (substrate), DRD1 (target), DRD2 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -46,7 +60,7 @@ Perphenazine is a typical antipsychotic drug used to treat schizophrenia and oth
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:57 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 1,275/62 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-08 05:46 | 0:00 | 1/0/0 | 1/0/0 | 0/0/0 | 1,098/72 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -59,6 +73,7 @@ Perphenazine is a typical antipsychotic drug used to treat schizophrenia and oth
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Bies_2008_PAGE | irrelevant | 0 | 0 | The study is a methodological comparison of model selection algorithms using five drugs, and no specific numeric PK parameter values (CL, V, etc.) for perphenazine are reported in the evidence. |
 | popPK | Bustamante_2019 | irrelevant | 0 | 0 | The study focuses on in vitro anti-leishmanial activity (EC50) of perphenazine, not the pharmacokinetic disposition parameters (CL, V, ka, etc.) of the drug itself. |
 | PGx | Bustamante_2019 | not_relevant | 0 | 0 | The paper discusses drug repurposing for leishmaniasis and reports in vitro activity and PK simulations for perphenazine, but does not investigate any genetic variants or pharmacogenomic effects on its pharmacokinetics or pharmacodynamics. |
 | popPK | Hensler_1987 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological characterization of dopamine receptors in rabbit retina, not a pharmacokinetic study of perphenazine. |
@@ -74,6 +89,7 @@ Perphenazine is a typical antipsychotic drug used to treat schizophrenia and oth
 | PGx | Overo_1977 | not_relevant | 0 | 0 | The paper describes a drug-drug interaction (perphenazine affecting nortriptyline kinetics), not a pharmacogenomic effect on perphenazine's own PK/PD. |
 | popPK | Perera_2014 | relevant | 7 | 1 | The study is a pharmacometric model for perphenazine but does not list the specific quantitative parameter values (CL, V, etc.) for perphenazine, only CV% and sampling windows. |
 | PGx | Perera_2014 | not_relevant | 0 | 0 | The paper describes optimal sampling strategies for PK parameter estimation and does not report the effect of any gene variant or genotype on the pharmacokinetics or pharmacodynamics of perphenazine. |
+| popPK | Sherer_2012_PAGE | relevant | 7 | 0 | The paper describes a PK model for perphenazine but reports only model comparison metrics (OFV, convergence) without providing specific numeric parameter values like CL or V in the text. |
 | popPK | Sherer_2014_ACoP | irrelevant | 1 | 0 | The paper is a methodological comparison of model selection algorithms that cites existing studies but does not report original numeric PK parameter values for perphenazine. |
 | popPK | Yukawa_2002 | irrelevant | 0 | 0 | The study reports population PK parameters for haloperidol, while perphenazine is only mentioned as a co-administered CYP2D6 substrate whose inclusion did not improve the model. |
 | PGx | Yukawa_2002 | not_relevant | 0 | 0 | The paper analyzes the population pharmacokinetics of haloperidol and does not report pharmacogenomic effects or PK/PD parameters for perphenazine. |

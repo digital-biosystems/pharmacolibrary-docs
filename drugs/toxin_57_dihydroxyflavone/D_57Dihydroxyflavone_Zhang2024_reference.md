@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record was rejected because chrysin’s clearance is reported as 2074.73 L/min/kg, an implausible magnitude consistent with a unit/scale extraction error.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="5,7-Dihydroxyflavone" model-id="D_57Dihydroxyflavone_Zhang2024_reference" status="rejected" stale="false" population="rats" measured-compound="5" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,11 +55,11 @@ Zhang X, Zhang Y, Wang N, Liu J, Zhang LT, Zhang ZQ et al. The mysteries of phar
 
 ### Reviewer guidance
 
-**The record was rejected because chrysin’s clearance is reported as 2074.73 L/min/kg, an implausible magnitude consistent with a unit/scale extraction error.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-For the rat record, total clearance is listed as 2074.73 L/min/kg. This clearance magnitude was found to be outside the physiological window and attributed to a unit/scale extraction error. Extracted — 57 dihydroxyflavone: tmax 30 min, t1/2z 51.7 min, CL 2.07e+03 L/min/kg.
+Extracted — 57 dihydroxyflavone: tmax 30 min, t1/2z 51.7 min, CL 2.07e+03 L/min/kg.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -13,15 +13,26 @@ Gemtuzumab ozogamicin is an antibody-drug conjugate used to treat acute myeloid 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q412685](https://www.wikidata.org/wiki/Q412685), [Wikipedia](https://en.wikipedia.org/wiki/Gemtuzumab_ozogamicin?oldid=1370568696) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| hP67.6 | metabolite | — (mass units only) | — | — | — | — |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Dowell_2000_PAGE_reference](drugs/drug_gemtuzumab_ozogamicin/GemtuzumabOzogamicin_Dowell2000_reference.md) | held back | 2-compartment, oral | 4 | J.A. Dowell et al., A Population Pharmacokinetic Analysis O…, PAGE (2000) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, complex, cells</sub> | [Jager_2011_nlmixr2lib](drugs/drug_gemtuzumab_ozogamicin/GemtuzumabOzogamicin_Jager2011_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jager (2011) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fostvedt_2019_platelet_count](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_platelet_count.md) | platelet count ← total hP67.6 antibody · indirect response — drug inhibits the production of platelet count | — | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Fostvedt_2019_platelet_count](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_platelet_count.md) | platelet count ← total hP67.6 antibody · indirect response — drug inhibits the production of platelet count | model (no simulator) | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Gómez-Castañeda_2022_viable_cells](drugs/drug_gemtuzumab_ozogamicin/pd_G_mez_Casta_eda_2022_viable_cells.md) | viable cells ← gemtuzumab-ozogamicin · inhibition effect | — | Gómez-Castañeda E et al., Tyrosine Kinase Inhibitor Independent G…, Cancers (2022) | [10.3390/cancers14215253](https://doi.org/10.3390/cancers14215253) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Fostvedt_2019_ALB](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_ALB.md) | grade ≥ 3 hypoalbuminemia ← total hP67.6 antibody · categorical (graded) response model | — | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Fostvedt_2019_AST](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_AST.md) | grade ≥ 3 aspartate transaminase (AST) ← total hP67.6 antibody · categorical (graded) response model | — | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
@@ -29,6 +40,15 @@ _not available_
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Fostvedt_2019_Bilirubin](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_Bilirubin.md) | grade ≥ 3 bilirubinemia ← total hP67.6 antibody · categorical (graded) response model | — | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Fostvedt_2019_CR_CRp](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_CR_CRp.md) | complete remission (CR) or complete remission with platelet recovery (CRp) ← total hP67.6 antibody · categorical (graded) response model | — | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Fostvedt_2019_VOD](drugs/drug_gemtuzumab_ozogamicin/pd_Fostvedt_2019_VOD.md) | venous-occlusive disease (VOD) ← total hP67.6 antibody · categorical (graded) response model | — | Fostvedt LK et al., Pharmacokinetic/Pharmacodynamic Modelin…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1500](https://doi.org/10.1002/cpt.1500) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gemtuzumab_ozogamicin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CD33 (antibody), CD33 (regulator), FCGR1A (binder), FCGR3A (binder), FCGR3B (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -42,13 +62,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:32 | 0:03 | 0/0/0 | 8/0/0 | 0/0/0 | 4,027/161 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
+| 2026-12-08 09:04 | 0:34 | 2/0/0 | 8/0/0 | 0/0/0 | 7,606/4,799 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -57,9 +77,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Masters_2019.pdf` | Masters JC et al., Population Pharmacokinetics of Gemtuzum…, Clinical pharmacokinetics (2019) | popPK | 10 | [10.1007/s40262-018-0694-x](https://doi.org/10.1007/s40262-018-0694-x) | [30022367](https://pubmed.ncbi.nlm.nih.gov/30022367) | The paper describes a population PK model for gemtuzumab ozogamicin with quantitative parameters (CL, V), but the specific numeric values are not present in the provided abstract/text. |
+| `Dowell_2000_PAGE.pdf` | J.A. Dowell et al., A Population Pharmacokinetic Analysis O…, PAGE (2000) | popPK | 10 |  |  | The paper reports specific population PK parameter estimates (CL, V1, Q, V2) for gemtuzumab ozogamicin in human patients. |
 
-<sub>queue written 2026-11-24 00:32 UTC</sub>
+<sub>queue written 2026-12-08 09:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,6 +92,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Hedrich_2018 | not_relevant | 0 | 0 | The paper is a general review of antibody-drug conjugate PK/PD modeling and does not report pharmacogenomic effects on gemtuzumab ozogamicin. |
 | popPK | Hibma_2019 | relevant | 10 | 2 | The paper describes a population PK study of gemtuzumab ozogamicin with quantitative models, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | PGx | Hibma_2019 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic model for gemtuzumab ozogamicin but does not include genetic variants or genotypes as covariates. |
+| popPK | Jager_2009_PAGE | irrelevant | 2 | 0 | The paper describes a mechanism-based pharmacodynamic model (CD33 binding/efflux) rather than standard population PK disposition parameters, and no specific numeric PK values (CL, V, half-life) for gemtuzumab ozogamicin are provided in the text. |
 | popPK | Masters_2019 | relevant | 10 | 0 | The paper describes a population PK model for gemtuzumab ozogamicin with quantitative parameters (CL, V), but the specific numeric values are not present in the provided abstract/text. |
 | PGx | Masters_2019 | not_relevant | 0 | 0 | The paper describes population pharmacokinetics based on demographic factors (e.g., body weight) but does not report any pharmacogenomic effects or gene variants. |
 
@@ -80,4 +101,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgemtuzumab_ozogamicin%5D&amp;body=Drug%3A%20gemtuzumab_ozogamicin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gemtuzumab_ozogamicin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 09:03 UTC</sub>

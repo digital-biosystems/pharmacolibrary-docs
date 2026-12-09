@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Memantine clearance, renal clearance, and volume parameters are reported in mass dose units rather than volumetric flow or volume units, preventing model conversion.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit mg/kg ([mass]) vs [mass] / [length] ** 3; Q19 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3; Q17 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Memantine" model-id="Memantine_Choi2018_iv_memantine_3_mg_kg" status="rejected" stale="false" population="rats" measured-compound="Memantine" parameterization="mechanistic" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Choi YA, Song IS, Choi MK. Pharmacokinetic Drug-Drug Interaction and Responsible
 
 ### Reviewer guidance
 
-**Memantine clearance, renal clearance, and volume parameters are reported in mass dose units rather than volumetric flow or volume units, preventing model conversion.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit mg/kg ([mass]) vs [mass] / [length] ** 3; Q19 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3; Q17 unit mg/kg ([mass]) vs [mass] * [time] / [length] ** 3.**
 
-The record lists total clearance, renal clearance, volume of distribution at steady state, half-life, Cmax, and AUC for memantine using mg/kg units, which conflict with the dimensional requirements for clearance and volume. Additionally, the volume of central compartment for memantine is attributed to a galantamine model parameter, and an absorption rate constant is taken from a donepezil model, indicating significant cross-contamination from unrelated drugs. Extracted — memantine: Cmax 687 mg/kg, AUCt 1.09e+03 mg/kg, AUC∞ 1.12e+03 mg/kg, t1/2z 5.06 mg/kg, Vss 19.7 mg/kg, CL 44.9 mg/kg, CLR 12.9 mg/kg, V 1.57e+05 mL, … (+1).
+A reported unit could not be converted (Cmax, AUCt, AUC∞ and t1/2z), so that value has no SI equivalent. Extracted — memantine: Cmax 687 mg/kg, AUCt 1.09e+03 mg/kg, AUC∞ 1.12e+03 mg/kg, t1/2z 5.06 mg/kg, Vss 19.7 mg/kg, CL 44.9 mg/kg, CLR 12.9 mg/kg, V 1.57e+05 mL, … (+1).
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

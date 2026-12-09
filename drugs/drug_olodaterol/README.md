@@ -20,24 +20,40 @@ Olodaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chron
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| olodaterol | parent | 386.448 | C21H26N2O5 | DrugBank | [11504295](https://pubchem.ncbi.nlm.nih.gov/compound/11504295) | Borghardt_2016, Borghardt_2016_2 |
+| olodaterol | parent | 386.448 | C21H26N2O5 | DrugBank | [11504295](https://pubchem.ncbi.nlm.nih.gov/compound/11504295) | Borghardt_2014_PAGE, Borghardt_2016, Borghardt_2016_2, Weber_2015_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Borghardt_2016_reference](drugs/drug_olodaterol/Olodaterol_Borghardt2016_reference.md) | — | 1-compartment (no model) | 2 | Borghardt JM et al., Investigating pulmonary and systemic ph…, British journal of clinical… (2016) | [10.1111/bcp.12780](https://doi.org/10.1111/bcp.12780) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'plasma concentra…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Borghardt_2014_PAGE_reference](drugs/drug_olodaterol/Olodaterol_Borghardt2014_reference.md) | — | 1-compartment (no model) | 1 | J. Borghardt et al., The physiological interpretation of pop…, PAGE (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, depot3, peripheral3, urine</sub> | [Borghardt_2016_nlmixr2lib](drugs/drug_olodaterol/Olodaterol_Borghardt2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Borghardt JM et al., Investigating pulmonary and systemic ph…, British journal of clinical… (2016) | [10.1111/bcp.12780](https://doi.org/10.1111/bcp.12780) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_olodaterol/Olodaterol_Borghardt2016_reference.md) | — | 1-compartment (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Borghardt_2016_2_reference](drugs/drug_olodaterol/Olodaterol_Borghardt2016v2_reference.md) | — | 1-compartment (no model) | 3 | Borghardt JM et al., Model-based evaluation of pulmonary pha…, British journal of clinical… (2016) | [10.1111/bcp.12999](https://doi.org/10.1111/bcp.12999) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Weber_2015_PAGE_reference](drugs/drug_olodaterol/Olodaterol_Weber2015_reference.md) | — | 1-compartment (no model) | 0 | Benjamin Weber et al., New Insights in the Pulmonary Fate of I…, PAGE (2015) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Calzetta_2017_bronchial_contractility](drugs/drug_olodaterol/pd_Calzetta_2017_bronchial_contractility.md) | bronchial contractility ← olodaterol · direct Emax (saturable) effect | — | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [LlanosPaez_2023_PAGE_ER](drugs/drug_olodaterol/pd_LlanosPaez_2023_PAGE_ER.md) | mean annual rate of moderate or severe exacerbations per patient ← olodaterol · disease-progression model | — | Carolina Llanos-Paez et al., Extended model-based meta-analysis of j…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [LlanosPaez_2023_PAGE_FEV1](drugs/drug_olodaterol/pd_LlanosPaez_2023_PAGE_FEV1.md) | absolute morning trough FEV1 ← olodaterol · disease-progression model | — | Carolina Llanos-Paez et al., Extended model-based meta-analysis of j…, PAGE (2023) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Calzetta_2017_bronchial_contractility_2](drugs/drug_olodaterol/pd_Calzetta_2017_bronchial_contractility_2.md) | bronchial contractility ← tiotropium/olodaterol mixture · direct Emax (saturable) effect | — | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Calzetta_2017_bronchial_contractility](drugs/drug_olodaterol/pd_Calzetta_2017_bronchial_contractility.md) | bronchial contractility ← olodaterol · direct Emax (saturable) effect | — | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Calzetta_2017_bronchial_contractility_2](drugs/drug_olodaterol/pd_Calzetta_2017_bronchial_contractility_2.md) | bronchial contractility ← tiotropium/olodaterol mixture · direct Emax (saturable) effect | — | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gong_2022_trough_FEV1](drugs/drug_olodaterol/pd_Gong_2022_trough_FEV1.md) | change from baseline in trough FEV1 ← olodaterol/tiotropium (fixed-dose combination) · direct Emax (saturable) effect | — | Gong Y et al., Quantitative analysis of efficacy and s…, Therapeutic advances in res… (2022) | [10.1177/17534666211066068](https://doi.org/10.1177/17534666211066068) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=olodaterol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2C8` substrate, `CYP2C9` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,19 +67,31 @@ Olodaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chron
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 09:14 | 0:14 | 2/0/0 | 3/2/0 | 0/0/0 | 6,154/2,930 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
+| 2026-12-07 23:45 | 0:00 | 4/1/0 | 4/1/0 | 0/0/0 | 1,144/80 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Borghardt_2013_PAGE.pdf` | J. Borghardt et al., Characterisation of different absorptio…, PAGE (2013) | popPK | 8 |  |  | The paper investigates olodaterol's absorption kinetics using a deconvolution approach based on a PK model, but specific numeric parameter values (like exact ka or CL) are described qualitatively rather than tabulated in the provided text. |
+
+<sub>queue written 2026-12-07 23:45 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Borghardt_2013_PAGE | relevant | 8 | 3 | The paper investigates olodaterol's absorption kinetics using a deconvolution approach based on a PK model, but specific numeric parameter values (like exact ka or CL) are described qualitatively rather than tabulated in the provided text. |
+| popPK | Borghardt_2015_PAGE | irrelevant | 2 | 0 | The paper describes a new mathematical parameterization for inhalation models using olodaterol data as a case study, but it is a methodological report without quantitative PK parameter values (CL, V, etc.) provided in the text. |
 | PGx | Borghardt_2016 | not_relevant | 0 | 0 | The study models the pharmacokinetics of olodaterol in healthy volunteers but does not report any analysis of the impact of gene variants or genotypes on PK parameters. |
 | PGx | Borghardt_2016_2 | not_relevant | 0 | 0 | The paper evaluates population pharmacokinetics based on disease status (asthma, COPD, healthy) but does not report any pharmacogenomic (gene variant) effects. |
 | popPK | Bouyssou_2010 | irrelevant | 0 | 0 | The paper is a preclinical pharmacodynamic study focusing on receptor binding and bronchoprotection, and does not report quantitative pharmacokinetic parameters (e.g., CL, Vd) for olodaterol. |
@@ -83,4 +111,4 @@ Olodaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chron
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolodaterol%5D&amp;body=Drug%3A%20olodaterol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olodaterol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 04:21 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:36 UTC</sub>

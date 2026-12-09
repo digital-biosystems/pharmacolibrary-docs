@@ -85,7 +85,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:56 | 0:58 | 7/3/0 | 4/0/0 | 0/0/0 | 16,957/6,415 | einfracz / qwen3.8-27b | 16 | 2/5 | 7/0 | 0 |
+| 2026-12-08 03:48 | 0:01 | 7/3/0 | 4/0/0 | 0/0/0 | 1,191/88 | einfracz / qwen3.8-27b | 16 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
@@ -93,16 +93,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 7  ·  **relevant:** 7
 - **records:** 10  ·  extracted 2  ·  needs review 5  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Tenero_2015_ACoP.pdf` | David Tenero et al., Tafenoquine (TQ; SB252263) Population P… (2015) | popPK | 10 |  |  | The paper reports a population PK model for tafenoquine with quantitative variability estimates and an AUC breakpoint, but specific central estimates for CL/F and Vc/F are not explicitly listed in the abstract text. |
-
-<sub>queue written 2026-12-07 22:56 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +102,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Charles_2007 | not_relevant | 1 | 0 | The study reports standard population pharmacokinetics of tafenoquine based on demographic and anthropometric covariates (e.g., weight, age) and does not investigate gene variants (e.g., CYP2C8, G6PD genotype) or their impact on PK parameters. |
 | popPK | Cherkaoui-Rbati_2023 | irrelevant | 0 | 0 | The paper models DSM265, not tafenoquine; tafenoquine is only mentioned as a comparator prophylactic, and no tafenoquine PK parameters are reported. |
 | PGx | Edstein_2001 | not_relevant | 0 | 0 | The study reports population pharmacokinetics influenced by age, weight, and malaria status, but does not investigate gene variants or genotypes. |
+| popPK | Goyal_2017_ACoP | irrelevant | 4 | 0 | The study is a bioavailability/dissolution comparison (BA/BE) using relative AUC and Cmax, not a population-PK study deriving disposition parameters like clearance, volume, or intercompartmental clearance; specific numeric PK values are not provided in the text. |
 | popPK | Patel_2014_ACoP | irrelevant | 2 | 0 | The study is a PK/PD modeling analysis focused on QT interval safety, reporting only qualitative modeling components and QT changes rather than standard quantitative disposition parameters (CL, V, Q, ka) for tafenoquine. |
 | popPK | Persoons_2021 | irrelevant | 0 | 0 | The paper reports in-vitro antiviral activity (EC50) and cytotoxicity of quinolines, not pharmacokinetic parameters. |
 | PGx | Persoons_2021 | not_relevant | 0 | 0 | The paper investigates the antiviral activity of quinoline analogues against coronaviruses in vitro and does not report any pharmacogenomic effects on the PK or PD parameters of tafenoquine. |

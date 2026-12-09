@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G04B&quot;,&quot;href&quot;:&quot;atc/G04B.md&quot;},{&quot;label&quot;:&quot;mirabegron&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mirabegron_RiberaArmengol2023_reference&quot;,&quot;label&quot;:&quot;RiberaArmengol_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # mirabegron
 
@@ -22,6 +23,12 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 |---|---|---|---|---|---|---|
 | mirabegron | parent | 396.506 | C21H24N4O2S | DrugBank | [9865528](https://pubchem.ncbi.nlm.nih.gov/compound/9865528) | RiberaArmengol_2022_PAGE, RiberaArmengol_2023_PAGE, Rittig_2020 |
 
+## Start here
+
+> **RiberaArmengol_2023_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> spinal cord injury patients. [Run it in the simulator](drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md?tab=Simulation) · [record](drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
 <div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="122" stroke="#ddd"/><text x="190.0" y="136" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="122" stroke="#ddd"/><text x="540.0" y="136" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rittig_2020 · CL/F</text><circle cx="328.1" cy="30.0" r="4" fill="#ef6c00"><title>Rittig_2020 · CL/F: 248 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rittig_2020 · CL/F</text><circle cx="328.1" cy="46.0" r="4" fill="#ef6c00"><title>Rittig_2020 · CL/F: 248 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rittig_2020 · CL/F</text><circle cx="328.1" cy="62.0" r="4" fill="#ef6c00"><title>Rittig_2020 · CL/F: 248 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Rittig_2020 · CL/F</text><circle cx="328.1" cy="78.0" r="4" fill="#ef6c00"><title>Rittig_2020 · CL/F: 248 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Rittig_2020 · CL/F</text><circle cx="328.1" cy="94.0" r="4" fill="#ef6c00"><title>Rittig_2020 · CL/F: 248 L/h</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Rittig_2020 · CL/F</text><circle cx="328.1" cy="110.0" r="4" fill="#ef6c00"><title>Rittig_2020 · CL/F: 248 L/h</title></circle></svg></div>
@@ -32,7 +39,7 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [RiberaArmengol_2023_PAGE_reference](drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md) | — | 1-compartment (no model) | 4 | Mar Ribera Armengol et al., Application of Structural Identifiabili…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_param_coverage</sub> | [RiberaArmengol_2023_PAGE_reference](drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Mar Ribera Armengol et al., Application of Structural Identifiabili…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Rittig_2020_study_1_cohort_1_adolescents_low_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_1_adolescents_low_dose.md) | — | 1-compartment (no model) | 1 | Rittig S et al., The pharmacokinetics, safety, and toler…, Journal of pediatric urology (2020) | [10.1016/j.jpurol.2019.10.009](https://doi.org/10.1016/j.jpurol.2019.10.009) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_1_cohort_2_children_low_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_2_children_low_dose_fed.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_1_cohort_3_adolescents_high_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_3_adolescents_high_dose.md) | — | 1-compartment (no model) | 1 |  |  |
@@ -46,6 +53,30 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Asif_2023_AUC](drugs/drug_mirabegron/pd_Asif_2023_AUC.md) | myometrial contraction ← mirabegron · inhibition effect | — | Asif H et al., Title: β3 Adrenergic Receptor Signaling…, Reproductive sciences (Thou… (2023) | [10.1007/s43032-022-00917-y](https://doi.org/10.1007/s43032-022-00917-y) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mirabegron).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `SLCO1A2` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `SLCO1A2` substrate | DrugBank actor |
+| distribution | liver | `SLC22A3` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate, `SLC22A3` substrate | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | blood | `BCHE` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `BCHE` substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` substrate, `SLC22A1` substrate, `UGT1A3` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `SLC22A2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB3 (target), UGT1A8 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +96,7 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 8  ·  extracted 1  ·  needs review 6  ·  rejected 1  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

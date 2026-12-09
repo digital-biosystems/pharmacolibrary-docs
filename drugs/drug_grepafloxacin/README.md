@@ -33,6 +33,24 @@ Grepafloxacin was a fluoroquinolone antibiotic used to treat bacterial infection
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Ernst_2002_survival_rate_at_72_hours](drugs/drug_grepafloxacin/pd_Ernst_2002_survival_rate_at_72_hours.md) | survival rate at 72 hours ← grepafloxacin · direct sigmoid Emax (Hill) effect | — | Ernst EJ et al., Evaluation of survival and pharmacodyna…, Pharmacotherapy (2002) | [10.1592/phco.22.7.463.33670](https://doi.org/10.1592/phco.22.7.463.33670) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Krudys_2007_PAGE_QT](drugs/drug_grepafloxacin/pd_Krudys_2007_PAGE_QT.md) | QT interval ← grepafloxacin · direct Emax (saturable) effect | — | Kevin M. Krudys et al., Can Bayes Prevent QTC-interval prolonga…, PAGE (2007) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=grepafloxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCC1` substrate | DrugBank actor |
+| distribution | lung | `ABCC1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor, `SLC22A2` inhibitor, `SLC22A5` inhibitor, `SLC22A6` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,7 +64,7 @@ Grepafloxacin was a fluoroquinolone antibiotic used to treat bacterial infection
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:27 | 0:00 | 0/1/0 | 1/0/0 | 0/0/0 | 1,470/77 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-08 06:09 | 0:14 | 0/1/0 | 2/0/0 | 0/0/0 | 6,430/1,541 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -54,6 +72,16 @@ Grepafloxacin was a fluoroquinolone antibiotic used to treat bacterial infection
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Krudys_2007_PAGE.pdf` | Kevin M. Krudys et al., Can Bayes Prevent QTC-interval prolonga…, PAGE (2007) | popPK | 8 |  |  | The paper reports a population PK model for grepafloxacin and quantitative pharmacodynamic parameters (QT prolongation effects) for grepafloxacin, confirming relevance; however, specific PK parameter values (like CL or V) are not explicitly listed in the provided text. |
+
+<sub>queue written 2026-12-08 06:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -65,6 +93,7 @@ Grepafloxacin was a fluoroquinolone antibiotic used to treat bacterial infection
 | popPK | Esposito_2000 | irrelevant | 0 | 0 | The paper is an in vitro pharmacodynamic study comparing bactericidal activity, not a pharmacokinetic study reporting quantitative disposition parameters. |
 | popPK | Forrest_1997 | relevant | 8 | 3 | The paper describes a population PK study for grepafloxacin in humans, but the evidence provided contains only qualitative model descriptions and AUIC ranges without explicit numeric parameter values like clearance or volume of distribution. |
 | popPK | Hirano_2006 | irrelevant | 0 | 0 | The study focuses on in-vitro transport mechanisms and inhibition of carnitine uptake by grepafloxacin, not pharmacokinetic disposition parameters. |
+| popPK | Krudys_2007_PAGE | relevant | 8 | 3 | The paper reports a population PK model for grepafloxacin and quantitative pharmacodynamic parameters (QT prolongation effects) for grepafloxacin, confirming relevance; however, specific PK parameter values (like CL or V) are not explicitly listed in the provided text. |
 | popPK | Meinl_2000 | irrelevant | 0 | 0 | This is a clinical outcome study analyzing Pharmacokinetic/Pharmacodynamic (PK/PD) predictors (specifically AUIC) rather than a study reporting population pharmacokinetic parameter estimates (CL, V, ka, etc.) for grepafloxacin. |
 
 

@@ -14,9 +14,28 @@ Miglustat is an enzyme inhibitor that treats Gaucher disease and Pompe disease. 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q425911](https://www.wikidata.org/wiki/Q425911), [Wikipedia](https://en.wikipedia.org/wiki/Miglustat?oldid=1385797222) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| miglustat | parent | 219.278 | C10H21NO4 | DrugBank | [51634](https://pubchem.ncbi.nlm.nih.gov/compound/51634) | Hajjar_2018 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Hajjar_2018_nlmixr2lib](drugs/drug_miglustat/Miglustat_Hajjar2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hajjar (2018) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=miglustat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: UGCG (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +49,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 11:52 | 2:41 | 0/0/0 | 0/0/0 | 0/0/0 | 70,784/2,478 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 1/12 | 6/1 | 0 |
+| 2026-10-05 11:52 | 2:41 | 1/0/0 | 0/0/0 | 0/0/0 | 70,784/2,478 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 1/12 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 110 matched, 61 returned
 - **screened:** 4  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

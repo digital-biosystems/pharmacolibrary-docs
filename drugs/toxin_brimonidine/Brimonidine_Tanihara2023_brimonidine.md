@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Brimonidine&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/&quot;},{&quot;label&quot;:&quot;Tanihara_2023 \u00b7 brimonidine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brimonidine_Acheampong1995_reference&quot;,&quot;label&quot;:&quot;Acheampong_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Acheampong1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Hoffmann2004_reference&quot;,&quot;label&quot;:&quot;Hoffmann_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Hoffmann2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Xiang2023_reference&quot;,&quot;label&quot;:&quot;Xiang_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Xiang2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Tanihara2023_brimonidine&quot;,&quot;label&quot;:&quot;Tanihara_2023_brimonidine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Tanihara2023_brimonidine.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Brimonidine_Tanihara2023_ripasudil&quot;,&quot;label&quot;:&quot;Tanihara_2023_ripasudil&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Tanihara2023_ripasudil.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Tanihara2023_ripasudil_brimonidine_fixed_dose_co&quot;,&quot;label&quot;:&quot;Tanihara_2023_ripasudil_brimonidine_fixed_dose_combination&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Tanihara2023_ripasudil_brimonidine_fixed_dose_co.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brimonidine_Acheampong1995_reference&quot;,&quot;label&quot;:&quot;Acheampong_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Acheampong1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Hoffmann2004_reference&quot;,&quot;label&quot;:&quot;Hoffmann_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Hoffmann2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Tanihara2023_brimonidine&quot;,&quot;label&quot;:&quot;Tanihara_2023_brimonidine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Tanihara2023_brimonidine.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Brimonidine_Tanihara2023_ripasudil&quot;,&quot;label&quot;:&quot;Tanihara_2023_ripasudil&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Tanihara2023_ripasudil.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Tanihara2023_ripasudil_brimonidine_fixed_dose_co&quot;,&quot;label&quot;:&quot;Tanihara_2023_ripasudil_brimonidine_fixed_dose_combination&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Tanihara2023_ripasudil_brimonidine_fixed_dose_co.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brimonidine_Xiang2023_reference&quot;,&quot;label&quot;:&quot;Xiang_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brimonidine/Brimonidine_Xiang2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 3.46e-07, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.325, model 3.1).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 3.46e-07, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.325, model 3.1) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Brimonidine" model-id="Brimonidine_Tanihara2023_brimonidine" status="needs_review" stale="false" population="healthy adult men" measured-compound="Brimonidine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Tanihara H, Yamamoto T, Aihara M, Koizumi N, Minami H, Kojima S et al. Crossover
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 3.46e-07, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.325, model 3.1).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 3.46e-07, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.325, model 3.1) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmax and AUCSS), so that value has no SI equivalent. Extracted — Ripasudil: Cmax 0.738 ng/mL, AUCSS 2.5 ng*h/mL, tmax 0.5 h; Ripasudil metabolite M1: t1/2z 3.1 h; brimonidine: V 10 L.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -127,13 +127,14 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Brimonidine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 3.461e-07 | 0.9965 | 2.879e+06 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.375e-08 | 0.9965 | 2.952e+07 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.379e-07 | 0.9965 | 1.35e+06 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 0.325 | 3.096 | 9.525 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.096 | 3.096 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.903 | 3.096 | 1.627 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 3.461e-07 | 0.9965 | 2.879e+06 | reported 0.3461 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.375e-08 | 0.9965 | 2.952e+07 | reported 33.751 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.379e-07 | 0.9965 | 1.35e+06 | reported 0.7379 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | fail | 0.325 | 3.096 | 9.525 | reported 0.325 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.096 | 3.096 | 0.9999 | reported 3.096 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.903 | 3.096 | 1.627 | reported 1.903 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

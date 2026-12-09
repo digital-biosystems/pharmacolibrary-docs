@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C09C&quot;,&quot;href&quot;:&quot;atc/C09C.md&quot;},{&quot;label&quot;:&quot;Olmesartan&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Zakrocka_2019_KYNA&quot;,&quot;label&quot;:&quot;Zakrocka_2019 \u00b7 KYNA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_olmesartan/pd_Zakrocka_2019_KYNA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Olmesartan_Song2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Song_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_olmesartan/Olmesartan_Song2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Son_2014_PAGE_SBP&quot;,&quot;label&quot;:&quot;Son_2014_PAGE \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_olmesartan/pd_Son_2014_PAGE_SBP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zakrocka_2019_KYNA&quot;,&quot;label&quot;:&quot;Zakrocka_2019 \u00b7 KYNA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_olmesartan/pd_Zakrocka_2019_KYNA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Olmesartan
 
@@ -20,14 +20,33 @@ Olmesartan is an angiotensin II receptor blocker used to treat arterial hyperten
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| olmesartan | parent | 446.511 | C24H26N6O3 | PubChem | [158781](https://pubchem.ncbi.nlm.nih.gov/compound/158781) | Kodati_2017, Yoshihara_2005 |
+| olmesartan | parent | 446.511 | C24H26N6O3 | PubChem | [158781](https://pubchem.ncbi.nlm.nih.gov/compound/158781) | Kodati_2017, Son_2014_PAGE, Yoshihara_2005 |
 | olmesartan medoxomil | metabolite | 558.595 | C29H30N6O6 | PubChem | [130881](https://pubchem.ncbi.nlm.nih.gov/compound/130881) | Kodati_2017 |
+
+## Start here
+
+> **Song_2013_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy volunteers (phase I clinical pharmacology studies) plus adults with hypertension (phase III sparse-sampling subsets of CS8663-A-U301 (COACH) and CS8635-A-U301 (TRINITY)), n = 1927. [Run it in the simulator](drugs/drug_olmesartan/Olmesartan_Song2013_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_olmesartan/Olmesartan_Song2013_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Son_2014_PAGE · CL/F</text><circle cx="436.5" cy="30.0" r="4" fill="#ef6c00"><title>Son_2014_PAGE · CL/F: 5.06 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Song_2013 · CL/F</text><circle cx="463.5" cy="46.0" r="4" fill="#66bb6a"><title>Song_2013 · CL/F: 6.046 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Yoshihara_2005 · CL/F</text><circle cx="478.2" cy="62.0" r="4" fill="#ef6c00"><title>Yoshihara_2005 · CL/F: 6.66 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Song_2013_nlmixr2lib](drugs/drug_olmesartan/Olmesartan_Song2013_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Song (2013) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_amlodipine_hydrochlorothiazide_dbp](drugs/drug_olmesartan/Olmesartan_Song2013_nlmixr2lib_amlodipine_hydrochlorothiazid.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_amlodipine_hydrochlorothiazide_sbp](drugs/drug_olmesartan/Olmesartan_Song2013_nlmixr2lib_amlodipine_hydrochlorothiazid.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [Kodati_2017_reference](drugs/drug_olmesartan/Olmesartan_Kodati2017_reference.md) | held back | 1-compartment, oral | 2 | Kodati D et al., Population Pharmacokinetic Modeling of…, European journal of drug me… (2017) | [10.1007/s13318-016-0371-0](https://doi.org/10.1007/s13318-016-0371-0) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Son_2014_PAGE_reference](drugs/drug_olmesartan/Olmesartan_Son2014_reference.md) | held back | 2-compartment, oral | 4 | Mijeong Son et al., Population Pharmacokinetic-Pharmacodyna…, PAGE (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Song_2016_nlmixr2lib_qtc](drugs/drug_olmesartan/Olmesartan_Song2016_nlmixr2lib_qtc.md) | — | nonlinear / manual (no model) | 0 | Song S et al., Linear mixed-effects model of QTc prolo…, Journal of clinical pharmac… (2016) | [10.1002/jcph.572](https://doi.org/10.1002/jcph.572) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_qtcf](drugs/drug_olmesartan/Olmesartan_Song2016_nlmixr2lib_qtcf.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_qtcp](drugs/drug_olmesartan/Olmesartan_Song2016_nlmixr2lib_qtcp.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Yoshihara_2005_reference](drugs/drug_olmesartan/Olmesartan_Yoshihara2005_reference.md) | — | 1-compartment (no model) | 5 | Yoshihara K et al., Population pharmacokinetics of olmesart…, Clinical pharmacokinetics (2005) | [10.2165/00003088-200544120-00011](https://doi.org/10.2165/00003088-200544120-00011) |
 
 ## Pharmacodynamics (PD)
@@ -35,6 +54,8 @@ Olmesartan is an angiotensin II receptor blocker used to treat arterial hyperten
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rohatagi_2008_trough_seated_diastolic_blood_pressure](drugs/drug_olmesartan/pd_Rohatagi_2008_trough_seated_diastolic_blood_pressure.md) | change in trough seated diastolic blood pressure ← olmesartan · direct Emax (saturable) effect | — | Rohatagi S et al., Evaluation of population pharmacokineti…, Journal of clinical pharmac… (2008) | [10.1177/0091270008317847](https://doi.org/10.1177/0091270008317847) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Son_2014_PAGE_DBP](drugs/drug_olmesartan/pd_Son_2014_PAGE_DBP.md) | Diastolic blood pressure ← olmesartan · indirect response — drug inhibits the production of Diastolic blood pressure | — | Mijeong Son et al., Population Pharmacokinetic-Pharmacodyna…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Son_2014_PAGE_SBP](drugs/drug_olmesartan/pd_Son_2014_PAGE_SBP.md) | Systolic blood pressure ← olmesartan · direct linear effect | ▶ model + simulator | Mijeong Son et al., Population Pharmacokinetic-Pharmacodyna…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Yatabe_2009_p_ERK](drugs/drug_olmesartan/pd_Yatabe_2009_p_ERK.md) | phosphorylated ERK (p-ERK) to total ERK expression ratio ← olmesartan · direct Emax (saturable) effect | — | Yatabe J et al., Angiotensin II type 1 receptor blocker…, American journal of physiol… (2009) | [10.1152/ajprenal.00580.2007](https://doi.org/10.1152/ajprenal.00580.2007) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by qwen3.8:27b-mtp-q8_0, p(non-human) 1.00).">rat</span> | [Zakrocka_2019_KAT_II](drugs/drug_olmesartan/pd_Zakrocka_2019_KAT_II.md) | KAT II activity ← olmesartan · direct Emax (saturable) effect | — | Zakrocka I et al., Angiotensin II type 1 receptor blockers…, Naunyn-Schmiedeberg's archi… (2019) | [10.1007/s00210-018-1572-7](https://doi.org/10.1007/s00210-018-1572-7) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zannad_2007_DBP](drugs/drug_olmesartan/pd_Zannad_2007_DBP.md) | diastolic blood pressure ← olmesartan · direct Emax (saturable) effect | — | Zannad F et al., Blood pressure-lowering efficacy of olm…, Fundamental & clinical phar… (2007) | [10.1111/j.1472-8206.2007.00464.x](https://doi.org/10.1111/j.1472-8206.2007.00464.x) |
@@ -56,6 +77,24 @@ Olmesartan is an angiotensin II receptor blocker used to treat arterial hyperten
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=olmesartan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` transport, `ABCC2` inducer/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport | PGx paper |
+| metabolism | liver | `SLC22A1` transport, `SLCO1B1` substrate/transport, `SLCO1B3` substrate | DrugBank actor |
+| metabolism | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` transport, `ABCC2` inducer/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` transport, `ABCB11` inhibitor, `ABCC2` inducer/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AGTR1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -68,26 +107,21 @@ Olmesartan is an angiotensin II receptor blocker used to treat arterial hyperten
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:15 | 12:30 | 2/0/0 | 6/0/0 | 2/0/1 | 189,193/33,446 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 2/12 | 11/2 | 0 |
+| 2026-12-08 08:53 | 0:02 | 9/0/0 | 8/0/0 | 2/0/1 | 3,631/109 | einfracz / qwen3.8-27b | 13 | 2/12 | 11/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 121 matched, 57 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 9  ·  extracted 1  ·  needs review 8  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chae_2014.pdf` | Chae JW et al., Development of a population pharmacokin…, International journal of cl… (2014) | popPK | 10 | [10.5414/CP202046](https://doi.org/10.5414/CP202046) | [24849193](https://pubmed.ncbi.nlm.nih.gov/24849193) | The study is a population PK model for olmesartan medoxomil, but the specific numeric parameter values are not present in the provided evidence. |
-| `Kodati_2017.pdf` | Kodati D et al., Population Pharmacokinetic Modeling of…, European journal of drug me… (2017) | popPK | 10 | [10.1007/s13318-016-0371-0](https://doi.org/10.1007/s13318-016-0371-0) | [27535556](https://pubmed.ncbi.nlm.nih.gov/27535556) | The study reports a population PK model for olmesartan with specific numeric values for CL/F and V/F provided in the abstract. |
-| `Rohatagi_2008.pdf` | Rohatagi S et al., Evaluation of population pharmacokineti…, Journal of clinical pharmac… (2008) | popPK | 10 | [10.1177/0091270008317847](https://doi.org/10.1177/0091270008317847) | [18490496](https://pubmed.ncbi.nlm.nih.gov/18490496) | The paper describes a population PK model for olmesartan, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Yoshihara_2005.pdf` | Yoshihara K et al., Population pharmacokinetics of olmesart…, Clinical pharmacokinetics (2005) | popPK | 10 | [10.2165/00003088-200544120-00011](https://doi.org/10.2165/00003088-200544120-00011) | [16372830](https://pubmed.ncbi.nlm.nih.gov/16372830) | The paper reports a population pharmacokinetic model for olmesartan with specific numeric values for CL/F, absorption rate, and elimination rate constants in the abstract. |
-| `Tanigawara_2009.pdf` | Tanigawara Y et al., Comparative pharmacodynamics of olmesar…, Drug metabolism and pharmac… (2009) | popPK | 8 | [10.2133/dmpk.24.376](https://doi.org/10.2133/dmpk.24.376) | [19745564](https://pubmed.ncbi.nlm.nih.gov/19745564) | The study is a population PK/PD analysis of olmesartan in humans, but the specific numeric parameter values are not present in the provided abstract text. |
 | `Derobertmasure_2023.pdf` | Derobertmasure A et al., Dried Urine Spot Analysis for assessing…, Journal of chromatography.… (2023) | pd | 5 | [10.1016/j.jchromb.2022.123539](https://doi.org/10.1016/j.jchromb.2022.123539) | [36867996](https://www.ncbi.nlm.nih.gov/pubmed/36867996) | metadata signals extractable PD data (PK/PD) |
 | `Floerl_2022.pdf` | Floerl S et al., Functional characterization and compari…, European journal of pharmac… (2022) | pd | 4 | [10.1016/j.ejps.2022.106217](https://doi.org/10.1016/j.ejps.2022.106217) | [35644507](https://www.ncbi.nlm.nih.gov/pubmed/35644507) | metadata signals extractable PD data (IC50) |
 | `Endo_2012.pdf` | Endo S et al., Association study of genetic polymorphi…, Journal of human genetics (2012) | pgx | 8 | [10.1038/jhg.2012.63](https://doi.org/10.1038/jhg.2012.63) | [22695893](https://www.ncbi.nlm.nih.gov/pubmed/22695893) | metadata signals extractable PGX data (SLCO1B1, PK/PD-context) |
@@ -96,7 +130,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Weiss_2010.pdf` | Weiss J et al., Interaction of angiotensin receptor typ…, Biopharmaceutics & drug dis… (2010) | pgx | 7 | [10.1002/bdd.699](https://doi.org/10.1002/bdd.699) | [20222053](https://www.ncbi.nlm.nih.gov/pubmed/20222053) | metadata signals extractable PGX data (ABCB1, PK/PD-context) |
 | `Yang_2016.pdf` | Yang R et al., Drug Interactions with Angiotensin Rece…, Current drug metabolism (2016) | pgx | 7 | [10.2174/1389200217666160524143843](https://doi.org/10.2174/1389200217666160524143843) | [27216792](https://www.ncbi.nlm.nih.gov/pubmed/27216792) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 
-<sub>queue written 2026-10-07 08:04 UTC</sub>
+<sub>queue written 2026-12-08 08:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +143,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Cabré_2026 | irrelevant | 0 | 0 | The paper is a narrative review of cardiovascular pharmacotherapy and does not report quantitative pharmacokinetic parameters for olmesartan. |
 | PD | Cabré_2026 | not_relevant | 0 | 0 | The text reports no Olmesartan exposure- or dose-response analysis or numeric PD parameters. |
 | popPK | Chae_2014 | relevant | 10 | 0 | The study is a population PK model for olmesartan medoxomil, but the specific numeric parameter values are not present in the provided evidence. |
+| popPK | Csajka_2001_PAGE | irrelevant | 0 | 0 | Olmesartan is not listed among the ten A2RAs studied in this paper (which includes losartan, candesartan, etc.), so there is no data for the subject drug. |
 | PD | Derobertmasure_2023 | not_relevant | 0 | 0 | The paper assesses olmesartan exposure using dried urine spot analysis but reports no dose- or concentration-effect relationship or numeric PD parameters. |
 | PGx | Endo_2012 | not_relevant | 0 | 0 | The study reports no significant association between the tested transporter gene polymorphisms and olmesartan pharmacokinetic parameters. |
 | popPK | Erbe_2006 | irrelevant | 0 | 0 | The study is a mechanistic investigation of PPARgamma activation and insulin sensitivity, not a pharmacokinetic study, and olmesartan is only mentioned as a negative control. |
@@ -158,4 +193,4 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolmesartan%5D&amp;body=Drug%3A%20olmesartan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olmesartan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 08:04 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:35 UTC</sub>

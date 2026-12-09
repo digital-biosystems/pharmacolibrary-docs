@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Trazodone_Oggianu2022_value",
  "molar_masses": {
-  "central.C": 0.371869
+  "C_central": 0.371869
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -26,10 +26,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 16622.04408817635
+  "C_central": 16622.04408817635
  },
  "reference_peaks": {
-  "central.C": 0.0002788645730703129
+  "C_central": 0.0002788645730703129
  },
  "stop_time": 259200.0,
  "template": "PK_1C_enteral",

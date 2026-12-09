@@ -174,8 +174,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.857 (12 of 14 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.857 | cross-check contradicted by a second reader: verdict disputed; agreement 0.857 (12 of 14 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 0.1917 | 1.144 | 5.97 | reported 11.5 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.445 | 1.144 | 2.571 | reported 26.7 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1917 | 1.135 | 5.923 | reported 11.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.445 | 1.135 | 2.551 | reported 26.7 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

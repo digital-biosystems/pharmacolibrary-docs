@@ -34,9 +34,19 @@ Navitoclax is an experimental antineoplastic agent and Bcl-2 inhibitor being dev
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Jegatheeson_2023_viability](drugs/drug_navitoclax/pd_Jegatheeson_2023_viability.md) | viability ← NAV · direct sigmoid Emax (Hill) effect | — | Jegatheeson S et al., Sensitivity of canine hematological can…, Journal of veterinary inter… (2023) | [10.1111/jvim.16587](https://doi.org/10.1111/jvim.16587) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kaefer_2012_PAGE_platelets](drugs/drug_navitoclax/pd_Kaefer_2012_PAGE_platelets.md) | platelets ← navitoclax · disease-progression model | — | Aksana Kaefer et al., Evaluation of the long-term decline of…, PAGE (2012) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kaefer_2014_PLT](drugs/drug_navitoclax/pd_Kaefer_2014_PLT.md) | platelet counts ← navitoclax · disease-progression model | — | Kaefer A et al., Mechanism-based pharmacokinetic/pharmac…, Cancer chemotherapy and pha… (2014) | [10.1007/s00280-014-2530-9](https://doi.org/10.1007/s00280-014-2530-9) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Polepally_2026_PLT](drugs/drug_navitoclax/pd_Polepally_2026_PLT.md) | platelet count ← navitoclax · inhibition effect | — | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Polepally_2026_SV](drugs/drug_navitoclax/pd_Polepally_2026_SV.md) | spleen volume ← navitoclax · indirect response — drug inhibits the loss of spleen volume | — | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Polepally_2026_PLT](drugs/drug_navitoclax/pd_Polepally_2026_PLT.md) | platelet count ← navitoclax · inhibition effect | — | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Polepally_2026_SV](drugs/drug_navitoclax/pd_Polepally_2026_SV.md) | spleen volume ← navitoclax · indirect response — drug inhibits the loss of spleen volume | — | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=navitoclax).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: BAD (unknown), BCL2 (inhibitor), BCL2L1 (inhibitor), BCL2L2 (inhibitor), CCND1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,7 +60,7 @@ Navitoclax is an experimental antineoplastic agent and Bcl-2 inhibitor being dev
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:09 | 1:42 | 2/0/0 | 4/0/0 | 0/0/0 | 121,087/11,524 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-08 01:24 | 0:09 | 2/0/0 | 5/0/0 | 0/0/0 | 7,763/1,223 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 

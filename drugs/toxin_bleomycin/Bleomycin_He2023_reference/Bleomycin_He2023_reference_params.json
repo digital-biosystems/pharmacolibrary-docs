@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Bleomycin_He2023_reference",
  "molar_masses": {
-  "central.C": 1.4155550000000001
+  "C_central": 1.4155550000000001
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 4.097222222222222e-05,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 14717.43486973948
+  "C_central": 14717.43486973948
  },
  "reference_peaks": {
-  "central.C": 4.692295035311825e-05
+  "C_central": 4.692295035311825e-05
  },
  "stop_time": 122400.0,
  "template": "PK_1C_enteral",

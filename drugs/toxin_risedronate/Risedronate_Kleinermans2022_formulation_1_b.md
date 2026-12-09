@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record is rejected because it lacks any kinetic parameter, containing only cumulative urinary excretion (Ae) data, preventing quantitative pharmacokinetic modeling.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Risedronate" model-id="Risedronate_Kleinermans2022_formulation_1_b" status="rejected" stale="false" population="Healthy male and female participants" measured-compound="Risedronic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,11 +53,11 @@ Kleinermans D, Joyson A, Wray H. An open-label randomized study of the relative 
 
 ### Reviewer guidance
 
-**The record is rejected because it lacks any kinetic parameter, containing only cumulative urinary excretion (Ae) data, preventing quantitative pharmacokinetic modeling.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The only parameter present is Ae, representing the amount of risedronate excreted unchanged, with a value of 0.220. The review notes that the paper reports exposure or outcome metrics rather than fitted model parameters. Consequently, no structural kinetic quantities such as half-life, rate constants, volume of distribution, or clearance are available. Extracted — risedronate: Ae 0.22.
+Extracted — risedronate: Ae 0.22.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

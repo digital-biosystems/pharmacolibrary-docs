@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg parenteral (J01DB04)",
+ "model_id": "Cefazolin_Komatsu2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.454507
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.166666666666667e-06,
+  "F": 1.0,
+  "MM": 0.454507,
+  "VdPerKg": 0.0006328571428571428,
+  "VdpPerKg": 0.0007457142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 1.222222222222222e-05,
+  "k21": 1.222222222222222e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662073
+ },
+ "reference_peaks": {
+  "C_central": 0.05978088997588411
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

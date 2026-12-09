@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ibrexafungerp_Wang2025_reference",
+ "molar_masses": {
+  "C_central": 0.730051
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.611111111111111e-06,
+  "F": 1.0,
+  "MM": 0.730051,
+  "VdPerKg": 0.00028285714285714286,
+  "VdpPerKg": 0.004971428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.1083333333333335e-05,
+  "k21": 2.1083333333333335e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662016
+ },
+ "reference_peaks": {
+  "C_central": 0.0003522280563740461
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

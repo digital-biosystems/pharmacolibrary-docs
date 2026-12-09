@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'apparent degradation half-life' 44 days ≠ Q47.
 
 <div class="pk-model-meta" hidden drug="Lacnotuzumab" model-id="Lacnotuzumab_Baneyx2018_reference" status="needs_review" stale="false" population="healthy volunteers and patients with advanced malignancies and triple negative breast cancer" measured-compound="lacnotuzumab" parameterization="mechanistic" topology="2C"></div>
 
@@ -51,9 +51,13 @@ Baneyx G., Guerreiro N., Meille C., Fjaellskog M-L., Burks H. Target-mediated dr
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'apparent degradation half-life' 44 days ≠ Q47.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lacnotuzumab: CL 0.2 L/h, V1 3.64 L, V2 2.65 L, Q 0.71 L/h, t1/2z 26 minutes.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of central volume of distribution: this record has 3.64, the second reading none; it also differs on 7 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -152,6 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

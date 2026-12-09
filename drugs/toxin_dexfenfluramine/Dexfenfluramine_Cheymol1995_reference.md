@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Dexfenfluramine&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/&quot;},{&quot;label&quot;:&quot;Cheymol_1995 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexfenfluramine_Fracasso1988_reference&quot;,&quot;label&quot;:&quot;Fracasso_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Fracasso1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Richards1989_reference&quot;,&quot;label&quot;:&quot;Richards_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Boyd2019_reference&quot;,&quot;label&quot;:&quot;Boyd_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexfenfluramine_Boyd2019_reference&quot;,&quot;label&quot;:&quot;Boyd_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Fracasso1988_reference&quot;,&quot;label&quot;:&quot;Fracasso_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Fracasso1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Richards1989_reference&quot;,&quot;label&quot;:&quot;Richards_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Dexfenfluramine — `Dexfenfluramine_Cheymol1995_reference`
 
-> ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
-<div class="pk-model-meta" hidden drug="Dexfenfluramine" model-id="Dexfenfluramine_Cheymol1995_reference" status="not_simulated" stale="false" population="obese and non-obese healthy volunteers" measured-compound="Dexfenfluramine" parameterization="mechanistic" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="Dexfenfluramine" model-id="Dexfenfluramine_Cheymol1995_reference" status="accepted_with_caveats" stale="false" population="obese and non-obese healthy volunteers" measured-compound="Dexfenfluramine" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Cheymol G, Weissenburger J, Poirier JM, Gellee C. The pharmacokinetics of dexfenfluramine in obese and non-obese subjects. British journal of clinical pharmacology 39(6):684–687 (1995).
@@ -24,8 +24,6 @@ Cheymol G, Weissenburger J, Poirier JM, Gellee C. The pharmacokinetics of dexfen
 **Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
 <div class="pk-prov-rows" hidden data-keys="vss_dexfenfluramine cl_dexfenfluramine t1_2z_dexfenfluramine cmax_dexfenfluramine tmax_dexfenfluramine"></div>
 
 | label | parameter | value | unit |
@@ -44,7 +42,7 @@ Cheymol G, Weissenburger J, Poirier JM, Gellee C. The pharmacokinetics of dexfen
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +52,7 @@ Cheymol G, Weissenburger J, Poirier JM, Gellee C. The pharmacokinetics of dexfen
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet; the covariate scenarios were not simulated.**
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
@@ -137,13 +135,16 @@ The base model was simulated, not the covariate effects the record defines. Only
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
-| T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=Dexfenfluramine) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 17.8 | 15.3 | 0.8596 | reported 17.8 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -159,13 +160,13 @@ The base model was simulated, not the covariate effects the record defines. Only
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_modelica.zip" download>Dexfenfluramine_Cheymol1995_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_modelica.zip" download>Dexfenfluramine_Cheymol1995_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_matlab.zip" download>Dexfenfluramine_Cheymol1995_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_matlab.zip" download>Dexfenfluramine_Cheymol1995_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_matlab_simbio.zip" download>Dexfenfluramine_Cheymol1995_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_sbml.zip" download>Dexfenfluramine_Cheymol1995_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_cellml.zip" download>Dexfenfluramine_Cheymol1995_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_sbml.zip" download>Dexfenfluramine_Cheymol1995_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_cellml.zip" download>Dexfenfluramine_Cheymol1995_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Cheymol1995_reference/Dexfenfluramine_Cheymol1995_reference_nlmixr2.zip" download>Dexfenfluramine_Cheymol1995_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>

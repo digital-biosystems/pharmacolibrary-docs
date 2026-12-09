@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Clearance, volume, absorption rate, and lag time for thiamine were left at defaults because the extracted parameters described thiamine monophosphate.
+> No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time — all 5 extracted parameters describe thiamine monophosphate, not thiamine; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Sheng2021_sad_150_mg" status="model_quarantined" stale="false" population="healthy subjects" measured-compound="thiamine" parameterization="apparent" topology="1C"></div>
 
@@ -57,11 +57,11 @@ Sheng L, Cao W, Lin P, Chen W, Xu H, Zhong C et al. Safety, Tolerability and Pha
 
 ### Reviewer guidance
 
-**Clearance, volume, absorption rate, and lag time for thiamine were left at defaults because the extracted parameters described thiamine monophosphate.**
+**No value for thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time — all 5 extracted parameters describe thiamine monophosphate, not thiamine; t6_deviations.**
 
-All five extracted parameters, including a clearance of 67.4 L/h and volume of 1039 L, were attributed to thiamine monophosphate rather than thiamine. Consequently, no values were available for thiamine's clearance, volume of distribution, absorption rate constant, or lag time. The model was held back because library placeholders for these missing parameters would have constituted an invented model. Extracted — thiamine monophosphate: Cmax 674 ng/mL, tmax 1.3 h, t1/2z 10 h, CL/F 67.4 L/h, V/F 1.04e+03 L.
+The model was built, but thiamine's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — thiamine monophosphate: Cmax 674 ng/mL, tmax 1.3 h, t1/2z 10 h, CL/F 67.4 L/h, V/F 1.04e+03 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -137,6 +137,7 @@ All five extracted parameters, including a clearance of 67.4 L/h and volume of 1
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |

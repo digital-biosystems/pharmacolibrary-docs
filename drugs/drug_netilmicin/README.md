@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01G&quot;,&quot;href&quot;:&quot;atc/J01G.md&quot;},{&quot;label&quot;:&quot;netilmicin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Netilmicin_Sherwin2008_reference&quot;,&quot;label&quot;:&quot;Sherwin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_netilmicin/Netilmicin_Sherwin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Netilmicin_Siegel1979_reference&quot;,&quot;label&quot;:&quot;Siegel_1979_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_netilmicin/Netilmicin_Siegel1979_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Netilmicin_Sherwin2008_reference&quot;,&quot;label&quot;:&quot;Sherwin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_netilmicin/Netilmicin_Sherwin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Netilmicin_Siegel1979_reference&quot;,&quot;label&quot;:&quot;Siegel_1979_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_netilmicin/Netilmicin_Siegel1979_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Netilmicin_Sherwin2008_reference&quot;,&quot;label&quot;:&quot;Sherwin_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_netilmicin/Netilmicin_Sherwin2008_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # netilmicin
 
@@ -21,7 +21,7 @@ Netilmicin is a semisynthetic aminoglycoside antibiotic used to treat serious ba
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| netilmicin | parent | 475.587 | C21H41N5O7 | DrugBank | [441306](https://pubchem.ncbi.nlm.nih.gov/compound/441306) | Sherwin_2008, Siegel_1979, Wenk_1979 |
+| netilmicin | parent | 475.587 | C21H41N5O7 | DrugBank | [441306](https://pubchem.ncbi.nlm.nih.gov/compound/441306) | Oteo_2011_PAGE, Sherwin_2008, Sherwin_2008_PAGE, Siegel_1979, Wenk_1979 |
 
 ## Start here
 
@@ -44,12 +44,23 @@ Netilmicin is a semisynthetic aminoglycoside antibiotic used to treat serious ba
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Wenk_1979_reference](drugs/drug_netilmicin/Netilmicin_Wenk1979_reference.md) | — | 1-compartment (no model) | 6 | Wenk M et al., Multicompartment pharmacokinetics of ne…, European journal of clinica… (1979) | [10.1007/BF00605631](https://doi.org/10.1007/BF00605631) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Winslade_1987_2_reference](drugs/drug_netilmicin/Netilmicin_Winslade1987v2_reference.md) | — | 1-compartment (no model) | 2 | Winslade NE et al., Single-dose accumulation pharmacokineti…, Antimicrobial agents and ch… (1987) | [10.1128/AAC.31.4.605](https://doi.org/10.1128/AAC.31.4.605) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jauregizar_2003_reference](drugs/drug_netilmicin/Netilmicin_Jauregizar2003_reference.md) | — | 1-compartment (no model) | 0 | Jauregizar N et al., Population pharmacokinetics of netilmic…, British journal of clinical… (2003) | [10.1046/j.1365-2125.2003.01783.x](https://doi.org/10.1046/j.1365-2125.2003.01783.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Oteo_2011_PAGE_reference](drugs/drug_netilmicin/Netilmicin_Oteo2011_reference.md) | — | 1-compartment (no model) | 0 | Oteo I et al., Differences among six prevalent creatin…, PAGE (2011) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sherwin_2008_PAGE_reference](drugs/drug_netilmicin/Netilmicin_Sherwin2008_reference.md) | ▶ model + simulator | 1-compartment, IV | 0 | C.M.T. Sherwin et al., Simulation and development of a netilmi…, PAGE (2008) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">mouse</span> | [Mattie_1990_ER](drugs/drug_netilmicin/pd_Mattie_1990_ER.md) | effect in vitro (ER) biomarker turnover ← netilmicin | — | Mattie H, A predictive parameter of antibacterial…, Scandinavian journal of inf… (1990) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=netilmicin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,28 +74,24 @@ Netilmicin is a semisynthetic aminoglycoside antibiotic used to treat serious ba
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:38 | 2:11 | 4/1/0 | 1/0/0 | 0/0/0 | 87,664/8,308 | einfracz / qwen3.8-27b | 21 | 5/0 | 5/0 | 0 |
+| 2026-12-08 09:28 | 0:00 | 4/3/0 | 1/0/0 | 0/0/0 | 1,056/81 | einfracz / qwen3.8-27b | 21 | 5/0 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 31 matched, 15 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **screened:** 8  ·  **relevant:** 8
+- **records:** 7  ·  extracted 1  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fattinger_1991.pdf` | Fattinger K et al., Netilmicin in the neonate: population p…, Clinical pharmacology and t… (1991) | popPK | 10 | [10.1038/clpt.1991.103](https://doi.org/10.1038/clpt.1991.103) | [1855353](https://pubmed.ncbi.nlm.nih.gov/1855353) | The study is a population pharmacokinetic analysis of netilmicin in neonates, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Sherwin_2008.pdf` | Sherwin CM et al., Individualising netilmicin dosing in ne…, European journal of clinica… (2008) | popPK | 10 | [10.1007/s00228-008-0536-0](https://doi.org/10.1007/s00228-008-0536-0) | [18685839](https://pubmed.ncbi.nlm.nih.gov/18685839) | The paper is a population pharmacokinetic study of netilmicin in neonates that explicitly provides numeric equations for clearance and volume of distribution. |
-| `Tréluyer_2000.pdf` | Tréluyer JM et al., Population pharmacokinetic analysis of…, Clinical pharmacology and t… (2000) | popPK | 10 | [10.1067/mcp.2000.106695](https://doi.org/10.1067/mcp.2000.106695) | [10872642](https://pubmed.ncbi.nlm.nih.gov/10872642) | The paper is a population pharmacokinetic study of netilmicin in humans, but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided abstract or text, appearing only to be described qualitatively or likely contained in the full text/tables not included in the evidence. |
-| `Wenk_1979.pdf` | Wenk M et al., Multicompartment pharmacokinetics of ne…, European journal of clinica… (1979) | popPK | 10 | [10.1007/BF00605631](https://doi.org/10.1007/BF00605631) | [520400](https://pubmed.ncbi.nlm.nih.gov/520400) | The study reports quantitative PK parameters (half-lives, Vdss, clearance) for netilmicin in humans, and all values are explicitly present in the abstract text. |
-| `Chung_1980.pdf` | Chung M et al., Comparison of netilmicin and gentamicin…, Antimicrobial agents and ch… (1980) | popPK | 8 | [10.1128/AAC.17.2.184](https://doi.org/10.1128/AAC.17.2.184) | [7387140](https://pubmed.ncbi.nlm.nih.gov/7387140) | The study reports netilmicin pharmacokinetics in humans and provides a specific Cmax value, but the key disposition parameters (clearance, half-life, volumes) are only described qualitatively without numeric values provided in the evidence. |
+| `Merlé_1999_PAGE.pdf` | Y.Merlé et al., Population Analysis of Pediatric Pharma…, PAGE (1999) | popPK | 9 |  |  | The paper describes a population pharmacokinetic analysis of netilmicin in pediatrics, but the abstract does not provide the specific numeric values for clearance, volume of distribution, or other parameters, only stating that results were consistent with previous studies. |
 
-<sub>queue written 2026-10-07 11:36 UTC</sub>
+<sub>queue written 2026-12-08 09:28 UTC</sub>
 
 ## Screened and excluded
 
@@ -93,8 +100,10 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Bauernfeind_1992_2 | irrelevant | 1 | 0 | This is a pharmacodynamic (bactericidal) study using netilmicin as a test drug, and it does not report any quantitative pharmacokinetic disposition parameters (clearance, volume, etc.) for netilmicin. |
 | popPK | Blaser_1987_2 | irrelevant | 1 | 0 | The study is an in vitro pharmacodynamic experiment comparing antibacterial activity of enoxacin and netilmicin, not a pharmacokinetic study determining disposition parameters for netilmicin. |
 | popPK | Chung_1980 | relevant | 8 | 2 | The study reports netilmicin pharmacokinetics in humans and provides a specific Cmax value, but the key disposition parameters (clearance, half-life, volumes) are only described qualitatively without numeric values provided in the evidence. |
+| popPK | DeCock_2011_PAGE | relevant | 9 | 2 | The study models netilmicin clearance in neonates, but the specific numeric population parameter values are not present in the provided abstract or evidence, likely residing in the full poster or supplementary data. |
 | popPK | Fattinger_1991 | relevant | 10 | 2 | The study is a population pharmacokinetic analysis of netilmicin in neonates, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Mattie_1990 | irrelevant | 1 | 0 | The paper describes a predictive model for antibiotic efficacy using pharmacokinetic parameters, but it does not report original netilmicin PK values (like CL, V, or t1/2) in the provided text, focusing instead on in vitro efficacy correlations. |
+| popPK | Merlé_1999_PAGE | relevant | 9 | 2 | The paper describes a population pharmacokinetic analysis of netilmicin in pediatrics, but the abstract does not provide the specific numeric values for clearance, volume of distribution, or other parameters, only stating that results were consistent with previous studies. |
 | popPK | Okubo_2002 | irrelevant | 2 | 0 | The study focuses on in-vitro antibacterial activity (MICs) and PK/PD ratios (AUC/MIC) for aminoglycosides including netilmicin, but it does not report primary population pharmacokinetic parameters such as clearance, volume of distribution, or half-life derived from a PK model. |
 | popPK | Tréluyer_2000 | relevant | 10 | 2 | The paper is a population pharmacokinetic study of netilmicin in humans, but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided abstract or text, appearing only to be described qualitatively or likely contained in the full text/tables not included in the evidence. |
 | popPK | Wrześniok_2013 | irrelevant | 0 | 0 | The paper is an in-vitro study on melanogenesis and cytotoxicity, reporting no pharmacokinetic parameters (CL, V, etc.) for netilmicin. |
@@ -104,4 +113,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnetilmicin%5D&amp;body=Drug%3A%20netilmicin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_netilmicin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 11:36 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:41 UTC</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; c8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).
 
 <div class="pk-model-meta" hidden drug="sofosbuvir" model-id="Sofosbuvir_Meng2018_reference" status="needs_review" stale="false" population="HCV-infected adolescents" measured-compound="sofosbuvir" parameterization="apparent" topology="general_linear"></div>
 
@@ -50,9 +50,13 @@ Amy Meng, Shringi Sharma, Brian Kirby, Anita Mathias. Joint population pharmacok
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; c8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sofosbuvir: CL/F 123 L/hr, Frel 70, CLR 106 mL/min; GS-331007: CL/F 62 L/hr.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has 70, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

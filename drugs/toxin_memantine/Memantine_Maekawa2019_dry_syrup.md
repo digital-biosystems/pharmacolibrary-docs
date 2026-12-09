@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 2.73e-05, model 0.999); the model does not reproduce the paper's time of the peak (tmax) (paper 6, model 0.183).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 2.73e-05, model 0.999); the model does not reproduce the paper's time of the peak (tmax) (paper 6, model 0.183) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Memantine" model-id="Memantine_Maekawa2019_dry_syrup" status="needs_review" stale="false" population="Healthy Japanese Males" measured-compound="Memantine" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Maekawa Y, Hasegawa S, Ishizuka T, Shiosakai K, Ishizuka H. Pharmacokinetics and
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 2.73e-05, model 0.999); the model does not reproduce the paper's time of the peak (tmax) (paper 6, model 0.183).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 2.73e-05, model 0.999); the model does not reproduce the paper's time of the peak (tmax) (paper 6, model 0.183) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — memantine: Cmax 27.3 ng/mL, AUC∞ 2.17e+03 ng h/mL, tmax 6 h, t1/2z 60.6 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -127,23 +127,24 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Memantine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 2.73e-05 | 0.999 | 3.66e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.79e-05 | 0.999 | 3.581e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.77e-05 | 0.999 | 3.607e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.85e-05 | 0.999 | 3.505e+04 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 2.73e-05 | 0.999 | 3.66e+04 | reported 27.3 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.79e-05 | 0.999 | 3.581e+04 | reported 27.9 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.77e-05 | 0.999 | 3.607e+04 | reported 27.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.85e-05 | 0.999 | 3.505e+04 | reported 28.5 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.981 | 0.999 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | fail | 2.77e-05 | 0.999 | 3.607e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.85e-05 | 0.999 | 3.505e+04 | ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.77e-05 | 0.999 | 3.607e+04 | reported 27.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.85e-05 | 0.999 | 3.505e+04 | reported 28.5 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.973 | 0.999 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 60.6 | 60.59 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 60.3 | 60.59 | 1.005 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 57.1 | 60.59 | 1.061 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 57.3 | 60.59 | 1.058 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 6 | 0.1833 | 0.0306 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 6 | 0.1833 | 0.0306 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 5 | 0.1833 | 0.0367 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 5 | 0.1833 | 0.0367 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 60.6 | 60.59 | 0.9999 | reported 60.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 60.3 | 60.59 | 1.005 | reported 60.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 57.1 | 60.59 | 1.061 | reported 57.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 57.3 | 60.59 | 1.058 | reported 57.3 h→SI vs simulated h |
+| T1_tmax | reference | fail | 6 | 0.1833 | 0.0306 | reported 6.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 6 | 0.1833 | 0.0306 | reported 6.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 5 | 0.1833 | 0.0367 | reported 5.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 5 | 0.1833 | 0.0367 | reported 5.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

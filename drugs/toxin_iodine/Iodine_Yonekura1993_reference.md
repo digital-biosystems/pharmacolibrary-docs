@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was refused because the radioiodine partition coefficient is reported as 32.4 mL/g, a dimensional unit, despite being defined as a dimensionless ratio.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q410 unit ml/g ([length] ** 3 / [mass]) vs dimensionless.
 
 <div class="pk-model-meta" hidden drug="Iodine" model-id="Iodine_Yonekura1993_reference" status="rejected" stale="false" population="human subjects with normal and diseased areas (infarcted, ischemic, tumors)" measured-compound="Radioiodine (I-123)" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,11 +51,11 @@ Yonekura Y, Nishizawa S, Mukai T, Iwasaki Y, Fukuyama H, Ishikawa M et al. Funct
 
 ### Reviewer guidance
 
-**The record was refused because the radioiodine partition coefficient is reported as 32.4 mL/g, a dimensional unit, despite being defined as a dimensionless ratio.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q410 unit ml/g ([length] ** 3 / [mass]) vs dimensionless.**
 
-The partition coefficient (Kp) for Radioiodine (I-123) is listed with the value 32.4 in units of ml/g. This unit implies a volume-to-mass ratio, which conflicts with the parameter's definition as a dimensionless tissue-to-plasma partition coefficient or K1/k2 ratio. Additionally, the model relies solely on abstract-derived summary statistics rather than a fitted pharmacokinetic structure. Extracted — Radioiodine (I-123): Kp 32.4 ml/g, CL 0.576 mL/min/kg.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is iodine's own; they describe Radioiodine (I-123). Extracted — Radioiodine (I-123): Kp 32.4 ml/g, CL 0.576 mL/min/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

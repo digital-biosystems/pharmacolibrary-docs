@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Ligelizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ligelizumab_Bienczak2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bienczak_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ligelizumab/Ligelizumab_Bienczak2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Ligelizumab
 
@@ -15,10 +16,23 @@ Ligelizumab is currently under investigation for the treatment of chronic sponta
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB11856">DrugBank DB11856</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Start here
+
+> **Bienczak_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adolescent and adult patients with chronic spontaneous urticaria (n=1706: 113 adolescent + 1593 adult); pooled with adult healthy volunteers (n=201) for absorption and disposition., n = 1907. [Run it in the simulator](drugs/drug_ligelizumab/Ligelizumab_Bienczak2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ligelizumab/Ligelizumab_Bienczak2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lowe_2018_PAGE · CL</text><circle cx="382.2" cy="30.0" r="4" fill="#ef6c00"><title>Lowe_2018_PAGE · CL: 0.03542 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bienczak_2025 · CL/F</text><circle cx="329.8" cy="46.0" r="4" fill="#66bb6a"><title>Bienczak_2025 · CL/F: 0.02508 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Bienczak_2025_nlmixr2lib](drugs/drug_ligelizumab/Ligelizumab_Bienczak2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Bienczak (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lowe_2018_PAGE_reference](drugs/drug_ligelizumab/Ligelizumab_Lowe2018_reference.md) | — | 1-compartment (no model) | 1 | Philip J. Lowe et al., Ligelizumab Paediatric Investigation Pl…, PAGE (2018) | — |
 
 ## Pharmacodynamics (PD)
@@ -27,6 +41,15 @@ Ligelizumab is currently under investigation for the treatment of chronic sponta
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lowe_2018_PAGE_UAS7](drugs/drug_ligelizumab/pd_Lowe_2018_PAGE_UAS7.md) | UAS7 ← ligelizumab · direct sigmoid Emax (Hill) effect | — | Philip J. Lowe et al., Ligelizumab Paediatric Investigation Pl…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Bienczak_2022_PAGE_UAS7](drugs/drug_ligelizumab/pd_Bienczak_2022_PAGE_UAS7.md) | uriticaria activity scores (UAS7) ← ligelizumab · indirect response — drug inhibits the production of uriticaria activity scores (UAS7) | — | Andrzej Bienczak et al., Application of model informed drug deve…, PAGE (2022) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ligelizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IGHE (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +63,13 @@ Ligelizumab is currently under investigation for the treatment of chronic sponta
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:31 | 1:35 | 1/0/0 | 1/1/0 | 0/0/0 | 25,898/8,382 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 16:31 | 1:35 | 2/0/0 | 1/1/0 | 0/0/0 | 25,898/8,382 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

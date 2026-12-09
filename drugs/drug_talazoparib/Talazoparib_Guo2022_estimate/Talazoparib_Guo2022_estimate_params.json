@@ -1,0 +1,75 @@
+{
+ "dose_source": "paper",
+ "model_id": "Talazoparib_Guo2022_estimate",
+ "molar_masses": {
+  "C_central": 0.380359
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  0.5
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 10.3
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 11.3
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 13.56
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 17.15
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 2.778
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 3.204
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 3.675
+   },
+   {
+    "source": "Guo_2022:other_prose",
+    "value_si": 4.518
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.3480555555555554e-06,
+  "F": 1.0,
+  "MM": 0.380359,
+  "Tlag": 1515.6,
+  "VdPerKg": 0.0028661714285714286,
+  "VdpPerKg": 0.0045119,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-07,
+  "k12": 1.1355833333333334e-05,
+  "k21": 1.1355833333333334e-05,
+  "ka": 0.001818888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3809.218436873748
+ },
+ "reference_peaks": {
+  "C_central": 2.207928466948608e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

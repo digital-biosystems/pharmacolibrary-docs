@@ -17,6 +17,10 @@ Efalizumab is a monoclonal antibody used to treat psoriasis. It is administered 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, moderator1</sub> | [Aston_2017_nlmixr2lib_qsp](drugs/drug_efalizumab/Efalizumab_Aston2017_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Aston (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states pasi</sub> | [Chetty_2014_nlmixr2lib_pasi](drugs/drug_efalizumab/Efalizumab_Chetty2014_nlmixr2lib_pasi.md) | — | nonlinear / manual (no model) | 0 | Chetty (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [↳ nlmixr2lib_qsp](drugs/drug_efalizumab/Efalizumab_Chetty2014_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [Stein_2018_nlmixr2lib](drugs/drug_efalizumab/Efalizumab_Stein2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Stein (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sun_2005_reference](drugs/drug_efalizumab/Efalizumab_Sun2005_reference.md) | — | 1-compartment (no model) | 0 | Sun YN et al., Population pharmacokinetics of efalizum…, Journal of clinical pharmac… (2005) | [10.1177/0091270004272731](https://doi.org/10.1177/0091270004272731) |
 
 ## Pharmacodynamics (PD)
@@ -24,6 +28,15 @@ Efalizumab is a monoclonal antibody used to treat psoriasis. It is administered 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ng_2005_percent_of_predose_CD11a](drugs/drug_efalizumab/pd_Ng_2005_percent_of_predose_CD11a.md) | percent of predose CD11a ← efalizumab · target-mediated drug disposition | — | Ng CM et al., Pharmacokinetic-pharmacodynamic-efficac…, Pharmaceutical research (2005) | [10.1007/s11095-005-5642-4](https://doi.org/10.1007/s11095-005-5642-4) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=efalizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: ITGAL (antibody), ITGAX (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,32 +50,31 @@ Efalizumab is a monoclonal antibody used to treat psoriasis. It is administered 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:56 | 0:46 | 0/1/0 | 1/0/0 | 0/0/0 | 17,250/2,155 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 22:08 | 0:01 | 4/1/0 | 1/0/0 | 0/0/0 | 1,245/90 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bauer_1999.pdf` | Bauer RJ et al., Population pharmacokinetics and pharmac…, Journal of pharmacokinetics… (1999) | popPK | 10 | [10.1023/a:1020917122093](https://doi.org/10.1023/a:1020917122093) | [10826130](https://pubmed.ncbi.nlm.nih.gov/10826130) | Reports population pharmacokinetics and clearance parameters for hu1124 (efalizumab) in humans, though specific volume of distribution values are not explicitly stated in the text. |
-| `Ng_2005.pdf` | Ng CM et al., Pharmacokinetic-pharmacodynamic-efficac…, Pharmaceutical research (2005) | popPK | 10 | [10.1007/s11095-005-5642-4](https://doi.org/10.1007/s11095-005-5642-4) | [16028009](https://pubmed.ncbi.nlm.nih.gov/16028009) | The paper reports a population PK/PD model for efalizumab with parameters estimated in human patients, but the specific numeric parameter values are not explicitly listed in the provided abstract or evidence text. |
-| `Sun_2005.pdf` | Sun YN et al., Population pharmacokinetics of efalizum…, Journal of clinical pharmac… (2005) | popPK | 10 | [10.1177/0091270004272731](https://doi.org/10.1177/0091270004272731) | [15778428](https://pubmed.ncbi.nlm.nih.gov/15778428) | The paper reports quantitative population PK parameters (V/F, Ka, CL/F) for efalizumab in humans directly in the evidence. |
+| `Chetty_2014_PAGE.pdf` | M Chetty et al., Exploring fixed dose versus body weight…, PAGE (2014) | popPK | 7 |  |  | The paper describes a PBPK model for efalizumab that successfully recovers observed clinical PK profiles, confirming the drug's disposition, but specific numeric parameter values (like CL or V) are not explicitly listed in the text, appearing only as simulation results or references to external data. |
 | `Lim_2015.pdf` | Lim RK et al., Targeted Delivery of LXR Agonist Using…, Bioconjugate chemistry (2015) | pd | 4 | [10.1021/acs.bioconjchem.5b00203](https://doi.org/10.1021/acs.bioconjchem.5b00203) | [25945727](https://www.ncbi.nlm.nih.gov/pubmed/25945727) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-10-06 23:56 UTC</sub>
+<sub>queue written 2026-12-07 22:08 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chetty_2014_PAGE | relevant | 7 | 2 | The paper describes a PBPK model for efalizumab that successfully recovers observed clinical PK profiles, confirming the drug's disposition, but specific numeric parameter values (like CL or V) are not explicitly listed in the text, appearing only as simulation results or references to external data. |
 | PGx | Chiu_2012 | not_relevant | 1 | 0 | The paper reports associations between HLA alleles and clinical response (biomarker/therapeutic efficacy) rather than specific pharmacokinetic or pharmacodynamic parameter changes. |
 | PGx | Lembo_2014 | not_relevant | 0 | 0 | The paper examines MCP-1 levels as a marker of disease severity and treatment response in psoriasis, but does not report pharmacogenomic effects on the pharmacokinetic or pharmacodynamic parameters of efalizumab. |
 | popPK | Lim_2015 | irrelevant | 0 | 0 | The paper describes the synthesis and in vitro efficacy of an LXR agonist antibody-drug conjugate and does not contain pharmacokinetic data for efalizumab. |

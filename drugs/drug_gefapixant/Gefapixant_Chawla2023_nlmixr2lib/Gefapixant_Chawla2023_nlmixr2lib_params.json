@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 90 mg oral (R05DB29)",
+ "model_id": "Gefapixant_Chawla2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3534
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.1274722222222224e-06,
+  "F": 1.0,
+  "MM": 0.3534,
+  "Tlag": 1555.2,
+  "VdPerKg": 0.0017040142857142858,
+  "VdpPerKg": 0.0004685714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 9e-05,
+  "k12": 9.75e-07,
+  "k21": 9.75e-07,
+  "ka": 0.000625,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6880.769561820809
+ },
+ "reference_peaks": {
+  "C_central": 0.0006381587639524384
+ },
+ "stop_time": 140400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

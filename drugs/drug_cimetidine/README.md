@@ -75,7 +75,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:43 | 0:16 | 3/0/0 | 5/0/0 | 0/0/0 | 6,536/1,723 | einfracz / qwen3.8-27b | 37 | 26/36 | 34/3 | 1 |
+| 2026-12-08 06:46 | 0:01 | 3/0/0 | 5/0/0 | 0/0/0 | 1,090/99 | einfracz / qwen3.8-27b | 37 | 26/36 | 34/3 | 1 |
 
 ## Coverage
 
@@ -118,7 +118,7 @@ _27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Rao_2007.pdf` | Rao N, The clinical pharmacokinetics of escita…, Clinical pharmacokinetics (2007) | pgx | 7 | [10.2165/00003088-200746040-00002](https://doi.org/10.2165/00003088-200746040-00002) | [17375980](https://www.ncbi.nlm.nih.gov/pubmed/17375980) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-08 02:43 UTC</sub>
+<sub>queue written 2026-12-08 06:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -161,6 +161,7 @@ _27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Dohlsten_1986 | not_relevant | 2 | 3 | The paper reports an IC50 for cimetidine in an in vitro antibody binding assay, which is a pharmacological binding affinity measurement, not a pharmacodynamic exposure-response or dose-response relationship for the drug's therapeutic effect in a biological system. |
 | PGx | Drögemöller_2017 | not_relevant | 0 | 0 | The paper investigates the association between SLC16A5 variants and cisplatin-induced ototoxicity, not the pharmacokinetics or pharmacodynamics of cimetidine. |
 | PD | Ebert_2000 | not_relevant | 0 | 0 | The study reports that cimetidine had no effect on lamotrigine pharmacokinetics and that lamotrigine had no effect on EEG power, providing no numeric PD parameters or exposure-response relationship for cimetidine. |
+| popPK | Edginton_2006_PAGE_2 | irrelevant | 1 | 0 | The paper is a methodological simulation study using a PBPK model to predict variability, comparing it to existing data for cimetidine (referred to as 'cimitedine'), but it does not report new quantitative disposition parameter values (CL, V, ka) for the drug; it focuses on model accuracy and simulation inputs. |
 | popPK | Edvinsson_1990 | irrelevant | 0 | 0 | The study investigates the cerebrovascular effects of capsaicin in cats, using cimetidine only as a non-specific antagonist to rule out histamine-mediated mechanisms, and reports no pharmacokinetic parameters for cimetidine. |
 | PD | Edvinsson_1990 | not_relevant | 0 | 0 | The paper studies capsaicin, not cimetidine; cimetidine is only mentioned as an ineffective antagonist in the context of capsaicin's effects. |
 | PD | Ellis_1984 | not_relevant | 2 | 1 | The study reports qualitative findings that cimetidine did not affect the pharmacodynamic properties (FEV1 reduction) or plasma levels of atenolol and metoprolol, but it does not provide numeric PD parameters (e.g., EC50, Emax) or a quantitative concentration-effect curve for cimetidine. |
@@ -338,6 +339,7 @@ _27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Wang_2022 | not_relevant | 0 | 0 | The paper reports a pharmacokinetic interaction (cimetidine reduces ciclosporin clearance) and dose recommendations, but does not report a pharmacodynamic (exposure-response or dose-response) relationship or numeric PD parameters for cimetidine. |
 | PGx | Wendl_2022 | not_relevant | 0 | 0 | The paper focuses on finerenone and CYP3A4-mediated drug-drug interactions, not cimetidine pharmacogenomics. |
 | PD | Westerveld_1995 | not_relevant | 0 | 0 | The paper investigates the antioxidant properties of oxymethazoline and xylomethazoline; cimetidine is only mentioned as a reference compound for rate constants, and no PD or exposure-response relationship for cimetidine is reported. |
+| popPK | Willmann_2006_PAGE_2 | irrelevant | 0 | 0 | The paper describes a simulation software (PK-Sim) and uses cimetidine only as a qualitative example for simulating absorption, without reporting original quantitative PK parameters or model estimates for the drug. |
 | popPK | Xu_2012 | irrelevant | 0 | 0 | Cimetidine is used only as a pharmacological tool (H2 receptor antagonist) to investigate emodin's mechanism of action, not as the subject of a pharmacokinetic study. |
 | PD | Xu_2012 | not_relevant | 0 | 0 | The paper studies emodin, not cimetidine; cimetidine is only used as a qualitative antagonist to block H2 receptors. |
 | popPK | Yan_2026 | irrelevant | 0 | 0 | The study focuses on the PBPK modeling of rilzabrutinib, not cimetidine. |

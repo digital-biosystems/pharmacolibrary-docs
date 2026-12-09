@@ -48,7 +48,26 @@ Cocaine is a tropane alkaloid and local anesthetic that has historically been us
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">rat</span> | [Ren_1999_I_GLY](drugs/drug_cocaine/pd_Ren_1999_I_GLY.md) | glycine-induced Cl- current ← cocaine · direct sigmoid Emax (Hill) effect | — | Ren J et al., Cocaine decreases the glycine-induced C…, European journal of pharmac… (1999) | [10.1016/s0014-2999(98)00954-6](https://doi.org/10.1016/s0014-2999(98)00954-6) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">rat</span> | [Ye_1997_IGABA](drugs/drug_cocaine/pd_Ye_1997_IGABA.md) | whole cell GABA current ← cocaine · direct Emax (saturable) effect | — | Ye JH et al., Cocaine depresses GABAA current of hipp…, Brain research (1997) | [10.1016/s0006-8993(97)00782-8](https://doi.org/10.1016/s0006-8993(97)00782-8) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">in vitro</span> | [OLeary_2001_HERG](drugs/drug_cocaine/pd_OLeary_2001_HERG.md) | HERG currents biomarker turnover ← cocaine | — | O'Leary ME, Inhibition of human ether-a-go-go potas…, Molecular pharmacology (2001) | [10.1124/mol.59.2.269](https://doi.org/10.1124/mol.59.2.269) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Pan_1998_change_in_dopamine_brain_ECF_concentration](drugs/drug_cocaine/pd_Pan_1998_change_in_dopamine_brain_ECF_concentration.md) | change in dopamine brain ECF concentration ← cocaine brain ECF · direct sigmoid Emax (Hill) effect | — | Pan WJ et al., An animal model for simultaneous pharma…, Journal of pharmacological… (1998) | [10.1016/s1056-8719(97)00097-x](https://doi.org/10.1016/s1056-8719(97)00097-x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Pan_1998_change_in_dopamine_brain_ECF_concentration](drugs/drug_cocaine/pd_Pan_1998_change_in_dopamine_brain_ECF_concentration.md) | change in dopamine brain ECF concentration ← cocaine brain ECF · direct sigmoid Emax (Hill) effect | — | Pan WJ et al., An animal model for simultaneous pharma…, Journal of pharmacological… (1998) | [10.1016/s1056-8719(97)00097-x](https://doi.org/10.1016/s1056-8719(97)00097-x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cocaine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ORM1` binder | DrugBank actor |
+| metabolism | blood | `BCHE` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `BCHE` substrate, `CES1` binder/substrate, `CYP2C8` downregulator, `CYP2D6` inhibitor, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | `SLC22A2` inhibitor | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRM1 (target), CHRM2 (target), SCN1A (inhibitor), SIGMAR1 (target), SLC6A2 (inhibitor), SLC6A3 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +81,7 @@ Cocaine is a tropane alkaloid and local anesthetic that has historically been us
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:30 | 26:11 | 0/2/0 | 15/1/0 | 0/0/0 | 489,588/23,390 | einfracz / qwen3.8-27b | 27 | 9/11 | 25/2 | 0 |
+| 2026-12-08 09:42 | 0:01 | 0/2/0 | 16/0/0 | 0/0/0 | 1,231/83 | einfracz / qwen3.8-27b | 27 | 9/11 | 25/2 | 0 |
 
 ## Coverage
 
@@ -73,23 +92,13 @@ Cocaine is a tropane alkaloid and local anesthetic that has historically been us
 
 ## Full-text requests
 
-_11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chow_1985.pdf` | Chow MJ et al., Kinetics of cocaine distribution, elimi…, Clinical pharmacology and t… (1985) | popPK | 10 | [10.1038/clpt.1985.179](https://doi.org/10.1038/clpt.1985.179) | [4028628](https://pubmed.ncbi.nlm.nih.gov/4028628) | The abstract explicitly reports quantitative disposition parameters including volume of distribution (131.8 L), clearance (2.10 L/min), and half-life (48 minutes) for cocaine in a two-compartment model. |
-| `Coe_2018.pdf` | Coe MA et al., Bioavailability and Pharmacokinetics of…, Journal of analytical toxic… (2018) | popPK | 10 | [10.1093/jat/bky007](https://doi.org/10.1093/jat/bky007) | [29462364](https://pubmed.ncbi.nlm.nih.gov/29462364) | The abstract explicitly reports quantitative pharmacokinetic parameters (bioavailability, volume of distribution, and clearance) for oral and intravenous cocaine in humans. |
-| `Javaid_1983.pdf` | Javaid JI et al., Kinetics of cocaine in humans after int…, Biopharmaceutics & drug dis… (1983) | popPK | 10 | [10.1002/bdd.2510040104](https://doi.org/10.1002/bdd.2510040104) | [6839006](https://pubmed.ncbi.nlm.nih.gov/6839006) | The study reports quantitative PK parameters for cocaine in humans, including half-life, but lacks specific numeric values for clearance, volume of distribution, or absorption rate constants. |
-| `Pan_1999.pdf` | Pan WJ et al., Cocaine and alcohol interactions in the…, Journal of pharmaceutical s… (1999) | popPK | 10 | [10.1021/js980282p](https://doi.org/10.1021/js980282p) | [10187758](https://pubmed.ncbi.nlm.nih.gov/10187758) | The abstract explicitly reports quantitative pharmacokinetic parameters including bioavailability, absorption rate constant, half-life, and volume of distribution for cocaine in rats. |
-| `Scalzo_1993.pdf` | Scalzo FM et al., Effects of labetalol on cocaine pharmac…, Developmental pharmacology… (1993) | popPK | 10 | [10.1159/000457541](https://doi.org/10.1159/000457541) | [7924765](https://pubmed.ncbi.nlm.nih.gov/7924765) | The study provides explicit numeric values for cocaine's clearance, volume of distribution, and half-lives in neonatal piglets. |
-| `Zhu_2021.pdf` | Zhu J et al., Pharmacokinetic and pharmacodynamic ana…, Genes, brain, and behavior (2021) | popPK | 10 | [10.1111/gbb.12666](https://doi.org/10.1111/gbb.12666) | [32383297](https://pubmed.ncbi.nlm.nih.gov/32383297) | The study describes a population PK model for cocaine in mice, but the specific numeric parameter values are not included in the provided evidence. |
-| `Laizure_2009.pdf` | Laizure SC et al., Pharmacodynamic evaluation of the cardi…, Drug metabolism and disposi… (2009) | popPK | 9 | [10.1124/dmd.108.023531](https://doi.org/10.1124/dmd.108.023531) | [19005030](https://pubmed.ncbi.nlm.nih.gov/19005030) | The study is a pharmacokinetic study of cocaine in dogs using a two-compartment model, but the specific numeric parameter values are not present in the provided evidence. |
-| `Lau_1999.pdf` | Lau CE et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1999) | popPK | 9 |  | [9918556](https://pubmed.ncbi.nlm.nih.gov/9918556) | Reports PK model parameters for cocaine in rats (half-lives, free fraction), but specific clearance/volume values are not explicitly listed in the provided text. |
-| `Pan_1991.pdf` | Pan HT et al., Differences in the pharmacokinetics of…, Journal of neurochemistry (1991) | popPK | 9 | [10.1111/j.1471-4159.1991.tb11425.x](https://doi.org/10.1111/j.1471-4159.1991.tb11425.x) | [2002342](https://pubmed.ncbi.nlm.nih.gov/2002342) | The study reports a two-compartment pharmacokinetic model for cocaine in rats, but no numeric parameter values (CL, V, etc.) are present in the provided evidence. |
-| `Pan_1998.pdf` | Pan WJ et al., An animal model for simultaneous pharma…, Journal of pharmacological… (1998) | popPK | 9 | [10.1016/s1056-8719(97)00097-x](https://doi.org/10.1016/s1056-8719(97)00097-x) | [9596142](https://pubmed.ncbi.nlm.nih.gov/9596142) | The study reports quantitative pharmacokinetic parameters for cocaine in rats, specifically bioavailability (71% i.p., 19.2% oral) and a brain/plasma distribution ratio, but does not list standard compartmental parameters like clearance (CL) or volume of distribution (V). |
-| `Winhusen_2006.pdf` | Winhusen T et al., Methylphenidate and cocaine: a placebo-…, Pharmacology, biochemistry,… (2006) | popPK | 8 | [10.1016/j.pbb.2006.06.023](https://doi.org/10.1016/j.pbb.2006.06.023) | [16916538](https://pubmed.ncbi.nlm.nih.gov/16916538) | The study reports a non-compartmental PK analysis of cocaine in humans, but specific numeric parameter values are not present in the provided text. |
+| `Fattinger_1997_PAGE.pdf` | K. E. Fattinger et al., The Estimation Of Drug Input Rate Funct…, PAGE (1997) | popPK | 7 |  |  | The paper describes a population PK/deconvolution study of cocaine in humans with qualitative input rate estimates (e.g., peak times, % absorbed), but specific numeric PK parameters (CL, V, ka) are not explicitly provided in the evidence text. |
 
-<sub>queue written 2026-10-07 04:27 UTC</sub>
+<sub>queue written 2026-12-08 09:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -120,6 +129,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Devoto_1991 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of dopamine uptake inhibition using cocaine only as a comparator agent, with no quantitative pharmacokinetic parameters reported. |
 | PGx | Ducci_2012 | not_relevant | 1 | 0 | The paper is a review of the general genetic basis of addiction and lists gene-drug interactions for alcohol, nicotine, and naltrexone, but it does not report any pharmacogenomic effects on the PK or PD of cocaine. |
 | PGx | Farrer_2009 | not_relevant | 0 | 0 | The paper investigates the association of genetic variants with cocaine-induced behaviors and paranoia, not changes in pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Fattinger_1997_PAGE | relevant | 7 | 2 | The paper describes a population PK/deconvolution study of cocaine in humans with qualitative input rate estimates (e.g., peak times, % absorbed), but specific numeric PK parameters (CL, V, ka) are not explicitly provided in the evidence text. |
 | popPK | Fernández-Cossío_2016 | irrelevant | 0 | 0 | The study evaluates cocaine as a topical vasoconstrictor in surgery and reports clinical outcomes (bleeding, heart rate) but provides no pharmacokinetic parameters (CL, V, t1/2, etc.). |
 | popPK | Fleig_1986 | irrelevant | 0 | 0 | The study focuses on the distribution of propranolol in rabbit iris tissue, using cocaine only as a reference for neuronal accumulation, rather than measuring cocaine pharmacokinetics. |
 | popPK | Francis_2001 | irrelevant | 0 | 0 | The paper is a mechanistic in-vitro study of receptor binding and electrophysiology, not a pharmacokinetic study. |
@@ -138,6 +148,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Haile_2007 | not_relevant | 2 | 1 | This is a review article on the genetics of dopamine and cocaine addiction, focusing on behavioral responses and general pharmacotherapy, without reporting specific quantitative pharmacokinetic or pharmacodynamic effects of gene variants on cocaine parameters. |
 | popPK | Henseling_1976 | irrelevant | 0 | 0 | The study investigates cocaine's pharmacodynamic effect on noradrenaline distribution in isolated rabbit aortic strips (in vitro), not cocaine's own pharmacokinetic parameters. |
 | popPK | Hitchcock_2018 | irrelevant | 0 | 0 | This is a behavioral neuroscience study on conditioned place preference in mice, not a pharmacokinetic study reporting quantitative disposition parameters for cocaine. |
+| popPK | Hooker_2010_PAGE | relevant | 5 | 0 | The paper describes a population PK/PD model for cocaine in rats but reports no specific numeric parameter values (CL, V, etc.) in the provided abstract or text. |
 | PGx | Ishiguro_2019 | not_relevant | 1 | 5 | The paper investigates gene expression changes in mouse brain tissue following drug treatment, not the impact of a specific genetic variant on the pharmacokinetic (absorption, distribution, metabolism, excretion) or pharmacodynamic (dose-response) parameters of cocaine. |
 | popPK | Ishikawa_1996 | irrelevant | 0 | 0 | This is an in-vitro pharmacological study on iris adrenoceptors using cocaine as a non-specific uptake inhibitor, not a pharmacokinetic study. |
 | popPK | Janowsky_2016 | irrelevant | 0 | 0 | The study investigates novel adenine nucleoside derivatives as dopamine transporter ligands and uses cocaine only as a comparative potency reference (IC50), reporting no pharmacokinetic parameters for cocaine. |

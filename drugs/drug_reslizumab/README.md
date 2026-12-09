@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03D&quot;,&quot;href&quot;:&quot;atc/R03D.md&quot;},{&quot;label&quot;:&quot;reslizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Reslizumab_Haguet2026_reference&quot;,&quot;label&quot;:&quot;Haguet_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # reslizumab
 
@@ -13,11 +14,17 @@ Reslizumab is a monoclonal antibody used to treat severe eosinophilic asthma. It
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q7315650](https://www.wikidata.org/wiki/Q7315650), [Wikipedia](https://en.wikipedia.org/wiki/Reslizumab?oldid=1317754918) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Haguet_2026_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults and paediatric patients with eosinophilic asthma. [Run it in the simulator](drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md?tab=Simulation) · [record](drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Haguet_2026_PAGE_reference](drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md) | — | 2-compartment (no model) | 5 | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Haguet_2026_PAGE_reference](drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -29,6 +36,15 @@ Reslizumab is a monoclonal antibody used to treat severe eosinophilic asthma. It
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Passarell_2020_AE](drugs/drug_reslizumab/pd_Passarell_2020_AE.md) | muscle disorder adverse events ← reslizumab · stimulation effect | — | Passarell J et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1609](https://doi.org/10.1002/jcph.1609) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Passarell_2020_Eos](drugs/drug_reslizumab/pd_Passarell_2020_Eos.md) | blood eosinophil levels ← reslizumab · inhibition effect | — | Passarell J et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1609](https://doi.org/10.1002/jcph.1609) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Passarell_2020_FEV1](drugs/drug_reslizumab/pd_Passarell_2020_FEV1.md) | forced expiratory volume in 1 second ← reslizumab · stimulation effect | — | Passarell J et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1609](https://doi.org/10.1002/jcph.1609) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=reslizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL5 (regulator), IL5 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,7 +64,7 @@ Reslizumab is a monoclonal antibody used to treat severe eosinophilic asthma. It
 
 - **PubMed hits:** 20 matched, 17 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

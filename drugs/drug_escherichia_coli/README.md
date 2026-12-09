@@ -17,6 +17,14 @@ Escherichia coli is classified as an antidiarrheal microorganism used for diarrh
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [Qi_2026_nlmixr2lib_nemonoxacin_camhb_aucmic_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_camhb_aucmic_d.md) | — | nonlinear / manual (no model) | 0 | Qi (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_camhb_cmaxmic_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_camhb_cmaxmic.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_camhb_tmic_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_camhb_tmic_dlo.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_shu_aucmic_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_shu_aucmic_dlo.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_shu_cmaxmic_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_shu_cmaxmic_dl.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_shu_cmaxmicshu_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_shu_cmaxmicshu.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_shu_tmic_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_shu_tmic_dlogc.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states bact</sub> | [↳ nlmixr2lib_nemonoxacin_shu_tmicshu_dlogcfu](drugs/drug_escherichia_coli/EscherichiaColi_Qi2026_nlmixr2lib_nemonoxacin_shu_tmicshu_dl.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Sethuramalingam_2026_reference](drugs/drug_escherichia_coli/EscherichiaColi_Sethuramalingam2026_reference.md) | — | 1-compartment (no model) | 3 | Sethuramalingam S et al., Comparative assessment of asparaginase…, BMC cancer (2026) | [10.1186/s12885-026-16362-y](https://doi.org/10.1186/s12885-026-16362-y) |
 
 <details class="legend">
@@ -31,13 +39,13 @@ Escherichia coli is classified as an antidiarrheal microorganism used for diarrh
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 19:52 | 20:56 | 0/1/0 | 0/0/0 | 0/0/0 | 734,636/30,227 | ollama / qwen3.8:27b-mtp-q8_0 | 63 | 4/62 | 62/1 | 0 |
+| 2026-10-04 19:52 | 20:56 | 8/1/0 | 0/0/0 | 0/0/0 | 734,636/30,227 | ollama / qwen3.8:27b-mtp-q8_0 | 63 | 4/62 | 62/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9901 matched, 178 returned
 - **screened:** 28  ·  **relevant:** 0
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 8  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

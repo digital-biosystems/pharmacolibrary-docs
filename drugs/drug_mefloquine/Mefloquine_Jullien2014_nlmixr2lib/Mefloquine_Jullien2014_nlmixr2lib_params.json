@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 1000 mg oral (P01BC02)",
  "model_id": "Mefloquine_Jullien2014_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.37831220000000004
+  "C_central": 0.37831220000000004
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.1388888888888887e-07,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 68092.43250672446
+  "C_central": 68092.43250672446
  },
  "reference_peaks": {
-  "central.C": 0.003103795668797033
+  "C_central": 0.003103795668797033
  },
  "stop_time": 3628800.0,
  "template": "PK_2C_enteral",

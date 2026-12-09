@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Nacubactam&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nacubactam_Ravva2018_reference&quot;,&quot;label&quot;:&quot;Ravva_2018_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nacubactam/Nacubactam_Ravva2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Nacubactam
 
@@ -14,9 +15,25 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB15353">DrugBank DB15353</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| nacubactam | parent | 324.31 | C9H16N4O7S | DrugBank | — | Ravva_2018_ACoP |
+
+## Start here
+
+> **Ravva_2018_ACoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and volunteers with impaired renal function. [Run it in the simulator](drugs/drug_nacubactam/Nacubactam_Ravva2018_reference.md?tab=Simulation) · [record](drugs/drug_nacubactam/Nacubactam_Ravva2018_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [Ravva_2018_ACoP_reference](drugs/drug_nacubactam/Nacubactam_Ravva2018_reference.md) | ▶ model + simulator | 3-compartment, IV | 6 | Patanjali Ravva et al., Population pharmacokinetic analysis of… (2018) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +47,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:31 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,718/105 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:56 | 0:25 | 1/0/0 | 0/0/0 | 0/0/0 | 7,035/3,146 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -45,9 +62,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zhang_2026_PAGE_2.pdf` | Tan Zhang et al., Population pharmacokinetic–based probab…, PAGE (2026) | popPK | 10 |  |  | The paper describes a population PK model for nacubactam with clearances and volumes dependent on covariates, but the specific numeric parameter estimates are not listed in the text provided. |
+| `Ravva_2018_ACoP.pdf` | Patanjali Ravva et al., Population pharmacokinetic analysis of… (2018) | popPK | 10 |  |  | The evidence contains explicit numeric values for population PK parameters (CL, V1, V2, V3, Q2, Q3) for nacubactam in humans. |
 
-<sub>queue written 2026-12-07 00:31 UTC</sub>
+<sub>queue written 2026-12-08 05:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -60,4 +77,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnacubactam%5D&amp;body=Drug%3A%20nacubactam%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nacubactam%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:55 UTC</sub>

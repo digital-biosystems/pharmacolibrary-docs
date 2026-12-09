@@ -34,6 +34,20 @@ Amiloride is a potassium-sparing diuretic used to treat high blood pressure, swe
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Todorovic_1998_T_current](drugs/drug_amiloride/pd_Todorovic_1998_T_current.md) | low-voltage-activated (LVA) Ca2+ current ← amiloride · direct sigmoid Emax (Hill) effect | — | Todorovic SM et al., Pharmacological properties of T-type Ca…, Journal of neurophysiology (1998) | [10.1152/jn.1998.79.1.240](https://doi.org/10.1152/jn.1998.79.1.240) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=amiloride).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A4` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A2` inhibitor, `SLC22A4` inhibitor | DrugBank actor |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: AOC1 (inhibitor), ASIC1 (inhibitor), ASIC2 (inhibitor), PLAU (inhibitor), SCNN1A (inhibitor), SCNN1B (inhibitor), SCNN1D (inhibitor), SCNN1G (inhibitor), SLC9A1 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -46,7 +60,7 @@ Amiloride is a potassium-sparing diuretic used to treat high blood pressure, swe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 07:53 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 1,903/86 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-08 07:44 | 0:00 | 0/1/0 | 1/0/0 | 0/0/0 | 1,107/83 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -57,13 +71,14 @@ Amiloride is a potassium-sparing diuretic used to treat high blood pressure, swe
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Savic_2004_PAGE.pdf` | Radojka Savic et al., Evaluation of a transit compartment mod…, PAGE (2004) | popPK | 7 |  |  | The paper describes a population PK analysis for amiloride but only reports the estimated number of transit compartments (12.4) and general statements about similar parameters; specific numeric values for CL, V, or ka are not present in the text. |
 | `Snelder_2014.pdf` | Snelder N et al., Drug effects on the CVS in conscious ra…, British journal of pharmaco… (2014) | pd | 5 | [10.1111/bph.12824](https://doi.org/10.1111/bph.12824) | [24962208](https://www.ncbi.nlm.nih.gov/pubmed/24962208) | metadata signals extractable PD data (PKPD) |
 
-<sub>queue written 2026-12-07 07:53 UTC</sub>
+<sub>queue written 2026-12-08 07:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +111,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Raikwar_2008 | not_relevant | 0 | 0 | The paper describes a molecular mechanism of Sgk1 variants affecting amiloride-sensitive sodium transport in a heterologous expression system, not a pharmacogenomic effect on the PK or PD of amiloride in humans. |
 | PGx | Rybakowski_2013 | not_relevant | 0 | 0 | The paper discusses pharmacogenomics of mood stabilizers (lithium, valproate) and mentions the ACCN1 gene (amiloride-sensitive channel) only in the context of lithium response, not the pharmacokinetics or pharmacodynamics of the drug amiloride. |
 | PGx | Sahai_1994 | not_relevant | 0 | 0 | The paper investigates renal cell physiology and ammoniagenesis, using amiloride only as a tool to characterize Na+/H+ antiporter activity, not as a drug subject to pharmacogenomic analysis. |
+| popPK | Savic_2004_PAGE | relevant | 7 | 2 | The paper describes a population PK analysis for amiloride but only reports the estimated number of transit compartments (12.4) and general statements about similar parameters; specific numeric values for CL, V, or ka are not present in the text. |
 | popPK | Savic_2007 | relevant | 8 | 0 | The paper describes a population PK model for amiloride, but the specific numeric parameter values are not present in the provided evidence text. |
 | popPK | Segre_1998 | relevant | 10 | 0 | The paper describes a compartmental PK model for amiloride in rats, but no numeric parameter values are present in the provided evidence. |
 | PGx | Smit_2018 | not_relevant | 0 | 0 | The paper discusses lipid variability and mentions ACCN1 (an amiloride-sensitive channel) as a genetic locus, but it does not report a pharmacogenomic effect on the PK or PD of the drug amiloride. |

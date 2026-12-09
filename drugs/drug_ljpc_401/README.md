@@ -31,7 +31,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:17 | 0:43 | 1/0/0 | 1/0/0 | 0/0/0 | 14,496/5,649 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:52 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 3,867/116 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -46,9 +46,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jin_2017_ACoP.pdf` | H. Jin et al., Pharmacokinetic and Pharmacodynamic Mod… (2017) | popPK | 10 |  |  | The paper reports specific numeric PK parameters (CL, V, ka, kel, t1/2) for LJPC-401 in dogs within the provided abstract text. |
+| `Jin_2018_ACoP.pdf` | Hong Jin et al., Pharmacokinetic and Pharmacodynamic Mod… (2018) | popPK | 8 |  |  | The paper describes a one-compartment PK model for LJPC-401 in rats, but the specific numeric parameter values (CL, V, ka) are not present in the provided text, likely residing in the full article body or figures not included here. |
 
-<sub>queue written 2026-12-08 03:16 UTC</sub>
+<sub>queue written 2026-12-08 05:52 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Jin_2018_ACoP | relevant | 8 | 0 | The paper describes a one-compartment PK model for LJPC-401 in rats, but the specific numeric parameter values (CL, V, ka) are not present in the provided text, likely residing in the full article body or figures not included here. |
 
 
 </details>

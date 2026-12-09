@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 242, model 8.96); t3_param_coverage (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 242, model 9); t3_param_coverage (+1 more).
 
 <div class="pk-model-meta" hidden drug="cariprazine" model-id="Cariprazine_Periclou2021_reference" status="needs_review" stale="false" population="adults with schizophrenia or bipolar mania" measured-compound="cariprazine" parameterization="apparent" topology="general_linear"></div>
 
@@ -56,7 +56,7 @@ Periclou A, Phillips L, Ghahramani P, Kapás M, Carrothers T, Khariton T. Popula
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 242, model 8.96); t3_param_coverage (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 242, model 9); t3_param_coverage (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — cariprazine: kabs 0.352 h−1, CL 21.5 l/h, V1/F 266 l, Q 0.431 l/h, V2 149 l, V1 128 l.
 
@@ -220,14 +220,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.133 | cross-check contradicted by a second reader: verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | fail | 242.4 | 8.955 | 0.0369 | reported 10.1 days→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 141.6 | 8.955 | 0.0632 | reported 5.9 days→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 458.4 | 8.955 | 0.0195 | reported 19.1 days→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 453.6 | 8.955 | 0.0197 | reported 18.9 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 36 | 8.955 | 0.2488 | reported 1.5 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 36 | 8.955 | 0.2488 | reported 1.5 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 168 | 8.955 | 0.0533 | reported 7.0 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 139.2 | 8.955 | 0.0643 | reported 5.8 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 242.4 | 8.998 | 0.0371 | reported 10.1 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 141.6 | 8.998 | 0.0635 | reported 5.9 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 458.4 | 8.998 | 0.0196 | reported 19.1 days→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 453.6 | 8.998 | 0.0198 | reported 18.9 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 36 | 8.998 | 0.2499 | reported 1.5 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 36 | 8.998 | 0.2499 | reported 1.5 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 168 | 8.998 | 0.0536 | reported 7.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 139.2 | 8.998 | 0.0646 | reported 5.8 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -249,6 +249,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cariprazine/Cariprazine_Periclou2021_reference/Cariprazine_Periclou2021_reference_matlab_simbio.zip" download>Cariprazine_Periclou2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cariprazine/Cariprazine_Periclou2021_reference/Cariprazine_Periclou2021_reference_sbml.zip" download>Cariprazine_Periclou2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cariprazine/Cariprazine_Periclou2021_reference/Cariprazine_Periclou2021_reference_cellml.zip" download>Cariprazine_Periclou2021_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cariprazine/Cariprazine_Periclou2021_reference/Cariprazine_Periclou2021_reference_nlmixr2.zip" download>Cariprazine_Periclou2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>

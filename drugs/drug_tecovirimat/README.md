@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;tecovirimat&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tecovirimat_Leeds2013_nlmixr2lib_cyno&quot;,&quot;label&quot;:&quot;Leeds_2013_nlmixr2lib_cyno&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tecovirimat/Tecovirimat_Leeds2013_nlmixr2lib_cyno.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tecovirimat_Leeds2013_nlmixr2lib_human&quot;,&quot;label&quot;:&quot;Leeds_2013_nlmixr2lib_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tecovirimat/Tecovirimat_Leeds2013_nlmixr2lib_human.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # tecovirimat
 
@@ -14,15 +15,54 @@ Tecovirimat is an antiviral medication used to treat orthopoxvirus infections su
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q7692792](https://www.wikidata.org/wiki/Q7692792), [Wikipedia](https://en.wikipedia.org/wiki/Tecovirimat?oldid=1371865003) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| tecovirimat | parent | 376.335 | C19H15F3N2O3 | DrugBank | [16124688](https://pubchem.ncbi.nlm.nih.gov/compound/16124688) | Leeds_2013 |
+
+## Start here
+
+> **Leeds_2013_nlmixr2lib_human** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy volunteers., n = 91. [Run it in the simulator](drugs/drug_tecovirimat/Tecovirimat_Leeds2013_nlmixr2lib_human.md?tab=Simulation) · [record](drugs/drug_tecovirimat/Tecovirimat_Leeds2013_nlmixr2lib_human.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Leeds_2013 · CL/F</text><circle cx="269.0" cy="30.0" r="4" fill="#66bb6a"><title>Leeds_2013 · CL/F: 2.827 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Leeds_2013 · CL/F</text><circle cx="472.5" cy="46.0" r="4" fill="#66bb6a"><title>Leeds_2013 · CL/F: 41.15 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Leeds_2013 · V1/F</text><circle cx="242.9" cy="30.0" r="4" fill="#66bb6a"><title>Leeds_2013 · V1/F: 20.05 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Leeds_2013 · V1/F</text><circle cx="424.0" cy="46.0" r="4" fill="#66bb6a"><title>Leeds_2013 · V1/F: 217.4 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Leeds_2013_nlmixr2lib_cyno](drugs/drug_tecovirimat/Tecovirimat_Leeds2013_nlmixr2lib_cyno.md) | ▶ model + simulator | 2-compartment, oral | 6 | Leeds (2013) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib_human](drugs/drug_tecovirimat/Tecovirimat_Leeds2013_nlmixr2lib_human.md) | ▶ model + simulator | 2-compartment, oral | 6 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Luan_2025_EEV_inhibition](drugs/drug_tecovirimat/pd_Luan_2025_EEV_inhibition.md) | Inhibition of EEV production (VACV WR) ← tecovirimat (ST-246) · direct sigmoid Emax (Hill) effect | — | Luan J et al., AI-assisted identification of a novel, Biosafety and health (2025) | [10.1016/j.bsheal.2024.12.002](https://doi.org/10.1016/j.bsheal.2024.12.002) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tecovirimat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | testis | `ABCG2` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C19` inhibitor, `CYP2C8` inducer, `CYP3A4` inducer, `UGT1A1` substrate, `UGT1A3` substrate, `UGT1A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | `ABCG2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +76,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:32 | 0:03 | 0/0/0 | 1/0/0 | 0/0/0 | 4,109/194 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-11-24 07:32 | 0:03 | 2/0/0 | 1/0/0 | 0/0/0 | 4,109/194 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 11 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

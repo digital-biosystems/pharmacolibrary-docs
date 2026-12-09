@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.1, model 0.596); the model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.533) (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.1, model 0.888); the model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.533) (+3 more).
 
 <div class="pk-model-meta" hidden drug="sulfadiazine" model-id="Sulfadiazine_Ekstrand2026_reference" status="model_quarantined" stale="false" population="Beagle dogs" measured-compound="sulfadiazine" parameterization="mechanistic" topology="3C"></div>
 
@@ -60,7 +60,7 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.1, model 0.596); the model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.533) (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.1, model 0.888); the model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.533) (+3 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — sulfadiazine: CL 0.43 L/h/kg, V1 0.37 L/kg, V2 0.09 L/kg, Q 0.14 L/h/kg, kabs 3.69 1/h, Fab 0.94, V 2.62 L/kg.
 
@@ -159,16 +159,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=sulfadiazine) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 3C → PK_3C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.95 (19 of 20 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.95 | a second reader did not contradict the extraction |
-| T1_t_half_beta | reference | fail | 7.5 | 0.5956 | 0.0794 | reported 7.5 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 12.6 | 0.5956 | 0.0473 | reported 12.6 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 4.2 | 0.5956 | 0.1418 | reported 4.2 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1 | 0.5956 | 5.956 | reported 0.1 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.1 | 0.5956 | 0.5414 | reported 1.1 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.39 | 0.5956 | 1.527 | reported 0.39 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 0.61 | 0.5956 | 0.9764 | reported 0.61 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.19 | 0.5956 | 3.135 | reported 0.19 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 7.5 | 0.8884 | 0.1184 | reported 7.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 12.6 | 0.8884 | 0.0705 | reported 12.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4.2 | 0.8884 | 0.2115 | reported 4.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1 | 0.8884 | 8.884 | reported 0.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.1 | 0.8884 | 0.8076 | reported 1.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.39 | 0.8884 | 2.278 | reported 0.39 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.61 | 0.8884 | 1.456 | reported 0.61 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.19 | 0.8884 | 4.676 | reported 0.19 h→SI vs simulated h |
 | T1_tmax | reference | fail | 4 | 0.5333 | 0.1333 | reported 4.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 4 | 0.5333 | 0.1333 | reported 4.0 h→SI vs simulated h |
 
@@ -192,6 +192,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

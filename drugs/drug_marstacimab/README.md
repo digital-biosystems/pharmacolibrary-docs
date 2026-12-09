@@ -23,7 +23,17 @@ Marstacimab is a monoclonal antibody that acts as a tissue factor pathway inhibi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q32 — no SI value to build from</sub> | [Nayak_2026_reference](drugs/drug_marstacimab/Marstacimab_Nayak2026_reference.md) | — | 3-compartment (no model) | 7 | Nayak S et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01695-5](https://doi.org/10.1007/s40262-026-01695-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [Nayak_2026_nlmixr2lib](drugs/drug_marstacimab/Marstacimab_Nayak2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Nayak S et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01695-5](https://doi.org/10.1007/s40262-026-01695-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q32 — no SI value to build from</sub> | [↳ reference](drugs/drug_marstacimab/Marstacimab_Nayak2026_reference.md) | — | 3-compartment (no model) | 7 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=marstacimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: TFPI (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +47,13 @@ Marstacimab is a monoclonal antibody that acts as a tissue factor pathway inhibi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 19:07 | 8:21 | 1/0/0 | 0/0/0 | 0/0/0 | 120,728/24,884 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 1/3 | 5/1 | 0 |
+| 2026-10-05 19:07 | 8:21 | 2/0/0 | 0/0/0 | 0/0/0 | 120,728/24,884 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 1/3 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 8 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

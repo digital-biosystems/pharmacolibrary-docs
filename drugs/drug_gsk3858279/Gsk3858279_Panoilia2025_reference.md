@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'Vmax' 55.3 nmol/day ≠ Q66.
 
 <div class="pk-model-meta" hidden drug="gsk3858279" model-id="Gsk3858279_Panoilia2025_reference" status="needs_review" stale="false" population="healthy volunteers and osteoarthritis patients" measured-compound="GSK3858279" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Eirini Panoilia, Marylore Chenel, Sarah Siederer. Pharmacokinetic-target engagem
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'Vmax' 55.3 nmol/day ≠ Q66.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gsk3858279: CL 2.47 L/day, V 4.61 L, ktr 0.11 1/day, kint 0.0531 1/day.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -137,6 +141,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

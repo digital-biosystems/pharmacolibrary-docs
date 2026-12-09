@@ -20,13 +20,25 @@ Telavancin is a lipoglycopeptide antibiotic used to treat bacterial pneumonia an
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| telavancin | parent | 1755.65 | C80H106Cl2N11O27P | DrugBank | [3081362](https://pubchem.ncbi.nlm.nih.gov/compound/3081362) | Ullah_2017_PAGE |
+| telavancin | parent | 1755.65 | C80H106Cl2N11O27P | DrugBank | [3081362](https://pubchem.ncbi.nlm.nih.gov/compound/3081362) | Ullah_2017_PAGE, Van_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19 — no SI value to build from</sub> | [Ullah_2017_PAGE_reference](drugs/drug_telavancin/Telavancin_Ullah2017_reference.md) | — | 2-compartment (no model) | 7 | Sami Ullah et al., Population pharmacokinetic analysis of…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Van_2025_nlmixr2lib](drugs/drug_telavancin/Telavancin_Van2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Van Wart SA et al., Population pharmacokinetic analyses for…, Antimicrobial agents and ch… (2025) | [10.1128/aac.01382-24](https://doi.org/10.1128/aac.01382-24) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=telavancin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CHRNA2 (target), CHRNA3 (target), CRHR1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +52,13 @@ Telavancin is a lipoglycopeptide antibiotic used to treat bacterial pneumonia an
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:22 | 0:45 | 1/0/0 | 0/0/0 | 0/0/0 | 23,652/5,523 | einfracz / qwen3.8-27b | 1 | 0/0 | 1/0 | 0 |
+| 2026-12-07 18:22 | 0:45 | 2/0/0 | 0/0/0 | 0/0/0 | 23,652/5,523 | einfracz / qwen3.8-27b | 1 | 0/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 13 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because rosuvastatin clearance was reported as 6 µL/min, a value physiologically implausibly low for total clearance.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Wu2025_reference" status="rejected" stale="false" population="End-stage renal disease patients and healthy volunteers" measured-compound="Rosuvastatin" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,11 +55,11 @@ Wu Y, Kong W, Li J, Xiang X, Liang H, Liu D. Development of PBPK Population Mode
 
 ### Reviewer guidance
 
-**The record was rejected because rosuvastatin clearance was reported as 6 µL/min, a value physiologically implausibly low for total clearance.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The parameter representing total clearance was extracted as 6 with units µL/min, which is orders of magnitude lower than physiological clearance for this drug. This discrepancy triggered a validation check for implausible magnitudes, indicating a likely unit or scale extraction error. Other parameters, such as volume and absorption rate, were also present but the clearance error caused the rejection. Extracted — rosuvastatin: Fab 50.1, CL 6 μL/min, V 24.7 L, kabs 2.09 h−1.
+Extracted — rosuvastatin: Fab 50.1, CL 6 μL/min, V 24.7 L, kabs 2.09 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

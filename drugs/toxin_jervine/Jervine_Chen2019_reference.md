@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Jervine&quot;,&quot;href&quot;:&quot;drugs/toxin_jervine/&quot;},{&quot;label&quot;:&quot;Chen_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Jervine_Chen2019_reference&quot;,&quot;label&quot;:&quot;Chen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_jervine/Jervine_Chen2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Jervine_Chen2019_reference&quot;,&quot;label&quot;:&quot;Chen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_jervine/Jervine_Chen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Jervine — `Jervine_Chen2019_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's terminal half-life (paper 0.9, model 3.41); ka use library defaults, not estimates from this paper (+1 more).
 
-<div class="pk-model-meta" hidden drug="Jervine" model-id="Jervine_Chen2019_reference" status="extracted" stale="false" population="Rats" measured-compound="Jervine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Jervine" model-id="Jervine_Chen2019_reference" status="needs_review" stale="false" population="Rats" measured-compound="Jervine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Chen L, Weng Q, Ma J. A New UPLC-MS/MS Method Validated for Quantification of Jervine in Rat Plasma and the Study of Its Pharmacokinetics in Rats. Journal of analytical methods in chemistry 2019:5163625 (2019).
@@ -33,6 +33,8 @@ Chen L, Weng Q, Ma J. A New UPLC-MS/MS Method Validated for Quantification of Je
 <figure class="pk-models-diagram"><img src="drugs/toxin_jervine/Jervine_Chen2019_reference/Jervine_Chen2019_reference.svg" alt="Jervine_Chen2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="auc_jervine mrt_jervine t1_2z_jervine v_f_jervine cmax_jervine"></div>
 
 | label | parameter | value | unit |
@@ -47,7 +49,7 @@ Chen L, Weng Q, Ma J. A New UPLC-MS/MS Method Validated for Quantification of Je
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +59,13 @@ Chen L, Weng Q, Ma J. A New UPLC-MS/MS Method Validated for Quantification of Je
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's terminal half-life (paper 0.9, model 3.41); ka use library defaults, not estimates from this paper (+1 more).**
+
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — jervine: AUC 893 ng·h/mL, MRT 3.2 h, t1/2z 3.4 h, V/F 8.1 L/kg, Cmax 507 ng/mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clz/f: this record has none, the second reading 1.7. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -141,6 +147,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q76 | pass | volume within physiological range | 567 L | ['tab2:row7:col2'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_derived_parameters |  | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
+| T3_output_variable |  | pass | C_central (measured=Jervine) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict partial; agreement 0.9 (9 of 10 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.9 | a second reader did not contradict the extraction |
+| T1_t_half_terminal | reference | fail | 0.9 | 3.413 | 3.792 | reported 0.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 3.413 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

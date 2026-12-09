@@ -33,7 +33,7 @@ Mandelonitrile is a chemical compound of the cyanohydrin class. Small amounts of
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Dirikolu_2003_reference](drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference.md) | model (no simulator) | 1-compartment general linear | 7 | Dirikolu L et al., The toxicokinetics of cyanide and mande…, Toxicology mechanisms and m… (2003) | [10.1080/15376510309832](https://doi.org/10.1080/15376510309832) |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Dirikolu_2003_reference](drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference.md) | model (no simulator) | 1-compartment general linear | 7 | Dirikolu L et al., The toxicokinetics of cyanide and mande…, Toxicology mechanisms and m… (2003) | [10.1080/15376510309832](https://doi.org/10.1080/15376510309832) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +53,7 @@ Mandelonitrile is a chemical compound of the cyanohydrin class. Small amounts of
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

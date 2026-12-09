@@ -14,9 +14,20 @@ Elafibranor is a bile therapy medication used to treat primary biliary cholangit
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q15409440](https://www.wikidata.org/wiki/Q15409440), [Wikipedia](https://en.wikipedia.org/wiki/Elafibranor?oldid=1378032425) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| elafibranor | parent | 384.49 | C22H24O4S | DrugBank | [9864881](https://pubchem.ncbi.nlm.nih.gov/compound/9864881) | Ooi_2026 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Ooi_2026_nlmixr2lib](drugs/drug_elafibranor/Elafibranor_Ooi2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Ooi QX et al., Population Pharmacokinetics and Pharmac…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70247](https://doi.org/10.1002/psp4.70247) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [↳ nlmixr2lib_gft1007](drugs/drug_elafibranor/Elafibranor_Ooi2026_nlmixr2lib_gft1007.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -24,6 +35,28 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [AguiarZdovc_2024_PAGE_ALP](drugs/drug_elafibranor/pd_AguiarZdovc_2024_PAGE_ALP.md) | alkaline phosphatase ← elafibranor and GFT1007 (AUCτ,ss sum) · indirect response — drug inhibits the production of alkaline phosphatase | — | Jurij Aguiar Zdovc et al., Population pharmacokinetic-pharmacodyna…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [AguiarZdovc_2024_PAGE_TBIL](drugs/drug_elafibranor/pd_AguiarZdovc_2024_PAGE_TBIL.md) | total bilirubin ← elafibranor and GFT1007 (AUCτ,ss sum) · indirect response — drug inhibits the production of total bilirubin | — | Jurij Aguiar Zdovc et al., Population pharmacokinetic-pharmacodyna…, PAGE (2024) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=elafibranor).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCC2` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | heart | `CYP2J2` substrate | DrugBank actor |
+| metabolism | kidney | `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` substrate, `CYP3A4` inducer, `UGT1A3` substrate, `UGT1A4` substrate, `UGT1A6` inhibitor, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` inducer, `UGT1A6` inhibitor, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCC2` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB11` inhibitor, `ABCC2` inhibitor/substrate, `ABCC3` inhibitor, `ABCG2` inhibitor/substrate | DrugBank actor |
+| excretion | small intestine | `ABCC3` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: PPARA (target), PPARD (target), PPARG (target), PTGR1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +70,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:06 | 0:13 | 0/0/0 | 2/0/0 | 0/0/0 | 8,352/2,032 | einfracz / qwen3.8-27b | 3 | 0/7 | 3/0 | 0 |
+| 2026-12-07 06:06 | 0:13 | 2/0/0 | 2/0/0 | 0/0/0 | 8,352/2,032 | einfracz / qwen3.8-27b | 3 | 0/7 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 12 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -81,4 +114,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belafibranor%5D&amp;body=Drug%3A%20elafibranor%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elafibranor%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-04 14:22 UTC</sub>

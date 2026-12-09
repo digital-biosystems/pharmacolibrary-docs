@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 600 mg oral (J05AX09)",
+ "model_id": "Maraviroc_Chan2008_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.5136655
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.4291194444444445e-05,
+  "F": 0.001416,
+  "MM": 0.5136655,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0018857142857142857,
+  "VdpPerKg": 0.003957142857142858,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "k12": 4.555555555555555e-06,
+  "k21": 4.555555555555555e-06,
+  "ka": 7.694444444444445e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 10042.48496993988
+ },
+ "reference_peaks": {
+  "C_central": 1.700893994030621e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

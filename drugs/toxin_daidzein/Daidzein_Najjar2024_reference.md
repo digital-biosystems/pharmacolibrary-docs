@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> Daidzein's dermal permeability unit could not be standardized, and the model lacks any kinetic parameters.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Najjar2024_reference" status="rejected" stale="false" population="European adults (virtual population of 100); rats" measured-compound="daidzein" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Najjar A, Lange D, Géniès C, Kuehnl J, Zifle A, Jacques C et al. Development a
 
 ### Reviewer guidance
 
-**Daidzein's dermal permeability unit could not be standardized, and the model lacks any kinetic parameters.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The dermal permeability coefficient is reported in centimeters per second, a unit that could not be converted to standard SI units, leaving the parameter without a usable value. Additionally, the record contains no half-life, rate constants, volumes, or clearances to define the drug's kinetics. The available parameters describe absorption fractions and intrinsic metabolic capacity rather than time-dependent disposition. Extracted — daidzein: Kp_derm 13.5 cm/s, fu 3.15 measured using rapid equilibrium dialysis, CLint 15.4 µl/min/106 cells, fm 36.
+A reported unit could not be converted (fu and CLint), so that value has no SI equivalent. Extracted — daidzein: Kp_derm 13.5 cm/s, fu 3.15 measured using rapid equilibrium dialysis, CLint 15.4 µl/min/106 cells, fm 36.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

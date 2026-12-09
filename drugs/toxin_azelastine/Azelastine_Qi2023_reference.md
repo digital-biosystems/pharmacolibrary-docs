@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The absorption rate constant (ka) and lag time (Tlag) were defaulted because they were unreported in the source, forcing an assumed first-order absorption profile for azelastine.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Azelastine" model-id="Azelastine_Qi2023_reference" status="needs_review" stale="false" population="healthy adult male and female volunteers" measured-compound="azelastine" parameterization="apparent" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Qi W, Liu Y, Xue W, Li K, Gorski JC, Liu M et al. The Comparative Bioavailabilit
 
 ### Reviewer guidance
 
-**The absorption rate constant (ka) and lag time (Tlag) were defaulted because they were unreported in the source, forcing an assumed first-order absorption profile for azelastine.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The record lists ka and Tlag as defaulted parameters rather than values estimated from the Qi_2023 paper. Because these inputs govern the absorption phase, their absence means the simulated concentration-time profile relies on library defaults rather than evidence. The model assumes apparent extravascular dosing with F=1, but the lack of specific absorption kinetics renders the simulation unsupported by the provided data. Extracted — azelastine: CL/F 89.3 L/h, V/F 1e+03 L.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — azelastine: CL/F 89.3 L/h, V/F 1e+03 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -109,6 +109,7 @@ The record lists ka and Tlag as defaulted parameters rather than values estimate
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

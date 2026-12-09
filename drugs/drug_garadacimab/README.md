@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B06A&quot;,&quot;href&quot;:&quot;atc/B06A.md&quot;},{&quot;label&quot;:&quot;garadacimab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Garadacimab_Garcia2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Garcia_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # garadacimab
 
@@ -13,11 +14,19 @@ Garadacimab is a monoclonal antibody used to treat hereditary angioedema. It is 
 
 <small>⚠️ **Unverified** — written by `qwen3.8-27b` from general knowledge (no Wikidata entry found) and the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Garcia_2025_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> Pooled healthy volunteers and patients with hereditary angioedema due to C1-inhibitor deficiency or dysfunction (HAE-C1INH-Type1/Type2) or with normal C1 inhibitor (HAE-nC1INH, including HAE-FXII and HAE-PLG subtypes)., n = 242. [Run it in the simulator](drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper (the values present come f…</sub> | [Garcia_2025_reference](drugs/drug_garadacimab/Garadacimab_Garcia2025_reference.md) | — | 2-compartment (no model) | 1 | Garcia R et al., Population Pharmacokinetic/Pharmacodyna…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70009](https://doi.org/10.1002/psp4.70009) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_cmax</sub> | [Garcia_2025_nlmixr2lib](drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Garcia R et al., Population Pharmacokinetic/Pharmacodyna…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70009](https://doi.org/10.1002/psp4.70009) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cumhaz</sub> | [↳ nlmixr2lib_hae_attack](drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib_hae_attack.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper (the values present come f…</sub> | [↳ reference](drugs/drug_garadacimab/Garadacimab_Garcia2025_reference.md) | — | 2-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Pawaskar_2022_reference](drugs/drug_garadacimab/Garadacimab_Pawaskar2022_reference.md) | — | 1-compartment (no model) | 0 | Pawaskar D et al., Pharmacokinetic/pharmacodynamic modelin…, Clinical and translational… (2022) | [10.1111/cts.13192](https://doi.org/10.1111/cts.13192) |
 
 ## Pharmacodynamics (PD)
@@ -27,6 +36,15 @@ Garadacimab is a monoclonal antibody used to treat hereditary angioedema. It is 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Garcia_2025_FXIIa_mediated_kallikrein_activity_POB](drugs/drug_garadacimab/pd_Garcia_2025_FXIIa_mediated_kallikrein_activity_POB.md) | FXIIa-mediated kallikrein activity percent of baseline ← garadacimab · direct sigmoid Emax (Hill) effect | — | Garcia R et al., Population Pharmacokinetic/Pharmacodyna…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70009](https://doi.org/10.1002/psp4.70009) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Garcia_2025_HAE_attack](drugs/drug_garadacimab/pd_Garcia_2025_HAE_attack.md) | HAE attacks ← garadacimab · direct Emax (saturable) effect | — | Garcia R et al., Population Pharmacokinetic/Pharmacodyna…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70009](https://doi.org/10.1002/psp4.70009) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span> | [Pawaskar_2022_FXIIa](drugs/drug_garadacimab/pd_Pawaskar_2022_FXIIa.md) | FXIIa-mediated kallikrein activity ← garadacimab · target-mediated drug disposition | — | Pawaskar D et al., Pharmacokinetic/pharmacodynamic modelin…, Clinical and translational… (2022) | [10.1111/cts.13192](https://doi.org/10.1111/cts.13192) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=garadacimab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: F12 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +58,13 @@ Garadacimab is a monoclonal antibody used to treat hereditary angioedema. It is 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 01:51 | 4:45 | 0/2/0 | 3/0/0 | 0/0/0 | 71,707/14,581 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 2 |
+| 2026-10-06 01:51 | 4:45 | 2/2/0 | 3/0/0 | 0/0/0 | 71,707/14,581 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 4 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 

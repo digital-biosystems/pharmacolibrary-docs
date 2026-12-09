@@ -14,12 +14,22 @@ Gadoxetic acid is a gadolinium-based magnetic resonance imaging contrast agent u
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q15322710](https://www.wikidata.org/wiki/Q15322710), [Wikipedia](https://en.wikipedia.org/wiki/Gadoxetic_acid?oldid=1362386667) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| gadoxetic acid | parent | 681.75 | C23H30GdN3O11 | DrugBank | [131704314](https://pubchem.ncbi.nlm.nih.gov/compound/131704314) | Melillo_2023, Scotcher_2021 |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states blood, vp_remainder, is_remainder, is_…</sub> | [Melillo_2023_nlmixr2lib_rat_pbpk](drugs/drug_gadoxetic_acid/GadoxeticAcid_Melillo2023_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 | Melillo N et al., Use of In Vivo Imaging and Physiologica…, Pharmaceutics (2023) | [10.3390/pharmaceutics15030896](https://doi.org/10.3390/pharmaceutics15030896) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_gadoxetic_acid/GadoxeticAcid_Melillo2023_reference.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states blood, vp_remainder, is_remainder, is_…</sub> | [Scotcher_2021_nlmixr2lib_rat_pbpk](drugs/drug_gadoxetic_acid/GadoxeticAcid_Scotcher2021_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 | Scotcher (2021) | — |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Karlsson_2023_reference](drugs/drug_gadoxetic_acid/GadoxeticAcid_Karlsson2023_reference.md) | — | 1-compartment (no model) | 0 | Karlsson M et al., Mathematical models for biomarker calcu…, PloS one (2023) | [10.1371/journal.pone.0279168](https://doi.org/10.1371/journal.pone.0279168) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Melillo_2023_reference](drugs/drug_gadoxetic_acid/GadoxeticAcid_Melillo2023_reference.md) | — | 1-compartment (no model) | 0 | Melillo N et al., Use of In Vivo Imaging and Physiologica…, Pharmaceutics (2023) | [10.3390/pharmaceutics15030896](https://doi.org/10.3390/pharmaceutics15030896) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Simeth_2018_reference](drugs/drug_gadoxetic_acid/GadoxeticAcid_Simeth2018_reference.md) | — | 1-compartment (no model) | 0 | Simeth J et al., Quantification of liver function by lin…, NMR in biomedicine (2018) | [10.1002/nbm.3913](https://doi.org/10.1002/nbm.3913) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sourbron_2012_reference](drugs/drug_gadoxetic_acid/GadoxeticAcid_Sourbron2012_reference.md) | — | 1-compartment (no model) | 0 | Sourbron S et al., Combined quantification of liver perfus…, Radiology (2012) | [10.1148/radiol.12110337](https://doi.org/10.1148/radiol.12110337) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Truhn_2019_reference](drugs/drug_gadoxetic_acid/GadoxeticAcid_Truhn2019_reference.md) | — | 1-compartment (no model) | 0 | Truhn D et al., A New Model for MR Evaluation of Liver…, European radiology (2019) | [10.1007/s00330-018-5500-5](https://doi.org/10.1007/s00330-018-5500-5) |
@@ -29,6 +39,19 @@ Gadoxetic acid is a gadolinium-based magnetic resonance imaging contrast agent u
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 0.00).">in vitro</span> | [Beydemir_2021_PON1](drugs/drug_gadoxetic_acid/pd_Beydemir_2021_PON1.md) | PON1 activity ← gadoxetate disodium · inhibition effect | — | Beydemir Ş et al., Gadolinium-based contrast agents: in vi…, Drug and chemical toxicology (2021) | [10.1080/01480545.2019.1620266](https://doi.org/10.1080/01480545.2019.1620266) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gadoxetic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCC2` substrate | DrugBank actor |
+| metabolism | liver | `SLCO1B1` substrate, `SLCO1B3` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCC2` substrate, `ABCC4` substrate | DrugBank actor |
+| excretion | liver | `ABCC2` substrate, `ABCC3` substrate, `ABCC4` substrate | DrugBank actor |
+| excretion | small intestine | `ABCC3` substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -42,13 +65,13 @@ Gadoxetic acid is a gadolinium-based magnetic resonance imaging contrast agent u
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:15 | 2:18 | 0/5/0 | 1/0/0 | 0/0/0 | 8,104/1,121 | einfracz / qwen3.8-27b | 13 | 1/12 | 13/0 | 0 |
+| 2026-12-07 12:15 | 2:18 | 2/5/0 | 1/0/0 | 0/0/0 | 8,104/1,121 | einfracz / qwen3.8-27b | 13 | 1/12 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 55 matched, 46 returned
 - **screened:** 8  ·  **relevant:** 7
-- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Silver&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/&quot;},{&quot;label&quot;:&quot;Lee_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Silver_Khodaparast2023_reference&quot;,&quot;label&quot;:&quot;Khodaparast_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Khodaparast2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Silver_Santos2023_reference&quot;,&quot;label&quot;:&quot;Santos_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Santos2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Silver_Lee2013_reference&quot;,&quot;label&quot;:&quot;Lee_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Lee2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Silver_Lee2023_reference&quot;,&quot;label&quot;:&quot;Lee_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Lee2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Silver_Khodaparast2023_reference&quot;,&quot;label&quot;:&quot;Khodaparast_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Khodaparast2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Silver_Lee2013_reference&quot;,&quot;label&quot;:&quot;Lee_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Lee2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Silver_Lee2023_reference&quot;,&quot;label&quot;:&quot;Lee_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Lee2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Silver_Santos2023_reference&quot;,&quot;label&quot;:&quot;Santos_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_silver/Silver_Santos2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 2.37e+03, model 2.37e+03).
+> The model does not reproduce the paper's terminal half-life (paper 2.37e+03, model 2.37e+03); t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Silver" model-id="Silver_Lee2013_reference" status="needs_review" stale="false" population="Sprague-Dawley rats" measured-compound="Silver" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Lee JH, Kim YS, Song KS, Ryu HR, Sung JH, Park JD et al. Biopersistence of silve
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 2.37e+03, model 2.37e+03).**
+**The model does not reproduce the paper's terminal half-life (paper 2.37e+03, model 2.37e+03); t6_deviations.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — silver: t1/2z 98.9 days.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -112,14 +112,15 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_output_variable |  | pass | retainedFraction (measured=Silver) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | skipped |  | 2375 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 2375 | 2375 | 1 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1875 | 2375 | 1.266 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3201 | 2375 | 0.7418 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3363 | 2375 | 0.7061 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1321 | 2375 | 1.798 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1550 | 2375 | 1.532 | days→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | skipped |  | 2375 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 2375 | 2375 | 1 | reported 98.94 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1875 | 2375 | 1.266 | reported 78.14 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3201 | 2375 | 0.7418 | reported 133.37 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3363 | 2375 | 0.7061 | reported 140.12 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1321 | 2375 | 1.798 | reported 55.03 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1550 | 2375 | 1.532 | reported 64.59 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

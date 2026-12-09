@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 40 mg oral (A02BC02)",
+ "model_id": "Pantoprazole_Knebel2011_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.38337
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.778083333333334e-07,
+  "F": 1.0,
+  "MM": 0.38337,
+  "Tlag": 1598.4,
+  "VdPerKg": 1.8571428571428575e-05,
+  "VdpPerKg": 8.514285714285713e-06,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 4e-05,
+  "k12": 6.38888888888889e-08,
+  "k21": 6.38888888888889e-08,
+  "ka": 0.00036666666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4566.483052708287
+ },
+ "reference_peaks": {
+  "C_central": 0.01065449462089079
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

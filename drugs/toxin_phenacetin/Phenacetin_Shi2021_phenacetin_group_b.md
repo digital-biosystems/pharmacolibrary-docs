@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Phenacetin&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/&quot;},{&quot;label&quot;:&quot;Shi_2021 \u00b7 phenacetin_group_b&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phenacetin_Xu2013_control&quot;,&quot;label&quot;:&quot;Xu_2013_control&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_control.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Xu2013_multiple_dose&quot;,&quot;label&quot;:&quot;Xu_2013_multiple_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_multiple_dose.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_a&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_b&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_c&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_c&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_a&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_b&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_c&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_c&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Xu2013_control&quot;,&quot;label&quot;:&quot;Xu_2013_control&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_control.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Xu2013_multiple_dose&quot;,&quot;label&quot;:&quot;Xu_2013_multiple_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_multiple_dose.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Phenacetin AUC values were excluded because the reported unit of µg/h*L does not match the standard area-under-the-curve dimension.
 
 <div class="pk-model-meta" hidden drug="Phenacetin" model-id="Phenacetin_Shi2021_phenacetin_group_b" status="needs_review" stale="false" population="rats" measured-compound="Phenacetin" parameterization="apparent" topology="1C"></div>
 
@@ -60,9 +60,13 @@ Shi Y, Meng D, Wang S, Geng P, Xu T, Zhou Q et al. Effects of Avitinib on CYP450
 
 ### Reviewer guidance
 
+**Phenacetin AUC values were excluded because the reported unit of µg/h*L does not match the standard area-under-the-curve dimension.**
+
+The record lists AUC(0-t) as 5368.77 µg/h*L and AUC(0-∞) as 5381.64 µg/h*L. These units are dimensionally inconsistent with the pharmacokinetic parameter AUC, which should represent concentration integrated over time. The mismatch prevented the values from being accepted as valid area-under-the-curve measurements. Extracted — phenacetin: MRT 1.69 h, t1/2z 0.86 h, tmax 0.58 h, V/F 2.59 L/kg, CL/F 2.02 L/h/kg/, Cmax 2.19e+03 μg/L.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

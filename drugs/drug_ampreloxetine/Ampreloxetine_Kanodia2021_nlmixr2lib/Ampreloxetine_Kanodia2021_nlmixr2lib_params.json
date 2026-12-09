@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ampreloxetine_Kanodia2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.32134300000000005
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.3111111111111113e-05,
+  "F": 1.0,
+  "MM": 0.32134300000000005,
+  "Tlag": 6264.0,
+  "VdPerKg": 0.029142857142857144,
+  "VdpPerKg": 0.0050999999999999995,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.277777777777778e-06,
+  "k21": 4.277777777777778e-06,
+  "ka": 5.555555555555556e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 47268.9378757515
+ },
+ "reference_peaks": {
+  "C_central": 3.523983886351911e-05
+ },
+ "stop_time": 604800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

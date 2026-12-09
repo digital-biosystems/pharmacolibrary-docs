@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Islatravir&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Islatravir_Kinsale2024_nlmixr2lib_rat&quot;,&quot;label&quot;:&quot;Kinsale_2024_nlmixr2lib_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Islatravir
 
@@ -20,17 +21,26 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| islatravir | parent | 293.258 | C12H12FN5O3 | DrugBank | — | Kinsale_2024, Oliveira_2026 |
+| islatravir | parent | 293.258 | C12H12FN5O3 | DrugBank | — | Kim_2024, Kinsale_2024, Oliveira_2026 |
+
+## Start here
+
+> **Kinsale_2024_nlmixr2lib_rat** — <span class="pk-badge pk-badge--green">Reproduces paper</span> healthy adult female rats, n = 72. [Run it in the simulator](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md?tab=Simulation) · [record](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kinsale_2024_first_order_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_first_order_r2.md) | — | 1-compartment (no model) | 0 | Kinsale TS et al., Pharmacokinetic Modeling to Guide Precl…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020201](https://doi.org/10.3390/pharmaceutics16020201) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kinsale_2024_nlmixr2lib_rat](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md) | ▶ model + simulator | 2-compartment, oral | 5 | Kinsale TS et al., Pharmacokinetic Modeling to Guide Precl…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020201](https://doi.org/10.3390/pharmaceutics16020201) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ first_order_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_first_order_r2.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ higuchi_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_higuchi_r2.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ ritger_peppas_b_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_ritger_peppas_b_r2.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ zero_order_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_zero_order_r2.md) | — | 1-compartment (no model) | 0 |  |  |
-| <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Oliveira_2026_reference](drugs/drug_islatravir/Islatravir_Oliveira2026_reference.md) | — | 1-compartment (no model) | 3 | Oliveira D et al., Harnessing Pharmacokinetic Modeling to…, Pharmaceutics (2026) | [10.3390/pharmaceutics18050522](https://doi.org/10.3390/pharmaceutics18050522) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states implant, sc, pbmc_isltp, tcell_uninfec…</sub> | [Kim_2024_nlmixr2lib](drugs/drug_islatravir/Islatravir_Kim2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kim (2024) | — |
+| <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Oliveira_2026_nlmixr2lib_rabbit](drugs/drug_islatravir/Islatravir_Oliveira2026_nlmixr2lib_rabbit.md) | — | nonlinear / manual (no model) | 0 | Oliveira D et al., Harnessing Pharmacokinetic Modeling to…, Pharmaceutics (2026) | [10.3390/pharmaceutics18050522](https://doi.org/10.3390/pharmaceutics18050522) |
+| <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_islatravir/Islatravir_Oliveira2026_reference.md) | — | 1-compartment (no model) | 3 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -51,13 +61,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:28 | 0:00 | 0/5/0 | 2/0/0 | 0/0/0 | 1,400/79 | einfracz / qwen3.8-27b | 13 | 1/11 | 13/0 | 0 |
+| 2026-12-07 06:28 | 0:00 | 3/5/0 | 2/0/0 | 0/0/0 | 1,400/79 | einfracz / qwen3.8-27b | 13 | 1/11 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 44 matched, 34 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

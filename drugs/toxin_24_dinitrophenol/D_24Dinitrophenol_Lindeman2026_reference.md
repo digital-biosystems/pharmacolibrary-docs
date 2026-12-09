@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The 2,4-dinitrophenol model terminal half-life is 26 h, not the paper's 16.7 h.
+> The model does not reproduce the paper's terminal half-life (paper 26, model 26); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="2,4-Dinitrophenol" model-id="D_24Dinitrophenol_Lindeman2026_reference" status="needs_review" stale="false" population="adults (2 cases)" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,13 +53,13 @@ Lindeman E, Sommer T, Leffler M, Sekine S, Elmér E, Sjövall F et al. Runaway u
 
 ### Reviewer guidance
 
-**The 2,4-dinitrophenol model terminal half-life is 26 h, not the paper's 16.7 h.**
+**The model does not reproduce the paper's terminal half-life (paper 26, model 26); x1_cross_check.**
 
-The model's simulated terminal half-life of 26 h differs from the expected 16.7 h by a ratio of 1.5568. A second reader disagrees with the 26 h value and the primary analyte assignment. The single-pool structure lacks volume, preventing concentration output. Extracted — 2: t1/2z 26 h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is 24 dinitrophenol's own; they describe 2. Extracted — 2: t1/2z 26 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 2, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

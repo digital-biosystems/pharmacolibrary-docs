@@ -17,8 +17,11 @@ Somatropin is a pituitary hormone used to treat growth disorders, Turner syndrom
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states igf1</sub> | [Papathanasiou_2021_nlmixr2lib](drugs/drug_somatropin/Somatropin_Papathanasiou2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Papathanasiou T et al., Population Pharmacokinetics and Pharmac…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01011-3](https://doi.org/10.1007/s40262-021-01011-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_somatropin/Somatropin_Papathanasiou2021_reference.md) | — | general linear (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, depot2, transit2, igf1</sub> | [Thorsted_2016_nlmixr2lib](drugs/drug_somatropin/Somatropin_Thorsted2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Thorsted A et al., Translational mixed-effects PKPD modell…, British journal of pharmaco… (2016) | [10.1111/bph.13473](https://doi.org/10.1111/bph.13473) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, transit1, effect1, effect2, ef…</sub> | [↳ nlmixr2lib_rat](drugs/drug_somatropin/Somatropin_Thorsted2016_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [González-Sales_2015_reference](drugs/drug_somatropin/Somatropin_GonzlezSales2015_reference.md) | — | 1-compartment (no model) | 0 | González-Sales M et al., Population pharmacokinetic analysis of…, Clinical pharmacokinetics (2015) | [10.1007/s40262-014-0202-x](https://doi.org/10.1007/s40262-014-0202-x) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Papathanasiou_2021_reference](drugs/drug_somatropin/Somatropin_Papathanasiou2021_reference.md) | — | general linear (no model) | 0 | Papathanasiou T et al., Population Pharmacokinetics and Pharmac…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01011-3](https://doi.org/10.1007/s40262-021-01011-3) |
 
 ## Pharmacodynamics (PD)
 
@@ -26,6 +29,22 @@ Somatropin is a pituitary hormone used to treat growth disorders, Turner syndrom
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Thorsted_2016_IGF_1](drugs/drug_somatropin/pd_Thorsted_2016_IGF_1.md) | insulin-like growth factor 1 (IGF-1) ← recombinant human growth hormone · indirect response — drug stimulates the production of insulin-like growth factor 1 (IGF-1) | — | Thorsted A et al., Translational mixed-effects PKPD modell…, British journal of pharmaco… (2016) | [10.1111/bph.13473](https://doi.org/10.1111/bph.13473) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Thorsted_2016_bodyweight_gain](drugs/drug_somatropin/pd_Thorsted_2016_bodyweight_gain.md) | bodyweight gain ← insulin-like growth factor 1 · direct linear effect | — | Thorsted A et al., Translational mixed-effects PKPD modell…, British journal of pharmaco… (2016) | [10.1111/bph.13473](https://doi.org/10.1111/bph.13473) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=somatropin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer, `CYP2C19` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: GHR (target), PRLR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,25 +58,14 @@ Somatropin is a pituitary hormone used to treat growth disorders, Turner syndrom
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:25 | 3:19 | 0/2/0 | 0/2/0 | 0/0/0 | 207,936/13,484 | einfracz / qwen3.8-27b | 7 | 1/6 | 6/1 | 0 |
+| 2026-12-08 02:54 | 0:00 | 3/2/0 | 0/2/0 | 0/0/0 | 1,357/77 | einfracz / qwen3.8-27b | 7 | 1/6 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 243 matched, 20 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Cheng_2022.pdf` | Cheng R et al., Population pharmacokinetic/pharmacodyna…, European journal of pharmac… (2022) | popPK | 9 | [10.1016/j.ejps.2022.106304](https://doi.org/10.1016/j.ejps.2022.106304) | [36209987](https://pubmed.ncbi.nlm.nih.gov/36209987) | The paper is a population PK/PD study of PEG-rhGH (somatropin conjugate) in humans, but the specific numeric parameter values are not explicitly listed in the provided abstract text and are likely in the full results tables or supplementary material. |
-| `Thorsted_2016.pdf` | Thorsted A et al., Translational mixed-effects PKPD modell…, British journal of pharmaco… (2016) | popPK | 9 | [10.1111/bph.13473](https://doi.org/10.1111/bph.13473) | [26921845](https://pubmed.ncbi.nlm.nih.gov/26921845) | The study develops a quantitative PK model for rhGH (a somatropin analog) in rats and humans, but the evidence text lacks specific numeric parameter values for clearance or volume. |
-
-<sub>queue written 2026-10-07 09:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -66,6 +74,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Albin_2012 | irrelevant | 0 | 0 | The study analyzes estradiol levels and pubertal growth, not the pharmacokinetics of somatropin. |
 | popPK | Cheng_2022 | relevant | 9 | 3 | The paper is a population PK/PD study of PEG-rhGH (somatropin conjugate) in humans, but the specific numeric parameter values are not explicitly listed in the provided abstract text and are likely in the full results tables or supplementary material. |
 | popPK | Denson_2008 | irrelevant | 2 | 0 | The paper is a review of growth hormone therapy and does not contain original quantitative pharmacokinetic parameter values. |
+| popPK | Dubois_2011_PAGE_3 | irrelevant | 4 | 0 | The paper uses somatropin as a methodological example for bioequivalence testing but does not report the specific numeric PK parameter values (CL, V, ka) for somatropin in the provided evidence. |
 | popPK | Dubois_2012 | irrelevant | 1 | 0 | The paper describes a methodological analysis of a somatropin trial but the provided evidence contains no specific numeric parameter values (e.g., CL, V, ka). |
 | popPK | González-Sales_2015_2 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics and pharmacodynamics of tesamorelin, not somatropin. |
 | popPK | He_2025 | relevant | 7 | 4 | The paper reports a population PK model for YPEG-rhGH (a PEGylated growth hormone derivative) in humans, but it is a modified product rather than native somatropin, and key numeric parameter values are referenced in Table 3 which is not fully provided in the evidence. |

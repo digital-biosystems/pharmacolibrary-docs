@@ -17,7 +17,7 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2026_PAGE_RO](drugs/drug_ever001/pd_Li_2026_PAGE_RO.md) | plasma BTK RO ← EVER001 · direct Emax (saturable) effect | — | Min Li et al., Integrated Pharmacokinetics–Receptor Oc…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Li_2026_PAGE_RO](drugs/drug_ever001/pd_Li_2026_PAGE_RO.md) | plasma BTK RO ← EVER001 · direct Emax (saturable) effect | — | Min Li et al., Integrated Pharmacokinetics–Receptor Oc…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -23,7 +23,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:18 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,184/86 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 21:58 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,098/81 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -38,15 +38,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Germani_2014_ACoP.pdf` | Massimiliano Germani et al., A Physiologically-Based Pharmacokinetic… (2014) | popPK | 10 |  |  | The paper describes a PBPK model for ALX-0171 in humans and animals, but the abstract contains no numeric parameter values (CL, V, etc.), which are likely in the full text or supplementary materials not fully provided here. |
+| `Ottevaere_2014_PAGE.pdf` | Ingrid Ottevaere et al., Population pharmacokinetics of ALX-0171…, PAGE (2014) | popPK | 10 |  |  | The paper describes a population PK study for ALX-0171 with a bi-compartmental model, but the specific numeric parameter values (CL, V, Q, ka) are not listed in the provided abstract text. |
 
-<sub>queue written 2026-12-07 19:18 UTC</sub>
+<sub>queue written 2026-12-07 21:58 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Germani_2014_ACoP | relevant | 10 | 1 | The paper describes a PBPK model for ALX-0171 in humans and animals, but the abstract contains no numeric parameter values (CL, V, etc.), which are likely in the full text or supplementary materials not fully provided here. |
+| popPK | Ottevaere_2014_PAGE | relevant | 10 | 2 | The paper describes a population PK study for ALX-0171 with a bi-compartmental model, but the specific numeric parameter values (CL, V, Q, ka) are not listed in the provided abstract text. |
 
 
 </details>

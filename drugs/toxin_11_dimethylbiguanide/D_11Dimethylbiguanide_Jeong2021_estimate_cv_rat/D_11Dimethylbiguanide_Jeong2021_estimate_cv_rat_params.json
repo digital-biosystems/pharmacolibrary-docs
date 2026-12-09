@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 2000 mg oral (A10BA02)",
  "model_id": "D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat",
  "molar_masses": {
-  "central.C": 0.129167
+  "C_central": 0.129167
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 9.683333333333332e-08,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 50205.86465374656
+  "C_central": 50205.86465374656
  },
  "reference_peaks": {
-  "central.C": 0.03163890739788521
+  "C_central": 0.03163890739788521
  },
  "stop_time": 1468800.0,
  "template": "PK_1C_enteral",

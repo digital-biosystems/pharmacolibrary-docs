@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;fluticasone propionate&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/&quot;},{&quot;label&quot;:&quot;Wen_2024_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_1500ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_300ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_750ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="fluticasone propionate" model-id="FluticasonePropionate_Wen2024_reference" status="rejected" stale="false" population="healthy adults" measured-compound="fluticasone_propionate" parameterization="mechanistic" topology="1C"></div>
 
@@ -43,9 +44,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluticasone_propionate, the second reading fluticasone propionate; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 

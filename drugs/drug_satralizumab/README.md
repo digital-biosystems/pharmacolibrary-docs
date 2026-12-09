@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;satralizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Satralizumab_Gibiansky2021_reference&quot;,&quot;label&quot;:&quot;Gibiansky_2021_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_satralizumab/Satralizumab_Gibiansky2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # satralizumab
 
@@ -13,11 +14,26 @@ Satralizumab is a humanized monoclonal antibody used to treat neuromyelitis opti
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q58218746](https://www.wikidata.org/wiki/Q58218746), [Wikipedia](https://en.wikipedia.org/wiki/Satralizumab?oldid=1384990108) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Gibiansky_2021_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> NMOSD patients and healthy volunteers. [Run it in the simulator](drugs/drug_satralizumab/Satralizumab_Gibiansky2021_reference.md?tab=Simulation) · [record](drugs/drug_satralizumab/Satralizumab_Gibiansky2021_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gibiansky_2021_PAGE_reference](drugs/drug_satralizumab/Satralizumab_Gibiansky2021_reference.md) | — | 2-compartment (no model) | 7 | Leonid Gibiansky et al., Population pharmacokinetic analysis of…, PAGE (2021) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Gibiansky_2021_PAGE_reference](drugs/drug_satralizumab/Satralizumab_Gibiansky2021_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 | Leonid Gibiansky et al., Population pharmacokinetic analysis of…, PAGE (2021) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=satralizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL6R (antibody), IL6R (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

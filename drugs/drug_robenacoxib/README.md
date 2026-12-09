@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;robenacoxib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Robenacoxib_Pelligand2015_reference&quot;,&quot;label&quot;:&quot;Pelligand_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # robenacoxib
 
@@ -22,11 +23,17 @@
 |---|---|---|---|---|---|---|
 | robenacoxib | parent | 327.279 | C16H13F4NO2 | DrugBank | — | Pelligand_2015_PAGE, Pelligand_2016 |
 
+## Start here
+
+> **Pelligand_2015_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> cats. [Run it in the simulator](drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md?tab=Simulation) · [record](drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="cat" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span> | [Pelligand_2015_PAGE_reference](drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md) | — | 1-compartment (no model) | 5 | L. Pelligand et al., Modeling of pharmacokinetic data using…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="cat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span> | [Pelligand_2015_PAGE_reference](drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | L. Pelligand et al., Modeling of pharmacokinetic data using…, PAGE (2015) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Pelligand_2016_nlmixr2lib_cat](drugs/drug_robenacoxib/Robenacoxib_Pelligand2016_nlmixr2lib_cat.md) | — | nonlinear / manual (no model) | 0 | Pelligand (2016) | — |
 
 <details class="legend">

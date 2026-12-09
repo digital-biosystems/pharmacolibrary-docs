@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Azacitidine&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/&quot;},{&quot;label&quot;:&quot;Kuehl_2020 \u00b7 lung&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azacitidine_Petrusha1988_reference&quot;,&quot;label&quot;:&quot;Petrusha_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Petrusha1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_lung&quot;,&quot;label&quot;:&quot;Kuehl_2020_lung&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_lung.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_plasma&quot;,&quot;label&quot;:&quot;Kuehl_2020_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Laille2015_reference&quot;,&quot;label&quot;:&quot;Laille_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Laille2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_lung&quot;,&quot;label&quot;:&quot;Kuehl_2020_lung&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_lung.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_plasma&quot;,&quot;label&quot;:&quot;Kuehl_2020_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Laille2015_reference&quot;,&quot;label&quot;:&quot;Laille_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Laille2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Petrusha1988_reference&quot;,&quot;label&quot;:&quot;Petrusha_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Petrusha1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life.
+> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life (+1 more).
 
 <div class="pk-model-meta" hidden drug="Azacitidine" model-id="Azacitidine_Kuehl2020_lung" status="needs_review" stale="false" population="Rats (orthotopic rat lung cancer model)" measured-compound="5-Azacytidine" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Kuehl PJ, Tellez CS, Grimes MJ, March TH, Tessema M, Revelli DA et al. 5-Azacyti
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life.**
+**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's terminal half-life (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — azacitidine: tmax 124 min, t1/2z 4 h, CL 31 L/h, V 76 L.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -127,16 +127,17 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=5-Azacytidine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9973 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9973 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9973 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9973 |  | non-numeric value |
-| T1_cmax | reference | skipped |  | 0.9973 |  | non-numeric value |
-| T1_cmax | reference | fail | 0.001032 | 0.9973 | 966.4 | ng/ml→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped |  | 4 |  | non-numeric value |
-| T1_t_half_terminal | reference | pass | 4 | 4 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1 | 4 | 4 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9973 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9973 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9973 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9973 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.9973 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 0.001032 | 0.9973 | 966.4 | reported 1032.0 ng/ml→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | skipped |  | 4 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 4 | 4 | 1 | reported 4.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1 | 4 | 4 | reported 1.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

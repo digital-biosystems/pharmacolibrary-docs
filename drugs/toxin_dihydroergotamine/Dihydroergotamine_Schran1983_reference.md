@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Dihydroergotamine's t1/2β lacks a value, and its t1/2z uses a midpoint from an abstract range rather than a fitted parameter.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Schran1983_reference" status="needs_review" stale="false" population="unknown" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,11 +50,11 @@ Schran HF, Bitz DW, DiSerio FJ, Hirsh J. The pharmacokinetics and bioavailabilit
 
 ### Reviewer guidance
 
-**Dihydroergotamine's t1/2β lacks a value, and its t1/2z uses a midpoint from an abstract range rather than a fitted parameter.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The terminal elimination half-life (t1/2β) has no value assigned. The t1/2z is recorded as 4.5 hours, representing the midpoint of a range reported in the abstract. Because the model was constructed from abstract summary statistics rather than a full fitted model, these parameters remain insufficient for publication. Extracted — dihydroergotamine: t1/2α 1 h, t1/2z 4.5 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydroergotamine: t1/2α 1 h, t1/2z 4.5 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -123,13 +123,13 @@ The terminal elimination half-life (t1/2β) has no value assigned. The t1/2z is 
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_modelica.zip" download>Dihydroergotamine_Schran1983_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_modelica.zip" download>Dihydroergotamine_Schran1983_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_fmi.zip" download>Dihydroergotamine_Schran1983_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_matlab.zip" download>Dihydroergotamine_Schran1983_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_matlab.zip" download>Dihydroergotamine_Schran1983_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_sbml.zip" download>Dihydroergotamine_Schran1983_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_cellml.zip" download>Dihydroergotamine_Schran1983_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_sbml.zip" download>Dihydroergotamine_Schran1983_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_cellml.zip" download>Dihydroergotamine_Schran1983_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Schran1983_reference/Dihydroergotamine_Schran1983_reference_nlmixr2.zip" download>Dihydroergotamine_Schran1983_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

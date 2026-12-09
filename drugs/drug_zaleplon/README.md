@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;zaleplon&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zaleplon_Izat2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Izat_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zaleplon/Zaleplon_Izat2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # zaleplon
 
@@ -20,13 +21,34 @@ Zaleplon is a nonbenzodiazepine hypnotic and sedative from the pyrazolopyrimidin
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| zaleplon | parent | 305.334 | C17H15N5O | DrugBank | [5719](https://pubchem.ncbi.nlm.nih.gov/compound/5719) | Drover_2000 |
+| zaleplon | parent | 305.334 | C17H15N5O | DrugBank | [5719](https://pubchem.ncbi.nlm.nih.gov/compound/5719) | Drover_2000, Izat_2025 |
+
+## Start here
+
+> **Izat_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adult volunteers., n = 10. [Run it in the simulator](drugs/drug_zaleplon/Zaleplon_Izat2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_zaleplon/Zaleplon_Izat2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Izat_2025_nlmixr2lib](drugs/drug_zaleplon/Zaleplon_Izat2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Izat N et al., Establishing a physiologically based ph…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13255](https://doi.org/10.1002/psp4.13255) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Drover_2000_reference](drugs/drug_zaleplon/Zaleplon_Drover2000_reference.md) | — | 1-compartment (no model) | 0 | Drover D et al., Pharmacokinetics, pharmacodynamics, and…, Clinical therapeutics (2000) | [10.1016/s0149-2918(00)83043-x](https://doi.org/10.1016/s0149-2918(00)83043-x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=zaleplon).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `AOX1` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: GABRA1 (potentiator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +62,13 @@ Zaleplon is a nonbenzodiazepine hypnotic and sedative from the pyrazolopyrimidin
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:04 | 0:03 | 0/1/0 | 0/0/0 | 0/0/0 | 4,734/187 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-11-24 06:04 | 0:03 | 1/1/0 | 0/0/0 | 0/0/0 | 4,734/187 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 19 matched, 19 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

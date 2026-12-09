@@ -20,12 +20,14 @@ Fluoxetine is a selective serotonin reuptake inhibitor antidepressant used to tr
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| fluoxetine | parent | 309.326 | C17H18F3NO | DrugBank | [3386](https://pubchem.ncbi.nlm.nih.gov/compound/3386) | Han_2025 |
 | norfluoxetine | metabolite | — (mass units only) | — | — | — | — |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_norfluox</sub> | [Han_2025_nlmixr2lib](drugs/drug_fluoxetine/Fluoxetine_Han2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Han (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wilens_2002_reference](drugs/drug_fluoxetine/Fluoxetine_Wilens2002_reference.md) | — | parent + metabolite (no model) | 0 | Wilens TE et al., Fluoxetine pharmacokinetics in pediatri…, Journal of clinical psychop… (2002) | [10.1097/00004714-200212000-00006](https://doi.org/10.1097/00004714-200212000-00006) |
 | <span class="pk-rf" hidden data-species="other organism" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other organism</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [van_2024_reference](drugs/drug_fluoxetine/Fluoxetine_van2024_reference.md) | — | parent + metabolite (no model) | 0 | van der Most MA et al., Toxicokinetics of the Antidepressant Fl…, Environmental science & tec… (2024) | [10.1021/acs.est.3c07744](https://doi.org/10.1021/acs.est.3c07744) |
 
@@ -36,8 +38,32 @@ Fluoxetine is a selective serotonin reuptake inhibitor antidepressant used to tr
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kecskeméti_2005_peak_Ba2_current](drugs/drug_fluoxetine/pd_Kecskem_ti_2005_peak_Ba2_current.md) | peak Ba2+ current biomarker turnover ← fluoxetine | — | Kecskeméti V et al., Norfluoxetine and fluoxetine have simil…, Brain research bulletin (2005) | [10.1016/j.brainresbull.2005.06.027](https://doi.org/10.1016/j.brainresbull.2005.06.027) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Maringwa_2025_HAMD_change](drugs/drug_fluoxetine/pd_Maringwa_2025_HAMD_change.md) | Change from baseline in the Hamilton Depression Rating (HAMD) scale ← fluoxetine · direct linear effect | — | Maringwa J et al., Partial Residual Plots as an Integrated…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3418](https://doi.org/10.1002/cpt.3418) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Vieira-Coelho_2023_K_currents](drugs/drug_fluoxetine/pd_Vieira_Coelho_2023_K_currents.md) | K+ currents in OK cells ← fluoxetine · direct Emax (saturable) effect | — | Vieira-Coelho MA et al., Inhibition of kidney potassium channels…, Fundamental & clinical phar… (2023) | [10.1111/fcp.12833](https://doi.org/10.1111/fcp.12833) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Vieira-Coelho_2023_urinary_K](drugs/drug_fluoxetine/pd_Vieira_Coelho_2023_urinary_K.md) | urinary K+ ← fluoxetine · direct Emax (saturable) effect | — | Vieira-Coelho MA et al., Inhibition of kidney potassium channels…, Fundamental & clinical phar… (2023) | [10.1111/fcp.12833](https://doi.org/10.1111/fcp.12833) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Wojtovich_2010_mKATP](drugs/drug_fluoxetine/pd_Wojtovich_2010_mKATP.md) | mKATP channel activity ← fluoxetine · direct sigmoid Emax (Hill) effect | — | Wojtovich AP et al., A novel mitochondrial K(ATP) channel as…, Circulation research (2010) | [10.1161/CIRCRESAHA.109.215400](https://doi.org/10.1161/CIRCRESAHA.109.215400) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Vieira-Coelho_2023_urinary_K](drugs/drug_fluoxetine/pd_Vieira_Coelho_2023_urinary_K.md) | urinary K+ ← fluoxetine · direct Emax (saturable) effect | — | Vieira-Coelho MA et al., Inhibition of kidney potassium channels…, Fundamental & clinical phar… (2023) | [10.1111/fcp.12833](https://doi.org/10.1111/fcp.12833) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fluoxetine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor/substrate, `CYP2B6` substrate, `CYP2C19` inhibitor/substrate, `CYP2C9` inhibitor/substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRNA2 (target), CHRNA3 (target), CHRNB4 (target), CKS1B (inhibitor), CYP2B (inducer), HTR2C (target), KCNH2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,13 +77,13 @@ Fluoxetine is a selective serotonin reuptake inhibitor antidepressant used to tr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:41 | 0:01 | 0/2/0 | 5/0/0 | 0/0/0 | 2,900/32 | einfracz / qwen3.8-27b | 18 | 1/6 | 7/0 | 0 |
+| 2026-12-08 08:10 | 0:00 | 1/2/0 | 5/0/0 | 0/0/0 | 1,097/73 | einfracz / qwen3.8-27b | 18 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 178 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -66,9 +92,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chetty_2018_PAGE.pdf` | Manoranjenni Chetty et al., Antidepressants, anxiolytics and statin…, PAGE (2018) | popPK | 6 |  |  | The study reports a PBPK simulation for fluoxetine providing a predicted/observed ratio for clearance/exposure (1.3) but lacks absolute quantitative parameter values like CL or V. |
+| `Reith_2003_PAGE.pdf` | D.M. Reith et al., Comparison of NONMEM with the Two-Stage…, PAGE (2003) | popPK | 9 |  |  | The study reports a population PK model for fluoxetine in humans, but specific numeric parameter values (Ka, Ke) are described as being similar across methods without being explicitly listed in the provided evidence text. |
 
-<sub>queue written 2026-12-07 16:16 UTC</sub>
+<sub>queue written 2026-12-08 08:10 UTC</sub>
 
 ## Screened and excluded
 
@@ -100,6 +126,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Maringwa_2025 | not_relevant | 0 | 0 | The paper analyzes a Model-Based Meta-Analysis of antidepressant efficacy using HAMD scores and does not report any pharmacogenomic or genetic effects on pharmacokinetics or pharmacodynamics. |
 | popPK | Nakagawa_2011 | irrelevant | 0 | 0 | The paper is a statistical methodology review for neuroscientists and does not contain any pharmacokinetic data or parameters for fluoxetine. |
 | PGx | Nakagawa_2011 | not_relevant | 0 | 0 | The paper is a statistical methodology review for neuroscience and contains no data regarding fluoxetine pharmacokinetics, pharmacodynamics, or genetic variants. |
+| popPK | Reith_2003_PAGE | relevant | 9 | 2 | The study reports a population PK model for fluoxetine in humans, but specific numeric parameter values (Ka, Ke) are described as being similar across methods without being explicitly listed in the provided evidence text. |
 | popPK | Vieira-Coelho_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacological effect of fluoxetine on kidney potassium channels and renal excretion, not on population pharmacokinetic parameters such as clearance, volume of distribution, or half-life. |
 | PGx | Vieira-Coelho_2023 | not_relevant | 0 | 0 | The study investigates the pharmacodynamic effects of fluoxetine on renal potassium excretion in rats but does not involve any genetic variants, genotypes, or pharmacogenomic data. |
 | popPK | Vlase_2006 | irrelevant | 1 | 0 | The study reports pharmacokinetic parameters for the probe drug metoclopramide, while fluoxetine serves only as the interacting co-administered agent with no PK parameters reported for it. |

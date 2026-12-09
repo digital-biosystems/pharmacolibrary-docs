@@ -42,7 +42,7 @@ Cobimetinib is a MEK inhibitor used to treat melanoma and histiocytic neoplasms.
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [Duong_2026_model_h_h](drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_h_h.md) | ▶ model + simulator | 1-compartment, oral | 3 | Duong NH et al., Cellular Heterogeneity in Drug Uptake A…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70282](https://doi.org/10.1002/psp4.70282) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [↳ model_pk_h](drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_pk_h.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [↳ model_pkpd_h](drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_pkpd_h.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states int_tumor, cumhaz</sub> | [↳ nlmixr2lib](drugs/drug_cobimetinib/Cobimetinib_Duong2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states int_tumor, cumhaz</sub> | [↳ nlmixr2lib](drugs/drug_cobimetinib/Cobimetinib_Duong2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Han_2015_reference](drugs/drug_cobimetinib/Cobimetinib_Han2015_reference.md) | — | 1-compartment (no model) | 0 | Han K et al., Population pharmacokinetics and dosing…, Cancer chemotherapy and pha… (2015) | [10.1007/s00280-015-2862-0](https://doi.org/10.1007/s00280-015-2862-0) |
 
 ## Pharmacodynamics (PD)
@@ -93,7 +93,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 1
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

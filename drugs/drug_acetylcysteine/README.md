@@ -41,6 +41,19 @@ Acetylcysteine is a mucolytic agent used to treat paracetamol overdose and respi
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Chamorro_2023_O2_production](drugs/drug_acetylcysteine/pd_Chamorro_2023_O2_production.md) | Superoxide production ← N-acetylcysteine · direct sigmoid Emax (Hill) effect | — | Chamorro B et al., Neuroprotective and Antioxidant Propert…, Antioxidants (Basel, Switze… (2023) | [10.3390/antiox12071364](https://doi.org/10.3390/antiox12071364) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Owens_2015_INR](drugs/drug_acetylcysteine/pd_Owens_2015_INR.md) | international normalized ratio ← N-acetylcysteine · direct Emax (saturable) effect | — | Owens KH et al., Population pharmacokinetic-pharmacodyna…, Clinical and experimental p… (2015) | [10.1111/1440-1681.12327](https://doi.org/10.1111/1440-1681.12327) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=acetylcysteine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `SLCO1B1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A6` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACY1 (substrate), CHUK (inhibitor), GRIN1 (activator), GRIN2A (activator), GRIN2B (activator), GRIN2D (activator), GRIN3A (activator), GSS (stimulator), IKBKB (inhibitor), NAPQI (N-acetyl-p-benzoquinone imine) (reducer), SLC7A11 (activator).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -53,7 +66,7 @@ Acetylcysteine is a mucolytic agent used to treat paracetamol overdose and respi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:22 | 0:14 | 0/4/0 | 5/0/0 | 0/0/0 | 1,438/82 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-08 01:57 | 0:00 | 0/4/0 | 5/0/0 | 0/0/0 | 1,209/82 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
@@ -61,16 +74,6 @@ Acetylcysteine is a mucolytic agent used to treat paracetamol overdose and respi
 - **screened:** 4  ·  **relevant:** 4
 - **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Oosterholt_2019_PAGE.pdf` | Sean Oosterholt et al., Model-based optimisation of N-acetylcys…, PAGE (2019) | popPK | 5 |  |  | The paper describes a population PK model for N-acetylcysteine, but the specific quantitative parameter estimates (CL, V, etc.) are not present in the provided evidence, only general results like slope correlations and patient clinical data are listed. |
-
-<sub>queue written 2026-12-07 13:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,6 +83,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Buur_2013 | relevant | 10 | 4 | Study reports PK parameters for NAC in cats (t1/2, F, model), but specific clearance/volume values are not explicitly listed in the provided abstract text, though they are implied to be present in the full study. |
 | popPK | Chamorro_2023 | irrelevant | 0 | 0 | The paper is an in vitro pharmacodynamics study comparing neuroprotective and antioxidant effects (EC50, cell viability), and N-acetylcysteine is used only as a positive control, with no pharmacokinetic parameters reported. |
 | popPK | Chiew_2016 | irrelevant | 2 | 0 | The paper is a review/simulation study that uses a *published* PK model but does not report original quantitative PK parameter values for acetylcysteine itself. |
+| popPK | Coulter_2011_PAGE | irrelevant | 4 | 0 | The paper uses a previously published population PK model of N-acetylcysteine for dosing simulations but does not report original quantitative disposition parameters (CL, V, etc.) in the text or provide the numeric model values from the cited reference. |
 | popPK | DeLouise_2023 | irrelevant | 0 | 0 | The paper is an in vitro radioprotection screening study using a tissue chip model; N-acetylcysteine is used only as a comparative agent for biological efficacy, with no pharmacokinetic parameters reported. |
 | popPK | Figueroa_2021 | irrelevant | 0 | 0 | The study focuses on the mechanism of action of zinc pyrithione on VRAC channels, and acetylcysteine is used only as a ROS scavenger comparator without any pharmacokinetic analysis or quantitative disposition parameters. |
 | popPK | García-Alvarado_2019 | irrelevant | 0 | 0 | The study focuses on the neurotoxic mechanisms of otilonium and pinaverium in rat neurons, using N-acetylcysteine only as a non-protective antioxidant control, and contains no pharmacokinetic data. |

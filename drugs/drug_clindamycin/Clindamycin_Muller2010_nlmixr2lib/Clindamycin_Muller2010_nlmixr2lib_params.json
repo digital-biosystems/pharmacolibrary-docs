@@ -1,0 +1,36 @@
+{
+ "dose_source": "WHO ATC DDD 1800 mg parenteral (J01FF01)",
+ "model_id": "Clindamycin_Muller2010_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.42498
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.777777777777778e-06,
+  "F": 1.0,
+  "MM": 0.42498,
+  "VdPerKg": 0.00017714285714285716,
+  "Vdp2PerKg": 0.08928571428571429,
+  "VdpPerKg": 0.0007457142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0018,
+  "k12": 3.805555555555556e-05,
+  "k13": 5.861111111111111e-06,
+  "k21": 3.805555555555556e-05,
+  "k31": 5.861111111111111e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662112
+ },
+ "reference_peaks": {
+  "C_central": 0.06405503054214573
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

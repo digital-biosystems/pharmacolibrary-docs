@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Zinc sulfate&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/&quot;},{&quot;label&quot;:&quot;Zhang_2014 \u00b7 zny&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ZincSulfate_Kanan2023_reference&quot;,&quot;label&quot;:&quot;Kanan_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Kanan2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ZincSulfate_Mehra1987_reference&quot;,&quot;label&quot;:&quot;Mehra_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Mehra1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ZincSulfate_Zhang2014_znso4&quot;,&quot;label&quot;:&quot;Zhang_2014_znso4&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Zhang2014_znso4.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ZincSulfate_Zhang2014_zny&quot;,&quot;label&quot;:&quot;Zhang_2014_zny&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Zhang2014_zny.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ZincSulfate_Mehra1987_reference&quot;,&quot;label&quot;:&quot;Mehra_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Mehra1987_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ZincSulfate_Zhang2014_znso4&quot;,&quot;label&quot;:&quot;Zhang_2014_znso4&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Zhang2014_znso4.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ZincSulfate_Zhang2014_zny&quot;,&quot;label&quot;:&quot;Zhang_2014_zny&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Zhang2014_zny.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;ZincSulfate_Kanan2023_reference&quot;,&quot;label&quot;:&quot;Kanan_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zinc_sulfate/ZincSulfate_Kanan2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -159,13 +159,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | fail | 0.00387 | 0.0001486 | 0.0384 | μg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00281 | 0.0001486 | 0.0529 | μg/mL→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.00387 | 0.0001486 | 0.0384 | reported 3.87 μg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00281 | 0.0001486 | 0.0529 | reported 2.81 μg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 137.7 | 0.0001486 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_beta | reference | pass | 7.68 | 7.68 | 1 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 7.93 | 7.68 | 0.9685 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.1833 | 0.0917 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.1833 | 0.0458 | h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 7.68 | 7.68 | 1 | reported 7.68 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 7.93 | 7.68 | 0.9685 | reported 7.93 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.1833 | 0.0917 | reported 2.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.1833 | 0.0458 | reported 4.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

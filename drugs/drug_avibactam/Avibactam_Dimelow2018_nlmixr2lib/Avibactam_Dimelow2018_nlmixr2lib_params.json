@@ -1,0 +1,36 @@
+{
+ "dose_source": "library default",
+ "model_id": "Avibactam_Dimelow2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.26524000000000003
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.4722222222222224e-06,
+  "F": 1.0,
+  "MM": 0.26524000000000003,
+  "VdPerKg": 0.00021571428571428571,
+  "Vdp2PerKg": 2.257142857142857e-05,
+  "VdpPerKg": 9.314285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.5083333333333332e-06,
+  "k13": 3.888888888888889e-08,
+  "k21": 1.5083333333333332e-06,
+  "k31": 3.888888888888889e-08,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662133
+ },
+ "reference_peaks": {
+  "C_central": 0.0006011947144111751
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

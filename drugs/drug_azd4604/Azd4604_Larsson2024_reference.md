@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'Cmax' 5 min ≠ Q32.
 
 <div class="pk-model-meta" hidden drug="azd4604" model-id="Azd4604_Larsson2024_reference" status="needs_review" stale="false" population="healthy participants and patients" measured-compound="AZD4604" parameterization="apparent" topology="2C"></div>
 
@@ -50,9 +50,13 @@ Julia Larsson, Magnus Nilsson, Annemarie Hasselberg, Eylem Gürcan, Rod Hughes, 
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'Cmax' 5 min ≠ Q32.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — azd4604: CL/F 21.4 L/hr, V1/F 106 L, Q/F 1.23e+03 L/hr, V2/F 1e+03 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cmax: this record has 5, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -140,6 +144,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

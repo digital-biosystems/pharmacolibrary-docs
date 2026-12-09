@@ -160,20 +160,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | skipped |  | 0.9962 |  | non-numeric value |
-| T1_cmax | reference | fail | 2.87e-05 | 0.9962 | 3.471e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0001326 | 0.9962 | 7513 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.3e-06 | 0.9962 | 4.331e+05 | ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.86e-05 | 0.9962 | 1.01e+04 | ng/ml→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.9962 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 2.87e-05 | 0.9962 | 3.471e+04 | reported 28.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0001326 | 0.9962 | 7513 | reported 132.6 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.3e-06 | 0.9962 | 4.331e+05 | reported 2.3 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.86e-05 | 0.9962 | 1.01e+04 | reported 98.6 ng/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 100 | 0.9962 |  | unresolved concentration unit (exp 'times lower than that of dogs and cats', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 15 | 15 | 1 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.04 | 15 | 2.976 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 198 | 15 | 0.0758 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 82.56 | 15 | 0.1817 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 120 | 15 | 0.125 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 288 | 15 | 0.0521 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 960 | 15 | 0.0156 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4008 | 15 | 0.0037 | days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 15 | 15 | 1 | reported 15.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.04 | 15 | 2.976 | reported 0.21 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 198 | 15 | 0.0758 | reported 198.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 82.56 | 15 | 0.1817 | reported 3.44 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 120 | 15 | 0.125 | reported 5.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 288 | 15 | 0.0521 | reported 12.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 960 | 15 | 0.0156 | reported 40.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4008 | 15 | 0.0037 | reported 167.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -191,11 +192,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_modelica.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_fmi.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_fmi.zip</a> <span class="pk-size">(4.6 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_matlab.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_matlab.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_sbml.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_cellml.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_sbml.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_sbml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_cellml.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection/D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_nlmixr2.zip" download>D_2223DihydroavermectinB1b_Takano2023_subcutaneous_injection_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

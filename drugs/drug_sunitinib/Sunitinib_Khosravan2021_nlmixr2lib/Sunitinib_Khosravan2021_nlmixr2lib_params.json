@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 33 mg oral (L01EX01)",
  "model_id": "Sunitinib_Khosravan2021_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.3984738
+  "C_central": 0.3984738
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 9.229666666666667e-06,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 47615.23046092184
+  "C_central": 47615.23046092184
  },
  "reference_peaks": {
-  "central.C": 1.227725734448165e-05
+  "C_central": 1.227725734448165e-05
  },
  "stop_time": 950400.0,
  "template": "PK_2C_enteral",

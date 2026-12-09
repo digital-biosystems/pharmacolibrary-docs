@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Epoetin beta&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EpoetinBeta_Athanasiadou2019_reference&quot;,&quot;label&quot;:&quot;Athanasiadou_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epoetin_beta/EpoetinBeta_Athanasiadou2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Epoetin beta
 
@@ -7,11 +8,23 @@
 - **DrugBank:** [DB19434](https://go.drugbank.com/drugs/DB19434) · **PubChem:** none
 - **groups:** investigational
 
+## Start here
+
+> **Athanasiadou_2019_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy athletes, n = 7. [Run it in the simulator](drugs/drug_epoetin_beta/EpoetinBeta_Athanasiadou2019_reference.md?tab=Simulation) · [record](drugs/drug_epoetin_beta/EpoetinBeta_Athanasiadou2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Athanasiadou_2019_PAGE_reference](drugs/drug_epoetin_beta/EpoetinBeta_Athanasiadou2019_reference.md) | — | 1-compartment (no model) | 3 | I. Athanasiadou et al., Hyperhydration effect on pharmacokineti…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Athanasiadou_2019_PAGE_reference](drugs/drug_epoetin_beta/EpoetinBeta_Athanasiadou2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | I. Athanasiadou et al., Hyperhydration effect on pharmacokineti…, PAGE (2019) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hayashi_2003_PAGE_RBC](drugs/drug_epoetin_beta/pd_Hayashi_2003_PAGE_RBC.md) | Red Blood Cell (RBC) ← Epoetin beta · indirect response — drug stimulates the production of Red Blood Cell (RBC) | model (no simulator) | N. Hayashi et al., A Mechanism-Based PK/PD Model Predicts…, PAGE (2003) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -25,13 +38,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:10 | 0:38 | 1/0/0 | 0/0/0 | 0/0/0 | 9,454/6,198 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 08:10 | 0:12 | 1/0/0 | 1/0/0 | 0/0/0 | 5,814/1,673 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 6 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -40,9 +53,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Athanasiadou_2019_PAGE.pdf` | I. Athanasiadou et al., Hyperhydration effect on pharmacokineti…, PAGE (2019) | popPK | 10 |  |  | The study explicitly reports population PK parameters (CL, Vd) for epoetin_beta in humans, with numeric values provided in the results section. |
+| `Hayashi_2003_PAGE.pdf` | N. Hayashi et al., A Mechanism-Based PK/PD Model Predicts…, PAGE (2003) | popPK | 8 |  |  | The paper describes a population PK/PD model for epoetin beta in healthy volunteers, but the evidence only provides PD parameters (Emax, EC50) and lacks specific numeric PK disposition values like clearance or volume. |
 
-<sub>queue written 2026-12-07 14:09 UTC</sub>
+<sub>queue written 2026-12-08 08:10 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Hayashi_2003_PAGE | relevant | 8 | 2 | The paper describes a population PK/PD model for epoetin beta in healthy volunteers, but the evidence only provides PD parameters (Emax, EC50) and lacks specific numeric PK disposition values like clearance or volume. |
 
 
 </details>

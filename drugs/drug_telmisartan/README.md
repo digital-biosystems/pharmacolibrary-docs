@@ -149,7 +149,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 21:45 | 0:10 | 19/18/0 | 11/0/0 | 3/0/8 | 4,191/103 | einfracz / qwen3.8-27b | 72 | 51/20 | 24/48 | 0 |
+| 2026-12-08 08:54 | 0:04 | 19/18/0 | 11/0/0 | 3/0/8 | 3,654/102 | einfracz / qwen3.8-27b | 72 | 51/20 | 24/48 | 0 |
 
 ## Coverage
 
@@ -157,16 +157,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 42  ·  **relevant:** 19
 - **records:** 37  ·  extracted 0  ·  needs review 19  ·  rejected 18  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chae_2015_PAGE.pdf` | Dong Woo Chae et al., Mechanistic Modeling of Telmisartan Blo…, PAGE (2015) | popPK | 8 |  |  | The paper describes a human PK-PD model for telmisartan but is a conference poster abstract that does not provide the specific numeric parameter values (CL, V, etc.) in the evidence. |
-
-<sub>queue written 2026-12-07 21:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -196,6 +186,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Chen_2023 | not_relevant | 0 | 0 | The paper describes a nanosuspension formulation of telmisartan for inhaled therapy and its general PK/PD in animals, but does not report any pharmacogenomic effects or genotype-specific parameters. |
 | popPK | Chen_2024 | irrelevant | 0 | 0 | Telmisartan is used only as a positive control/comparator in a study focusing on the PDE9 inhibitor BAY 73-6691, with no PK parameters reported. |
 | popPK | Cheng_2026 | irrelevant | 0 | 0 | The paper is a review of paclitaxel nanomedicines and does not contain pharmacokinetic data for telmisartan. |
+| popPK | Csajka_2001_PAGE | irrelevant | 2 | 0 | Telmisartan is not listed among the 10 A2RA drugs (losartan, candesartan, etc.) analyzed in this specific population PK-PD study. |
 | popPK | Daragó_2012 | irrelevant | 0 | 0 | Telmisartan is used only as an in-vitro pharmacological inhibitor in vascular tissue assays, not as the subject of a pharmacokinetic study. |
 | popPK | Deferm_2017_PAGE | irrelevant | 2 | 10 | The study is an in vitro mechanistic modeling of telmisartan in rat hepatocytes, not a population pharmacokinetic study reporting standard in vivo disposition parameters (CL, V, ka, t1/2) for the drug. |
 | PD | Deppe_2010 | not_relevant | 2 | 1 | The paper is a review that discusses general pharmacodynamic properties (Ki, PPAR activation) and PK parameters but does not report a specific exposure-response or dose-response model with numeric PD parameters (Emax, EC50, slope) for telmisartan. |

@@ -9,7 +9,16 @@
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 78.9%,…</sub> | [Tosca_2023_nlmixr2lib_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 | Tosca (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_bcpdx67_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_bcpdx67_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_ctg0033_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_ctg0033_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_hcc1954_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_hcc1954_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_jimt1_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_jimt1_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_kpl4_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_kpl4_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_pdx153_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_pdx153_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_men1611, central_men1611, periph…</sub> | [↳ nlmixr2lib_trastuzumab_pdx173jal_mouse](drugs/drug_men1611/Men1611_Tosca2023_nlmixr2lib_trastuzumab_pdx173jal_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -30,13 +39,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:25 | 0:11 | 0/0/0 | 0/2/0 | 0/0/0 | 7,351/1,423 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 12:25 | 0:11 | 8/0/0 | 0/2/0 | 0/0/0 | 7,351/1,423 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 8  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

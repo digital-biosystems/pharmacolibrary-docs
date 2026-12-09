@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rouits_2022_PAGE_reference](drugs/drug_naratuximab_emtansine/NaratuximabEmtansine_Rouits2022_reference.md) | — | 1-compartment (no model) | 3 | Elisabeth Rouits et al., Exposure-response of different dosing s…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Rouits_2022_PAGE_reference](drugs/drug_naratuximab_emtansine/NaratuximabEmtansine_Rouits2022_reference.md) | held back | 1-compartment, IV | 3 | Elisabeth Rouits et al., Exposure-response of different dosing s…, PAGE (2022) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +37,7 @@
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00144, model 0.00243); t6_deviations.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00144, model 0.00243).
 
 <div class="pk-model-meta" hidden drug="raltegravir" model-id="Raltegravir_Gurjar2023_nlmixr2lib" status="needs_review" stale="false" population="HIV-infected adults" measured-compound="raltegravir" parameterization="apparent" topology="2C"></div>
 
@@ -59,13 +59,13 @@ Gurjar R, Dickinson L, Carr D, Stöhr W, Bonora S, Owen A et al. Influence of UG
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00144, model 0.00243); t6_deviations.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00144, model 0.00243).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — raltegravir: CL/F 55.8 L/h, V1/F 194 L, Q/F 13 L/h, V2/F 117 L, kabs 1.12 1/h.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -139,14 +139,14 @@ _All readers agree on the compared fields of this record._
 | T3_output_variable |  | pass | C_central (measured=raltegravir) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | deviated_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.00144 | 0.002429 | 1.687 | reported 1.44 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped |  | 0.002429 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.002429 |  | the transcribed record carries no number for this value |
 | T1_nlmixr2lib_auc | reference | pass | 13.67 | 13.67 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 800 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 2.429 | 2.429 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 800 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | pass | 9.13 | 7.218 | 0.7906 | reported 9.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 9.13 | 7.319 | 0.8017 | reported 9.13 h→SI vs simulated h |
 | T1_tmax | reference | pass | 1.5 | 1.621 | 1.08 | reported 1.5 h→SI vs simulated h |
 
 <details class="legend">

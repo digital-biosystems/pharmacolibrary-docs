@@ -6,15 +6,15 @@
  ],
  "parameters": {
   "E0": 167.16,
-  "EC50": 0.034,
+  "EC50": 3.4e-05,
   "Emax": -133.56,
-  "exposure_per_s": 1.0,
+  "exposure_per_s": 0.001,
   "gamma": 7.2
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 167.16,
-  "0.034": 100.38
+  "3.399999999999999e-05": 100.38
  },
  "stop_time": 0.34,
  "subtitle": "urinary 6-keto-PGF1α excretion (6-keto-PGF1α) against naproxen concentration",
@@ -29,10 +29,10 @@
    "si_unit": "1"
   },
   "EC50": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "µM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "Emax": {
    "display_only": true,
@@ -41,10 +41,10 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "µM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "gamma": {
    "display_only": true,
@@ -56,9 +56,9 @@
  },
  "x_axis": {
   "display_unit": "µM",
-  "factor": 1.0,
+  "factor": 0.0009999999999999998,
   "label": "naproxen concentration",
-  "per_s": 1.0,
+  "per_s": 0.001,
   "variable": "exposure"
  },
  "y_axis": {

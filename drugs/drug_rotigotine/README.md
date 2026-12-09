@@ -22,8 +22,23 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lindauer_2015_PAGE_IRLS](drugs/drug_rotigotine/pd_Lindauer_2015_PAGE_IRLS.md) | International Restless Legs Syndrome Rating Scale (IRLS) score ← rotigotine · direct Emax (saturable) effect | — | Lindauer et al., A two-part mixed-effects model for semi…, PAGE (2015) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2019_CGI_I](drugs/drug_rotigotine/pd_Zhang_2019_CGI_I.md) | Clinical Global Impression Improvement (CGI-I) scale response rate ← rotigotine · stimulation effect | — | Zhang N et al., Quantitative Comparison of the Efficaci…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1426](https://doi.org/10.1002/jcph.1426) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2019_IRLS](drugs/drug_rotigotine/pd_Zhang_2019_IRLS.md) | International Restless Leg Syndrome Study Group (IRLS) rating scale ← rotigotine · inhibition effect | — | Zhang N et al., Quantitative Comparison of the Efficaci…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1426](https://doi.org/10.1002/jcph.1426) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rotigotine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP2D6` inhibitor/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA2B (target), DRD1 (target), DRD2 (target), DRD3 (target), DRD4 (target), DRD5 (target), HTR1A (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +52,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:17 | 0:00 | 0/0/0 | 2/0/0 | 0/0/0 | 1,114/110 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 21:43 | 4:18 | 0/0/0 | 3/0/0 | 0/0/0 | 6,388/32,420 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -56,7 +71,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Elshoff_2014.pdf` | Elshoff JP et al., No influence of the CYP2C19-selective i…, Clinical pharmacology in dr… (2014) | pgx | 8 | [10.1002/cpdd.78](https://doi.org/10.1002/cpdd.78) | [27128608](https://www.ncbi.nlm.nih.gov/pubmed/27128608) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Damasceno_2019.pdf` | Damasceno Dos Santos EU et al., Pharmacogenetic Profile and the Occurre…, Journal of clinical pharmac… (2019) | pgx | 5 | [10.1002/jcph.1394](https://doi.org/10.1002/jcph.1394) | [30794329](https://www.ncbi.nlm.nih.gov/pubmed/30794329) | metadata signals extractable PGX data (COMT) |
 
-<sub>queue written 2026-12-07 18:17 UTC</sub>
+<sub>queue written 2026-12-07 21:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -73,6 +88,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Elshoff_2014 | not_relevant | 0 | 0 | The study evaluates the effect of a competitive inhibitor (omeprazole) rather than a genetic variant on rotigotine pharmacokinetics. |
 | popPK | Karroum_2008 | irrelevant | 0 | 0 | The text is a general review of Restless Legs Syndrome that mentions rotigotine only as a treatment option, with no pharmacokinetic data. |
 | PGx | Karroum_2008 | not_relevant | 0 | 0 | The text is a general review of Restless Legs Syndrome that mentions rotigotine as a treatment option but contains no information on pharmacogenomics, gene variants, or PK/PD parameters. |
+| popPK | Lindauer_2015_PAGE | irrelevant | 3 | 2 | The study focuses on pharmacodynamic modeling (exposure-response to IRLS scores) and reports only a qualitative description of clearance allometry and an EC50 value, without providing quantitative PK parameter values like CL, V, or ka for rotigotine. |
 | popPK | Macheras_2017_PAGE | irrelevant | 2 | 1 | The paper discusses absorption rate *order* (zero-order vs. first-order) and qualitative kinetics for rotigotine, but it is a poster/abstract that does not report specific quantitative population-PK parameter estimates (CL, V, Q) or detailed individual PK values, merely referencing a dose (4.5 mg) and rate (2 mg/day) as a baseline comparison. |
 | popPK | Nugroho_2004 | irrelevant | 1 | 0 | This is an in-vitro mechanistic study of transdermal iontophoretic transport, not a pharmacokinetic study reporting disposition parameters for rotigotine. |
 | PGx | Nugroho_2004 | not_relevant | 0 | 0 | The study examines in vitro transdermal iontophoretic transport of rotigotine and reports no gene variants, genotypes, or phenotypes. |

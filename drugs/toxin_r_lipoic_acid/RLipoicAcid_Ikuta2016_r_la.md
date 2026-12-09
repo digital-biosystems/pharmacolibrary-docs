@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.30).">human + animal</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.233, model 0.0654) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.233, model 0.649) (+2 more).
 
 <div class="pk-model-meta" hidden drug="(R)-lipoic acid" model-id="RLipoicAcid_Ikuta2016_r_la" status="needs_review" stale="false" population="six healthy volunteers" measured-compound="R-α-lipoic acid" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,7 +56,7 @@ Ikuta N, Okamoto H, Furune T, Uekaji Y, Terao K, Uchida R et al. Bioavailability
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.233, model 0.0654) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.983); the model does not reproduce the paper's terminal half-life (paper 0.233, model 0.649) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — r lipoic acid: Cmax 1.68 µg/mL, AUClast 78 µg·min/mL, tmax 20.8 min, t1/2z 38.9 min.
 
@@ -143,7 +143,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=R-α-lipoic acid) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.778 (7 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.778 | cross-check contradicted by a second reader: verdict disputed; agreement 0.778 (7 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | fail | 0.00168 | 0.9834 | 585.4 | reported 1.68 µg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0041 | 0.9834 | 239.9 | reported 4.1 µg/mL→SI vs simulated kg/m3 |
@@ -151,11 +151,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | fail | 0.0034 | 0.9834 | 289.2 | reported 3.4 µg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped |  | 0.9834 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.9834 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | fail | 0.2333 | 0.06536 | 0.2801 | reported 14.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.2917 | 0.06536 | 0.2241 | reported 17.5 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.3883 | 0.06536 | 0.1683 | reported 23.3 min→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 0.06536 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | skipped |  | 0.06536 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.2333 | 0.6491 | 2.782 | reported 14.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.2917 | 0.6491 | 2.225 | reported 17.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.3883 | 0.6491 | 1.671 | reported 23.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 0.6491 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 0.6491 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 

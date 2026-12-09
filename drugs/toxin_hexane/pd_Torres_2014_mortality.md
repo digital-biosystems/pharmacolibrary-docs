@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper describes a dose-response relationship where hexane extract of Persea americana seeds at concentrations (mg/L) directly affect mortality, with no mechanism for the effect specified. The key potency values are an LC50 of 9.82 mg/L and an LC90 of 22.19 mg/L.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Torres_2014`
 - **model family:** `emax`
 - **driver:** `conc_no_pk`

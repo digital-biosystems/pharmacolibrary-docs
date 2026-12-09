@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span>
 
-> The 21.06 ml volume of distribution for baclofen in goats is physiologically implausible, likely due to a unit extraction error from an abstract-only record.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Baclofen" model-id="Baclofen_Lagarce2005_reference" status="rejected" stale="false" population="goats" measured-compound="Baclofen" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Lagarce F, Faisant N, Desfontis JC, Marescaux L, Gautier F, Holopherne D et al. 
 
 ### Reviewer guidance
 
-**The 21.06 ml volume of distribution for baclofen in goats is physiologically implausible, likely due to a unit extraction error from an abstract-only record.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The volume of distribution for baclofen is recorded as 21.06 ml, a magnitude far below the physiological range for a whole animal. This discrepancy, flagged as a clearance/volume window violation, indicates a likely scale or unit error during extraction. The model was derived from the abstract alone, meaning these values are reported summary statistics rather than fitted parameters. Extracted — baclofen: V 21.1 ml, kabs 1.64 1/h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — baclofen: V 21.1 ml, kabs 1.64 1/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

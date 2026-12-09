@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Zalcitabine&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/&quot;},{&quot;label&quot;:&quot;Ibrahim_1989 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zalcitabine_Abobo1997_reference&quot;,&quot;label&quot;:&quot;Abobo_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Abobo1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Borg1998_reference&quot;,&quot;label&quot;:&quot;Borg_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Borg1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Broder1990_reference&quot;,&quot;label&quot;:&quot;Broder_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Broder1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Gustavson1990_reference&quot;,&quot;label&quot;:&quot;Gustavson_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Gustavson1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Ibrahim1989_reference&quot;,&quot;label&quot;:&quot;Ibrahim_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zalcitabine_Massarella1996_reference&quot;,&quot;label&quot;:&quot;Massarella_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Massarella1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Zeidner1989_reference&quot;,&quot;label&quot;:&quot;Zeidner_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Zeidner1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Adams1998_reference&quot;,&quot;label&quot;:&quot;Adams_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Adams1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Klecker1988_reference&quot;,&quot;label&quot;:&quot;Klecker_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Klecker1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Tuntland1997_reference&quot;,&quot;label&quot;:&quot;Tuntland_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Tuntland1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zalcitabine_Abobo1997_reference&quot;,&quot;label&quot;:&quot;Abobo_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Abobo1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Borg1998_reference&quot;,&quot;label&quot;:&quot;Borg_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Borg1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Broder1990_reference&quot;,&quot;label&quot;:&quot;Broder_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Broder1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Gustavson1990_reference&quot;,&quot;label&quot;:&quot;Gustavson_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Gustavson1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Massarella1996_reference&quot;,&quot;label&quot;:&quot;Massarella_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Massarella1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Zeidner1989_reference&quot;,&quot;label&quot;:&quot;Zeidner_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Zeidner1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Adams1998_reference&quot;,&quot;label&quot;:&quot;Adams_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Adams1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Ibrahim1989_reference&quot;,&quot;label&quot;:&quot;Ibrahim_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zalcitabine_Klecker1988_reference&quot;,&quot;label&quot;:&quot;Klecker_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Klecker1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zalcitabine_Tuntland1997_reference&quot;,&quot;label&quot;:&quot;Tuntland_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zalcitabine/Zalcitabine_Tuntland1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Zalcitabine — `Zalcitabine_Ibrahim1989_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Zalcitabine" model-id="Zalcitabine_Ibrahim1989_reference" status="simulated" stale="false" population="rats" measured-compound="Zalcitabine" parameterization="mechanistic" topology="1C"></div>
+> The model does not reproduce the paper's terminal half-life (paper 0.98, model 0.501).
+
+<div class="pk-model-meta" hidden drug="Zalcitabine" model-id="Zalcitabine_Ibrahim1989_reference" status="needs_review" stale="false" population="rats" measured-compound="Zalcitabine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine in rats: application to interspecies scale-up. The Journal of pharmacy and pharmacology 41(12):829–834 (1989).
@@ -29,6 +31,8 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine in rats: appl
 <figure class="pk-models-diagram"><img src="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference.svg" alt="Zalcitabine_Ibrahim1989_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_zalcitabine cl_zalcitabine clr_zalcitabine clnr_zalcitabine vss_zalcitabine"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +47,7 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine in rats: appl
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +57,9 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine in rats: appl
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**The model does not reproduce the paper's terminal half-life (paper 0.98, model 0.501).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — zalcitabine: t1/2z 0.98 h, CL 1.67 L h-1 kg-1, CLR 0.78 L h-1 kg-1, CLNR 0.89 L h-1 kg-1, Vss 1.2 L kg-1.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -112,14 +116,16 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=Zalcitabine) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Zalcitabine) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 0.98 | 0.5006 | 0.5108 | reported 0.98 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -135,13 +141,13 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_modelica.zip" download>Zalcitabine_Ibrahim1989_reference_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_modelica.zip" download>Zalcitabine_Ibrahim1989_reference_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_fmi.zip" download>Zalcitabine_Ibrahim1989_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_matlab.zip" download>Zalcitabine_Ibrahim1989_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_matlab.zip" download>Zalcitabine_Ibrahim1989_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_matlab_simbio.zip" download>Zalcitabine_Ibrahim1989_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_sbml.zip" download>Zalcitabine_Ibrahim1989_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_cellml.zip" download>Zalcitabine_Ibrahim1989_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_sbml.zip" download>Zalcitabine_Ibrahim1989_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_cellml.zip" download>Zalcitabine_Ibrahim1989_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference/Zalcitabine_Ibrahim1989_reference_nlmixr2.zip" download>Zalcitabine_Ibrahim1989_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -161,7 +167,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 3.247e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0012 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

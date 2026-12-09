@@ -85,7 +85,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:42 | 0:12 | 17/4/0 | 6/1/0 | 0/0/0 | 5,086/1,178 | einfracz / qwen3.8-27b | 35 | 8/21 | 35/0 | 0 |
+| 2026-12-08 04:11 | 0:03 | 17/4/0 | 6/1/0 | 0/0/0 | 3,555/114 | einfracz / qwen3.8-27b | 35 | 8/21 | 35/0 | 0 |
 
 ## Coverage
 
@@ -93,6 +93,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 21  ·  extracted 0  ·  needs review 17  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Tannenbaum_2009_PAGE_2.pdf` | Stacey Tannenbaum et al., Pharmacokinetics of canakinumab and pha…, PAGE (2009) | popPK | 9 |  |  | The paper describes a population PK/PD study for canakinumab but only provides qualitative descriptions (e.g., "closely correlated") without listing the specific numeric parameter estimates (CL, V, ka, half-life) in the provided abstract text. |
+
+<sub>queue written 2026-12-08 04:11 UTC</sub>
 
 ## Screened and excluded
 
@@ -134,6 +144,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Srivastava_2026 | not_relevant | 1 | 2 | The text is a review focusing on the mechanisms of action (immune-endothelial crosstalk) and general precision medicine concepts (like CHIP) but does not report specific pharmacokinetic or pharmacodynamic effects of gene variants on canakinumab. |
 | PGx | Steiner_2023 | not_relevant | 0 | 0 | The paper reports clinical efficacy of canakinumab in TRAPS patients and metabolomic signatures, but does not analyze pharmacogenomic effects (genotype-based differences) on the pharmacokinetics or pharmacodynamics of canakinumab. |
 | popPK | Tajiri_2024 | relevant | 9 | 2 | The study reports quantitative two-compartment PK parameters (CL, V) for canakinumab in marmosets to predict human PK, but the specific numeric values are likely in tables or figures not fully rendered in the provided text evidence. |
+| popPK | Tannenbaum_2009_PAGE_2 | relevant | 9 | 2 | The paper describes a population PK/PD study for canakinumab but only provides qualitative descriptions (e.g., "closely correlated") without listing the specific numeric parameter estimates (CL, V, ka, half-life) in the provided abstract text. |
 | popPK | Urien_2013 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for anakinra, not canakinumab (canakinumab is only mentioned in the background). |
 | popPK | Wang_2014 | irrelevant | 0 | 0 | The study focuses on siltuximab and IL-6 in cynomolgus monkeys, not canakinumab. |
 | popPK | Wang_2026 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for firsekibart, not canakinumab. |

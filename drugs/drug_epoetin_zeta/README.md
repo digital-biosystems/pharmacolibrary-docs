@@ -52,7 +52,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:36 | 0:11 | 0/0/0 | 1/0/0 | 0/0/0 | 6,395/1,334 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 02:14 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 3,846/113 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -67,6 +67,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 |---|---|---|---|---|---|
 | popPK | Athanasiadou_2013_PAGE | irrelevant | 2 | 0 | This is a simulation study using a population PK model taken from literature to assess urine doping detection, and it does not report original quantitative disposition parameters (CL, V, etc.) for epoetin_zeta in the evidence. |
 | popPK | Demin_2016_ACoP | irrelevant | 1 | 0 | The paper focuses on modeling methodology comparison for recombinant human erythropoietin (rHuEPO) in rats and lacks specific quantitative disposition parameters for the target drug epoetin_zeta. |
+| popPK | Krzyzanski_2011_PAGE | irrelevant | 1 | 0 | This is a methodology paper about software implementation (S-ADAPT solver) that uses recombinant human erythropoietin as a test case, but it does not report original quantitative population PK parameters for the specific drug epoetin_zeta. |
 
 
 </details>

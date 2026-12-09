@@ -31,7 +31,8 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q79 — no SI value to build from</sub> | [Brossard_2024_reference](drugs/drug_emapalumab/Emapalumab_Brossard2024_reference.md) | — | 2-compartment (no model) | 5 | Brossard P et al., Population Pharmacokinetics of the Anti…, Rheumatology and therapy (2024) | [10.1007/s40744-024-00669-y](https://doi.org/10.1007/s40744-024-00669-y) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Brossard_2025_reference](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cxcl9, sil2ra, ferritin</sub> | [Brossard_2025_nlmixr2lib](drugs/drug_emapalumab/Emapalumab_Brossard2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [↳ reference](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -40,6 +41,15 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brossard_2025_CXCL9](drugs/drug_emapalumab/pd_Brossard_2025_CXCL9.md) | CXCL9 ← emapsalumab · indirect response — drug inhibits the production of CXCL9 | — | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brossard_2025_ferritin](drugs/drug_emapalumab/pd_Brossard_2025_ferritin.md) | ferritin ← emapsalumab · indirect response — drug inhibits the production of ferritin | — | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brossard_2025_sIL_2R](drugs/drug_emapalumab/pd_Brossard_2025_sIL_2R.md) | soluble interleukin‐2 receptor α ← emapsalumab · indirect response — drug inhibits the production of soluble interleukin‐2 receptor α | — | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=emapalumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IFNG (neutralizer).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +63,13 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:58 | 1:07 | 2/0/0 | 3/0/0 | 0/0/0 | 63,771/4,699 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-10-06 23:58 | 1:07 | 3/0/0 | 3/0/0 | 0/0/0 | 63,771/4,699 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

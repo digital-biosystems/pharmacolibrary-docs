@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Copper&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/&quot;},{&quot;label&quot;:&quot;Amatya_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copper_Amatya2023_reference&quot;,&quot;label&quot;:&quot;Amatya_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Amatya2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Copper_Lindauer2026_reference&quot;,&quot;label&quot;:&quot;Lindauer_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Lindauer2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copper_Amatya2023_reference&quot;,&quot;label&quot;:&quot;Amatya_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Amatya2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Copper_Lindauer2026_reference&quot;,&quot;label&quot;:&quot;Lindauer_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copper/Copper_Lindauer2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -52,7 +52,7 @@ Amatya R, Lee D, Sultana M, Min KA, Shin MC. Albumin-coated copper nanoparticles
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 None of the extracted parameters is copper's own; they describe Copper (Cu).
 
@@ -112,8 +112,9 @@ None of the extracted parameters is copper's own; they describe Copper (Cu).
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 1.98 | 1.982 | 1.001 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.98 | 1.982 | 1.001 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 1.98 | 1.982 | 1.001 | reported 1.98 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.98 | 1.982 | 1.001 | reported 1.98 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

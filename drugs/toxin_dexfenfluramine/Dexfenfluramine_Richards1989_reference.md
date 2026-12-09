@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Dexfenfluramine&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/&quot;},{&quot;label&quot;:&quot;Richards_1989 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexfenfluramine_Fracasso1988_reference&quot;,&quot;label&quot;:&quot;Fracasso_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Fracasso1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Richards1989_reference&quot;,&quot;label&quot;:&quot;Richards_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dexfenfluramine_Boyd2019_reference&quot;,&quot;label&quot;:&quot;Boyd_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexfenfluramine_Boyd2019_reference&quot;,&quot;label&quot;:&quot;Boyd_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Boyd2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Fracasso1988_reference&quot;,&quot;label&quot;:&quot;Fracasso_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Fracasso1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexfenfluramine_Richards1989_reference&quot;,&quot;label&quot;:&quot;Richards_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Dexfenfluramine — `Dexfenfluramine_Richards1989_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Dexfenfluramine" model-id="Dexfenfluramine_Richards1989_reference" status="simulated" stale="false" population="two volunteers" measured-compound="Dexfenfluramine" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Dexfenfluramine" model-id="Dexfenfluramine_Richards1989_reference" status="needs_review" stale="false" population="two volunteers" measured-compound="Dexfenfluramine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Richards RP, Gordon BH, Ings RM, Campbell DB, King LJ. The measurement of d-fenfluramine and its metabolite, d-norfenfluramine in plasma and urine with an application of the method to pharmacokinetic studies. Xenobiotica; the fate of foreign compounds in biological systems 19(5):547–553 (1989).
@@ -25,6 +27,8 @@ Richards RP, Gordon BH, Ings RM, Campbell DB, King LJ. The measurement of d-fenf
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_dexfenfluramine cmax_d_norfenfluramine tmax_dexfenfluramine"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Richards RP, Gordon BH, Ings RM, Campbell DB, King LJ. The measurement of d-fenf
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,11 +51,11 @@ Richards RP, Gordon BH, Ings RM, Campbell DB, King LJ. The measurement of d-fenf
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dexfenfluramine: t1/2z 13 h, tmax 4 h; d-norfenfluramine: Cmax 10 ng ml-1.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -115,7 +119,8 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_output_variable | pass | retainedFraction (measured=Dexfenfluramine) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -133,11 +138,11 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_modelica.zip" download>Dexfenfluramine_Richards1989_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_fmi.zip" download>Dexfenfluramine_Richards1989_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_matlab.zip" download>Dexfenfluramine_Richards1989_reference_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_matlab.zip" download>Dexfenfluramine_Richards1989_reference_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_sbml.zip" download>Dexfenfluramine_Richards1989_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_cellml.zip" download>Dexfenfluramine_Richards1989_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_sbml.zip" download>Dexfenfluramine_Richards1989_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_cellml.zip" download>Dexfenfluramine_Richards1989_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_dexfenfluramine/Dexfenfluramine_Richards1989_reference/Dexfenfluramine_Richards1989_reference_nlmixr2.zip" download>Dexfenfluramine_Richards1989_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

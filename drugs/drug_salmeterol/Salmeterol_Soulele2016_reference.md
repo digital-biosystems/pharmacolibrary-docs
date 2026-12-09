@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> CLnorm has no unit.
 
 <div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Soulele2016_reference" status="needs_review" stale="false" population="asthmatic patients" measured-compound="salmeterol" parameterization="apparent" topology="2C"></div>
 
@@ -53,9 +53,13 @@ Konstantina Soulele, Panos Macheras, Vangelis Karalis. A population pharmacokine
 
 ### Reviewer guidance
 
+**CLnorm has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — salmeterol: kabs 0.325 h-1, CLnorm 0.85, V1/F 218 L, V2/F 2.97e+03 L, Q/F 339 L/h, CL/F 408 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of rpo: this record has 0.85, the second reading none. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -144,6 +148,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

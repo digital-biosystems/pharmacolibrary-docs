@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02A&quot;,&quot;href&quot;:&quot;atc/C02A.md&quot;},{&quot;label&quot;:&quot;moxonidine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Moxonidine_Hempel1998_reference&quot;,&quot;label&quot;:&quot;Hempel_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/Moxonidine_Hempel1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bohmann_1994_S_I_outflow&quot;,&quot;label&quot;:&quot;Bohmann_1994 \u00b7 S-I outflow&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Bohmann_1994_S_I_outflow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hempel_1998_DBP&quot;,&quot;label&quot;:&quot;Hempel_1998 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Hempel_1998_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Troc_niz_2000_DBP&quot;,&quot;label&quot;:&quot;Troc\u00f3niz_2000 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Troc_niz_2000_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Moxonidine_Hempel1998_reference&quot;,&quot;label&quot;:&quot;Hempel_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/Moxonidine_Hempel1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hempel_1998_DBP&quot;,&quot;label&quot;:&quot;Hempel_1998 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Hempel_1998_DBP.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bohmann_1994_S_I_outflow&quot;,&quot;label&quot;:&quot;Bohmann_1994 \u00b7 S-I outflow&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Bohmann_1994_S_I_outflow.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Brundavanam_2024_PAGE_noradrenalin&quot;,&quot;label&quot;:&quot;Brundavanam_2024_PAGE \u00b7 noradrenalin&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Brundavanam_2024_PAGE_noradrenalin.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hempel_1998_PAGE_DBP&quot;,&quot;label&quot;:&quot;Hempel_1998_PAGE \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Hempel_1998_PAGE_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Troc_niz_2000_DBP&quot;,&quot;label&quot;:&quot;Troc\u00f3niz_2000 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_moxonidine/pd_Troc_niz_2000_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # moxonidine
 
@@ -39,11 +39,26 @@ Moxonidine is an imidazoline receptor agonist antihypertensive used to treat mil
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brundavanam_2024_PAGE_noradrenalin](drugs/drug_moxonidine/pd_Brundavanam_2024_PAGE_noradrenalin.md) | noradrenalin ← moxonidine · direct Emax (saturable) effect | — | Brundavanam et al., Addressing Confounding Bias in Exposure…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [DeAlwis_1999_PAGE_blood_pressure](drugs/drug_moxonidine/pd_DeAlwis_1999_PAGE_blood_pressure.md) | blood pressure ← moxonidine · delayed effect through an effect compartment | — | Dinesh P. de Alwis et al., Population PK/PD Modelling of Moxonidin…, PAGE (1999) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hempel_1998_DBP](drugs/drug_moxonidine/pd_Hempel_1998_DBP.md) | diastolic blood pressure ← moxonidine · delayed effect through an effect compartment | ▶ model + simulator | Hempel G et al., Population pharmacokinetic-pharmacodyna…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90053-4](https://doi.org/10.1016/S0009-9236(98)90053-4) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Trocóniz_2000_DBP_2](drugs/drug_moxonidine/pd_Troc_niz_2000_DBP_2.md) | manual diastolic blood pressure ← moxonidine · delayed effect through an effect compartment | — | Trocóniz IF et al., Comparison of manual versus ambulatory…, Clinical pharmacology and t… (2000) | [10.1067/mcp.2000.106907](https://doi.org/10.1067/mcp.2000.106907) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Bohmann_1994_S_I_outflow](drugs/drug_moxonidine/pd_Bohmann_1994_S_I_outflow.md) | stimulation induced (S-I) outflow of radioactivity ← moxonidine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Bohmann C et al., Effects of imidazolines on noradrenalin…, Naunyn-Schmiedeberg's archi… (1994) | [10.1007/BF00169827](https://doi.org/10.1007/BF00169827) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hempel_1998_DBP](drugs/drug_moxonidine/pd_Hempel_1998_DBP.md) | diastolic blood pressure ← moxonidine · delayed effect through an effect compartment | ▶ model + simulator | Hempel G et al., Population pharmacokinetic-pharmacodyna…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90053-4](https://doi.org/10.1016/S0009-9236(98)90053-4) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Brundavanam_2024_PAGE_noradrenalin](drugs/drug_moxonidine/pd_Brundavanam_2024_PAGE_noradrenalin.md) | noradrenalin ← moxonidine · direct Emax (saturable) effect | ▶ model + simulator | Brundavanam et al., Addressing Confounding Bias in Exposure…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hempel_1998_PAGE_DBP](drugs/drug_moxonidine/pd_Hempel_1998_PAGE_DBP.md) | diastolic blood pressure ← moxonidine · direct Emax (saturable) effect | ▶ model + simulator | Georg Hempel et al., Population PK/PD Modelling of 24h-Ambul…, PAGE (1998) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Trocóniz_2000_DBP](drugs/drug_moxonidine/pd_Troc_niz_2000_DBP.md) | 24-hour ambulatory diastolic blood pressure ← moxonidine · delayed effect through an effect compartment | ▶ model + simulator | Trocóniz IF et al., Comparison of manual versus ambulatory…, Clinical pharmacology and t… (2000) | [10.1067/mcp.2000.106907](https://doi.org/10.1067/mcp.2000.106907) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=moxonidine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA2A (target), ADRA2B (inhibitor), ADRA2C (inhibitor), NISCH (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +72,7 @@ Moxonidine is an imidazoline receptor agonist antihypertensive used to treat mil
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:46 | 0:00 | 1/0/0 | 5/0/0 | 0/0/0 | 1,344/69 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 09:46 | 0:00 | 1/0/0 | 7/0/0 | 0/0/0 | 980/77 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -78,7 +93,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Kurko_2014.pdf` | Kurko D et al., Analysis of functional selectivity thro…, Brain research bulletin (2014) | pd | 4 | [10.1016/j.brainresbull.2014.07.005](https://doi.org/10.1016/j.brainresbull.2014.07.005) | [25080296](https://www.ncbi.nlm.nih.gov/pubmed/25080296) | metadata signals extractable PD data (Emax) |
 | `Girardin_2005.pdf` | Girardin F et al., [Antihypertensive therapy and drug-drug…, Revue medicale suisse (2005) | pgx | 7 |  | [16238231](https://www.ncbi.nlm.nih.gov/pubmed/16238231) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 10:46 UTC</sub>
+<sub>queue written 2026-12-08 09:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -87,17 +102,23 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Bohmann_1994 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of receptor binding and noradrenaline release, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Brundavanam_2024_PAGE | irrelevant | 0 | 0 | The paper is a methodological simulation study evaluating bias reduction strategies for exposure-response modeling, not a primary PK study reporting empirical disposition parameters for moxonidine. |
 | popPK | Brynne_2001 | irrelevant | 0 | 0 | no_text gate: only 109 chars of text extracted (&lt; 400) |
+| popPK | DeAlwis_1999_PAGE | relevant | 8 | 0 | The paper describes a population PK/PD model for moxonidine with CL/F, V/F, and ka, but no numeric parameter values are provided in the text. |
 | popPK | Doggrell_2001 | irrelevant | 1 | 0 | The paper is a review discussing the mechanism of action and clinical safety of moxonidine, mentioning a one-compartment model qualitatively but providing no quantitative pharmacokinetic parameter values. |
 | popPK | George_2004 | irrelevant | 0 | 0 | no_text gate: only 113 chars of text extracted (&lt; 400) |
 | PD | George_2004 | not_relevant | 0 | 0 | The paper describes a qualitative mechanistic observation regarding receptor permissiveness in rat-tail arteries and does not report numeric concentration-effect or dose-response parameters for moxonidine. |
 | PGx | Girardin_2005 | not_relevant | 0 | 0 | The paper discusses general drug-drug interactions and mentions moxonidine has few PK interactions, but it does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Hayar_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological investigation of receptor mechanisms in brain slices, reporting no pharmacokinetic parameters. |
+| popPK | Hempel_1998_PAGE | irrelevant | 2 | 0 | The paper describes a PK/PD model for blood pressure response to moxonidine but does not report quantitative disposition parameter values (CL, V, etc.) for moxonidine itself. |
 | popPK | Hsu_2025_PAGE | irrelevant | 3 | 0 | The study focuses on methodological evaluation of automated model building tools using moxonidine data as an example, but does not report the specific quantitative PK parameter values (CL, V, etc.) in the provided text. |
 | popPK | Huang_2022_PAGE_2 | irrelevant | 1 | 0 | This is a methodological study comparing data transformation scales using moxonidine as one of several example drugs, and it does not report specific quantitative PK parameter values for moxonidine. |
+| popPK | Karlsson_1997_PAGE | irrelevant | 2 | 0 | The paper is a methodological discussion about assumption testing in PK models and mentions a moxonidine analysis only as a background case, providing no quantitative PK parameter values (CL, V, etc.) for moxonidine. |
 | popPK | Karlsson_1998 | relevant | 10 | 0 | The paper describes a population pharmacokinetic analysis of moxonidine in humans, but the provided evidence contains only the abstract and no numeric parameter values. |
+| popPK | Katsube_2011_PAGE | irrelevant | 2 | 0 | The paper is a methodological study evaluating a modeling procedure (SCM with cross-validation) using moxonidine data as an example, but it reports no quantitative PK parameter values (CL, V, etc.). |
+| popPK | Khandelwal_2010_PAGE | irrelevant | 2 | 0 | The paper describes a method for covariate model building using moxonidine as a secondary real-data example; it contains no quantitative PK parameter values for moxonidine. |
 | popPK | Kurko_2014 | irrelevant | 0 | 0 | no_text gate: only 131 chars of text extracted (&lt; 400) |
 | PD | Kurko_2014 | not_relevant | 0 | 0 | The paper focuses on the functional selectivity and signaling pathways of the alpha-2C adrenergic receptor, not on the pharmacokinetic or pharmacodynamic modeling of moxonidine. |
 | popPK | Radwanska_2009 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of receptor effects on isolated rat heart atria, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Savic_2004_PAGE | relevant | 8 | 2 | The paper describes a population PK model for moxonidine (one of four drugs) estimating specific PK parameters like absorption delay and transit compartments, but the numeric values for standard disposition parameters (CL, V, etc.) are not explicitly listed in the text, only the number of transit compartments (7.2) is given. |
 | popPK | Savic_2007 | relevant | 8 | 0 | The paper describes a population PK model for moxonidine, but the specific numeric parameter values are not present in the provided evidence text. |
 | popPK | Schäfer_2002 | irrelevant | 0 | 0 | no_text gate: only 130 chars of text extracted (&lt; 400) |
 | popPK | Sun_2007 | irrelevant | 0 | 0 | The study investigates the mechanism of action (insulin sensitivity) of moxonidine in rat adipocytes and does not report pharmacokinetic parameters such as clearance or volume of distribution. |

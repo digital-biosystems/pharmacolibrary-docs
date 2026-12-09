@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefaclor&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimate&quot;,&quot;label&quot;:&quot;Jeong_2021_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimates&quot;,&quot;label&quot;:&quot;Jeong_2021_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Li2009_reference&quot;,&quot;label&quot;:&quot;Li_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Li2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefaclor_Andrew2008_reference&quot;,&quot;label&quot;:&quot;Andrew_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Andrew2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimate&quot;,&quot;label&quot;:&quot;Jeong_2021_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimates&quot;,&quot;label&quot;:&quot;Jeong_2021_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jeong_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Li2009_reference&quot;,&quot;label&quot;:&quot;Li_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Li2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # cefaclor
 
@@ -21,17 +21,17 @@ Cefaclor belongs to the class of second-generation cephalosporins and is prescri
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cefaclor | parent | 367.807 | C15H14ClN3O4S | DrugBank | [51039](https://pubchem.ncbi.nlm.nih.gov/compound/51039) | Jeong_2021 |
+| cefaclor | parent | 367.807 | C15H14ClN3O4S | DrugBank | [51039](https://pubchem.ncbi.nlm.nih.gov/compound/51039) | Andrew_2008_PAGE, Jeong_2021 |
 
 ## Start here
 
-> **Jeong_2021_estimate** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy adults. [Run it in the simulator](drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md?tab=Simulation) · [record](drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md)
+> **Andrew_2008_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy women, n = 18. [Run it in the simulator](drugs/drug_cefaclor/Cefaclor_Andrew2008_reference.md?tab=Simulation) · [record](drugs/drug_cefaclor/Cefaclor_Andrew2008_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2009 · CL/F</text><circle cx="301.5" cy="30.0" r="4" fill="#ef6c00"><title>Li_2009 · CL/F: 20.82 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jeong_2021 · CL/F</text><circle cx="341.9" cy="46.0" r="4" fill="#ef6c00"><title>Jeong_2021 · CL/F: 27.17 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Jeong_2021 · CL/F</text><circle cx="342.0" cy="62.0" r="4" fill="#ef6c00"><title>Jeong_2021 · CL/F: 27.19 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jeong_2021 · V/F</text><circle cx="313.9" cy="30.0" r="4" fill="#ef6c00"><title>Jeong_2021 · V/F: 22.59 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jeong_2021 · V/F</text><circle cx="335.9" cy="46.0" r="4" fill="#ef6c00"><title>Jeong_2021 · V/F: 26.12 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Li_2009 · V/F</text><circle cx="351.3" cy="62.0" r="4" fill="#ef6c00"><title>Li_2009 · V/F: 28.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2009 · CL/F</text><circle cx="301.5" cy="30.0" r="4" fill="#ef6c00"><title>Li_2009 · CL/F: 20.82 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Andrew_2008_PAGE · CL/F</text><circle cx="310.5" cy="46.0" r="4" fill="#ef6c00"><title>Andrew_2008_PAGE · CL/F: 22.1 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Jeong_2021 · CL/F</text><circle cx="341.9" cy="62.0" r="4" fill="#ef6c00"><title>Jeong_2021 · CL/F: 27.17 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Jeong_2021 · CL/F</text><circle cx="341.9" cy="78.0" r="4" fill="#ef6c00"><title>Jeong_2021 · CL/F: 27.17 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Jeong_2021 · CL/F</text><circle cx="342.0" cy="94.0" r="4" fill="#ef6c00"><title>Jeong_2021 · CL/F: 27.19 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Andrew_2008_PAGE · V/F</text><circle cx="313.3" cy="30.0" r="4" fill="#ef6c00"><title>Andrew_2008_PAGE · V/F: 22.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jeong_2021 · V/F</text><circle cx="313.9" cy="46.0" r="4" fill="#ef6c00"><title>Jeong_2021 · V/F: 22.59 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Jeong_2021 · V/F</text><circle cx="335.9" cy="62.0" r="4" fill="#ef6c00"><title>Jeong_2021 · V/F: 26.12 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Li_2009 · V/F</text><circle cx="351.3" cy="78.0" r="4" fill="#ef6c00"><title>Li_2009 · V/F: 28.9 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Jeong_2021 · V1/F</text><circle cx="313.9" cy="94.0" r="4" fill="#ef6c00"><title>Jeong_2021 · V1/F: 22.59 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,10 +39,26 @@ Cefaclor belongs to the class of second-generation cephalosporins and is prescri
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Andrew_2008_PAGE_reference](drugs/drug_cefaclor/Cefaclor_Andrew2008_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | M. Andrew et al., Effect of Cranberry Juice on Population…, PAGE (2008) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Jeong_2021_estimate](drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md) | ▶ model + simulator | 1-compartment, oral | 4 | Jeong SH et al., Population Pharmacokinetic Analysis of…, Pharmaceutics (2021) | [10.3390/pharmaceutics13050754](https://doi.org/10.3390/pharmaceutics13050754) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub><br><sub>blocking: unreported model parameter default(s): ka</sub> | [↳ estimates](drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates.md) | ▶ model + simulator | 1-compartment, oral | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_cmax</sub> | [↳ nlmixr2lib](drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Li_2009_reference](drugs/drug_cefaclor/Cefaclor_Li2009_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Li M et al., Effects of cranberry juice on pharmacok…, Antimicrobial agents and ch… (2009) | [10.1128/AAC.00774-08](https://doi.org/10.1128/AAC.00774-08) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jang_2024_reference](drugs/drug_cefaclor/Cefaclor_Jang2024_reference.md) | — | 1-compartment (no model) | 0 | Jang JH et al., Structure-Based Analysis of Cefaclor Ph…, International journal of mo… (2024) | [10.3390/ijms25136880](https://doi.org/10.3390/ijms25136880) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cefaclor).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC15A1` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC15A2` inhibitor, `SLC22A8` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB11` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: MPO (inducer).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +72,13 @@ Cefaclor belongs to the class of second-generation cephalosporins and is prescri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:43 | 11:22 | 3/1/0 | 0/0/0 | 0/0/0 | 369,093/28,514 | einfracz / qwen3.8-27b | 10 | 4/6 | 10/0 | 0 |
+| 2026-12-08 05:15 | 0:53 | 5/1/0 | 0/0/0 | 0/0/0 | 28,309/6,515 | einfracz / qwen3.8-27b | 10 | 4/6 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 68 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 6  ·  extracted 0  ·  needs review 5  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -71,9 +87,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Oguma_1991.pdf` | Oguma T et al., Pharmacokinetic analysis of the effects…, Antimicrobial agents and ch… (1991) | popPK | 8 | [10.1128/AAC.35.9.1729](https://doi.org/10.1128/AAC.35.9.1729) | [1952839](https://pubmed.ncbi.nlm.nih.gov/1952839) | The study is a relevant human PK investigation of cefaclor, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided evidence text, only qualitative descriptions of the effects. |
+| `Andrew_2008_PAGE.pdf` | M. Andrew et al., Effect of Cranberry Juice on Population…, PAGE (2008) | popPK | 10 |  |  | The text provides explicit numeric population pharmacokinetic parameters (CL/F, VOL/F, Weibull S/TD) for cefaclor in healthy human subjects. |
 
-<sub>queue written 2026-10-07 10:34 UTC</sub>
+<sub>queue written 2026-12-08 05:14 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,4 +119,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefaclor%5D&amp;body=Drug%3A%20cefaclor%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefaclor%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 10:34 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:14 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Sodium perchlorate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumPerchlorate_Eder2020_reference&quot;,&quot;label&quot;:&quot;Eder_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Yu2002_reference&quot;,&quot;label&quot;:&quot;Yu_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumPerchlorate_Kotzerke1998_reference&quot;,&quot;label&quot;:&quot;Kotzerke_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Sodium perchlorate
 
@@ -36,7 +36,7 @@ Sodium perchlorate is a perchlorate of sodium and has the formula NaClO4. Sodium
 
 ## Start here
 
-> **Kotzerke_1998_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> patients undergoing thyroid scintigraphy or endovascular brachytherapy, n = 13. [Run it in the simulator](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md?tab=Simulation) · [record](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md)
+> **Eder_2020_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> human volunteers. [Run it in the simulator](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md?tab=Simulation) · [record](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -44,10 +44,10 @@ Sodium perchlorate is a perchlorate of sodium and has the formula NaClO4. Sodium
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Kotzerke_1998_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kotzerke J et al., Pharmacokinetics of 99Tcm-pertechnetate…, Nuclear medicine communicat… (1998) | [10.1097/00006231-199808000-00011](https://doi.org/10.1097/00006231-199808000-00011) |
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yu_2002_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Yu KO et al., The pharmacokinetics of perchlorate and…, Toxicology and applied phar… (2002) | [10.1006/taap.2002.9432](https://doi.org/10.1006/taap.2002.9432) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub> | [Eder_2020_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Eder S et al., A comparison of thyroidal protection by…, Archives of toxicology (2020) | [10.1007/s00204-020-02809-z](https://doi.org/10.1007/s00204-020-02809-z) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T6_deviations</sub> | [Yu_2002_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Yu KO et al., The pharmacokinetics of perchlorate and…, Toxicology and applied phar… (2002) | [10.1006/taap.2002.9432](https://doi.org/10.1006/taap.2002.9432) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Crump_2005_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Crump2005_reference.md) | — | 1-compartment (no model) | 2 | Crump KS et al., Benchmark calculations for perchlorate…, Environmental health perspe… (2005) | [10.1289/ehp.7814](https://doi.org/10.1289/ehp.7814) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Kotzerke_1998_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Kotzerke1998_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kotzerke J et al., Pharmacokinetics of 99Tcm-pertechnetate…, Nuclear medicine communicat… (1998) | [10.1097/00006231-199808000-00011](https://doi.org/10.1097/00006231-199808000-00011) |
 | <span class="pk-rf" hidden data-species="fish" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Liu_2006_reference](drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Liu2006_reference.md) | — | 1-compartment (no model) | 0 | Liu FJ et al., Uptake, accumulation and depuration of…, Chemosphere (2006) | [10.1016/j.chemosphere.2006.05.030](https://doi.org/10.1016/j.chemosphere.2006.05.030) |
 
 <details class="legend">
@@ -62,13 +62,13 @@ Sodium perchlorate is a perchlorate of sodium and has the formula NaClO4. Sodium
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 07:59 | 19:42 | 3/2/0 | 0/0/0 | 0/0/0 | 338,254/19,981 | einfracz / qwen3.8-flash-next | 9 | 1/6 | 9/0 | 0 |
+| 2026-11-16 07:59 | 19:42 | 2/3/0 | 0/0/0 | 0/0/0 | 338,254/19,981 | einfracz / qwen3.8-flash-next | 9 | 1/6 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 71 matched, 71 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 2  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

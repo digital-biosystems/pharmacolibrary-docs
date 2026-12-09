@@ -210,7 +210,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_t_half_beta | reference | fail | 1.49 | 2.357 | 1.582 | reported 1.49 h→SI vs simulated h |
 | T1_t_half_beta | reference | pass | 2.01 | 2.357 | 1.173 | reported 2.01 h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 2.83 | 2.357 | 0.8329 | reported 2.83 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.83 | 2.357 | 0.8328 | reported 2.83 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

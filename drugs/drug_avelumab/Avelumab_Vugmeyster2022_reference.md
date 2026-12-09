@@ -182,7 +182,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=avelumab) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 1C → PK_1C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.438 (7 of 16 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.438 | cross-check contradicted by a second reader: verdict disputed; agreement 0.438 (7 of 16 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
 | T1_cmax | reference | pass | 0.2563 | 0.2221 | 0.8664 | reported 256.3 µg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | pass | 0.19 | 0.2221 | 1.169 | reported 190.0 µg/mL→SI vs simulated kg/m3 |

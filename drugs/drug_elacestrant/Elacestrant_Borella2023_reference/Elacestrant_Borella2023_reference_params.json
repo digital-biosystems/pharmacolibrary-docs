@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Elacestrant_Borella2023_reference",
+ "molar_masses": {
+  "C_central": 0.458646
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.1666666666666664e-05,
+  "F": 1.0,
+  "MM": 0.458646,
+  "Tlag": 2923.2000000000003,
+  "VdPerKg": 0.006028571428571428,
+  "VdpPerKg": 0.07730000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 6.416666666666666e-05,
+  "k21": 6.416666666666666e-05,
+  "ka": 2.7694444444444443e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 13433.26653306613
+ },
+ "reference_peaks": {
+  "C_central": 1.898512399712882e-05
+ },
+ "stop_time": 136800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

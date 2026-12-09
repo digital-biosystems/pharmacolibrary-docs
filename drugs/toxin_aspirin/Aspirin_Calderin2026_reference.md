@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Aspirin&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/&quot;},{&quot;label&quot;:&quot;Calderin_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aspirin_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_aspirin_500_mg_fexuprazan_80_mg&quot;,&quot;label&quot;:&quot;Oh_2023_aspirin_500_mg_fexuprazan_80_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_aspirin_500_mg_fexuprazan_80_mg.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_aspirin_500_mg_only&quot;,&quot;label&quot;:&quot;Oh_2023_aspirin_500_mg_only&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_aspirin_500_mg_only.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_fexuprazan_80_mg_aspirin_500_mg&quot;,&quot;label&quot;:&quot;Oh_2023_fexuprazan_80_mg_aspirin_500_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_fexuprazan_80_mg_aspirin_500_mg.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_fexuprazan_80_mg_only&quot;,&quot;label&quot;:&quot;Oh_2023_fexuprazan_80_mg_only&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_fexuprazan_80_mg_only.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Sher2023_reference&quot;,&quot;label&quot;:&quot;Sher_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Sher2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Calderin2025v2_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Calderin2025v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Calderin2026_reference&quot;,&quot;label&quot;:&quot;Calderin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Calderin2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_10weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_10weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_10weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_20weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_20weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_20weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_30weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_30weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_30weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_40weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_40weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_40weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_asa_ec&quot;,&quot;label&quot;:&quot;Cong_2023_asa_ec&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_asa_ec.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_asa_ecsr&quot;,&quot;label&quot;:&quot;Cong_2023_asa_ecsr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_asa_ecsr.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_sa_ec&quot;,&quot;label&quot;:&quot;Cong_2023_sa_ec&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_sa_ec.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_sa_ecsr&quot;,&quot;label&quot;:&quot;Cong_2023_sa_ecsr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_sa_ecsr.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Kereiakes2020_reference&quot;,&quot;label&quot;:&quot;Kereiakes_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Kereiakes2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Wagner2021_reference&quot;,&quot;label&quot;:&quot;Wagner_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Wagner2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Yellepeddi2020_human&quot;,&quot;label&quot;:&quot;Yellepeddi_2020_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Yellepeddi2020_human.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Yellepeddi2020_nod_shltj_mice&quot;,&quot;label&quot;:&quot;Yellepeddi_2020_nod_shltj_mice&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Yellepeddi2020_nod_shltj_mice.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Zhang2026_reference&quot;,&quot;label&quot;:&quot;Zhang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Zhang2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_10weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_10weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_10weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_20weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_20weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_20weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_30weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_30weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_30weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_CollinsSmith2026_fetal_plasma_40weeks&quot;,&quot;label&quot;:&quot;Collins-Smith_2026_fetal_plasma_40weeks&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_CollinsSmith2026_fetal_plasma_40weeks.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_asa_ec&quot;,&quot;label&quot;:&quot;Cong_2023_asa_ec&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_asa_ec.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_asa_ecsr&quot;,&quot;label&quot;:&quot;Cong_2023_asa_ecsr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_asa_ecsr.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_sa_ec&quot;,&quot;label&quot;:&quot;Cong_2023_sa_ec&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_sa_ec.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Cong2023_sa_ecsr&quot;,&quot;label&quot;:&quot;Cong_2023_sa_ecsr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Cong2023_sa_ecsr.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_aspirin_500_mg_fexuprazan_80_mg&quot;,&quot;label&quot;:&quot;Oh_2023_aspirin_500_mg_fexuprazan_80_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_aspirin_500_mg_fexuprazan_80_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_aspirin_500_mg_only&quot;,&quot;label&quot;:&quot;Oh_2023_aspirin_500_mg_only&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_aspirin_500_mg_only.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_fexuprazan_80_mg_aspirin_500_mg&quot;,&quot;label&quot;:&quot;Oh_2023_fexuprazan_80_mg_aspirin_500_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_fexuprazan_80_mg_aspirin_500_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Oh2023_fexuprazan_80_mg_only&quot;,&quot;label&quot;:&quot;Oh_2023_fexuprazan_80_mg_only&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Oh2023_fexuprazan_80_mg_only.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Sher2023_reference&quot;,&quot;label&quot;:&quot;Sher_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Sher2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Wagner2021_reference&quot;,&quot;label&quot;:&quot;Wagner_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Wagner2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Yellepeddi2020_human&quot;,&quot;label&quot;:&quot;Yellepeddi_2020_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Yellepeddi2020_human.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Yellepeddi2020_nod_shltj_mice&quot;,&quot;label&quot;:&quot;Yellepeddi_2020_nod_shltj_mice&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Yellepeddi2020_nod_shltj_mice.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Zhang2026_reference&quot;,&quot;label&quot;:&quot;Zhang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Zhang2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Calderin2025v2_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Calderin2025v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aspirin_Calderin2026_reference&quot;,&quot;label&quot;:&quot;Calderin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Calderin2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Aspirin_Kereiakes2020_reference&quot;,&quot;label&quot;:&quot;Kereiakes_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aspirin/Aspirin_Kereiakes2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Aspirin — `Aspirin_Calderin2026_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Aspirin's absorption rate and lag time were assigned library placeholder values because they were unreported, rendering the model unsupported.
+> paper_subject_is_other_drug; t0_analyte_identity (+1 more).
 
-<div class="pk-model-meta" hidden drug="Aspirin" model-id="Aspirin_Calderin2026_reference" status="needs_review" stale="false" population="" measured-compound="aspirin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Aspirin" model-id="Aspirin_Calderin2026_reference" status="rejected" stale="false" population="" measured-compound="aspirin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al. Pharmacokinetics of Dexamethasone in Tuberculous Meningitis. Clinical infectious diseases : an official publication of the Infectious Diseases Society of America 82(5):e1036-e1042 (2026).
@@ -29,7 +29,7 @@ Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al.
 <figure class="pk-models-diagram"><img src="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference.svg" alt="Aspirin_Calderin2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_aspirin v_aspirin"></div>
 
@@ -42,7 +42,7 @@ Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al.
 
 ### Reviewer guidance
 
-**Aspirin's absorption rate and lag time were assigned library placeholder values because they were unreported, rendering the model unsupported.**
+**paper_subject_is_other_drug; t0_analyte_identity (+1 more).**
 
-The source did not provide explicit absorption parameters, so default values for the absorption rate and lag time were used. Consequently, the simulated pharmacokinetic profile relies on these assumed conventions rather than data-derived estimates. Extracted — aspirin: CL/F 131 L/h, V 26.6 L.
+Extracted — aspirin: CL/F 131 L/h, V 26.6 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -102,13 +102,14 @@ The source did not provide explicit absorption parameters, so default values for
 
 | check | status | expected | obtained | note |
 |---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity | fail | aspirin (or metabolite) | paper about another drug | paper subject is not aspirin: the paper is about another drug; this one is a co-medication or covariate: The paper reports pharmacokinetic parameters for dexamethasone, not aspirin; aspirin is only mentioned as a co-administered drug in the clinical trial backgroun |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
 | T3_output_variable | pass | C_central (measured=aspirin) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -120,62 +121,9 @@ The source did not provide explicit absorption parameters, so default values for
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference_modelica.zip" download>Aspirin_Calderin2026_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference_fmi.zip" download>Aspirin_Calderin2026_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference_matlab.zip" download>Aspirin_Calderin2026_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference_matlab_simbio.zip" download>Aspirin_Calderin2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference_sbml.zip" download>Aspirin_Calderin2026_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_aspirin/Aspirin_Calderin2026_reference/Aspirin_Calderin2026_reference_cellml.zip" download>Aspirin_Calderin2026_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.1802 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.003 | kg |
-| input | model | `Cl` | 3.639e-05 | m3/s |
-| input | model | `VdPerKg` | 0.00038 | m3/kg |
-| input | model | `ka` | 0.0001389 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al. Pharmacokinetics of Dexamethasone in Tuberculous Meningitis. Clinical infectious diseases : an official publication of the Infectious Diseases Society of America 82(5):e1036-e1042 (2026). [doi:10.1093/cid/ciaf642](https://doi.org/10.1093/cid/ciaf642)
-
-**This record:** Pharmacolibrary, model `Aspirin_Calderin2026_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_aspirin/Aspirin_Calderin2026_reference>
-
-```bibtex
-@misc{pharmacolibrary_AspirinCalderin2026reference,
-  title  = {{Pharmacolibrary model Aspirin_Calderin2026_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_aspirin/Aspirin_Calderin2026_reference},
-  note   = {Parameters from doi:10.1093/cid/ciaf642},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

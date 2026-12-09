@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The elimination rate constant was recorded as 0.97 g/day instead of a time-rate constant, causing a dimensional conflict.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q47 unit g/day ([mass] / [time]) vs 1 / [time].
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Beaudoin2025_reference" status="rejected" stale="false" population="healthy adults" measured-compound="Acetaminophen" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,13 +58,13 @@ Beaudoin JJ, Yang K, Howell BA, Kenz Z, Lakhani VV, Woodhead JL et al. Modeling 
 
 ### Reviewer guidance
 
-**The elimination rate constant was recorded as 0.97 g/day instead of a time-rate constant, causing a dimensional conflict.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q47 unit g/day ([mass] / [time]) vs 1 / [time].**
 
-The record assigns a mass-per-time unit to a parameter defined as the elimination rate constant, which requires a reciprocal time unit. Additionally, the model contains four metabolites with no defined kinetic links to the parent drug, leaving their formation paths unspecified. A second reader disputed several parameter assignments, noting that specific maximum concentration values were incorrectly omitted from the parameter list. Extracted — acetaminophen: AUCt 55.2 μg·h/mL, Css 11.9 μg/mL, kel 0.97 g/day, fm 21.7 %, fu 9.8 %, Cmax 18.7 µg/mL, V 7.96 L, tlag 5.3 min; APAP glucuronide: fm 60.3 %; Catechol: fm 4.9 %.
+A reported unit could not be converted (kel), so that value has no SI equivalent. Extracted — acetaminophen: AUCt 55.2 μg·h/mL, Css 11.9 μg/mL, kel 0.97 g/day, fm 21.7 %, fu 9.8 %, Cmax 18.7 µg/mL, V 7.96 L, tlag 5.3 min; APAP glucuronide: fm 60.3 %; Catechol: fm 4.9 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading acetaminophen → acetaminophen glucuronide (glucuronidation); acetaminophen → acetaminophen sulfate (sulfation); acetaminophen → napqi (cyp2e1 oxidation) …; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

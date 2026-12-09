@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T3_topology_template.
+> T3_topology_template; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Zhao2024_jones_201611" status="needs_review" stale="false" population="adults with hematologic malignancies" measured-compound="venetoclax" parameterization="apparent" topology="1C"></div>
 
@@ -58,7 +58,7 @@ Zhao Y, Guo N, Zhu Y, Shang J, Chen J, Luo X et al. Population Pharmacokinetic M
 
 ### Reviewer guidance
 
-**T3_topology_template.**
+**T3_topology_template; t6_deviations.**
 
 Extracted — venetoclax: CL/F 413 L/Day, Q/F 94.5 L/ Day, V2/F 113 L, V3/F 116 L, V/F 181 L, kabs 0.16 /h.
 
@@ -159,7 +159,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_output_variable | pass | C_central (measured=venetoclax) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict partial; agreement 0.8 (8 of 10 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.8 | a second reader did not contradict the extraction |
 
 <details class="legend">

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;talazoparib&quot;,&quot;href&quot;:&quot;drugs/drug_talazoparib/&quot;},{&quot;label&quot;:&quot;Guo_2022 \u00b7 estimate&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Talazoparib_Guo2022_estimate&quot;,&quot;label&quot;:&quot;Guo_2022_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_talazoparib/Talazoparib_Guo2022_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -22,10 +23,12 @@ Guo C, Yu Y, Chakrabarti J, Piha-Paul SA, Moroose R, Plotka A et al. Evaluation 
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 6 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate.svg" alt="Talazoparib_Guo2022_estimate diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
@@ -81,6 +84,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Departures & gaps
 
+**Deviations:**
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - dropped duplicate Q27 ('θBCCL on CL/F', value '1.074') — already have one for this compound
 - dropped duplicate Q27 ('θLIVER-B on CL/F', value '-0.272') — already have one for this compound
@@ -91,6 +98,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=talazoparib
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'estimate' subgroup of Guo_2022 (paper reports 6 populations: all patients, estimate, mild hepatic, moderate hepatic, normal hepatic, severe hepatic)
+- nonmem_v2_central: 'θV2 /F (L)' read as the central volume and 'θV3 /F (L)' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - companion parameter table S6 transcribed (56 record(s))
@@ -181,19 +189,69 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_modelica.zip" download>Talazoparib_Guo2022_estimate_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_fmi.zip" download>Talazoparib_Guo2022_estimate_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_matlab.zip" download>Talazoparib_Guo2022_estimate_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_matlab_simbio.zip" download>Talazoparib_Guo2022_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_sbml.zip" download>Talazoparib_Guo2022_estimate_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_cellml.zip" download>Talazoparib_Guo2022_estimate_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_nlmixr2.zip" download>Talazoparib_Guo2022_estimate_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.3804 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 1516 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 5e-07 | kg |
+| input | model | `Cl` | 1.348e-06 | m3/s |
+| input | model | `VdPerKg` | 0.002866 | m3/kg |
+| input | model | `VdpPerKg` | 0.004512 | m3/kg |
+| input | model | `k12` | 1.136e-05 | m3/s |
+| input | model | `k21` | 1.136e-05 | m3/s |
+| input | model | `ka` | 0.001819 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Guo C, Yu Y, Chakrabarti J, Piha-Paul SA, Moroose R, Plotka A et al. Evaluation of pharmacokinetics and safety of talazoparib in patients with advanced cancer and varying degrees of hepatic impairment. British journal of clinical pharmacology 88(7):3392–3403 (2022). [doi:10.1111/bcp.15294](https://doi.org/10.1111/bcp.15294)
+
+**This record:** Pharmacolibrary, model `Talazoparib_Guo2022_estimate`. <https://pharmacolibrary.github.io/#/drugs/drug_talazoparib/Talazoparib_Guo2022_estimate>
+
+```bibtex
+@misc{pharmacolibrary_TalazoparibGuo2022estimate,
+  title  = {{Pharmacolibrary model Talazoparib_Guo2022_estimate}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_talazoparib/Talazoparib_Guo2022_estimate},
+  note   = {Parameters from doi:10.1111/bcp.15294},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 0.5 mg, single dose, first-order absorption (ka 6.55 /h, lag 25.3 min, F 1). Dose in the paper: 0.5 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Talazoparib_Guo2022_estimate_params.json` · controls `Talazoparib_Guo2022_estimate_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

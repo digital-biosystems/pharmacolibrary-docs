@@ -79,7 +79,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:33 | 0:01 | 4/0/0 | 0/0/0 | 0/1/1 | 1,959/149 | einfracz / qwen3.8-27b | 14 | 0/0 | 5/0 | 0 |
+| 2026-12-08 03:46 | 0:00 | 4/0/0 | 0/0/0 | 0/1/1 | 1,110/69 | einfracz / qwen3.8-27b | 14 | 0/0 | 5/0 | 0 |
 
 ## Coverage
 
@@ -87,16 +87,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Krauß_2012_PAGE.pdf` | M. Krauß et al., Physiological modeling of inter-individ…, PAGE (2012) | popPK | 5 |  |  | The paper describes a methodological approach using PBPK and MCMC on a pravastatin dataset but does not report specific numeric PK parameter values (CL, V, etc.) in the provided text, which only discusses the methodology and qualitative findings (variability sources). |
-
-<sub>queue written 2026-12-08 01:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -113,8 +103,10 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Krauß_2012_PAGE | irrelevant | 5 | 1 | The paper describes a methodological approach using PBPK and MCMC on a pravastatin dataset but does not report specific numeric PK parameter values (CL, V, etc.) in the provided text, which only discusses the methodology and qualitative findings (variability sources). |
 | popPK | Li_2014_ACoP | relevant | 9 | 2 | The paper describes a PBPK model for pravastatin (human) and compares predictions to clinical data, but specific numeric disposition parameters (CL, V, Q, etc.) are not explicitly listed in the provided evidence text, only described as estimated from un-genotyped data or shown in profiles. |
 | popPK | Lutz_2016_ACoP | relevant | 8 | 3 | The paper is a PBPK study of pravastatin that reports qualitative PK trends and scaling factors, but specific numeric PK parameters (CL, V, ka) are not explicitly listed in the text evidence provided. |
+| popPK | Meyer_2010_PAGE_2 | irrelevant | 4 | 0 | The paper describes a PBPK modeling methodology using gene expression data but contains no specific quantitative PK parameter values (CL, V, etc.) for pravastatin in the provided text. |
 | popPK | PrietoGarcia_2023_PAGE | relevant | 7 | 1 | The paper presents a PBPK model for pravastatin in humans, but specific quantitative PK parameter values (like CL or V) are not explicitly listed in the provided abstract text, though they are inherent to the developed model. |
 | PGx | PrietoGarcia_2023_PAGE | not_relevant | 3 | 1 | The paper presents a PBPK-QSP modeling study simulating the effects of transporter changes (DDI/DGI scenarios) rather than reporting observed pharmacogenomic data from a specific gene variant study on pravastatin PK/PD. |
+| popPK | Tate_2011_PAGE | relevant | 7 | 2 | The paper reports quantitative PK predictions (clearance, AUC recovery percentages) for pravastatin in a PBPK model, but the specific numerical values for clearance and volume are described qualitatively (e.g., "within 1.5-fold") or not explicitly listed as standalone parameters in the evidence. |
 
 
 </details>

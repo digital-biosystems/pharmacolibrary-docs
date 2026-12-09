@@ -20,22 +20,35 @@ Triptorelin is a gonadotropin-releasing hormone agonist used to treat conditions
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| triptorelin | parent | 1311.47 | C64H82N18O13 | DrugBank | [25074470](https://pubchem.ncbi.nlm.nih.gov/compound/25074470) | Müller_1997 |
+| triptorelin | parent | 1311.47 | C64H82N18O13 | DrugBank | [25074470](https://pubchem.ncbi.nlm.nih.gov/compound/25074470) | Müller_1997, Tornøe_2007 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Müller_1997_group_i](drugs/drug_triptorelin/Triptorelin_Mller1997_group_i.md) | held back | 1-compartment, IV | 7 | Müller FO et al., Pharmacokinetics of triptorelin after i…, British journal of clinical… (1997) | [10.1046/j.1365-2125.1997.t01-1-00592.x](https://doi.org/10.1046/j.1365-2125.1997.t01-1-00592.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ group_ii](drugs/drug_triptorelin/Triptorelin_Mller1997_group_ii.md) | held back | 1-compartment, IV | 7 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ group_iii](drugs/drug_triptorelin/Triptorelin_Mller1997_group_iii.md) | held back | 1-compartment, IV | 7 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ group_iv](drugs/drug_triptorelin/Triptorelin_Mller1997_group_iv.md) | held back | 1-compartment, IV | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Müller_1997_group_i](drugs/drug_triptorelin/Triptorelin_Mller1997_group_i.md) | held back | 1-compartment, IV | 7 | Müller FO et al., Pharmacokinetics of triptorelin after i…, British journal of clinical… (1997) | [10.1046/j.1365-2125.1997.t01-1-00592.x](https://doi.org/10.1046/j.1365-2125.1997.t01-1-00592.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [↳ group_ii](drugs/drug_triptorelin/Triptorelin_Mller1997_group_ii.md) | held back | 1-compartment, IV | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [↳ group_iii](drugs/drug_triptorelin/Triptorelin_Mller1997_group_iii.md) | held back | 1-compartment, IV | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [↳ group_iv](drugs/drug_triptorelin/Triptorelin_Mller1997_group_iv.md) | held back | 1-compartment, IV | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, feedback, lhpool, lh, testos…</sub> | [Tornøe_2007_nlmixr2lib](drugs/drug_triptorelin/Triptorelin_Torne2007_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Tornøe CW et al., Population pharmacokinetic/pharmacodyna…, British journal of clinical… (2007) | [10.1111/j.1365-2125.2006.02820.x](https://doi.org/10.1111/j.1365-2125.2006.02820.x) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Romero_2012_TST](drugs/drug_triptorelin/pd_Romero_2012_TST.md) | testosterone ← triptorelin · target-mediated drug disposition | — | Romero E et al., Pharmacokinetic/pharmacodynamic model o…, The Journal of pharmacology… (2012) | [10.1124/jpet.112.195560](https://doi.org/10.1124/jpet.112.195560) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=triptorelin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: GNRHR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,33 +62,27 @@ Triptorelin is a gonadotropin-releasing hormone agonist used to treat conditions
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:08 | 0:38 | 4/0/0 | 1/0/0 | 0/0/0 | 102,996/2,487 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-08 06:26 | 0:01 | 5/0/0 | 1/0/0 | 0/0/0 | 3,865/100 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Romero_2012.pdf` | Romero E et al., Pharmacokinetic/pharmacodynamic model o…, The Journal of pharmacology… (2012) | popPK | 9 | [10.1124/jpet.112.195560](https://doi.org/10.1124/jpet.112.195560) | [22691297](https://pubmed.ncbi.nlm.nih.gov/22691297) | The study describes a population PK/PD model for triptorelin, but the specific quantitative PK parameters (CL, V, etc.) are not listed in the provided text, only PK/PD constants and a minimal concentration threshold. |
-| `Wang_2026.pdf` | Wang K et al., Population Pharmacokinetics for Pediatr…, Clinical pharmacokinetics (2026) | popPK | 9 | [10.1007/s40262-026-01634-4](https://doi.org/10.1007/s40262-026-01634-4) | [41957338](https://pubmed.ncbi.nlm.nih.gov/41957338) | The paper reports a population PK model for triptorelin with allometric scaling exponents, but the specific numeric parameter values (CL, V, Q, ka estimates) are not explicitly listed in the provided text. |
-
-<sub>queue written 2026-10-06 22:08 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | IrurzunArana_2018_ACoP_2 | irrelevant | 3 | 0 | The study focuses on optimizing drug delivery for testosterone effects (PKPD) and does not report quantitative disposition parameters (CL, V, Q, ka) for triptorelin itself. |
+| popPK | Janda_2012_PAGE | relevant | 6 | 2 | The paper discusses a semi-mechanistic PK/PD model for triptorelin and mentions derived plasma concentration targets (e.g., 6 ng/mL), but lacks a full quantitative population-PK parameter list (CL, V, Q, ka) and relies on previous citations for the model structure. |
+| popPK | Janda_2013_PAGE | relevant | 5 | 0 | The paper describes a mechanistic PK/PD model for triptorelin and its effect on testosterone in humans, but the specific numeric disposition parameter values (CL, V, etc.) are cited from a previous reference [1] or generated computationally, and are not listed in the provided text. |
 | popPK | Kwok_2015 | irrelevant | 0 | 0 | The study is an in vitro cytotoxicity investigation reporting EC50 values for cell killing, not pharmacokinetic disposition parameters (CL, V, ka) or PK models for triptorelin. |
 | popPK | Larivière_2008 | irrelevant | 0 | 0 | The paper is an in vitro mechanistic study of intracellular signaling (cAMP pathway) in gonadotrope cells, reporting no pharmacokinetic parameters for triptorelin. |
 | popPK | Melado_2026 | irrelevant | 0 | 0 | The study compares IVF clinical outcomes using triptorelin as a trigger agent and does not report any pharmacokinetic parameters. |
+| popPK | Romero_2011_PAGE | relevant | 6 | 0 | This is a pharmacometric study design paper for triptorelin in humans, but it contains no numeric PK parameter values (CL, V, etc.), focusing only on sample reduction efficiency. |
+| popPK | Romero_2011_PAGE_2 | relevant | 9 | 2 | The paper describes a population PK/PD model for triptorelin, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided text, only derived thresholds and qualitative model features are reported. |
 | popPK | Romero_2012 | relevant | 9 | 2 | The study describes a population PK/PD model for triptorelin, but the specific quantitative PK parameters (CL, V, etc.) are not listed in the provided text, only PK/PD constants and a minimal concentration threshold. |
 | popPK | Tornøe_2007 | irrelevant | 3 | 2 | The study reports PK/PD parameters for LH and testosterone, with triptorelin serving only as a stimulant in the mechanistic model of the HPG axis; triptorelin's own clearance or volume parameters are not reported in the provided evidence. |
 | popPK | Wang_2026 | relevant | 9 | 2 | The paper reports a population PK model for triptorelin with allometric scaling exponents, but the specific numeric parameter values (CL, V, Q, ka estimates) are not explicitly listed in the provided text. |

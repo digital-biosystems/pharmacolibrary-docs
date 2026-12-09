@@ -13,13 +13,39 @@ Daclizumab is a monoclonal antibody immunosuppressant used to treat relapsing fo
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q412920](https://www.wikidata.org/wiki/Q412920), [Wikipedia](https://en.wikipedia.org/wiki/Daclizumab?oldid=1313951697) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Diao_2015_PAGE · CL</text><circle cx="521.1" cy="30.0" r="4" fill="#ef6c00"><title>Diao_2015_PAGE · CL: 0.008833 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Diao_2016_2 · CL/F</text><circle cx="540.0" cy="46.0" r="4" fill="#ef6c00"><title>Diao_2016_2 · CL/F: 0.01 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Othman_2014 · CL/F</text><circle cx="540.0" cy="62.0" r="4" fill="#ef6c00"><title>Othman_2014 · CL/F: 0.01 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Diao_2015_PAGE · V1</text><circle cx="397.7" cy="30.0" r="4" fill="#ef6c00"><title>Diao_2015_PAGE · V1: 3.92 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Diao_2016_2 · V1/F</text><circle cx="396.5" cy="46.0" r="4" fill="#ef6c00"><title>Diao_2016_2 · V1/F: 3.89 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Othman_2014 · V1/F</text><circle cx="396.5" cy="62.0" r="4" fill="#ef6c00"><title>Othman_2014 · V1/F: 3.89 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Othman_2014_reference](drugs/drug_daclizumab/Daclizumab_Othman2014_reference.md) | — | 1-compartment (no model) | 5 | Othman AA et al., Population pharmacokinetics of daclizum…, Clinical pharmacokinetics (2014) | [10.1007/s40262-014-0159-9](https://doi.org/10.1007/s40262-014-0159-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Diao_2015_PAGE_reference](drugs/drug_daclizumab/Daclizumab_Diao2015_reference.md) | — | 2-compartment (no model) | 5 | Lei Diao et al., CD25 Occupancy by Daclizumab HYP in Pat…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states occ_cd25</sub> | [Diao_2016_2_nlmixr2lib_cd25](drugs/drug_daclizumab/Daclizumab_Diao2016v2_nlmixr2lib_cd25.md) | — | nonlinear / manual (no model) | 0 | Diao L et al., Population PK-PD analyses of CD25 occup…, British journal of clinical… (2016) | [10.1111/bcp.13051](https://doi.org/10.1111/bcp.13051) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [↳ nlmixr2lib_cd56bright](drugs/drug_daclizumab/Daclizumab_Diao2016v2_nlmixr2lib_cd56bright.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 19.0%,…</sub> | [↳ nlmixr2lib_treg](drugs/drug_daclizumab/Daclizumab_Diao2016v2_nlmixr2lib_treg.md) | — | nonlinear / manual (no model) | 5 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 19.0%,…</sub> | [Othman_2014_nlmixr2lib](drugs/drug_daclizumab/Daclizumab_Othman2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 5 | Othman AA et al., Population pharmacokinetics of daclizum…, Clinical pharmacokinetics (2014) | [10.1007/s40262-014-0159-9](https://doi.org/10.1007/s40262-014-0159-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_daclizumab/Daclizumab_Othman2014_reference.md) | — | 1-compartment (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Diao_2016_reference](drugs/drug_daclizumab/Daclizumab_Diao2016_reference.md) | — | 2-compartment (no model) | 7 | Diao L et al., Population Pharmacokinetics of Daclizum…, Clinical pharmacokinetics (2016) | [10.1007/s40262-016-0366-7](https://doi.org/10.1007/s40262-016-0366-7) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Pescovitz_2008_reference](drugs/drug_daclizumab/Daclizumab_Pescovitz2008_reference.md) | — | 1-compartment (no model) | 0 | Pescovitz MD et al., Safety and pharmacokinetics of daclizum…, Pediatric transplantation (2008) | [10.1111/j.1399-3046.2007.00830.x](https://doi.org/10.1111/j.1399-3046.2007.00830.x) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Diao_2015_PAGE_CD25_occupancy](drugs/drug_daclizumab/pd_Diao_2015_PAGE_CD25_occupancy.md) | CD25 receptor occupancy ← daclizumab HYP · direct sigmoid Emax (Hill) effect | — | Lei Diao et al., CD25 Occupancy by Daclizumab HYP in Pat…, PAGE (2015) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=daclizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: C1QA (unknown), C1QB (unknown), C1QC (unknown), C1R (unknown), FCGR1A (unknown), FCGR2A (unknown), FCGR2B (unknown), FCGR2C (unknown), FCGR3A (unknown), FCGR3B (unknown), IL2RA (antibody), IL2RB (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -33,29 +59,26 @@ Daclizumab is a monoclonal antibody immunosuppressant used to treat relapsing fo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:07 | 1:12 | 1/2/0 | 0/0/0 | 0/0/0 | 31,450/3,496 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 20:55 | 0:38 | 6/2/0 | 1/0/0 | 0/0/0 | 12,909/5,437 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 17 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Diao_2016.pdf` | Diao L et al., Population Pharmacokinetics of Daclizum…, Clinical pharmacokinetics (2016) | popPK | 10 | [10.1007/s40262-016-0366-7](https://doi.org/10.1007/s40262-016-0366-7) | [26873229](https://pubmed.ncbi.nlm.nih.gov/26873229) | The paper reports specific quantitative population pharmacokinetic parameters (CL, V, half-life, bioavailability) for daclizumab in the abstract. |
-| `Othman_2014.pdf` | Othman AA et al., Population pharmacokinetics of daclizum…, Clinical pharmacokinetics (2014) | popPK | 10 | [10.1007/s40262-014-0159-9](https://doi.org/10.1007/s40262-014-0159-9) | [25212703](https://pubmed.ncbi.nlm.nih.gov/25212703) | The paper reports a population pharmacokinetic model for daclizumab in healthy volunteers with specific numeric values for clearance, volume of distribution, and bioavailability provided in the text. |
-| `Pescovitz_2008.pdf` | Pescovitz MD et al., Safety and pharmacokinetics of daclizum…, Pediatric transplantation (2008) | popPK | 8 | [10.1111/j.1399-3046.2007.00830.x](https://doi.org/10.1111/j.1399-3046.2007.00830.x) | [18466432](https://pubmed.ncbi.nlm.nih.gov/18466432) | The study reports quantitative PK exposure metrics (AUC/trough levels) and uses a NONMEM population model for daclizumab in humans, although specific structural model parameters (CL, V) are not explicitly listed in the text snippet. |
-| `Li_2009.pdf` | Li J et al., Two doses of humanized anti-CD25 antibo…, mAbs (2009) | popPK | 6 | [10.4161/mabs.1.1.7399](https://doi.org/10.4161/mabs.1.1.7399) | [20046574](https://pubmed.ncbi.nlm.nih.gov/20046574) | The study reports PK modeling (one-compartment) for daclizumab but provides no specific numeric parameter values (CL, V, t1/2) for daclizumab in the evidence, only qualitative similarity to the comparator. |
+| `Diao_2015_PAGE.pdf` | Lei Diao et al., CD25 Occupancy by Daclizumab HYP in Pat…, PAGE (2015) | popPK | 10 |  |  | The text explicitly reports quantitative population PK parameters (CL, Vc, Vp, bioavailability, half-life) for daclizumab in humans. |
 | `Minocha_2016.pdf` | Minocha M et al., Blockade of the High-Affinity Interleuk…, Clinical pharmacokinetics (2016) | pd | 5 | [10.1007/s40262-015-0305-z](https://doi.org/10.1007/s40262-015-0305-z) | [26242380](https://www.ncbi.nlm.nih.gov/pubmed/26242380) | metadata signals extractable PD data (sigmoid) |
 | `Tran_2016.pdf` | Tran JQ et al., Therapeutic protein-drug interaction as…, British journal of clinical… (2016) | pgx | 7 | [10.1111/bcp.12936](https://doi.org/10.1111/bcp.12936) | [26991517](https://www.ncbi.nlm.nih.gov/pubmed/26991517) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 
-<sub>queue written 2026-10-07 00:07 UTC</sub>
+<sub>queue written 2026-12-07 20:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -75,4 +98,4 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaclizumab%5D&amp;body=Drug%3A%20daclizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daclizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 00:07 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 20:54 UTC</sub>

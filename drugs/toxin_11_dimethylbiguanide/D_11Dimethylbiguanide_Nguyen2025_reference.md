@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The Cmax value of 8.92 for metformin is recorded with the unit nM/mg, which is dimensionally incompatible with the concentration mass ratio required for model fitting.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM/mg ([length] / [mass]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_Nguyen2025_reference" status="rejected" stale="false" population="adults with type 2 diabetes stabilized on therapeutic doses of metformin" measured-compound="1,1-Dimethylbiguanide (Metformin)" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,11 +56,11 @@ Nguyen JT, Arian CM, Tanna RS, Cherel MG, Layton ME, White JR et al. The Pharmac
 
 ### Reviewer guidance
 
-**The Cmax value of 8.92 for metformin is recorded with the unit nM/mg, which is dimensionally incompatible with the concentration mass ratio required for model fitting.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM/mg ([length] / [mass]) vs [mass] / [length] ** 3.**
 
-The extracted Cmax for 1,1-Dimethylbiguanide has a value of 8.92 with the unit nM/mg. This unit represents a mass-normalized concentration, which creates a dimensional conflict against the expected concentration or volume-based parameters. The unit could not be converted to standard SI units, leaving the parameter without a valid value for the model. Extracted — 1,1-Dimethylbiguanide (Metformin): AUC 59.6 ng/mL*h, Cmax 8.92 nM/mg, t1/2z 4.73 h, tmax 3.5 h, CLR 259 mL/min, V 276 L.
+A reported unit could not be converted (AUC and Cmax), so that value has no SI equivalent. None of the extracted parameters is 11 dimethylbiguanide's own; they describe 1,1-Dimethylbiguanide (Metformin). Extracted — 1,1-Dimethylbiguanide (Metformin): AUC 59.6 ng/mL*h, Cmax 8.92 nM/mg, t1/2z 4.73 h, tmax 3.5 h, CLR 259 mL/min, V 276 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;ziprasidone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ziprasidone_Bao2024_reference&quot;,&quot;label&quot;:&quot;Bao_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ziprasidone_Izat2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Izat_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Izat2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Pilla2013_nlmixr2lib_panss_subscales&quot;,&quot;label&quot;:&quot;Pilla_2013_nlmixr2lib_panss_subscales&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Pilla2013_nlmixr2lib_panss_subscales.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Bao2024_reference&quot;,&quot;label&quot;:&quot;Bao_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ziprasidone
 
@@ -21,17 +21,17 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ziprasidone | parent | 412.936 | C21H21ClN4OS | DrugBank | [60854](https://pubchem.ncbi.nlm.nih.gov/compound/60854) | Bao_2024 |
+| ziprasidone | parent | 412.936 | C21H21ClN4OS | DrugBank | [60854](https://pubchem.ncbi.nlm.nih.gov/compound/60854) | Bao_2024, Izat_2025, Pilla_2013 |
 
 ## Start here
 
-> **Bao_2024_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> Chinese psychiatric disorder patients. [Run it in the simulator](drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md?tab=Simulation) · [record](drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md)
+> **Izat_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy adult volunteers., n = 12. [Run it in the simulator](drugs/drug_ziprasidone/Ziprasidone_Izat2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ziprasidone/Ziprasidone_Izat2025_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2026 · CL</text><circle cx="351.8" cy="30.0" r="4" fill="#ef6c00"><title>Li_2026 · CL: 8.41 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bao_2024 · CL</text><circle cx="412.7" cy="46.0" r="4" fill="#ef6c00"><title>Bao_2024 · CL: 18.74 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bao_2024 · V</text><circle cx="204.8" cy="30.0" r="4" fill="#ef6c00"><title>Bao_2024 · V: 110.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Li_2026 · V</text><circle cx="532.2" cy="46.0" r="4" fill="#ef6c00"><title>Li_2026 · V: 950 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2026 · CL</text><circle cx="351.8" cy="30.0" r="4" fill="#ef6c00"><title>Li_2026 · CL: 8.41 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bao_2024 · CL</text><circle cx="412.7" cy="46.0" r="4" fill="#ef6c00"><title>Bao_2024 · CL: 18.74 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Izat_2025 · CL</text><circle cx="428.4" cy="62.0" r="4" fill="#2e7d32"><title>Izat_2025 · CL: 23.04 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Pilla_2013 · CL/F</text><circle cx="493.2" cy="78.0" r="4" fill="#2e7d32"><title>Pilla_2013 · CL/F: 54 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bao_2024 · V</text><circle cx="372.4" cy="30.0" r="4" fill="#ef6c00"><title>Bao_2024 · V: 110.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Li_2026 · V</text><circle cx="536.1" cy="46.0" r="4" fill="#ef6c00"><title>Li_2026 · V: 950 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Izat_2025 · V1</text><circle cx="338.6" cy="62.0" r="4" fill="#2e7d32"><title>Izat_2025 · V1: 70.7 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Pilla_2013 · V1/F</text><circle cx="354.9" cy="78.0" r="4" fill="#2e7d32"><title>Pilla_2013 · V1/F: 87.5 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,8 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Izat_2025_nlmixr2lib](drugs/drug_ziprasidone/Ziprasidone_Izat2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Izat (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Pilla_2013_nlmixr2lib_panss_subscales](drugs/drug_ziprasidone/Ziprasidone_Pilla2013_nlmixr2lib_panss_subscales.md) | ▶ model + simulator | 1-compartment, oral | 3 | Pilla Reddy V et al., Pharmacokinetic-pharmacodynamic modelli…, Schizophrenia research (2013) | [10.1016/j.schres.2013.02.010](https://doi.org/10.1016/j.schres.2013.02.010) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Bao_2024_reference](drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bao S et al., Ziprasidone population pharmacokinetics…, Naunyn-Schmiedeberg's archi… (2024) | [10.1007/s00210-024-03244-y](https://doi.org/10.1007/s00210-024-03244-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Li_2026_reference](drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Li X et al., Multi-objective optimization in populat…, Journal of pharmacokinetics… (2026) | [10.1007/s10928-026-10036-9](https://doi.org/10.1007/s10928-026-10036-9) |
 
@@ -67,6 +69,27 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ziprasidone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` unknown | DrugBank actor |
+| absorption | stomach | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` unknown, `ORM1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` unknown | DrugBank actor |
+| distribution | placenta | `ABCB1` unknown | DrugBank actor |
+| distribution | testis | `ABCB1` unknown | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `AOX1` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` unknown | DrugBank actor |
+| excretion | liver | `ABCB1` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA2A (target), ADRA2B (target), ADRA2C (target), CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target), CHRNA7 (binder), DRD1 (target), DRD2 (target), DRD3 (target), DRD4 (target), DRD5 (target), GRIK3 (target), HRH1 (target), HTR1A (target), HTR1B (target), HTR1D (target), HTR1E (target), HTR2A (target), HTR2C (target), HTR3A (target), HTR5A (target), HTR6 (target), HTR7 (target), SLC18A2 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -79,14 +102,24 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:21 | 0:06 | 2/0/0 | 4/0/0 | 0/0/4 | 4,001/112 | einfracz / qwen3.8-27b | 32 | 4/25 | 31/1 | 0 |
+| 2026-12-08 06:29 | 0:01 | 4/0/0 | 4/0/0 | 0/0/4 | 1,219/91 | einfracz / qwen3.8-27b | 32 | 4/25 | 31/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 248 matched, 147 returned
 - **screened:** 3  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 2  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Biesdorf_2018_ACoP.pdf` | Carla Biesdorf et al., Physiologically-based pharmacokinetic m… (2018) | popPK | 8 |  |  | The paper describes a PBPK model for ziprasidone in humans, but the provided evidence only contains model validation metrics (MFEs) rather than the specific quantitative PK parameter values (CL, V, etc.) which are likely in the full text or supplementary data not fully displayed. |
+
+<sub>queue written 2026-12-08 06:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -111,6 +144,7 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 | PGx | Baptista_2004 | not_relevant | 0 | 0 | The paper is a review of metabolic syndrome mechanisms in psychiatric patients and notes ziprasidone's weight neutrality, but it does not report any gene variant affecting a pharmacokinetic or pharmacodynamic parameter of ziprasidone. |
 | popPK | Beedham_2003 | irrelevant | 1 | 0 | The paper is a mechanistic review discussing metabolic pathways (aldehyde oxidase vs CYP3A4) without providing quantitative PK parameters like clearance, volume, or half-life. |
 | PGx | Beedham_2003 | not_relevant | 0 | 0 | The paper states that there is no evidence of genetic polymorphism in aldehyde oxidase and that ziprasidone exposure is unimodal, explicitly indicating an absence of pharmacogenomic effects rather than reporting one. |
+| popPK | Biesdorf_2018_ACoP | relevant | 8 | 3 | The paper describes a PBPK model for ziprasidone in humans, but the provided evidence only contains model validation metrics (MFEs) rather than the specific quantitative PK parameter values (CL, V, etc.) which are likely in the full text or supplementary data not fully displayed. |
 | popPK | Bigos_2011 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of olanzapine; ziprasidone is mentioned only as a comparator drug in a secondary analysis where no specific PK parameter values are provided. |
 | PGx | Bigos_2011 | not_relevant | 0 | 0 | The paper reports pharmacogenomic effects for olanzapine, not ziprasidone. |
 | popPK | Bishop_2010 | irrelevant | 0 | 0 | The paper is a review of iloperidone, and ziprasidone is mentioned only as a comparator without any reported pharmacokinetic parameters. |
@@ -257,6 +291,8 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 | PGx | Prior_2003 | not_relevant | 2 | 1 | The paper is a review of CYP450 metabolic pathways for second-generation antipsychotics; it states ziprasidone is metabolized by CYP3A4 but does not report specific pharmacogenomic effects of gene variants on PK or PD parameters. |
 | popPK | Raggi_2004 | irrelevant | 1 | 0 | This is a review article that mentions ziprasidone only briefly, with no original quantitative PK parameters or extractable numeric values provided in the evidence. |
 | PGx | Raggi_2004 | not_relevant | 0 | 0 | The paper is a general review of atypical antipsychotics and does not report pharmacogenomic data or genotype-specific PK/PD parameters for ziprasidone. |
+| popPK | Reddy_2011_PAGE | irrelevant | 1 | 0 | This is a PK-PD study focused on the relationship between drug concentration and PANSS scores (efficacy), with no specific numeric PK parameter values (CL, V, Ka) reported for ziprasidone in the evidence. |
+| popPK | Reddy_2012_PAGE | irrelevant | 0 | 0 | The study focuses on receptor occupancy (PD) and does not report specific numeric pharmacokinetic parameters (CL, V, etc.) for ziprasidone in the provided text. |
 | popPK | Rendina_2025 | irrelevant | 0 | 0 | This is a bioinformatics study of human–gut microbiome homologs of xenobiotic metabolism enzymes; ziprasidone is not mentioned and no PK parameters appear. |
 | popPK | Reynolds_2010 | irrelevant | 0 | 0 | The paper is a pharmacological review of metabolic mechanisms and does not report quantitative pharmacokinetic parameters for ziprasidone. |
 | PGx | Reynolds_2010 | not_relevant | 3 | 0 | The paper discusses general pharmacological mechanisms of metabolic side effects in antipsychotics, including pharmacogenetic associations with 5-HT2C and leptin for weight gain, but does not report specific gene variant effects on PK/PD parameters for ziprasidone. |
@@ -273,6 +309,7 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 | popPK | Sheehan_2010 | irrelevant | 0 | 0 | The paper is a narrative review of excretion and metabolism profiles for multiple drugs, lacking original quantitative PK parameters (CL, V, ka) or compartmental models for ziprasidone. |
 | PGx | Sheehan_2010 | not_relevant | 0 | 0 | The paper is a review of general metabolism and excretion profiles of atypical antipsychotics and does not report specific pharmacogenomic variants affecting ziprasidone's PK or PD. |
 | popPK | Sherer_2012 | relevant | 7 | 3 | Ziprasidone is one of seven compounds with a population PK model built (233 schizophrenia patients, 568 concentrations), but the numeric parameter values for ziprasidone are not shown in the evidence—tables list other drugs and ziprasidone values appear to live in supplementary material. |
+| popPK | Sherer_2012_PAGE | irrelevant | 1 | 0 | This is a methods paper comparing genetic algorithms for model building; while it mentions a ziprasidone case study, it only reports qualitative model comparisons (OFV differences) and does not provide quantitative PK parameter values like CL, V, or ka. |
 | popPK | Sherer_2014_ACoP | irrelevant | 2 | 0 | The paper is a methodology comparison using ziprasidone as one of three case studies, but it provides no specific quantitative PK parameters (CL, V, etc.) for ziprasidone, only referring to OFV values and citing an external source for the data. |
 | popPK | Siafis_2025 | irrelevant | 0 | 0 | This is a protocol for an IPD meta-analysis of antipsychotic efficacy/tolerability; ziprasidone is only listed among included drugs, with no PK parameters reported. |
 | popPK | Simon_2022 | irrelevant | 2 | 0 | This is a review article discussing the impact of comorbidities on antipsychotic pharmacokinetics, and the provided evidence contains no specific quantitative PK parameter values (CL, V, etc.) for ziprasidone. |
@@ -327,4 +364,4 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bziprasidone%5D&amp;body=Drug%3A%20ziprasidone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ziprasidone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 06:58 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-11-24 07:19 UTC</sub>

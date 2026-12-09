@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 20, model 1.99); x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 20, model 1.7); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="sorafenib" model-id="Sorafenib_Huh2021_nexavar_200_mg" status="needs_review" stale="false" population="healthy volunteers" measured-compound="sorafenib" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,7 +57,7 @@ Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 20, model 1.99); x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 20, model 1.7); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmax and AUClast), so that value has no SI equivalent. Extracted — sorafenib: Cmax 2.95e+03 μg/L, AUClast 7.37e+04 h·μg/L, t1/2z 22.2 h, V 8.17 L, CL 3.33 L/h.
 
@@ -176,7 +176,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.222 (4 of 18 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.222 | cross-check agreement 0.222 is below 0.5: verdict partial; agreement 0.222 (4 of 18 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (qwen3.8-27b) |
 | T1_cmax | reference | skipped | 22 | 0.01183 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 20 | 1.992 | 0.0996 | reported 20.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 20 | 1.697 | 0.0849 | reported 20.0 h→SI vs simulated h |
 | T1_tmax | reference | skipped | 4 | 0.1833 |  | unresolved time unit 'h post-dose' |
 
 <details class="legend">

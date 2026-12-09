@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Vinblastine terminal half-life, volume of distribution, and steady-state volume are abstract-derived summary statistics with range midpoints substituted for fitted parameters.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Owellen1975_reference" status="needs_review" stale="false" population="two patients with malignant disease" measured-compound="Vinblastine" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Owellen RJ, Hartke CA. The pharmacokinetics of 4-acetyl tritium vinblastine in t
 
 ### Reviewer guidance
 
-**Vinblastine terminal half-life, volume of distribution, and steady-state volume are abstract-derived summary statistics with range midpoints substituted for fitted parameters.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The model relies exclusively on abstract data, meaning reported summary statistics replace estimated parameters. Values for vinblastine terminal half-life (4.515 min), volume of distribution (29.7 liters), and steady-state volume of distribution (86.4 liters) are recorded as midpoints from ranges rather than individual fitted estimates. Extracted — vinblastine: V 29.7 liters, Vss 86.4 liters, t1/2z 4.51 min.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinblastine: V 29.7 liters, Vss 86.4 liters, t1/2z 4.51 min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mg/L/h ([mass] / [length] ** 3 / [time]) vs [mass] / [time].
 
 <div class="pk-model-meta" hidden drug="gsk2831781" model-id="Gsk2831781_Zecchin2021_reference" status="rejected" stale="false" population="healthy males and psoriasis patients" measured-compound="GSK2831781" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Chiara Zecchin, Lia Liefaard. mPBPK and PD modelling and simulation to predict d
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mg/L/h ([mass] / [length] ** 3 / [time]) vs [mass] / [time].**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gsk2831781: CL 0.0119 L/h, Vmax 0.0282 mg/L/h, Km 0.225 mg/L, kel 1.1 1/hr.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of degradation rate of drug + soluble target complex: this record has none, the second reading 0.0046; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

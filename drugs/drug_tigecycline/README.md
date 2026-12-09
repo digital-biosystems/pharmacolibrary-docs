@@ -88,7 +88,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:57 | 0:01 | 13/3/0 | 7/0/0 | 0/0/0 | 2,591/29 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-08 02:58 | 0:01 | 13/3/0 | 7/0/0 | 0/0/0 | 1,104/81 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
@@ -103,9 +103,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Sfouni_2015_PAGE.pdf` | Maria Sfouni et al., Prediction of subtherapeutic tigecyclin…, PAGE (2015) | popPK | 6 |  |  | The paper simulates data using a literature two-compartment population PK model for tigecycline but does not report the specific quantitative parameter values (CL, V, Q) in the provided text. |
+| `Karani_2011_PAGE.pdf` | O. Karani et al., Assessment of dosage regimens of tigecy…, PAGE (2011) | popPK | 8 |  |  | The study reports individual Empirical Bayes Estimates (EBE) and population priors for tigecycline pharmacokinetics in humans, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
 
-<sub>queue written 2026-12-07 21:46 UTC</sub>
+<sub>queue written 2026-12-08 02:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -117,6 +117,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Cunha_2017 | irrelevant | 1 | 0 | This is a review article focusing on clinical dosing strategies and pharmacodynamic efficacy rather than an original study reporting quantitative population pharmacokinetic parameters like clearance or volume of distribution. |
 | popPK | Dai_2025 | irrelevant | 3 | 8 | The paper is a systematic review of population PK studies, and although it summarizes typical parameter ranges and specific study values in the text, it is not an original study reporting primary data from tigecycline administration. |
 | popPK | Hu_2026 | relevant | 10 | 0 | The paper describes a population pharmacokinetic model of tigecycline, but specific numeric parameter values (e.g., CL, V) are not present in the provided abstract/text, only qualitative model descriptions and PTA outcomes. |
+| popPK | Karani_2011_PAGE | relevant | 8 | 0 | The study reports individual Empirical Bayes Estimates (EBE) and population priors for tigecycline pharmacokinetics in humans, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
 | popPK | Leng_2021 | irrelevant | 1 | 0 | The paper discusses PK/PD targets and dosage optimization conceptually but does not report original quantitative disposition parameters or numeric model values. |
 | popPK | MacGowan_2008 | irrelevant | 2 | 0 | The paper is explicitly identified as a "brief review" summarizing previously published data, and no original quantitative pharmacokinetic parameter values (CL, V, etc.) are present in the provided text. |
 | popPK | Meagher_2005 | irrelevant | 2 | 0 | The text describes a review or profile summarizing findings without providing specific numeric population PK parameter values (CL, V, Q) in the provided evidence. |

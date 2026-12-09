@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> Distribution volume V2 (19.308) and intercompartmental clearance Q (20.162) for 18F-deoxy-thiamine have units of mass (g, g/min) instead of volume and volume/time, making conversion impossible.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit g ([mass]) vs [length] ** 3; Q30 unit g/min ([mass] / [time]) vs [length] ** 3 / [time].
 
 <div class="pk-model-meta" hidden drug="Thiamine" model-id="Thiamine_Wang2020_reference" status="rejected" stale="false" population="ICR mice" measured-compound="18F-deoxy-thiamine" parameterization="mechanistic" topology="1C"></div>
 
@@ -61,11 +61,11 @@ Wang C, Zhang S, Zou Y, Ma H, Jiang D, Sheng L et al. A novel PET tracer 18F-deo
 
 ### Reviewer guidance
 
-**Distribution volume V2 (19.308) and intercompartmental clearance Q (20.162) for 18F-deoxy-thiamine have units of mass (g, g/min) instead of volume and volume/time, making conversion impossible.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit g ([mass]) vs [length] ** 3; Q30 unit g/min ([mass] / [time]) vs [length] ** 3 / [time].**
 
-The record reports V2 and Q for 18F-deoxy-thiamine using units of grams and grams per minute, which are dimensionally incompatible with volume and clearance. These unit errors prevented conversion to SI units, meaning no valid numerical values could be established for the model. Extracted — 18F-deoxy-thiamine: V2 19.3 g, Q 20.2 g/min, t1/2α 0.082 min, t1/2β 6.38 min, AUCt 37.3 %IA/g * min, AUC∞ 37.4 %IA/g * min, kel 0.874 min−1, k12 6.59 min−1, … (+1).
+A reported unit could not be converted (V2, Q, AUCt and AUC∞), so that value has no SI equivalent. None of the extracted parameters is thiamine's own; they describe 18F-deoxy-thiamine. Extracted — 18F-deoxy-thiamine: V2 19.3 g, Q 20.2 g/min, t1/2α 0.082 min, t1/2β 6.38 min, AUCt 37.3 %IA/g * min, AUC∞ 37.4 %IA/g * min, kel 0.874 min−1, k12 6.59 min−1, … (+1).
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

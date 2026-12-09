@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 15 mg oral (N05CD08)",
  "model_id": "Midazolam_Burtin1994_mean_estimate_se_index_data_set",
  "molar_masses": {
-  "central.C": 0.325767
+  "C_central": 0.325767
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.566666666666667e-06,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 10038.4505464142
+  "C_central": 10038.4505464142
  },
  "reference_peaks": {
-  "central.C": 0.0001897982840099985
+  "C_central": 0.0001897982840099985
  },
  "stop_time": 86400.0,
  "template": "PK_2C_enteral",

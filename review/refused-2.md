@@ -1,12 +1,105 @@
 <div class="pk-crumbs" data-crumbs='[{"label":"Curator queue","href":"review/README.md"},{"label":"Refused by engineer"}]'></div>
 
 
-## Refused by engineer (1621) · rows 1201–1621 of 1621
+## Refused by engineer (1735) · rows 1201–1735 of 1735
 
 The engineer built the model and refused to ship it: core or peripheral parameters would come from library defaults, or a rate, volume, fraction or delay is negative. The extraction needs correcting before the record can be modelled.
 
 | Drug | Record | Reason | Second reading |
 |---|---|---|---|
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_10_mg_olopatadine_oral_tablet](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_10_mg_olopatadine_oral_t.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_10_mg_olopatadine_oral_tablet1](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_10_mg_olopatadine_oral_t.md) | core parameter(s) left to base-class default: Tb[1] | confirmed |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_olopatadine_0_77](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_olopatadine_0_77.md) | core parameter(s) left to base-class default: Tb[1] | confirmed |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_olopatadine_0_77_2](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_olopatadine_0_77_2.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · single_dose_10_mg_olopatadine_oral_tablet](/drugs/toxin_olopatadine/Olopatadine_Meier2017_single_dose_10_mg_olopatadine_oral_tab.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · single_dose_10_mg_olopatadine_oral_tablet1](/drugs/toxin_olopatadine/Olopatadine_Meier2017_single_dose_10_mg_olopatadine_oral_tab.md) | core parameter(s) left to base-class default: Tb[1] | confirmed |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · single_dose_olopatadine_0_77](/drugs/toxin_olopatadine/Olopatadine_Meier2017_single_dose_olopatadine_0_77.md) | core parameter(s) left to base-class default: Tb[1] | confirmed |
+| [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · single_dose_olopatadine_0_77_2](/drugs/toxin_olopatadine/Olopatadine_Meier2017_single_dose_olopatadine_0_77_2.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
+| [omadacycline](/drugs/drug_omadacycline/) | [Lakota_2020 · reference](/drugs/drug_omadacycline/Omadacycline_Lakota2020_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31 | disputed |
+| [omeprazole](/drugs/drug_omeprazole/) | [Zhao_2018 · reference](/drugs/drug_omeprazole/Omeprazole_Zhao2018_reference.md) | core parameter(s) left to base-class default: CLelim[central] | disputed |
+| [Omeprazole](/drugs/toxin_omeprazole/) | [Chen_2022 · reference](/drugs/toxin_omeprazole/Omeprazole_Chen2022_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
+| [ondansetron](/drugs/drug_ondansetron/) | [Chiang_2021 · estimate](/drugs/drug_ondansetron/Ondansetron_Chiang2021_estimate.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | partial |
+| [ondansetron](/drugs/drug_ondansetron/) | [Chiang_2021_2 · reference](/drugs/drug_ondansetron/Ondansetron_Chiang2021v2_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [Ondansetron](/drugs/toxin_ondansetron/) | [Alqahtani_2023 · reference](/drugs/toxin_ondansetron/Ondansetron_Alqahtani2023_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Ondansetron](/drugs/toxin_ondansetron/) | [Ezuruike_2022 · 47_b](/drugs/toxin_ondansetron/Ondansetron_Ezuruike2022_47_b.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Ondansetron](/drugs/toxin_ondansetron/) | [Tenjarla_1998 · reference](/drugs/toxin_ondansetron/Ondansetron_Tenjarla1998_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [opium alkaloids with morphine](/drugs/drug_opium_alkaloids_with_morphine/) | [Simons_2023 · reference](/drugs/drug_opium_alkaloids_with_morphine/OpiumAlkaloidsWithMorphine_Simons2023_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Ornithine](/drugs/toxin_ornithine/) | [Granados_2020 · ha](/drugs/toxin_ornithine/Ornithine_Granados2020_ha.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Orotic acid](/drugs/toxin_orotic_acid/) | [Fork_2011 · reference](/drugs/toxin_orotic_acid/OroticAcid_Fork2011_reference.md) | core parameter(s) left to base-class default: Cl, Vd | confirmed |
+| [Oryzalin](/drugs/toxin_oryzalin/) | [Dvorakova_1997 · reference](/drugs/toxin_oryzalin/Oryzalin_Dvorakova1997_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Ouabain](/drugs/toxin_ouabain/) | [Al-Abdulraheem_2026 · reference](/drugs/toxin_ouabain/Ouabain_AlAbdulraheem2026_reference.md) | core parameter(s) left to base-class default: Cl | confirmed |
+| [oxaliplatin](/drugs/drug_oxaliplatin/) | [Zhu_2023 · reference](/drugs/drug_oxaliplatin/Oxaliplatin_Zhu2023_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [Oxaliplatin](/drugs/toxin_oxaliplatin/) | [Hill_2020 · reference](/drugs/toxin_oxaliplatin/Oxaliplatin_Hill2020_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [Oxaliplatin](/drugs/toxin_oxaliplatin/) | [Matha_2020 · dachpt_loaded_np_calulated_values](/drugs/toxin_oxaliplatin/Oxaliplatin_Matha2020_dachpt_loaded_np_calulated_values.md) | core parameter(s) left to base-class default: A[1], A[2] | disputed |
+| [Oxaliplatin](/drugs/toxin_oxaliplatin/) | [Matha_2020 · oxaliplatin_calulated_values](/drugs/toxin_oxaliplatin/Oxaliplatin_Matha2020_oxaliplatin_calulated_values.md) | core parameter(s) left to base-class default: A[1], A[2] | disputed |
+| [Oxaliplatin](/drugs/toxin_oxaliplatin/) | [Nikanjam_2015 · reference](/drugs/toxin_oxaliplatin/Oxaliplatin_Nikanjam2015_reference.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
+| [Oxaliplatin](/drugs/toxin_oxaliplatin/) | [Peribañez-Dominguez_2025 · oxaliplatin_parent_drug](/drugs/toxin_oxaliplatin/Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug.md) | core parameter(s) left to base-class default: Cl | confirmed |
+| [oxazepam](/drugs/drug_oxazepam/) | [Imbert_2016 · reference](/drugs/drug_oxazepam/Oxazepam_Imbert2016_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | partial |
+| [Oxazepam](/drugs/toxin_oxazepam/) | [Klotz_1978 · reference](/drugs/toxin_oxazepam/Oxazepam_Klotz1978_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Oxazepam](/drugs/toxin_oxazepam/) | [Klotz_1980 · reference](/drugs/toxin_oxazepam/Oxazepam_Klotz1980_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Oxcarbazepine](/drugs/toxin_oxcarbazepine/) | [Chen_2021 · reference](/drugs/toxin_oxcarbazepine/Oxcarbazepine_Chen2021_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Oxcarbazepine](/drugs/toxin_oxcarbazepine/) | [Jang_2021 · reference](/drugs/toxin_oxcarbazepine/Oxcarbazepine_Jang2021_reference.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
+| [Oxcarbazepine](/drugs/toxin_oxcarbazepine/) | [Park_2012 · reference](/drugs/toxin_oxcarbazepine/Oxcarbazepine_Park2012_reference.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
+| [Oxcarbazepine](/drugs/toxin_oxcarbazepine/) | [Sinha_2022 · compound](/drugs/toxin_oxcarbazepine/Oxcarbazepine_Sinha2022_compound.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
+| [Oxcarbazepine](/drugs/toxin_oxcarbazepine/) | [Sinha_2026 · reference](/drugs/toxin_oxcarbazepine/Oxcarbazepine_Sinha2026_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Oxybenzone](/drugs/toxin_oxybenzone/) | [Kadry_1995 · reference](/drugs/toxin_oxybenzone/Oxybenzone_Kadry1995_reference.md) | core parameter(s) left to base-class default: A[1], A[2] | unchecked |
+| [Oxycodone](/drugs/toxin_oxycodone/) | [Boström_2006 · reference](/drugs/toxin_oxycodone/Oxycodone_Bostrm2006_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [Oxycodone](/drugs/toxin_oxycodone/) | [Kokubun_2014 · reference](/drugs/toxin_oxycodone/Oxycodone_Kokubun2014_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [Oxycodone](/drugs/toxin_oxycodone/) | [Marsousi_2014 · final](/drugs/toxin_oxycodone/Oxycodone_Marsousi2014_final.md) | core parameter(s) left to base-class default: CLelim[central] | disputed |
+| [Oxycodone](/drugs/toxin_oxycodone/) | [Marsousi_2014 · initial_model](/drugs/toxin_oxycodone/Oxycodone_Marsousi2014_initial_model.md) | core parameter(s) left to base-class default: CLelim[central] | disputed |
+| [oxymorphone](/drugs/drug_oxymorphone/) | [Sadiq_2013 · reference](/drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [Oxymorphone](/drugs/toxin_oxymorphone/) | [Adams_2005 · reference](/drugs/toxin_oxymorphone/Oxymorphone_Adams2005_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [p-Cresol](/drugs/toxin_p_cresol/) | [Bammens_2003 · reference](/drugs/toxin_p_cresol/PCresol_Bammens2003_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [p-Cresol](/drugs/toxin_p_cresol/) | [Camacho_2016 · reference](/drugs/toxin_p_cresol/PCresol_Camacho2016_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [p-Cresol](/drugs/toxin_p_cresol/) | [Mair_2021 · reference](/drugs/toxin_p_cresol/PCresol_Mair2021_reference.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
+| [p-Cresol](/drugs/toxin_p_cresol/) | [Meyer_2023 · reference](/drugs/toxin_p_cresol/PCresol_Meyer2023_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Mair_2021 · reference](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Mair2021_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Pham_2008 · reference](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Pham2008_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Xie_2025 · ckd1n_45](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Xie2025_ckd1n_45.md) | core parameter(s) left to base-class default: Vd | partial |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Xie_2025 · ckd2n_33](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Xie2025_ckd2n_33.md) | core parameter(s) left to base-class default: Vd | partial |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Xie_2025 · ckd3n_36](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Xie2025_ckd3n_36.md) | core parameter(s) left to base-class default: Vd | partial |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Xie_2025 · ckd4n_34](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Xie2025_ckd4n_34.md) | core parameter(s) left to base-class default: Vd | partial |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Xie_2025 · ckd5n_38](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Xie2025_ckd5n_38.md) | core parameter(s) left to base-class default: Vd | partial |
+| [p-Cresol sulfate](/drugs/toxin_p_cresol_sulfate/) | [Xie_2025 · totaln_186](/drugs/toxin_p_cresol_sulfate/PCresolSulfate_Xie2025_totaln_186.md) | core parameter(s) left to base-class default: Vd | partial |
+| [p-Xylene](/drugs/toxin_p_xylene/) | [Adams_2005 · reference](/drugs/toxin_p_xylene/PXylene_Adams2005_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Paclitaxel](/drugs/toxin_paclitaxel/) | [Deng_2025 · lmsns](/drugs/toxin_paclitaxel/Paclitaxel_Deng2025_lmsns.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Paclitaxel](/drugs/toxin_paclitaxel/) | [Deng_2025 · taxol](/drugs/toxin_paclitaxel/Paclitaxel_Deng2025_taxol.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Paclitaxel](/drugs/toxin_paclitaxel/) | [Zhou_2020 · reference](/drugs/toxin_paclitaxel/Paclitaxel_Zhou2020_reference.md) | core parameter(s) left to base-class default: Cl, Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31 | disputed |
+| [palbociclib](/drugs/drug_palbociclib/) | [Marouille_2021 · final_final_population_pk_model_with_covariates](/drugs/drug_palbociclib/Palbociclib_Marouille2021_final_final_population_pk_model_wi.md) | core parameter(s) left to base-class default: Cl, Vd | confirmed |
+| [palonosetron](/drugs/drug_palonosetron/) | [Li_2026 · palonosetron](/drugs/drug_palonosetron/Palonosetron_Li2026_palonosetron.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Pamidronate](/drugs/toxin_pamidronate/) | [Acott_2006 · reference](/drugs/toxin_pamidronate/Pamidronate_Acott2006_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Pamidronate](/drugs/toxin_pamidronate/) | [Buttazzoni_2006 · reference](/drugs/toxin_pamidronate/Pamidronate_Buttazzoni2006_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Pamidronate](/drugs/toxin_pamidronate/) | [Daley-Yates_1991 · reference](/drugs/toxin_pamidronate/Pamidronate_DaleyYates1991_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [paracetamol](/drugs/drug_paracetamol/) | [Jiang_2020 · parent_modela_value](/drugs/drug_paracetamol/Paracetamol_Jiang2020_parent_modela_value.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [paracetamol](/drugs/drug_paracetamol/) | [Langeskov_2022 · reference](/drugs/drug_paracetamol/Paracetamol_Langeskov2022_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Paraoxon](/drugs/toxin_paraoxon/) | [Abbas_1997 · reference](/drugs/toxin_paraoxon/Paraoxon_Abbas1997_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Paraoxon](/drugs/toxin_paraoxon/) | [De_1987 · reference](/drugs/toxin_paraoxon/Paraoxon_De1987_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Paraquat dichloride](/drugs/toxin_paraquat_dichloride/) | [Hu_2015 · reference](/drugs/toxin_paraquat_dichloride/ParaquatDichloride_Hu2015_reference.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
+| [parecoxib](/drugs/drug_parecoxib/) | [Tan_2016 · reference](/drugs/drug_parecoxib/Parecoxib_Tan2016_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [pemetrexed](/drugs/drug_pemetrexed/) | [Boosman_2023 · reference](/drugs/drug_pemetrexed/Pemetrexed_Boosman2023_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [Pentachlorophenol](/drugs/toxin_pentachlorophenol/) | [Reigner_1992 · reference](/drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1992_reference.md) | core parameter(s) left to base-class default: Vd | confirmed |
+| [Pentamidine](/drugs/toxin_pentamidine/) | [Arino_2012 · reference](/drugs/toxin_pentamidine/Pentamidine_Arino2012_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [Pentamidine](/drugs/toxin_pentamidine/) | [Conte_1988 · reference](/drugs/toxin_pentamidine/Pentamidine_Conte1988_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [Pentamidine](/drugs/toxin_pentamidine/) | [Mordelet-Dambrine_1992 · reference](/drugs/toxin_pentamidine/Pentamidine_MordeletDambrine1992_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [Pentamidine](/drugs/toxin_pentamidine/) | [Sands_1985 · reference](/drugs/toxin_pentamidine/Pentamidine_Sands1985_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [Pentane](/drugs/toxin_pentane/) | [Allerheiligen_1987 · reference](/drugs/toxin_pentane/Pentane_Allerheiligen1987_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Pentazocine](/drugs/toxin_pentazocine/) | [Ehrnebo_1977 · reference](/drugs/toxin_pentazocine/Pentazocine_Ehrnebo1977_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
+| [Pentazocine](/drugs/toxin_pentazocine/) | [Kudo_1992 · reference](/drugs/toxin_pentazocine/Pentazocine_Kudo1992_reference.md) | core parameter(s) left to base-class default: A[1], A[2] | unchecked |
+| [Pentazocine](/drugs/toxin_pentazocine/) | [Peterson_1979 · reference](/drugs/toxin_pentazocine/Pentazocine_Peterson1979_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Pentazocine](/drugs/toxin_pentazocine/) | [Ritschel_1986 · reference](/drugs/toxin_pentazocine/Pentazocine_Ritschel1986_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Pentosidine](/drugs/toxin_pentosidine/) | [Miyata_1997 · reference](/drugs/toxin_pentosidine/Pentosidine_Miyata1997_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Perfluorodecanoic acid](/drugs/toxin_perfluorodecanoic_acid/) | [Astmann_2025 · reference](/drugs/toxin_perfluorodecanoic_acid/PerfluorodecanoicAcid_Astmann2025_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [Perfluorononanoic acid](/drugs/toxin_perfluorononanoic_acid/) | [Hu_2019 · pfna](/drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_pfna.md) | core parameter(s) left to base-class default: Tb[1] | disputed |
+| [Perfluorononanoic acid](/drugs/toxin_perfluorononanoic_acid/) | [Hu_2019 · pfoa](/drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_pfoa.md) | core parameter(s) left to base-class default: Tb[1] | disputed |
+| [Perfluorooctanesulfonic acid](/drugs/toxin_perfluorooctanesulfonic_acid/) | [Inauen_2026 · beef_cattle](/drugs/toxin_perfluorooctanesulfonic_acid/PerfluorooctanesulfonicAcid_Inauen2026_beef_cattle.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Perhexiline](/drugs/toxin_perhexiline/) | [Chong_2015 · reference](/drugs/toxin_perhexiline/Perhexiline_Chong2015_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Permethrin](/drugs/toxin_permethrin/) | [Anadón_1991 · reference](/drugs/toxin_permethrin/Permethrin_Anadn1991_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Permethrin](/drugs/toxin_permethrin/) | [Personne_2021 · posterior_distribution_cis_permethrin](/drugs/toxin_permethrin/Permethrin_Personne2021_posterior_distribution_cis_permethri.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Permethrin](/drugs/toxin_permethrin/) | [Personne_2021 · prior_distribution_cis_permethrin](/drugs/toxin_permethrin/Permethrin_Personne2021_prior_distribution_cis_permethrin.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Phenacetin](/drugs/toxin_phenacetin/) | [Pang_1979 · reference](/drugs/toxin_phenacetin/Phenacetin_Pang1979_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Phenobarbital](/drugs/toxin_phenobarbital/) | [Teixeira-da-Silva_2020 · reference](/drugs/toxin_phenobarbital/Phenobarbital_TeixeiradaSilva2020_reference.md) | core parameter(s) left to base-class default: CLelim[central] | unchecked |
+| [Phenol](/drugs/toxin_phenol/) | [Qu_2003 · reference](/drugs/toxin_phenol/Phenol_Qu2003_reference.md) | core parameter(s) left to base-class default: Tb[1] | disputed |
+| [phenytoin](/drugs/drug_phenytoin/) | [Bondareva_2012_PAGE · reference](/drugs/drug_phenytoin/Phenytoin_Bondareva2012_reference.md) | core parameter(s) left to base-class default: Cl | confirmed |
 | [Phenytoin](/drugs/toxin_phenytoin/) | [Li_2019 · reference](/drugs/toxin_phenytoin/Phenytoin_Li2019_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
 | [Piperaquine](/drugs/drug_piperaquine/) | [Zaloumis_2012 · reference](/drugs/drug_piperaquine/Piperaquine_Zaloumis2012_reference.md) | the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) | disputed |
 | [Piperonyl butoxide](/drugs/toxin_piperonyl_butoxide/) | [Jenkins_2023 · reference](/drugs/toxin_piperonyl_butoxide/PiperonylButoxide_Jenkins2023_reference.md) | core parameter(s) left to base-class default: Vd | partial |
@@ -52,6 +145,8 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Progesterone](/drugs/toxin_progesterone/) | [Tosca_2021 · 750_mg_estimate_cv](/drugs/toxin_progesterone/Progesterone_Tosca2021_750_mg_estimate_cv.md) | core parameter(s) left to base-class default: A[1], A[2] | unchecked |
 | [propacetamol](/drugs/drug_propacetamol/) | [Prins_2008 · reference](/drugs/drug_propacetamol/Propacetamol_Prins2008_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
 | [Propetamphos](/drugs/toxin_propetamphos/) | [Dix_1992 · reference](/drugs/toxin_propetamphos/Propetamphos_Dix1992_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [propofol](/drugs/drug_propofol/) | [Louis_2019_PAGE · reference](/drugs/drug_propofol/Propofol_Louis2019_reference.md) | core parameter(s) left to base-class default: Cl | partial |
+| [propofol](/drugs/drug_propofol/) | [Wiczling_2011_PAGE · reference](/drugs/drug_propofol/Propofol_Wiczling2011_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
 | [Propofol](/drugs/toxin_propofol/) | [Bertin_2026 · reference](/drugs/toxin_propofol/Propofol_Bertin2026_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
 | [Propylene glycol](/drugs/toxin_propylene_glycol/) | [Olafuyi_2025 · reference](/drugs/toxin_propylene_glycol/PropyleneGlycol_Olafuyi2025_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [protein C](/drugs/drug_protein_c/) | [Li_2025 · adolescents_12_to_16_y](/drugs/drug_protein_c/ProteinC_Li2025_adolescents_12_to_16_y.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
@@ -133,6 +228,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [rivaroxaban](/drugs/drug_rivaroxaban/) | [Li_2025 · base](/drugs/drug_rivaroxaban/Rivaroxaban_Li2025_base.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [rivaroxaban](/drugs/drug_rivaroxaban/) | [Li_2025 · final](/drugs/drug_rivaroxaban/Rivaroxaban_Li2025_final.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Rizatriptan](/drugs/toxin_rizatriptan/) | [Lee_1999 · reference](/drugs/toxin_rizatriptan/Rizatriptan_Lee1999_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
+| [Rocuronium](/drugs/drug_rocuronium/) | [Gambús_2005_PAGE · reference](/drugs/drug_rocuronium/Rocuronium_Gambs2005PAGE_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | partial |
 | [rolapitant](/drugs/drug_rolapitant/) | [Li_2026 · fosrolapitant](/drugs/drug_rolapitant/Rolapitant_Li2026_fosrolapitant.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [Ropinirole](/drugs/toxin_ropinirole/) | [Zhang_2022 · reference](/drugs/toxin_ropinirole/Ropinirole_Zhang2022_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [Ropivacaine](/drugs/toxin_ropivacaine/) | [Ling_2025 · reference](/drugs/toxin_ropivacaine/Ropivacaine_Ling2025_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
@@ -162,6 +258,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [salmeterol](/drugs/drug_salmeterol/) | [Himstedt_2020 · fluticasone_propionate](/drugs/drug_salmeterol/Salmeterol_Himstedt2020_fluticasone_propionate.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
 | [Salvinorin A](/drugs/toxin_salvinorin_a/) | [Teksin_2009 · reference](/drugs/toxin_salvinorin_a/SalvinorinA_Teksin2009_reference.md) | core parameter(s) left to base-class default: Vd | confirmed |
 | [Sanguinarine](/drugs/toxin_sanguinarine/) | [Hu_2019 · reference](/drugs/toxin_sanguinarine/Sanguinarine_Hu2019_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [saquinavir](/drugs/drug_saquinavir/) | [Lavielle_2005_PAGE · reference](/drugs/drug_saquinavir/Saquinavir_Lavielle2005_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | partial |
 | [Saxitoxin](/drugs/toxin_saxitoxin/) | [Pereira_2004 · reference](/drugs/toxin_saxitoxin/Saxitoxin_Pereira2004_reference.md) | core parameter(s) left to base-class default: Tb[1] | disputed |
 | [Selenic acid](/drugs/toxin_selenic_acid/) | [Robinson_1997 · selenate_mean](/drugs/toxin_selenic_acid/SelenicAcid_Robinson1997_selenate_mean.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
 | [Selenium](/drugs/toxin_selenium/) | [Jayachandran_2021 · reference](/drugs/toxin_selenium/Selenium_Jayachandran2021_reference.md) | core parameter(s) left to base-class default: CLelim[central] | disputed |
@@ -228,6 +325,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Strontium-90](/drugs/toxin_strontium_90/) | [Li_2008 · gsf](/drugs/toxin_strontium_90/Strontium90_Li2008_gsf.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
 | [Strontium-90](/drugs/toxin_strontium_90/) | [Li_2008 · tech](/drugs/toxin_strontium_90/Strontium90_Li2008_tech.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
 | [Strychnine](/drugs/toxin_strychnine/) | [Xu_2003 · reference](/drugs/toxin_strychnine/Strychnine_Xu2003_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | disputed |
+| [sufentanil](/drugs/drug_sufentanil/) | [Borsuk_2016_PAGE · reference](/drugs/drug_sufentanil/Sufentanil_Borsuk2016_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | confirmed |
 | [sulbactam](/drugs/drug_sulbactam/) | [Zhou_2022 · reference](/drugs/drug_sulbactam/Sulbactam_Zhou2022_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [sulfadiazine](/drugs/drug_sulfadiazine/) | [Ekstrand_2026 · reference](/drugs/drug_sulfadiazine/Sulfadiazine_Ekstrand2026_reference.md) | the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) | partial |
 | [sulfadimethoxine](/drugs/drug_sulfadimethoxine/) | [Chatfield_2001 · reference](/drugs/drug_sulfadimethoxine/Sulfadimethoxine_Chatfield2001_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
@@ -239,6 +337,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [sunitinib](/drugs/drug_sunitinib/) | [Valderrama_2025 · reference](/drugs/drug_sunitinib/Sunitinib_Valderrama2025_reference.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
 | [Swainsonine](/drugs/toxin_swainsonine/) | [Goss_1994 · reference](/drugs/toxin_swainsonine/Swainsonine_Goss1994_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [tacrolimus](/drugs/drug_tacrolimus/) | [Paschier_2023 · reference](/drugs/drug_tacrolimus/Tacrolimus_Paschier2023_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Stillemans_2013_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Stillemans2013_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | partial |
 | [Tacrolimus](/drugs/toxin_tacrolimus/) | [Cao_2026 · reference](/drugs/toxin_tacrolimus/Tacrolimus_Cao2026_reference.md) | core parameter(s) left to base-class default: Cl | confirmed |
 | [Tacrolimus](/drugs/toxin_tacrolimus/) | [He_2021 · 1_mg](/drugs/toxin_tacrolimus/Tacrolimus_He2021_1_mg.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Tacrolimus](/drugs/toxin_tacrolimus/) | [He_2021 · 2_mg](/drugs/toxin_tacrolimus/Tacrolimus_He2021_2_mg.md) | core parameter(s) left to base-class default: Cl | disputed |
@@ -247,8 +346,8 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Tacrolimus](/drugs/toxin_tacrolimus/) | [Maruyama_2024 · reference](/drugs/toxin_tacrolimus/Tacrolimus_Maruyama2024_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Tacrolimus](/drugs/toxin_tacrolimus/) | [Xajil-Ramos_2026 · reference](/drugs/toxin_tacrolimus/Tacrolimus_XajilRamos2026_reference.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
 | [tafenoquine](/drugs/drug_tafenoquine/) | [Charles_2007 · reference](/drugs/drug_tafenoquine/Tafenoquine_Charles2007_reference.md) | core parameter(s) left to base-class default: Cl | partial |
-| [talazoparib](/drugs/drug_talazoparib/) | [Guo_2022 · estimate](/drugs/drug_talazoparib/Talazoparib_Guo2022_estimate.md) | core parameter(s) left to base-class default: Vd | partial |
 | [Tamoxifen](/drugs/toxin_tamoxifen/) | [Dilli_2022 · reference](/drugs/toxin_tamoxifen/Tamoxifen_Dilli2022_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [Telacebec](/drugs/drug_telacebec/) | [Boles_2025_PAGE · reference](/drugs/drug_telacebec/Telacebec_Boles2025_reference.md) | core parameter(s) left to base-class default: Vd | partial |
 | [telithromycin](/drugs/drug_telithromycin/) | [Ikawa_2014 · reference](/drugs/drug_telithromycin/Telithromycin_Ikawa2014_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | disputed |
 | [Telithromycin](/drugs/toxin_telithromycin/) | [Shi_2004 · reference](/drugs/toxin_telithromycin/Telithromycin_Shi2004_reference.md) | core parameter(s) left to base-class default: Vd | partial |
 | [Temazepam](/drugs/toxin_temazepam/) | [Divoll_1981 · reference](/drugs/toxin_temazepam/Temazepam_Divoll1981_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
@@ -259,6 +358,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Terazosin](/drugs/toxin_terazosin/) | [Sonders_1986 · reference](/drugs/toxin_terazosin/Terazosin_Sonders1986_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Terfenadine](/drugs/toxin_terfenadine/) | [Evangelista_2013 · reference](/drugs/toxin_terfenadine/Terfenadine_Evangelista2013_reference.md) | core parameter(s) left to base-class default: Cl, Vd | confirmed |
 | [Terfenadine](/drugs/toxin_terfenadine/) | [Kishimoto_1997 · reference](/drugs/toxin_terfenadine/Terfenadine_Kishimoto1997_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [terizidone](/drugs/drug_terizidone/) | [Chirehwa_2019_PAGE · reference](/drugs/drug_terizidone/Terizidone_Chirehwa2019_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [Testosterone](/drugs/toxin_testosterone/) | [Lee_2023 · c27001](/drugs/toxin_testosterone/Testosterone_Lee2023_c27001.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
 | [Testosterone](/drugs/toxin_testosterone/) | [Lee_2023 · c27002](/drugs/toxin_testosterone/Testosterone_Lee2023_c27002.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
 | [Testosterone](/drugs/toxin_testosterone/) | [Lee_2023 · c27003](/drugs/toxin_testosterone/Testosterone_Lee2023_c27003.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
@@ -304,7 +404,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Tizanidine](/drugs/toxin_tizanidine/) | [Ochs_1998 · reference](/drugs/toxin_tizanidine/Tizanidine_Ochs1998_reference.md) | core parameter(s) left to base-class default: Vd | partial |
 | [tolfenamic acid](/drugs/drug_tolfenamic_acid/) | [Corum_2024_2 · reference](/drugs/drug_tolfenamic_acid/TolfenamicAcid_Corum2024v2_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
 | [Topiramate](/drugs/toxin_topiramate/) | [Lee_2024 · reference](/drugs/toxin_topiramate/Topiramate_Lee2024_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
-| [tralokinumab](/drugs/drug_tralokinumab/) | [Soehoel_2022 · reference](/drugs/drug_tralokinumab/Tralokinumab_Soehoel2022_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [tramadol](/drugs/drug_tramadol/) | [Jeong_2023_PAGE · reference](/drugs/drug_tramadol/Tramadol_Jeong2023_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [Tramadol](/drugs/toxin_tramadol/) | [Jeong_2019 · m1_value](/drugs/toxin_tramadol/Tramadol_Jeong2019_m1_value.md) | core parameter(s) left to base-class default: Cl | unchecked |
 | [Tramadol](/drugs/toxin_tramadol/) | [Jeong_2019 · tramadol_value](/drugs/toxin_tramadol/Tramadol_Jeong2019_tramadol_value.md) | core parameter(s) left to base-class default: Cl | unchecked |
 | [Tramadol](/drugs/toxin_tramadol/) | [Klotz_2003 · reference](/drugs/toxin_tramadol/Tramadol_Klotz2003_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
@@ -333,7 +433,18 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Triazolam](/drugs/toxin_triazolam/) | [Berton_2023 · reference](/drugs/toxin_triazolam/Triazolam_Berton2023_reference.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
 | [Triazolam](/drugs/toxin_triazolam/) | [Ji_2019 · triazolam_po_i](/drugs/toxin_triazolam/Triazolam_Ji2019_triazolam_po_i.md) | core parameter(s) left to base-class default: Cl | unchecked |
 | [Triclopyr](/drugs/toxin_triclopyr/) | [Carmichael_1989 · reference](/drugs/toxin_triclopyr/Triclopyr_Carmichael1989_reference.md) | core parameter(s) left to base-class default: A[1], A[2] | unchecked |
+| [triflusal](/drugs/drug_triflusal/) | [Park_2013_PAGE · reference](/drugs/drug_triflusal/Triflusal_Park2013_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [trimethoprim](/drugs/drug_trimethoprim/) | [Ekstrand_2026 · reference](/drugs/drug_trimethoprim/Trimethoprim_Ekstrand2026_reference.md) | the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Hai_2015 · esrd](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Hai2015_esrd.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Hai_2015 · normals](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Hai2015_normals.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Johnson_2018 · reference](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Johnson2018_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Lang_1998 · reference](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Lang1998_reference.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Pelletier_2019 · ckd_patients_stage_4_5](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Pelletier2019_ckd_patients_stage_4_5.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Pelletier_2019 · controls](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Pelletier2019_controls.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Shimizu_2017 · human](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Shimizu2017_human.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Shimizu_2017 · rat](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Shimizu2017_rat.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Shimizu_2018 · human](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Shimizu2018_human.md) | core parameter(s) left to base-class default: Vd | disputed |
+| [Trimethylamine N-oxide](/drugs/toxin_trimethylamine_n_oxide/) | [Shimizu_2018 · humanized_liver_mice](/drugs/toxin_trimethylamine_n_oxide/TrimethylamineNOxide_Shimizu2018_humanized_liver_mice.md) | core parameter(s) left to base-class default: Vd | disputed |
 | [Trimetrexate](/drugs/toxin_trimetrexate/) | [Grochow_1989 · reference](/drugs/toxin_trimetrexate/Trimetrexate_Grochow1989_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [Trimetrexate](/drugs/toxin_trimetrexate/) | [Hudes_1989 · reference](/drugs/toxin_trimetrexate/Trimetrexate_Hudes1989_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [Trimetrexate](/drugs/toxin_trimetrexate/) | [Koda_1999 · reference](/drugs/toxin_trimetrexate/Trimetrexate_Koda1999_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
@@ -394,6 +505,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Venlafaxine](/drugs/toxin_venlafaxine/) | [Choi_2025 · second](/drugs/toxin_venlafaxine/Venlafaxine_Choi2025_second.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Venlafaxine](/drugs/toxin_venlafaxine/) | [Choi_2025 · third](/drugs/toxin_venlafaxine/Venlafaxine_Choi2025_third.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Venlafaxine](/drugs/toxin_venlafaxine/) | [Choi_2025 · venlafaxine_value](/drugs/toxin_venlafaxine/Venlafaxine_Choi2025_venlafaxine_value.md) | core parameter(s) left to base-class default: Cl | disputed |
+| [verapamil](/drugs/drug_verapamil/) | [Aarons_1997_PAGE · reference](/drugs/drug_verapamil/Verapamil_Aarons1997_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | disputed |
 | [Verapamil](/drugs/toxin_verapamil/) | [Kang_2003 · reference](/drugs/toxin_verapamil/Verapamil_Kang2003_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Vigabatrin](/drugs/toxin_vigabatrin/) | [Zheng_2024 · s_vgb_in_vgb](/drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_s_vgb_in_vgb.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [vinblastine](/drugs/drug_vinblastine/) | [Nelson_1982 · reference](/drugs/drug_vinblastine/Vinblastine_Nelson1982_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
@@ -404,6 +516,8 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Vindesine](/drugs/toxin_vindesine/) | [Owellen_1977 · reference](/drugs/toxin_vindesine/Vindesine_Owellen1977_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
 | [Vindesine](/drugs/toxin_vindesine/) | [Sethi_1984 · reference](/drugs/toxin_vindesine/Vindesine_Sethi1984_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [Vitamin A](/drugs/toxin_vitamin_a/) | [Belyaeva_2019 · reference](/drugs/toxin_vitamin_a/VitaminA_Belyaeva2019_reference.md) | core parameter(s) left to base-class default: Cl, Vd | unchecked |
+| [voriconazole](/drugs/drug_voriconazole/) | [Kim_2017_PAGE_2 · reference](/drugs/drug_voriconazole/Voriconazole_Kim2017_reference.md) | core parameter(s) left to base-class default: Cl | confirmed |
+| [voriconazole](/drugs/drug_voriconazole/) | [München_2016_PAGE · reference](/drugs/drug_voriconazole/Voriconazole_Mnchen2016PAGE_reference.md) | core parameter(s) left to base-class default: Cl | confirmed |
 | [vortioxetine](/drugs/drug_vortioxetine/) | [Frederiksen_2021_2 · reference](/drugs/drug_vortioxetine/Vortioxetine_Frederiksen2021v2_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [ximelagatran](/drugs/drug_ximelagatran/) | [Cullberg_2005 · reference](/drugs/drug_ximelagatran/Ximelagatran_Cullberg2005_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [Zalcitabine](/drugs/toxin_zalcitabine/) | [Bawdon_1992 · reference](/drugs/toxin_zalcitabine/Zalcitabine_Bawdon1992_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |

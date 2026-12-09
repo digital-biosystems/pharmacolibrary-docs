@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Jervine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Jervine_Chen2019_reference&quot;,&quot;label&quot;:&quot;Chen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_jervine/Jervine_Chen2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Jervine_Chen2019_reference&quot;,&quot;label&quot;:&quot;Chen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_jervine/Jervine_Chen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Jervine
 
@@ -28,7 +28,7 @@ Jervine is a steroidal alkaloid with molecular formula C27H39NO3 which is derive
 
 ## Start here
 
-> **Chen_2019_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Rats. [Run it in the simulator](drugs/toxin_jervine/Jervine_Chen2019_reference.md?tab=Simulation) · [record](drugs/toxin_jervine/Jervine_Chen2019_reference.md)
+> **Chen_2019_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> Rats. [Run it in the simulator](drugs/toxin_jervine/Jervine_Chen2019_reference.md?tab=Simulation) · [record](drugs/toxin_jervine/Jervine_Chen2019_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,7 +36,7 @@ Jervine is a steroidal alkaloid with molecular formula C27H39NO3 which is derive
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Chen_2019_reference](drugs/toxin_jervine/Jervine_Chen2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Chen L et al., A New UPLC-MS/MS Method Validated for Q…, Journal of analytical metho… (2019) | [10.1155/2019/5163625](https://doi.org/10.1155/2019/5163625) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Chen_2019_reference](drugs/toxin_jervine/Jervine_Chen2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Chen L et al., A New UPLC-MS/MS Method Validated for Q…, Journal of analytical metho… (2019) | [10.1155/2019/5163625](https://doi.org/10.1155/2019/5163625) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Jervine is a steroidal alkaloid with molecular formula C27H39NO3 which is derive
 
 - **PubMed hits:** 10 matched, 70 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

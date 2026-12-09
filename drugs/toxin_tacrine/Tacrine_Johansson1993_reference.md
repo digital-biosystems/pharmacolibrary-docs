@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Tacrine&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/&quot;},{&quot;label&quot;:&quot;Johansson_1993 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The tacrine elimination half-life value of 25 minutes is a midpoint of a range, not a fitted estimate.
 
 <div class="pk-model-meta" hidden drug="Tacrine" model-id="Tacrine_Johansson1993_reference" status="needs_review" stale="false" population="patients with dementia of Alzheimer&#39;s type" measured-compound="Tacrine" parameterization="mechanistic" topology="retention"></div>
 
@@ -49,9 +49,13 @@ Johansson M, Nordberg A. Pharmacokinetic studies of cholinesterase inhibitors. A
 
 ### Reviewer guidance
 
+**The tacrine elimination half-life value of 25 minutes is a midpoint of a range, not a fitted estimate.**
+
+The record was built from the paper's abstract, so reported summary statistics stand in for a fitted model. The recorded 25-minute half-life is the midpoint of a printed range. A second reader identified the correct value as 3.8 hours. Extracted — tacrine: t1/2z 25 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of elimination half-lives: this record has none, the second reading 3.8. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

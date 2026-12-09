@@ -44,11 +44,12 @@ Ranibizumab is a monoclonal antibody fragment used to treat eye conditions like 
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Baillif_2018_Hypertension](drugs/drug_ranibizumab/pd_Baillif_2018_Hypertension.md) | Hypertension ← ranibizumab · inhibition effect | — | Baillif S et al., [Systemic safety following intravitreal…, Journal francais d'ophtalmo… (2018) | [10.1016/j.jfo.2017.11.006](https://doi.org/10.1016/j.jfo.2017.11.006) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Diack_2015_PAGE_VA](drugs/drug_ranibizumab/pd_Diack_2015_PAGE_VA.md) | visual acuity ← Ranibizumab · disease-progression model | — | Cheikh Diack et al., An empirical drug-disease model to char…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2012_PAGE_2_VA](drugs/drug_ranibizumab/pd_Lu_2012_PAGE_2_VA.md) | Visual acuity ← ranibizumab · disease-progression model | — | Tong Lu et al., Population Analysis of wet-AMD Disease…, PAGE (2012) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Luu_2022_BCVA](drugs/drug_ranibizumab/pd_Luu_2022_BCVA.md) | best-corrected visual acuity ← ranibizumab · indirect response — drug stimulates the production of best-corrected visual acuity | model (no simulator) | Luu KT et al., Effect of Anti-VEGF Therapy on the Dise…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2002](https://doi.org/10.1002/jcph.2002) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mulyukov_2016_PAGE_CRT](drugs/drug_ranibizumab/pd_Mulyukov_2016_PAGE_CRT.md) | central retinal thickness ← ranibizumab · indirect response — drug inhibits the production of central retinal thickness | — | Zufar Mulyukov et al., Modeling the effect of ranibizumab on c…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Weber_2014_PAGE_2_BCVA](drugs/drug_ranibizumab/pd_Weber_2014_PAGE_2_BCVA.md) | best corrected visual acuity (BCVA) ← ranibizumab · indirect response — drug stimulates the production of best corrected visual acuity (BCVA) | — | Sebastian Weber et al., Bayesian Drug Disease Model with Stan –…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Diack_2021_BCVA](drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md) | best-corrected visual acuity ← ranibizumab · disease-progression model | ▶ model + simulator | Diack C et al., A Baseline Score to Predict Response to…, Translational vision scienc… (2021) | [10.1167/tvst.10.6.11](https://doi.org/10.1167/tvst.10.6.11) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hermes_2025_CST](drugs/drug_ranibizumab/pd_Hermes_2025_CST.md) | central subfield thickness ← ranibizumab · indirect response — drug inhibits the production of central subfield thickness | model (no simulator) | Hermes J et al., Optimizing Early Ophthalmology Clinical…, Translational vision scienc… (2025) | [10.1167/tvst.14.9.2](https://doi.org/10.1167/tvst.14.9.2) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Luu_2022_BCVA](drugs/drug_ranibizumab/pd_Luu_2022_BCVA.md) | best-corrected visual acuity ← ranibizumab · indirect response — drug stimulates the production of best-corrected visual acuity | model (no simulator) | Luu KT et al., Effect of Anti-VEGF Therapy on the Dise…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2002](https://doi.org/10.1002/jcph.2002) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Spaide_2021_Letters_of_Improvement](drugs/drug_ranibizumab/pd_Spaide_2021_Letters_of_Improvement.md) | Letters of Improvement ← ranibizumab · direct log-linear effect | model (no simulator) | Spaide RF, ANTIVASCULAR ENDOTHELIAL GROWTH FACTOR…, Retina (Philadelphia, Pa.) (2021) | [10.1097/IAE.0000000000003116](https://doi.org/10.1097/IAE.0000000000003116) |
 
 ## Pharmacogenomics (PGx)
@@ -98,7 +99,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:43 | 0:11 | 7/6/0 | 7/1/0 | 0/0/14 | 5,105/1,117 | einfracz / qwen3.8-27b | 41 | 6/29 | 41/0 | 0 |
+| 2026-12-08 01:33 | 0:12 | 7/6/0 | 8/1/0 | 0/0/14 | 5,104/1,696 | einfracz / qwen3.8-27b | 41 | 6/29 | 41/0 | 0 |
 
 ## Coverage
 

@@ -1,0 +1,38 @@
+{
+ "dose_source": "paper",
+ "model_id": "Tralokinumab_Soehoel2022_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  45.0,
+  150.0,
+  300.0,
+  600.0
+ ],
+ "parameters": {
+  "Cl": 1.724537037037037e-09,
+  "F": 0.761,
+  "Tlag": 0.0,
+  "VdPerKg": 3.8714285714285715e-05,
+  "VdpPerKg": 2.057142857142857e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 4.5e-05,
+  "k12": 1.840277777777778e-09,
+  "k21": 1.840277777777778e-09,
+  "ka": 2.1296296296296294e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 86400.0
+ },
+ "reference_peaks": {
+  "C_central": 0.001999075208185458
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

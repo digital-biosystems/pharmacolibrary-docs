@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;sonidegib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sonidegib_Goel2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Goel_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sonidegib/Sonidegib_Goel2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # sonidegib
 
@@ -22,11 +23,17 @@ Sonidegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of 
 |---|---|---|---|---|---|---|
 | sonidegib | parent | 485.507 | C26H26F3N3O3 | DrugBank | [24775005](https://pubchem.ncbi.nlm.nih.gov/compound/24775005) | Goel_2016 |
 
+## Start here
+
+> **Goel_2016_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled healthy subjects (n = 85; studies A1102 + A2114) and patients with advanced solid tumors or locally-advanced/metastatic basal cell carcinoma (n = 351; studies X2101 + X1101 + A2201)., n = 436. [Run it in the simulator](drugs/drug_sonidegib/Sonidegib_Goel2016_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_sonidegib/Sonidegib_Goel2016_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goel_2016_nlmixr2lib](drugs/drug_sonidegib/Sonidegib_Goel2016_nlmixr2lib.md) | — | 2-compartment (no model) | 6 | Goel V et al., Population pharmacokinetics of sonidegi…, Cancer chemotherapy and pha… (2016) | [10.1007/s00280-016-2982-1](https://doi.org/10.1007/s00280-016-2982-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Goel_2016_nlmixr2lib](drugs/drug_sonidegib/Sonidegib_Goel2016_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Goel V et al., Population pharmacokinetics of sonidegi…, Cancer chemotherapy and pha… (2016) | [10.1007/s00280-016-2982-1](https://doi.org/10.1007/s00280-016-2982-1) |
 
 ## ADME sites
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 2.5, model 3.22); f use library defaults, not estimates from this paper (+5 more).
+> The model does not reproduce the paper's terminal half-life (paper 2.5, model 3.2); f use library defaults, not estimates from this paper (+5 more).
 
 <div class="pk-model-meta" hidden drug="osimertinib" model-id="Osimertinib_Jones2023_reference" status="rejected" stale="false" population="EGFR mutation-positive, MET-amplified NSCLC patient-derived xenograft tumor-bearing mice" measured-compound="osimertinib and savolitinib" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -65,7 +65,7 @@ Jones RDO, Petersson K, Tabatabai A, Bao L, Tomkinson H, Schuller AG. Pharmacoki
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 2.5, model 3.22); f use library defaults, not estimates from this paper (+5 more).**
+**The model does not reproduce the paper's terminal half-life (paper 2.5, model 3.2); f use library defaults, not estimates from this paper (+5 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. None of the extracted parameters is osimertinib's own; they describe osimertinib and savolitinib. Extracted — osimertinib and savolitinib: CL 0.43 L/h/kg, V 1.44 L/kg, kabs 0.24 h−1.
 
@@ -186,8 +186,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.25 (3 of 12 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (3 of 12 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
-| T1_t_half_terminal | reference | fail | 2.5 | 3.224 | 1.29 | reported 2.5 hours→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.5 | 3.224 | 0.9212 | reported 3.5 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.5 | 3.201 | 1.28 | reported 2.5 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.5 | 3.201 | 0.9146 | reported 3.5 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

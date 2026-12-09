@@ -25,6 +25,8 @@ It is given via inhalation or nasal routes in forms such as aerosol or solution.
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Guo_2014_EC50](drugs/drug_isoflurane/pd_Guo_2014_EC50.md) | spinal anesthesia ← isoflurane · direct Emax (saturable) effect | — | Guo J et al., Comparison of subarachnoid anesthetic e…, International journal of cl… (2014) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [BlussévanOudAlblas_2009_PAGE_BIS](drugs/drug_isoflurane/pd_Bluss_vanOudAlblas_2009_PAGE_BIS.md) | Bispectral index ← isoflurane · direct sigmoid Emax (Hill) effect | — | HJ Blussé van Oud-Alblas et al., The pharmacodynamics of isoflurane in c…, PAGE (2009) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [BlussévanOudAlblas_2009_PAGE_cAAI](drugs/drug_isoflurane/pd_Bluss_vanOudAlblas_2009_PAGE_cAAI.md) | composite A-line autoregressive index ← isoflurane · direct sigmoid Emax (Hill) effect | — | HJ Blussé van Oud-Alblas et al., The pharmacodynamics of isoflurane in c…, PAGE (2009) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Hall_1994_GABA_induced_inward_current_potentiation](drugs/drug_isoflurane/pd_Hall_1994_GABA_induced_inward_current_potentiation.md) | GABA-induced inward current potentiation ← isoflurane · direct sigmoid Emax (Hill) effect | — | Hall AC et al., Stereoselective and non-stereoselective…, British journal of pharmaco… (1994) | [10.1111/j.1476-5381.1994.tb13166.x](https://doi.org/10.1111/j.1476-5381.1994.tb13166.x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kreuer_2009_BIS](drugs/drug_isoflurane/pd_Kreuer_2009_BIS.md) | Bispectral index ← isoflurane · direct sigmoid Emax (Hill) effect | — | Kreuer S et al., Comparative pharmacodynamic modeling of…, Journal of clinical monitor… (2009) | [10.1007/s10877-009-9196-6](https://doi.org/10.1007/s10877-009-9196-6) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kreuer_2009_Narcotrend_index](drugs/drug_isoflurane/pd_Kreuer_2009_Narcotrend_index.md) | Narcotrend index ← isoflurane · direct sigmoid Emax (Hill) effect | — | Kreuer S et al., Comparative pharmacodynamic modeling of…, Journal of clinical monitor… (2009) | [10.1007/s10877-009-9196-6](https://doi.org/10.1007/s10877-009-9196-6) |
@@ -34,6 +36,17 @@ It is given via inhalation or nasal routes in forms such as aerosol or solution.
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Spencer_2023_isoflurane_induced_outward_potassium_leak](drugs/drug_isoflurane/pd_Spencer_2023_isoflurane_induced_outward_potassium_leak.md) | isoflurane-induced outward potassium leak ← isoflurane · direct sigmoid Emax (Hill) effect | — | Spencer KA et al., TREK-1 and TREK-2 Knockout Mice Are Not…, Anesthesiology (2023) | [10.1097/ALN.0000000000004577](https://doi.org/10.1097/ALN.0000000000004577) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Whyte_2004_BIS](drugs/drug_isoflurane/pd_Whyte_2004_BIS.md) | Bispectral index ← isoflurane · direct sigmoid Emax (Hill) effect | — | Whyte SD et al., Bispectral index during isoflurane anes…, Anesthesia and analgesia (2004) | [10.1213/01.ANE.0000117223.84646.36](https://doi.org/10.1213/01.ANE.0000117223.84646.36) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [el-Beheiry_1989_EPSPs](drugs/drug_isoflurane/pd_el_Beheiry_1989_EPSPs.md) | excitatory postsynaptic potentials ← isoflurane · direct Emax (saturable) effect | — | el-Beheiry H et al., Anaesthetic depression of excitatory sy…, Experimental brain research (1989) | [10.1007/BF00250570](https://doi.org/10.1007/BF00250570) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=isoflurane).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` unknown | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer/substrate, `CYP2E1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ATP2C1 (inhibitor), ATP5F1D (unknown), CALM1 (other/unknown), CHRNA4 (target), CHRNB2 (target), GABRA1 (positive allosteric modulator), GABRA1 (target), GLRA1 (target), GRIA1 (target), KCNA1 (inducer), MT-ND1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,7 +60,7 @@ It is given via inhalation or nasal routes in forms such as aerosol or solution.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 05:24 | 2:09 | 0/1/0 | 1/9/0 | 0/0/0 | 236,380/8,952 | einfracz / qwen3.8-27b | 20 | 9/3 | 12/0 | 0 |
+| 2026-12-08 04:25 | 0:14 | 0/1/0 | 3/9/0 | 0/0/0 | 4,753/2,767 | einfracz / qwen3.8-27b | 20 | 9/3 | 12/0 | 0 |
 
 ## Coverage
 

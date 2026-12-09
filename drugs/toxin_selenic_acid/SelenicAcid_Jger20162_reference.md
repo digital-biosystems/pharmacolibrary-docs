@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Selenic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/&quot;},{&quot;label&quot;:&quot;J\u00e4ger_2016_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SelenicAcid_Lanctt2017_sevi&quot;,&quot;label&quot;:&quot;Lanct\u00f4t_2017_sevi&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/SelenicAcid_Lanctt2017_sevi.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SelenicAcid_Jger20162_reference&quot;,&quot;label&quot;:&quot;J\u00e4ger_2016_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SelenicAcid_Lanctt2017_seiv&quot;,&quot;label&quot;:&quot;Lanct\u00f4t_2017_seiv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/SelenicAcid_Lanctt2017_seiv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SelenicAcid_Lanctt2017_seiv&quot;,&quot;label&quot;:&quot;Lanct\u00f4t_2017_seiv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/SelenicAcid_Lanctt2017_seiv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SelenicAcid_Jger20162_reference&quot;,&quot;label&quot;:&quot;J\u00e4ger_2016_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SelenicAcid_Lanctt2017_sevi&quot;,&quot;label&quot;:&quot;Lanct\u00f4t_2017_sevi&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_selenic_acid/SelenicAcid_Lanctt2017_sevi.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Selenic acid — `SelenicAcid_Jger20162_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 14.8, model 14.8).
+> The model does not reproduce the paper's terminal half-life (paper 14.8, model 14.8); paper_subject_is_other_drug (+2 more).
 
-<div class="pk-model-meta" hidden drug="Selenic acid" model-id="SelenicAcid_Jger20162_reference" status="needs_review" stale="false" population="healthy human volunteers" measured-compound="total selenium" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Selenic acid" model-id="SelenicAcid_Jger20162_reference" status="rejected" stale="false" population="healthy human volunteers" measured-compound="total selenium" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Jäger T, Drexler H, Göen T. Human metabolism and renal excretion of selenium compounds after oral ingestion of sodium selenite and selenized yeast dependent on the trimethylselenium ion (TMSe) status. Archives of toxicology 90(5):1069–1080 (2016).
@@ -31,7 +31,7 @@ Jäger T, Drexler H, Göen T. Human metabolism and renal excretion of selenium c
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="t1_2z_total_selenium"></div>
 
@@ -43,7 +43,7 @@ Jäger T, Drexler H, Göen T. Human metabolism and renal excretion of selenium c
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,11 +53,11 @@ Jäger T, Drexler H, Göen T. Human metabolism and renal excretion of selenium c
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 14.8, model 14.8).**
+**The model does not reproduce the paper's terminal half-life (paper 14.8, model 14.8); paper_subject_is_other_drug (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is selenic acid's own; they describe total selenium. Extracted — total selenium: t1/2z 14.8 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -114,22 +114,23 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | selenic_acid (or metabolite) | paper about another drug |  | paper subject is not selenic_acid: the screen says the paper does not model this drug: The paper reports quantitative elimination half-lives and excretion rates for total selenium and metabolites following the administration of |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=total selenium) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | pass | 14.8 | 14.8 | 1 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 8.1 | 14.8 | 1.827 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 10.9 | 14.8 | 1.358 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 4.4 | 14.8 | 3.364 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 12.9 | 14.8 | 1.147 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 15 | 14.8 | 0.9867 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 14.8 | 14.8 | 1 | reported 14.8 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 8.1 | 14.8 | 1.827 | reported 8.1 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 10.9 | 14.8 | 1.358 | reported 10.9 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4.4 | 14.8 | 3.364 | reported 4.4 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 12.9 | 14.8 | 1.147 | reported 12.9 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 15 | 14.8 | 0.9867 | reported 15.0 h→SI vs simulated h |
 | T1_t_half_beta | reference | skipped | 4.5 | 14.8 |  | unresolved time unit 'vs.' |
-| T1_t_half_terminal | reference | fail | 6.9 | 14.8 | 2.145 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 8.1 | 14.8 | 1.827 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 10.9 | 14.8 | 1.358 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.9 | 14.8 | 2.145 | reported 6.9 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 8.1 | 14.8 | 1.827 | reported 8.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.9 | 14.8 | 1.358 | reported 10.9 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -141,57 +142,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference/SelenicAcid_Jger20162_reference_modelica.zip" download>SelenicAcid_Jger20162_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference/SelenicAcid_Jger20162_reference_fmi.zip" download>SelenicAcid_Jger20162_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference/SelenicAcid_Jger20162_reference_matlab.zip" download>SelenicAcid_Jger20162_reference_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference/SelenicAcid_Jger20162_reference_sbml.zip" download>SelenicAcid_Jger20162_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference/SelenicAcid_Jger20162_reference_cellml.zip" download>SelenicAcid_Jger20162_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-07 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 5.328e+04 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Jäger T, Drexler H, Göen T. Human metabolism and renal excretion of selenium compounds after oral ingestion of sodium selenite and selenized yeast dependent on the trimethylselenium ion (TMSe) status. Archives of toxicology 90(5):1069–1080 (2016). [doi:10.1007/s00204-015-1548-z](https://doi.org/10.1007/s00204-015-1548-z)
-
-**This record:** Pharmacolibrary, model `SelenicAcid_Jger20162_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference>
-
-```bibtex
-@misc{pharmacolibrary_SelenicAcidJger20162reference,
-  title  = {{Pharmacolibrary model SelenicAcid_Jger20162_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_selenic_acid/SelenicAcid_Jger20162_reference},
-  note   = {Parameters from doi:10.1007/s00204-015-1548-z},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

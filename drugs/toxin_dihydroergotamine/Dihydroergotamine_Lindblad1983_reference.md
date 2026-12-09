@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Record for dihydroergotamine held back because abstract-only extraction lacks parameters for the retention function's two compartments.
+> disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Lindblad1983_reference" status="needs_review" stale="false" population="30 patients" measured-compound="Dihydroergotamine" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,11 +50,11 @@ Lindblad B, Abisch E, Bergqvist D. The pharmacokinetics of subcutaneous dihydroe
 
 ### Reviewer guidance
 
-**Record for dihydroergotamine held back because abstract-only extraction lacks parameters for the retention function's two compartments.**
+**disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.**
 
-The model describes dihydroergotamine using a retention function topology that requires amount parameters A1 and A2, which are absent from the record. Only two terminal and distribution half-lives were extracted from the abstract. Consequently, the disposition structure remains incomplete and cannot be populated with necessary compartment amounts. Extracted — dihydroergotamine: t1/2α 1.4 h, t1/2β 22 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydroergotamine: t1/2α 1.4 h, t1/2β 22 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

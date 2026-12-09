@@ -1,0 +1,49 @@
+{
+ "dose_source": "WHO ATC DDD 1.1 mg parenteral (N02CD05)",
+ "model_id": "Eptinezumab_Baker2020_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Baker_2020:results_prose",
+    "value_si": 37.3
+   },
+   {
+    "source": "Baker_2020:results_prose",
+    "value_si": 114.0
+   },
+   {
+    "source": "Baker_2020:results_prose",
+    "value_si": 30.0
+   },
+   {
+    "source": "Baker_2020:results_prose",
+    "value_si": 60.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.6766583333333332e-09,
+  "F": 1.0,
+  "VdPerKg": 5.689142857142858e-05,
+  "VdpPerKg": 2.8742857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.1e-06,
+  "k12": 1.0833333333333333e-08,
+  "k21": 1.0833333333333333e-08,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662083
+ },
+ "reference_peaks": {
+  "C_central": 0.0002759554436398051
+ },
+ "stop_time": 8467200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

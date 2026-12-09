@@ -14,9 +14,19 @@ Deferasirox is an iron chelating agent used to treat chronic iron overload cause
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q5251502](https://www.wikidata.org/wiki/Q5251502), [Wikipedia](https://en.wikipedia.org/wiki/Deferasirox?oldid=1329248849) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| deferasirox | parent | 373.361 | C21H15N3O4 | DrugBank | [5493381](https://pubchem.ncbi.nlm.nih.gov/compound/5493381) | Sakares_2025 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cfe, sfe, complex</sub> | [Sakares_2025_nlmixr2lib](drugs/drug_deferasirox/Deferasirox_Sakares2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sakares (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +35,21 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Khan_2025_PAGE_ferritin](drugs/drug_deferasirox/pd_Khan_2025_PAGE_ferritin.md) | serum ferritin biomarker turnover ← deferasirox | — | Anisa Khan et al., Exploring the implications of poor acce…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Borella_2017_PAGE_SF](drugs/drug_deferasirox/pd_Borella_2017_PAGE_SF.md) | serum ferritin ← deferasirox · direct Emax (saturable) effect | — | Elisa Borella et al., Paediatric trial design optimization us…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Borella_2022_FERRITIN](drugs/drug_deferasirox/pd_Borella_2022_FERRITIN.md) | serum ferritin biomarker turnover ← deferasirox | — | Borella E et al., Characterisation of individual ferritin…, British journal of clinical… (2022) | [10.1111/bcp.15290](https://doi.org/10.1111/bcp.15290) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=deferasirox).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `UGT1A9` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2C8` inhibitor, `CYP3A4` inducer, `UGT1A1` inhibitor/substrate, `UGT1A3` inhibitor, `UGT1A9` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer, `UGT1A1` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: Iron (chelator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +63,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:43 | 0:14 | 0/0/0 | 3/0/0 | 0/0/0 | 8,862/1,296 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 17:43 | 0:14 | 1/0/0 | 3/0/0 | 0/0/0 | 8,862/1,296 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

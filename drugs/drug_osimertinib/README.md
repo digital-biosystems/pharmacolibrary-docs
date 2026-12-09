@@ -119,7 +119,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:39 | 0:16 | 20/3/0 | 13/5/0 | 0/0/0 | 5,185/1,374 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 1 |
+| 2026-12-08 06:06 | 0:05 | 20/3/0 | 13/5/0 | 0/0/0 | 7,340/113 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 1 |
 
 ## Coverage
 
@@ -151,6 +151,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Jones_2023 | not_relevant | 0 | 0 | The study evaluates pharmacokinetic/pharmacodynamic interactions of osimertinib with savolitinib in mouse models, but does not investigate how specific gene variants, genotypes, or phenotypes (pharmacogenomics) alter osimertinib's PK or PD parameters. |
 | popPK | Jordens_2025_PAGE | relevant | 8 | 2 | The paper presents a PBPK model for osimertinib with specific correction factors and predicted steady-state concentrations, but lacks standard compartmental PK parameters (CL, Vd) in the provided text. |
 | popPK | Nativel_2025_PAGE | irrelevant | 0 | 0 | The study develops a PBPK model for cisplatin, not osimertinib; osimertinib is only a co-administered comparator in the trial design. |
+| popPK | Poels_2018_ACoP | irrelevant | 3 | 0 | The study utilizes pharmacokinetic data for osimertinib to optimize dosing schedules, but the provided abstract does not report the specific quantitative disposition parameters (CL, V, ka) or the numerical PK model values. |
 | popPK | Reddy_2017_ACoP | irrelevant | 2 | 0 | The paper is a PBPK modeling study of multiple TKIs where osimertinib is a subject, but the abstract only provides relative prediction accuracy (fold ranges) rather than quantitative PK parameters (CL, V, Q, ka) for osimertinib, and the specific model parameters are likely in the full text or supplementary data not shown here. |
 | PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper reports a PBPK modeling study for CNS distribution of osimertinib and other TKIs, but it does not investigate the impact of genetic variants (pharmacogenomics) on PK or PD parameters. |
 | popPK | Richardson_2024_PAGE | irrelevant | 1 | 0 | The paper is a methodological study on automated model building that uses osimertinib data only for validation against published models, without reporting new quantitative parameter values. |

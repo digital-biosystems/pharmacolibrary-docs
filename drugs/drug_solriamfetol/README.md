@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06B&quot;,&quot;href&quot;:&quot;atc/N06B.md&quot;},{&quot;label&quot;:&quot;solriamfetol&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Solriamfetol_Zomorodi2018_reference&quot;,&quot;label&quot;:&quot;Zomorodi_2018_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_solriamfetol/Solriamfetol_Zomorodi2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # solriamfetol
 
@@ -20,18 +21,37 @@ Solriamfetol is a wakefulness-promoting medication used to treat excessive sleep
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| solriamfetol | parent | 194.234 | C10H14N2O2 | DrugBank | — | Zomorodi_2019 |
+| solriamfetol | parent | 194.234 | C10H14N2O2 | DrugBank | — | Zomorodi_2018_ACoP, Zomorodi_2019 |
+
+## Start here
+
+> **Zomorodi_2018_ACoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy, renally impaired, OSA, or narcolepsy subjects, n = 791. [Run it in the simulator](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2018_reference.md?tab=Simulation) · [record](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2018_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Zomorodi_2018_ACoP_reference](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Katie Zomorodi et al., Population pharmacokinetic analysis of… (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Zomorodi_2019_group_1](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_1.md) | — | 1-compartment (no model) | 3 | Zomorodi K et al., Single-Dose Pharmacokinetics and Safety…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1402](https://doi.org/10.1002/jcph.1402) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ group_2](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_2.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ group_3](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_3.md) | — | 1-compartment (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ group_4](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_4.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ group_5_1](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_5_1.md) | — | 1-compartment (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ group_5_2](drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_5_2.md) | — | 1-compartment (no model) | 3 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=solriamfetol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A4` unknown, `SLC22A5` unknown | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` unknown | DrugBank actor |
+| excretion | kidney | `SLC22A2` unknown, `SLC22A4` unknown, `SLC22A5` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SLC6A2 (unknown), SLC6A3 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,14 +65,24 @@ Solriamfetol is a wakefulness-promoting medication used to treat excessive sleep
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:17 | 0:03 | 0/6/0 | 0/0/0 | 0/0/0 | 4,586/145 | einfracz / qwen3.8-27b | 3 | 3/0 | 3/0 | 0 |
+| 2026-12-08 06:23 | 0:25 | 1/6/0 | 0/0/0 | 0/0/0 | 13,426/4,276 | einfracz / qwen3.8-27b | 3 | 3/0 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 6  ·  extracted 0  ·  needs review 0  ·  rejected 6  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 7  ·  extracted 0  ·  needs review 1  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Zomorodi_2018_ACoP.pdf` | Katie Zomorodi et al., Population pharmacokinetic analysis of… (2018) | popPK | 10 |  |  | The abstract explicitly reports quantitative population PK parameters (CL/F, V/F, half-life) for solriamfetol. |
+
+<sub>queue written 2026-12-08 06:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -70,4 +100,4 @@ Solriamfetol is a wakefulness-promoting medication used to treat excessive sleep
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsolriamfetol%5D&amp;body=Drug%3A%20solriamfetol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_solriamfetol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 16:56 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:23 UTC</sub>

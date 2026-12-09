@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Bioavailability, clearance ratio, and zero-order duration were recorded with years instead of dimensionless fractions or hours, invalidating the model.
 
 <div class="pk-model-meta" hidden drug="Methyleugenol" model-id="Methyleugenol_Schecter2004_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="Methyleugenol" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,9 +53,13 @@ Schecter A, Lucier GW, Cunningham ML, Abdo KM, Blumenthal G, Silver AG et al. Hu
 
 ### Reviewer guidance
 
+**Bioavailability, clearance ratio, and zero-order duration were recorded with years instead of dimensionless fractions or hours, invalidating the model.**
+
+The absolute bioavailability, clearance ratio, and zero-order input duration for methyleugenol all list years as their unit, which is biologically impossible for these fractions and durations. Only the terminal elimination half-life correctly uses minutes, confirming that the years assignment is an extraction error. The second reader could not validate the fourth parameter value, which was also assigned years without a clear pharmacokinetic meaning. Extracted — methyleugenol: D1 47 years, E 37 years, Fab 27 years, t1/2z 90 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of j: this record has 36, the second reading none. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

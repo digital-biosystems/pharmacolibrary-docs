@@ -5,11 +5,11 @@
 
 # furosemide — `Furosemide_Hornik2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This record was reviewed on 2026-12-07 22:09 UTC (Needs review), but the paper was screened again on 2026-10-06 18:18 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 4.2%, AUC 4.2%).
+> nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 4.2%, AUC 4.2%).
 
-<div class="pk-model-meta" hidden drug="furosemide" model-id="Furosemide_Hornik2025_nlmixr2lib" status="needs_review" stale="true" population="adults with heart failure" measured-compound="furosemide" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="furosemide" model-id="Furosemide_Hornik2025_nlmixr2lib" status="needs_review" stale="false" population="adults with heart failure" measured-compound="furosemide" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Hornik CP, Foote HP, Kendig E, Mohr J. An Adult Population Pharmacokinetic Model to Simulate Subcutaneous Administration of a Fixed Dose of Furosemide in Adolescents with Heart Failure and Volume Overload. Clinical pharmacokinetics 64(6):899–908 (2025).
@@ -47,7 +47,7 @@ Hornik CP, Foote HP, Kendig E, Mohr J. An Adult Population Pharmacokinetic Model
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.882). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.882). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

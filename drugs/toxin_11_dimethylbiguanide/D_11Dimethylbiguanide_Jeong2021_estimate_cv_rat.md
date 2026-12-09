@@ -127,14 +127,15 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=metformin) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=metformin) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | skipped |  | 74.59 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 23.4 | 74.59 | 3.188 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.7 | 74.59 | 27.63 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 74.59 |  | non-numeric value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | skipped |  | 74.59 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 23.4 | 74.59 | 3.188 | reported 23.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.7 | 74.59 | 27.63 | reported 2.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 74.59 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -150,13 +151,13 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_modelica.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_modelica.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_fmi.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_matlab.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_matlab.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_matlab_simbio.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_sbml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_cellml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_sbml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_cellml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_nlmixr2.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_rat_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -178,7 +179,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.000536 | m3/kg |
 | input | model | `ka` | 6.833e-05 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

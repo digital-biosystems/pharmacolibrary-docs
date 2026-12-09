@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> AUC∞ was recorded as 39% (a relative coefficient of variation) rather than an area value, preventing unit conversion to SI units.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit % (dimensionless) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Albrecht2020_sts101_5_2_mg" status="rejected" stale="false" population="Healthy Adult Subjects" measured-compound="Dihydroergotamine" parameterization="apparent" topology="1C"></div>
 
@@ -56,11 +56,11 @@ Albrecht D, Iwashima M, Dillon D, Harris S, Levy J. A Phase 1, Randomized, Open-
 
 ### Reviewer guidance
 
-**AUC∞ was recorded as 39% (a relative coefficient of variation) rather than an area value, preventing unit conversion to SI units.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit % (dimensionless) vs [mass] * [time] / [length] ** 3.**
 
-The record lists the extrapolated area under the curve (AUC∞) with a value of 39 and units of percent. This represents the coefficient of variation for the estimate, not the pharmacokinetic area itself, which requires units of mass multiplied by time. Because the percentage unit could not be converted to standard SI units, the parameter remained invalid. Extracted — dihydroergotamine: Cmax 2.18e+03 pg/mL, AUClast 686 h × pg/mL, AUC 2.98e+03 h × pg/mL, AUC∞ 39 %, t1/2z 12 h, CL/F 594 L/h.
+A reported unit could not be converted (AUClast, AUC and AUC∞), so that value has no SI equivalent. Extracted — dihydroergotamine: Cmax 2.18e+03 pg/mL, AUClast 686 h × pg/mL, AUC 2.98e+03 h × pg/mL, AUC∞ 39 %, t1/2z 12 h, CL/F 594 L/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

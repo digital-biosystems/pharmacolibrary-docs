@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 3 mg oral (L04AX06)",
  "model_id": "Pomalidomide_Li2015_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.2732441
+  "C_central": 0.2732441
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.3666666666666667e-06,
@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 8570.741482965932
+  "C_central": 8570.741482965932
  },
  "reference_peaks": {
-  "central.C": 3.795290880365084e-05
+  "C_central": 3.795290880365084e-05
  },
  "stop_time": 97200.0,
  "template": "PK_2C_enteral",

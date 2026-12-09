@@ -15,7 +15,11 @@
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, isf, endosome, complex, comple…</sub> | [Byun_2024_nlmixr2lib_tmdd](drugs/drug_efineptakin_alfa/EfineptakinAlfa_Byun2024_nlmixr2lib_tmdd.md) | — | nonlinear / manual (no model) | 0 | Byun (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states abs_site, endosome</sub> | [Jeon_2025_nlmixr2lib](drugs/drug_efineptakin_alfa/EfineptakinAlfa_Jeon2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jeon (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, precursor1, precursor2, precur…</sub> | [Park_2025_nlmixr2lib](drugs/drug_efineptakin_alfa/EfineptakinAlfa_Park2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Park S et al., Population Pharmacokinetic and Pharmaco…, Drug design, development an… (2025) | [10.2147/DDDT.S564085](https://doi.org/10.2147/DDDT.S564085) |
 
 ## Pharmacodynamics (PD)
 
@@ -35,13 +39,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:23 | 0:00 | 0/0/0 | 1/0/0 | 0/0/0 | 2,544/88 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 10:23 | 0:00 | 3/0/0 | 1/0/0 | 0/0/0 | 2,544/88 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

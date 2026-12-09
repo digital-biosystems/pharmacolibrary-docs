@@ -15,7 +15,9 @@ Carbohydrates are intravenous dextrose solutions classified as crystalloids that
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fat, prot, carb, decw, bwecw, lipol_di…</sub> | [Bosch_2024_nlmixr2lib_glp1ra_bodyweight](drugs/drug_carbohydrates/Carbohydrates_Bosch2024_nlmixr2lib_glp1ra_bodyweight.md) | — | nonlinear / manual (no model) | 0 | Bosch (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +31,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 22:55 | 19:13 | 0/0/0 | 0/0/0 | 0/0/0 | 817,276/12,086 | ollama / qwen3.8:27b-mtp-q8_0 | 72 | 16/80 | 70/2 | 0 |
+| 2026-10-05 22:55 | 19:13 | 1/0/0 | 0/0/0 | 0/0/0 | 817,276/12,086 | ollama / qwen3.8:27b-mtp-q8_0 | 72 | 16/80 | 70/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1598 matched, 207 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

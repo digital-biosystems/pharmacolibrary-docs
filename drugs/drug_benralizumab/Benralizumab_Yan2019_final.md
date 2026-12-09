@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 84, model 355); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 84, model 354); the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="benralizumab" model-id="Benralizumab_Yan2019_final" status="needs_review" stale="false" population="adult and adolescent patients with asthma" measured-compound="benralizumab" parameterization="mechanistic" topology="2C"></div>
 
@@ -66,7 +66,7 @@ Yan L, Wang B, Chia YL, Roskos LK. Population Pharmacokinetic Modeling of Benral
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 84, model 355); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 84, model 354); the covariate scenarios were not simulated (+2 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (Fab and Frel), so that value has no SI equivalent. Extracted — benralizumab: CL 0.291 L/day, V1 3.13 L, Q 0.738 L/day, V2 2.52 L, t1/2ka 3.54 days, Fab 0.589 Model 9, Frel 0.49 Model 9.
 
@@ -185,10 +185,10 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_output_variable |  | pass | C_central (measured=benralizumab) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | ka_from_half_life: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.571 (12 of 21 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.571 | cross-check contradicted by a second reader: verdict disputed; agreement 0.571 (12 of 21 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | pass | 372 | 354.7 | 0.9534 | reported 15.5 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 84 | 354.7 | 4.222 | reported 3.5 days→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 372 | 353.9 | 0.9514 | reported 15.5 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 84 | 353.9 | 4.213 | reported 3.5 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

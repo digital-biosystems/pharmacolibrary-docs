@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Thiotepa&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/&quot;},{&quot;label&quot;:&quot;Kondo_2019 \u00b7 totaln_19&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiotepa_Kletzel1992_reference&quot;,&quot;label&quot;:&quot;Kletzel_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kletzel1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_de2004_reference&quot;,&quot;label&quot;:&quot;de_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_de2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_adult_malignant_lymphoman_10&quot;,&quot;label&quot;:&quot;Kondo_2019_adult_malignant_lymphoman_10&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain&quot;,&quot;label&quot;:&quot;Kondo_2019_pediatric_solid_tumor_or_pediatric_brain_tumorn_9&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_thiotepa&quot;,&quot;label&quot;:&quot;Kondo_2019_thiotepa&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_thiotepa.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_totaln_19&quot;,&quot;label&quot;:&quot;Kondo_2019_totaln_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Thiotepa_Masters1990_reference&quot;,&quot;label&quot;:&quot;Masters_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Masters1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiotepa_Kletzel1992_reference&quot;,&quot;label&quot;:&quot;Kletzel_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kletzel1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_adult_malignant_lymphoman_10&quot;,&quot;label&quot;:&quot;Kondo_2019_adult_malignant_lymphoman_10&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain&quot;,&quot;label&quot;:&quot;Kondo_2019_pediatric_solid_tumor_or_pediatric_brain_tumorn_9&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_pediatric_solid_tumor_or_pediatric_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_thiotepa&quot;,&quot;label&quot;:&quot;Kondo_2019_thiotepa&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_thiotepa.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_Kondo2019_totaln_19&quot;,&quot;label&quot;:&quot;Kondo_2019_totaln_19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Thiotepa_Masters1990_reference&quot;,&quot;label&quot;:&quot;Masters_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_Masters1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiotepa_de2004_reference&quot;,&quot;label&quot;:&quot;de_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiotepa/Thiotepa_de2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.6, model 1.52); the covariate scenarios were not simulated.
+> The model does not reproduce the paper's terminal half-life (paper 1.6, model 1.5); the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="Thiotepa" model-id="Thiotepa_Kondo2019_totaln_19" status="needs_review" stale="false" population="Japanese pediatric patients with solid tumors or brain tumors and adult patients with malignant lymphoma undergoing autologous HSCT" measured-compound="thiotepa" parameterization="mechanistic" topology="1C"></div>
 
@@ -61,13 +61,13 @@ Kondo E, Ikeda T, Goto H, Nishikori M, Maeda N, Matsumoto K et al. Pharmacokinet
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.6, model 1.52); the covariate scenarios were not simulated.**
+**The model does not reproduce the paper's terminal half-life (paper 1.6, model 1.5); the covariate scenarios were not simulated (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — thiotepa: V 14.6 L/m2, CL 6.7 L/h/m2, t1/2z 1.5 h, AUCt 1.78e+04 h*ng/mL, AUC∞ 1.81e+04 h*ng/mL, kel 0.5 /h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on `parameters[auc0-t (h*ng/ml)a].parameter_id`: this record has Q19, the second reading Q74; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -202,16 +202,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=thiotepa) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=thiotepa) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_t_half_terminal | reference | pass | 1.6 | 1.524 | 0.9524 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.1 | 1.524 | 0.7257 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.6 | 1.524 | 0.9524 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.1 | 1.524 | 0.7257 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.1 | 1.524 | 0.2498 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.7 | 1.524 | 0.2274 | h→SI vs simulated h |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.846 (11 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.846 | cross-check contradicted by a second reader: verdict disputed; agreement 0.846 (11 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | pass | 1.6 | 1.505 | 0.9406 | reported 1.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.1 | 1.505 | 0.7167 | reported 2.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.6 | 1.505 | 0.9406 | reported 1.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.1 | 1.505 | 0.7167 | reported 2.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.1 | 1.505 | 0.2467 | reported 6.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.7 | 1.505 | 0.2246 | reported 6.7 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -229,11 +230,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_modelica.zip" download>Thiotepa_Kondo2019_totaln_19_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_fmi.zip" download>Thiotepa_Kondo2019_totaln_19_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_matlab.zip" download>Thiotepa_Kondo2019_totaln_19_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_matlab.zip" download>Thiotepa_Kondo2019_totaln_19_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_matlab_simbio.zip" download>Thiotepa_Kondo2019_totaln_19_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_sbml.zip" download>Thiotepa_Kondo2019_totaln_19_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_cellml.zip" download>Thiotepa_Kondo2019_totaln_19_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_sbml.zip" download>Thiotepa_Kondo2019_totaln_19_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_cellml.zip" download>Thiotepa_Kondo2019_totaln_19_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_totaln_19/Thiotepa_Kondo2019_totaln_19_nlmixr2.zip" download>Thiotepa_Kondo2019_totaln_19_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -253,7 +254,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 3.22e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0003608 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

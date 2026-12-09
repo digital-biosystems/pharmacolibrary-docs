@@ -20,20 +20,34 @@ Clomethiazole is a sedative and hypnotic used for alcohol withdrawal, anxiety, a
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| clomethiazole | parent | 161.65 | C6H8ClNS | DrugBank | [10783](https://pubchem.ncbi.nlm.nih.gov/compound/10783) | Jostell_1978 |
+| clomethiazole | parent | 161.65 | C6H8ClNS | DrugBank | [10783](https://pubchem.ncbi.nlm.nih.gov/compound/10783) | Jostell_1978, Zingmark_2003 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Jostell_1978_reference](drugs/drug_clomethiazole/Clomethiazole_Jostell1978_reference.md) | — | 1-compartment (no model) | 1 | Jostell KG et al., Pharmacokinetics of clomethiazole in he…, Acta pharmacologica et toxi… (1978) | [10.1111/j.1600-0773.1978.tb02253.x](https://doi.org/10.1111/j.1600-0773.1978.tb02253.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zingmark_2003_reference](drugs/drug_clomethiazole/Clomethiazole_Zingmark2003_reference.md) | — | 1-compartment (no model) | 0 | Zingmark PH et al., Population pharmacokinetics of clomethi…, British journal of clinical… (2003) | [10.1046/j.0306-5251.2003.01850.x](https://doi.org/10.1046/j.0306-5251.2003.01850.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg (…</sub> | [Zingmark_2003_nlmixr2lib](drugs/drug_clomethiazole/Clomethiazole_Zingmark2003_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Zingmark PH et al., Population pharmacokinetics of clomethi…, British journal of clinical… (2003) | [10.1046/j.0306-5251.2003.01850.x](https://doi.org/10.1046/j.0306-5251.2003.01850.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_clomethiazole/Clomethiazole_Zingmark2003_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Visser_2004_PAGE_body_temperature](drugs/drug_clomethiazole/pd_Visser_2004_PAGE_body_temperature.md) | body temperature ← clomethiazole · disease-progression model | — | Sandra A.G. Visser et al., Modeling of drug- and system-related ch…, PAGE (2004) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Visser_2006_body_temperature](drugs/drug_clomethiazole/pd_Visser_2006_body_temperature.md) | body temperature ← clomethiazole · disease-progression model | — | Visser SA et al., Modeling drug- and system-related chang…, The Journal of pharmacology… (2006) | [10.1124/jpet.105.095224](https://doi.org/10.1124/jpet.105.095224) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Kjellsson_2005_PAGE_sedation](drugs/drug_clomethiazole/pd_Kjellsson_2005_PAGE_sedation.md) | sedation ← clomethiazole · categorical (graded) response model | — | MC Kjellsson et al., A Study Comparing the Performance of th…, PAGE (2005) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=clomethiazole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP2A6` substrate, `CYP2B6` substrate, `CYP2C19` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: GABRA1 (unknown), GABRG3 (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +61,13 @@ Clomethiazole is a sedative and hypnotic used for alcohol withdrawal, anxiety, a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:43 | 0:36 | 1/1/0 | 1/0/0 | 0/0/0 | 10,022/5,174 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 08:37 | 0:00 | 2/1/0 | 3/0/0 | 0/0/0 | 2,416/30 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -62,9 +76,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zingmark_2003.pdf` | Zingmark PH et al., Population pharmacokinetics of clomethi…, British journal of clinical… (2003) | popPK | 10 | [10.1046/j.0306-5251.2003.01850.x](https://doi.org/10.1046/j.0306-5251.2003.01850.x) | [12895190](https://pubmed.ncbi.nlm.nih.gov/12895190) | The abstract explicitly reports quantitative population pharmacokinetic parameters (CL, V1, Q, V2) and their variability for clomethiazole in acute stroke patients. |
+| `Visser_2003_PAGE.pdf` | Sandra A.G. Visser et al., Modelling of the tolerance, rebound and…, PAGE (2003) | popPK | 6 |  |  | The study involves a PK analysis of clomethiazole in rats (noting Michaelis-Menten kinetics), but no specific quantitative parameter values (CL, V, etc.) are reported in the evidence text. |
 
-<sub>queue written 2026-11-23 20:43 UTC</sub>
+<sub>queue written 2026-12-08 07:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,6 +99,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Stresser_2016 | not_relevant | 0 | 0 | The paper reports on the mechanism of enzyme inhibition by clomethiazole in pooled human microsomes, but does not investigate the impact of specific genetic variants (polymorphisms) on pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Tsuei_1980 | relevant | 8 | 2 | The paper discusses the pharmacokinetics of clomethiazole and proposes infusion regimens, but no specific numeric parameter values (CL, V, t1/2) are present in the provided abstract/text. |
 | PGx | Tsuei_1980 | not_relevant | 0 | 0 | The paper discusses a general method for designing infusion regimens for clomethiazole but does not report any pharmacogenomic effects or gene-variant specific data. |
+| popPK | Visser_2003_PAGE | relevant | 6 | 1 | The study involves a PK analysis of clomethiazole in rats (noting Michaelis-Menten kinetics), but no specific quantitative parameter values (CL, V, etc.) are reported in the evidence text. |
+| popPK | Visser_2004_PAGE | relevant | 9 | 0 | The paper describes a PK/PD study of clomethiazole in rats with a two-compartment model, but specific numeric parameter values (CL, V, ka, etc.) are not present in the provided text. |
 | popPK | Visser_2006 | irrelevant | 5 | 0 | The study reports pharmacodynamic parameters (potency, tolerance kinetics) and PK inputs, but specific quantitative disposition values (CL, V) are not present in the provided text. |
 | PGx | Visser_2006 | not_relevant | 0 | 0 | The paper reports PK/PD modeling in rats but does not investigate the influence of gene variants, genotypes, or genotypes on these parameters. |
 | PGx | Zingmark_2003 | not_relevant | 0 | 0 | The paper investigates standard population pharmacokinetics/covariates (e.g., weight, age) but does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |

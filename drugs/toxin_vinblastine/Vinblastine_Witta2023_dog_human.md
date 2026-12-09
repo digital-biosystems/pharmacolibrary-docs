@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> Vinblastine parameters Vm/F, Km, and Vmax have dimension mismatches; the umol/L/h unit was unmapped to SI, preventing valid model construction.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q367 unit umol/L/h ([substance] / [length] ** 3 / [time]) vs [length] ** 3; Q1 unit umol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q66 unit nmol/L/h ([substance] / [length] ** 3 / [time]) vs [mass] / [time].
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_dog_human" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="apparent" topology="1C"></div>
 
@@ -55,11 +55,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**Vinblastine parameters Vm/F, Km, and Vmax have dimension mismatches; the umol/L/h unit was unmapped to SI, preventing valid model construction.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q367 unit umol/L/h ([substance] / [length] ** 3 / [time]) vs [length] ** 3; Q1 unit umol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q66 unit nmol/L/h ([substance] / [length] ** 3 / [time]) vs [mass] / [time].**
 
-The reported unit umol/L/h for Vm/F conflicted with the expected volume dimension, while Km and Vmax also displayed dimensional conflicts with substance-based units. Consequently, the unconvertible umol/L/h unit left parameters without valid SI values, rendering the model unusable. Extracted — vinblastine: Vm/F 190 umol/L/h, Km 9.53 umol/L, Vmax 64.5 nmol/L/h.
+A reported unit could not be converted (Vm/F, Km and Vmax), so that value has no SI equivalent. Extracted — vinblastine: Vm/F 190 umol/L/h, Km 9.53 umol/L, Vmax 64.5 nmol/L/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

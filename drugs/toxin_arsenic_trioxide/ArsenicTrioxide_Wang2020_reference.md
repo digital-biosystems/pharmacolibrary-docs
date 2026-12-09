@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model's terminal half-life for arsenic trioxide (7.01 h) deviates from the reference expectation of 3.08 h by a factor of 2.276.
+> The model does not reproduce the paper's terminal half-life (paper 7.01, model 7.01); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Wang2020_reference" status="needs_review" stale="false" population="S180 tumor-bearing mice" measured-compound="Arsenic (As)" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,13 +55,13 @@ Wang S, Liu C, Wang C, Ma J, Xu H, Guo J et al. Arsenic trioxide encapsulated li
 
 ### Reviewer guidance
 
-**The model's terminal half-life for arsenic trioxide (7.01 h) deviates from the reference expectation of 3.08 h by a factor of 2.276.**
+**The model does not reproduce the paper's terminal half-life (paper 7.01, model 7.01); x1_cross_check.**
 
-The simulated terminal elimination half-life (7.010167258993558 h) fails to match the expected value of 3.08 h. A second reader disagreed on the extracted half-life, citing a value of 3.08 h instead of 7.01 h. The agreement between readers was low, with only 3 of 6 compared fields matching. Extracted — Arsenic (As): t1/2z 7.01 h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is arsenic trioxide's own; they describe Arsenic (As). Extracted — Arsenic (As): t1/2z 7.01 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Arsenic trioxide (ATO), the second reading arsenic trioxide; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

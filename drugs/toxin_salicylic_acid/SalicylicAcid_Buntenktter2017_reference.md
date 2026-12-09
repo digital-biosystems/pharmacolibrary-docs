@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0198, model 0.996); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0762) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0198, model 0.996); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0762) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Salicylic acid" model-id="SalicylicAcid_Buntenktter2017_reference" status="needs_review" stale="false" population="horses" measured-compound="salicylic acid" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,7 +58,7 @@ Buntenkötter K, Osmers M, Schenk I, Schänzer W, Machnik M, Düe M et al. Pharm
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0198, model 0.996); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0762) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0198, model 0.996); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0762) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — salicylic acid: kel 0.145 1/h, t1/2z 5.1 h, kabs 0.22 h−1, tlag 2.81 h.
 
@@ -156,7 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=salicylic acid) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.455 (5 of 11 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.455 | cross-check contradicted by a second reader: verdict disputed; agreement 0.455 (5 of 11 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | fail | 0.01975 | 0.9957 | 50.42 | reported 19.75 μg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.03006 | 0.9957 | 33.12 | reported 30.06 μg/ml→SI vs simulated kg/m3 |

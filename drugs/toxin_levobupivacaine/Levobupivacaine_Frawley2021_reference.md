@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The record was refused because bioavailability and lag time were left at library defaults rather than extracted from the abstract.
+> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="Levobupivacaine" model-id="Levobupivacaine_Frawley2021_reference" status="needs_review" stale="false" population="neonates and infants" measured-compound="Levobupivacaine" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Frawley G, Cortinez LI, Anderson BJ. Prediction of levobupivacaine concentration
 
 ### Reviewer guidance
 
-**The record was refused because bioavailability and lag time were left at library defaults rather than extracted from the abstract.**
+**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).**
 
-The source was the abstract only, meaning reported summary statistics substituted for a fitted model. Bioavailability and lag time are unreported, so default values were used. Covariate effects defined in the record were not exercised, as only the reference individual was simulated. Extracted — levobupivacaine: CL 21.5 L h-1 70 kg-1, V 189 L 70 kg-1, t1/2z 11.5 h, kabs 0.18 /min.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levobupivacaine: CL 21.5 L h-1 70 kg-1, V 189 L 70 kg-1, t1/2z 11.5 h, kabs 0.18 /min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -130,6 +130,7 @@ The source was the abstract only, meaning reported summary statistics substitute
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

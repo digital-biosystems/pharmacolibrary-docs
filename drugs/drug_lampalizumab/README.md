@@ -18,6 +18,14 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Jairam_2025_PAGE_reference](drugs/drug_lampalizumab/Lampalizumab_Jairam2025_reference.md) | — | 1-compartment (no model) | 2 | Ravi Kumar Jairam et al., Physiologically based ocular models for…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [Le_2015_nlmixr2lib](drugs/drug_lampalizumab/Lampalizumab_Le2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Le (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, total_target_central, to…</sub> | [↳ nlmixr2lib_cyno](drugs/drug_lampalizumab/Lampalizumab_Le2015_nlmixr2lib_cyno.md) | — | nonlinear / manual (no model) | 0 |  |  |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Le_2014_PAGE_GA](drugs/drug_lampalizumab/pd_Le_2014_PAGE_GA.md) | GA area ← lampalizumab · disease-progression model | — | Kha Le et al., Population PKPD Modeling of Geographic…, PAGE (2014) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +39,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:44 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 2,975/37 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 22:17 | 0:13 | 3/0/0 | 1/0/0 | 0/0/0 | 9,080/1,701 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -46,9 +54,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jairam_2025_PAGE.pdf` | Ravi Kumar Jairam et al., Physiologically based ocular models for…, PAGE (2025) | popPK | 9 |  |  | The paper reports quantitative ocular pharmacokinetic parameters (half-lives and clearances) for lampalizumab in rabbits and monkeys derived from a physiologically based ocular model. |
+| `Le_2014_PAGE.pdf` | Kha Le et al., Population PKPD Modeling of Geographic…, PAGE (2014) | popPK | 10 |  |  | The paper describes a population PKPD model for lampalizumab in humans but provides only a qualitative summary without specific numeric parameter values (CL, V, etc.). |
 
-<sub>queue written 2026-12-07 02:36 UTC</sub>
+<sub>queue written 2026-12-07 22:17 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Le_2014_PAGE | relevant | 10 | 0 | The paper describes a population PKPD model for lampalizumab in humans but provides only a qualitative summary without specific numeric parameter values (CL, V, etc.). |
 
 
 </details>

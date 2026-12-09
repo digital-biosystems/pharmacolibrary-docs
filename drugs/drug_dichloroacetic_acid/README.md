@@ -30,6 +30,12 @@ DCA was approved for use in Canada in 1989 (as a topical formulation for treatme
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Jiang_2016_ACoP_reference](drugs/drug_dichloroacetic_acid/DichloroaceticAcid_Jiang2016_reference.md) | — | 1-compartment (no model) | 1 | Yu Jiang et al., A Semi-mechanistic Pharmacokinetic-Enzy… (2016) | — |
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Williams_1998_PAGE_lactate](drugs/drug_dichloroacetic_acid/pd_Williams_1998_PAGE_lactate.md) | lactate concentrations ← DCA · indirect response — drug stimulates the loss of lactate concentrations | — | Williams P et al., Computer Simulation: A Useful Tool for…, PAGE (1998) | — |
+
 ## ADME sites
 
 Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dichloroacetic_acid).
@@ -51,7 +57,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:30 | 0:26 | 0/1/0 | 0/0/0 | 0/0/0 | 15,204/3,390 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 09:37 | 0:06 | 0/1/0 | 1/0/0 | 0/0/0 | 5,920/1,021 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -66,9 +72,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jiang_2016_ACoP.pdf` | Yu Jiang et al., A Semi-mechanistic Pharmacokinetic-Enzy… (2016) | popPK | 10 |  |  | The paper reports a population PK model for dichloroacetic acid in rats with specific numeric values for clearance, rate constants, and EC50 provided in the abstract text. |
+| `Williams_1998_PAGE.pdf` | Williams P et al., Computer Simulation: A Useful Tool for…, PAGE (1998) | popPK | 5 |  |  | The study involves human PK/PD modeling and simulation for sodium dichloroacetate (DCA), which is pharmacokinetically relevant, but no specific quantitative parameter values (CL, V, Ka, etc.) are provided in the evidence text. |
 
-<sub>queue written 2026-12-08 00:30 UTC</sub>
+<sub>queue written 2026-12-08 09:36 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Williams_1998_PAGE | relevant | 5 | 1 | The study involves human PK/PD modeling and simulation for sodium dichloroacetate (DCA), which is pharmacokinetically relevant, but no specific quantitative parameter values (CL, V, Ka, etc.) are provided in the evidence text. |
 
 
 </details>

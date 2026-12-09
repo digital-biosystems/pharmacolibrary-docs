@@ -132,9 +132,10 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.000315 | 0.00166 | 5.27 | mg/L→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 0.1 | 1.086 | 10.86 | min→SI vs simulated h |
-| T1_tmax | reference | fail | 0.2833 | 0.3907 | 1.379 | min→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000315 | 0.00166 | 5.27 | reported 0.315 mg/L→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | fail | 0.1 | 1.079 | 10.79 | reported 6.0 min→SI vs simulated h |
+| T1_tmax | reference | fail | 0.2833 | 0.3907 | 1.379 | reported 17.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

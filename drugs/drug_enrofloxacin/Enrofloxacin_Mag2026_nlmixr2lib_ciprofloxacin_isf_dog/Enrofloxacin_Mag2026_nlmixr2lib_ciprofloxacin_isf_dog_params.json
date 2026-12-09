@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "Enrofloxacin_Mag2026_nlmixr2lib_ciprofloxacin_isf_dog",
+ "molar_masses": {
+  "C_central": 0.3593947
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.558333333333333e-06,
+  "F": 1.0,
+  "MM": 0.3593947,
+  "Tlag": 5760.0,
+  "VdPerKg": 0.004773142857142858,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 6.666666666666667e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 28482.56513026052
+ },
+ "reference_peaks": {
+  "C_central": 0.0001584526005035119
+ },
+ "stop_time": 169200.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 400 mg oral (N02AX06)",
  "model_id": "Tapentadol_Watson2019_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.22133850000000002
+  "C_central": 0.22133850000000002
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 4.722222222222223e-05,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 4621.592497509355
+  "C_central": 4621.592497509355
  },
  "reference_peaks": {
-  "central.C": 0.0004355004565712056
+  "C_central": 0.0004355004565712056
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

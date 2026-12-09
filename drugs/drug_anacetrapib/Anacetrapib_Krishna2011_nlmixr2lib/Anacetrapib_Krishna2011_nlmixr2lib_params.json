@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Anacetrapib_Krishna2011_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.637518
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.111111111111111e-06,
+  "F": 0.982143,
+  "MM": 0.637518,
+  "Tlag": 3304.8,
+  "VdPerKg": 0.0007857142857142857,
+  "VdpPerKg": 0.0034857142857142856,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.4722222222222223e-06,
+  "k21": 1.4722222222222223e-06,
+  "ka": 0.00013333333333333334,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 14293.28044216049
+ },
+ "reference_peaks": {
+  "C_central": 0.0009044565116351856
+ },
+ "stop_time": 115200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

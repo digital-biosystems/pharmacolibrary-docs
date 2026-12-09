@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 10 mg oral (N05AH03)",
+ "model_id": "Olanzapine_Sun2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.31243200000000004
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.305555555555556e-06,
+  "F": 1.0,
+  "MM": 0.31243200000000004,
+  "Tlag": 2815.2000000000003,
+  "VdPerKg": 0.009371428571428572,
+  "VdpPerKg": 0.0032142857142857142,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.7083333333333334e-06,
+  "k21": 1.7083333333333334e-06,
+  "ka": 0.00023916666666666666,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 16968.33667334669
+ },
+ "reference_peaks": {
+  "C_central": 1.339778902027497e-05
+ },
+ "stop_time": 604800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

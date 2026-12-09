@@ -20,7 +20,7 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sumatriptan | parent | 295.4 | C14H21N3O2S | DrugBank | [5358](https://pubchem.ncbi.nlm.nih.gov/compound/5358) | Christensen_2003, Fox_2010, Ohk_2018_PAGE, Ohk_2022 |
+| sumatriptan | parent | 295.4 | C14H21N3O2S | DrugBank | [5358](https://pubchem.ncbi.nlm.nih.gov/compound/5358) | Christensen_2003, Fox_2010, Lee_2015, Ohk_2018_PAGE, Ohk_2022 |
 
 ## Parameters across studies
 
@@ -32,9 +32,11 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Lee_2015_nlmixr2lib](drugs/drug_sumatriptan/Sumatriptan_Lee2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lee (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Ohk_2018_PAGE_reference](drugs/drug_sumatriptan/Sumatriptan_Ohk2018_reference.md) | — | 1-compartment (no model) | 1 | Boram Ohk et al., Population pharmacokinetics of sumatrip…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17, Q32, Q57, Q27 — no SI value to…</sub> | [Ohk_2022_females](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_females.md) | — | 1-compartment (no model) | 5 | Ohk B et al., Evaluation of sex differences in the ph…, Biopharmaceutics & drug dis… (2022) | [10.1002/bdd.2307](https://doi.org/10.1002/bdd.2307) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19, Q17 — no SI value to build from</sub> | [↳ males](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_males.md) | — | 1-compartment (no model) | 5 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [↳ nlmixr2lib](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19, Q17, Q32, Q56 — no SI value to…</sub> | [↳ p_value_d](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_p_value_d.md) | — | 1-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ total](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_total.md) | — | 1-compartment (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ estimate_rse](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_estimate_rse.md) | — | 1-compartment (no model) | 8 |  |  |
@@ -51,9 +53,31 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gul_2002_sumatriptan_induced_contractions_with_KCl_precontraction](drugs/drug_sumatriptan/pd_Gul_2002_sumatriptan_induced_contractions_with_KCl_precontra.md) | sumatriptan-induced contractions with KCl precontraction ← sumatriptan · direct Emax (saturable) effect | — | Gul H et al., Amplification of sumatriptan-induced co…, Naunyn-Schmiedeberg's archi… (2002) | [10.1007/s00210-002-0587-1](https://doi.org/10.1007/s00210-002-0587-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gul_2002_sumatriptan_induced_contractions_with_histamine_precontraction](drugs/drug_sumatriptan/pd_Gul_2002_sumatriptan_induced_contractions_with_histamine_pre.md) | sumatriptan-induced contractions with histamine precontraction ← sumatriptan · direct Emax (saturable) effect | — | Gul H et al., Amplification of sumatriptan-induced co…, Naunyn-Schmiedeberg's archi… (2002) | [10.1007/s00210-002-0587-1](https://doi.org/10.1007/s00210-002-0587-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gul_2002_sumatriptan_induced_contractions_with_phenylephrine_precontraction](drugs/drug_sumatriptan/pd_Gul_2002_sumatriptan_induced_contractions_with_phenylephrine.md) | sumatriptan-induced contractions with phenylephrine precontraction ← sumatriptan · direct Emax (saturable) effect | — | Gul H et al., Amplification of sumatriptan-induced co…, Naunyn-Schmiedeberg's archi… (2002) | [10.1007/s00210-002-0587-1](https://doi.org/10.1007/s00210-002-0587-1) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Maas_2003_PAGE_headache_score](drugs/drug_sumatriptan/pd_Maas_2003_PAGE_headache_score.md) | headache score ← sumatriptan · model not identified | — | Hugo Maas et al., A hidden markov model for characterizin…, PAGE (2003) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Maas_2006_states_of_response](drugs/drug_sumatriptan/pd_Maas_2006_states_of_response.md) | states of response ← sumatriptan · model not identified | — | Maas HJ et al., Prediction of headache response in migr…, Cephalalgia : an internatio… (2006) | [10.1111/j.1468-2982.2005.01050.x](https://doi.org/10.1111/j.1468-2982.2005.01050.x) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [MaassenVanDenBrink_1998_coronary_artery_contraction](drugs/drug_sumatriptan/pd_MaassenVanDenBrink_1998_coronary_artery_contraction.md) | coronary artery contraction ← sumatriptan · direct Emax (saturable) effect | — | MaassenVanDenBrink A et al., Coronary side-effect potential of curre…, Circulation (1998) | [10.1161/01.cir.98.1.25](https://doi.org/10.1161/01.cir.98.1.25) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Maas_2006_2_headache_relief](drugs/drug_sumatriptan/pd_Maas_2006_2_headache_relief.md) | headache relief ← sumatriptan · categorical (graded) response model | — | Maas HJ et al., A model-based approach to treatment com…, British journal of clinical… (2006) | [10.1111/j.1365-2125.2006.02670.x](https://doi.org/10.1111/j.1365-2125.2006.02670.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [MaassenVanDenBrink_1998_coronary_artery_contraction](drugs/drug_sumatriptan/pd_MaassenVanDenBrink_1998_coronary_artery_contraction.md) | coronary artery contraction ← sumatriptan · direct Emax (saturable) effect | — | MaassenVanDenBrink A et al., Coronary side-effect potential of curre…, Circulation (1998) | [10.1161/01.cir.98.1.25](https://doi.org/10.1161/01.cir.98.1.25) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Petricoul_1999_PAGE_probability_of_having_a_particular_headache_score](drugs/drug_sumatriptan/pd_Petricoul_1999_PAGE_probability_of_having_a_particular_heada.md) | probability of having a particular headache score ← sumatriptan · categorical (graded) response model | — | O. Petricoul et al., Meta-Analysis of the Exposure/Efficacy…, PAGE (1999) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sumatriptan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate, `SLCO1A2` inducer | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate, `SLCO1A2` inducer | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | brain | `MAOA` substrate | DrugBank actor |
+| metabolism | liver | `MAOA` substrate, `SLCO1B1` substrate | DrugBank actor |
+| metabolism | small intestine | `MAOA` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR1A (target), HTR1B (target), HTR1D (target), HTR1F (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,13 +91,13 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:05 | 0:26 | 5/5/0 | 7/0/0 | 0/0/0 | 10,701/2,713 | einfracz / qwen3.8-27b | 13 | 3/10 | 12/1 | 0 |
+| 2026-12-08 10:21 | 0:01 | 7/5/0 | 9/0/0 | 0/0/0 | 909/91 | einfracz / qwen3.8-27b | 13 | 3/10 | 12/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 133 matched, 56 returned
 - **screened:** 14  ·  **relevant:** 6
-- **records:** 10  ·  extracted 0  ·  needs review 5  ·  rejected 5  ·  stale 0
+- **records:** 12  ·  extracted 0  ·  needs review 7  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -82,14 +106,14 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ohk_2018_PAGE.pdf` | Boram Ohk et al., Population pharmacokinetics of sumatrip…, PAGE (2018) | popPK | 10 |  |  | The study reports a population PK model for sumatriptan in humans and explicitly provides numeric clearance values for males and females, although other parameters like volume are not listed in the text. |
+| `Cosson_1994_PAGE.pdf` | Valérie Cosson et al., Population Pharmacokinetics Of Oral Sum…, PAGE (1994) | popPK | 5 |  |  | The text provides summary values for healthy subjects (CL, V, t1/2) but is a retrospective analysis/population PK modeling study where the actual model parameter estimates are derived via NONMEM and not explicitly listed in the provided text, likely residing in figures or supplementary material not included. |
 | `Gilibili_2026.pdf` | Gilibili RR et al., Investigating organic cation transporte…, Drug metabolism and disposi… (2026) | pgx | 8 | [10.1016/j.dmd.2025.100220](https://doi.org/10.1016/j.dmd.2025.100220) | [41529637](https://www.ncbi.nlm.nih.gov/pubmed/41529637) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Kashihara_2017.pdf` | Kashihara Y et al., Small-Dosing Clinical Study: Pharmacoki…, Journal of pharmaceutical s… (2017) | pgx | 8 | [10.1016/j.xphs.2017.03.010](https://doi.org/10.1016/j.xphs.2017.03.010) | [28322941](https://www.ncbi.nlm.nih.gov/pubmed/28322941) | metadata signals extractable PGX data (ABCG2, PK/PD-context) |
 | `Morse_2020.pdf` | Morse BL et al., Pharmacokinetics of Organic Cation Tran…, Drug metabolism and disposi… (2020) | pgx | 8 | [10.1124/dmd.119.088781](https://doi.org/10.1124/dmd.119.088781) | [31771949](https://www.ncbi.nlm.nih.gov/pubmed/31771949) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Varma_2023.pdf` | Varma MVS, Genetic variation in organic cation tra…, Expert opinion on drug meta… (2023) | pgx | 8 | [10.1080/17425255.2023.2202813](https://doi.org/10.1080/17425255.2023.2202813) | [37070463](https://www.ncbi.nlm.nih.gov/pubmed/37070463) | metadata signals extractable PGX data (SLC47A1, PK/PD-context) |
 | `Moore_2002.pdf` | Moore KH et al., The pharmacokinetics of sumatriptan whe…, Clinical therapeutics (2002) | pgx | 7 | [10.1016/s0149-2918(02)85134-7](https://doi.org/10.1016/s0149-2918(02)85134-7) | [12017403](https://www.ncbi.nlm.nih.gov/pubmed/12017403) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 17:04 UTC</sub>
+<sub>queue written 2026-12-08 10:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +123,8 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Bokelmann_2018 | not_relevant | 2 | 5 | The paper reports that the genotype was NOT associated with the pharmacokinetics of sumatriptan (null result). |
 | PGx | Capi_2016 | not_relevant | 2 | 0 | The paper reviews eletriptan and mentions sumatriptan only for comparative efficacy, without reporting pharmacogenomic effects on its PK/PD. |
 | popPK | Comisar_2025 | irrelevant | 0 | 0 | The paper reports population pharmacokinetic parameters for zavegepant, with sumatriptan mentioned only as a co-administered drug that did not significantly affect zavegepant's pharmacokinetics. |
+| popPK | Cosson_1994_PAGE | irrelevant | 5 | 0 | The text provides summary values for healthy subjects (CL, V, t1/2) but is a retrospective analysis/population PK modeling study where the actual model parameter estimates are derived via NONMEM and not explicitly listed in the provided text, likely residing in figures or supplementary material not included. |
+| popPK | Cosson_1995_PAGE | irrelevant | 2 | 0 | The paper is an oral presentation summary discussing allometric scaling methodology and qualitative trends rather than reporting specific quantitative PK parameter values for sumatriptan. |
 | PGx | Fiszman_2006 | not_relevant | 0 | 0 | The paper proposes a text-mining methodology for summarizing drug citations and uses sumatriptan only as an example dataset for evaluation, rather than reporting a specific pharmacogenomic study or effect on PK/PD parameters. |
 | popPK | Fullerton_1999 | relevant | 8 | 2 | The study fits a two-compartment PK model for sumatriptan, but the evidence text only provides fit statistics (r-squared) and qualitative descriptions, with no explicit numeric values for CL, V, or ka provided in the excerpt. |
 | PGx | Gilibili_2026 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions mediated by OCT1 in cynomolgus monkeys, not human pharmacogenomic variants affecting sumatriptan PK/PD. |
@@ -109,6 +135,8 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Jensen_2021 | not_relevant | 0 | 0 | The study focuses on isobutyrylcarnitine as a biomarker for OCT1, and while sumatriptan was administered, the paper does not report how OCT1 genotypes alter sumatriptan's PK or PD parameters. |
 | PGx | Kashihara_2017 | not_relevant | 4 | 5 | The study reports that SLCO2B1*3 had no effect on sumatriptan PK and does not test ABCG2 (sumatriptan is not an ABCG2 substrate), thus it fails to demonstrate a pharmacogenomic effect on the drug. |
 | PGx | Kölz_2021 | not_relevant | 0 | 0 | The paper is a general review of OCT transporters and does not report specific quantitative pharmacokinetic or pharmacodynamic data for sumatriptan. |
+| popPK | Lee_2012_PAGE_2 | relevant | 10 | 0 | The paper describes a population PK model for sumatriptan but does not provide the specific numeric parameter values in the evidence text. |
+| popPK | Lee_2014_PAGE | relevant | 8 | 0 | The study reports a population PK model for sumatriptan, but the specific numeric parameter values (CL, V, ka) are not present in the provided text, which only describes the model structure and data sources. |
 | popPK | Longmore_1996 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological assessment of coronary artery vasoconstriction (receptor efficacy/potency), not a pharmacokinetic study of disposition parameters. |
 | popPK | Maas_2006 | relevant | 8 | 0 | The study utilizes population pharmacokinetics for sumatriptan in humans, but the provided evidence only lists the potency (EC50) and disease model parameters, without reporting specific numeric values for CL, V, ka, or t1/2. |
 | popPK | Maas_2006_2 | irrelevant | 1 | 0 | The paper reports pharmacodynamic parameters (EC50, Emax) for migraine relief, not quantitative pharmacokinetic parameters (CL, V, ka). |
@@ -123,6 +151,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Morse_2021 | not_relevant | 5 | 2 | The paper reports PK changes in Oct1 knockout rodents (animal model), not in human subjects based on genetic variants. |
 | PGx | Morse_2021_2 | not_relevant | 3 | 5 | The paper uses sumatriptan only as an in vitro substrate to characterize OCT1 variant activity; it does not report a pharmacokinetic or pharmacodynamic parameter for sumatriptan in vivo or as a primary clinical outcome. |
 | PGx | Petersen_2023 | not_relevant | 2 | 2 | The study investigates CYP3A4 variants in relation to Verapamil response, not Sumatriptan; additionally, it assesses clinical treatment response rather than specific PK parameters like Cmax or AUC. |
+| popPK | Petricoul_1999_PAGE | relevant | 9 | 2 | The paper describes a population PK/PD meta-analysis for sumatriptan, but the specific quantitative parameter values are not listed in the provided text. |
 | PGx | Pöstges_2023 | not_relevant | 0 | 0 | The study uses recombinant enzymes in vitro to characterize metabolic pathways, rather than investigating how human genetic variants or phenotypes influence PK/PD parameters in vivo. |
 | PGx | Rahman_2024 | not_relevant | 0 | 0 | The study investigates the efficacy of sumatriptan on motion sickness indicators in mice, but does not report any gene variants or pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Römer_2021 | not_relevant | 4 | 5 | The study explicitly states that the gene variant rs35854239 was "not associated with significant changes in the pharmacokinetics of sumatriptan," indicating a lack of reported pharmacogenomic effect. |

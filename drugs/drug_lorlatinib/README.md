@@ -55,6 +55,8 @@ Lorlatinib is a protein kinase inhibitor used to treat non-small-cell lung carci
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chen_2021_2_IC_ORR](drugs/drug_lorlatinib/pd_Chen_2021_2_IC_ORR.md) | IC‐ORR ← lorlatinib · direct linear effect | — | Chen J et al., Lorlatinib Exposure-Response Analyses f…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2228](https://doi.org/10.1002/cpt.2228) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Chen_2018_ACoP_TEAE_Grade_3](drugs/drug_lorlatinib/pd_Chen_2018_ACoP_TEAE_Grade_3.md) | treatment emergent adverse event (TEAE) Grade C 3 ← Lorlatinib · categorical (graded) response model | — | Joseph Chen et al., Population Modeling of Exposure–Respons… (2018) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Chen_2018_ACoP_hypercholesterolemia_Grade_3](drugs/drug_lorlatinib/pd_Chen_2018_ACoP_hypercholesterolemia_Grade_3.md) | hypercholesterolemia Grade C 3 ← Lorlatinib · categorical (graded) response model | — | Joseph Chen et al., Population Modeling of Exposure–Respons… (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Chen_2021_2_TEAE](drugs/drug_lorlatinib/pd_Chen_2021_2_TEAE.md) | TEAEs grade ≥ 3 ← lorlatinib · direct linear effect | ▶ model + simulator | Chen J et al., Lorlatinib Exposure-Response Analyses f…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2228](https://doi.org/10.1002/cpt.2228) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Chen_2021_2_hypercholesterolemia_grade_3](drugs/drug_lorlatinib/pd_Chen_2021_2_hypercholesterolemia_grade_3.md) | hypercholesterolemia grade ≥ 3 ← lorlatinib · direct linear effect | ▶ model + simulator | Chen J et al., Lorlatinib Exposure-Response Analyses f…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2228](https://doi.org/10.1002/cpt.2228) |
 
@@ -84,7 +86,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:24 | 0:01 | 9/1/0 | 3/0/0 | 0/0/0 | 3,322/176 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-08 05:52 | 0:13 | 9/1/0 | 5/0/0 | 0/0/0 | 6,606/1,630 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -93,20 +95,11 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **records:** 10  ·  extracted 0  ·  needs review 9  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Damoiseaux_2021_PAGE.pdf` | David Damoiseaux et al., Predictiveness of the human CYP3A4 tran…, PAGE (2021) | popPK | 9 |  |  | The paper describes a population pharmacokinetic model for lorlatinib in mice with specific model structures (2-compartment) and covariate estimates (CL/BB ratios), but the absolute numeric parameter values (CL, V, Q, ka) are not explicitly listed in the provided text. |
-
-<sub>queue written 2026-12-07 12:24 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chen_2018_ACoP | irrelevant | 4 | 0 | This is an exposure-response safety analysis using PK inputs, not a study reporting quantitative PK disposition parameters (CL, V, Q) for lorlatinib, and no specific PK values are provided in the text. |
 | PGx | Chen_2021 | not_relevant | 1 | 0 | The paper evaluates metabolizer phenotypes (CYP3A5, CYP2C19) as covariates but concludes they did not significantly impact lorlatinib clearance; no pharmacogenomic effect is reported. |
 | popPK | Chen_2021_2 | irrelevant | 1 | 0 | The paper describes exposure-response analyses for safety and efficacy using exposure metrics derived from a previously published PK model, but it does not report the underlying population pharmacokinetic parameter values (CL, V, Q, ka) for lorlatinib itself. |
 | PGx | Chen_2021_2 | not_relevant | 0 | 0 | The paper reports exposure-response relationships for safety and efficacy but does not analyze the effect of gene variants (pharmacogenomics) on PK or PD parameters. |

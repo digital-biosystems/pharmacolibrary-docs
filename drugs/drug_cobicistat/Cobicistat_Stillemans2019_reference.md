@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="cobicistat" model-id="Cobicistat_Stillemans2019_reference" status="rejected" stale="false" population="HIV patients" measured-compound="cobicistat" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -47,9 +47,13 @@ Gabriel Stillemans, Leila Belkhir, Vincent Haufroid, Laure Elens. Simultaneous p
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cobicistat, the second reading darunavir, cobicistat; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

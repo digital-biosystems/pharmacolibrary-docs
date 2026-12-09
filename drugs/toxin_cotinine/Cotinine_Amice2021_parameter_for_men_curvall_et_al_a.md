@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The cotinine record was rejected because it contains no kinetic parameters for the measured molecule, instead listing only nicotine clearances.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Cotinine" model-id="Cotinine_Amice2021_parameter_for_men_curvall_et_al_a" status="rejected" stale="false" population="Pregnant women" measured-compound="Cotinine" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Amice B, Ho H, Zhang E, Bullen C. Physiologically Based Pharmacokinetic Modellin
 
 ### Reviewer guidance
 
-**The cotinine record was rejected because it contains no kinetic parameters for the measured molecule, instead listing only nicotine clearances.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The record identifies cotinine as the measured compound in pregnant women but provides parameters labeled as nicotine hepatic and renal clearance. The extracted values, 277.14 mL/h/kg and 0.6198 mL/min/kg, describe nicotine elimination rather than cotinine kinetics. Consequently, the model lacks any clearance, volume, or rate constant applicable to the cotinine exposure. Extracted — cotinine: CLH 277 mL/h/kg, CLR 0.62 mL/min/kg.
+Extracted — cotinine: CLH 277 mL/h/kg, CLR 0.62 mL/min/kg.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

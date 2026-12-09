@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 10, model 7.15); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 10, model 7.27); the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="tolvaptan" model-id="Tolvaptan_Van2013_reference" status="needs_review" stale="false" population="healthy subjects, congestive heart failure patients, and hepatic cirrhosis patients" measured-compound="tolvaptan" parameterization="apparent" topology="2C"></div>
 
@@ -74,7 +74,7 @@ Van Wart SA, Shoaf SE, Mallikaarjun S, Mager DE. Population pharmacokinetics of 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 10, model 7.15); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 10, model 7.27); the covariate scenarios were not simulated (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (theta_cl_f_chf_nyha_class_1_or_2, theta_cl_f_chf_nyha_class_3_or_4, theta_cl_f_cirrhosis_child_pugh_score_ge_6_l_h and theta_cl_f_hyponatremia_moderate_hyponatremia), so that value has no SI equivalent. Extracted — tolvaptan: tlag 0.154 h, kabs 0.832 h^-1, CL/F 16 l/h, V1/F 111 l, Q/F 2.93 l/h, V2/F 31.2 l.
 
@@ -228,16 +228,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_t_half_alpha | reference | skipped | 3.2 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 4.5 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 5.7 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | fail | 10 | 7.151 | 0.7151 | reported 10.0 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 11.5 | 7.151 | 0.6218 | reported 11.5 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 12.6 | 7.151 | 0.5675 | reported 12.6 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 13.5 | 7.151 | 0.5297 | reported 13.5 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 17.7 | 7.151 | 0.404 | reported 17.7 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 10 | 7.151 | 0.7151 | reported 10.0 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 11.5 | 7.151 | 0.6218 | reported 11.5 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 12.6 | 7.151 | 0.5675 | reported 12.6 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 10 | 7.151 | 0.7151 | reported 10.0 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 17.7 | 7.151 | 0.404 | reported 17.7 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 10 | 7.269 | 0.7269 | reported 10.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 11.5 | 7.269 | 0.6321 | reported 11.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 12.6 | 7.269 | 0.5769 | reported 12.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 13.5 | 7.269 | 0.5384 | reported 13.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 17.7 | 7.269 | 0.4107 | reported 17.7 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 10 | 7.269 | 0.7269 | reported 10.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 11.5 | 7.269 | 0.6321 | reported 11.5 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 12.6 | 7.269 | 0.5769 | reported 12.6 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 10 | 7.269 | 0.7269 | reported 10.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 17.7 | 7.269 | 0.4107 | reported 17.7 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

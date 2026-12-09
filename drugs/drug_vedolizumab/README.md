@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;vedolizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vedolizumab_Dreesen2019_reference&quot;,&quot;label&quot;:&quot;Dreesen_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vedolizumab/Vedolizumab_Dreesen2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vedolizumab_Duvnjak2025_reference&quot;,&quot;label&quot;:&quot;Duvnjak_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vedolizumab/Vedolizumab_Duvnjak2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # vedolizumab
 
@@ -13,6 +14,12 @@ Vedolizumab is a monoclonal antibody used to treat ulcerative colitis and Crohn'
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q7918002](https://www.wikidata.org/wiki/Q7918002), [Wikipedia](https://en.wikipedia.org/wiki/Vedolizumab?oldid=1374490685) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Dreesen_2019_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> adults with ulcerative colitis and Crohn's disease. [Run it in the simulator](drugs/drug_vedolizumab/Vedolizumab_Dreesen2019_reference.md?tab=Simulation) · [record](drugs/drug_vedolizumab/Vedolizumab_Dreesen2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
 <div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Duvnjak_2025_PAGE · CL</text><circle cx="475.5" cy="30.0" r="4" fill="#78909c"><title>Duvnjak_2025_PAGE · CL: 0.006542 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosario_2017 · CL</text><circle cx="512.3" cy="46.0" r="4" fill="#ef6c00"><title>Rosario_2017 · CL: 0.008333 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Dreesen_2019_PAGE · CL</text><circle cx="517.5" cy="62.0" r="4" fill="#78909c"><title>Dreesen_2019_PAGE · CL: 0.008625 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rosario_2017 · V</text><circle cx="402.6" cy="30.0" r="4" fill="#ef6c00"><title>Rosario_2017 · V: 4.05 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Duvnjak_2025_PAGE · V</text><circle cx="416.2" cy="46.0" r="4" fill="#78909c"><title>Duvnjak_2025_PAGE · V: 4.43 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Dreesen_2019_PAGE · V</text><circle cx="422.6" cy="62.0" r="4" fill="#78909c"><title>Dreesen_2019_PAGE · V: 4.62 L</title></circle></svg></div>
@@ -23,13 +30,17 @@ Vedolizumab is a monoclonal antibody used to treat ulcerative colitis and Crohn'
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dreesen_2019_PAGE_reference](drugs/drug_vedolizumab/Vedolizumab_Dreesen2019_reference.md) | — | 1-compartment (no model) | 3 | Erwin Dreesen et al., A population pharmacokinetic and exposu…, PAGE (2019) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duvnjak_2025_PAGE_reference](drugs/drug_vedolizumab/Vedolizumab_Duvnjak2025_reference.md) | — | 1-compartment (no model) | 2 | Zrinka Duvnjak et al., Dosing regimen optimisation of vedolizu…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Dreesen_2019_PAGE_reference](drugs/drug_vedolizumab/Vedolizumab_Dreesen2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Erwin Dreesen et al., A population pharmacokinetic and exposu…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Duvnjak_2025_PAGE_reference](drugs/drug_vedolizumab/Vedolizumab_Duvnjak2025_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Zrinka Duvnjak et al., Dosing regimen optimisation of vedolizu…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Hanzel_2022_nlmixr2lib](drugs/drug_vedolizumab/Vedolizumab_Hanzel2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hanzel J et al., Pharmacokinetic-Pharmacodynamic Model o…, Inflammatory bowel diseases (2022) | [10.1093/ibd/izab143](https://doi.org/10.1093/ibd/izab143) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_vedolizumab/Vedolizumab_Hanzel2022_reference.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Okamoto_2021_nlmixr2lib](drugs/drug_vedolizumab/Vedolizumab_Okamoto2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Okamoto H et al., Population pharmacokinetics of vedolizu…, Intestinal research (2021) | [10.5217/ir.2019.09167](https://doi.org/10.5217/ir.2019.09167) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_vedolizumab/Vedolizumab_Okamoto2021_reference.md) | — | 2-compartment (no model) | 6 (+7 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Rosario_2015_nlmixr2lib](drugs/drug_vedolizumab/Vedolizumab_Rosario2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Rosario M et al., Population pharmacokinetics-pharmacodyn…, Alimentary pharmacology & t… (2015) | [10.1111/apt.13243](https://doi.org/10.1111/apt.13243) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_vedolizumab/Vedolizumab_Rosario2015_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C1_half_life_beta failed (ratio 0.5504)</sub> | [Rosario_2017_reference](drugs/drug_vedolizumab/Vedolizumab_Rosario2017_reference.md) | — | 1-compartment (no model) | 8 | Rosario M et al., A Review of the Clinical Pharmacokineti…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0546-0](https://doi.org/10.1007/s40262-017-0546-0) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hanzel_2022_reference](drugs/drug_vedolizumab/Vedolizumab_Hanzel2022_reference.md) | — | nonlinear / manual (no model) | 0 | Hanzel J et al., Pharmacokinetic-Pharmacodynamic Model o…, Inflammatory bowel diseases (2022) | [10.1093/ibd/izab143](https://doi.org/10.1093/ibd/izab143) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Okamoto_2021_reference](drugs/drug_vedolizumab/Vedolizumab_Okamoto2021_reference.md) | — | 2-compartment (no model) | 6 (+7 cov.) | Okamoto H et al., Population pharmacokinetics of vedolizu…, Intestinal research (2021) | [10.5217/ir.2019.09167](https://doi.org/10.5217/ir.2019.09167) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Rosario_2015_reference](drugs/drug_vedolizumab/Vedolizumab_Rosario2015_reference.md) | — | 1-compartment (no model) | 0 | Rosario M et al., Population pharmacokinetics-pharmacodyn…, Alimentary pharmacology & t… (2015) | [10.1111/apt.13243](https://doi.org/10.1111/apt.13243) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Waterhouse_2024_reference](drugs/drug_vedolizumab/Vedolizumab_Waterhouse2024_reference.md) | — | 1-compartment (no model) | 1 | Waterhouse T et al., Population pharmacokinetic modeling of…, Pharmacology research & per… (2024) | [10.1002/prp2.1257](https://doi.org/10.1002/prp2.1257) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates LYMPH_ABS</sub> | [Waterhouse_2024_nlmixr2lib](drugs/drug_vedolizumab/Vedolizumab_Waterhouse2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Waterhouse T et al., Population pharmacokinetic modeling of…, Pharmacology research & per… (2024) | [10.1002/prp2.1257](https://doi.org/10.1002/prp2.1257) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ reference](drugs/drug_vedolizumab/Vedolizumab_Waterhouse2024_reference.md) | — | 1-compartment (no model) | 1 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -38,6 +49,16 @@ Vedolizumab is a monoclonal antibody used to treat ulcerative colitis and Crohn'
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Dreesen_2019_PAGE_MES](drugs/drug_vedolizumab/pd_Dreesen_2019_PAGE_MES.md) | Mayo endoscopic subscore biomarker turnover ← vedolizumab | — | Erwin Dreesen et al., A population pharmacokinetic and exposu…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hanzel_2022_ENDREM](drugs/drug_vedolizumab/pd_Hanzel_2022_ENDREM.md) | Endoscopic remission (Simple Endoscopic Score for CD &lt; 4) ← vedolizumab · categorical (graded) response model | — | Hanzel J et al., Pharmacokinetic-Pharmacodynamic Model o…, Inflammatory bowel diseases (2022) | [10.1093/ibd/izab143](https://doi.org/10.1093/ibd/izab143) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Vande_2022_Mucosal_healing](drugs/drug_vedolizumab/pd_Vande_2022_Mucosal_healing.md) | Mucosal healing ← vedolizumab · categorical (graded) response model | — | Vande Casteele N et al., Real-world multicentre observational st…, Alimentary pharmacology & t… (2022) | [10.1111/apt.16937](https://doi.org/10.1111/apt.16937) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vedolizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ITGA4 (antibody), ITGB7 (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,13 +72,13 @@ Vedolizumab is a monoclonal antibody used to treat ulcerative colitis and Crohn'
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:19 | 0:02 | 3/4/0 | 3/0/0 | 0/0/0 | 1,261/84 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 1 |
+| 2026-12-07 20:19 | 0:02 | 7/4/0 | 3/0/0 | 0/0/0 | 1,261/84 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 29 matched, 16 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 7  ·  extracted 2  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **records:** 11  ·  extracted 2  ·  needs review 5  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

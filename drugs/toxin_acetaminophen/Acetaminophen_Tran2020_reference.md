@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The acetaminophen model's simulated Cmax and terminal half-life differ drastically from the paper's reported values, failing validation checks.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 1.09e-05, model 0.00935); the model does not reproduce the paper's terminal half-life (paper 2.17, model 0.719) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Tran2020_reference" status="needs_review" stale="false" population="12 male healthy volunteers" measured-compound="Acetaminophen" parameterization="apparent" topology="1C"></div>
 
@@ -56,13 +56,13 @@ Tran QT, Park SJ, Back HM, Ngo LT, Cao DT, Nguyen HV et al. Clinical Evaluation 
 
 ### Reviewer guidance
 
-**The acetaminophen model's simulated Cmax and terminal half-life differ drastically from the paper's reported values, failing validation checks.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 1.09e-05, model 0.00935); the model does not reproduce the paper's terminal half-life (paper 2.17, model 0.719) (+1 more).**
 
-The simulation produced a peak concentration of 0.00935, which is significantly higher than the paper's reported 1.09e-05. Additionally, the simulated terminal half-life was 0.48 h, whereas the paper reports values between 2.17 h and 4.69 h. The second reader disputed the record, identifying a mismatch in the parameter identification for mean transit time. Extracted — acetaminophen: CL/F 22.5 L/h, V/F 16.3 L, kabs 0.97 1/h, MTT 0.294 h.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — acetaminophen: CL/F 22.5 L/h, V/F 16.3 L, kabs 0.97 1/h, MTT 0.294 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[mtime].parameter_id`: this record has Q81, the second reading Q53. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -153,10 +153,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | pass | 0.009474 | 0.009348 | 0.9867 | reported 9474.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.368e-05 | 0.009348 | 683.4 | reported 13.679 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.315e-05 | 0.009348 | 710.9 | reported 13.149 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | fail | 2.17 | 0.4803 | 0.2213 | reported 2.17 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.69 | 0.4803 | 0.1024 | reported 4.69 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.17 | 0.4803 | 0.2213 | reported 2.17 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.8 | 0.4803 | 0.1715 | reported 2.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.17 | 0.719 | 0.3313 | reported 2.17 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.69 | 0.719 | 0.1533 | reported 4.69 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.17 | 0.719 | 0.3313 | reported 2.17 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.8 | 0.719 | 0.2568 | reported 2.8 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

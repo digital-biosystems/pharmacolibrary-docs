@@ -34,7 +34,8 @@ Cobicistat is a cytochrome P450 inhibitor used to treat human immunodeficiency v
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q351 — no SI value to build from</sub> | [Barceló_2016_PAGE_reference](drugs/drug_cobicistat/Cobicistat_Barcel2016PAGE_reference.md) | — | 1-compartment (no model) | 3 | Catalina Barceló et al., Population pharmacokinetics analysis of…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q3 — no SI value to build from</sub> | [Overbeek_2024_PAGE_reference](drugs/drug_cobicistat/Cobicistat_Overbeek2024_reference.md) | — | 1-compartment (no model) | 3 | Joanneke Overbeek et al., Population pharmacokinetics of cobicist…, PAGE (2024) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q3 — no SI value to build from</sub> | [Overbeek_2025_reference](drugs/drug_cobicistat/Cobicistat_Overbeek2025_reference.md) | — | 1-compartment (no model) | 3 | Overbeek JK et al., Population Pharmacokinetics of Cobicist…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01480-w](https://doi.org/10.1007/s40262-025-01480-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, liver</sub> | [Overbeek_2025_nlmixr2lib](drugs/drug_cobicistat/Cobicistat_Overbeek2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Overbeek JK et al., Population Pharmacokinetics of Cobicist…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01480-w](https://doi.org/10.1007/s40262-025-01480-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q3 — no SI value to build from</sub> | [↳ reference](drugs/drug_cobicistat/Cobicistat_Overbeek2025_reference.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Stillemans_2019_PAGE_reference](drugs/drug_cobicistat/Cobicistat_Stillemans2019_reference.md) | — | general linear (no model) | 0 | Gabriel Stillemans et al., Simultaneous population pharmacokinetic…, PAGE (2019) | — |
 
 ## Pharmacodynamics (PD)
@@ -43,6 +44,25 @@ Cobicistat is a cytochrome P450 inhibitor used to treat human immunodeficiency v
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Gallucci_2024_SARS_CoV_2_replication_inhibition_antiviral_activity_image_based_screening](drugs/drug_cobicistat/pd_Gallucci_2024_SARS_CoV_2_replication_inhibition_antiviral_ac.md) | SARS-CoV-2 replication inhibition (antiviral activity, image-based screening) ← cobicistat · inhibition effect | — | Gallucci L et al., Broad-spectrum antiviral activity of tw…, Antiviral research (2024) | [10.1016/j.antiviral.2023.105766](https://doi.org/10.1016/j.antiviral.2023.105766) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Xie_2020_Nluc_signal](drugs/drug_cobicistat/pd_Xie_2020_Nluc_signal.md) | SARS-CoV-2-Nluc luciferase signal (relative luciferase signal in infected A549-hACE2 cells) ← cobicistat · direct sigmoid Emax (Hill) effect | — | Xie X et al., A nanoluciferase SARS-CoV-2 for rapid n…, Nature communications (2020) | [10.1038/s41467-020-19055-7](https://doi.org/10.1038/s41467-020-19055-7) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cobicistat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `CYP3A7` inhibitor/substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +76,13 @@ Cobicistat is a cytochrome P450 inhibitor used to treat human immunodeficiency v
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:49 | 0:53 | 3/1/0 | 2/0/0 | 0/0/0 | 12,844/6,945 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-08 05:14 | 0:02 | 4/1/0 | 2/0/0 | 0/0/0 | 4,373/121 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 32 matched, 20 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -71,9 +91,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Barceló_2016_PAGE.pdf` | Catalina Barceló et al., Population pharmacokinetics analysis of…, PAGE (2016) | popPK | 10 |  |  | The abstract explicitly reports quantitative population PK parameters (CL and V) for cobicistat. |
+| `Panetta_2018_ACoP.pdf` | John C. Panetta et al., Clinical Pharmacokinetic (PK) Analysis… (2018) | popPK | 5 |  |  | The study reports a population PK model for cobicistat (one-compartment with first-order absorption) in human subjects, but the specific numeric parameter values (CL, V, ka) are not listed in the abstract; they are only implied to be part of the model fit described. |
 
-<sub>queue written 2026-12-07 18:48 UTC</sub>
+<sub>queue written 2026-12-08 05:14 UTC</sub>
 
 ## Screened and excluded
 
@@ -101,6 +121,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Li_2022 | not_relevant | 0 | 0 | The paper is a review of approved HIV RT inhibitors and does not report on pharmacogenomic effects on the PK or PD parameters of cobicistat. |
 | popPK | López-Ruz_2018 | irrelevant | 1 | 0 | Cobicistat is only a pharmacokinetic enhancer co-administered with darunavir; no PK disposition parameters (CL, V, half-life, model) for cobicistat are reported, only DRV seminal concentrations. |
 | PGx | Moltó_2018 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (etrazavirine vs. cobicistat) rather than pharmacogenomic effects of genetic variants on cobicistat PK. |
+| popPK | Panetta_2018_ACoP | relevant | 5 | 2 | The study reports a population PK model for cobicistat (one-compartment with first-order absorption) in human subjects, but the specific numeric parameter values (CL, V, ka) are not listed in the abstract; they are only implied to be part of the model fit described. |
 | PGx | Stillemans_2019_PAGE | not_relevant | 0 | 0 | The study states that none of the genetic covariates (CYP3A4, CYP3A5, ABCB1) were retained in the final model as they did not significantly improve the fit. |
 | popPK | Stillemans_2021 | irrelevant | 3 | 1 | Cobicistat is only the co-administered booster; a COB model was briefly developed but dropped, and no numeric COB parameter values appear (DRV parameters dominate; COB details relegated to ESM). |
 | popPK | Thoueille_2022_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of tenofovir (TFV) and tenofovir alafenamide (TAF); cobicistat is used only as a covariate in the model and no PK parameters for cobicistat itself are reported. |

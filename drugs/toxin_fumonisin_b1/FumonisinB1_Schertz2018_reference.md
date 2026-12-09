@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Fumonisin B1&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/&quot;},{&quot;label&quot;:&quot;Schertz_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FumonisinB1_Guerre2015_reference&quot;,&quot;label&quot;:&quot;Guerre_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Guerre2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Shephard1992_reference&quot;,&quot;label&quot;:&quot;Shephard_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Shephard1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Vudathala1994_reference&quot;,&quot;label&quot;:&quot;Vudathala_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Vudathala1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Antonissen2015_reference&quot;,&quot;label&quot;:&quot;Antonissen_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Antonissen2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Schertz2018_reference&quot;,&quot;label&quot;:&quot;Schertz_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FumonisinB1_Antonissen2015_reference&quot;,&quot;label&quot;:&quot;Antonissen_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Antonissen2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Guerre2015_reference&quot;,&quot;label&quot;:&quot;Guerre_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Guerre2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Schertz2018_reference&quot;,&quot;label&quot;:&quot;Schertz_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;FumonisinB1_Shephard1992_reference&quot;,&quot;label&quot;:&quot;Shephard_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Shephard1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FumonisinB1_Vudathala1994_reference&quot;,&quot;label&quot;:&quot;Vudathala_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fumonisin_b1/FumonisinB1_Vudathala1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.57, model 2.36); the model does not reproduce the paper's time of the peak (tmax) (paper 9.5, model 0.183).
+> The model does not reproduce the paper's terminal half-life (paper 0.57, model 0.689); the model does not reproduce the paper's time of the peak (tmax) (paper 9.5, model 0.183).
 
 <div class="pk-model-meta" hidden drug="Fumonisin B1" model-id="FumonisinB1_Schertz2018_reference" status="needs_review" stale="false" population="barrows" measured-compound="Fumonisin B1" parameterization="mechanistic" topology="1C"></div>
 
@@ -60,7 +60,7 @@ Schertz H, Kluess J, Frahm J, Schatzmayr D, Dohnal I, Bichl G et al. Oral and In
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.57, model 2.36); the model does not reproduce the paper's time of the peak (tmax) (paper 9.5, model 0.183).**
+**The model does not reproduce the paper's terminal half-life (paper 0.57, model 0.689); the model does not reproduce the paper's time of the peak (tmax) (paper 9.5, model 0.183).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — fumonisin b1: t1/2α 0.08 h, t1/2β 0.57 h, V 1.8 L/kg, CL 1.8 L/kg/h, t1/2z 22.8 h, t1/2γ 183 min.
 
@@ -133,13 +133,14 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=Fumonisin B1) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=Fumonisin B1) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 2 | 2.876e-05 |  | unresolved concentration unit (exp 'nmol per L serum', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.3 | 2.876e-05 |  | unresolved concentration unit (exp 'nmol per L serum', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 2.876e-05 |  | non-numeric value |
+| T1_cmax | reference | skipped |  | 2.876e-05 |  | the transcribed record carries no number for this value |
 | T1_t_half_alpha | reference | skipped | 0.08 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 0.05 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 0.06 |  |  | no simulated metric for this quantity (single reference sim) |
@@ -147,24 +148,24 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T1_t_half_alpha | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped | 10.5 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_alpha | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | fail | 0.57 | 2.362 | 4.144 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 1.01 | 2.362 | 2.339 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 1.2 | 2.362 | 1.968 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 0.57 | 2.362 | 4.144 | h→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 3.043 | 2.362 | 0.7762 | min→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 1.03 | 2.362 | 2.293 | h→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 2.362 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 4.2 | 2.362 | 0.5624 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.1 | 2.362 | 0.3873 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 22.8 | 2.362 | 0.1036 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 20.7 | 2.362 | 0.1141 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 2.362 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 2.362 |  | non-numeric value |
-| T1_tmax | reference | fail | 9.5 | 0.1833 | 0.0193 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 13.6 | 0.1833 | 0.0135 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 9.5 | 0.1833 | 0.0193 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 13.6 | 0.1833 | 0.0135 | h→SI vs simulated h |
-| T1_tmax | reference | skipped |  | 0.1833 |  | non-numeric value |
+| T1_t_half_beta | reference | pass | 0.57 | 0.6886 | 1.208 | reported 0.57 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 1.01 | 0.6886 | 0.6818 | reported 1.01 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 1.2 | 0.6886 | 0.5738 | reported 1.2 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 0.57 | 0.6886 | 1.208 | reported 0.57 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 3.043 | 0.6886 | 0.2263 | reported 182.6 min→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 1.03 | 0.6886 | 0.6685 | reported 1.03 h→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 0.6886 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 4.2 | 0.6886 | 0.164 | reported 4.2 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.1 | 0.6886 | 0.1129 | reported 6.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 22.8 | 0.6886 | 0.0302 | reported 22.8 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 20.7 | 0.6886 | 0.0333 | reported 20.7 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 0.6886 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 0.6886 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 9.5 | 0.1833 | 0.0193 | reported 9.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 13.6 | 0.1833 | 0.0135 | reported 13.6 h→SI vs simulated h |
+| T1_tmax | reference | fail | 9.5 | 0.1833 | 0.0193 | reported 9.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 13.6 | 0.1833 | 0.0135 | reported 13.6 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -182,11 +183,11 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_modelica.zip" download>FumonisinB1_Schertz2018_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_fmi.zip" download>FumonisinB1_Schertz2018_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_matlab.zip" download>FumonisinB1_Schertz2018_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_matlab.zip" download>FumonisinB1_Schertz2018_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_matlab_simbio.zip" download>FumonisinB1_Schertz2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_sbml.zip" download>FumonisinB1_Schertz2018_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_cellml.zip" download>FumonisinB1_Schertz2018_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_sbml.zip" download>FumonisinB1_Schertz2018_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_cellml.zip" download>FumonisinB1_Schertz2018_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_fumonisin_b1/FumonisinB1_Schertz2018_reference/FumonisinB1_Schertz2018_reference_nlmixr2.zip" download>FumonisinB1_Schertz2018_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -206,7 +207,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 3.5e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0018 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

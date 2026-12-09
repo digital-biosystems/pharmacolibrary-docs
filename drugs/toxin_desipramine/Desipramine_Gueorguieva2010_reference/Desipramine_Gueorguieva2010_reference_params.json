@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 100 mg oral (N06AA01)",
  "model_id": "Desipramine_Gueorguieva2010_reference",
  "molar_masses": {
-  "central.C": 0.26638799999999996
+  "C_central": 0.26638799999999996
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.0833333333333335e-05,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 45018.03607214429
+  "C_central": 45018.03607214429
  },
  "reference_peaks": {
-  "central.C": 2.133340726338312e-05
+  "C_central": 2.133340726338312e-05
  },
  "review_status": "needs_review",
  "stop_time": 432000.0,

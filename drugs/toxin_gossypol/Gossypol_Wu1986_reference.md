@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The terminal elimination half-life of 286 hours for gossypol in humans was disputed by the second reader.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="(-)-Gossypol" model-id="Gossypol_Wu1986_reference" status="needs_review" stale="false" population="humans and dogs" measured-compound="(-)-Gossypol" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,13 +53,13 @@ Wu DF, Yu YW, Tang ZM, Wang MZ. Pharmacokinetics of (+/-)-, (+)-, and (-)-gossyp
 
 ### Reviewer guidance
 
-**The terminal elimination half-life of 286 hours for gossypol in humans was disputed by the second reader.**
+**cross_check_disputed; x1_cross_check.**
 
-The record was constructed from the abstract alone, so the reported summary statistics stand in for a fitted model. A second reader disagreed with the extraction, contradicting the 286-hour half-life value and the identification of the dose compound. With only 3 of 7 fields in agreement between readers, the record failed the consistency check and was held back. Extracted — gossypol: t1/2z 286 hours.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gossypol: t1/2z 286 hours.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has (-)-Gossypol, (+)-Gossypol, (+/-)-Gossypol, the second reading (-)-Gossypol; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

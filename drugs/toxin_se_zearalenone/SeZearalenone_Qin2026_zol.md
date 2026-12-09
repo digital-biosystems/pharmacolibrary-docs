@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;(S,E)-Zearalenone&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/&quot;},{&quot;label&quot;:&quot;Qin_2026 \u00b7 zol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SeZearalenone_Buranatragool2015_reference&quot;,&quot;label&quot;:&quot;Buranatragool_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Buranatragool2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Escriv2017_reference&quot;,&quot;label&quot;:&quot;Escriv\u00e1_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Escriv2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Guerre2015_reference&quot;,&quot;label&quot;:&quot;Guerre_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Guerre2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Mukherjee2014_reference&quot;,&quot;label&quot;:&quot;Mukherjee_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Mukherjee2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Qin2026_zol&quot;,&quot;label&quot;:&quot;Qin_2026_zol&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Qin2026_zol.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SeZearalenone_Buranatragool2015_reference&quot;,&quot;label&quot;:&quot;Buranatragool_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Buranatragool2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Guerre2015_reference&quot;,&quot;label&quot;:&quot;Guerre_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Guerre2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Mukherjee2014_reference&quot;,&quot;label&quot;:&quot;Mukherjee_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Mukherjee2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SeZearalenone_Qin2026_zol&quot;,&quot;label&quot;:&quot;Qin_2026_zol&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Qin2026_zol.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SeZearalenone_Escriv2017_reference&quot;,&quot;label&quot;:&quot;Escriv\u00e1_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_se_zearalenone/SeZearalenone_Escriv2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's terminal half-life (paper 7.44, model 10.6).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's terminal half-life (paper 7.44, model 10.6) (+1 more).
 
 <div class="pk-model-meta" hidden drug="(S,E)-Zearalenone" model-id="SeZearalenone_Qin2026_zol" status="needs_review" stale="false" population="male sheep" measured-compound="Zearalenone" parameterization="mechanistic" topology="retention"></div>
 
@@ -62,11 +62,11 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's terminal half-life (paper 7.44, model 10.6).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.144); the model does not reproduce the paper's terminal half-life (paper 7.44, model 10.6) (+1 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — beta-zearalenol: tmax 1 h, Cmax 42.3 ng·mL−1; se zearalenone: AUC 162 ng*h/mL, kel 0.06 1·h−1, t1/2z 10.6 h, AUC%ext 15, V 6.4 L/kg, tlag 5 min.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -143,7 +143,8 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T3_output_variable |  | pass | retainedFraction (measured=Zearalenone) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 0.5 | 0.9958 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 154.8 | 0.9958 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 83.56 | 0.9958 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
@@ -152,12 +153,12 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 | T1_cmax | reference | skipped | 4.16 | 0.9958 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 20.25 | 0.9958 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.01 | 0.9958 |  | unresolved concentration unit (exp 'ng·mL−1', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 7.44 | 10.6 | 1.425 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 0.94 | 10.6 | 11.28 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.79 | 10.6 | 3.799 | h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.63 | 10.6 | 4.03 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 3 | 0.1443 | 0.0481 | h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 7.44 | 10.6 | 1.425 | reported 7.44 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 0.94 | 10.6 | 11.28 | reported 0.94 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.79 | 10.6 | 3.799 | reported 2.79 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 2.63 | 10.6 | 4.03 | reported 2.63 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.1443 | 0.1443 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 3 | 0.1443 | 0.0481 | reported 3.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -20,14 +20,23 @@ It is administered orally in tablet form. The drug is authorised in the European
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| finerenone | parent | 378.432 | C21H22N4O3 | DrugBank | — | Heinig_2023 |
+| finerenone | parent | 378.432 | C21H22N4O3 | DrugBank | — | Eissing_2024, Goulooze_2022, Goulooze_2022_2, Heinig_2023, Snelder_2020, van_2022 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3</sub> | [Eissing_2024_nlmixr2lib](drugs/drug_finerenone/Finerenone_Eissing2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Eissing T et al., Pharmacokinetics and pharmacodynamics o…, Diabetes, obesity & metabol… (2024) | [10.1111/dom.15387](https://doi.org/10.1111/dom.15387) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states egfr, effect1, uacr, effect2</sub> | [Goulooze_2022_nlmixr2lib_egfr](drugs/drug_finerenone/Finerenone_Goulooze2022_nlmixr2lib_egfr.md) | — | nonlinear / manual (no model) | 0 | Goulooze SC et al., Dose-Exposure-Response Analysis of the…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01124-3](https://doi.org/10.1007/s40262-022-01124-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states uacr, effect</sub> | [↳ nlmixr2lib_uacr](drugs/drug_finerenone/Finerenone_Goulooze2022_nlmixr2lib_uacr.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states serum_k</sub> | [Goulooze_2022_2_nlmixr2lib](drugs/drug_finerenone/Finerenone_Goulooze2022v2_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Goulooze SC et al., Finerenone Dose-Exposure-Serum Potassiu…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01083-1](https://doi.org/10.1007/s40262-021-01083-1) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Heinig_2023_reference](drugs/drug_finerenone/Finerenone_Heinig2023_reference.md) | held back | 2-compartment, oral | 6 (+8 cov.) | Heinig R et al., The Pharmacokinetics of the Nonsteroida…, Clinical pharmacokinetics (2023) | [10.1007/s40262-023-01312-9](https://doi.org/10.1007/s40262-023-01312-9) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [van_2022_reference](drugs/drug_finerenone/Finerenone_van2022_reference.md) | — | 1-compartment (no model) | 0 | van den Berg P et al., Finerenone Dose-Exposure-Response for t…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01082-2](https://doi.org/10.1007/s40262-021-01082-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3</sub> | [Snelder_2020_nlmixr2lib](drugs/drug_finerenone/Finerenone_Snelder2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Snelder N et al., Population Pharmacokinetic and Exposure…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00820-x](https://doi.org/10.1007/s40262-019-00820-x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, egfr</sub> | [↳ nlmixr2lib_egfr](drugs/drug_finerenone/Finerenone_Snelder2020_nlmixr2lib_egfr.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, serum_k</sub> | [↳ nlmixr2lib_potassium](drugs/drug_finerenone/Finerenone_Snelder2020_nlmixr2lib_potassium.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, uacr</sub> | [↳ nlmixr2lib_uacr](drugs/drug_finerenone/Finerenone_Snelder2020_nlmixr2lib_uacr.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3</sub> | [van_2022_nlmixr2lib](drugs/drug_finerenone/Finerenone_van2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | van den Berg P et al., Finerenone Dose-Exposure-Response for t…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01082-2](https://doi.org/10.1007/s40262-021-01082-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_finerenone/Finerenone_van2022_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -43,6 +52,22 @@ It is administered orally in tablet form. The drug is authorised in the European
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VandenBerg_2022_PAGE_primary_kidney_endpoint](drugs/drug_finerenone/pd_VandenBerg_2022_PAGE_primary_kidney_endpoint.md) | time to the first occurrence of kidney failure, sustained decrease of eGFR ≥ 40% from baseline over at least 4 weeks, or renal death ← finerenone · direct Emax (saturable) effect | — | Paul van den Berg et al., Finerenone Dose-Exposure-Response for t…, PAGE (2022) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Goulooze_2022_2_K](drugs/drug_finerenone/pd_Goulooze_2022_2_K.md) | serum potassium ← finerenone · indirect response — drug inhibits the loss of serum potassium | model (no simulator) | Goulooze SC et al., Finerenone Dose-Exposure-Serum Potassiu…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01083-1](https://doi.org/10.1007/s40262-021-01083-1) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=finerenone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `CYP2C8` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: NR3C2 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -55,13 +80,13 @@ It is administered orally in tablet form. The drug is authorised in the European
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:27 | 0:10 | 1/1/0 | 8/1/0 | 0/0/0 | 7,686/1,834 | einfracz / qwen3.8-27b | 10 | 4/6 | 8/2 | 0 |
+| 2026-12-07 10:27 | 0:10 | 10/1/0 | 8/1/0 | 0/0/0 | 7,686/1,834 | einfracz / qwen3.8-27b | 10 | 4/6 | 8/2 | 2 |
 
 ## Coverage
 
 - **PubMed hits:** 33 matched, 30 returned
 - **screened:** 4  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 11  ·  extracted 0  ·  needs review 10  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

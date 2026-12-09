@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;pipamperone&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pipamperone_Kloosterboer2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kloosterboer_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # pipamperone
 
@@ -22,11 +23,29 @@ Pipamperone is a butyrophenone antipsychotic intended for schizophrenia and depr
 |---|---|---|---|---|---|---|
 | pipamperone | parent | 375.488 | C21H30FN3O2 | DrugBank | [4830](https://pubchem.ncbi.nlm.nih.gov/compound/4830) | Kloosterboer_2020 |
 
+## Start here
+
+> **Kloosterboer_2020_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Children and adolescents treated with pipamperone for behavioural problems: autism spectrum disorder 73.3%, ADHD 40%, mental retardation 30%, schizophrenia-spectrum 6.7%, conduct disorder 3.3% (Table 1; more than one diagnosis possible)., n = 30. [Run it in the simulator](drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kloosterboer_2020_reference](drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_reference.md) | — | 1-compartment (no model) | 3 | Kloosterboer SM et al., Pipamperone Population Pharmacokinetics…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00894-y](https://doi.org/10.1007/s40262-020-00894-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kloosterboer_2020_nlmixr2lib](drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Kloosterboer SM et al., Pipamperone Population Pharmacokinetics…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00894-y](https://doi.org/10.1007/s40262-020-00894-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_reference.md) | — | 1-compartment (no model) | 3 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pipamperone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA2A (target), DRD1 (target), DRD2 (target), DRD3 (unknown), DRD4 (target), HTR2A (target), HTR2B (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +59,13 @@ Pipamperone is a butyrophenone antipsychotic intended for schizophrenia and depr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:17 | 0:03 | 0/1/0 | 0/0/0 | 0/0/0 | 3,331/152 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
+| 2026-11-24 03:17 | 0:03 | 1/1/0 | 0/0/0 | 0/0/0 | 3,331/152 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

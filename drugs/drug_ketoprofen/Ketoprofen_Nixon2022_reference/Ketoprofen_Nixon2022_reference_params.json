@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 150 mg oral (M01AE03)",
  "model_id": "Ketoprofen_Nixon2022_reference",
  "molar_masses": {
-  "central.C": 0.25428059999999997
+  "C_central": 0.25428059999999997
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.1794999999999999e-06,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 2594.695601993404
+  "C_central": 2594.695601993404
  },
  "reference_peaks": {
-  "central.C": 0.006262141576936079
+  "C_central": 0.006262141576936079
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

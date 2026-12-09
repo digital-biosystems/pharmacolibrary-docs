@@ -58,6 +58,21 @@ Ponesimod is a sphingosine-1-phosphate receptor modulator used to treat relapsin
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Valenzuela_2021_TLC](drugs/drug_ponesimod/pd_Valenzuela_2021_TLC.md) | total lymphocyte counts ← ponesimod · indirect response — drug inhibits the production of total lymphocyte counts | ▶ model + simulator | Valenzuela B et al., Effect of Ponesimod Exposure on Total L…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01019-9](https://doi.org/10.1007/s40262-021-01019-9) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Valenzuela_2022_CUAL](drugs/drug_ponesimod/pd_Valenzuela_2022_CUAL.md) | Combined unique active lesions ← Ponesimod · direct log-linear effect | model (no simulator) | Valenzuela B et al., An exposure-response analysis of ponesi…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12778](https://doi.org/10.1002/psp4.12778) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ponesimod).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | heart | `CYP2J2` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CYP4F12 (substrate), CYP4F3 (substrate), S1PR1 (modulator), S1PR1 (regulator), S1PR1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -70,7 +85,7 @@ Ponesimod is a sphingosine-1-phosphate receptor modulator used to treat relapsin
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:40 | 0:29 | 2/0/0 | 11/0/0 | 0/0/0 | 10,233/4,231 | einfracz / qwen3.8-27b | 12 | 0/7 | 12/0 | 0 |
+| 2026-12-07 21:29 | 0:01 | 2/0/0 | 11/0/0 | 0/0/0 | 1,223/68 | einfracz / qwen3.8-27b | 12 | 0/7 | 12/0 | 0 |
 
 ## Coverage
 
@@ -85,9 +100,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lott_2016_PAGE.pdf` | Dominik Lott et al., Population pharmacokinetics of the sele…, PAGE (2016) | popPK | 10 |  |  | The paper reports a population PK model for ponesimod with explicit numeric values for clearance (6.6 L/h), inter-compartmental flow (21 L/h), and volumes (165 L, 107 L) in the text. |
+| `Lott_2015_PAGE.pdf` | Dominik Lott et al., Population pharmacokinetics of the sele…, PAGE (2015) | popPK | 9 |  |  | The paper describes a population PK model for ponesimod, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 
-<sub>queue written 2026-12-07 19:39 UTC</sub>
+<sub>queue written 2026-12-07 21:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -105,6 +120,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kruger_2023 | irrelevant | 4 | 0 | The paper is a clinical review that summarizes PK parameters (half-life, bioavailability) but does not provide the specific numeric values for clearance (CL), volume of distribution (V), or intercompartmental clearance (Q) required for population PK extraction. |
 | popPK | Kümmel_2018 | irrelevant | 0 | 0 | The paper is a general methodological tutorial on confidence and prediction intervals for pharmacometric models and does not report any specific pharmacokinetic parameters for ponesimod. |
 | popPK | Liu_2025 | irrelevant | 0 | 0 | The paper is a Cochrane review on the efficacy and safety of Natalizumab for multiple sclerosis and does not mention ponesimod or report any pharmacokinetic parameters. |
+| popPK | Lott_2015_PAGE | relevant | 9 | 2 | The paper describes a population PK model for ponesimod, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Lott_2016 | relevant | 10 | 0 | The paper describes a population PK model for ponesimod, but the evidence contains only qualitative descriptions (e.g., "2 compartments", "9-fold higher exposure") and no specific numeric parameter values (CL, V, etc.). |
 | popPK | Lott_2017 | relevant | 9 | 0 | The paper describes a population PK model for ponesimod, but the specific numeric parameter values (CL, V, Q, ka, etc.) are not present in the provided evidence text. |
 | popPK | Lott_2017_2 | irrelevant | 0 | 0 | The paper describes pharmacodynamic modeling of lymphocyte subsets, not the pharmacokinetic disposition parameters of ponesimod. |

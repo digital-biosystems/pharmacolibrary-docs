@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Tixagevimab_Clegg2024_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.289361111111111e-10,
+  "F": 0.615,
+  "Tlag": 0.0,
+  "VdPerKg": 4.528571428571429e-05,
+  "VdpPerKg": 2.528571428571429e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5e-09,
+  "k21": 5e-09,
+  "ka": 2.656563888888889e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 922259.9999077807
+ },
+ "reference_peaks": {
+  "C_central": 0.01110002069236639
+ },
+ "stop_time": 15552000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

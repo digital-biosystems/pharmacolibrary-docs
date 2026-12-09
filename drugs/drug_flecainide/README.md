@@ -51,9 +51,30 @@ Flecainide is a class Ic antiarrhythmic agent used to prevent and treat abnormal
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [An_2018_Kv_current](drugs/drug_flecainide/pd_An_2018_Kv_current.md) | vascular Kv channel current ← flecainide · direct sigmoid Emax (Hill) effect | — | An JR et al., Inhibition of the voltage-dependent K, Clinical and experimental p… (2018) | [10.1111/1440-1681.13015](https://doi.org/10.1111/1440-1681.13015) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Bergenholm_2015_PAGE_PR](drugs/drug_flecainide/pd_Bergenholm_2015_PAGE_PR.md) | PR interval ← flecainide · direct linear effect | — | Linnéa Bergenholm et al., Population PKPD modelling of QRS and PR…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Bergenholm_2015_PAGE_QRS](drugs/drug_flecainide/pd_Bergenholm_2015_PAGE_QRS.md) | QRS interval ← flecainide · direct linear effect | — | Linnéa Bergenholm et al., Population PKPD modelling of QRS and PR…, PAGE (2015) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Deneer_2004_QRS](drugs/drug_flecainide/pd_Deneer_2004_QRS.md) | QRS interval change ← flecainide · direct linear effect | — | Deneer VH et al., Absorption kinetics and pharmacodynamic…, European journal of clinica… (2004) | [10.1007/s00228-004-0831-3](https://doi.org/10.1007/s00228-004-0831-3) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Sällström_2014_QRS](drugs/drug_flecainide/pd_S_llstr_m_2014_QRS.md) | QRS interval ← flecainide · direct linear effect | ▶ model + simulator | Sällström J et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of pharmacological… (2014) | [10.1016/j.vascn.2013.10.001](https://doi.org/10.1016/j.vascn.2013.10.001) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Wang_1995_KATP](drugs/drug_flecainide/pd_Wang_1995_KATP.md) | outward KATP channel current ← flecainide · direct sigmoid Emax (Hill) effect | — | Wang DW et al., Voltage dependent inhibition of ATP sen…, Cardiovascular research (1995) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=flecainide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `SLC47A1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `SLC47A1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: KCNH2 (inhibitor), RYR2 (inhibitor), SCN4A (inhibitor), SCN5A (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,7 +88,7 @@ Flecainide is a class Ic antiarrhythmic agent used to prevent and treat abnormal
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:27 | 0:01 | 4/2/0 | 4/0/0 | 0/0/0 | 3,644/34 | einfracz / qwen3.8-27b | 24 | 24/0 | 4/6 | 0 |
+| 2026-12-08 09:01 | 0:01 | 4/2/0 | 6/0/0 | 0/0/0 | 1,066/82 | einfracz / qwen3.8-27b | 24 | 24/0 | 4/6 | 0 |
 
 ## Coverage
 
@@ -83,6 +104,7 @@ Flecainide is a class Ic antiarrhythmic agent used to prevent and treat abnormal
 | popPK | Abriel_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology investigation of flecainide's mechanism of action on sodium channels, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Allan_1986 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics and electrophysiology of BW A256C, using flecainide only as a comparator agent without reporting its pharmacokinetic parameters. |
 | popPK | An_2018 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology investigation of flecainide's effect on potassium channels, reporting no pharmacokinetic parameters. |
+| popPK | Bergenholm_2015_PAGE | irrelevant | 0 | 0 | The study is a PK/PD modeling of cardiac effects (QRS/PR intervals) where flecainide is one of several compounds used as a tool drug, and no specific quantitative PK disposition parameters (CL, V, etc.) for flecainide are reported. |
 | popPK | Bergenholm_2016 | irrelevant | 2 | 0 | The study focuses on PKPD modeling of cardiac endpoints (PR/QRS intervals) in dogs, and while flecainide is a test compound, no quantitative PK disposition parameters (CL, V, ka) are reported in the evidence. |
 | popPK | Cheng_2017 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological investigation of ion channel modulation (Ito) in rabbit myocytes, not a pharmacokinetic study, and flecainide is used only as a comparator agent. |
 | PD | Cheng_2017 | not_relevant | 0 | 0 | The paper focuses on the pharmacology of NS5806; flecainide is only mentioned as a qualitative comparator for channel discrimination without providing specific numeric PD parameters or concentration-response data for it. |
@@ -100,6 +122,7 @@ Flecainide is a class Ic antiarrhythmic agent used to prevent and treat abnormal
 | popPK | Lim_2010 | irrelevant | 2 | 0 | The study reports pharmacodynamic (QTc interval) data, not quantitative pharmacokinetic disposition parameters (CL, V, ka, etc.) for flecainide. |
 | popPK | Mitcheson_1999 | irrelevant | 0 | 0 | The study is an electrophysiological investigation of ion channels in rabbit myocytes, not a pharmacokinetic study, and flecainide is used only as a pharmacological tool to characterize current properties. |
 | popPK | Ranger_1993 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological and binding study in canine Purkinje fibers, reporting no pharmacokinetic parameters (CL, V, ka, etc.). |
+| popPK | Sako_2000_PAGE | irrelevant | 0 | 0 | The paper is a poster describing the general application of TDM services and educational programs; while flecainide is listed as a drug for which models were examined, no specific pharmacokinetic parameter values or quantitative data are provided in the text. |
 | popPK | Seyler_2014 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology investigation of ion channels where flecainide is used only as a negative control/comparator, with no pharmacokinetic parameters reported. |
 | PD | Seyler_2014 | not_relevant | 0 | 0 | The paper states that flecainide did not significantly modulate K2P currents and provides no numeric PD parameters or concentration-effect data for flecainide. |
 | popPK | Smallwood_1989 | irrelevant | 0 | 0 | The study reports electrophysiological effects (Vmax, APD) in isolated canine tissues, not pharmacokinetic disposition parameters. |

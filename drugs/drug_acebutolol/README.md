@@ -29,6 +29,25 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Fleurot_1991_percent_reduction_in_heart_rate_during_exercise](drugs/drug_acebutolol/pd_Fleurot_1991_percent_reduction_in_heart_rate_during_exercise.md) | percent reduction in heart rate during exercise ← acebutolol · direct log-linear effect | — | Fleurot O et al., A comparative pharmacokinetic and pharm…, Fundamental & clinical phar… (1991) | [10.1111/j.1472-8206.1991.tb00749.x](https://doi.org/10.1111/j.1472-8206.1991.tb00749.x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">rat</span> | [Klug_1994_Dys](drugs/drug_acebutolol/pd_Klug_1994_Dys.md) | dysmorphogenesis ← acebutolol · direct Emax (saturable) effect | — | Klug S et al., Toxicity of beta-blockers in a rat whol…, Archives of toxicology (1994) | [10.1007/s002040050085](https://doi.org/10.1007/s002040050085) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=acebutolol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+| excretion | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB1 (partial agonist), ADRB2 (partial agonist).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -41,7 +60,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:03 | 3:19 | 0/0/0 | 3/3/0 | 0/0/0 | 144,369/3,272 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 9/2 | 4/6 | 0 |
+| 2026-12-08 04:02 | 0:01 | 0/0/0 | 3/3/0 | 0/0/0 | 1,581/82 | einfracz / qwen3.8-27b | 10 | 9/2 | 4/6 | 0 |
 
 ## Coverage
 
@@ -52,17 +71,18 @@ _not available_
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Cheung_2009_PAGE.pdf` | S.Y. Amy Cheung et al., Development of a closed loop whole body…, PAGE (2009) | popPK | 5 |  |  | The paper reports a PBPK model for acebutolol in rats, providing partition coefficients (Kp) but not standard population PK parameters like clearance (CL) or volume (V) for the parent drug in a standard compartmental sense. |
 | `Neuhoff_2000.pdf` | Neuhoff S et al., Affinities at the verapamil binding sit…, International journal of cl… (2000) | pd | 4 | [10.5414/cpp38168](https://doi.org/10.5414/cpp38168) | [10783826](https://www.ncbi.nlm.nih.gov/pubmed/10783826) | metadata signals extractable PD data (IC50) |
 | `Sawutz_1985.pdf` | Sawutz DG et al., Characterization of monoclonal antibodi…, Journal of immunology (Balt… (1985) | pd | 4 |  | [2993414](https://www.ncbi.nlm.nih.gov/pubmed/2993414) | metadata signals extractable PD data (IC50) |
 | `Street_1984.pdf` | Street JA et al., Inhibition of synaptosomal [3H]noradren…, European journal of pharmac… (1984) | pd | 4 | [10.1016/0014-2999(84)90263-2](https://doi.org/10.1016/0014-2999(84)90263-2) | [6148250](https://www.ncbi.nlm.nih.gov/pubmed/6148250) | metadata signals extractable PD data (IC50) |
 | `Stupack_1999.pdf` | Stupack DG et al., Heterogeneity among beta-adrenoreceptor…, Canadian journal of physiol… (1999) | pd | 4 |  | [10537226](https://www.ncbi.nlm.nih.gov/pubmed/10537226) | metadata signals extractable PD data (IC50) |
 | `Maideen_2021.pdf` | Maideen NMP et al., A Review on Pharmacokinetic and Pharmac…, Current drug metabolism (2021) | pgx | 7 | [10.2174/1389200222666210614112529](https://doi.org/10.2174/1389200222666210614112529) | [34182907](https://www.ncbi.nlm.nih.gov/pubmed/34182907) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-10-06 23:00 UTC</sub>
+<sub>queue written 2026-12-08 04:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,6 +92,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Beresford_1986 | irrelevant | 0 | 0 | The paper is a review of betaxolol, and acebutolol is only mentioned as a comparator drug without any specific pharmacokinetic parameter values reported for it. |
 | PD | Beresford_1986 | not_relevant | 2 | 1 | The paper is a review of betaxolol; acebutolol is only mentioned as a comparator in qualitative statements (e.g., 'more effective than acebutolol') without providing specific numeric PD parameters or concentration-effect data for acebutolol. |
 | popPK | Capponi_1977 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of renin release from rat kidney slices and does not report any pharmacokinetic parameters for acebutolol. |
+| popPK | Cheung_2009_PAGE | relevant | 5 | 4 | The paper reports a PBPK model for acebutolol in rats, providing partition coefficients (Kp) but not standard population PK parameters like clearance (CL) or volume (V) for the parent drug in a standard compartmental sense. |
 | popPK | Chou_2023 | irrelevant | 0 | 0 | The study investigates the cutaneous analgesic effects of beta-blockers in rats and does not report pharmacokinetic parameters for acebutolol. |
 | PD | Collins_1975 | not_relevant | 2 | 0 | The text mentions a pharmacodynamic study correlating beta-blockade with plasma levels but provides no numeric PD parameters, effect magnitudes, or concentration-effect data, focusing instead on PK and metabolism. |
 | popPK | Dhalla_1976 | irrelevant | 0 | 0 | The paper is an in-vitro mechanistic study on calcium uptake and ATPase activity in subcellular fractions, not a pharmacokinetic study reporting disposition parameters. |

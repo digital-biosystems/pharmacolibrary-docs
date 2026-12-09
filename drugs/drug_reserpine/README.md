@@ -14,9 +14,19 @@ Reserpine is an antihypertensive drug used to treat high blood pressure and schi
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q407841](https://www.wikidata.org/wiki/Q407841), [Wikipedia](https://en.wikipedia.org/wiki/Reserpine?oldid=1371358256) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| reserpine | parent | 608.679 | C33H40N2O9 | DrugBank | [5770](https://pubchem.ncbi.nlm.nih.gov/compound/5770) | Alfosea-Cuadrado_2024 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states precursor1, effect, transit1, transit2…</sub> | [Alfosea-Cuadrado_2024_nlmixr2lib_rat](drugs/drug_reserpine/Reserpine_AlfoseaCuadrado2024_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 0 | Alfosea-Cuadrado GM et al., Population Pharmacokinetic-Pharmacodyna…, Pharmaceutics (2024) | [10.3390/pharmaceutics16081101](https://doi.org/10.3390/pharmaceutics16081101) |
 
 ## Pharmacodynamics (PD)
 
@@ -24,6 +34,25 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [ZarzosoFoj_2024_PAGE_2_NT](drugs/drug_reserpine/pd_ZarzosoFoj_2024_PAGE_2_NT.md) | neurotransmitters (NT) ← reserpine · delayed effect through transit (transduction) compartments | — | Javier Zarzoso-Foj et al., Pharmacometric characterization of the…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Alfosea-Cuadrado_2024_MA](drugs/drug_reserpine/pd_Alfosea_Cuadrado_2024_MA.md) | monoamines (MAs) ← reserpine · indirect response — drug stimulates the loss of monoamines (MAs) | — | Alfosea-Cuadrado GM et al., Population Pharmacokinetic-Pharmacodyna…, Pharmaceutics (2024) | [10.3390/pharmaceutics16081101](https://doi.org/10.3390/pharmaceutics16081101) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=reserpine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/inhibitor/substrate, `ABCC2` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inducer | DrugBank actor |
+| metabolism | liver | `CYP3A5` inducer, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A5` inducer | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/inhibitor/substrate, `ABCC2` inhibitor, `SLC22A2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/inhibitor/substrate, `ABCB11` inhibitor, `ABCC2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: BIRC5 (binder), SLC18A1 (inhibitor), SLC18A2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +66,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 06:55 | 0:15 | 0/0/0 | 1/1/0 | 0/0/0 | 8,232/2,714 | einfracz / qwen3.8-27b | 10 | 3/11 | 10/0 | 0 |
+| 2026-12-07 06:55 | 0:15 | 1/0/0 | 1/1/0 | 0/0/0 | 8,232/2,714 | einfracz / qwen3.8-27b | 10 | 3/11 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 568 matched, 164 returned
 - **screened:** 5  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -295,4 +324,4 @@ _26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Breserpine%5D&amp;body=Drug%3A%20reserpine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_reserpine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-06 12:46 UTC</sub>

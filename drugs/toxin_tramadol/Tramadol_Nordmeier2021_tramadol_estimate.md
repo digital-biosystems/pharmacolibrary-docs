@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Tramadol&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/&quot;},{&quot;label&quot;:&quot;Nordmeier_2021 \u00b7 tramadol_estimate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tramadol_Bressolle2009_reference&quot;,&quot;label&quot;:&quot;Bressolle_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/Tramadol_Bressolle2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Nordmeier2021_tramadol_estimate&quot;,&quot;label&quot;:&quot;Nordmeier_2021_tramadol_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tramadol_SoriaChacartegui2026_reference&quot;,&quot;label&quot;:&quot;Soria-Chacartegui_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tramadol_Bressolle2009_reference&quot;,&quot;label&quot;:&quot;Bressolle_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/Tramadol_Bressolle2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Nordmeier2021_tramadol_estimate&quot;,&quot;label&quot;:&quot;Nordmeier_2021_tramadol_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tramadol_SoriaChacartegui2026_reference&quot;,&quot;label&quot;:&quot;Soria-Chacartegui_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chun_2025_VAS&quot;,&quot;label&quot;:&quot;Chun_2025 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_tramadol/pd_Chun_2025_VAS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000103, model 5.04e-05); the model does not reproduce the paper's terminal half-life.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000103, model 5.63e-05); the model does not reproduce the paper's terminal half-life (+2 more).
 
 <div class="pk-model-meta" hidden drug="Tramadol" model-id="Tramadol_Nordmeier2021_tramadol_estimate" status="needs_review" stale="false" population="pigs" measured-compound="Tramadol" parameterization="mechanistic" topology="2C"></div>
 
@@ -25,7 +25,7 @@ Nordmeier F, Sihinevich I, Doerr AA, Walle N, Laschke MW, Lehr T et al. Toxicoki
 
 ## Model
 
-**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
+**Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 6 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
@@ -60,11 +60,11 @@ Nordmeier F, Sihinevich I, Doerr AA, Walle N, Laschke MW, Lehr T et al. Toxicoki
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000103, model 5.04e-05); the model does not reproduce the paper's terminal half-life.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000103, model 5.63e-05); the model does not reproduce the paper's terminal half-life (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — tramadol: V1 1.3 L/kg, CL 1.9 L/h/kg, V2 1.7 L/kg, Q 0.7 L/h/kg, V3 0.7 L/kg, Q3 3.4 L/h/kg.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -83,6 +83,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `topology_from_parameters`: topology 2C but the record's peripheral parameters describe 3 compartment(s) — built as 3C
 
 **Interpretation flags:**
 - table section iiv: 'Proportional residual error' routed out of structural estimates ('IIV Q3 (%CV) n.a')
@@ -126,36 +129,37 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=Tramadol) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=Tramadol) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| T1_cmax | reference | fail | 0.000103 | 5.039e-05 | 0.4892 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000802 | 5.039e-05 | 0.0628 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 8.6e-05 | 5.039e-05 | 0.5859 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000936 | 5.039e-05 | 0.0538 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.8e-06 | 5.039e-05 | 7.41 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.2e-05 | 5.039e-05 | 1.575 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.8e-05 | 5.039e-05 | 1.326 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 4e-05 | 5.039e-05 | 1.26 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00011 | 5.039e-05 | 0.4581 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000173 | 5.039e-05 | 0.2913 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | fail | 2 | 0.6009 | 0.3005 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 0.6009 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 0.09333 | 0.6009 | 6.438 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1133 | 0.6009 | 5.302 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 0.6267 | 0.6009 | 0.9589 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.8217 | 0.6009 | 0.7313 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.278 | 0.6009 | 0.2638 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.928 | 0.6009 | 0.3116 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.567 | 0.6009 | 0.1685 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 4.167 | 0.6009 | 0.1442 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.717 | 0.6009 | 0.35 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.783 | 0.6009 | 0.337 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 0.6009 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 0.6009 |  | non-numeric value |
-| T1_t_half_terminal | reference | fail | 0.04667 | 0.6009 | 12.88 | min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1833 | 0.6009 | 3.278 | min→SI vs simulated h |
+| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000103 | 5.631e-05 | 0.5467 | reported 103.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000802 | 5.631e-05 | 0.0702 | reported 802.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 8.6e-05 | 5.631e-05 | 0.6548 | reported 86.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000936 | 5.631e-05 | 0.0602 | reported 936.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.8e-06 | 5.631e-05 | 8.281 | reported 6.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.2e-05 | 5.631e-05 | 1.76 | reported 32.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.8e-05 | 5.631e-05 | 1.482 | reported 38.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4e-05 | 5.631e-05 | 1.408 | reported 40.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00011 | 5.631e-05 | 0.5119 | reported 110.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000173 | 5.631e-05 | 0.3255 | reported 173.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | fail | 2 | 2.561 | 1.281 | reported 2.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.561 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.09333 | 2.561 | 27.44 | reported 5.6 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1133 | 2.561 | 22.6 | reported 6.8 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.6267 | 2.561 | 4.087 | reported 37.6 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.8217 | 2.561 | 3.117 | reported 49.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.278 | 2.561 | 1.124 | reported 136.7 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.928 | 2.561 | 1.328 | reported 115.7 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.567 | 2.561 | 0.7181 | reported 214.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 4.167 | 2.561 | 0.6147 | reported 250.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.717 | 2.561 | 1.492 | reported 103.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.783 | 2.561 | 1.436 | reported 107.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.561 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.561 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 2.561 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.1833 | 2.561 | 13.97 | reported 11.0 min→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -171,16 +175,16 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_modelica.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_fmi.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_matlab.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_matlab_simbio.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_sbml.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_cellml.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_modelica.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_fmi.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C.fmu" download>PK_3C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_matlab.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_matlab_simbio.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_sbml.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_cellml.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_nlmixr2.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
 
 ## Model interface
@@ -196,14 +200,18 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 7e-06 | kg |
 | input | model | `Cl` | 3.694e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0013 | m3/kg |
-| input | model | `k12` | 0.0001496 | m3/s |
-| input | model | `k21` | 0.0001144 | m3/s |
+| input | model | `Vdp2PerKg` | 0.0007 | m3/kg |
+| input | model | `VdpPerKg` | 0.0017 | m3/kg |
+| input | model | `k12` | 1.361e-05 | m3/s |
+| input | model | `k13` | 6.611e-05 | m3/s |
+| input | model | `k21` | 1.361e-05 | m3/s |
+| input | model | `k31` | 6.611e-05 | m3/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -228,9 +236,9 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 **Administration: intravenous** — 7 mg infusion over 10 min, single dose. Doses in the paper: 7, 70 mg.
 
-<dbs-fmusim paramsurl="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_params.json" metaurl="assets/fmu/PK_3C.vr.json" wasmurl="assets/fmu/PK_3C.js" controlsurl="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Tramadol_Nordmeier2021_tramadol_estimate_params.json` · controls `Tramadol_Nordmeier2021_tramadol_estimate_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_3C` · parameters `Tramadol_Nordmeier2021_tramadol_estimate_params.json` · controls `Tramadol_Nordmeier2021_tramadol_estimate_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

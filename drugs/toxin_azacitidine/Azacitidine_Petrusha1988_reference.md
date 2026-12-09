@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Azacitidine&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/&quot;},{&quot;label&quot;:&quot;Petrusha_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azacitidine_Petrusha1988_reference&quot;,&quot;label&quot;:&quot;Petrusha_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Petrusha1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_lung&quot;,&quot;label&quot;:&quot;Kuehl_2020_lung&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_lung.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_plasma&quot;,&quot;label&quot;:&quot;Kuehl_2020_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Laille2015_reference&quot;,&quot;label&quot;:&quot;Laille_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Laille2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_lung&quot;,&quot;label&quot;:&quot;Kuehl_2020_lung&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_lung.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Kuehl2020_plasma&quot;,&quot;label&quot;:&quot;Kuehl_2020_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Kuehl2020_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Laille2015_reference&quot;,&quot;label&quot;:&quot;Laille_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Laille2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Azacitidine_Petrusha1988_reference&quot;,&quot;label&quot;:&quot;Petrusha_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_azacitidine/Azacitidine_Petrusha1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Azacitidine — `Azacitidine_Petrusha1988_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.95).">human + animal</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.95).">human + animal</span>
 
-<div class="pk-model-meta" hidden drug="Azacitidine" model-id="Azacitidine_Petrusha1988_reference" status="simulated" stale="false" population="rats and rabbits" measured-compound="6-azacytidine" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Azacitidine" model-id="Azacitidine_Petrusha1988_reference" status="needs_review" stale="false" population="rats and rabbits" measured-compound="6-azacytidine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Petrusha NA, Galushko SV, Shishkina IP. [Pharmacokinetic characteristics of 6-azacytidine]. Eksperimental'naia onkologiia 10(6):48–50 (1988).
@@ -26,6 +28,8 @@ Petrusha NA, Galushko SV, Shishkina IP. [Pharmacokinetic characteristics of 6-az
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_6_azacytidine t1_2_6_azacytidine cl_6_azacytidine v_6_azacytidine"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Petrusha NA, Galushko SV, Shishkina IP. [Pharmacokinetic characteristics of 6-az
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.95).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.95).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,11 +53,11 @@ Petrusha NA, Galushko SV, Shishkina IP. [Pharmacokinetic characteristics of 6-az
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is azacitidine's own; they describe 6-azacytidine.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is azacitidine's own; they describe 6-azacytidine. Extracted — 6-azacytidine: t1/2z 5.5 min, t1/2γ 1.2 h, CL 31 L/h, V 76 L.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -118,7 +122,8 @@ Only the abstract was available, so reported summary statistics stand in for a f
 | T3_output_variable | pass | retainedFraction (measured=6-azacytidine) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

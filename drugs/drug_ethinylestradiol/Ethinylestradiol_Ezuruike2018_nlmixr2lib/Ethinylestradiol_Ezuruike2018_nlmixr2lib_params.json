@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 0.025 mg oral (G03CA01)",
+ "model_id": "Ethinylestradiol_Ezuruike2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2964034
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.350583333333333e-06,
+  "F": 0.39816,
+  "MM": 0.2964034,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0010176500000000002,
+  "VdpPerKg": 0.0030423428571428575,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5000000000000002e-08,
+  "k12": 5.6790555555555556e-06,
+  "k21": 5.6790555555555556e-06,
+  "ka": 0.00030638888888888887,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5367.53507014028
+ },
+ "reference_peaks": {
+  "C_central": 7.595420834678872e-08
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

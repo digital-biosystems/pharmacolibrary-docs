@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;convalescent plasma&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ConvalescentPlasma_Huygens2023_reference&quot;,&quot;label&quot;:&quot;Huygens_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_convalescent_plasma/ConvalescentPlasma_Huygens2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # convalescent plasma
 
@@ -7,11 +8,17 @@
 - **DrugBank:** none · **PubChem:** none
 - **groups:** not captured
 
+## Start here
+
+> **Huygens_2023_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> immunocompromised patients. [Run it in the simulator](drugs/drug_convalescent_plasma/ConvalescentPlasma_Huygens2023_reference.md?tab=Simulation) · [record](drugs/drug_convalescent_plasma/ConvalescentPlasma_Huygens2023_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Huygens_2023_PAGE_reference](drugs/drug_convalescent_plasma/ConvalescentPlasma_Huygens2023_reference.md) | — | 2-compartment (no model) | 4 | Sammy Huygens et al., Dosing of convalescent plasma and hyper…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Huygens_2023_PAGE_reference](drugs/drug_convalescent_plasma/ConvalescentPlasma_Huygens2023_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Sammy Huygens et al., Dosing of convalescent plasma and hyper…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

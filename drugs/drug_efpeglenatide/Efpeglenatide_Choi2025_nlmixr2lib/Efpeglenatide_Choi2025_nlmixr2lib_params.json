@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Efpeglenatide_Choi2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.888888888888889e-09,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 3.9999999999999996e-05,
+  "VdpPerKg": 5.6571428571428574e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.0277777777777776e-08,
+  "k21": 2.0277777777777776e-08,
+  "ka": 1.6666666666666667e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 533290.5811623246
+ },
+ "reference_peaks": {
+  "C_central": 0.005886469361329165
+ },
+ "stop_time": 3024000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

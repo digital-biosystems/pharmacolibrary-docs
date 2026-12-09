@@ -15,7 +15,9 @@ Interferon gamma is an immunostimulant used to treat bacterial infections, osteo
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states Hep_LV, intHBV_LV, iHep1_LV, iHep2_LV,…</sub> | [BoivinChampeaux_2026_nlmixr2lib_hepatitisb_qsp](drugs/drug_interferon_gamma/InterferonGamma_BoivinChampeaux2026_nlmixr2lib_hepatitisb_qs.md) | — | nonlinear / manual (no model) | 0 | BoivinChampeaux (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -24,6 +26,15 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Świerczek_2021_ALT](drugs/drug_interferon_gamma/pd_wierczek_2021_ALT.md) | ALT ← IFN-γ · indirect response — drug stimulates the production of ALT | — | Świerczek A et al., PK/PD Modeling of the PDE7 Inhibitor-GR…, Pharmaceutics (2021) | [10.3390/pharmaceutics13050597](https://doi.org/10.3390/pharmaceutics13050597) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Świerczek_2021_AST](drugs/drug_interferon_gamma/pd_wierczek_2021_AST.md) | AST ← IFN-γ · indirect response — drug stimulates the production of AST | — | Świerczek A et al., PK/PD Modeling of the PDE7 Inhibitor-GR…, Pharmaceutics (2021) | [10.3390/pharmaceutics13050597](https://doi.org/10.3390/pharmaceutics13050597) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Świerczek_2021_IL_10](drugs/drug_interferon_gamma/pd_wierczek_2021_IL_10.md) | IL-10 ← IFN-γ · indirect response — drug inhibits the production of IL-10 | — | Świerczek A et al., PK/PD Modeling of the PDE7 Inhibitor-GR…, Pharmaceutics (2021) | [10.3390/pharmaceutics13050597](https://doi.org/10.3390/pharmaceutics13050597) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=interferon_gamma).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IFNGR1 (target), IFNGR2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +48,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:09 | 1:00 | 0/0/0 | 0/3/0 | 0/0/0 | 151,727/3,152 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-10-06 23:09 | 1:00 | 1/0/0 | 0/3/0 | 0/0/0 | 151,727/3,152 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 227 matched, 20 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

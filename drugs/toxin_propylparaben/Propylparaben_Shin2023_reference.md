@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Propylparaben&quot;,&quot;href&quot;:&quot;drugs/toxin_propylparaben/&quot;},{&quot;label&quot;:&quot;Shin_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propylparaben_Gazin2013_reference&quot;,&quot;label&quot;:&quot;Gazin_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propylparaben/Propylparaben_Gazin2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Propylparaben_Shin2019_reference&quot;,&quot;label&quot;:&quot;Shin_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propylparaben/Propylparaben_Shin2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propylparaben_Gazin2013_reference&quot;,&quot;label&quot;:&quot;Gazin_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propylparaben/Propylparaben_Gazin2013_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Propylparaben_Shin2019_reference&quot;,&quot;label&quot;:&quot;Shin_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propylparaben/Propylparaben_Shin2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The maximum concentration Cmax for propylparaben is recorded as 10.5 hours, a time unit conflicting with the required mass per volume concentration.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit h ([time]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Propylparaben" model-id="Propylparaben_Shin2023_reference" status="rejected" stale="false" population="five male volunteers" measured-compound="Propylparaben (deuterated) and its conjugated metabolites" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ Shin MY, Choi JW, Lee S, Kim S, Kho Y, Choi K et al. Pharmacokinetics of transde
 
 ### Reviewer guidance
 
-**The maximum concentration Cmax for propylparaben is recorded as 10.5 hours, a time unit conflicting with the required mass per volume concentration.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit h ([time]) vs [mass] / [length] ** 3.**
 
-The extracted Cmax value of 10.5 h fails dimensional checks because concentration requires mass/volume units, not time. Additionally, the model is held back because it relies solely on abstract-derived summary statistics rather than a fully fitted pharmacokinetic model. Extracted — Propylparaben (deuterated) and its conjugated metabolites: Cmax 10.5 h, tmax 2 h, t1/2z 12.2 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is propylparaben's own; they describe Propylparaben (deuterated) and its conjugated metabolites. Extracted — Propylparaben (deuterated) and its conjugated metabolites: Cmax 10.5 h, tmax 2 h, t1/2z 12.2 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

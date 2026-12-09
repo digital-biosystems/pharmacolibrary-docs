@@ -20,7 +20,17 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Janssen_2023_PAGE_reference](drugs/drug_antihemophilic_factor_human_recombinant/AntihemophilicFactorHumanRecombinant_Janssen2023_reference.md) | — | 1-compartment (no model) | 2 | A.Janssen et al., A generative and causal pharmacokinetic…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [VargasChristensen_2019_nlmixr2lib_rat](drugs/drug_antihemophilic_factor_human_recombinant/AntihemophilicFactorHumanRecombinant_VargasChristensen2019_n.md) | — | nonlinear / manual (no model) | 0 | VargasChristensen (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [He_2024_PAGE_reference](drugs/drug_antihemophilic_factor_human_recombinant/AntihemophilicFactorHumanRecombinant_He2024_reference.md) | — | 1-compartment (no model) | 0 | Huan He et al., Is the model predictive performance wit…, PAGE (2024) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=antihemophilic_factor_human_recombinant).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: ASGR2 (binder), CALR (chaperone), CANX (chaperone), F10 (activator), F2 (activator), F9 (cofactor), HSPA5 (chaperone), LMAN1 (binder), LMAN1 (transporter), LRP1 (modulator), MCFD2 (modulator), PHYH (target), PROC (substrate), VWF (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -34,13 +44,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:18 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,850/67 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:18 | 0:00 | 2/1/0 | 0/0/0 | 0/0/0 | 1,850/67 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -114,7 +114,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:59 | 0:01 | 10/6/0 | 10/0/0 | 0/0/15 | 1,227/73 | einfracz / qwen3.8-27b | 40 | 9/35 | 39/1 | 0 |
+| 2026-12-08 05:34 | 0:04 | 10/6/0 | 10/0/0 | 0/0/15 | 3,968/99 | einfracz / qwen3.8-27b | 40 | 9/35 | 39/1 | 0 |
 
 ## Coverage
 
@@ -125,15 +125,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Voronova_2018_ACoP.pdf` | Veronika Voronova et al., Exenatide effects on gastric emptying a… (2018) | popPK | 5 |  |  | The paper describes a QSP model for exenatide's effect on gastric emptying, but the specific numeric PK parameters (CL, V) are not provided in the evidence text. |
 | `Thi_2019.pdf` | Thi Nguyen NT et al., Mono-PEGylates of exenatide in branched…, Journal of biotechnology (2019) | pd | 5 | [10.1016/j.jbiotec.2019.09.016](https://doi.org/10.1016/j.jbiotec.2019.09.016) | [31580912](https://www.ncbi.nlm.nih.gov/pubmed/31580912) | metadata signals extractable PD data (EC50) |
 | `Schepp_1994.pdf` | Schepp W et al., Exendin-4 and exendin-(9-39)NH2: agonis…, European journal of pharmac… (1994) | pd | 4 | [10.1016/0922-4106(94)90085-x](https://doi.org/10.1016/0922-4106(94)90085-x) | [7851494](https://www.ncbi.nlm.nih.gov/pubmed/7851494) | metadata signals extractable PD data (EC50) |
 | `Volz_1995.pdf` | Volz A et al., Molecular cloning, functional expressio…, FEBS letters (1995) | pd | 4 | [10.1016/0014-5793(95)01006-z](https://doi.org/10.1016/0014-5793(95)01006-z) | [7589426](https://www.ncbi.nlm.nih.gov/pubmed/7589426) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-12-08 02:59 UTC</sub>
+<sub>queue written 2026-12-08 05:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -210,6 +211,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Tsakiridou_2024 | not_relevant | 0 | 0 | The paper is a review of partial AUCs for long-acting injectables (buprenorphine, naltrexone, etc.) and does not contain any data, analysis, or numeric parameters for exenatide. |
 | PD | Victor_2022 | not_relevant | 1 | 0 | The paper is a review article that mentions exenatide as a potential neuroprotective agent but does not report any specific pharmacokinetic or pharmacodynamic data, dose-response curves, or numeric PD parameters for it. |
 | popPK | Volz_1995 | irrelevant | 0 | 0 | The study is a molecular biology investigation of the GIP receptor cloning and signal transduction, and exenatide (exendin-4) is only used as a weak competitive ligand in binding assays, not as a subject for pharmacokinetic analysis. |
+| popPK | Voronova_2018_ACoP | irrelevant | 5 | 0 | The paper describes a QSP model for exenatide's effect on gastric emptying, but the specific numeric PK parameters (CL, V) are not provided in the evidence text. |
 | popPK | Watson_2010 | irrelevant | 2 | 0 | The study primarily reports population PK parameters for liraglutide; exenatide is used only as a comparator with data from a published study, and no quantitative exenatide parameters are present in the provided evidence. |
 | popPK | Wong_2023 | irrelevant | 1 | 0 | The paper focuses on the discovery of novel albumin-binding macrocyclic peptides (PFS-SICRFFCGG) in mice; exenatide is mentioned only in the introduction as a background example of a peptide with favorable circulation properties. |
 | PD | Wong_2023 | not_relevant | 0 | 0 | The paper focuses on the discovery of albumin-binding macrocycles and their pharmacokinetics (circulation half-life), but does not report a pharmacodynamic (exposure-response or dose-response) relationship for exenatide or any other drug. |

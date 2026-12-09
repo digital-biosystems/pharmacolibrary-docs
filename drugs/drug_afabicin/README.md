@@ -14,15 +14,27 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB15268">DrugBank DB15268</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| afabicin | parent | 485.433 | C23H24N3O7P | DrugBank | — | Saporta_2024, Saporta_2026 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states afabicin_desphosphono, bact_s, bact_d,…</sub> | [Saporta_2024_nlmixr2lib_invitro](drugs/drug_afabicin/Afabicin_Saporta2024_nlmixr2lib_invitro.md) | — | nonlinear / manual (no model) | 0 | Saporta R et al., Model-based translation of results from…, The Journal of antimicrobia… (2024) | [10.1093/jac/dkae334](https://doi.org/10.1093/jac/dkae334) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states afabicin_desphosphono, bact_s, bact_d,…</sub> | [↳ nlmixr2lib_invitro_mouse](drugs/drug_afabicin/Afabicin_Saporta2024_nlmixr2lib_invitro_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prol, transit1, transit2, transit3, ci…</sub> | [Saporta_2026_nlmixr2lib_invitro_mouse](drugs/drug_afabicin/Afabicin_Saporta2026_nlmixr2lib_invitro_mouse.md) | — | nonlinear / manual (no model) | 0 | Saporta R et al., Model-based quantification of immune re…, Antimicrobial agents and ch… (2026) | [10.1128/aac.00959-25](https://doi.org/10.1128/aac.00959-25) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">mouse</span> | [Saporta_2023_PAGE_bacterial_killing_dynamics](drugs/drug_afabicin/pd_Saporta_2023_PAGE_bacterial_killing_dynamics.md) | bacterial killing dynamics ← afabicin desphosphono · direct sigmoid Emax (Hill) effect | — | Raphaël Saporta et al., Translation of the in vitro antimicrobi…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">mouse</span> | [Saporta_2023_PAGE_bacterial_killing_dynamics](drugs/drug_afabicin/pd_Saporta_2023_PAGE_bacterial_killing_dynamics.md) | bacterial killing dynamics ← afabicin desphosphono · direct sigmoid Emax (Hill) effect | — | Raphaël Saporta et al., Translation of the in vitro antimicrobi…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Saporta_2025_PAGE_CFU](drugs/drug_afabicin/pd_Saporta_2025_PAGE_CFU.md) | bacterial count ← afabicin · direct sigmoid Emax (Hill) effect | — | Raphaël Saporta et al., Model-based characterisation of antibio…, PAGE (2025) | — |
 
 <details class="legend">
@@ -37,13 +49,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 07:51 | 0:10 | 0/0/0 | 2/0/0 | 0/0/0 | 7,382/2,026 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 07:51 | 0:10 | 3/0/0 | 2/0/0 | 0/0/0 | 7,382/2,026 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

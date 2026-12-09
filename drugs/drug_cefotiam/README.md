@@ -34,7 +34,8 @@ Cefotiam is a third-generation cephalosporin antibiotic used to treat bacterial 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Konishi_1984_reference](drugs/drug_cefotiam/Cefotiam_Konishi1984_reference.md) | — | 1-compartment (no model) | 1 | Konishi K et al., Pharmacokinetics of cefotiam in patient…, Antimicrobial agents and ch… (1984) | [10.1128/AAC.26.5.647](https://doi.org/10.1128/AAC.26.5.647) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Shah_2019_reference](drugs/drug_cefotiam/Cefotiam_Shah2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 (+1 cov.) | Shah NR et al., Novel Population Pharmacokinetic Approa…, Pharmaceutics (2019) | [10.3390/pharmaceutics11060286](https://doi.org/10.3390/pharmaceutics11060286) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states urine</sub> | [Shah_2019_nlmixr2lib](drugs/drug_cefotiam/Cefotiam_Shah2019_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Shah NR et al., Novel Population Pharmacokinetic Approa…, Pharmaceutics (2019) | [10.3390/pharmaceutics11060286](https://doi.org/10.3390/pharmaceutics11060286) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [↳ reference](drugs/drug_cefotiam/Cefotiam_Shah2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 (+1 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Momose_1982_reference](drugs/drug_cefotiam/Cefotiam_Momose1982_reference.md) | — | 1-compartment (no model) | 2 | Momose A et al., [The studies on distributions of cefsul…, The Japanese journal of ant… (1982) | — |
 
 ## Pharmacodynamics (PD)
@@ -45,6 +46,15 @@ Cefotiam is a third-generation cephalosporin antibiotic used to treat bacterial 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">mouse</span> | [Maruyama_1989_CFU_GM](drugs/drug_cefotiam/pd_Maruyama_1989_CFU_GM.md) | colony formation from mouse granulocyte-macrophage progenitors ← cefotiam · direct sigmoid Emax (Hill) effect | — | Maruyama T et al., Effect of antibiotics on colony formati…, Pharmacology & toxicology (1989) | [10.1111/j.1600-0773.1989.tb00674.x](https://doi.org/10.1111/j.1600-0773.1989.tb00674.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">mouse</span> | [Maruyama_1989_CFU_M](drugs/drug_cefotiam/pd_Maruyama_1989_CFU_M.md) | colony formation from megakaryocyte progenitors ← cefotiam · direct sigmoid Emax (Hill) effect | — | Maruyama T et al., Effect of antibiotics on colony formati…, Pharmacology & toxicology (1989) | [10.1111/j.1600-0773.1989.tb00674.x](https://doi.org/10.1111/j.1600-0773.1989.tb00674.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nishimura_1986_Dose_response_relationship](drugs/drug_cefotiam/pd_Nishimura_1986_Dose_response_relationship.md) | Dose-response relationship ← cefotiam · stimulation effect | — | Nishimura T et al., [Pharmacokinetic and clinical studies o…, The Japanese journal of ant… (1986) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cefotiam).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A6` inhibitor/substrate, `SLC22A8` inhibitor/substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,13 +68,13 @@ Cefotiam is a third-generation cephalosporin antibiotic used to treat bacterial 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:42 | 14:15 | 2/1/0 | 4/0/0 | 0/0/0 | 418,371/16,515 | einfracz / qwen3.8-27b | 19 | 1/13 | 19/0 | 0 |
+| 2026-10-07 10:42 | 14:15 | 3/1/0 | 4/0/0 | 0/0/0 | 418,371/16,515 | einfracz / qwen3.8-27b | 19 | 1/13 | 19/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 80 matched, 70 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

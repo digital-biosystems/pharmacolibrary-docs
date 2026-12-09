@@ -162,7 +162,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | C_central (measured=azathioprine) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | fail | 5 scholar param(s) emitted or defaulted | 3 covered |  | neither emitted nor in defaulted[]: ['k12', 'k21'] |
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; topology_from_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.812 (13 of 16 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.812 | cross-check contradicted by a second reader: verdict disputed; agreement 0.812 (13 of 16 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | fail | 0.6517 | 6101 | 9362 | reported 39.1 minutes→SI vs simulated h |
 

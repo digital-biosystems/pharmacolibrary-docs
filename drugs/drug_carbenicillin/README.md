@@ -14,10 +14,19 @@ Carbenicillin is a penicillin antibiotic used to treat urinary tract infections,
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q1050019](https://www.wikidata.org/wiki/Q1050019) and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| carbenicillin | parent | 378.4 | C17H18N2O6S | DrugBank | [20824](https://pubchem.ncbi.nlm.nih.gov/compound/20824) | LopezArguello_2023 |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states npbp1a, npbp1b, npbp2, npbp3, npbp4, n…</sub> | [LopezArguello_2023_nlmixr2lib_qsp](drugs/drug_carbenicillin/Carbenicillin_LopezArguello2023_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | LopezArguello (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Yamaoka_1979_reference](drugs/drug_carbenicillin/Carbenicillin_Yamaoka1979_reference.md) | — | 1-compartment (no model) | 0 | Yamaoka K et al., High-performance liquid chromatographic…, Journal of chromatography (1979) | [10.1016/s0021-9673(00)80708-6](https://doi.org/10.1016/s0021-9673(00)80708-6) |
 
 ## Pharmacodynamics (PD)
@@ -26,6 +35,17 @@ Carbenicillin is a penicillin antibiotic used to treat urinary tract infections,
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kies_1975_Bleeding](drugs/drug_carbenicillin/pd_Kies_1975_Bleeding.md) | Bleeding ← Carbenicillin · model not identified | — | Kies BM et al., Carbenicillin in acute renal failure, South African medical journ… (1975) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Søgaard_1982_IC50](drugs/drug_carbenicillin/pd_S_gaard_1982_IC50.md) | IC50 ← carbenicillin · direct linear effect | — | Søgaard P, Resistance types in Enterobacter cloaca…, Acta pathologica, microbiol… (1982) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=carbenicillin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A6` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: PLA2G4A (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +59,13 @@ Carbenicillin is a penicillin antibiotic used to treat urinary tract infections,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:17 | 14:39 | 0/1/0 | 2/0/0 | 0/0/0 | 746,819/25,018 | einfracz / qwen3.8-27b | 20 | 3/17 | 19/1 | 0 |
+| 2026-10-07 11:17 | 14:39 | 1/1/0 | 2/0/0 | 0/0/0 | 746,819/25,018 | einfracz / qwen3.8-27b | 20 | 3/17 | 19/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 122 matched, 87 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

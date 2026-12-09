@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Lumefantrine_Mosha2014_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.5289400000000001
+  "C_central": 0.5289400000000001
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 7.777777777777778e-07,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 23092.94835540613
+  "C_central": 23092.94835540613
  },
  "reference_peaks": {
-  "central.C": 0.0006546860505037661
+  "C_central": 0.0006546860505037661
  },
  "stop_time": 691200.0,
  "template": "PK_1C_enteral",

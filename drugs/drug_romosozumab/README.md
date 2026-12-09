@@ -17,6 +17,7 @@ Romosozumab is a monoclonal antibody used to treat osteoporosis. It is given by 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [Stein_2018_nlmixr2lib](drugs/drug_romosozumab/Romosozumab_Stein2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Stein (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Eudy_2015_reference](drugs/drug_romosozumab/Romosozumab_Eudy2015_reference.md) | — | 1-compartment (no model) | 0 | Eudy RJ et al., Connecting the Dots: Linking Osteocyte…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.12013](https://doi.org/10.1002/psp4.12013) |
 
 ## Pharmacodynamics (PD)
@@ -24,6 +25,15 @@ Romosozumab is a monoclonal antibody used to treat osteoporosis. It is given by 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Martin_2020_BMD](drugs/drug_romosozumab/pd_Martin_2020_BMD.md) | bone mineral density ← romosozumab · target-mediated drug disposition | — | Martin M et al., Assessment of romosozumab efficacy in t…, Bone (2020) | [10.1016/j.bone.2020.115223](https://doi.org/10.1016/j.bone.2020.115223) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=romosozumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: SOST (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +47,13 @@ Romosozumab is a monoclonal antibody used to treat osteoporosis. It is given by 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:20 | 1:13 | 0/1/0 | 1/0/0 | 0/0/0 | 134,924/7,506 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 21:39 | 0:01 | 1/1/0 | 1/0/0 | 0/0/0 | 3,828/106 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -53,11 +63,13 @@ Romosozumab is a monoclonal antibody used to treat osteoporosis. It is given by 
 | popPK | Adami_2026 | irrelevant | 0 | 0 | The study investigates biomarkers (Dkk1, P1NP) and BMD, not pharmacokinetic parameters (CL, V, T1/2) of romosozumab. |
 | popPK | Crack_2024 | irrelevant | 0 | 0 | The study evaluates bone mineral density and strength outcomes (biomarkers/efficacy) of romosozumab, but does not report pharmacokinetic disposition parameters (CL, V, ka, etc.). |
 | popPK | Diz-Lopes_2026 | irrelevant | 0 | 0 | The study reports bone mineral density and microarchitecture outcomes, not pharmacokinetic parameters like clearance or volume for romosozumab. |
+| popPK | Eudy_2015_PAGE | relevant | 4 | 0 | The paper describes a TMDD model for romosozumab in humans, but no specific numeric PK parameter values (CL, V, ka, etc.) are provided in the extracted evidence. |
 | popPK | Keaveny_2017 | irrelevant | 0 | 0 | The paper reports biomechanical outcomes (finite element analysis of bone strength) rather than pharmacokinetic parameters for romosozumab. |
 | popPK | Kumar_2024 | irrelevant | 0 | 0 | This is a clinical trial protocol focused on bone density and muscle outcomes of romosozumab combined with exercise; it contains no pharmacokinetic parameters (CL, V, ka, etc.) for romosozumab. |
 | popPK | Langdahl_2017 | irrelevant | 0 | 0 | The paper is a Phase 3 clinical trial focused on bone mineral density efficacy and safety, with no reported pharmacokinetic parameters for romosozumab. |
 | popPK | Lee_2025 | irrelevant | 0 | 0 | The paper reports efficacy outcomes (BMD, BTMs) for osteoporosis treatment, not pharmacokinetic parameters. |
 | popPK | Martin_2020 | irrelevant | 5 | 0 | The paper describes a mechanistic PK-PD model but does not provide readable numeric values for PK parameters like CL, V, or ka in the evidence; the numerical parameter lines are garbled. |
+| popPK | Mezzalana_2015_PAGE | irrelevant | 1 | 0 | This is a simulation study evaluating model identifiability where romosozumab is used as a hypothetical substrate with parameters from an external source, and no original quantitative PK values are reported in the text. |
 
 
 </details>

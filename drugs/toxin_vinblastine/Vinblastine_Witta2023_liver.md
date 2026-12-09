@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> Vinblastine's AUC of 4212 nM×h was rejected because its concentration-time unit lacks a defined conversion to SI mass units, preventing model execution.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Vinblastine" model-id="Vinblastine_Witta2023_liver" status="rejected" stale="false" population="Mdr1a/b(−/−) knockout and wild‐type mice; pet dogs; humans (virtual and clinical data)" measured-compound="Vinblastine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Witta S, Collins KP, Ramirez DA, Mannheimer JD, Wittenburg LA, Gustafson DL. Vin
 
 ### Reviewer guidance
 
-**Vinblastine's AUC of 4212 nM×h was rejected because its concentration-time unit lacks a defined conversion to SI mass units, preventing model execution.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit nM × h ([time] * [length]) vs [mass] * [time] / [length] ** 3.**
 
-The record lists Vinblastine's area under the curve as 4212 nM×h. This unit, representing nanomolar concentration multiplied by hours, could not be translated into a mass-based SI unit required for the simulation engine. Consequently, the model was halted because the concentration metric could not be integrated into the mass balance equations. Extracted — vinblastine: AUC 4.21e+03 nM × h, t1/2z 1.32 h, V 13.4 L/kg.
+A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — vinblastine: AUC 4.21e+03 nM × h, t1/2z 1.32 h, V 13.4 L/kg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

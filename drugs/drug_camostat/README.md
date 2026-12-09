@@ -21,7 +21,7 @@ Camostat is a serine protease inhibitor and antifibrinolytic agent used to treat
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| camostat | parent | 398.413 | C20H22N4O5 | DrugBank | — | Kosinsky_2022 |
+| camostat | parent | 398.413 | C20H22N4O5 | DrugBank | — | Kim_2023, Kosinsky_2022 |
 | camostat mesylate | metabolite | 494.519 | C21H26N4O8S | PubChem | [5284360](https://pubchem.ncbi.nlm.nih.gov/compound/5284360) | Kim_2023, Kitagawa_2021 |
 | FOY-251 | metabolite | 313 | — | the paper | — | Kosinsky_2022 |
 | GBA | metabolite | 179.179 | C8H9N3O2 | PubChem | [159772](https://pubchem.ncbi.nlm.nih.gov/compound/159772) | Kim_2023 |
@@ -37,8 +37,11 @@ Camostat is a serine protease inhibitor and antifibrinolytic agent used to treat
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Kosinsky_2022_reference](drugs/drug_camostat/Camostat_Kosinsky2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Kosinsky Y et al., Semi-Mechanistic Pharmacokinetic-Pharma…, Microbiology spectrum (2022) | [10.1128/spectrum.02167-21](https://doi.org/10.1128/spectrum.02167-21) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kim_2023_reference](drugs/drug_camostat/Camostat_Kim2023_reference.md) | — | general linear (no model) | 6 | Kim G et al., Safety Evaluation and Population Pharma…, Pharmaceutics (2023) | [10.3390/pharmaceutics15092357](https://doi.org/10.3390/pharmaceutics15092357) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_gba</sub> | [Kim_2023_nlmixr2lib](drugs/drug_camostat/Camostat_Kim2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kim G et al., Safety Evaluation and Population Pharma…, Pharmaceutics (2023) | [10.3390/pharmaceutics15092357](https://doi.org/10.3390/pharmaceutics15092357) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_camostat/Camostat_Kim2023_reference.md) | — | general linear (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, complex</sub> | [Kosinsky_2022_nlmixr2lib_invitro](drugs/drug_camostat/Camostat_Kosinsky2022_nlmixr2lib_invitro.md) | — | nonlinear / manual (no model) | 0 | Kosinsky Y et al., Semi-Mechanistic Pharmacokinetic-Pharma…, Microbiology spectrum (2022) | [10.1128/spectrum.02167-21](https://doi.org/10.1128/spectrum.02167-21) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, complex</sub> | [↳ nlmixr2lib_pkpd](drugs/drug_camostat/Camostat_Kosinsky2022_nlmixr2lib_pkpd.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ reference](drugs/drug_camostat/Camostat_Kosinsky2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kitagawa_2021_reference](drugs/drug_camostat/Camostat_Kitagawa2021_reference.md) | — | 2-compartment (no model) | 0 | Kitagawa J et al., A phase I study of high dose camostat m…, Clinical and translational… (2021) | [10.1111/cts.13052](https://doi.org/10.1111/cts.13052) |
 
 ## Pharmacodynamics (PD)
@@ -46,6 +49,17 @@ Camostat is a serine protease inhibitor and antifibrinolytic agent used to treat
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kosinsky_2022_SP](drugs/drug_camostat/pd_Kosinsky_2022_SP.md) | TMPRSS2 activity ← FOY-251 · target-mediated drug disposition | — | Kosinsky Y et al., Semi-Mechanistic Pharmacokinetic-Pharma…, Microbiology spectrum (2022) | [10.1128/spectrum.02167-21](https://doi.org/10.1128/spectrum.02167-21) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=camostat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CCK (inhibitor), PRSS1 (inhibitor), ST14 (inhibitor), TMPRSS2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +73,13 @@ Camostat is a serine protease inhibitor and antifibrinolytic agent used to treat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 17:00 | 16:24 | 1/2/0 | 1/0/0 | 0/0/0 | 297,088/49,645 | ollama / qwen3.8:27b-mtp-q8_0 | 11 | 0/11 | 11/0 | 1 |
+| 2026-10-05 17:00 | 16:24 | 4/2/0 | 1/0/0 | 0/0/0 | 297,088/49,645 | ollama / qwen3.8:27b-mtp-q8_0 | 11 | 0/11 | 11/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 15 matched, 15 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

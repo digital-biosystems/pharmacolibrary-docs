@@ -27,6 +27,7 @@ _not available_
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q27` · CL/F | metabolism | [Bathum_1999](drugs/drug_mephenytoin/pgx_Bathum_1999_CYP2C19_Q27.md) | Bathum L et al., Phenotypes and genotypes for CYP2D6 and…, British journal of clinical… (1999) | [10.1046/j.1365-2125.1999.00019.x](https://doi.org/10.1046/j.1365-2125.1999.00019.x) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q27` · CL/F | metabolism | [Bathum_1999](drugs/drug_mephenytoin/pgx_Bathum_1999_CYP2D6_Q27.md) | Bathum L et al., Phenotypes and genotypes for CYP2D6 and…, British journal of clinical… (1999) | [10.1046/j.1365-2125.1999.00019.x](https://doi.org/10.1046/j.1365-2125.1999.00019.x) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C18** | `Q27` · CL/F | metabolism | [Chiba_1998](drugs/drug_mephenytoin/pgx_Chiba_1998_CYP2C18_Q27.md) | Chiba K, [Genetic polymorphism of the CYP2C subf…, Nihon yakurigaku zasshi. Fo… (1998) | [10.1254/fpj.112.15](https://doi.org/10.1254/fpj.112.15) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q370` · S-4-hydroxymephenytoin formation clearance (S-4-hydroxymephenytoin formation clearance)<br>`Q40` · mephenytoin bioavailability (mephenytoin bioavailability) | metabolism | [Elsherbiny_2005_PAGE](drugs/drug_mephenytoin/pgx_Elsherbiny_2005_PAGE_CYP2C19_Q370.md) | D. Elsherbiny et al., Population pharmacokinetics of S-mephen…, PAGE (2005) | — |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q27` · CL/F | metabolism | [Goldstein_2001](drugs/drug_mephenytoin/pgx_Goldstein_2001_CYP2C19_Q27.md) | Goldstein JA, Clinical relevance of genetic polymorph…, British journal of clinical… (2001) | [10.1046/j.0306-5251.2001.01499.x](https://doi.org/10.1046/j.0306-5251.2001.01499.x) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C8** | `Q27` · CL/F | metabolism | [Goldstein_2001](drugs/drug_mephenytoin/pgx_Goldstein_2001_CYP2C8_Q27.md) | Goldstein JA, Clinical relevance of genetic polymorph…, British journal of clinical… (2001) | [10.1046/j.0306-5251.2001.01499.x](https://doi.org/10.1046/j.0306-5251.2001.01499.x) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q27` · CL/F | metabolism | [Kalow_1989](drugs/drug_mephenytoin/pgx_Kalow_1989_CYP2C19_Q27.md) | Kalow W, Genetic polymorphism in drug oxidation, Psychopharmacology series (1989) | [10.1007/978-3-642-74430-3_16](https://doi.org/10.1007/978-3-642-74430-3_16) |
@@ -42,6 +43,17 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mephenytoin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` metabolism/substrate, `CYP2C19` inhibitor/metabolism/substrate, `CYP2C8` metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP2D6` metabolism/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CYP2C18 (metabolism), NR1I2 (activator), SCN5A (inhibitor), SERPINA7 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -54,7 +66,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 12:25 | 0:02 | 0/0/0 | 0/0/0 | 1/0/11 | 3,003/163 | einfracz / qwen3.8-27b | 14 | 16/17 | 11/3 | 0 |
+| 2026-12-08 07:24 | 2:19 | 0/0/0 | 0/0/0 | 1/0/12 | 2,269/147 | einfracz / qwen3.8-27b | 14 | 16/17 | 11/3 | 0 |
 
 ## Coverage
 
@@ -65,10 +77,11 @@ _not available_
 
 ## Full-text requests
 
-_56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_57 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Elsherbiny_2005_PAGE.pdf` | D. Elsherbiny et al., Population pharmacokinetics of S-mephen…, PAGE (2005) | popPK | 10 |  |  | The study is a population PK modeling study of mephenytoin in humans, but the evidence (poster text) lacks specific numeric values for clearance, volume, or rate constants, describing only relative differences and qualitative model structures. |
 | `Alván_1991.pdf` | Alván G, Clinical consequences of polymorphic dr…, Fundamental & clinical phar… (1991) | pd | 5 | [10.1111/j.1472-8206.1991.tb00713.x](https://doi.org/10.1111/j.1472-8206.1991.tb00713.x) | [1937350](https://www.ncbi.nlm.nih.gov/pubmed/1937350) | metadata signals extractable PD data (concentration-effect) |
 | `Beckmann-Knopp_2000.pdf` | Beckmann-Knopp S et al., Inhibitory effects of silibinin on cyto…, Pharmacology & toxicology (2000) | pd | 5 | [10.1111/j.0901-9928.2000.860602.x](https://doi.org/10.1111/j.0901-9928.2000.860602.x) | [10895987](https://www.ncbi.nlm.nih.gov/pubmed/10895987) | metadata signals extractable PD data (IC50) |
 | `Li_2019.pdf` | Li Z et al., Atipamezole is a promising non-discrimi…, European journal of pharmac… (2019) | pd | 5 | [10.1016/j.ejps.2019.01.010](https://doi.org/10.1016/j.ejps.2019.01.010) | [30690186](https://www.ncbi.nlm.nih.gov/pubmed/30690186) | metadata signals extractable PD data (IC50) |
@@ -126,7 +139,7 @@ _56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `de_1993.pdf` | de Morais SM et al., Gene structure and upstream regulatory…, Biochemical and biophysical… (1993) | pgx | 5 | [10.1006/bbrc.1993.1803](https://doi.org/10.1006/bbrc.1993.1803) | [8333835](https://www.ncbi.nlm.nih.gov/pubmed/8333835) | metadata signals extractable PGX data (CYP2C9) |
 | `de_1995.pdf` | de Morais SM et al., Genetic analysis of the S-mephenytoin p…, Clinical pharmacology and t… (1995) | pgx | 5 | [10.1016/0009-9236(95)90053-5](https://doi.org/10.1016/0009-9236(95)90053-5) | [7586932](https://www.ncbi.nlm.nih.gov/pubmed/7586932) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-12-07 12:25 UTC</sub>
+<sub>queue written 2026-12-08 07:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -189,6 +202,7 @@ _56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Ekins_1998 | not_relevant | 0 | 0 | The paper reports in vitro enzyme kinetics (Km, Vmax) and protein expression correlations for CYP2B6, not a pharmacodynamic (exposure-response) or dose-response relationship for mephenytoin in a biological system. |
 | popPK | Ellis_1992 | irrelevant | 0 | 0 | The paper is an in-vitro mechanistic study of CYP2D6 expression in yeast, and mephenytoin is only mentioned as a substrate with negligible metabolism, with no pharmacokinetic parameters reported. |
 | PD | Ellis_1992 | not_relevant | 0 | 0 | The paper reports in vitro enzyme kinetics (IC50 for inhibitors) and substrate specificity for CYP2D6, but does not report a pharmacodynamic (exposure-response or dose-response) relationship for mephenytoin in a biological system. |
+| popPK | Elsherbiny_2005_PAGE | relevant | 10 | 1 | The study is a population PK modeling study of mephenytoin in humans, but the evidence (poster text) lacks specific numeric values for clearance, volume, or rate constants, describing only relative differences and qualitative model structures. |
 | popPK | Elsherbiny_2008 | irrelevant | 4 | 0 | Mephenytoin is used solely as a probe drug to assess CYP induction by artemisinins, and specific PK parameter values are not provided in the evidence. |
 | PGx | Elsherbiny_2008 | not_relevant | 0 | 0 | The study assesses drug-drug interactions (induction) via artemisinin derivatives, not the effect of genetic variants (CYP2C19/CYP2B6 genotypes) on mephenytoin PK. |
 | popPK | Emoto_2005 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of CYP inhibition using mephenytoin as a probe substrate, not a pharmacokinetic study reporting disposition parameters. |

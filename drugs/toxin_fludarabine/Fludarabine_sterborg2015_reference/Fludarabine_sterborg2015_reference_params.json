@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Fludarabine_sterborg2015_reference",
  "molar_masses": {
-  "central.C": 0.365214
+  "C_central": 0.365214
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.2499999999999993e-09,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662116
+  "C_central": 660.0000000662116
  },
  "reference_peaks": {
-  "central.C": 0.001814732409848656
+  "C_central": 0.001814732409848656
  },
  "stop_time": 6048000.0,
  "template": "PK_1C",

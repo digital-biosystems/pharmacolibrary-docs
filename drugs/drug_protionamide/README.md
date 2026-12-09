@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;protionamide&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Protionamide_Lee2013_reference&quot;,&quot;label&quot;:&quot;Lee_2013_PAGE_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_protionamide/Protionamide_Lee2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # protionamide
 
@@ -14,9 +15,25 @@ This antimycobacterial compound treats tuberculosis and leprosy. It is given ora
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q866657](https://www.wikidata.org/wiki/Q866657), [Wikipedia](https://en.wikipedia.org/wiki/Protionamide?oldid=1338048658) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| protionamide (prothionamide) | parent | 180.27 | C9H12N2S | DrugBank | [666418](https://pubchem.ncbi.nlm.nih.gov/compound/666418) | Lee_2013_PAGE_2 |
+
+## Start here
+
+> **Lee_2013_PAGE_2_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> Korean patients with multidrug-resistant tuberculosis. [Run it in the simulator](drugs/drug_protionamide/Protionamide_Lee2013_reference.md?tab=Simulation) · [record](drugs/drug_protionamide/Protionamide_Lee2013_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Lee_2013_PAGE_2_reference](drugs/drug_protionamide/Protionamide_Lee2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Joomi Lee et al., Population pharmacokinetics of prothion…, PAGE (2013) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -36,27 +53,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 11:39 | 5:57 | 0/0/0 | 1/0/0 | 0/0/0 | 265,179/4,468 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
+| 2026-12-07 23:52 | 0:18 | 1/0/0 | 1/0/0 | 0/0/0 | 6,354/2,585 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 43 matched, 42 returned
-- **screened:** 4  ·  **relevant:** 3
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 4
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yew_1999.pdf` | Yew WW et al., Serum pharmacokinetics of antimycobacte…, International journal of cl… (1999) | popPK | 10 |  | [10761535](https://pubmed.ncbi.nlm.nih.gov/10761535) | The paper reports serum pharmacokinetics for prothionamide in humans, but no numeric parameter values are present in the provided evidence. |
-| `Yun_2022.pdf` | Yun HY et al., Prothionamide Dose Optimization Using P…, Antimicrobial agents and ch… (2022) | popPK | 10 | [10.1128/aac.01893-21](https://doi.org/10.1128/aac.01893-21) | [35938799](https://pubmed.ncbi.nlm.nih.gov/35938799) | The paper describes a population PK model for prothionamide, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Lee_2009.pdf` | Lee HW et al., Pharmacokinetics of prothionamide in pa…, The international journal o… (2009) | popPK | 8 |  | [19723408](https://pubmed.ncbi.nlm.nih.gov/19723408) | The paper reports quantitative PK parameters (AUC, Tmax, t1/2) for prothionamide in humans, though CL and V values are not explicitly listed in the text excerpt. |
-| `Park_2015.pdf` | Park SI et al., Pharmacokinetics of Second-Line Antitub…, Antimicrobial agents and ch… (2015) | popPK | 7 | [10.1128/AAC.00354-15](https://doi.org/10.1128/AAC.00354-15) | [25987620](https://pubmed.ncbi.nlm.nih.gov/25987620) | Reports Cmax and AUC for prothionamide in humans, but lacks compartmental parameters (CL, V, t1/2). |
+| `Lee_2013_PAGE_2.pdf` | Joomi Lee et al., Population pharmacokinetics of prothion…, PAGE (2013) | popPK | 10 |  |  | The paper reports a population PK model for prothionamide with explicit numeric values for ka, Vc, and CL. |
 
-<sub>queue written 2026-10-13 11:38 UTC</sub>
+<sub>queue written 2026-12-07 23:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -101,4 +115,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprotionamide%5D&amp;body=Drug%3A%20protionamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_protionamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 23:51 UTC</sub>

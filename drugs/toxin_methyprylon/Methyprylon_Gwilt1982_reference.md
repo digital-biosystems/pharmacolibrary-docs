@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> Methyprylon was rejected due to an unreachable compartment in the two-compartment model structure.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Methyprylon" model-id="Methyprylon_Gwilt1982_reference" status="rejected" stale="false" population="female beagle dogs" measured-compound="Methyprylon" parameterization="mechanistic" topology="2C"></div>
 
@@ -61,11 +61,11 @@ Gwilt PR, Pankaskie MC, Mitala JJ. The effect of oral castor oil on the disposit
 
 ### Reviewer guidance
 
-**Methyprylon was rejected due to an unreachable compartment in the two-compartment model structure.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-The record describes a two-compartment model for methyprylon. The rejection was triggered by a structural check identifying an unreachable or orphaned compartment, meaning a compartment lacks a valid path from the dose administration site. Consequently, the pharmacokinetic model is invalid due to this topological error. Extracted — methyprylon: λ1 7.43 hr⁻¹, kel 0.23 hr⁻¹, k12 4.81 hr⁻¹, k21 1.83 hr⁻¹, V1 3.5 liter, V2 9.37 liter, Vss 8.37 liter, CL 2.09 liter/hr, … (+1).
+Extracted — methyprylon: λ1 7.43 hr⁻¹, kel 0.23 hr⁻¹, k12 4.81 hr⁻¹, k21 1.83 hr⁻¹, V1 3.5 liter, V2 9.37 liter, Vss 8.37 liter, CL 2.09 liter/hr, … (+1).
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

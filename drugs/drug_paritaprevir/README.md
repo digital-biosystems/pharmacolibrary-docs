@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Paritaprevir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paritaprevir_Mensing2016_ombitasavire&quot;,&quot;label&quot;:&quot;Mensing_2016_ombitasavire&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_paritaprevir/Paritaprevir_Mensing2016_ombitasavire.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Paritaprevir_Mensing2016_paritaprevira_b_c_d&quot;,&quot;label&quot;:&quot;Mensing_2016_paritaprevira_b_c_d&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_paritaprevir/Paritaprevir_Mensing2016_paritaprevira_b_c_d.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paritaprevir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_paritaprevir/Paritaprevir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Paritaprevir_Mensing2016_ombitasavire&quot;,&quot;label&quot;:&quot;Mensing_2016_ombitasavire&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_paritaprevir/Paritaprevir_Mensing2016_ombitasavire.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Paritaprevir_Mensing2016_paritaprevira_b_c_d&quot;,&quot;label&quot;:&quot;Mensing_2016_paritaprevira_b_c_d&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_paritaprevir/Paritaprevir_Mensing2016_paritaprevira_b_c_d.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Paritaprevir
 
@@ -21,17 +21,17 @@ Paritaprevir is an antiviral used to treat hepatitis C. It is given orally in ta
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| paritaprevir | parent | 765.89 | C40H43N7O7S | DrugBank | [68498031](https://pubchem.ncbi.nlm.nih.gov/compound/68498031) | Mensing_2016 |
+| paritaprevir | parent | 765.89 | C40H43N7O7S | DrugBank | [68498031](https://pubchem.ncbi.nlm.nih.gov/compound/68498031) | Mensing_2016, Mensing_2017 |
 
 ## Start here
 
-> **Mensing_2016_ombitasavire** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with HCV genotype 1 infection. [Run it in the simulator](drugs/drug_paritaprevir/Paritaprevir_Mensing2016_ombitasavire.md?tab=Simulation) · [record](drugs/drug_paritaprevir/Paritaprevir_Mensing2016_ombitasavire.md)
+> **Mensing_2017_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Adults with chronic hepatitis C virus (HCV) genotype 1 infection (HCV RNA &gt; 10,000 IU/mL). 16% had compensated cirrhosis (Child-Pugh A); none had moderate or severe hepatic impairment. 34% were peg-IFN/RBV treatment-experienced., n = 2348. [Run it in the simulator](drugs/drug_paritaprevir/Paritaprevir_Mensing2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_paritaprevir/Paritaprevir_Mensing2017_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mensing_2016 · CL/F</text><circle cx="256.9" cy="30.0" r="4" fill="#ef6c00"><title>Mensing_2016 · CL/F: 24.12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mensing_2016 · CL/F</text><circle cx="399.3" cy="46.0" r="4" fill="#ef6c00"><title>Mensing_2016 · CL/F: 157.1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mensing_2016 · V/F</text><circle cx="471.7" cy="30.0" r="4" fill="#ef6c00"><title>Mensing_2016 · V/F: 638 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mensing_2016 · V1/F</text><circle cx="265.2" cy="46.0" r="4" fill="#ef6c00"><title>Mensing_2016 · V1/F: 164 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mensing_2016 · CL/F</text><circle cx="256.9" cy="30.0" r="4" fill="#ef6c00"><title>Mensing_2016 · CL/F: 24.12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mensing_2017 · CL/F</text><circle cx="333.2" cy="46.0" r="4" fill="#2e7d32"><title>Mensing_2017 · CL/F: 65.83 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Mensing_2016 · CL/F</text><circle cx="399.3" cy="62.0" r="4" fill="#ef6c00"><title>Mensing_2016 · CL/F: 157.1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mensing_2016 · V/F</text><circle cx="505.8" cy="30.0" r="4" fill="#ef6c00"><title>Mensing_2016 · V/F: 638 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mensing_2017 · V1/F</text><circle cx="229.0" cy="46.0" r="4" fill="#2e7d32"><title>Mensing_2017 · V1/F: 16.7 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Mensing_2016 · V1/F</text><circle cx="402.6" cy="62.0" r="4" fill="#ef6c00"><title>Mensing_2016 · V1/F: 164 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Paritaprevir is an antiviral used to treat hepatitis C. It is given orally in ta
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Mensing_2017_nlmixr2lib](drugs/drug_paritaprevir/Paritaprevir_Mensing2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 4 | Mensing S et al., Population pharmacokinetics of paritapr…, British journal of clinical… (2017) | [10.1111/bcp.13138](https://doi.org/10.1111/bcp.13138) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Mensing_2016_ombitasavire](drugs/drug_paritaprevir/Paritaprevir_Mensing2016_ombitasavire.md) | ▶ model + simulator | 2-compartment, oral | 5 | Mensing S et al., Population Pharmacokinetics of Paritapr…, The AAPS journal (2016) | [10.1208/s12248-015-9846-1](https://doi.org/10.1208/s12248-015-9846-1) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ paritaprevira_b_c_d](drugs/drug_paritaprevir/Paritaprevir_Mensing2016_paritaprevira_b_c_d.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
 
@@ -47,6 +48,24 @@ Paritaprevir is an antiviral used to treat hepatitis C. It is given orally in ta
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Gammeltoft_2021_SARS_CoV_2_spike_protein_expressing_cells](drugs/drug_paritaprevir/pd_Gammeltoft_2021_SARS_CoV_2_spike_protein_expressing_cells.md) | SARS-CoV-2 spike protein-expressing cells ← paritaprevir · direct sigmoid Emax (Hill) effect | — | Gammeltoft KA et al., Hepatitis C Virus Protease Inhibitors S…, Antimicrobial agents and ch… (2021) | [10.1128/AAC.02680-20](https://doi.org/10.1128/AAC.02680-20) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=paritaprevir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `SLCO1B1` inhibitor/substrate, `SLCO1B3` inhibitor/substrate, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,13 +79,13 @@ Paritaprevir is an antiviral used to treat hepatitis C. It is given orally in ta
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:13 | 0:04 | 2/0/0 | 1/0/0 | 0/0/0 | 3,814/161 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
+| 2026-11-24 02:13 | 0:04 | 3/0/0 | 1/0/0 | 0/0/0 | 3,814/161 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 297 matched, 69 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -189,4 +208,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparitaprevir%5D&amp;body=Drug%3A%20paritaprevir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paritaprevir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 14:21 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-11-24 02:09 UTC</sub>

@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;certolizumab pegol&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/&quot;},{&quot;label&quot;:&quot;Menshykau_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CertolizumabPegol_Menshykau2024_reference&quot;,&quot;label&quot;:&quot;Menshykau_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CertolizumabPegol_Menshykau2024_reference&quot;,&quot;label&quot;:&quot;Menshykau_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;certolizumab pegol&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/&quot;},{&quot;label&quot;:&quot;Menshykau_2024_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CertolizumabPegol_Pigeolet2007_reference&quot;,&quot;label&quot;:&quot;Pigeolet_2007_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/CertolizumabPegol_Pigeolet2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CertolizumabPegol_Menshykau2024_reference&quot;,&quot;label&quot;:&quot;Menshykau_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CertolizumabPegol_Menshykau2024_reference&quot;,&quot;label&quot;:&quot;Menshykau_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,25 +7,22 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> T6_deviations.
 
-<div class="pk-model-meta" hidden drug="certolizumab pegol" model-id="CertolizumabPegol_Menshykau2024_reference" status="needs_review" stale="false" population="pregnant women with chronic inflammatory diseases" measured-compound="certolizumab_pegol" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="certolizumab pegol" model-id="CertolizumabPegol_Menshykau2024_reference" status="needs_review" stale="false" population="pregnant women with chronic inflammatory diseases" measured-compound="certolizumab pegol" parameterization="apparent" topology="1C"></div>
 
 ## Citation
-Menshykau D, Sidhu J, Shaughnessy L, Lledo-Garcia R, Dua P, Teil M et al. Population PK modeling of certolizumab pegol in pregnant women with chronic inflammatory diseases. CPT: pharmacometrics & systems pharmacology 13(11):1904–1914 (2024).
-  ·  DOI: [10.1002/psp4.13220](https://doi.org/10.1002/psp4.13220)
+Denis Menshykau, Jagdev Sidhu, Laura Shaughnessy, Rocio Lledo-Garcia, Pinky Dua, Marie Teil et al. Population PK modeling of certolizumab pegol in pregnant women with chronic inflammatory diseases. PAGE 32 (2024) (2024).
 
 ## Population and dosing
 
 **Population:** pregnant women with chronic inflammatory diseases · condition chronic inflammatory diseases · age group adult · n = 20.
 
-**Dosing:** 200, 400 mg, sc, multiple, every 14 h.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference.svg" alt="CertolizumabPegol_Menshykau2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,20 +30,19 @@ Menshykau D, Sidhu J, Shaughnessy L, Lledo-Garcia R, Dua P, Teil M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_certolizumab_pegol allometric_exponent_certolizumab_pegol cl_f_certolizumab_pegol v_f_certolizumab_pegol"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_certolizumab_pegol cl_f_certolizumab_pegol v_f_certolizumab_pegol"></div>
 
-| label | parameter | value | unit | RSE% |
-|---|---|---|---|---|
-| ka (1/day) | kabs | 0.236 | 1/day | 12.9 |
-| CL‐WT | allometric_exponent | 0.872 |  | 16.7 |
-| CL/F (L/day) | CL/F | 0.416 | L/day | 7.2 |
-| V/F (L) | V/F | 7.86 | L | 8.4 |
+| label | parameter | value | unit |
+|---|---|---|---|
+| Ka | kabs | 0.236 | 1/day |
+| CL/F | CL/F | 0.416 | L/day |
+| V/F | V/F | 7.86 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.462). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,26 +52,25 @@ Menshykau D, Sidhu J, Shaughnessy L, Lledo-Garcia R, Dua P, Teil M et al. Popula
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**T6_deviations.**
 
-Extracted — certolizumab pegol: kabs 0.236 1/day, allometric_exponent 0.872, CL/F 0.416 L/day, V/F 7.86 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — certolizumab pegol: kabs 0.236 1/day, CL/F 0.416 L/day, V/F 7.86 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has certolizumab_pegol, the second reading certolizumab pegol; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+Independently confirmed by `gpt-oss-120b`.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
-|---|---|---|---|---|---|---|---|---|---|
-| ka (1/day) | `Q49` · kabs | 0.236 | 1/day | 2.731e-06 | 1/s | 1/h | 12.9 | exact (1) | psp413220-tbl-0001:row1:col1, psp413220-tbl-0001:row1:col2 |
-| CL‐WT | `Q319` · allometric_exponent | 0.872 |  |  |  |  | 16.7 | llm_corrected (0.6) | psp413220-tbl-0001:row2:col1, psp413220-tbl-0001:row2:col2 |
-| CL/F (L/day) | `Q27` · CL/F | 0.416 | L/day | 4.815e-09 | m3/s | l/d | 7.2 | exact (1) | psp413220-tbl-0001:row4:col1, psp413220-tbl-0001:row4:col2 |
-| V/F (L) | `Q76` · V/F | 7.86 | L | 0.00786 | m3 | l | 8.4 | exact (1) | psp413220-tbl-0001:row5:col1, psp413220-tbl-0001:row5:col2 |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| Ka | `Q49` · kabs | 0.236 | 1/day | 2.731e-06 | 1/s | 1/d | exact (1) | Menshykau_2024_PAGE:abstract |
+| CL/F | `Q27` · CL/F | 0.416 | L/day | 4.815e-09 | m3/s | l/d | exact (1) | Menshykau_2024_PAGE:abstract |
+| V/F | `Q76` · V/F | 7.86 | L | 0.00786 | m3 | l | exact (1) | Menshykau_2024_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -85,43 +80,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
-- dropped duplicate Q319 ('V‐WT', value '0.552') — already have one for this compound
-- dropped unlinked row (NIL): 'CL/F trimester 3 proportionality factor' — extend the ontology if this is a real PK parameter (source ['psp413220-tbl-0001:row6:col1', 'psp413220-tbl-0001:row6:col2'])
-- dropped unlinked row (NIL): 'CL/F trimester 2 proportionality factor' — extend the ontology if this is a real PK parameter (source ['psp413220-tbl-0001:row7:col1', 'psp413220-tbl-0001:row7:col2'])
-- dropped unlinked row (NIL): 'CL/F trimester 1 proportionality factor' — extend the ontology if this is a real PK parameter (source ['psp413220-tbl-0001:row8:col1', 'psp413220-tbl-0001:row8:col2'])
-- dropped unlinked row (NIL): 'ADA Titer CL proportional' — extend the ontology if this is a real PK parameter (source ['psp413220-tbl-0001:row9:col1', 'psp413220-tbl-0001:row9:col2'])
-- implicit units: 'ka (1/day)' → 1/day (from the paper text: "The abstract explicitly states 'K a = 0.236 1/day' and the introduction mentions 'first-order absorption rate constant, ")
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=certolizumab_pegol
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=certolizumab pegol
 - molar mass: none found for 'certolizumab_pegol' — its concentrations stay mass-only
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- molar mass: none found for 'certolizumab pegol' — its concentrations stay mass-only
+- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
-- LLM selected parameter table(s) 1
+- no GROBID TEI available — transcribed from abstract in Menshykau_2024_PAGE_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.462 (6/13 fields) | 7 |
+| `gpt-oss-120b` | confirmed | 1.0 (4/4 fields) | none |
 
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[ada titer cl proportional]` |  | 0.214 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` | 0.416 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl‐wt].parameter_id` | Q319 | Q27 | mismatch |
-| `gpt-oss-120b` | `parameters[v/f]` | 7.86 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v‐wt]` |  | 0.552 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | certolizumab_pegol | certolizumab pegol | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | certolizumab_pegol | certolizumab pegol | mismatch |
-
-</details>
+_All readers agree on the compared fields of this record._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -131,32 +107,31 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | ratio | tol | source |
-|---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |  |  |
-| C0b_disposition_core | pass |  |  |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |  |  |
-| C2_base_Q76 | fail | 7.86 | 5.94 | 0.7557 | 0.05 | footnote reference category |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['psp413220-tbl-0001:row4:col1', 'psp413220-tbl-0001:row4:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['psp413220-tbl-0001:row1:col1', 'psp413220-tbl-0001:row1:col2'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['psp413220-tbl-0001:row5:col1', 'psp413220-tbl-0001:row5:col2'] |
-| C7_apparent_coherence | pass |  |  |  |  |  |
-| C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.0173 L/h |  |  | ['psp413220-tbl-0001:row4:col1', 'psp413220-tbl-0001:row4:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 7.86 L |  |  | ['psp413220-tbl-0001:row5:col1', 'psp413220-tbl-0001:row5:col2'] |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 3 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Menshykau_2024_PAGE:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Menshykau_2024_PAGE:abstract'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Menshykau_2024_PAGE:abstract'] |
+| C7_apparent_coherence | pass |  |  |  |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 0.0173 L/h | ['Menshykau_2024_PAGE:abstract'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 7.86 L | ['Menshykau_2024_PAGE:abstract'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=certolizumab_pegol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.462 (6 of 13 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.462 | cross-check contradicted by a second reader: verdict disputed; agreement 0.462 (6 of 13 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=certolizumab pegol) | C_central | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | dev_1: not acceptable; dev_2: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -172,12 +147,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_modelica.zip" download>CertolizumabPegol_Menshykau2024_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_modelica.zip" download>CertolizumabPegol_Menshykau2024_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_fmi.zip" download>CertolizumabPegol_Menshykau2024_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_matlab.zip" download>CertolizumabPegol_Menshykau2024_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_matlab.zip" download>CertolizumabPegol_Menshykau2024_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_matlab_simbio.zip" download>CertolizumabPegol_Menshykau2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_sbml.zip" download>CertolizumabPegol_Menshykau2024_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_sbml.zip" download>CertolizumabPegol_Menshykau2024_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_cellml.zip" download>CertolizumabPegol_Menshykau2024_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -194,12 +170,12 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `Tlag` | 0 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.0002 | kg |
+| input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 4.815e-09 | m3/s |
 | input | model | `VdPerKg` | 0.0001123 | m3/kg |
 | input | model | `ka` | 2.731e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 
@@ -209,7 +185,7 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
-**Source paper** (the parameters are its): Menshykau D, Sidhu J, Shaughnessy L, Lledo-Garcia R, Dua P, Teil M et al. Population PK modeling of certolizumab pegol in pregnant women with chronic inflammatory diseases. CPT: pharmacometrics & systems pharmacology 13(11):1904–1914 (2024). [doi:10.1002/psp4.13220](https://doi.org/10.1002/psp4.13220)
+**Source paper** (the parameters are its): Denis Menshykau, Jagdev Sidhu, Laura Shaughnessy, Rocio Lledo-Garcia, Pinky Dua, Marie Teil et al. Population PK modeling of certolizumab pegol in pregnant women with chronic inflammatory diseases. PAGE 32 (2024) (2024).
 
 **This record:** Pharmacolibrary, model `CertolizumabPegol_Menshykau2024_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference>
 
@@ -218,7 +194,6 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model CertolizumabPegol_Menshykau2024_reference}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference},
-  note   = {Parameters from doi:10.1002/psp4.13220},
 }
 ```
 
@@ -226,7 +201,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 200 mg, single dose, first-order absorption (ka 0.00983 /h, F 1). Doses in the paper: 200, 400 mg.
+**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.00983 /h, F 1). _The paper's dose was not captured; the simulator's default is used._
 
 <dbs-fmusim paramsurl="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_sim_controls.json"></dbs-fmusim>
 
@@ -235,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcertolizumab_pegol%5D%20CertolizumabPegol_Menshykau2024_reference&amp;body=Drug%3A%20certolizumab_pegol%0ARecord%3A%20CertolizumabPegol_Menshykau2024_reference%0APaper%3A%20Menshykau_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_certolizumab_pegol%2FCertolizumabPegol_Menshykau2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:59 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcertolizumab_pegol%5D%20CertolizumabPegol_Menshykau2024_reference&amp;body=Drug%3A%20certolizumab_pegol%0ARecord%3A%20CertolizumabPegol_Menshykau2024_reference%0APaper%3A%20Menshykau_2024_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_certolizumab_pegol%2FCertolizumabPegol_Menshykau2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 05:52 UTC</sub>

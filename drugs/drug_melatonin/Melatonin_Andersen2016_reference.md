@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.1, model 2.49); the model does not reproduce the paper's time of the peak (tmax) (paper 0.68, model 0.183) (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.1, model 0.656); the model does not reproduce the paper's time of the peak (tmax) (paper 0.68, model 0.183) (+1 more).
 
 <div class="pk-model-meta" hidden drug="melatonin" model-id="Melatonin_Andersen2016_reference" status="needs_review" stale="false" population="healthy male volunteers" measured-compound="melatonin" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,7 +56,7 @@ Andersen LP, Werner MU, Rosenkilde MM, Harpsøe NG, Fuglsang H, Rosenberg J et a
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.1, model 2.49); the model does not reproduce the paper's time of the peak (tmax) (paper 0.68, model 0.183) (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.1, model 0.656); the model does not reproduce the paper's time of the peak (tmax) (paper 0.68, model 0.183) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — melatonin: t1/2z 39.4 min, V 1.2 L/kg, CLnorm 0.0218 L/min/kg, CL 5.21 L/h/kg.
 
@@ -156,12 +156,12 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T1_cmax | reference | skipped | 3550 | 0.0001092 |  | unresolved concentration unit (exp 'pg ml-1', sim 'kg/m3') |
 | T1_cmax | reference | skipped |  | 0.0001092 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.0001092 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | skipped |  | 2.488 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | fail | 0.895 | 2.488 | 2.78 | reported 53.7 min→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 0.6567 | 2.488 | 3.789 | reported 39.4 min→SI vs simulated h |
-| T1_t_half_beta | reference | skipped |  | 2.488 |  | the transcribed record carries no number for this value |
-| T1_t_half_beta | reference | fail | 0.9 | 2.488 | 2.765 | reported 54.0 min→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 0.1 | 2.488 | 24.88 | reported 6.0 min→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 0.6565 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 0.895 | 0.6565 | 0.7335 | reported 53.7 min→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 0.6567 | 0.6565 | 0.9997 | reported 39.4 min→SI vs simulated h |
+| T1_t_half_beta | reference | skipped |  | 0.6565 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 0.9 | 0.6565 | 0.7294 | reported 54.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.1 | 0.6565 | 6.565 | reported 6.0 min→SI vs simulated h |
 | T1_tmax | reference | fail | 0.68 | 0.1833 | 0.2696 | reported 40.8 min→SI vs simulated h |
 | T1_tmax | reference | fail | 0.6833 | 0.1833 | 0.2683 | reported 41.0 min→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 0.1833 |  | the transcribed record carries no number for this value |
@@ -187,6 +187,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_melatonin/Melatonin_Andersen2016_reference/Melatonin_Andersen2016_reference_matlab_simbio.zip" download>Melatonin_Andersen2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_melatonin/Melatonin_Andersen2016_reference/Melatonin_Andersen2016_reference_sbml.zip" download>Melatonin_Andersen2016_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_melatonin/Melatonin_Andersen2016_reference/Melatonin_Andersen2016_reference_cellml.zip" download>Melatonin_Andersen2016_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

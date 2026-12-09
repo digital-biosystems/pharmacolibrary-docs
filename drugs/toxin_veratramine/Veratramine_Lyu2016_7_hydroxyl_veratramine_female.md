@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 5.11e-05, model 0.996); the model does not reproduce the paper's terminal half-life (paper 8.22, model 10.9) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 5.11e-05, model 0.996); the model does not reproduce the paper's terminal half-life (paper 8.22, model 10.9) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Veratramine" model-id="Veratramine_Lyu2016_7_hydroxyl_veratramine_female" status="needs_review" stale="false" population="male and female Sprague-Dawley rats" measured-compound="Veratramine" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,7 +54,7 @@ Lyu C, Zhang Y, Zhou W, Zhang S, Kou F, Wei H et al. Gender-Dependent Pharmacoki
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 5.11e-05, model 0.996); the model does not reproduce the paper's terminal half-life (paper 8.22, model 10.9) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 5.11e-05, model 0.996); the model does not reproduce the paper's terminal half-life (paper 8.22, model 10.9) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — veratramine: Cmax 4.21 mg/mL, AUC∞ 1.83 min μg/mL, t1/2z 657 min, MRT 1.01e+03 min.
 
@@ -149,7 +149,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Veratramine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.4 (4 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.4 | cross-check contradicted by a second reader: verdict disputed; agreement 0.4 (4 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | fail | 5.11e-05 | 0.996 | 1.949e+04 | reported 51.1 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 4.33e-06 | 0.996 | 2.3e+05 | reported 4.33 ng/mL→SI vs simulated kg/m3 |

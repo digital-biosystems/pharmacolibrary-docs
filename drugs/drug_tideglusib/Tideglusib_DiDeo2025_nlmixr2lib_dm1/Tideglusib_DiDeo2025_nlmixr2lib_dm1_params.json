@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Tideglusib_DiDeo2025_nlmixr2lib_dm1",
+ "molar_masses": {
+  "C_central": 0.33438999999999997
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.472222222222222e-05,
+  "F": 1.0,
+  "MM": 0.33438999999999997,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0022,
+  "VdpPerKg": 0.014085714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.8361111111111108e-05,
+  "k21": 1.8361111111111108e-05,
+  "ka": 0.00021305555555555555,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2767.1789300091
+ },
+ "reference_peaks": {
+  "C_central": 0.0001136216097076061
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

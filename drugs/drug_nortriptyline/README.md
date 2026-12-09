@@ -20,12 +20,13 @@ Nortriptyline is a tricyclic antidepressant used to treat pain, anxiety, and oth
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| nortriptyline | parent | 263.377 | C19H21N | DrugBank | [4543](https://pubchem.ncbi.nlm.nih.gov/compound/4543) | Usach_2022 |
+| nortriptyline | parent | 263.377 | C19H21N | DrugBank | [4543](https://pubchem.ncbi.nlm.nih.gov/compound/4543) | Usach_2022, Vos_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 117.5%…</sub> | [Vos_2025_nlmixr2lib](drugs/drug_nortriptyline/Nortriptyline_Vos2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 3 | Vos CF et al., Optimizing Nortriptyline Dosing: A Comp…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01528-x](https://doi.org/10.1007/s40262-025-01528-x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Koh_2019_reference](drugs/drug_nortriptyline/Nortriptyline_Koh2019_reference.md) | — | parent + metabolite (no model) | 0 | Koh A et al., Quantitative Modeling Analysis Demonstr…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1344](https://doi.org/10.1002/jcph.1344) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Usach_2022_reference](drugs/drug_nortriptyline/Nortriptyline_Usach2022_reference.md) | — | 2-compartment (no model) | 5 | Usach I et al., The Usefulness of In Vitro Percutaneous…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071457](https://doi.org/10.3390/pharmaceutics14071457) |
 
@@ -67,6 +68,30 @@ Nortriptyline is a tricyclic antidepressant used to treat pain, anxiety, and oth
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=nortriptyline).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C19` metabolism/substrate, `CYP2D6` inhibitor/metabolism/substrate, `CYP2E1` inhibitor, `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA1D (target), ADRA2A (target), ADRB1 (target), CHRM1 (target), DRD2 (target), HRH1 (target), HTR1A (target), HTR2A (target), HTR2C (downregulator), HTR2C (target), OCT1 (transport), PGRMC1 (binder), SLC6A2 (inhibitor), SLC6A2 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -79,26 +104,22 @@ Nortriptyline is a tricyclic antidepressant used to treat pain, anxiety, and oth
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:53 | 4:38 | 0/2/0 | 3/0/0 | 0/0/18 | 253,649/14,395 | einfracz / qwen3.8-27b | 23 | 8/10 | 14/0 | 0 |
+| 2026-12-08 10:21 | 0:02 | 1/2/0 | 3/0/0 | 0/0/18 | 1,763/133 | einfracz / qwen3.8-27b | 23 | 8/10 | 14/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 341 matched, 152 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_31 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Overo_1977.pdf` | Overo KF et al., Interaction of perphenazine with the ki…, Acta pharmacologica et toxi… (1977) | popPK | 10 | [10.1111/j.1600-0773.1977.tb02057.x](https://doi.org/10.1111/j.1600-0773.1977.tb02057.x) | [576367](https://pubmed.ncbi.nlm.nih.gov/576367) | The abstract describes a quantitative two-compartment PK study of nortriptyline in humans and mentions specific parameter changes (half-life, clearance), but no numeric values are provided in the text. |
-| `Jerling_1994.pdf` | Jerling M et al., Population pharmacokinetics of nortript…, British journal of clinical… (1994) | popPK | 9 | [10.1111/j.1365-2125.1994.tb04382.x](https://doi.org/10.1111/j.1365-2125.1994.tb04382.x) | [7893588](https://pubmed.ncbi.nlm.nih.gov/7893588) | The study reports population pharmacokinetic parameters (clearance, volume) for nortriptyline in humans, but specific numeric values are described only in terms of distribution characteristics and fractions without explicit point estimates or means provided in the evidence. |
-| `Overo_1975.pdf` | Overo KF et al., Kinetics of nortriptyline in man accord…, European journal of clinica… (1975) | popPK | 9 | [10.1007/BF00562660](https://doi.org/10.1007/BF00562660) | [1233233](https://pubmed.ncbi.nlm.nih.gov/1233233) | The paper describes a relevant two-compartment PK study of nortriptyline in humans, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Kvist_2001.pdf` | Kvist EE et al., Quantitative pharmacogenetics of nortri…, Clinical pharmacokinetics (2001) | popPK | 8 | [10.2165/00003088-200140110-00005](https://doi.org/10.2165/00003088-200140110-00005) | [11735606](https://pubmed.ncbi.nlm.nih.gov/11735606) | The study models nortriptyline population PK parameters (clearance, bioavailability, interindividual variance) in humans, but specific central numeric estimates are not explicitly listed in the provided text. |
-| `Jerling_1996.pdf` | Jerling M, Population pharmacokinetics and pharmac…, European journal of drug me… (1996) | popPK | 5 | [10.1007/BF03190259](https://doi.org/10.1007/BF03190259) | [8839684](https://pubmed.ncbi.nlm.nih.gov/8839684) | The paper describes a population pharmacokinetic study of nortriptyline in humans using retrospective therapeutic drug monitoring data, but the specific numeric parameter values are not present in the provided evidence. |
+| `Jerling_1994_PAGE.pdf` | Markus Jerling et al., Population pharmacokinetics of nortript…, PAGE (1994) | popPK | 5 |  |  | Although the study investigates population PK of nortriptyline, no specific numeric parameter values (CL, V, etc.) are provided in the text. |
 | `Akiyoshi_1996.pdf` | Akiyoshi J et al., Effects of antidepressants on intracell…, Biological psychiatry (1996) | pd | 5 | [10.1016/0006-3223(95)00309-6](https://doi.org/10.1016/0006-3223(95)00309-6) | [8780834](https://www.ncbi.nlm.nih.gov/pubmed/8780834) | metadata signals extractable PD data (EC50) |
 | `Mayer_2016.pdf` | Mayer T et al., Limitations of the Anticholinergic Acti…, The American journal of ger… (2016) | pd | 5 | [10.1016/j.jagp.2016.07.024](https://doi.org/10.1016/j.jagp.2016.07.024) | [27743843](https://www.ncbi.nlm.nih.gov/pubmed/27743843) | metadata signals extractable PD data (Emax) |
 | `Usach_2018.pdf` | Usach I et al., In vitro assessment of competitive and…, Biochemical pharmacology (2018) | pd | 5 | [10.1016/j.bcp.2018.04.016](https://doi.org/10.1016/j.bcp.2018.04.016) | [29674001](https://www.ncbi.nlm.nih.gov/pubmed/29674001) | metadata signals extractable PD data (IC50) |
@@ -126,7 +147,7 @@ _31 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Thieme_2008.pdf` | Thieme D et al., Correlation of inter-individual variati…, International journal of le… (2008) | pgx | 5 | [10.1007/s00414-007-0184-4](https://doi.org/10.1007/s00414-007-0184-4) | [17992535](https://www.ncbi.nlm.nih.gov/pubmed/17992535) | metadata signals extractable PGX data (CYP2C19) |
 | `Zhou_2021.pdf` | Zhou WC et al., Role of serum amitriptyline concentrati…, Digestive and liver disease… (2021) | pgx | 5 | [10.1016/j.dld.2021.02.020](https://doi.org/10.1016/j.dld.2021.02.020) | [33753003](https://www.ncbi.nlm.nih.gov/pubmed/33753003) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-07 18:49 UTC</sub>
+<sub>queue written 2026-12-08 10:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -176,6 +197,8 @@ _31 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Jerling_1994 | relevant | 9 | 3 | The study reports population pharmacokinetic parameters (clearance, volume) for nortriptyline in humans, but specific numeric values are described only in terms of distribution characteristics and fractions without explicit point estimates or means provided in the evidence. |
 | PGx | Jerling_1994_2 | not_relevant | 4 | 5 | The paper identifies CYP2D6 metabolizer status (phenotype) as a factor in nonlinear kinetics, but it reports only qualitative associations (higher mean ratio in certain groups) without providing fitted pharmacokinetic parameter estimates or specific effect sizes for the genotype/phenotype. |
 | PGx | Jerling_1994_3 | not_relevant | 2 | 2 | The paper reports pharmacokinetic drug-drug interactions (inhibition/induction by other drugs) rather than the pharmacogenomic effects of specific gene variants on nortriptyline parameters. |
+| popPK | Jerling_1994_PAGE | irrelevant | 5 | 0 | Although the study investigates population PK of nortriptyline, no specific numeric parameter values (CL, V, etc.) are provided in the text. |
+| PGx | Jerling_1994_PAGE | not_relevant | 5 | 2 | The paper discusses CYP2D6 genetic variability and ultrarapid metabolizers but primarily focuses on phenocopying via drug interactions and does not report a quantitative pharmacogenomic effect on a PK parameter. |
 | popPK | Jerling_1996 | relevant | 5 | 0 | The paper describes a population pharmacokinetic study of nortriptyline in humans using retrospective therapeutic drug monitoring data, but the specific numeric parameter values are not present in the provided evidence. |
 | PD | Jerling_1996 | not_relevant | 1 | 0 | The paper explicitly states that the concentration-effect relationship could not be evaluated due to low-quality efficacy data, and no numeric PD parameters are reported. |
 | PGx | Jessurun_2021 | not_relevant | 5 | 7 | The study investigates the pharmacokinetic effect of a CYP2D6 inhibitor (phenoconversion) rather than the effect of a genetic variant/genotype on drug parameters. |

@@ -20,7 +20,7 @@ Desipramine is a tricyclic antidepressant used to treat depression. It is given 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| desipramine | parent | 266.381 | C18H22N2 | DrugBank | [2995](https://pubchem.ncbi.nlm.nih.gov/compound/2995) | Asiimwe_2024, Gueorguieva_2010 |
+| desipramine | parent | 266.381 | C18H22N2 | DrugBank | [2995](https://pubchem.ncbi.nlm.nih.gov/compound/2995) | Asiimwe_2024, Gueorguieva_2010, Samant_2017 |
 
 ## Parameters across studies
 
@@ -34,20 +34,45 @@ Desipramine is a tricyclic antidepressant used to treat depression. It is given 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Asiimwe_2024_reference](drugs/drug_desipramine/Desipramine_Asiimwe2024_reference.md) | — | 2-compartment (no model) | 3 | Asiimwe IG et al., Machine-Learning Assisted Screening of…, The AAPS journal (2024) | [10.1208/s12248-024-00934-6](https://doi.org/10.1208/s12248-024-00934-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Gueorguieva_2010_reference](drugs/drug_desipramine/Desipramine_Gueorguieva2010_reference.md) | — | 2-compartment (no model) | 5 | Gueorguieva I et al., Desipramine, substrate for CYP2D6 activ…, British journal of clinical… (2010) | [10.1111/j.1365-2125.2010.03731.x](https://doi.org/10.1111/j.1365-2125.2010.03731.x) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states venous, lung, arterial, adipose, muscl…</sub> | [Samant_2017_nlmixr2lib_pbpk](drugs/drug_desipramine/Desipramine_Samant2017_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Samant (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [DeVane_1981_reference](drugs/drug_desipramine/Desipramine_DeVane1981_reference.md) | — | 1-compartment (no model) | 8 | DeVane CL et al., Desipramine and 2-hydroxy-desipramine p…, European journal of clinica… (1981) | [10.1007/BF00558386](https://doi.org/10.1007/BF00558386) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Argenti_1994_beta_adrenergic_receptor_density](drugs/drug_desipramine/pd_Argenti_1994_beta_adrenergic_receptor_density.md) | cortical beta adrenergic receptor density ← desipramine · direct Emax (saturable) effect | — | Argenti D et al., The pharmacodynamics of desipramine and…, The Journal of pharmacology… (1994) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Ho_2005_Ca2_i](drugs/drug_desipramine/pd_Ho_2005_Ca2_i.md) | [Ca2+]i ← desipramine · direct sigmoid Emax (Hill) effect | — | Ho CM et al., Effect of desipramine on Ca2+ levels an…, Cellular signalling (2005) | [10.1016/j.cellsig.2004.11.005](https://doi.org/10.1016/j.cellsig.2004.11.005) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Jan_2003_Ca_2_i](drugs/drug_desipramine/pd_Jan_2003_Ca_2_i.md) | intracellular Ca(2+) concentration ← desipramine · direct Emax (saturable) effect | — | Jan CR et al., Effect of the antidepressant desipramin…, Pharmacology (2003) | [10.1159/000073663](https://doi.org/10.1159/000073663) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Shin_2018_Kv](drugs/drug_desipramine/pd_Shin_2018_Kv.md) | voltage-dependent K+ (Kv) currents ← desipramine · direct sigmoid Emax (Hill) effect | — | Shin SE et al., Inhibition of the Voltage-Dependent K, Cardiovascular toxicology (2018) | [10.1007/s12012-017-9435-x](https://doi.org/10.1007/s12012-017-9435-x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Yuen_2017_FST](drugs/drug_desipramine/pd_Yuen_2017_FST.md) | immobility ← desipramine · inhibition effect | — | Yuen E et al., Prediction of human efficacious antidep…, Pharmacology, biochemistry,… (2017) | [10.1016/j.pbb.2017.09.002](https://doi.org/10.1016/j.pbb.2017.09.002) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Argenti_1994_beta_adrenergic_receptor_density](drugs/drug_desipramine/pd_Argenti_1994_beta_adrenergic_receptor_density.md) | cortical beta adrenergic receptor density ← desipramine · direct Emax (saturable) effect | — | Argenti D et al., The pharmacodynamics of desipramine and…, The Journal of pharmacology… (1994) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Argenti_1994_beta_adrenergic_receptor_density_2](drugs/drug_desipramine/pd_Argenti_1994_beta_adrenergic_receptor_density_2.md) | cortical beta adrenergic receptor density ← desmethyldesipramine · direct Emax (saturable) effect | — | Argenti D et al., The pharmacodynamics of desipramine and…, The Journal of pharmacology… (1994) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span> | [Raffel_2013_Ki](drugs/drug_desipramine/pd_Raffel_2013_Ki.md) | net uptake rate constant Ki ← desipramine · direct sigmoid Emax (Hill) effect | — | Raffel DM et al., Quantification of cardiac sympathetic n…, Journal of nuclear medicine… (2013) | [10.2967/jnumed.113.120659](https://doi.org/10.2967/jnumed.113.120659) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span> | [Raffel_2013_Kp](drugs/drug_desipramine/pd_Raffel_2013_Kp.md) | Patlak slope Kp ← desipramine · direct sigmoid Emax (Hill) effect | — | Raffel DM et al., Quantification of cardiac sympathetic n…, Journal of nuclear medicine… (2013) | [10.2967/jnumed.113.120659](https://doi.org/10.2967/jnumed.113.120659) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Argenti_1994_beta_adrenergic_receptor_density_2](drugs/drug_desipramine/pd_Argenti_1994_beta_adrenergic_receptor_density_2.md) | cortical beta adrenergic receptor density ← desmethyldesipramine · direct Emax (saturable) effect | — | Argenti D et al., The pharmacodynamics of desipramine and…, The Journal of pharmacology… (1994) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=desipramine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | blood | `ORM1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor, `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` product, `CYP2B6` inhibitor, `CYP2D6` inhibitor/substrate, `CYP2E1` inhibitor, `CYP3A4` inhibitor, `SLC22A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor, `SLC22A2` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA2A (binder), ADRB1 (other), ADRB2 (target), CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target), DRD2 (binder), HRH1 (target), HTR1A (binder), HTR2A (target), HTR2C (binder), SLC6A2 (inhibitor), SMPD1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,14 +86,24 @@ Desipramine is a tricyclic antidepressant used to treat depression. It is given 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:26 | 0:01 | 2/1/0 | 7/1/0 | 0/0/0 | 1,200/76 | einfracz / qwen3.8-27b | 16 | 14/2 | 5/0 | 0 |
+| 2026-12-08 04:15 | 0:02 | 3/1/0 | 8/0/0 | 0/0/0 | 2,050/185 | einfracz / qwen3.8-27b | 16 | 14/2 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 76 matched, 20 returned
 - **screened:** 14  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Gueorguieva_2009_PAGE.pdf` | Ivelina Gueorguieva et al., Desipramine Population Pharmacokinetic…, PAGE (2009) | popPK | 10 |  |  | Reports a population PK model for desipramine in humans with one specific parameter value (hepatic intrinsic clearance) but lacks standard PK parameters (CL, V, ka) in the text. |
+
+<sub>queue written 2026-12-08 04:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +132,7 @@ Desipramine is a tricyclic antidepressant used to treat depression. It is given 
 | PGx | Gareri_2000 | not_relevant | 1 | 0 | The paper is a general review of antidepressants in the elderly and mentions desipramine only as a drug of choice, without reporting specific pharmacogenomic data or effect sizes. |
 | popPK | Gillman_2007 | irrelevant | 1 | 2 | This is a review of pharmacology and toxicity that cites general ranges for half-life and volume of distribution in the text, but does not report original quantitative PK parameter estimation or population PK model data for desipramine. |
 | PGx | Gillman_2007 | not_relevant | 0 | 0 | The paper discusses general pharmacology and drug interactions, not pharmacogenomic effects. |
+| popPK | Gueorguieva_2009_PAGE | relevant | 10 | 3 | Reports a population PK model for desipramine in humans with one specific parameter value (hepatic intrinsic clearance) but lacks standard PK parameters (CL, V, ka) in the text. |
 | PGx | Gueorguieva_2010 | not_relevant | 2 | 1 | The paper presents a population PK model and study design for desipramine, and mentions metabolizer subgroups, but it does not report a specific fitted pharmacogenomic effect size (e.g., change in clearance per genotype) in the provided text. |
 | popPK | Ho_2005 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of calcium levels and cell growth, reporting no pharmacokinetic disposition parameters for desipramine. |
 | PGx | Ho_2005 | not_relevant | 0 | 0 | The study investigates the cellular mechanism of desipramine (Ca2+ signaling and apoptosis) in renal tubular cells and does not report any gene variants, genotypes, or pharmacogenomic effects on PK or PD parameters. |

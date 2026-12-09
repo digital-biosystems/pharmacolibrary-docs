@@ -1,0 +1,36 @@
+{
+ "dose_source": "library default",
+ "model_id": "Remimazolam_Zhou2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.439313
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.4833333333333335e-05,
+  "F": 1.0,
+  "MM": 0.439313,
+  "VdPerKg": 3.0142857142857143e-05,
+  "Vdp2PerKg": 0.0003242857142857143,
+  "VdpPerKg": 0.00015000000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.6000000000000003e-05,
+  "k13": 4.5e-06,
+  "k21": 1.6000000000000003e-05,
+  "k31": 4.5e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662056
+ },
+ "reference_peaks": {
+  "C_central": 0.0004490754095154697
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

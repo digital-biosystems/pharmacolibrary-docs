@@ -21,7 +21,7 @@ Gemcitabine is a nucleoside analogue chemotherapy used to manage various solid t
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| gemcitabine | parent | 263.198 | C9H11F2N3O4 | DrugBank | [60750](https://pubchem.ncbi.nlm.nih.gov/compound/60750) | Jiang_2008, Ramón-López_2012, Reid_2004, Serdjebi_2017, Stolk_2026_PAGE, Terranova_2013 |
+| gemcitabine | parent | 263.198 | C9H11F2N3O4 | DrugBank | [60750](https://pubchem.ncbi.nlm.nih.gov/compound/60750) | Aldaz_2007_PAGE, Jiang_2008, Ramón-López_2012, Reid_2004, Serdjebi_2017, Stolk_2026_PAGE, Terranova_2013 |
 | 2',2'-difluorodeoxyuridine | metabolite | 264.184 | C9H10F2N2O5 | PubChem | [9871558](https://pubchem.ncbi.nlm.nih.gov/compound/9871558) | Ramón-López_2012 |
 | dFdCTP | metabolite | 503.137 | C9H14F2N3O13P3 | PubChem | [130659](https://pubchem.ncbi.nlm.nih.gov/compound/130659) | Stolk_2026_PAGE |
 | dFdU | metabolite | 264.184 | C9H10F2N2O5 | PubChem | [13922189](https://pubchem.ncbi.nlm.nih.gov/compound/13922189) | Jiang_2008 |
@@ -37,7 +37,7 @@ Gemcitabine is a nucleoside analogue chemotherapy used to manage various solid t
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Reid_2004 · CL</text><circle cx="228.0" cy="30.0" r="4" fill="#ef6c00"><title>Reid_2004 · CL: 128.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Serdjebi_2017 · CL</text><circle cx="324.2" cy="46.0" r="4" fill="#78909c"><title>Serdjebi_2017 · CL: 241.8 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Reid_2004 · CL</text><circle cx="228.0" cy="30.0" r="4" fill="#ef6c00"><title>Reid_2004 · CL: 128.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aldaz_2007_PAGE · CL</text><circle cx="243.8" cy="46.0" r="4" fill="#ef6c00"><title>Aldaz_2007_PAGE · CL: 142.4 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Serdjebi_2017 · CL</text><circle cx="324.2" cy="62.0" r="4" fill="#78909c"><title>Serdjebi_2017 · CL: 241.8 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -46,6 +46,7 @@ Gemcitabine is a nucleoside analogue chemotherapy used to manage various solid t
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Serdjebi_2017_reference](drugs/drug_gemcitabine/Gemcitabine_Serdjebi2017_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Serdjebi C et al., Population Pharmacokinetics of Gemcitab…, Therapeutic drug monitoring (2017) | [10.1097/FTD.0000000000000399](https://doi.org/10.1097/FTD.0000000000000399) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Aldaz_2007_PAGE_reference](drugs/drug_gemcitabine/Gemcitabine_Aldaz2007_reference.md) | — | 1-compartment (no model) | 1 | Aldaz A. et al., Comparison between NONMEM and NPAG for…, PAGE (2007) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_dfdu, peripheral1_dfdu</sub> | [Jiang_2008_nlmixr2lib](drugs/drug_gemcitabine/Gemcitabine_Jiang2008_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jiang X et al., Population pharmacokinetics of gemcitab…, British journal of clinical… (2008) | [10.1111/j.1365-2125.2007.03040.x](https://doi.org/10.1111/j.1365-2125.2007.03040.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [↳ reference](drugs/drug_gemcitabine/Gemcitabine_Jiang2008_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Reid_2004_reference](drugs/drug_gemcitabine/Gemcitabine_Reid2004_reference.md) | — | 1-compartment (no model) | 2 | Reid JM et al., Phase I trial and pharmacokinetics of g…, Journal of clinical oncolog… (2004) | [10.1200/JCO.2004.10.142](https://doi.org/10.1200/JCO.2004.10.142) |
@@ -131,13 +132,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:11 | 0:06 | 6/5/0 | 15/4/0 | 1/0/4 | 2,470/33 | einfracz / qwen3.8-27b | 40 | 6/39 | 36/4 | 0 |
+| 2026-12-08 06:09 | 0:01 | 7/5/0 | 15/4/0 | 1/0/4 | 1,042/68 | einfracz / qwen3.8-27b | 40 | 6/39 | 36/4 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1597 matched, 136 returned
-- **screened:** 8  ·  **relevant:** 8
-- **records:** 11  ·  extracted 1  ·  needs review 5  ·  rejected 5  ·  stale 0
+- **screened:** 9  ·  **relevant:** 9
+- **records:** 12  ·  extracted 1  ·  needs review 6  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -146,14 +147,14 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `GarciaCremades_2016_PAGE.pdf` | Maria Garcia-Cremades et al., A comparison of different model-based a…, PAGE (2016) | popPK | 8 |  |  | The paper describes a PK/PD model for gemcitabine in mice and humans and references PK parameters (clearance, volume), but the specific numeric parameter values are not present in the provided abstract or evidence; they are likely in the full text or supplementary material not included here. |
+| `Sayar_2007_PAGE.pdf` | Sayar O. et al., New model for gemcitabine and its metab…, PAGE (2007) | popPK | 8 |  |  | The paper describes a PK model for gemcitabine, but the evidence provided contains no quantitative parameter values (e.g., CL, V), only qualitative results and methods. |
 | `Fogli_2001.pdf` | Fogli S et al., Drug distribution and pharmacokinetic/p…, Annals of oncology : offici… (2001) | pd | 5 | [10.1023/a:1013133415945](https://doi.org/10.1023/a:1013133415945) | [11822754](https://www.ncbi.nlm.nih.gov/pubmed/11822754) | metadata signals extractable PD data (PK/PD) |
 | `Fogli_2002.pdf` | Fogli S et al., Gemcitabine, epirubicin and paclitaxel:…, Annals of oncology : offici… (2002) | pd | 5 | [10.1093/annonc/mdf164](https://doi.org/10.1093/annonc/mdf164) | [12123338](https://www.ncbi.nlm.nih.gov/pubmed/12123338) | metadata signals extractable PD data (sigmoid) |
 | `Li_2013.pdf` | Li M et al., Preclinical pharmacokinetic/pharmacodyn…, Pharmaceutical research (2013) | pd | 5 | [10.1007/s11095-013-0978-7](https://doi.org/10.1007/s11095-013-0978-7) | [23344908](https://www.ncbi.nlm.nih.gov/pubmed/23344908) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Matsumoto_2022.pdf` | Matsumoto T et al., A physiologically based pharmacokinetic…, International journal of ph… (2022) | pd | 5 | [10.1016/j.ijpharm.2022.122250](https://doi.org/10.1016/j.ijpharm.2022.122250) | [36183917](https://www.ncbi.nlm.nih.gov/pubmed/36183917) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Joerger_2012.pdf` | Joerger M et al., Gene polymorphisms, pharmacokinetics, a…, Cancer chemotherapy and pha… (2012) | pgx | 8 | [10.1007/s00280-011-1670-4](https://doi.org/10.1007/s00280-011-1670-4) | [21590444](https://www.ncbi.nlm.nih.gov/pubmed/21590444) | metadata signals extractable PGX data (SLC28A2, PK/PD-context) |
 
-<sub>queue written 2026-12-07 19:00 UTC</sub>
+<sub>queue written 2026-12-08 06:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -247,6 +248,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Saif_2012 | not_relevant | 2 | 0 | This is a review article summarizing the potential of pharmacogenomics for gemcitabine, but it does not report original quantitative data on specific gene variants altering PK/PD parameters. |
 | popPK | Sathe_2024 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for sacituzumab govitecan, not gemcitabine. |
 | PD | Sathe_2024 | not_relevant | 0 | 0 | The paper reports population pharmacokinetic (PopPK) models for sacituzumab govitecan, free SN-38, and total antibody, but does not contain any pharmacodynamic (PD) or exposure-response analysis, nor does it mention gemcitabine. |
+| popPK | Sayar_2007_PAGE | relevant | 8 | 0 | The paper describes a PK model for gemcitabine, but the evidence provided contains no quantitative parameter values (e.g., CL, V), only qualitative results and methods. |
 | popPK | Schneider_2025 | irrelevant | 0 | 0 | The study models NSCLC tumor growth and response to bevacizumab, pemetrexed, and cisplatin, and does not involve gemcitabine pharmacokinetics. |
 | PD | Schneider_2025 | not_relevant | 0 | 0 | The paper focuses on NSCLC tumor growth modeling and scheduling optimization for bevacizumab and other agents, but does not report specific pharmacodynamic parameters or exposure-response relationships for gemcitabine. |
 | popPK | Shahzaib_2024 | irrelevant | 0 | 0 | The paper describes a database of gut microbial genes related to chemoresistance and does not report any pharmacokinetic parameters for gemcitabine. |
@@ -292,4 +294,4 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgemcitabine%5D&amp;body=Drug%3A%20gemcitabine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gemcitabine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 00:10 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 06:08 UTC</sub>

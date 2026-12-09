@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The acetaminophen absorption rate constant was left at defaults, causing the simulated peak time (2.62 h) to drastically miss the reported value (55.1 h).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 55.1, model 2.62); ka use library defaults, not estimates from this paper (+1 more).
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Mian2020_ex_vivo_cotyledon_perfusion_experimen" status="needs_review" stale="false" population="term pregnant women and term fetuses" measured-compound="Acetaminophen" parameterization="apparent" topology="1C"></div>
 
@@ -57,13 +57,13 @@ Mian P, Allegaert K, Conings S, Annaert P, Tibboel D, Pfister M et al. Integrati
 
 ### Reviewer guidance
 
-**The acetaminophen absorption rate constant was left at defaults, causing the simulated peak time (2.62 h) to drastically miss the reported value (55.1 h).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 55.1, model 2.62); ka use library defaults, not estimates from this paper (+1 more).**
 
-The source paper does not report an absorption rate constant, so the model builder substituted a library default instead of an explicit estimate. This unsupported assumption drives the simulated peak time to 2.62 hours, which is only 0.0476 of the 55.1 hours reported in the study. The discrepancy indicates the defaulted absorption mechanism fails to reproduce the observed pharmacokinetic profile. Extracted — acetaminophen: AUC∞ 43.8 mg h/L, Cmax 9.5 mg/L, CL/F 0.35 L/h/kg, V/F 1.05 L/kg, tlag 5.3 min.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — acetaminophen: AUC∞ 43.8 mg h/L, Cmax 9.5 mg/L, CL/F 0.35 L/h/kg, V/F 1.05 L/kg, tlag 5.3 min.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -145,7 +145,7 @@ _All readers agree on the compared fields of this record._
 | T3_output_variable |  | pass | C_central (measured=Acetaminophen) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_cmax | reference | skipped | 47.3 | 0.006046 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_tmax | reference | fail | 55.1 | 2.622 | 0.0476 | reported 55.1 →SI vs simulated h |

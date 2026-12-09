@@ -1,0 +1,36 @@
+{
+ "dose_source": "WHO ATC DDD 6.43 mg parenteral (L01EM02)",
+ "model_id": "Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b",
+ "molar_masses": {
+  "C_central": 0.480529
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.166666666666667e-06,
+  "F": 1.0,
+  "MM": 0.480529,
+  "VdPerKg": 0.0013157142857142857,
+  "Vdp2PerKg": 0.0074571428571428575,
+  "VdpPerKg": 0.007257142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 6.429999999999999e-06,
+  "k12": 2.2027777777777775e-05,
+  "k13": 2.038888888888889e-06,
+  "k21": 2.2027777777777775e-05,
+  "k31": 2.038888888888889e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662042
+ },
+ "reference_peaks": {
+  "C_central": 6.341074220340645e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Fungal toxins&quot;,&quot;href&quot;:&quot;toxins/FUNG.md&quot;},{&quot;label&quot;:&quot;Methyl 2-hydroxybenzoate&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_2_hydroxybenzoate/&quot;},{&quot;label&quot;:&quot;Pensado_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methyl2Hydroxybenzoate_Martin2004_reference&quot;,&quot;label&quot;:&quot;Martin_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_2_hydroxybenzoate/Methyl2Hydroxybenzoate_Martin2004_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyl2Hydroxybenzoate_Pensado2026_reference&quot;,&quot;label&quot;:&quot;Pensado_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_2_hydroxybenzoate/Methyl2Hydroxybenzoate_Pensado2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methyl2Hydroxybenzoate_Martin2004_reference&quot;,&quot;label&quot;:&quot;Martin_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_2_hydroxybenzoate/Methyl2Hydroxybenzoate_Martin2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methyl2Hydroxybenzoate_Pensado2026_reference&quot;,&quot;label&quot;:&quot;Pensado_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_2_hydroxybenzoate/Methyl2Hydroxybenzoate_Pensado2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.87, model 1.21).
+> The model does not reproduce the paper's terminal half-life (paper 0.87, model 1.2); t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="Methyl 2-hydroxybenzoate" model-id="Methyl2Hydroxybenzoate_Pensado2026_reference" status="needs_review" stale="false" population="healthy human volunteers (in vivo stratum corneum sampling) and excised porcine skin" measured-compound="methyl salicylate (Methyl 2-hydroxybenzoate)" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,13 +52,13 @@ Pensado A, Zarmpi P, White J, Bunge AL, Guy RH, Delgado-Charro MB. Cutaneous pha
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.87, model 1.21).**
+**The model does not reproduce the paper's terminal half-life (paper 0.87, model 1.2); t6_deviations (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is methyl 2 hydroxybenzoate's own; they describe methyl salicylate (Methyl 2-hydroxybenzoate). Extracted — methyl salicylate (Methyl 2-hydroxybenzoate): kel 0.58 h− 1.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has methyl salicylate (Methyl 2-hydroxybenzoate), the second reading Methyl 2-hydroxybenzoate; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -134,8 +134,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=methyl salicylate (Methyl 2-hydroxybenzoate)) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | fail | 0.87 | 1.211 | 1.392 | h→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.286 (2 of 7 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.286 | cross-check contradicted by a second reader: verdict disputed; agreement 0.286 (2 of 7 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | fail | 0.87 | 1.196 | 1.375 | reported 0.87 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Household toxins&quot;,&quot;href&quot;:&quot;toxins/HOUS.md&quot;},{&quot;label&quot;:&quot;Copper(II) oxide&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_oxide/&quot;},{&quot;label&quot;:&quot;Areecheewakul_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_oxide/CopperiiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CopperiiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_oxide/CopperiiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiiOxide_Areecheewakul2022_reference&quot;,&quot;label&quot;:&quot;Areecheewakul_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_oxide/CopperiiOxide_Areecheewakul2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CopperiiOxide_Hirano1993_reference&quot;,&quot;label&quot;:&quot;Hirano_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_oxide/CopperiiOxide_Hirano1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Copper(II) oxide — `CopperiiOxide_Areecheewakul2022_reference`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-<div class="pk-model-meta" hidden drug="Copper(II) oxide" model-id="CopperiiOxide_Areecheewakul2022_reference" status="curated_candidate" stale="false" population="BALB/c mice" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Copper(II) oxide" model-id="CopperiiOxide_Areecheewakul2022_reference" status="needs_review" stale="false" population="BALB/c mice" measured-compound="Copper" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Areecheewakul S, Adamcakova-Dodd A, Haque E, Jing X, Meyerholz DK, O'Shaughnessy PT et al. Time course of pulmonary inflammation and trace element biodistribution during and after sub-acute inhalation exposure to copper oxide nanoparticles in a murine model. Particle and fibre toxicology 19(1):40 (2022).
@@ -31,6 +33,8 @@ Areecheewakul S, Adamcakova-Dodd A, Haque E, Jing X, Meyerholz DK, O'Shaughnessy
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_copper"></div>
 
 | label | parameter | value | unit |
@@ -41,7 +45,7 @@ Areecheewakul S, Adamcakova-Dodd A, Haque E, Jing X, Meyerholz DK, O'Shaughnessy
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,11 +55,11 @@ Areecheewakul S, Adamcakova-Dodd A, Haque E, Jing X, Meyerholz DK, O'Shaughnessy
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-None of the extracted parameters is copperii oxide's own; they describe Copper.
+None of the extracted parameters is copperii oxide's own; they describe Copper. Extracted — Copper: t1/2z 6.5 days.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -112,9 +116,10 @@ None of the extracted parameters is copperii oxide's own; they describe Copper.
 | T3_output_variable |  | pass | retainedFraction (measured=Copper) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_beta | reference | pass | 156 | 156 | 0.9998 | days→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 156 | 156 | 0.9998 | days→SI vs simulated h |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 156 | 156 | 0.9998 | reported 6.5 days→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 156 | 156 | 0.9998 | reported 6.5 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The half-life of 120 min represents a printed range's midpoint, not a fitted value, leading to a needs_review status for the Levodopa model.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="L-Dopa" model-id="LDopa_LeWitt2022_study_003" status="needs_review" stale="false" population="Healthy volunteers and patients with Parkinson&#39;s disease" measured-compound="L-Dopa (Levodopa)" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,11 +50,11 @@ LeWitt PA, Stocchi F, Arkadir D, Caraco Y, Adar L, Perlstein I et al. The pharma
 
 ### Reviewer guidance
 
-**The half-life of 120 min represents a printed range's midpoint, not a fitted value, leading to a needs_review status for the Levodopa model.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The record lists a plasma half-life of 120 min for Levodopa. The review notes this value was printed only as a range in the source, with the record carrying its calculated midpoint. This substitution means the specific variability or exact estimate is lost, preventing precise parameter definition. Extracted — l dopa: Cmax 487 ng/ml; L-Dopa (Levodopa): t1/2z 120 min.
+Extracted — l dopa: Cmax 487 ng/ml; L-Dopa (Levodopa): t1/2z 120 min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Alpha-Tocopherol&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/&quot;},{&quot;label&quot;:&quot;Gao_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AlphaTocopherol_Chen2018_reference&quot;,&quot;label&quot;:&quot;Chen_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Gao2019_reference&quot;,&quot;label&quot;:&quot;Gao_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Gao2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AlphaTocopherol_Hidiroglou1994_reference&quot;,&quot;label&quot;:&quot;Hidiroglou_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Hidiroglou1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_1_admet_predictor_vales&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_2_experimental_data&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_2_experimental_data&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_2_experimental_data.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_3&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AlphaTocopherol_Chen2018_reference&quot;,&quot;label&quot;:&quot;Chen_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Gao2019_reference&quot;,&quot;label&quot;:&quot;Gao_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Gao2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;AlphaTocopherol_Hidiroglou1994_reference&quot;,&quot;label&quot;:&quot;Hidiroglou_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Hidiroglou1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_1_admet_predictor_vales&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_1_admet_predictor_vales.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_2_experimental_data&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_2_experimental_data&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_2_experimental_data.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AlphaTocopherol_Saldanha2023_step_3&quot;,&quot;label&quot;:&quot;Saldanha_2023_step_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alpha_tocopherol/AlphaTocopherol_Saldanha2023_step_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Intercompartmental transfer rate k21 was not extracted, causing the model to use arbitrary library defaults unsupported by the paper.
+> K21 use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Alpha-Tocopherol" model-id="AlphaTocopherol_Gao2019_reference" status="needs_review" stale="false" population="" measured-compound="alpha_tocopherol" parameterization="mechanistic" topology="2C"></div>
 
@@ -55,11 +55,11 @@ Gao J, Liu J, Xie F, Lu Y, Yin C, Shen X. Co-Delivery of Docetaxel and Salinomyc
 
 ### Reviewer guidance
 
-**Intercompartmental transfer rate k21 was not extracted, causing the model to use arbitrary library defaults unsupported by the paper.**
+**K21 use library defaults, not estimates from this paper; t6_deviations.**
 
-The record includes values for clearance, volume, and intercompartmental flow, but lacks an estimate for the peripheral-to-central elimination rate k21. Instead of fitting this parameter to the data, the system applied library defaults. Consequently, the simulated profiles rely on unverified assumptions rather than values derived from the study. Extracted — alpha tocopherol: CL 0.659 L/h/kg, V 2.52 L/kg, Q 0.4 mL/min.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — alpha tocopherol: CL 0.659 L/h/kg, V 2.52 L/kg, Q 0.4 mL/min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -110,6 +110,7 @@ The record includes values for clearance, volume, and intercompartmental flow, b
 | T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

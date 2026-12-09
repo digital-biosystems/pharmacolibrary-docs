@@ -1,0 +1,28 @@
+{
+ "dose_source": "library default",
+ "model_id": "Onercept_Glatt2001_reference",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.0000000000000002e-06,
+  "F": 80.0,
+  "Tlag": 0.0,
+  "VdPerKg": 7.42857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 1.1111111111111112e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 16098.9199130557
+ },
+ "reference_peaks": {
+  "C_central": 0.07462824701092305
+ },
+ "stop_time": 691200.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

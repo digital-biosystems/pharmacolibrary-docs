@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The abstract-only record lacks kinetic parameters, retaining only dialysis clearance and urinary excretion data insufficient for a fitted pharmacokinetic model.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Ibandronate" model-id="Ibandronate_Bergner2002_reference" status="rejected" stale="false" population="chronic haemodialysis patients suffering from end-stage renal disease (ESRD)" measured-compound="Ibandronate" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,11 +50,11 @@ Bergner R, Dill K, Boerner D, Uppenkamp M. Elimination of intravenously administ
 
 ### Reviewer guidance
 
-**The abstract-only record lacks kinetic parameters, retaining only dialysis clearance and urinary excretion data insufficient for a fitted pharmacokinetic model.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The review rejected the record because it contained no half-life, rate constant, volume, or systemic clearance values necessary for kinetic modeling. The extracted parameters were limited to dialysis clearance (92 ml/min) and urinary excretion (364 microg). Since the data originated solely from the abstract, these summary statistics could not substitute for a fitted model topology. Extracted — ibandronate: CL_HD 92 ml/min, Ae 364 microg.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ibandronate: CL_HD 92 ml/min, Ae 364 microg.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

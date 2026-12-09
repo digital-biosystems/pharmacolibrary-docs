@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model was rejected because rosuvastatin intestinal clearance and Cmax units conflict with pharmacokinetic dimensions, and unit conversion failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit µl/min ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time]; Q1 unit µM ([length]) vs [mass] / [length] ** 3; Q32 unit µM ([length]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Costales2021_reference" status="rejected" stale="false" population="virtual populations of healthy subjects" measured-compound="Rosuvastatin" parameterization="mechanistic" topology="1C"></div>
 
@@ -120,11 +120,11 @@ Costales C, Lin J, Kimoto E, Yamazaki S, Gosset JR, Rodrigues AD et al. Quantita
 
 ### Reviewer guidance
 
-**The model was rejected because rosuvastatin intestinal clearance and Cmax units conflict with pharmacokinetic dimensions, and unit conversion failed.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit µl/min ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time]; Q1 unit µM ([length]) vs [mass] / [length] ** 3; Q32 unit µM ([length]) vs [mass] / [length] ** 3.**
 
-The reported units for rosuvastatin intestinal intrinsic clearance (0.002 µl/min) and Cmax (0.01 µM) are dimensionally inconsistent with their defined physical roles. Specifically, the clearance unit lacks a mass denominator required for proper scaling, while the concentration unit was misinterpreted as length. Additionally, the specific unit provided could not be translated into standard SI units, preventing valid simulation execution. Extracted — rosuvastatin: MW 482 g/mol, fu 1 ~25%, FG 0.08 ~25%, CLint 0.002 µl/min, Km 10.8 µM, Vss 0.121 L/kg, CL_PD 1.1 mL/min/kg, Fab 0.3, … (+6); Capmatinib: MW 412 g/mol, fu 0.04 ~25%, kabs 2.78 1/h, Cmax 10.7 µM, Vss 0.32 L/kg, CLint 64.8 μL/min/mg protein; Cyclosporine: MW 1.2e+03 g/mol, fu 0.068 ~25%, Fab 0.82, kabs 0.58 1/h, Cmax 1.19 µM; Darolutamide: MW 399 g/mol, fu 0.08 ~25%, kabs 0.07 1/h, Cmax 4.01 µM, Kp_derm 0.16 cm/s, Vss 0.865 L/kg, Kp 2.7, CL 1.8 L/h, … (+2); Elbasvir: MW 882 g/mol, fu 0.001 ~25%, Fab 0.57, kabs 0.27 1/h, Cmax 0.16 µM; Grazoprevir: MW 767 g/mol, fu 0.012 ~25%, FG 0.89 ~25%, kabs 0.77 1/h, Cmax 1 µM; Fenebrutinib: MW 665 g/mol, fu 0.197 ~25%, kabs 2.88 1/h, Cmax 1.3 µM; Fostamatinib: MW 580 g/mol; Gemfibrozil: MW 250 g/mol, fu 0.008 ~25%, kabs 2 1/h, Cmax 117 µM; Itraconazole: MW 706 g/mol, fu 0.016 ~25%, Fab 0.59, kabs 0.6 1/h, Cmax 1.9 µM; Rifampicin: MW 823 g/mol, fu 0.116 ~25%, FG 0.92 ~25%, kabs 0.94 1/h, Cmax 15.7 µM; Velpatasvir: MW 883 g/mol, fu 0.003 ~25%, Fab 0.731, kabs 0.78 1/h, Cmax 0.66 µM.
+A reported unit could not be converted (fu, FG, CLint and Km), so that value has no SI equivalent. Extracted — rosuvastatin: MW 482 g/mol, fu 1 ~25%, FG 0.08 ~25%, CLint 0.002 µl/min, Km 10.8 µM, Vss 0.121 L/kg, CL_PD 1.1 mL/min/kg, Fab 0.3, … (+6); Capmatinib: MW 412 g/mol, fu 0.04 ~25%, kabs 2.78 1/h, Cmax 10.7 µM, Vss 0.32 L/kg, CLint 64.8 μL/min/mg protein; Cyclosporine: MW 1.2e+03 g/mol, fu 0.068 ~25%, Fab 0.82, kabs 0.58 1/h, Cmax 1.19 µM; Darolutamide: MW 399 g/mol, fu 0.08 ~25%, kabs 0.07 1/h, Cmax 4.01 µM, Kp_derm 0.16 cm/s, Vss 0.865 L/kg, Kp 2.7, CL 1.8 L/h, … (+2); Elbasvir: MW 882 g/mol, fu 0.001 ~25%, Fab 0.57, kabs 0.27 1/h, Cmax 0.16 µM; Grazoprevir: MW 767 g/mol, fu 0.012 ~25%, FG 0.89 ~25%, kabs 0.77 1/h, Cmax 1 µM; Fenebrutinib: MW 665 g/mol, fu 0.197 ~25%, kabs 2.88 1/h, Cmax 1.3 µM; Fostamatinib: MW 580 g/mol; Gemfibrozil: MW 250 g/mol, fu 0.008 ~25%, kabs 2 1/h, Cmax 117 µM; Itraconazole: MW 706 g/mol, fu 0.016 ~25%, Fab 0.59, kabs 0.6 1/h, Cmax 1.9 µM; Rifampicin: MW 823 g/mol, fu 0.116 ~25%, FG 0.92 ~25%, kabs 0.94 1/h, Cmax 15.7 µM; Velpatasvir: MW 883 g/mol, fu 0.003 ~25%, Fab 0.731, kabs 0.78 1/h, Cmax 0.66 µM.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

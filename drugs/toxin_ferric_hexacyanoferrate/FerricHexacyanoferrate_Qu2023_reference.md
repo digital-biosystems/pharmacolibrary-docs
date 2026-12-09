@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1, model 1.27).
+> The model does not reproduce the paper's terminal half-life (paper 1, model 1).
 
 <div class="pk-model-meta" hidden drug="Ferric hexacyanoferrate" model-id="FerricHexacyanoferrate_Qu2023_reference" status="needs_review" stale="false" population="mice" measured-compound="Iron" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,7 +55,7 @@ Qu H, Jin X, Cheng W, Wu D, Ma B, Lou C et al. Uncovering the Fate and Risks of 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1, model 1.27).**
+**The model does not reproduce the paper's terminal half-life (paper 1, model 1).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is ferric hexacyanoferrate's own; they describe Iron. Extracted — Iron: t1/2z 1 h.
 
@@ -114,9 +114,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_t_half_terminal | reference | fail | 1 | 1.269 | 1.269 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 497 | 1.269 | 0.0026 | days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 415.9 | 1.269 | 0.0031 | days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1 | 1.001 | 1.001 | reported 1.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 497 | 1.001 | 0.002 | reported 20.71 days→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 415.9 | 1.001 | 0.0024 | reported 17.33 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

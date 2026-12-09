@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;tenofovir alafenamide&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;TenofovirAlafenamide_Kawakatsu2026_reference&quot;,&quot;label&quot;:&quot;Kawakatsu_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vegas_2025_HIV_RNA&quot;,&quot;label&quot;:&quot;Vegas_2025 \u00b7 HIV-RNA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tenofovir_alafenamide/pd_Vegas_2025_HIV_RNA.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # tenofovir alafenamide
 
@@ -20,27 +21,26 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tenofovir alafenamide (tenofovir_alafenamide) | parent | 476.474 | C21H29N6O5P | DrugBank | [9574768](https://pubchem.ncbi.nlm.nih.gov/compound/9574768) | Beliveau_2026, Kawakatsu_2025_PAGE, Kawakatsu_2026_PAGE, Kawuma_2023 |
+| tenofovir alafenamide (tenofovir_alafenamide) | parent | 476.474 | C21H29N6O5P | DrugBank | [9574768](https://pubchem.ncbi.nlm.nih.gov/compound/9574768) | Beliveau_2026, Kawakatsu_2025_PAGE, Kawakatsu_2026_PAGE, Kawuma_2023, Thoueille_2023, Yu_2026 |
 | tenofovir | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Beliveau_2026, Kawakatsu_2025_PAGE, Kawakatsu_2026_PAGE, Kawuma_2023 |
 | tenofovir diphosphate | metabolite | 447.174 | C9H16N5O10P3 | PubChem | [5481180](https://pubchem.ncbi.nlm.nih.gov/compound/5481180) | Beliveau_2026 |
-
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kawakatsu_2025_PAGE · CL/F</text><circle cx="361.0" cy="30.0" r="4" fill="#ef6c00"><title>Kawakatsu_2025_PAGE · CL/F: 30.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kawakatsu_2026_PAGE · CL/F</text><circle cx="499.7" cy="46.0" r="4" fill="#78909c"><title>Kawakatsu_2026_PAGE · CL/F: 76.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kawakatsu_2026_PAGE · V1</text><circle cx="213.9" cy="30.0" r="4" fill="#78909c"><title>Kawakatsu_2026_PAGE · V1: 11.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kawakatsu_2025_PAGE · V1</text><circle cx="346.5" cy="46.0" r="4" fill="#ef6c00"><title>Kawakatsu_2025_PAGE · V1: 28 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kawakatsu_2026_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2026_reference.md) | — | parent + metabolite (no model) | 6 | Sonoko Kawakatsu et al., Population pharmacokinetic (popPK) anal…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q76 — no SI value to build from</sub> | [Beliveau_2026_group_2_ctwo_taf_implants](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_2_ctwo_taf_implants.md) | — | general linear (no model) | 1 | Beliveau M et al., Population pharmacokinetics of tenofovi…, Scientific reports (2026) | [10.1038/s41598-026-48746-2](https://doi.org/10.1038/s41598-026-48746-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_tfv, peripheral1_tfv, pbmc_tfv…</sub> | [↳ nlmixr2lib_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_nlmixr2lib_implant.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_tfv, peripheral1_tfv, pbmc_tfv…</sub> | [↳ nlmixr2lib_implant_weibull](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_nlmixr2lib_implant_weibull.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q76 — no SI value to build from</sub> | [↳ overall](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_overall.md) | — | general linear (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ estimate](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_estimate.md) | — | general linear (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ group_1one_taf_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_1one_taf_implant.md) | — | general linear (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ group_2_aone_taf_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_2_aone_taf_implant.md) | — | general linear (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'apparent interco…</sub> | [Kawakatsu_2025_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2025_reference.md) | — | parent + metabolite (no model) | 4 | Sonoko Kawakatsu et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_tfv</sub> | [Thoueille_2023_nlmixr2lib](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Thoueille2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Thoueille (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, depot_tfv, central_tfv, peri…</sub> | [Yu_2026_nlmixr2lib](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Yu2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yu (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates TPP, EGA</sub> | [↳ nlmixr2lib_pregnancy_taf](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Yu2026_nlmixr2lib_pregnancy_taf.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Kawakatsu_2026_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Sonoko Kawakatsu et al., Population pharmacokinetic (popPK) anal…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kawuma_2023_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawuma2023_reference.md) | — | general linear (no model) | 1 | Kawuma AN et al., Population pharmacokinetics of tenofovi…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12955](https://doi.org/10.1002/psp4.12955) |
 
 ## Pharmacodynamics (PD)
@@ -48,7 +48,27 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vegas_2025_CD4](drugs/drug_tenofovir_alafenamide/pd_Vegas_2025_CD4.md) | CD4+ T cell count ← tenofovir alafenamide/tenofovir (TAF/TFV) · direct sigmoid Emax (Hill) effect | — | Vegas Rodriguez A et al., Integrated Population Pharmacokinetic-p…, The AAPS journal (2025) | [10.1208/s12248-025-01136-4](https://doi.org/10.1208/s12248-025-01136-4) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vegas_2025_HIV_RNA](drugs/drug_tenofovir_alafenamide/pd_Vegas_2025_HIV_RNA.md) | HIV-RNA (viral load) ← tenofovir alafenamide/tenofovir (TAF/TFV) · direct sigmoid Emax (Hill) effect | — | Vegas Rodriguez A et al., Integrated Population Pharmacokinetic-p…, The AAPS journal (2025) | [10.1208/s12248-025-01136-4](https://doi.org/10.1208/s12248-025-01136-4) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Vegas_2025_HIV_RNA](drugs/drug_tenofovir_alafenamide/pd_Vegas_2025_HIV_RNA.md) | HIV-RNA (viral load) ← tenofovir alafenamide/tenofovir (TAF/TFV) · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Vegas Rodriguez A et al., Integrated Population Pharmacokinetic-p…, The AAPS journal (2025) | [10.1208/s12248-025-01136-4](https://doi.org/10.1208/s12248-025-01136-4) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tenofovir_alafenamide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | `CES1` substrate, `CYP3A4` substrate, `SLCO1B1` substrate, `SLCO1B3` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC4` substrate, `SLC22A6` substrate, `SLC22A8` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCC4` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AK1 (substrate), AK2 (substrate), CTSA (substrate), NME1 (substrate), NME2 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,13 +82,13 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:25 | 0:53 | 4/4/0 | 2/0/0 | 0/0/0 | 18,829/9,497 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-08 03:48 | 0:01 | 8/5/0 | 2/0/0 | 0/0/0 | 1,330/79 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 54 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 8  ·  extracted 1  ·  needs review 3  ·  rejected 4  ·  stale 0
+- **records:** 13  ·  extracted 0  ·  needs review 8  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -77,9 +97,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kawakatsu_2025_PAGE.pdf` | Sonoko Kawakatsu et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | popPK | 10 |  |  | The abstract explicitly provides numeric estimates for TAF clearance (30.8 L/h), volume (28.0 L), and TFV clearance/volumes from a population PK model in humans. |
+| `Greene_2017_ACoP.pdf` | Stephen A. Greene et al., Population Pharmacokinetics of Tenofovi… (2017) | popPK | 5 |  |  | The study models the parent compound tenofovir (TFV) rather than tenofovir alafenamide (TAF), and the specific numeric parameter values are referenced as being in a figure not provided in the evidence. |
 
-<sub>queue written 2026-12-07 03:24 UTC</sub>
+<sub>queue written 2026-12-08 03:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +115,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Di_2026 | not_relevant | 0 | 0 | The paper discusses general pharmacokinetic and pharmacodynamic properties of the BIC/FTC/TAF regimen but does not report specific pharmacogenomic effects (gene variant/genotype impacts) on TAF parameters. |
 | popPK | Garrett_2018 | relevant | 9 | 2 | The paper describes the development of a population pharmacokinetic model for tenofovir alafenamide in humans, but the specific quantitative parameter values (CL, V, etc.) are not listed in the provided abstract. |
 | PGx | Garrett_2018 | not_relevant | 0 | 0 | The paper reports a pharmacokinetic/pharmacodynamic model for dosing strategies in healthy women but contains no data or analysis regarding gene variants or genotypes. |
+| popPK | Greene_2017_ACoP | irrelevant | 5 | 0 | The study models the parent compound tenofovir (TFV) rather than tenofovir alafenamide (TAF), and the specific numeric parameter values are referenced as being in a figure not provided in the evidence. |
 | popPK | Ibrahim_2020 | irrelevant | 0 | 0 | The study analyzes renal safety (eGFR slopes) and does not report quantitative pharmacokinetic parameters (CL, V, etc.) for tenofovir alafenamide. |
 | PGx | Ibrahim_2020 | not_relevant | 0 | 0 | The study analyzes renal safety outcomes (eGFR slopes) and does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | Imaz_2021 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of bictegravir (BIC) in genital/rectal tissues, with tenofovir alafenamide (TAF) serving only as a co-administered drug in the regimen, not the subject of PK parameter modeling. |

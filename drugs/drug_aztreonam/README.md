@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;aztreonam&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aztreonam_Zhang2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aztreonam/Aztreonam_Zhang2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # aztreonam
 
@@ -20,14 +21,33 @@ Aztreonam is a monobactam antibiotic used to treat serious infections caused by 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| aztreonam | parent | 435.433 | C13H17N5O8S2 | DrugBank | [9568617](https://pubchem.ncbi.nlm.nih.gov/compound/9568617) | Das_2024, Zhang_2023 |
+| aztreonam | parent | 435.433 | C13H17N5O8S2 | DrugBank | [9568617](https://pubchem.ncbi.nlm.nih.gov/compound/9568617) | Das_2024, LopezArguello_2023, Xie_2025, Zhang_2023 |
+
+## Start here
+
+> **Zhang_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> simulated adults; the source population PK analysis was conducted in patients with normal and impaired renal function, and the dosing regimens simulated are those studied in complicated intra-abdominal infection, n = 10000. [Run it in the simulator](drugs/drug_aztreonam/Aztreonam_Zhang2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_aztreonam/Aztreonam_Zhang2023_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zhang_2023_nlmixr2lib](drugs/drug_aztreonam/Aztreonam_Zhang2023_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Zhang J et al., Pharmacokinetic/Pharmacodynamic Evaluat…, Pharmaceutics (2023) | [10.3390/pharmaceutics15010251](https://doi.org/10.3390/pharmaceutics15010251) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_aztreonam/Aztreonam_Zhang2023_reference.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states npbp1a, npbp1b, npbp2, npbp3, npbp4, n…</sub> | [LopezArguello_2023_nlmixr2lib_qsp](drugs/drug_aztreonam/Aztreonam_LopezArguello2023_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | LopezArguello (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_avi, peripheral1_avi</sub> | [Xie_2025_nlmixr2lib_avibactam](drugs/drug_aztreonam/Aztreonam_Xie2025_nlmixr2lib_avibactam.md) | — | nonlinear / manual (no model) | 0 | Xie R et al., Population pharmacokinetic/pharmacodyna…, Antimicrobial agents and ch… (2025) | [10.1128/aac.01950-24](https://doi.org/10.1128/aac.01950-24) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Das_2024_reference](drugs/drug_aztreonam/Aztreonam_Das2024_reference.md) | — | 3-compartment (no model) | 11 (+10 cov.) | Das S et al., Dose selection for aztreonam-avibactam,…, European journal of clinica… (2024) | [10.1007/s00228-023-03609-x](https://doi.org/10.1007/s00228-023-03609-x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zhang_2023_reference](drugs/drug_aztreonam/Aztreonam_Zhang2023_reference.md) | — | 1-compartment (no model) | 0 | Zhang J et al., Pharmacokinetic/Pharmacodynamic Evaluat…, Pharmaceutics (2023) | [10.3390/pharmaceutics15010251](https://doi.org/10.3390/pharmaceutics15010251) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=aztreonam).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,13 +61,13 @@ Aztreonam is a monobactam antibiotic used to treat serious infections caused by 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 13:42 | 0:00 | 0/2/0 | 0/0/0 | 0/0/0 | 3,074/29 | einfracz / qwen3.8-27b | 11 | 3/8 | 11/0 | 0 |
+| 2026-12-07 13:42 | 0:00 | 3/2/0 | 0/0/0 | 0/0/0 | 3,074/29 | einfracz / qwen3.8-27b | 11 | 3/8 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 58 matched, 20 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -31,7 +31,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:27 | 0:47 | 1/0/0 | 0/0/0 | 0/0/0 | 24,623/5,166 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 23:56 | 0:03 | 1/0/0 | 0/0/0 | 0/0/0 | 3,822/105 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -46,9 +46,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ji_2013_ACoP_2.pdf` | Yan Ji et al., Population Pharmacokinetic Modeling of… (2013) | popPK | 10 |  |  | The paper reports a population PK model for tabalumab in human RA patients with all key quantitative parameters (CL, V, Q, ka/F, Km) explicitly listed in the results text. |
+| `Chanu_2013_PAGE.pdf` | Pascal Chanu et al., PK/PD relationship of the monoclonal an…, PAGE (2013) | popPK | 7 |  |  | The paper describes a compartmental PK/PD model for tabalumab but is a conference abstract that does not report the specific numeric parameter values (CL, V, etc.) in the provided text. |
 
-<sub>queue written 2026-12-07 17:26 UTC</sub>
+<sub>queue written 2026-12-07 23:56 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Chanu_2013_PAGE | irrelevant | 7 | 2 | The paper describes a compartmental PK/PD model for tabalumab but is a conference abstract that does not report the specific numeric parameter values (CL, V, etc.) in the provided text. |
 
 
 </details>

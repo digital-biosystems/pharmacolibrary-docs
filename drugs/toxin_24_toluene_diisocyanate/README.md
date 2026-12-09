@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Household toxins&quot;,&quot;href&quot;:&quot;toxins/HOUS.md&quot;},{&quot;label&quot;:&quot;2,4-Toluene diisocyanate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_24TolueneDiisocyanate_Budnik2011_reference&quot;,&quot;label&quot;:&quot;Budnik_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_24TolueneDiisocyanate_Budnik2011_reference&quot;,&quot;label&quot;:&quot;Budnik_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # 2,4-Toluene diisocyanate
 
@@ -38,7 +38,7 @@
 
 ## Start here
 
-> **Budnik_2011_reference** — <span class="pk-badge pk-badge--green">Reproduces paper</span> adults undergoing diagnostic specific inhalation challenge tests with diisocyanates, n = 18. [Run it in the simulator](drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md?tab=Simulation) · [record](drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md)
+> **Budnik_2011_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults undergoing diagnostic specific inhalation challenge tests with diisocyanates, n = 18. [Run it in the simulator](drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md?tab=Simulation) · [record](drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -46,7 +46,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Budnik_2011_reference](drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Budnik LT et al., Elimination kinetics of diisocyanates a…, Journal of occupational med… (2011) | [10.1186/1745-6673-6-9](https://doi.org/10.1186/1745-6673-6-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Budnik_2011_reference](drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Budnik LT et al., Elimination kinetics of diisocyanates a…, Journal of occupational med… (2011) | [10.1186/1745-6673-6-9](https://doi.org/10.1186/1745-6673-6-9) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,7 +66,7 @@
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

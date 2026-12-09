@@ -22,10 +22,29 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Trocóniz_2010_PAGE_VAS](drugs/drug_flibanserin/pd_Troc_niz_2010_PAGE_VAS.md) | Visual Analogue Scale (VAS) for “drowsiness” ← flibanserin · direct sigmoid Emax (Hill) effect | — | Iñaki F. Trocóniz et al., Population PK/PD model of the sedative…, PAGE (2010) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Trocóniz_2012_VAS](drugs/drug_flibanserin/pd_Troc_niz_2012_VAS.md) | VAS "drowsiness" ← flibanserin · direct sigmoid Emax (Hill) effect | — | Trocóniz IF et al., Population pharmacokinetic/pharmacodyna…, Pharmaceutical research (2012) | [10.1007/s11095-011-0648-6](https://doi.org/10.1007/s11095-011-0648-6) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Simon_2020_Dizziness](drugs/drug_flibanserin/pd_Simon_2020_Dizziness.md) | Dizziness ← none · categorical (graded) response model | — | Simon JA et al., Effects of Alcohol Administered With Fl…, The journal of sexual medic… (2020) | [10.1016/j.jsxm.2019.10.004](https://doi.org/10.1016/j.jsxm.2019.10.004) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Simon_2020_Hypotension](drugs/drug_flibanserin/pd_Simon_2020_Hypotension.md) | Hypotension ← none · categorical (graded) response model | — | Simon JA et al., Effects of Alcohol Administered With Fl…, The journal of sexual medic… (2020) | [10.1016/j.jsxm.2019.10.004](https://doi.org/10.1016/j.jsxm.2019.10.004) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Simon_2020_Syncope](drugs/drug_flibanserin/pd_Simon_2020_Syncope.md) | Syncope ← none · categorical (graded) response model | — | Simon JA et al., Effects of Alcohol Administered With Fl…, The journal of sexual medic… (2020) | [10.1016/j.jsxm.2019.10.004](https://doi.org/10.1016/j.jsxm.2019.10.004) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=flibanserin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DRD4 (target), HTR1A (target), HTR2A (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,7 +58,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:08 | 1:03 | 0/0/0 | 4/0/0 | 0/0/0 | 13,644/774 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 03:27 | 0:13 | 0/0/0 | 5/0/0 | 0/0/0 | 6,594/1,743 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -50,20 +69,24 @@ _not available_
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Trocóniz_2010_PAGE.pdf` | Iñaki F. Trocóniz et al., Population PK/PD model of the sedative…, PAGE (2010) | popPK | 8 |  |  | The paper describes a population PK/PD model for flibanserin with specific structural details (3-compartment, TCM absorption) but lacks quantitative parameter estimates (CL, V, Q, ka) in the provided evidence. |
 | `Newman-Tancredi_2008.pdf` | Newman-Tancredi A et al., Agonist and antagonist properties of an…, The international journal o… (2008) | pd | 4 | [10.1017/S1461145707008061](https://doi.org/10.1017/S1461145707008061) | [17897483](https://www.ncbi.nlm.nih.gov/pubmed/17897483) | metadata signals extractable PD data (Emax) |
 
-<sub>queue written 2026-10-07 08:08 UTC</sub>
+<sub>queue written 2026-12-08 03:27 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Dooley_2017 | not_relevant | 2 | 0 | The paper is a review of the FDA approval process and clinical trial outcomes for flibanserin, mentioning CYP3A4 interactions as safety concerns but not reporting any specific pharmacogenomic study or quantitative effect of a genetic variant on PK/PD parameters. |
+| popPK | Lippert_2010_PAGE | irrelevant | 2 | 0 | The paper is a PBPK simulation study reporting only AUC and Cmax fold-changes due to drug interaction, without reporting intrinsic quantitative disposition parameters (CL, V, Q, ka) or PK model estimates for flibanserin. |
+| PGx | Lippert_2010_PAGE | not_relevant | 0 | 0 | The paper discusses a drug-drug interaction (CYP3A4 inhibition by itraconazole), not a pharmacogenomic effect of a gene variant. |
 | popPK | Newman-Tancredi_2008 | irrelevant | 0 | 0 | no_text gate: only 153 chars of text extracted (&lt; 400) |
+| popPK | Trocóniz_2010_PAGE | relevant | 8 | 0 | The paper describes a population PK/PD model for flibanserin with specific structural details (3-compartment, TCM absorption) but lacks quantitative parameter estimates (CL, V, Q, ka) in the provided evidence. |
 
 
 </details>

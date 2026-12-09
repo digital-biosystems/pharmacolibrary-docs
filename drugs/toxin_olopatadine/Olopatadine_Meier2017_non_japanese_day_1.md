@@ -122,16 +122,17 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 2.07e-06 | 0.9964 | 4.813e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.75e-06 | 0.9964 | 5.694e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.21e-07 | 0.9964 | 8.235e+06 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.74e-07 | 0.9964 | 5.726e+06 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.88e-06 | 0.9964 | 5.3e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0001311 | 0.9964 | 7600 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.64e-06 | 0.9964 | 6.076e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0001468 | 0.9964 | 6786 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 2.78 | 3.01 | 1.083 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 3.26 | 3.01 | 0.9232 | hours→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 2.07e-06 | 0.9964 | 4.813e+05 | reported 2.07 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.75e-06 | 0.9964 | 5.694e+05 | reported 1.75 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.21e-07 | 0.9964 | 8.235e+06 | reported 0.121 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.74e-07 | 0.9964 | 5.726e+06 | reported 0.174 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.88e-06 | 0.9964 | 5.3e+05 | reported 1.88 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0001311 | 0.9964 | 7600 | reported 131.1 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.64e-06 | 0.9964 | 6.076e+05 | reported 1.64 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0001468 | 0.9964 | 6786 | reported 146.82 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 2.78 | 3.01 | 1.083 | reported 2.78 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.26 | 3.01 | 0.9232 | reported 3.26 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Enoxaparin_Berges2007_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.9444444444444445e-07,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 9.185714285714286e-05,
+  "VdpPerKg": 0.00011685714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.444444444444445e-08,
+  "k21": 9.444444444444445e-08,
+  "ka": 0.000175,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 10953.2704010877
+ },
+ "reference_peaks": {
+  "C_central": 0.009767407168120279
+ },
+ "stop_time": 133200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

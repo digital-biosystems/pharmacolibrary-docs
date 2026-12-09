@@ -23,8 +23,9 @@ Bezlotoxumab is a monoclonal antibody used to prevent the recurrence of Clostrid
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yee_2018_ACoP_rCDI](drugs/drug_bezlotoxumab/pd_Yee_2018_ACoP_rCDI.md) | recurrence of Clostridium difficile infection (rCDI) ← bezlotoxumab · direct Emax (saturable) effect | — | Ka Lai Yee et al., A Time to Event Analysis of the Exposur… (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yee_2019_CDI_recurrence](drugs/drug_bezlotoxumab/pd_Yee_2019_CDI_recurrence.md) | CDI recurrence ← bezlotoxumab · direct Emax (saturable) effect | — | Yee KL et al., Population Pharmacokinetics and Pharmac…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.01971-18](https://doi.org/10.1128/AAC.01971-18) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yee_2020_rCDI](drugs/drug_bezlotoxumab/pd_Yee_2020_rCDI.md) | recurrent Clostridium difficile infection (rCDI) ← bezlotoxumab · direct Emax (saturable) effect | — | Yee KL et al., A time-to-event analysis of the exposur…, Journal of pharmacokinetics… (2020) | [10.1007/s10928-019-09660-5](https://doi.org/10.1007/s10928-019-09660-5) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Yee_2020_rCDI](drugs/drug_bezlotoxumab/pd_Yee_2020_rCDI.md) | recurrent Clostridium difficile infection (rCDI) ← bezlotoxumab · direct Emax (saturable) effect | — | Yee KL et al., A time-to-event analysis of the exposur…, Journal of pharmacokinetics… (2020) | [10.1007/s10928-019-09660-5](https://doi.org/10.1007/s10928-019-09660-5) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +39,7 @@ Bezlotoxumab is a monoclonal antibody used to prevent the recurrence of Clostrid
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:11 | 0:04 | 0/1/0 | 2/0/0 | 0/0/0 | 4,274/188 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
+| 2026-12-08 05:06 | 0:07 | 0/1/0 | 3/0/0 | 0/0/0 | 6,162/1,034 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
 
 ## Coverage
 
@@ -46,16 +47,6 @@ Bezlotoxumab is a monoclonal antibody used to prevent the recurrence of Clostrid
 - **screened:** 3  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `de_2023.pdf` | de Almeida C et al., Predicted Bezlotoxumab Exposure in Pati…, Clinical therapeutics (2023) | popPK | 9 | [10.1016/j.clinthera.2023.02.006](https://doi.org/10.1016/j.clinthera.2023.02.006) | [36906440](https://pubmed.ncbi.nlm.nih.gov/36906440) | The paper is a population PK simulation study for bezlotoxumab using an existing model, but the evidence provided only contains predicted exposure changes (%) rather than the specific quantitative PK parameter values (e.g., clearance, volume) of the model itself. |
-
-<sub>queue written 2026-11-23 17:11 UTC</sub>
 
 ## Screened and excluded
 
@@ -66,6 +57,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Peng_2019 | irrelevant | 0 | 0 | In vitro DARPin antitoxin study; bezlotoxumab only appears as a potency comparator (EC50), with no PK/disposition parameters. |
 | popPK | Peritore-Galve_2025 | irrelevant | 0 | 0 | This is an efficacy/neutralization study of AZD5148 vs bezlotoxumab in mice; no PK parameters (CL, V, half-life, population-PK model) for bezlotoxumab are reported. |
 | popPK | Simeon_2019 | irrelevant | 0 | 0 | This is a DARPin antitoxin engineering study; bezlotoxumab is only a comparator in EC50 potency assays, with no PK parameters (CL, V, half-life with volume, or PK model) reported. |
+| popPK | Yee_2018_ACoP | irrelevant | 0 | 0 | The paper focuses on exposure-response (time-to-event) analysis for clinical efficacy (CDI recurrence) rather than reporting quantitative pharmacokinetic parameters like clearance or volume for bezlotoxumab. |
 | popPK | Yee_2019 | relevant | 10 | 0 | The paper describes a population PK model for bezlotoxumab, but the specific numeric parameter values (CL, V, etc.) are not included in the provided abstract text. |
 | PGx | Yee_2019 | not_relevant | 0 | 0 | The paper analyzes population PK/PD of bezlotoxumab but does not investigate the impact of gene variants or genotypes on PK/PD parameters. |
 | popPK | Yee_2020 | irrelevant | 1 | 2 | The paper is an exposure-response (E-R) and time-to-event analysis of clinical efficacy; while it mentions PK values in the introduction, it does not present a PK model or detailed quantitative disposition parameters for bezlotoxumab as its primary subject. |

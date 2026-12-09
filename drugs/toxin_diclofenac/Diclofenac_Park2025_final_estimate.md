@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The record was rejected because Vmax for diclofenac has a value of 0.0631 with an inconsistent unit of h−1 instead of mass per time.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit h−1 (1 / [time]) vs [mass] / [time].
 
 <div class="pk-model-meta" hidden drug="Diclofenac" model-id="Diclofenac_Park2025_final_estimate" status="rejected" stale="false" population="70 kg adult" measured-compound="Diclofenac" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -54,11 +54,11 @@ Park S, Song SS, Jung W, Yun HY, Lee S, Kang SW et al. Mechanistic &lt;i&gt;in v
 
 ### Reviewer guidance
 
-**The record was rejected because Vmax for diclofenac has a value of 0.0631 with an inconsistent unit of h−1 instead of mass per time.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit h−1 (1 / [time]) vs [mass] / [time].**
 
-The extracted Vmax parameter for diclofenac is 0.0631, labeled with the unit h−1. However, Vmax represents the maximum rate of enzymatic metabolism and requires a dimension of mass divided by time, not inverse time. This dimensional mismatch caused the rejection. Additionally, the paper was only available as an abstract, which may have contributed to the erroneous unit extraction. Extracted — diclofenac: Vmax 0.0631 h−1, λ1 1.56 h−1, V 10 L.
+A reported unit could not be converted (Vmax), so that value has no SI equivalent. Extracted — diclofenac: Vmax 0.0631 h−1, λ1 1.56 h−1, V 10 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

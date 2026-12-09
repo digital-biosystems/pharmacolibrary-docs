@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.80).">human + animal</span>
 
-> The record incorrectly records a volume of distribution as both an unadjusted value (1.56 L/kg) and an apparent value (498.32 L), causing a double correction for bioavailability.
+> C7 apparent-parameter coherence violated (double correction).
 
 <div class="pk-model-meta" hidden drug="1,1-Dimethylbiguanide" model-id="D_11Dimethylbiguanide_Jeong2021_estimate_cv_cat" status="rejected" stale="false" population="mouse, rat, rabbit, cat, monkey, minipig, dog, man, and horse" measured-compound="metformin" parameterization="apparent" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 
 ### Reviewer guidance
 
-**The record incorrectly records a volume of distribution as both an unadjusted value (1.56 L/kg) and an apparent value (498.32 L), causing a double correction for bioavailability.**
+**C7 apparent-parameter coherence violated (double correction).**
 
-The parameter list includes both a steady-state volume of distribution (1.56 L/kg) and an apparent volume of distribution (498.32 L), which is the latter divided by bioavailability. Since bioavailability is also explicitly provided as a separate parameter (0.501), using both volumes leads to a coherence violation where the bioavailability correction is effectively applied twice. This inconsistency results in the rejection of the model record. Extracted — 11 dimethylbiguanide: Kp 0.405, CLm/F 0.0789, CL 13.9 mL/min, Fab 0.501, kabs 0.402 h−1, Vss 1.56 L/kg, V/F 498 L.
+Extracted — 11 dimethylbiguanide: Kp 0.405, CLm/F 0.0789, CL 13.9 mL/min, Fab 0.501, kabs 0.402 h−1, Vss 1.56 L/kg, V/F 498 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

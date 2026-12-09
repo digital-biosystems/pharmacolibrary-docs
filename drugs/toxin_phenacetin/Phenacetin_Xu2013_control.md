@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Phenacetin&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/&quot;},{&quot;label&quot;:&quot;Xu_2013 \u00b7 control&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phenacetin_Xu2013_control&quot;,&quot;label&quot;:&quot;Xu_2013_control&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_control.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phenacetin_Xu2013_multiple_dose&quot;,&quot;label&quot;:&quot;Xu_2013_multiple_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_multiple_dose.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_a&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_b&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_c&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_c&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_a&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_b&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Shi2021_phenacetin_group_c&quot;,&quot;label&quot;:&quot;Shi_2021_phenacetin_group_c&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Shi2021_phenacetin_group_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Phenacetin_Xu2013_control&quot;,&quot;label&quot;:&quot;Xu_2013_control&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_control.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Phenacetin_Xu2013_multiple_dose&quot;,&quot;label&quot;:&quot;Xu_2013_multiple_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_phenacetin/Phenacetin_Xu2013_multiple_dose.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Phenacetin — `Phenacetin_Xu2013_control`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).
 
-<div class="pk-model-meta" hidden drug="Phenacetin" model-id="Phenacetin_Xu2013_control" status="extracted" stale="false" population="rats" measured-compound="Phenacetin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Phenacetin" model-id="Phenacetin_Xu2013_control" status="needs_review" stale="false" population="rats" measured-compound="Phenacetin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Xu RA, Xu ZS, Lin GY, Hu LF, Wang XQ, Ma JS. Effect of Repeated Wuniu Early Tea Administration on the CYP450 Activity Using a Cocktail Method. Indian journal of pharmaceutical sciences 75(1):94–98 (2013).
@@ -35,6 +35,8 @@ Xu RA, Xu ZS, Lin GY, Hu LF, Wang XQ, Ma JS. Effect of Repeated Wuniu Early Tea 
 <figure class="pk-models-diagram"><img src="drugs/toxin_phenacetin/Phenacetin_Xu2013_control/Phenacetin_Xu2013_control.svg" alt="Phenacetin_Xu2013_control diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_phenacetin cmax_phenacetin auc_phenacetin v_phenacetin cl_f_phenacetin"></div>
 
 | label | parameter | value | unit |
@@ -49,7 +51,7 @@ Xu RA, Xu ZS, Lin GY, Hu LF, Wang XQ, Ma JS. Effect of Repeated Wuniu Early Tea 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.889). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.889). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +61,13 @@ Xu RA, Xu ZS, Lin GY, Hu LF, Wang XQ, Ma JS. Effect of Repeated Wuniu Early Tea 
 
 ### Reviewer guidance
 
+**Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).**
+
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — phenacetin: t1/2z 5.29 h, Cmax 1.77e+04 ng/ml, AUC 2.46e+05 ng.h/ml, V 0.215 l/kg, CL/F 0.021 l/h/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Phenacetin, Tolbutamide, Omeprazole, Bupropion, Wuniu early tea, the second reading phenacetin. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -131,6 +137,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 1.47 L/h | ['Xu_2013_table_p4_1:row4:col2', 'Xu_2013_table_p4_1:row9:col2', 'Xu_2013_table_p4_1:row14:col2', 'Xu_2013_table_p4_1:row19:col2'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 15 L | ['Xu_2013_table_p4_1:row3:col2', 'Xu_2013_table_p4_1:row8:col2', 'Xu_2013_table_p4_1:row13:col2', 'Xu_2013_table_p4_1:row18:col2'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=Phenacetin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | cross-check contradicted by a second reader: verdict disputed; agreement 0.889 (8 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

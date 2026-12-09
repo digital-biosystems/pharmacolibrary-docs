@@ -87,7 +87,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:12 | 0:01 | 6/3/0 | 8/0/0 | 0/0/0 | 2,727/32 | einfracz / qwen3.8-27b | 22 | 2/8 | 9/1 | 0 |
+| 2026-12-08 05:47 | 0:02 | 6/3/0 | 8/0/0 | 0/0/0 | 2,785/32 | einfracz / qwen3.8-27b | 22 | 2/8 | 9/1 | 0 |
 
 ## Coverage
 
@@ -100,6 +100,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Adiwijaya_2011_PAGE | irrelevant | 1 | 0 | The paper describes a viral dynamic model for HCV treatment using telaprevir and interferon/ribavirin, but does not report specific quantitative PK parameters (CL, V, etc.) for ribavirin. |
+| PGx | Adiwijaya_2011_PAGE | not_relevant | 0 | 0 | The paper describes a viral dynamic model for HCV treatment but contains no information about gene variants or genotypes affecting the PK or PD parameters of ribavirin. |
 | PGx | Erameh_2026 | not_relevant | 0 | 0 | The study compares favipiravir and ribavirin pharmacokinetics but does not investigate the impact of gene variants or genotypes on these parameters. |
 | popPK | Gastine_2021 | irrelevant | 0 | 0 | This is a viral dynamics (SARS-CoV-2) model; ribavirin is only a co-administered antiviral covariate, with no ribavirin PK parameters reported. |
 | popPK | Janowski_2020 | irrelevant | 0 | 0 | The study reports in vitro antiviral activity (EC50) rather than pharmacokinetic parameters such as clearance, volume, or half-life. |

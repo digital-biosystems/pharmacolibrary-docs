@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;brexanolone&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brexanolone_Wald2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wald_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brexanolone/Brexanolone_Wald2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # brexanolone
 
@@ -22,11 +23,18 @@ Brexanolone is a neuroactive steroid that acts as a positive modulator of GABA r
 |---|---|---|---|---|---|---|
 | allopregnanolone (brexanolone) | parent | 318.493 | C21H34O2 | DrugBank | [92786](https://pubchem.ncbi.nlm.nih.gov/compound/92786) | Wald_2022 |
 
+## Start here
+
+> **Wald_2022_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> Postpartum depression (144 patients from studies 202A, 202B, 202C and the open-label PPD study 201) and healthy lactating women &lt;= 6 months postpartum (12 volunteers from study 547-CLP-108), n = 156. [Run it in the simulator](drugs/drug_brexanolone/Brexanolone_Wald2022_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_brexanolone/Brexanolone_Wald2022_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Wald_2022_reference](drugs/drug_brexanolone/Brexanolone_Wald2022_reference.md) | — | general linear (no model) | 10 | Wald J et al., Allopregnanolone Concentrations in Brea…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01155-w](https://doi.org/10.1007/s40262-022-01155-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_tmax</sub> | [Wald_2022_nlmixr2lib](drugs/drug_brexanolone/Brexanolone_Wald2022_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Wald J et al., Allopregnanolone Concentrations in Brea…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01155-w](https://doi.org/10.1007/s40262-022-01155-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_brexanolone/Brexanolone_Wald2022_reference.md) | — | general linear (no model) | 10 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -41,6 +49,17 @@ Brexanolone is a neuroactive steroid that acts as a positive modulator of GABA r
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Wang_2008_Ca2_i](drugs/drug_brexanolone/pd_Wang_2008_Ca2_i.md) | intracellular calcium concentration increase ← allopregnanolone (APα) · direct Emax (saturable) effect | — | Wang JM et al., Allopregnanolone-induced rise in intrac…, BMC neuroscience 9 Suppl 2(… (2008) | [10.1186/1471-2202-9-S2-S11](https://doi.org/10.1186/1471-2202-9-S2-S11) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">other animal</span> | [Yu_2019_Inhibition_of_3H_tenocyclidine_binding_to_Torpedo_nAChR_desensitized_state](drugs/drug_brexanolone/pd_Yu_2019_Inhibition_of_3H_tenocyclidine_binding_to_Torpedo_nA.md) | Inhibition of [3H]tenocyclidine binding to Torpedo nAChR (desensitized state) ← F4N3Bzoxy-AP (11β-(p-azidotetrafluorobenzoyloxy)allopregnanolone) · inhibition effect | — | Yu Z et al., A photoreactive analog of allopregnanol…, The Journal of biological c… (2019) | [10.1074/jbc.RA118.007172](https://doi.org/10.1074/jbc.RA118.007172) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=brexanolone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: AKR1B1 (substrate), GABRA1 (inhibitor), GABRA1 (positive allosteric modulator), GABRB2 (inhibitor), GABRD (inhibitor), GABRG2 (inhibitor), GABRG3 (modulator).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -53,13 +72,13 @@ Brexanolone is a neuroactive steroid that acts as a positive modulator of GABA r
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:09 | 0:05 | 0/1/0 | 8/0/0 | 0/0/0 | 4,416/159 | einfracz / qwen3.8-27b | 19 | 6/10 | 19/0 | 0 |
+| 2026-12-08 00:42 | 0:04 | 1/1/0 | 8/0/0 | 0/0/0 | 3,878/271 | einfracz / qwen3.8-27b | 19 | 6/10 | 19/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 204 matched, 109 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -70,6 +89,7 @@ Brexanolone is a neuroactive steroid that acts as a positive modulator of GABA r
 | PGx | Bandara_2020 | not_relevant | 0 | 0 | The study focuses on zebrafish susceptibility to GABAAR antagonists and does not involve brexanolone or human pharmacogenomics. |
 | popPK | Bitran_1993 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamic effects of progesterone on allopregnanolone levels and GABA receptor function in rats, not on the pharmacokinetics of brexanolone. |
 | PGx | Bitran_1993 | not_relevant | 0 | 0 | The paper studies the effects of progesterone on rat behavior and allopregnanolone levels; it does not mention brexanolone or any genetic variants affecting its pharmacokinetics or pharmacodynamics. |
+| popPK | Bolger_2012_PAGE | irrelevant | 0 | 0 | The study focuses on allopregnanolone (AP-alpha), not brexanolone, as the subject drug. |
 | PGx | Bu_2026 | not_relevant | 1 | 1 | Narrative review mentions brexanolone only as a drug class; no gene variant effect on its PK/PD parameters reported. |
 | popPK | Bukanova_2021 | irrelevant | 0 | 0 | This is an in-vitro patch-clamp electrophysiology study of epipregnanolone (a brexanolone stereoisomer) on GABA currents, with no PK disposition parameters (CL, V, half-life, or PK model) for brexanolone. |
 | popPK | Bukanova_2025 | irrelevant | 0 | 0 | This is an in vitro electrophysiology study of GABA-A receptor modulation by allopregnanolone and amiloride, not a pharmacokinetic study for brexanolone. |

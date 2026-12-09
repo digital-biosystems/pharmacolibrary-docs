@@ -39,6 +39,15 @@ Famciclovir is a nucleoside analogue antiviral used to treat herpes zoster and g
 | <span class="pk-rf" hidden data-species="other animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Griffioen_2024_reference](drugs/drug_famciclovir/Famciclovir_Griffioen2024_reference.md) | — | 1-compartment (no model) | 8 | Griffioen JA et al., Penciclovir pharmacokinetics after oral…, American journal of veterin… (2024) | [10.2460/ajvr.24.02.0039](https://doi.org/10.2460/ajvr.24.02.0039) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Ogungbenro_2009_reference](drugs/drug_famciclovir/Famciclovir_Ogungbenro2009_reference.md) | — | 1-compartment (no model) | 7 (+1 cov.) | Ogungbenro K et al., Population pharmacokinetics and optimal…, British journal of clinical… (2009) | [10.1111/j.1365-2125.2009.03479.x](https://doi.org/10.1111/j.1365-2125.2009.03479.x) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=famciclovir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `AOX1` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -51,7 +60,7 @@ Famciclovir is a nucleoside analogue antiviral used to treat herpes zoster and g
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:00 | 0:04 | 2/2/0 | 0/0/0 | 0/0/0 | 3,584/151 | einfracz / qwen3.8-27b | 10 | 3/7 | 10/0 | 0 |
+| 2026-12-08 04:21 | 0:00 | 2/2/0 | 0/0/0 | 0/0/0 | 1,392/67 | einfracz / qwen3.8-27b | 10 | 3/7 | 10/0 | 0 |
 
 ## Coverage
 
@@ -59,6 +68,16 @@ Famciclovir is a nucleoside analogue antiviral used to treat herpes zoster and g
 - **screened:** 4  ·  **relevant:** 4
 - **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Looby_2009_PAGE.pdf` | Michael Looby et al., Elucidation of the optimal dosing schem…, PAGE (2009) | popPK | 8 |  |  | The paper describes a population PK study for famciclovir/penciclovir, but the abstract contains no quantitative parameter values (CL, V, etc.). |
+
+<sub>queue written 2026-12-08 04:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +93,7 @@ Famciclovir is a nucleoside analogue antiviral used to treat herpes zoster and g
 | popPK | Fumian_2018 | irrelevant | 0 | 0 | Famciclovir was tested only for in-vitro antiviral activity, with no pharmacokinetic disposition parameters reported. |
 | popPK | Kim_2007 | irrelevant | 0 | 0 | The paper reports the synthesis and in vitro antiviral activity of nucleoside analogues, containing no pharmacokinetic data for famciclovir. |
 | PGx | Kim_2007 | not_relevant | 0 | 0 | The paper focuses on the synthesis of novel nucleoside derivatives and their antiviral activity against viruses, containing no information regarding famciclovir or pharmacogenomics. |
+| popPK | Looby_2009_PAGE | relevant | 8 | 1 | The paper describes a population PK study for famciclovir/penciclovir, but the abstract contains no quantitative parameter values (CL, V, etc.). |
 | PGx | Ogungbenro_2009 | not_relevant | 0 | 0 | The paper reports a population PK model using demographic (age, weight) and physiological (creatinine clearance) covariates, but does not report any pharmacogenomic effects (gene variants/genotypes) on PK parameters. |
 | popPK | Ramesh_2025 | irrelevant | 0 | 0 | The paper models the progression of autosomal dominant tubulointerstitial kidney disease (eGFR decline) and does not involve famciclovir or any pharmacokinetic parameters. |
 | PGx | Ramesh_2025 | not_relevant | 0 | 0 | The paper analyzes the progression of kidney disease (eGFR decline) in patients with genetic mutations (ADTKD), but it does not involve the drug famciclovir or report a pharmacogenomic effect on its pharmacokinetics or pharmacodynamics. |

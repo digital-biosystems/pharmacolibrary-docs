@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G04C&quot;,&quot;href&quot;:&quot;atc/G04C.md&quot;},{&quot;label&quot;:&quot;tamsulosin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamsulosin_Tsuda2010_reference&quot;,&quot;label&quot;:&quot;Tsuda_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamsulosin_Tsuda2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tsuda_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tamsulosin_Tsuda2010_reference&quot;,&quot;label&quot;:&quot;Tsuda_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # tamsulosin
 
@@ -25,16 +25,47 @@ Tamsulosin is an alpha-adrenoreceptor antagonist used to treat symptomatic benig
 
 ## Start here
 
-> **Tsuda_2010_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> paediatric patients with neuropathic and non-neuropathic bladder. [Run it in the simulator](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference.md?tab=Simulation) · [record](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference.md)
+> **Tsuda_2010_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Paediatric patients with neuropathic (n = 144) and non-neuropathic (n = 45) bladder (Tsuda 2010 Table 2 step 2). Trial 1 non-neurogenic; Trials 2 and 3 neurogenic., n = 189. [Run it in the simulator](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tsuda_2010 · CL/F</text><circle cx="315.3" cy="30.0" r="4" fill="#66bb6a"><title>Tsuda_2010 · CL/F: 2.28 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tsuda_2010 · CL/F</text><circle cx="315.3" cy="46.0" r="4" fill="#ef6c00"><title>Tsuda_2010 · CL/F: 2.28 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tsuda_2010 · V/F</text><circle cx="390.9" cy="30.0" r="4" fill="#ef6c00"><title>Tsuda_2010 · V/F: 37.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tsuda_2010 · V1/F</text><circle cx="390.9" cy="46.0" r="4" fill="#66bb6a"><title>Tsuda_2010 · V1/F: 37.5 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Tsuda_2010_reference](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Tsuda Y et al., Population pharmacokinetics of tamsulos…, British journal of clinical… (2010) | [10.1111/j.1365-2125.2010.03662.x](https://doi.org/10.1111/j.1365-2125.2010.03662.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Tsuda_2010_nlmixr2lib](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 4 | Tsuda Y et al., Population pharmacokinetics of tamsulos…, British journal of clinical… (2010) | [10.1111/j.1365-2125.2010.03662.x](https://doi.org/10.1111/j.1365-2125.2010.03662.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ reference](drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nikolic_2024_reference](drugs/drug_tamsulosin/Tamsulosin_Nikolic2024_reference.md) | — | 1-compartment (no model) | 0 | Nikolic VN et al., Population pharmacokinetics of tamsulos…, World journal of urology (2024) | [10.1007/s00345-024-05115-w](https://doi.org/10.1007/s00345-024-05115-w) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Prins_2009_PAGE_2_IPSS](drugs/drug_tamsulosin/pd_Prins_2009_PAGE_2_IPSS.md) | International Prostate Symptom Score ← tamsulosin · inhibition effect | — | N.H. Prins et al., Comparison of a maximum likelihood vers…, PAGE (2009) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Roh_2012_PAGE_urination_frequency](drugs/drug_tamsulosin/pd_Roh_2012_PAGE_urination_frequency.md) | urination frequency ← tamsulosin · disease-progression model | — | Hyerang Roh et al., Quantitative assessment of drug respons…, PAGE (2012) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Roh_2014_PAGE_FBC](drugs/drug_tamsulosin/pd_Roh_2014_PAGE_FBC.md) | average urine volume per void ← tamsulosin · categorical (graded) response model | — | Hyerang Roh et al., Characterization of Nocturia Patient’s…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Roh_2014_PAGE_FREQ](drugs/drug_tamsulosin/pd_Roh_2014_PAGE_FREQ.md) | urination frequency ← tamsulosin · categorical (graded) response model | — | Hyerang Roh et al., Characterization of Nocturia Patient’s…, PAGE (2014) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tamsulosin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ORM1` unknown | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA1D (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +79,13 @@ Tamsulosin is an alpha-adrenoreceptor antagonist used to treat symptomatic benig
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 17:08 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 3,006/32 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-08 04:49 | 0:09 | 2/1/0 | 4/0/0 | 0/0/0 | 5,104/1,367 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Furosemide_Hornik2025_reference",
  "molar_masses": {
-  "central.C": 0.33074400000000004
+  "C_central": 0.33074400000000004
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -49,10 +49,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 2829.799690052754
+  "C_central": 2829.799690052754
  },
  "reference_peaks": {
-  "central.C": 0.00207728349641215
+  "C_central": 0.00207728349641215
  },
  "stop_time": 86400.0,
  "template": "PK_2C_enteral",

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Acetaminophen clearance and central volume of distribution lacked explicit values, so the model relied on generic placeholder defaults and was not shipped.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Langeskov2022_reference" status="model_quarantined" stale="false" population="healthy obese male and female subjects" measured-compound="Acetaminophen" parameterization="apparent" topology="2C"></div>
 
@@ -56,13 +56,13 @@ Langeskov EK, Kristensen K. Population pharmacokinetic of paracetamol and atorva
 
 ### Reviewer guidance
 
-**Acetaminophen clearance and central volume of distribution lacked explicit values, so the model relied on generic placeholder defaults and was not shipped.**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.**
 
-The record lists apparent parameters like CL/F (25.9 L/h) and V1/F (48.5 L) but the fundamental clearance and volume terms remain unassigned. Consequently, the model depends on library placeholders for critical structural parameters rather than providing fitted values. This lack of explicit estimation for core parameters resulted in the model being held back from publication. Extracted — acetaminophen: kabs 9.4 h−1, V1/F 48.5 L, CL/F 25.9 L/h, V2/F 55.4 L, Q/F 199 L/h, tlag 0.16 h.
+Extracted — acetaminophen: kabs 9.4 h−1, V1/F 48.5 L, CL/F 25.9 L/h, V2/F 55.4 L, Q/F 199 L/h, tlag 0.16 h.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -142,7 +142,7 @@ _All readers agree on the compared fields of this record._
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; not_a_result: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (16 of 16 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 
 <details class="legend">

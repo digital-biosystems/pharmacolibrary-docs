@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;mogamulizumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mogamulizumab_Mukai2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mukai_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mogamulizumab/Mogamulizumab_Mukai2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # mogamulizumab
 
@@ -13,9 +14,26 @@ Mogamulizumab is a monoclonal antibody antineoplastic agent used to treat condit
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q6890447](https://www.wikidata.org/wiki/Q6890447), [Wikipedia](https://en.wikipedia.org/wiki/Mogamulizumab?oldid=1292965800) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Mukai_2020_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Relapsed/refractory or previously untreated adult T-cell lymphoma (ATL, 29.1%) or cutaneous T-cell lymphoma (CTCL, 70.9%). ATL subtypes: acute (56.6%), lymphoma (28.7%), chronic (14.7%). CTCL subtypes: mycosis fungoides (54.9%), Sézary syndrome (45.1%)., n = 444. [Run it in the simulator](drugs/drug_mogamulizumab/Mogamulizumab_Mukai2020_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_mogamulizumab/Mogamulizumab_Mukai2020_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Mukai_2020_nlmixr2lib](drugs/drug_mogamulizumab/Mogamulizumab_Mukai2020_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Mukai M et al., Population Pharmacokinetic Modeling of…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1564](https://doi.org/10.1002/jcph.1564) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mogamulizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CCR4 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +47,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:09 | 0:29 | 0/0/0 | 0/0/0 | 0/0/0 | 7,825/237 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-10-07 17:09 | 0:29 | 1/0/0 | 0/0/0 | 0/0/0 | 7,825/237 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -61,4 +79,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmogamulizumab%5D&amp;body=Drug%3A%20mogamulizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mogamulizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-10-07 17:09 UTC</sub>

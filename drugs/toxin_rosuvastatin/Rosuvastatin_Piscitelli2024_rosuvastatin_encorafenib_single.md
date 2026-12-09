@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The record was held back because rosuvastatin's absorption rate constant is recorded as 2.09 h⁻¹, which is the midpoint of a range rather than a precise fitted estimate.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Rosuvastatin" model-id="Rosuvastatin_Piscitelli2024_rosuvastatin_encorafenib_single" status="needs_review" stale="false" population="evaluable PK population (N=12)" measured-compound="Rosuvastatin" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,11 +54,11 @@ Piscitelli J, Reddy MB, Wollenberg L, Del Frari L, Gong J, Wood L et al. Clinica
 
 ### Reviewer guidance
 
-**The record was held back because rosuvastatin's absorption rate constant is recorded as 2.09 h⁻¹, which is the midpoint of a range rather than a precise fitted estimate.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The paper reported the absorption rate constant for rosuvastatin as a range, and the model builder substituted the midpoint value of 2.09 h⁻¹ for this parameter. Using an averaged value from a summary interval instead of a specific parameter estimate reduces the precision of the pharmacokinetic model. The record remains under review because this substitution does not reflect the full uncertainty or the specific fitted value from the original analysis. Extracted — rosuvastatin: t1/2z 2.5 h, CL 3.97 L/h, V 24.7 L, kabs 2.09 h−1.
+Extracted — rosuvastatin: t1/2z 2.5 h, CL 3.97 L/h, V 24.7 L, kabs 2.09 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

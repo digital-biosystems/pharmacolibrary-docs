@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "Efzofitimod_Walker2023_nlmixr2lib",
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.9444444444444445e-08,
+  "F": 1.0,
+  "VdPerKg": 5.628571428571428e-05,
+  "Vdp2PerKg": 0.00010614285714285714,
+  "VdpPerKg": 4.714285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.777777777777778e-08,
+  "k13": 1.388888888888889e-08,
+  "k21": 2.777777777777778e-08,
+  "k31": 1.388888888888889e-08,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662019
+ },
+ "reference_peaks": {
+  "C_central": 0.002526307628679391
+ },
+ "stop_time": 777600.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

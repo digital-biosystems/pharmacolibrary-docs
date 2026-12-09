@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
 
-> Second reader disputes the record's bioavailability parameter mapping.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Chlorpheniramine" model-id="Chlorpheniramine_AlasPineda2025_human" status="needs_review" stale="false" population="humans and animal models (rats, rabbits, horses, dogs, humans)" measured-compound="Chlorpheniramine maleate" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,13 +59,13 @@ Alas-Pineda C, Pavón-Varela DJ, Gaitán-Zambrano K, Ferrer G. Relevant pharmaco
 
 ### Reviewer guidance
 
-**Second reader disputes the record's bioavailability parameter mapping.**
+**cross_check_disputed; x1_cross_check.**
 
-The second reader disagreed on the parameter identity for the value 57.85% labeled as relative bioavailability. The original record identified this field as Frel, while the second reader assigned it to AUC. This discrepancy means the record is held for review due to the conflicting classification of this specific pharmacokinetic value. Extracted — chlorpheniramine: Cmax 5.73 ng/mL, tmax 2.17 h, Frel 57.9 %, V 10.8 L/kg, t1/2z 2.6 h.
+Extracted — chlorpheniramine: Cmax 5.73 ng/mL, tmax 2.17 h, Frel 57.9 %, V 10.8 L/kg, t1/2z 2.6 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc (ng-h/ml) or f].parameter_id`: this record has Q87, the second reading Q40. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

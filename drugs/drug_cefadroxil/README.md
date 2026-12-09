@@ -20,16 +20,32 @@ Cefadroxil is a first-generation cephalosporin antibiotic used to treat various 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cefadroxil | parent | 363.388 | C16H17N3O5S | DrugBank | [47965](https://pubchem.ncbi.nlm.nih.gov/compound/47965) | Mariño_1981, Wilson_1985, Xie_2016 |
+| cefadroxil | parent | 363.388 | C16H17N3O5S | DrugBank | [47965](https://pubchem.ncbi.nlm.nih.gov/compound/47965) | Mariño_1981, Saleh_2023, Tan_2021, Wilson_1985, Xie_2016 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Mariño_1981_reference](drugs/drug_cefadroxil/Cefadroxil_Mario1981_reference.md) | — | 1-compartment (no model) | 1 | Mariño EL et al., The pharmacokinetics of cefadroxil asso…, International journal of cl… (1981) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_ecf, brain_cell_…</sub> | [Saleh_2023_nlmixr2lib_mouse_pbpk](drugs/drug_cefadroxil/Cefadroxil_Saleh2023_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 | Saleh (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states venous, lung, arterial, adipose, muscl…</sub> | [Tan_2021_nlmixr2lib_human_pbpk](drugs/drug_cefadroxil/Cefadroxil_Tan2021_nlmixr2lib_human_pbpk.md) | — | nonlinear / manual (no model) | 0 | Tan (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states venous, lung, arterial, adipose, muscl…</sub> | [↳ nlmixr2lib_mouse_pbpk](drugs/drug_cefadroxil/Cefadroxil_Tan2021_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states venous, lung, arterial, adipose, muscl…</sub> | [↳ nlmixr2lib_rat_pbpk](drugs/drug_cefadroxil/Cefadroxil_Tan2021_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Haynes_2024_reference](drugs/drug_cefadroxil/Cefadroxil_Haynes2024_reference.md) | — | 1-compartment (no model) | 0 | Haynes AS et al., Cefadroxil and cephalexin pharmacokinet…, Antimicrobial agents and ch… (2024) | [10.1128/aac.00182-24](https://doi.org/10.1128/aac.00182-24) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Wilson_1985_reference](drugs/drug_cefadroxil/Cefadroxil_Wilson1985_reference.md) | — | 1-compartment (no model) | 4 | Wilson WD et al., Cefadroxil in the horse: pharmacokineti…, Journal of veterinary pharm… (1985) | [10.1111/j.1365-2885.1985.tb00953.x](https://doi.org/10.1111/j.1365-2885.1985.tb00953.x) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Xie_2016_reference](drugs/drug_cefadroxil/Cefadroxil_Xie2016_reference.md) | — | 1-compartment (no model) | 1 | Xie Y et al., Population pharmacokinetic modeling of…, Xenobiotica; the fate of fo… (2016) | [10.3109/00498254.2015.1080881](https://doi.org/10.3109/00498254.2015.1080881) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cefadroxil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC15A1` inhibitor/substrate, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC15A2` inhibitor, `SLC22A5` inhibitor, `SLC22A6` inhibitor, `SLC22A8` inhibitor | DrugBank actor |
+| excretion | mammary gland | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | placenta | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -43,13 +59,13 @@ Cefadroxil is a first-generation cephalosporin antibiotic used to treat various 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:32 | 0:02 | 1/3/0 | 0/0/0 | 0/0/0 | 2,343/154 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-08 05:13 | 0:00 | 5/3/0 | 0/0/0 | 0/0/0 | 1,168/69 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 13 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -58,9 +74,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Xie_2013_ACoP.pdf` | Yehua Xie et al., Semi-Mechanistic Population Pharmacokin… (2013) | popPK | 9 |  |  | Reports a population PK model for cefadroxil in mice with specific transport parameter values (Vmax, Km), but standard disposition parameters like clearance (CL) and volume (V) are referenced in tables or figures not included in the text. |
+| `Sutaria_2018_ACoP.pdf` | Dhruvitkumar S. Sutaria et al., Comparable Population Pharmacokinetics… (2018) | popPK | 10 |  |  | Study reports population PK parameters for cefadroxil in humans, but specific numeric values for clearance, volume, and rates are not explicitly listed in the abstract text provided. |
 
-<sub>queue written 2026-12-07 16:32 UTC</sub>
+<sub>queue written 2026-12-08 05:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -73,6 +89,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Mariño_1982 | relevant | 9 | 0 | The study is a PK study for cefadroxil in humans, but no numeric parameter values are provided in the evidence. |
 | popPK | Pachiappan_2005 | irrelevant | 0 | 0 | The paper is a study on the neurotoxic effects of candoxin (a snake venom toxin) on glial cells and involves no pharmacokinetic analysis of cefadroxil. |
 | popPK | Ryder_2026 | irrelevant | 4 | 2 | The paper is a narrative review and simulation study that cites previous PK data but does not report original quantitative PK parameters (CL, Vd, ka) for cefadroxil; specific values are referenced in external studies or figures not provided in the evidence. |
+| popPK | Sutaria_2018_ACoP | relevant | 10 | 4 | Study reports population PK parameters for cefadroxil in humans, but specific numeric values for clearance, volume, and rates are not explicitly listed in the abstract text provided. |
 | popPK | Voulgarelis_2022 | irrelevant | 0 | 0 | The study focuses on tumour growth models for xenografts and does not involve cefadroxil or its pharmacokinetics. |
 | popPK | Xie_2013_ACoP | relevant | 9 | 4 | Reports a population PK model for cefadroxil in mice with specific transport parameter values (Vmax, Km), but standard disposition parameters like clearance (CL) and volume (V) are referenced in tables or figures not included in the text. |
 

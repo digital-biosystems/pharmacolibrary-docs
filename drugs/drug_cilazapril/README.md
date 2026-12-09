@@ -21,7 +21,7 @@ Cilazapril is an ACE inhibitor used to treat arterial hypertension and congestiv
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cilazapril | parent | 417.499 | C22H31N3O5 | DrugBank | [56330](https://pubchem.ncbi.nlm.nih.gov/compound/56330) | Anderson_1996, Francis_1987, Meredith_1989, Williams_1989, Williams_1990 |
+| cilazapril | parent | 417.499 | C22H31N3O5 | DrugBank | [56330](https://pubchem.ncbi.nlm.nih.gov/compound/56330) | Anderson_1996, Francis_1987, Luo_2024, Meredith_1989, Williams_1989, Williams_1990 |
 | cilazaprilat | metabolite | 389.452 | C20H27N3O5 | PubChem | [64766](https://pubchem.ncbi.nlm.nih.gov/compound/64766) | Anderson_1996, Francis_1987, Meredith_1989, Williams_1989, Williams_1990 |
 
 ## Start here
@@ -42,6 +42,7 @@ Cilazapril is an ACE inhibitor used to treat arterial hypertension and congestiv
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Ding_2000_reference](drugs/drug_cilazapril/Cilazapril_Ding2000_reference.md) | — | 1-compartment (no model) | 2 | Ding PY et al., Does Chinese ethnicity affect the pharm…, Journal of human hypertensi… (2000) | [10.1038/sj.jhh.1000856](https://doi.org/10.1038/sj.jhh.1000856) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Francis_1987_reference](drugs/drug_cilazapril/Cilazapril_Francis1987_reference.md) | — | 1-compartment (no model) | 5 | Francis RJ et al., Pharmacokinetics of the converting enzy…, Journal of cardiovascular p… (1987) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, wal…</sub> | [Luo_2024_nlmixr2lib_pbpk](drugs/drug_cilazapril/Cilazapril_Luo2024_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Luo X et al., Simultaneously Predicting the Pharmacok…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020234](https://doi.org/10.3390/pharmaceutics16020234) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_derived_parameters</sub> | [Meredith_1989_reference](drugs/drug_cilazapril/Cilazapril_Meredith1989_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Meredith PA et al., The pharmacokinetics and angiotensin co…, British journal of clinical… (1989) | [10.1111/j.1365-2125.1989.tb03490.x](https://doi.org/10.1111/j.1365-2125.1989.tb03490.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Song_2002_reference](drugs/drug_cilazapril/Cilazapril_Song2002_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Song JC et al., Clinical pharmacokinetics and selective…, Clinical pharmacokinetics (2002) | [10.2165/00003088-200241030-00005](https://doi.org/10.2165/00003088-200241030-00005) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q91, Q22 — no SI value to build from</sub> | [Williams_1989_after_cilazapril_mean](drugs/drug_cilazapril/Cilazapril_Williams1989_after_cilazapril_mean.md) | — | general linear (no model) | 10 | Williams PE et al., The pharmacokinetics and bioavailabilit…, British journal of clinical… (1989) | [10.1111/j.1365-2125.1989.tb03480.x](https://doi.org/10.1111/j.1365-2125.1989.tb03480.x) |
@@ -67,6 +68,21 @@ Cilazapril is an ACE inhibitor used to treat arterial hypertension and congestiv
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Louis_1992_ACE](drugs/drug_cilazapril/pd_Louis_1992_ACE.md) | plasma ACE activity ← cilazaprilat · direct sigmoid Emax (Hill) effect | — | Louis WJ et al., Comparison of the pharmacokinetics and…, Clinical and experimental p… (1992) | [10.1111/j.1440-1681.1992.tb02811.x](https://doi.org/10.1111/j.1440-1681.1992.tb02811.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Meredith_1989_ACE](drugs/drug_cilazapril/pd_Meredith_1989_ACE.md) | plasma ACE inhibition ← cilazaprilat · target-mediated drug disposition | — | Meredith PA et al., The pharmacokinetics and angiotensin co…, British journal of clinical… (1989) | [10.1111/j.1365-2125.1989.tb03490.x](https://doi.org/10.1111/j.1365-2125.1989.tb03490.x) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cilazapril).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `SLC15A1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor, `SLC15A2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACE (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -79,13 +95,13 @@ Cilazapril is an ACE inhibitor used to treat arterial hypertension and congestiv
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 11:53 | 40:41 | 10/3/0 | 8/0/0 | 0/0/0 | 1,208,694/154,803 | einfracz / qwen3.8-27b | 45 | 33/7 | 13/32 | 0 |
+| 2026-11-20 11:53 | 40:41 | 11/3/0 | 8/0/0 | 0/0/0 | 1,208,694/154,803 | einfracz / qwen3.8-27b | 45 | 33/7 | 13/32 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 107 matched, 85 returned
 - **screened:** 20  ·  **relevant:** 19
-- **records:** 13  ·  extracted 0  ·  needs review 10  ·  rejected 3  ·  stale 0
+- **records:** 14  ·  extracted 0  ·  needs review 11  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

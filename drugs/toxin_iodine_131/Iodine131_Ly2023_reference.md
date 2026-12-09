@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Iodine-131&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/&quot;},{&quot;label&quot;:&quot;Ly_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iodine131_Kelly2017_reference&quot;,&quot;label&quot;:&quot;Kelly_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Kelly2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ly2023_reference&quot;,&quot;label&quot;:&quot;Ly_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ly2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_24_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_24_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_24_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_48_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_48_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_48_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_72_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_72_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_72_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2010_reference&quot;,&quot;label&quot;:&quot;Ravichandran_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iodine131_Kelly2017_reference&quot;,&quot;label&quot;:&quot;Kelly_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Kelly2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_72_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_72_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_72_h.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ly2023_reference&quot;,&quot;label&quot;:&quot;Ly_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ly2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Iodine131_Ravichandran2010_reference&quot;,&quot;label&quot;:&quot;Ravichandran_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_24_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_24_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_24_h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iodine131_Ravichandran2014_0_and_48_h&quot;,&quot;label&quot;:&quot;Ravichandran_2014_0_and_48_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_iodine_131/Iodine131_Ravichandran2014_0_and_48_h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Iodine-131 — `Iodine131_Ly2023_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Iodine-131" model-id="Iodine131_Ly2023_reference" status="simulated" stale="false" population="" measured-compound="iodine_131" parameterization="apparent" topology="1C"></div>
+> param_derived: model built from the paper's reported values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="Iodine-131" model-id="Iodine131_Ly2023_reference" status="needs_review" stale="false" population="" measured-compound="iodine_131" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Exposure-Response Analysis for the Phase 3 COSMIC-311 Trial of Cabozantinib for Radioiodine-Refractory Differentiated Thyroid Cancer. Clinical pharmacokinetics 62(4):587–598 (2023).
@@ -27,6 +29,8 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 <figure class="pk-models-diagram"><img src="drugs/toxin_iodine_131/Iodine131_Ly2023_reference/Iodine131_Ly2023_reference.svg" alt="Iodine131_Ly2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_iodine_131 v1_f_iodine_131 kabs_iodine_131"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +53,11 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**param_derived: model built from the paper's reported values, not a model the paper fitted.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — iodine 131: CL/F 2.05 L/h, V1/F 98.8 L, kabs 3.39 h−1.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -104,6 +110,7 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 | T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

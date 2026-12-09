@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 100 mg parenteral (J02AX05)",
+ "model_id": "Micafungin_Gastine2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 1.270274
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.333333333333334e-07,
+  "F": 1.0,
+  "MM": 1.270274,
+  "VdPerKg": 0.00016014857142857144,
+  "VdpPerKg": 0.00019714285714285716,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.000000000000001e-06,
+  "k21": 4.000000000000001e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662037
+ },
+ "reference_peaks": {
+  "C_central": 0.007988153459742834
+ },
+ "stop_time": 90000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record is rejected because Fenofibric acid units imply invalid squared mass dimensions, and the system cannot convert these microgram-based units to SI values.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μ g/mL ([mass] ** 2 / [length] ** 3) vs [mass] / [length] ** 3; Q88 unit μ g∙hr./mL ([mass] ** 2 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Fenofibrate" model-id="Fenofibrate_Back2018_group_3" status="rejected" stale="false" population="healthy volunteers" measured-compound="Fenofibric acid" parameterization="apparent" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 
 ### Reviewer guidance
 
-**The record is rejected because Fenofibric acid units imply invalid squared mass dimensions, and the system cannot convert these microgram-based units to SI values.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit μ g/mL ([mass] ** 2 / [length] ** 3) vs [mass] / [length] ** 3; Q88 unit μ g∙hr./mL ([mass] ** 2 * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-Cmax and AUC for Fenofibric acid are reported in μg/mL and μg·hr./mL, which introduce an erroneous squared mass dimension. Furthermore, these specific microgram-based units cannot be translated into standard international units for the model. Extracted — fenofibrate: Cmax 4.83 μ g/mL, AUC 484 μ g∙hr./mL, V1/F 12.9 L, kel 0.27 h− 1, tlag 8 hours.
+A reported unit could not be converted (Cmax and AUC), so that value has no SI equivalent. Extracted — fenofibrate: Cmax 4.83 μ g/mL, AUC 484 μ g∙hr./mL, V1/F 12.9 L, kel 0.27 h− 1, tlag 8 hours.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

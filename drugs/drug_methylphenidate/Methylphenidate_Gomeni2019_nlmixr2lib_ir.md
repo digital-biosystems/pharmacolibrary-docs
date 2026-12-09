@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06B&quot;,&quot;href&quot;:&quot;atc/N06B.md&quot;},{&quot;label&quot;:&quot;methylphenidate&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/&quot;},{&quot;label&quot;:&quot;Gomeni_2019 \u00b7 nlmixr2lib_ir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methylphenidate_Giorgi2010_reference&quot;,&quot;label&quot;:&quot;Giorgi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/Methylphenidate_Giorgi2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylphenidate_Gomeni2019_nlmixr2lib_ir&quot;,&quot;label&quot;:&quot;Gomeni_2019_nlmixr2lib_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/Methylphenidate_Gomeni2019_nlmixr2lib_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Teuscher_2018_SKAMP_CS&quot;,&quot;label&quot;:&quot;Teuscher_2018 \u00b7 SKAMP-CS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/pd_Teuscher_2018_SKAMP_CS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methylphenidate_Gomeni2019_nlmixr2lib_ir&quot;,&quot;label&quot;:&quot;Gomeni_2019_nlmixr2lib_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/Methylphenidate_Gomeni2019_nlmixr2lib_ir.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methylphenidate_Giorgi2010_reference&quot;,&quot;label&quot;:&quot;Giorgi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/Methylphenidate_Giorgi2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Teuscher_2018_SKAMP_CS&quot;,&quot;label&quot;:&quot;Teuscher_2018 \u00b7 SKAMP-CS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_methylphenidate/pd_Teuscher_2018_SKAMP_CS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # methylphenidate — `Methylphenidate_Gomeni2019_nlmixr2lib_ir`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
-> T6_deviations.
-
-<div class="pk-model-meta" hidden drug="methylphenidate" model-id="Methylphenidate_Gomeni2019_nlmixr2lib_ir" status="needs_review" stale="false" population="" measured-compound="methylphenidate" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="methylphenidate" model-id="Methylphenidate_Gomeni2019_nlmixr2lib_ir" status="curated_candidate" stale="false" population="" measured-compound="methylphenidate" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 not matched (stem Gomeni_2019)
@@ -32,8 +30,6 @@ not matched (stem Gomeni_2019)
 <figure class="pk-models-diagram"><img src="drugs/drug_methylphenidate/Methylphenidate_Gomeni2019_nlmixr2lib_ir/Methylphenidate_Gomeni2019_nlmixr2lib_ir.svg" alt="Methylphenidate_Gomeni2019_nlmixr2lib_ir diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
 <div class="pk-prov-rows" hidden data-keys="cl_f_methylphenidate v1_f_methylphenidate kabs_methylphenidate tlag_methylphenidate"></div>
 
 | label | parameter | value | unit |
@@ -47,7 +43,7 @@ not matched (stem Gomeni_2019)
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,11 +53,9 @@ not matched (stem Gomeni_2019)
 
 ### Reviewer guidance
 
-**T6_deviations.**
+**Reproduces paper: every check that could be run on this record passed.**
 
-Extracted — methylphenidate: CL/F 305 L/h, V1/F 1.2e+03 L, kabs 2.39 1/h, tlag 0.63 h.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -113,7 +107,7 @@ Extracted — methylphenidate: CL/F 305 L/h, V1/F 1.2e+03 L, kabs 2.39 1/h, tlag
 | T3_output_variable |  | pass | C_central (measured=methylphenidate) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | apparent_assumption: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_nlmixr2lib_auc | reference | pass | 0.09814 | 0.09812 | 0.9998 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 30 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 0.01913 | 0.01914 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 30 mg and pulse), over the Modelica run |

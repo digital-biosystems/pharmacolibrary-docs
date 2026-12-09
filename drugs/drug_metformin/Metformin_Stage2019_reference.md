@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T3_topology_template; x1_cross_check.
+> T3_topology_template; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="metformin" model-id="Metformin_Stage2019_reference" status="needs_review" stale="false" population="healthy subjects" measured-compound="metformin" parameterization="mechanistic" topology="2C"></div>
 
@@ -61,7 +61,7 @@ Stage TB, Wellhagen G, Christensen MMH, Guiastrennec B, Brøsen K, Kjellsson MC.
 
 ### Reviewer guidance
 
-**T3_topology_template; x1_cross_check.**
+**T3_topology_template; t6_deviations (+1 more).**
 
 Extracted — metformin: CL 25.5 L/h, V1 38.5 L, Q 8.92 L/h, V2 347 L, Q2 14.8 L/h, V3 12.1 L, MTT 0.272 h, kabs 0.322 h-1, … (+1).
 
@@ -181,7 +181,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | C_central (measured=metformin) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | topology_from_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.84 (21 of 25 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.84 | cross-check contradicted by a second reader: verdict disputed; agreement 0.84 (21 of 25 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 0 | 0.1252 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1 | 0.1252 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
@@ -208,11 +208,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_metformin/Metformin_Stage2019_reference/Metformin_Stage2019_reference_matlab_simbio.zip" download>Metformin_Stage2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_metformin/Metformin_Stage2019_reference/Metformin_Stage2019_reference_sbml.zip" download>Metformin_Stage2019_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_metformin/Metformin_Stage2019_reference/Metformin_Stage2019_reference_cellml.zip" download>Metformin_Stage2019_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_metformin/Metformin_Stage2019_reference/Metformin_Stage2019_reference_nlmixr2.zip" download>Metformin_Stage2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_metformin/Metformin_Stage2019_reference/Metformin_Stage2019_reference_nlmixr2.zip" download>Metformin_Stage2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

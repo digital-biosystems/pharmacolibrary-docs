@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Methyldopa_Skerjanec1995_reference",
  "molar_masses": {
-  "central.C": 0.21121700000000002
+  "C_central": 0.21121700000000002
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 4.4666666666666665e-06,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 2085.686758591774
+  "C_central": 2085.686758591774
  },
  "reference_peaks": {
-  "central.C": 0.002341945082149138
+  "C_central": 0.002341945082149138
  },
  "review_status": "needs_review",
  "stop_time": 86400.0,

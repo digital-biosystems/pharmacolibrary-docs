@@ -20,7 +20,7 @@ Valaciclovir is an antiviral nucleoside analogue used to treat herpes simplex an
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| valaciclovir | parent | 324.336 | C13H20N6O4 | DrugBank | [60773](https://pubchem.ncbi.nlm.nih.gov/compound/60773) | Kably_2025, Zeng_2009 |
+| valaciclovir | parent | 324.336 | C13H20N6O4 | DrugBank | [60773](https://pubchem.ncbi.nlm.nih.gov/compound/60773) | Kably_2025, Sun_2025, Zeng_2009 |
 | 9-carboxymethoxymethylguanine | metabolite | 239.191 | C8H9N5O4 | PubChem | [135508007](https://pubchem.ncbi.nlm.nih.gov/compound/135508007) | Kably_2025 |
 | aciclovir | metabolite | 225.208 | C8H11N5O3 | PubChem | [135398513](https://pubchem.ncbi.nlm.nih.gov/compound/135398513) | Kably_2025 |
 | acyclovir | metabolite | 225.2 | — | the paper | — | Zeng_2009 |
@@ -29,8 +29,24 @@ Valaciclovir is an antiviral nucleoside analogue used to treat herpes simplex an
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_ecf, brain_cell_…</sub> | [Sun_2025_nlmixr2lib_acyclovir_pbpk](drugs/drug_valaciclovir/Valaciclovir_Sun2025_nlmixr2lib_acyclovir_pbpk.md) | — | nonlinear / manual (no model) | 0 | Sun (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kably_2025_reference](drugs/drug_valaciclovir/Valaciclovir_Kably2025_reference.md) | — | general linear (no model) | 3 | Kably B et al., Population pharmacokinetics of aciclovi…, The Journal of antimicrobia… (2025) | [10.1093/jac/dkaf070](https://doi.org/10.1093/jac/dkaf070) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zeng_2009_reference](drugs/drug_valaciclovir/Valaciclovir_Zeng2009_reference.md) | — | parent + metabolite (no model) | 0 | Zeng L et al., Population pharmacokinetics of acyclovi…, Antimicrobial agents and ch… (2009) | [10.1128/AAC.01138-08](https://doi.org/10.1128/AAC.01138-08) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=valaciclovir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | ileum | `SLC10A2` substrate | DrugBank actor |
+| absorption | small intestine | `SLC15A1` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC15A2` inhibitor/substrate, `SLC22A6` unknown, `SLC22A8` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: GUK1 (substrate), SLC6A14 (unknown), TK (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -44,14 +60,24 @@ Valaciclovir is an antiviral nucleoside analogue used to treat herpes simplex an
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 08:23 | 0:05 | 0/2/0 | 0/0/0 | 0/0/0 | 4,001/197 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 22:57 | 0:01 | 1/2/0 | 0/0/0 | 0/0/0 | 1,229/78 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Kechagia_2014_PAGE.pdf` | Irene-Ariadne Kechagia et al., A meta-analysis methodology to estimate…, PAGE (2014) | popPK | 8 |  |  | The paper describes a methodology applied to valaciclovir in a paediatric population and reports model bias/RMSE metrics, but the specific estimated population parameter values (means and IIV) are not provided in the text. |
+
+<sub>queue written 2026-12-07 22:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -66,6 +92,7 @@ Valaciclovir is an antiviral nucleoside analogue used to treat herpes simplex an
 | popPK | Hamilton_2020 | irrelevant | 0 | 0 | The paper is an in-vitro antiviral efficacy study using acyclovir (an analog of valaciclovir's active metabolite) and other drugs, but it does not report pharmacokinetic parameters or quantitative disposition data for valaciclovir. |
 | PGx | Hamilton_2020 | not_relevant | 0 | 0 | The study investigates antiviral efficacy in pregnancy models and does not contain pharmacogenomic or pharmacokinetic data for valaciclovir. |
 | PGx | Kably_2025 | not_relevant | 0 | 0 | The study investigates the impact of renal function (eGFR) and liver transplantation status on pharmacokinetics, but reports no data on genetic variants, genotypes, or phenotypes. |
+| popPK | Kechagia_2014_PAGE | relevant | 8 | 0 | The paper describes a methodology applied to valaciclovir in a paediatric population and reports model bias/RMSE metrics, but the specific estimated population parameter values (means and IIV) are not provided in the text. |
 | popPK | Neves_2010 | irrelevant | 2 | 1 | The study reports only non-compartmental bioequivalence metrics (Cmax, AUC, geometric means/ratios) without compartmental PK parameters (CL, V, ka) or numeric concentration-time data for extraction. |
 | PGx | Neves_2010 | not_relevant | 0 | 0 | The study assesses bioequivalence between tablet formulations in healthy volunteers and contains no data on gene variants or genotypes. |
 | PGx | Simon_2002 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of valaciclovir in children but does not assess the impact of genetic variants, genotypes, or phenotypes on PK/PD parameters. |

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Zolpidem&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/&quot;},{&quot;label&quot;:&quot;Kirkwood_2007 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zolpidem_Drover2000_reference&quot;,&quot;label&quot;:&quot;Drover_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Drover2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Feng2019_reference&quot;,&quot;label&quot;:&quot;Feng_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Feng2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Kim2026_reference&quot;,&quot;label&quot;:&quot;Kim_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Kim2026_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Pons1989_reference&quot;,&quot;label&quot;:&quot;Pons_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Pons1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Zhang2025_reference&quot;,&quot;label&quot;:&quot;Zhang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Zhang2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Cha2024_reference&quot;,&quot;label&quot;:&quot;Cha_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Cha2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Greenblatt1998_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Greenblatt1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Kirkwood2007_reference&quot;,&quot;label&quot;:&quot;Kirkwood_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Kirkwood2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zolpidem_Salv1995_reference&quot;,&quot;label&quot;:&quot;Salv\u00e0_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Salv1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zolpidem_Drover2000_reference&quot;,&quot;label&quot;:&quot;Drover_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Drover2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Kim2026_reference&quot;,&quot;label&quot;:&quot;Kim_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Kim2026_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Cha2024_reference&quot;,&quot;label&quot;:&quot;Cha_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Cha2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Feng2019_reference&quot;,&quot;label&quot;:&quot;Feng_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Feng2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Greenblatt1998_reference&quot;,&quot;label&quot;:&quot;Greenblatt_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Greenblatt1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Kirkwood2007_reference&quot;,&quot;label&quot;:&quot;Kirkwood_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Kirkwood2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zolpidem_Pons1989_reference&quot;,&quot;label&quot;:&quot;Pons_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Pons1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Salv1995_reference&quot;,&quot;label&quot;:&quot;Salv\u00e0_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Salv1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zolpidem_Zhang2025_reference&quot;,&quot;label&quot;:&quot;Zhang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_zolpidem/Zolpidem_Zhang2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0481); the model does not reproduce the paper's terminal half-life (paper 2.8, model 2.8).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0481); the model does not reproduce the paper's terminal half-life (paper 2.8, model 2.8) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Zolpidem" model-id="Zolpidem_Kirkwood2007_reference" status="needs_review" stale="false" population="adults and elderly patients with insomnia" measured-compound="Zolpidem" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,13 +53,13 @@ Kirkwood C, Neill J, Breden E. Zolpidem modified-release in insomnia. Neuropsych
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0481); the model does not reproduce the paper's terminal half-life (paper 2.8, model 2.8).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.0481); the model does not reproduce the paper's terminal half-life (paper 2.8, model 2.8) (+1 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — zolpidem: t1/2z 2.8 hours, V 63.6 L, kabs 5.41 1/h, tlag 0.394 h.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has Zolpidem modified-release, the second reading Zolpidem; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -143,18 +143,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable |  | pass | retainedFraction (measured=Zolpidem) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 30 | 0.9961 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_beta | reference | pass | 2.8 | 2.8 | 0.9999 | hours→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 1.62 | 2.8 | 1.728 | hours→SI vs simulated h |
-| T1_t_half_beta | reference | pass | 2.9 | 2.8 | 0.9654 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.2 | 2.8 | 1.273 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 9.9 | 2.8 | 0.2828 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | hours→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.8 | 2.8 | 0.9999 | reported 2.8 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 1.62 | 2.8 | 1.728 | reported 1.62 hours→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.9 | 2.8 | 0.9654 | reported 2.9 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 2.2 | 2.8 | 1.273 | reported 2.2 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 9.9 | 2.8 | 0.2828 | reported 9.9 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | reported 2.4 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 4 | 0.0481 | 0.012 | reported 4.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.0481 | 0.024 | reported 2.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -26,7 +26,8 @@ Vismodegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Lu_2015_reference](drugs/drug_vismodegib/Vismodegib_Lu2015_reference.md) | — | 1-compartment (no model) | 1 | Lu T et al., Semi-Mechanism-Based Population Pharmac…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.12039](https://doi.org/10.1002/psp4.12039) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates AAG</sub> | [Lu_2015_nlmixr2lib](drugs/drug_vismodegib/Vismodegib_Lu2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lu T et al., Semi-Mechanism-Based Population Pharmac…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.12039](https://doi.org/10.1002/psp4.12039) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ reference](drugs/drug_vismodegib/Vismodegib_Lu2015_reference.md) | — | 1-compartment (no model) | 1 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -34,7 +35,30 @@ Vismodegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2014_ACoP_3_dysgeusia_ageusia](drugs/drug_vismodegib/pd_Lu_2014_ACoP_3_dysgeusia_ageusia.md) | dysgeusia/ageusia ← vismodegib · delayed effect through an effect compartment | — | Tong Lu et al., Longitudinal Safety Modeling and Simula… (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2014_ACoP_3_muscle_spasm](drugs/drug_vismodegib/pd_Lu_2014_ACoP_3_muscle_spasm.md) | muscle spasm ← vismodegib · delayed effect through an effect compartment | — | Tong Lu et al., Longitudinal Safety Modeling and Simula… (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2014_PAGE_dysgeusia_ageusia](drugs/drug_vismodegib/pd_Lu_2014_PAGE_dysgeusia_ageusia.md) | dysgeusia/ageusia biomarker turnover ← vismodegib | — | Tong Lu et al., Longitudinal Safety Modeling and Simula…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2014_PAGE_muscle_spasm](drugs/drug_vismodegib/pd_Lu_2014_PAGE_muscle_spasm.md) | muscle spasm biomarker turnover ← vismodegib | — | Tong Lu et al., Longitudinal Safety Modeling and Simula…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Wong_2011_Gli1](drugs/drug_vismodegib/pd_Wong_2011_Gli1.md) | Gli1 ← vismodegib · direct Emax (saturable) effect | — | Wong H et al., Pharmacokinetic-pharmacodynamic analysi…, Clinical cancer research :… (2011) | [10.1158/1078-0432.CCR-11-0975](https://doi.org/10.1158/1078-0432.CCR-11-0975) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vismodegib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SMO (inhibitor), SMO (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,19 +72,20 @@ Vismodegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:19 | 0:12 | 0/1/0 | 3/0/0 | 0/0/0 | 5,205/1,442 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 22:59 | 0:12 | 1/1/0 | 5/0/0 | 0/0/0 | 6,712/1,914 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Lu_2014_PAGE | irrelevant | 1 | 0 | This is a pharmacodynamic/toxicodynamic modeling study focused on adverse events; the PK parameters used were predicted from a previous model not detailed here, and no new quantitative PK disposition parameters for vismodegib are reported. |
 | popPK | Spilker_2014_ACoP | irrelevant | 0 | 0 | The paper is a review of a methodology (Clinically Relevant Dose) and does not report original quantitative pharmacokinetic parameters for vismodegib, which is only used as a subject for simulation comparison. |
 | popPK | Wong_2011 | irrelevant | 3 | 0 | The paper describes a preclinical PK/PD study in mice but the provided evidence contains no quantitative disposition parameters (CL, V, etc.) for vismodegib. |
 | popPK | Yang_2020 | irrelevant | 0 | 0 | The paper is an in-vitro antiviral screening study reporting EC50 values for vismodegib, not a pharmacokinetic study. |

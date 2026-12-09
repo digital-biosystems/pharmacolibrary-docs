@@ -43,6 +43,18 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=betaxolol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2D6` metabolism/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -55,7 +67,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:55 | 4:11 | 0/0/0 | 3/0/0 | 0/0/5 | 127,446/6,421 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 7/6 | 4/6 | 0 |
+| 2026-12-08 04:07 | 0:01 | 0/0/0 | 3/0/0 | 0/0/5 | 1,581/83 | einfracz / qwen3.8-27b | 10 | 7/6 | 4/6 | 0 |
 
 ## Coverage
 
@@ -70,7 +82,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fayyaz_2021.pdf` | Fayyaz A et al., Ocular pharmacokinetics of atenolol, ti…, European journal of pharmac… (2021) | popPK | 8 | [10.1016/j.ejpb.2021.06.003](https://doi.org/10.1016/j.ejpb.2021.06.003) | [34139290](https://pubmed.ncbi.nlm.nih.gov/34139290) | The study reports ocular pharmacokinetics for betaxolol in rabbits, but specific quantitative disposition parameters (CL, V, t1/2) are not explicitly listed in the provided text, only relative AUC ratios. |
+| `Cheung_2009_PAGE.pdf` | S.Y. Amy Cheung et al., Development of a closed loop whole body…, PAGE (2009) | popPK | 5 |  |  | The study models betaxolol in rats using a PBPK framework, but the provided evidence only shows detailed partition coefficient data for S-acebutolol, not the specific quantitative disposition parameters (CL, V) for betaxolol. |
 | `Lieberman_1996.pdf` | Lieberman R et al., Role of pharmacokinetic-pharmacodynamic…, Therapeutic drug monitoring (1996) | pd | 5 | [10.1097/00007691-199608000-00019](https://doi.org/10.1097/00007691-199608000-00019) | [8857562](https://www.ncbi.nlm.nih.gov/pubmed/8857562) | metadata signals extractable PD data (PK-PD) |
 | `Hernando_2004.pdf` | Hernando MD et al., Analysis by liquid chromatography-elect…, Journal of chromatography. A (2004) | pd | 4 |  | [15387181](https://www.ncbi.nlm.nih.gov/pubmed/15387181) | metadata signals extractable PD data (EC50) |
 | `Klockow_1986.pdf` | Klockow M et al., Studies on the receptor profile of biso…, Arzneimittel-Forschung (1986) | pd | 4 |  | [2870719](https://www.ncbi.nlm.nih.gov/pubmed/2870719) | metadata signals extractable PD data (IC50) |
@@ -79,7 +91,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Zhang_1990.pdf` | Zhang L et al., Characterization of beta-adrenoreceptor…, The American journal of phy… (1990) | pd | 4 | [10.1152/ajpgi.1990.259.3.G436](https://doi.org/10.1152/ajpgi.1990.259.3.G436) | [1698037](https://www.ncbi.nlm.nih.gov/pubmed/1698037) | metadata signals extractable PD data (IC50) |
 | `Maideen_2021.pdf` | Maideen NMP et al., A Review on Pharmacokinetic and Pharmac…, Current drug metabolism (2021) | pgx | 7 | [10.2174/1389200222666210614112529](https://doi.org/10.2174/1389200222666210614112529) | [34182907](https://www.ncbi.nlm.nih.gov/pubmed/34182907) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-10-06 23:51 UTC</sub>
+<sub>queue written 2026-12-08 04:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -90,6 +102,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Beresford_1986 | not_relevant | 0 | 0 | The text is a narrative review of pharmacodynamic and pharmacokinetic properties, not a primary research article reporting population PD modeling or exposure-response analysis with estimated parameters. |
 | popPK | Bristow_1989 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of receptor pharmacology and does not report any pharmacokinetic parameters for betaxolol. |
 | PD | Bristow_1989 | not_relevant | 3 | 2 | The paper reports receptor binding constants (Ki) and qualitative changes in maximal stimulation in failing hearts, but does not provide a full concentration-effect curve or standard PD parameters (Emax, EC50) for betaxolol itself. |
+| popPK | Cheung_2009_PAGE | relevant | 5 | 2 | The study models betaxolol in rats using a PBPK framework, but the provided evidence only shows detailed partition coefficient data for S-acebutolol, not the specific quantitative disposition parameters (CL, V) for betaxolol. |
 | popPK | Chidlow_2000 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of betaxolol's interaction with sodium channels in rat synaptosomes and does not report any pharmacokinetic parameters. |
 | popPK | Crider_2002 | irrelevant | 0 | 0 | The study reports in vitro receptor binding affinities (Ki) and agonist potencies (EC50), not pharmacokinetic disposition parameters. |
 | popPK | Edwards_1989 | irrelevant | 0 | 0 | The study focuses on the effects of clenbuterol on amino acid levels, with betaxolol serving only as a beta-1 antagonist comparator to demonstrate receptor specificity, and no pharmacokinetic parameters for betaxolol are reported. |

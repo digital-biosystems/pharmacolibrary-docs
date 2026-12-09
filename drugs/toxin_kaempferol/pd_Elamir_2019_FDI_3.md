@@ -20,6 +20,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper models the Feeding Deterrence Index (FDI) of *R. dominica* as a function of *Kaempferol-3-O-rutinoside* concentration (mg/mL) using log-transformed dose-response models (Probit, Logit, etc.) but does not explicitly describe the underlying pharmacodynamic mechanism or provide standard potency parameters like IC50, EC50, or Imax; instead, it reports model coefficients a (-3.2103) and b (1.3660) without specifying their mechanistic interpretation.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Elamir_2019`
 - **model family:** `categorical`
 - **driver:** `conc_no_pk`

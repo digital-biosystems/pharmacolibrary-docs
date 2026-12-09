@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record rejected because methyleugenol lacks kinetic parameters and 1'-hydroxymethyleugenol's 3.47 molecular weight value is incompatible with its coded partition coefficient.
 
 <div class="pk-model-meta" hidden drug="Methyleugenol" model-id="Methyleugenol_Paini2021_estragole_source_14_15_20_24" status="rejected" stale="false" population="human" measured-compound="Methyleugenol" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -49,9 +49,13 @@ Paini A, Worth A, Kulkarni S, Ebbrell D, Madden J. Assessment of the predictive 
 
 ### Reviewer guidance
 
+**Record rejected because methyleugenol lacks kinetic parameters and 1'-hydroxymethyleugenol's 3.47 molecular weight value is incompatible with its coded partition coefficient.**
+
+The model contains no half-life, rate constant, volume, or clearance, making it an exposure-only record. The only extracted parameter is a 3.47 value for 1'-hydroxymethyleugenol, which is coded as molecular weight but flagged as a partition coefficient. The second reader disputes the metabolic topology, arguing that sulfation and glucuronidation derive directly from the parent rather than the hydroxyl intermediate. The record's structure exceeds the available model templates, preventing a standard PK build. Extracted — 1'-hydroxymethyleugenol: MW 3.47.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has methyleugenol → 1'-hydroxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-sulfooxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-glucuronidymethyleugenol (metabolism), the second reading methyleugenol → 1′-hydroxy-methyleugenol (phase i oxidation); methyleugenol → sulfooxy-methyleugenol (phase ii sulfation); methyleugenol → glucuronide-methyleugenol (phase ii glucuronidation) …; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

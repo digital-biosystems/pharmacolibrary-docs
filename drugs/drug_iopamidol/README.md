@@ -21,7 +21,7 @@ It is given by intravascular, intravenous, or intrathecal injection. Iopamidol i
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| iopamidol | parent | 777.085 | C17H22I3N3O8 | DrugBank | [65492](https://pubchem.ncbi.nlm.nih.gov/compound/65492) | Hooper_2025 |
+| iopamidol | parent | 777.085 | C17H22I3N3O8 | DrugBank | [65492](https://pubchem.ncbi.nlm.nih.gov/compound/65492) | Hooper_2025, Jiang_2019 |
 
 ## Start here
 
@@ -44,6 +44,7 @@ It is given by intravascular, intravenous, or intrathecal injection. Iopamidol i
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ final](drugs/drug_iopamidol/Iopamidol_Hooper2025_final.md) | ▶ model + simulator | 2-compartment, IV | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ stoch_approx](drugs/drug_iopamidol/Iopamidol_Hooper2025_stoch_approx.md) | — | 2-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ value](drugs/drug_iopamidol/Iopamidol_Hooper2025_value.md) | — | 2-compartment (no model) | 5 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states vp_kidney, kidney</sub> | [Jiang_2019_nlmixr2lib](drugs/drug_iopamidol/Iopamidol_Jiang2019_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jiang (2019) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,13 +58,13 @@ It is given by intravascular, intravenous, or intrathecal injection. Iopamidol i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:07 | 0:04 | 3/2/0 | 0/0/0 | 0/0/0 | 4,202/163 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-11-23 23:07 | 0:04 | 4/2/0 | 0/0/0 | 0/0/0 | 4,202/163 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 6  ·  extracted 1  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

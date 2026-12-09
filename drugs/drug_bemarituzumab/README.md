@@ -31,7 +31,9 @@ Bemarituzumab is a monoclonal antibody being investigated for use as an anticanc
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Xiang_2020_reference](drugs/drug_bemarituzumab/Bemarituzumab_Xiang2020_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Xiang H et al., Population pharmacokinetic analysis of…, Cancer chemotherapy and pha… (2020) | [10.1007/s00280-020-04139-4](https://doi.org/10.1007/s00280-020-04139-4) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Xiang_2021_reference](drugs/drug_bemarituzumab/Bemarituzumab_Xiang2021_reference.md) | — | 2-compartment (no model) | 4 | Xiang H et al., Covariate effects and population pharma…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-021-04333-y](https://doi.org/10.1007/s00280-021-04333-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [↳ nlmixr2lib](drugs/drug_bemarituzumab/Bemarituzumab_Xiang2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Xiang_2021_nlmixr2lib](drugs/drug_bemarituzumab/Bemarituzumab_Xiang2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Xiang H et al., Covariate effects and population pharma…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-021-04333-y](https://doi.org/10.1007/s00280-021-04333-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [↳ reference](drugs/drug_bemarituzumab/Bemarituzumab_Xiang2021_reference.md) | — | 2-compartment (no model) | 4 |  |  |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,13 +47,13 @@ Bemarituzumab is a monoclonal antibody being investigated for use as an anticanc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:11 | 3:54 | 2/0/0 | 0/0/0 | 0/0/0 | 44,880/26,624 | openai / gpt-6-luna | 2 | 0/2 | 2/0 | 0 |
+| 2026-10-07 10:11 | 3:54 | 4/0/0 | 0/0/0 | 0/0/0 | 44,880/26,624 | openai / gpt-6-luna | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 1  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 

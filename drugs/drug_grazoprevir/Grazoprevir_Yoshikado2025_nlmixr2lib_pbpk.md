@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 ….
 
 <div class="pk-model-meta" hidden drug="grazoprevir" model-id="Grazoprevir_Yoshikado2025_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="grazoprevir" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -43,7 +43,13 @@ _No resolved parameters._
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 ….**
+
+No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ## Departures & gaps
 

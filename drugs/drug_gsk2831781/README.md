@@ -17,7 +17,7 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zecchin_2021_PAGE_LAG3_T_cells](drugs/drug_gsk2831781/pd_Zecchin_2021_PAGE_LAG3_T_cells.md) | LAG3+ T-cells ← GSK2831781 · indirect response — drug stimulates the loss of LAG3+ T-cells | — | Chiara Zecchin et al., mPBPK and PD modelling and simulation t…, PAGE (2021) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Zecchin_2021_PAGE_LAG3_T_cells](drugs/drug_gsk2831781/pd_Zecchin_2021_PAGE_LAG3_T_cells.md) | LAG3+ T-cells ← GSK2831781 · indirect response — drug stimulates the loss of LAG3+ T-cells | — | Chiara Zecchin et al., mPBPK and PD modelling and simulation t…, PAGE (2021) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -34,8 +34,18 @@ Insulin aspart is a fast-acting insulin analogue used to treat type 1 diabetes a
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Frank_2022_PAGE_GIR](drugs/drug_insulin_aspart/pd_Frank_2022_PAGE_GIR.md) | glucose infusion rate ← insulin aspart · direct Emax (saturable) effect | — | Thomas Frank et al., Population pharmacokinetic/pharmacodyna…, PAGE (2022) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Haahr_2016_GIR](drugs/drug_insulin_aspart/pd_Haahr_2016_GIR.md) | glucose infusion rate ← insulin aspart · stimulation effect | — | Haahr H et al., Insulin degludec/insulin aspart in Japa…, Journal of diabetes investi… (2016) | [10.1111/jdi.12461](https://doi.org/10.1111/jdi.12461) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Heise_2014_GIR](drugs/drug_insulin_aspart/pd_Heise_2014_GIR.md) | glucose infusion rate ← insulin aspart · indirect response — drug inhibits the loss of glucose infusion rate | — | Heise T et al., Distinct Prandial and Basal Glucose-Low…, Diabetes therapy : research… (2014) | [10.1007/s13300-014-0070-2](https://doi.org/10.1007/s13300-014-0070-2) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Rüppel_2017_GIR](drugs/drug_insulin_aspart/pd_R_ppel_2017_GIR.md) | glucose infusion rate ← insulin · direct sigmoid Emax (Hill) effect | — | Rüppel D et al., A Population Dose-Response Model for In…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12189](https://doi.org/10.1002/psp4.12189) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rüppel_2017_GIRAUC](drugs/drug_insulin_aspart/pd_R_ppel_2017_GIRAUC.md) | AUC of GIR ← insulin · direct sigmoid Emax (Hill) effect | — | Rüppel D et al., A Population Dose-Response Model for In…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12189](https://doi.org/10.1002/psp4.12189) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Rüppel_2017_GIR](drugs/drug_insulin_aspart/pd_R_ppel_2017_GIR.md) | glucose infusion rate ← insulin · direct sigmoid Emax (Hill) effect | — | Rüppel D et al., A Population Dose-Response Model for In…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12189](https://doi.org/10.1002/psp4.12189) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=insulin_aspart).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` inducer | DrugBank actor |
+
+<sub>Actors without a tissue in the table: IGF1R (activator), INS (modulator), INSR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,7 +59,7 @@ Insulin aspart is a fast-acting insulin analogue used to treat type 1 diabetes a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:02 | 0:01 | 1/0/0 | 4/1/0 | 0/0/0 | 2,403/33 | einfracz / qwen3.8-27b | 14 | 0/12 | 14/0 | 0 |
+| 2026-12-08 01:16 | 0:02 | 1/0/0 | 5/0/0 | 0/0/0 | 3,753/106 | einfracz / qwen3.8-27b | 14 | 0/12 | 14/0 | 0 |
 
 ## Coverage
 
@@ -60,18 +70,17 @@ Insulin aspart is a fast-acting insulin analogue used to treat type 1 diabetes a
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Frank_2022_PAGE.pdf` | Thomas Frank et al., Population pharmacokinetic/pharmacodyna…, PAGE (2022) | popPK | 5 |  |  | The study develops a compartmental PK/PD model for insulin aspart, but specific numeric parameter values (CL, V, ka) are not provided in the text, only qualitative descriptions of the model structure and simulation results. |
 | `Chang_2025.pdf` | Chang YC et al., Comparing the Efficacy of Various Insul…, Journal of clinical pharmac… (2025) | pd | 5 | [10.1002/jcph.70010](https://doi.org/10.1002/jcph.70010) | [39982761](https://www.ncbi.nlm.nih.gov/pubmed/39982761) | metadata signals extractable PD data (PharmacodynamicModel) |
 | `Hövelmann_2024.pdf` | Hövelmann U et al., Pharmacokinetic and pharmacodynamic pro…, Diabetes, obesity & metabol… (2024) | pd | 5 | [10.1111/dom.15510](https://doi.org/10.1111/dom.15510) | [38379002](https://www.ncbi.nlm.nih.gov/pubmed/38379002) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Li_2021.pdf` | Li T et al., Interindividual Variability in the Phar…, Clinical therapeutics (2021) | pd | 5 | [10.1016/j.clinthera.2021.01.008](https://doi.org/10.1016/j.clinthera.2021.01.008) | [33558076](https://www.ncbi.nlm.nih.gov/pubmed/33558076) | metadata signals extractable PD data (PK/PD) |
 | `Petrov_2022.pdf` | Petrov AV et al., PKPD Modeling and Simulations to Suppor…, Clinical pharmacology in dr… (2022) | pd | 5 | [10.1002/cpdd.1152](https://doi.org/10.1002/cpdd.1152) | [35980375](https://www.ncbi.nlm.nih.gov/pubmed/35980375) | metadata signals extractable PD data (PKPD) |
 | `Zhu_2026.pdf` | Zhu D et al., Pharmacokinetics and pharmacodynamics s…, Journal of pharmaceutical s… (2026) | pd | 5 | [10.1016/j.xphs.2026.104424](https://doi.org/10.1016/j.xphs.2026.104424) | [42457027](https://www.ncbi.nlm.nih.gov/pubmed/42457027) | metadata signals extractable PD data (Sigmoid) |
 
-<sub>queue written 2026-12-07 10:29 UTC</sub>
+<sub>queue written 2026-12-08 01:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -114,6 +123,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Rasmussen_2014 | not_relevant | 0 | 0 | The paper focuses exclusively on the pharmacokinetics and variability of insulin aspart, with no reported pharmacodynamic or exposure-response analysis. |
 | popPK | Rendell_2013 | irrelevant | 0 | 0 | The paper focuses on insulin degludec, and insulin aspart is only mentioned as a co-formulated comparator without specific PK parameter values. |
 | PD | Rendell_2013 | not_relevant | 1 | 0 | The text is a qualitative review of insulin degludec that mentions insulin aspart only in the context of co-formulation and general pharmacodynamic predictability, without providing any numeric PD parameters or exposure-response data. |
+| popPK | Røge_2012_PAGE | irrelevant | 1 | 0 | The paper focuses on a glucose homeostasis model and explicitly states that the insulin aspart pharmacokinetic parameters were fixed to values from a previously published study rather than reporting original quantitative PK estimates for insulin aspart. |
 | popPK | Rüppel_2017 | irrelevant | 2 | 8 | The study reports population PK parameters for Technosphere Insulin (inhaled human insulin) and Regular Human Insulin, not insulin aspart. |
 | PD | Simpson_1999 | not_relevant | 2 | 1 | The text provides a qualitative summary of PK/PD differences (e.g., faster onset, lower variability) but does not report specific numeric PD parameters (Emax, EC50) or extractable concentration-effect curves. |
 | popPK | Sokolov_2023 | irrelevant | 0 | 0 | The paper focuses on a mechanistic model of dapagliflozin (an SGLT2 inhibitor) in type 1 diabetes and does not report pharmacokinetic parameters for insulin_aspart. |

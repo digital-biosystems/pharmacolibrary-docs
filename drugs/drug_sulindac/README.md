@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M01A&quot;,&quot;href&quot;:&quot;atc/M01A.md&quot;},{&quot;label&quot;:&quot;sulindac&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulindac_Song2016_reference&quot;,&quot;label&quot;:&quot;Song_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulindac/Sulindac_Song2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # sulindac
 
@@ -22,17 +23,38 @@ Sulindac is a non-steroidal anti-inflammatory drug of the arylalkanoic acid clas
 |---|---|---|---|---|---|---|
 | sulindac | parent | 356.411 | C20H17FO3S | DrugBank | [1548887](https://pubchem.ncbi.nlm.nih.gov/compound/1548887) | Song_2016_PAGE |
 
+## Start here
+
+> **Song_2016_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> pregnant women with preterm labor, n = 69. [Run it in the simulator](drugs/drug_sulindac/Sulindac_Song2016_reference.md?tab=Simulation) · [record](drugs/drug_sulindac/Sulindac_Song2016_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Song_2016_PAGE_reference](drugs/drug_sulindac/Sulindac_Song2016_reference.md) | — | 1-compartment (no model) | 2 | Byungjeong Song et al., Application of different methodologies…, PAGE (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Song_2016_PAGE_reference](drugs/drug_sulindac/Sulindac_Song2016_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Byungjeong Song et al., Application of different methodologies…, PAGE (2016) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Marshall_1991_SF_PLA2_activity](drugs/drug_sulindac/pd_Marshall_1991_SF_PLA2_activity.md) | synovial fluid phospholipase A2 activity ← sulindac sulfide · direct Emax (saturable) effect | — | Marshall LA et al., Evaluation of antirheumatic drugs for t…, The Journal of rheumatology (1991) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sulindac).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` unknown | DrugBank actor |
+| metabolism | lung | `CYP1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC22A6` inhibitor | DrugBank actor |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | mammary gland | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: AKR1B1 (inhibitor), AKR1B10 (inhibitor), MAPK3 (inhibitor), PPARD (negative modulator), PTGDR2 (target), PTGS1 (inhibitor), PTGS2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,7 +74,7 @@ Sulindac is a non-steroidal anti-inflammatory drug of the arylalkanoic acid clas
 
 - **PubMed hits:** 13 matched, 13 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -157,17 +157,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=ivermectin) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=ivermectin) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | pass | 0.00011 | 0.0001204 | 1.095 | μg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | pass | 0.0001 | 0.0001204 | 1.204 | μg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | pass | 0.0001 | 0.0001204 | 1.204 | μg/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped |  | 51.63 |  | non-numeric value |
-| T1_tmax | reference | fail | 40 | 5.82 | 0.1455 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 40 | 5.82 | 0.1455 | h→SI vs simulated h |
-| T1_tmax | reference | fail | 40 | 5.82 | 0.1455 | h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | pass | 0.00011 | 0.0001204 | 1.095 | reported 0.11 μg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | pass | 0.0001 | 0.0001204 | 1.204 | reported 0.1 μg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | pass | 0.0001 | 0.0001204 | 1.204 | reported 0.1 μg/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | skipped |  | 51.63 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 40 | 5.82 | 0.1455 | reported 40.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 40 | 5.82 | 0.1455 | reported 40.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 40 | 5.82 | 0.1455 | reported 40.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -183,13 +184,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_modelica.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_modelica.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_fmi.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_matlab.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_matlab.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_matlab_simbio.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_sbml.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_cellml.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_sbml.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_cellml.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a/D_2223DihydroavermectinB1b_Kim2023_generic_a_nlmixr2.zip" download>D_2223DihydroavermectinB1b_Kim2023_generic_a_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -211,7 +212,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.007693 | m3/kg |
 | input | model | `ka` | 0.0001967 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

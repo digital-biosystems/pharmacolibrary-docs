@@ -98,6 +98,7 @@ Ibuprofen is a nonsteroidal anti-inflammatory drug used to treat pain, fever, an
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hannam_2018_PPPM](drugs/drug_ibuprofen/pd_Hannam_2018_PPPM.md) | Pain ← ibuprofen · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Hannam JA et al., Acetaminophen, ibuprofen, and tramadol…, Paediatric anaesthesia (2018) | [10.1111/pan.13464](https://doi.org/10.1111/pan.13464) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hong_2008_R](drugs/drug_ibuprofen/pd_Hong_2008_R.md) | ex vivo platelet aggregation stimulated by collagen ← ibuprofen · target-mediated drug disposition | ▶ model + simulator | Hong Y et al., Population pharmacodynamic modelling of…, Clinical pharmacokinetics (2008) | [10.2165/00003088-200847020-00006](https://doi.org/10.2165/00003088-200847020-00006) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Kauffman_1992_temperature_response](drugs/drug_ibuprofen/pd_Kauffman_1992_temperature_response.md) | temperature response ← ibuprofen · delayed effect through an effect compartment | ▶ model + simulator | Kauffman RE et al., Effect of age on ibuprofen pharmacokine…, The Journal of pediatrics (1992) | [10.1016/s0022-3476(05)80354-3](https://doi.org/10.1016/s0022-3476(05)80354-3) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Trocóniz_2000_PAGE_temperature](drugs/drug_ibuprofen/pd_Troc_niz_2000_PAGE_temperature.md) | temperature ← ibuprofen · indirect response — drug inhibits the production of temperature | model (no simulator) | Iñaki F. Trocóniz et al., Pharmacokinetic/Pharmacodynamic Modelin…, PAGE (2000) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Evans_1991_inhibition_TXB2](drugs/drug_ibuprofen/pd_Evans_1991_inhibition_TXB2.md) | Percentage inhibition of TXB2 generation ← unbound S(+)-ibuprofen · direct sigmoid Emax (Hill) effect | — | Evans AM et al., Effect of racemic ibuprofen dose on the…, British journal of clinical… (1991) | [10.1111/j.1365-2125.1991.tb05500.x](https://doi.org/10.1111/j.1365-2125.1991.tb05500.x) |
 
 ## Pharmacogenomics (PGx)
@@ -187,7 +188,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:09 | 0:29 | 24/15/0 | 10/1/0 | 13/0/27 | 7,061/1,386 | einfracz / qwen3.8-27b | 108 | 63/25 | 32/69 | 0 |
+| 2026-12-08 09:05 | 0:21 | 24/15/0 | 11/1/0 | 13/0/27 | 6,578/2,004 | einfracz / qwen3.8-27b | 108 | 63/25 | 32/69 | 0 |
 
 ## Coverage
 
@@ -202,9 +203,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Cheruvu_2017_ACoP.pdf` | Narayan Cheruvu et al., Modeling and Simulation of Time to Pain… (2017) | popPK | 8 |  |  | The paper describes a PK model for ibuprofen with specific parameters like transit compartments and lag-time, but the abstract only reports relative changes (20-60% lower mean transit time) and does not provide the specific numeric values for CL, V, or Q. |
+| `Trocóniz_2000_PAGE.pdf` | Iñaki F. Trocóniz et al., Pharmacokinetic/Pharmacodynamic Modelin…, PAGE (2000) | popPK | 9 |  |  | The paper describes a population PK/PD model for ibuprofen in humans, but specific numeric PK parameter values (CL, V, ka) are not present in the provided text, only PD parameters and qualitative model structure descriptions. |
 
-<sub>queue written 2026-12-08 03:08 UTC</sub>
+<sub>queue written 2026-12-08 09:04 UTC</sub>
 
 ## Screened and excluded
 
@@ -256,6 +257,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dodd_2025_PAGE | irrelevant | 2 | 0 | The study is a methodological development of a PBPK dissolution model using ibuprofen as a case study, but it does not report population-pharmacokinetic parameters (CL, V, Q, ka) or a compartmental PK model for ibuprofen; it reports in-silico parameters like diffusivity and Z-factors. |
 | popPK | Donowitz_1986 | irrelevant | 0 | 0 | The study investigates electrolyte transport mechanisms in rat colon, using ibuprofen only as a pharmacological inhibitor (comparator agent) rather than measuring its pharmacokinetic parameters. |
 | PD | Donowitz_1986 | not_relevant | 0 | 0 | The paper studies the pharmacodynamics of phorbol esters on rat colon transport; ibuprofen is only listed as a material source and is not the subject of any exposure-response or dose-response analysis. |
+| popPK | Edginton_2009_PAGE | irrelevant | 5 | 4 | The paper reports standard PK parameters (half-life, AUC) for a PBPK validation study but does not explicitly provide the compartmental clearance (CL) or volume (V) values required for population-PK extraction. |
 | popPK | Engbers_2022 | irrelevant | 2 | 1 | The paper is a pharmacodynamic/exposure-response study that uses a PK model developed in a separate publication (Hirt et al.) to calculate exposure; it does not report the original PK parameter estimates (CL, V, etc.) in this text. |
 | popPK | Engbers_2022_PAGE | irrelevant | 2 | 0 | The study focuses on the clinical outcome of PDA closure and does not report quantitative PK parameters (CL, V, etc.) for ibuprofen, instead relying on a previously published model for exposure prediction. |
 | popPK | Evans_1991 | irrelevant | 3 | 1 | This is a pharmacodynamic study focusing on platelet inhibition and TXB2 generation, and the pharmacokinetic parameters are explicitly stated to be reported in a separate paper (Evans et al., 1990), with no quantitative PK values (CL, V, ka) provided in the text. |
@@ -327,6 +329,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Todd_1985 | not_relevant | 1 | 0 | The text is a qualitative review of suprofen that mentions ibuprofen only for comparative efficacy, without providing any numeric PD parameters or exposure-response data for ibuprofen. |
 | PD | Todd_1986 | not_relevant | 1 | 0 | The paper is a clinical review of pirprofen that mentions ibuprofen only for qualitative potency comparisons (e.g., ED50 values in animal models) without providing any exposure-response or dose-response curve, Emax, or EC50 parameters for ibuprofen. |
 | PGx | Tornio_2007 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (gemfibrozil inhibition of CYP2C8), not the effect of a specific gene variant or genotype on ibuprofen pharmacokinetics. |
+| popPK | Trocóniz_2000_PAGE | relevant | 9 | 2 | The paper describes a population PK/PD model for ibuprofen in humans, but specific numeric PK parameter values (CL, V, ka) are not present in the provided text, only PD parameters and qualitative model structure descriptions. |
 | PD | Vashistha_2024 | not_relevant | 2 | 1 | The paper is a critical review of analytical methods for enantioselective separation and determination of ibuprofen, not a primary study reporting specific numeric PD parameters or exposure-response models. |
 | popPK | Xie_1991 | irrelevant | 0 | 0 | The study is an in vitro vascular pharmacology experiment investigating endothelium-dependent relaxation where ibuprofen is used only as a co-administered comparator agent, not as the subject of pharmacokinetic analysis. |
 | popPK | Xing_2023 | irrelevant | 0 | 0 | The paper reports in vitro anti-inflammatory activity and structure-activity relationships for new chromone derivatives, with ibuprofen used only as a positive control/comparator and no pharmacokinetic parameters reported. |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Apigenin was rejected because Cmax 688.44 nM and AUC0–t 1743.87 nM·h have substance-based units, and its volume of distribution is negative at −0.58 L/kg.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q19 unit nM·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; c2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).
 
 <div class="pk-model-meta" hidden drug="Apigenin" model-id="Apigenin_Wu2024v2_apn7g_lut_metabolite" status="rejected" stale="false" population="rats" measured-compound="Apigenin" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Wu S, Wang ST, Chen GY, Hsu C, Chen YH, Tsai HY et al. Monophosphate Derivatives
 
 ### Reviewer guidance
 
-**Apigenin was rejected because Cmax 688.44 nM and AUC0–t 1743.87 nM·h have substance-based units, and its volume of distribution is negative at −0.58 L/kg.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q19 unit nM·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; c2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).**
 
-The concentration and exposure units conflict with the expected mass-based dimensions, and a reported unit lacked an SI conversion. The negative reported parameter is V, meaning volume of distribution; apigenin’s clearance is 0.566 ml/min/kg and is positive. Extracted — apigenin: Cmax 688 nM, AUCt 1.74e+03 nM·h, t1/2z 17.2 min, CL 0.566 ml/min/kg, V -0.58 L/Kg.
+A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — apigenin: Cmax 688 nM, AUCt 1.74e+03 nM·h, t1/2z 17.2 min, CL 0.566 ml/min/kg, V -0.58 L/Kg.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

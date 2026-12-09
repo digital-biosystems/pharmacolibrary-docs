@@ -1,0 +1,71 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (L04AF08)",
+ "model_id": "Ritlecitinib_Purohit2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.285351
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 1.0
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 0.5
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 0.0001943
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 0.0001869
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 104.0
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 49.0
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 1.42
+   },
+   {
+    "source": "Purohit_2023:other_prose",
+    "value_si": 0.2
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.1694444444444446e-05,
+  "F": 1.0,
+  "MM": 0.285351,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0017000000000000001,
+  "VdpPerKg": 5.057142857142858e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 1.1777777777777778e-07,
+  "k21": 1.1777777777777778e-07,
+  "ka": 0.0009666666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2502.005678400663
+ },
+ "reference_peaks": {
+  "C_central": 0.000284003620789334
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

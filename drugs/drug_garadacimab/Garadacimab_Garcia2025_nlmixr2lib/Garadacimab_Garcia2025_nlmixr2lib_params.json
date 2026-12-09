@@ -1,0 +1,39 @@
+{
+ "dose_source": "library default",
+ "model_id": "Garadacimab_Garcia2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Garcia_2025:other_prose",
+    "value_si": 0.0145
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.8444444444444443e-09,
+  "F": 0.387,
+  "Tlag": 0.0,
+  "VdPerKg": 3.385714285714286e-05,
+  "VdpPerKg": 2.0142857142857144e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.902777777777778e-09,
+  "k21": 1.902777777777778e-09,
+  "ka": 2.2888888888888892e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 606012.0240480962
+ },
+ "reference_peaks": {
+  "C_central": 0.007615108590786276
+ },
+ "stop_time": 6048000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

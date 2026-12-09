@@ -14,18 +14,40 @@ Streptomycin is an aminoglycoside antibiotic used to treat tuberculosis and othe
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q192717](https://www.wikidata.org/wiki/Q192717), [Wikipedia](https://en.wikipedia.org/wiki/Streptomycin?oldid=1386189890) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| streptomycin | parent | 581.574 | C21H39N7O12 | DrugBank | [19649](https://pubchem.ncbi.nlm.nih.gov/compound/19649) | Srivastava_2016 |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27, Q88, Q32 — no SI value to buil…</sub> | [Du_2013_reference](drugs/drug_streptomycin/Streptomycin_Du2013_reference.md) | — | 1-compartment (no model) | 7 | Du B et al., Chemiluminescence determination of stre…, Spectrochimica acta. Part A… (2013) | [10.1016/j.saa.2013.07.007](https://doi.org/10.1016/j.saa.2013.07.007) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Srivastava_2016_nlmixr2lib_mrsa_ph50](drugs/drug_streptomycin/Streptomycin_Srivastava2016_nlmixr2lib_mrsa_ph50.md) | — | nonlinear / manual (no model) | 0 | Srivastava (2016) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_mrsa_ph73](drugs/drug_streptomycin/Streptomycin_Srivastava2016_nlmixr2lib_mrsa_ph73.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Lee_2023_resp](drugs/drug_streptomycin/pd_Lee_2023_resp.md) | net growth rate of bacteria ← streptomycin · direct sigmoid Emax (Hill) effect | — | Lee EB et al., A Pharmacodynamic Study of Aminoglycosi…, Pharmaceuticals (Basel, Swi… (2023) | [10.3390/ph17010027](https://doi.org/10.3390/ph17010027) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Regoes_2004_bacterial_net_growth_rate](drugs/drug_streptomycin/pd_Regoes_2004_bacterial_net_growth_rate.md) | bacterial net growth rate ← streptomycin · direct sigmoid Emax (Hill) effect | — | Regoes RR et al., Pharmacodynamic functions: a multiparam…, Antimicrobial agents and ch… (2004) | [10.1128/AAC.48.10.3670-3676.2004](https://doi.org/10.1128/AAC.48.10.3670-3676.2004) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Lee_2023_resp](drugs/drug_streptomycin/pd_Lee_2023_resp.md) | net growth rate of bacteria ← streptomycin · direct sigmoid Emax (Hill) effect | — | Lee EB et al., A Pharmacodynamic Study of Aminoglycosi…, Pharmaceuticals (Basel, Swi… (2023) | [10.3390/ph17010027](https://doi.org/10.3390/ph17010027) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=streptomycin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: PADI4 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +61,13 @@ Streptomycin is an aminoglycoside antibiotic used to treat tuberculosis and othe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 09:32 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 2,813/36 | einfracz / qwen3.8-27b | 15 | 1/6 | 7/0 | 0 |
+| 2026-12-07 09:32 | 0:00 | 3/0/0 | 2/0/0 | 0/0/0 | 2,813/36 | einfracz / qwen3.8-27b | 15 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 42 matched, 20 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

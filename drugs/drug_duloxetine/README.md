@@ -60,6 +60,30 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yuen_2013_pain_score](drugs/drug_duloxetine/pd_Yuen_2013_pain_score.md) | 24-h pain scores ← duloxetine · inhibition effect | — | Yuen E et al., Population pharmacokinetic/pharmacodyna…, European journal of pain (L… (2013) | [10.1002/j.1532-2149.2012.00209.x](https://doi.org/10.1002/j.1532-2149.2012.00209.x) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Yuen_2013_pain_relief](drugs/drug_duloxetine/pd_Yuen_2013_pain_relief.md) | proportion of patients achieving pain relief ← duloxetine · categorical (graded) response model | — | Yuen E et al., Population pharmacokinetic/pharmacodyna…, European journal of pain (L… (2013) | [10.1002/j.1532-2149.2012.00209.x](https://doi.org/10.1002/j.1532-2149.2012.00209.x) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=duloxetine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| absorption | stomach | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` target, `ORM1` target | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor/substrate, `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C9` substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SLC6A2 (inhibitor), SLC6A3 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -72,7 +96,7 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:26 | 0:02 | 5/4/0 | 5/0/0 | 0/0/0 | 2,661/36 | einfracz / qwen3.8-27b | 14 | 11/3 | 5/1 | 0 |
+| 2026-12-08 03:25 | 0:01 | 5/4/0 | 5/0/0 | 0/0/0 | 3,850/102 | einfracz / qwen3.8-27b | 14 | 11/3 | 5/1 | 0 |
 
 ## Coverage
 
@@ -87,9 +111,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Grandoni_2023_PAGE_2.pdf` | Silvia Grandoni et al., Efficacy extrapolation and dose rationa…, PAGE (2023) | popPK | 10 |  |  | The paper describes a population PK model for duloxetine and provides specific quantitative values for the target exposure (AUCss) and dose rationale derived from that model. |
+| `Yuen_2010_PAGE.pdf` | E. Yuen et al., A population pharmacokinetic/pharmacody…, PAGE (2010) | popPK | 8 |  |  | The study develops a population PK/PD model for duloxetine, but the specific numeric PK parameter values are not reported in the text, relying instead on simulation from a previous study [1]. |
 
-<sub>queue written 2026-12-07 08:31 UTC</sub>
+<sub>queue written 2026-12-08 03:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -136,6 +160,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Wang_2017 | not_relevant | 0 | 0 | The study assesses the general efficacy and safety of duloxetine in a specific population without any pharmacogenomic analysis or gene-variant stratification. |
 | popPK | Xiang_2026 | irrelevant | 0 | 0 | This is a clinical efficacy and tolerability meta-analysis of antidepressants in pediatric MDD, not a pharmacokinetic study; it contains no PK parameters for duloxetine. |
 | PGx | Xiang_2026 | not_relevant | 0 | 0 | The paper analyzes clinical efficacy and tolerability based on demographic characteristics (age, sex, etc.) and does not investigate gene variants or pharmacokinetic parameters. |
+| popPK | Yuen_2010_PAGE | relevant | 8 | 0 | The study develops a population PK/PD model for duloxetine, but the specific numeric PK parameter values are not reported in the text, relying instead on simulation from a previous study [1]. |
 | popPK | Yuen_2013 | irrelevant | 5 | 0 | The paper describes a PK/PD model for duloxetine but provides no quantitative disposition parameters (CL, V, etc.) in the evidence; the focus is on pain response modeling. |
 | PGx | Yuen_2013 | not_relevant | 0 | 0 | The paper focuses on population PK/PD modeling based on clinical covariates like baseline pain severity, with no mention of genetic variants or pharmacogenomics. |
 | popPK | Yuen_2014 | irrelevant | 3 | 0 | The paper applies imputation methods to a previously reported duloxetine model but does not report specific quantitative PK parameter values (CL, V, etc.) in the provided evidence. |

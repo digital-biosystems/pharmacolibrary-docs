@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The L-Dopa Cmax value of 618 ng/ml is the midpoint of a reported range, not a fitted model parameter, preventing quantitative PK evaluation.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="L-Dopa" model-id="LDopa_LeWitt2022_study_004" status="needs_review" stale="false" population="Healthy volunteers and patients with Parkinson&#39;s disease" measured-compound="L-Dopa (Levodopa)" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,11 +50,11 @@ LeWitt PA, Stocchi F, Arkadir D, Caraco Y, Adar L, Perlstein I et al. The pharma
 
 ### Reviewer guidance
 
-**The L-Dopa Cmax value of 618 ng/ml is the midpoint of a reported range, not a fitted model parameter, preventing quantitative PK evaluation.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The record lists the L-Dopa Cmax as 618 ng/ml, which was derived as the midpoint of a published range rather than from individual subject data. This substitution means the value represents a summary statistic from the literature instead of an optimized pharmacokinetic parameter. Consequently, the model lacks the precise exposure metric required for structural validation or simulation. Extracted — l dopa: Cmax 618 ng/ml; L-Dopa (Levodopa): t1/2z 120 min.
+Extracted — l dopa: Cmax 618 ng/ml; L-Dopa (Levodopa): t1/2z 120 min.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

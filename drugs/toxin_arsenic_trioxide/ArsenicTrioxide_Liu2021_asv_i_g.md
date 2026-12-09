@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> AUC0-t and AUC0-∞ for arsenite use dimensionally invalid units, preventing conversion to standard SI dimensions.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Liu2021_asv_i_g" status="rejected" stale="false" population="Rats" measured-compound="Arsenite (AsIII)" parameterization="mechanistic" topology="1C"></div>
 
@@ -61,13 +61,13 @@ Liu W, Wang B, Zhao Y, Wu Z, Dong A, Chen H et al. Pharmacokinetic Characteristi
 
 ### Reviewer guidance
 
-**AUC0-t and AUC0-∞ for arsenite use dimensionally invalid units, preventing conversion to standard SI dimensions.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The record lists AUC0-t and AUC0-∞ values in ng h−1 ml−1, which lacks the required time dimension for an area under the curve. Because this unit format was not recognized, no standard SI value could be derived. Consequently, the dimensional check failed for both parameters. Extracted — Arsenite (AsIII): Cmax 33.9 ng ml−1, tmax 0.6 h, t1/2α 0.44 h, MRT 1.51 h, CL 23.8 L h−1 kg−1, AUCt 56.1 ng h−1 ml−1, AUC∞ 57.1 ng h−1 ml−1.
+A reported unit could not be converted (AUCt and AUC∞), so that value has no SI equivalent. None of the extracted parameters is arsenic trioxide's own; they describe Arsenite (AsIII). Extracted — Arsenite (AsIII): Cmax 33.9 ng ml−1, tmax 0.6 h, t1/2α 0.44 h, MRT 1.51 h, CL 23.8 L h−1 kg−1, AUCt 56.1 ng h−1 ml−1, AUC∞ 57.1 ng h−1 ml−1.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

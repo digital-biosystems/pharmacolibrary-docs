@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg parenteral (J01DH02)",
+ "model_id": "Meropenem_Shekar2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.383463
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.15e-06,
+  "F": 1.0,
+  "MM": 0.383463,
+  "VdPerKg": 0.0002671428571428572,
+  "VdpPerKg": 0.00018857142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 5.833333333333334e-06,
+  "k21": 5.833333333333334e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662067
+ },
+ "reference_peaks": {
+  "C_central": 0.1404568319264819
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -166,7 +166,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_t_half_terminal | reference | fail | 5.7 | 3.713 | 0.6514 | reported 5.7 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 1.9 | 3.713 | 1.954 | reported 1.9 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 15.3 | 3.713 | 0.2427 | reported 15.3 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 5.8 | 3.713 | 0.6401 | reported 5.8 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.8 | 3.713 | 0.6402 | reported 5.8 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 2.9 | 3.713 | 1.28 | reported 2.9 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 2.8 | 3.713 | 1.326 | reported 2.8 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 4.2 | 3.713 | 0.884 | reported 4.2 hr→SI vs simulated h |
@@ -174,7 +174,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_t_half_terminal | reference | fail | 2.3 | 3.713 | 1.614 | reported 2.3 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 2.5 | 3.713 | 1.485 | reported 2.5 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 2.9 | 3.713 | 1.28 | reported 2.9 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 6.2 | 3.713 | 0.5988 | reported 6.2 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 6.2 | 3.713 | 0.5989 | reported 6.2 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 5 | 3.713 | 0.7426 | reported 5.0 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 3.6 | 3.713 | 1.031 | reported 3.6 hr→SI vs simulated h |
 
@@ -198,6 +198,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_propafenone/Propafenone_Connolly1984_dose_150_mg_every_8_hr/Propafenone_Connolly1984_dose_150_mg_every_8_hr_matlab_simbio.zip" download>Propafenone_Connolly1984_dose_150_mg_every_8_hr_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_propafenone/Propafenone_Connolly1984_dose_150_mg_every_8_hr/Propafenone_Connolly1984_dose_150_mg_every_8_hr_sbml.zip" download>Propafenone_Connolly1984_dose_150_mg_every_8_hr_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_propafenone/Propafenone_Connolly1984_dose_150_mg_every_8_hr/Propafenone_Connolly1984_dose_150_mg_every_8_hr_cellml.zip" download>Propafenone_Connolly1984_dose_150_mg_every_8_hr_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

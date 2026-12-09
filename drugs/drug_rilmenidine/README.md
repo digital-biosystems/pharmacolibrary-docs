@@ -22,11 +22,21 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Frey_1998_PAGE_DBP](drugs/drug_rilmenidine/pd_Frey_1998_PAGE_DBP.md) | diastolic blood pressure ← rilmenidine · direct linear effect | — | N. Frey et al., Population pharmacokinetics/pharmacodyn…, PAGE (1998) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [de_2001_DBP](drugs/drug_rilmenidine/pd_de_2001_DBP.md) | diastolic blood pressure ← rilmenidine · direct linear effect | — | de Visser SJ et al., Concentration-effect relationships of t…, British journal of clinical… (2001) | [10.1046/j.1365-2125.2001.01387.x](https://doi.org/10.1046/j.1365-2125.2001.01387.x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [de_2001_SBP](drugs/drug_rilmenidine/pd_de_2001_SBP.md) | systolic blood pressure ← rilmenidine · direct linear effect | — | de Visser SJ et al., Concentration-effect relationships of t…, British journal of clinical… (2001) | [10.1046/j.1365-2125.2001.01387.x](https://doi.org/10.1046/j.1365-2125.2001.01387.x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [de_2001_SPV](drugs/drug_rilmenidine/pd_de_2001_SPV.md) | saccadic peak velocity ← rilmenidine · direct linear effect | — | de Visser SJ et al., Concentration-effect relationships of t…, British journal of clinical… (2001) | [10.1046/j.1365-2125.2001.01387.x](https://doi.org/10.1046/j.1365-2125.2001.01387.x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [de_2002_DBP](drugs/drug_rilmenidine/pd_de_2002_DBP.md) | diastolic blood pressure ← rilmenidine · direct linear effect | — | de Visser SJ et al., Concentration-effect relationships of t…, Clinical pharmacology and t… (2002) | [10.1067/mcp.2002.127638](https://doi.org/10.1067/mcp.2002.127638) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [de_2002_salivary_flow](drugs/drug_rilmenidine/pd_de_2002_salivary_flow.md) | salivary flow ← rilmenidine · direct linear effect | — | de Visser SJ et al., Concentration-effect relationships of t…, Clinical pharmacology and t… (2002) | [10.1067/mcp.2002.127638](https://doi.org/10.1067/mcp.2002.127638) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rilmenidine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: ADRA2A (unknown), ADRA2C (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,7 +50,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 12:59 | 3:20 | 0/0/0 | 0/5/0 | 0/0/0 | 103,198/4,242 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 1/3 | 3/0 | 0 |
+| 2026-12-08 09:39 | 0:05 | 0/0/0 | 1/5/0 | 0/0/0 | 5,664/862 | einfracz / qwen3.8-27b | 3 | 1/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -51,14 +61,11 @@ _not available_
 
 ## Full-text requests
 
-_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Genissel_1988.pdf` | Genissel P et al., Pharmacokinetics of rilmenidine in heal…, The American journal of car… (1988) | popPK | 10 | [10.1016/0002-9149(88)90465-1](https://doi.org/10.1016/0002-9149(88)90465-1) | [2894158](https://pubmed.ncbi.nlm.nih.gov/2894158) | The abstract explicitly reports quantitative pharmacokinetic parameters including volume of distribution (5 l/kg), clearance (450 ml/min), and half-life (8 hours) for rilmenidine in healthy subjects. |
-| `Genissel_1989.pdf` | Genissel P et al., Pharmacokinetics of rilmenidine, The American journal of med… (1989) | popPK | 10 | [10.1016/0002-9343(89)90500-7](https://doi.org/10.1016/0002-9343(89)90500-7) | [2782323](https://pubmed.ncbi.nlm.nih.gov/2782323) | The abstract explicitly reports quantitative pharmacokinetic parameters including volume of distribution (5 L/kg), clearance (450 ml/min), and half-life (8 hours) for rilmenidine in healthy subjects. |
-| `Aparicio_1994.pdf` | Aparicio M et al., Pharmacokinetics of rilmenidine in pati…, The American journal of car… (1994) | popPK | 9 | [10.1016/0002-9149(94)90041-8](https://doi.org/10.1016/0002-9149(94)90041-8) | [7998585](https://pubmed.ncbi.nlm.nih.gov/7998585) | The study reports quantitative PK parameters (clearance, half-life) for rilmenidine in humans, with specific values provided in the abstract text. |
-| `Singlas_1988.pdf` | Singlas E et al., Pharmacokinetics of rilmenidine, The American journal of car… (1988) | popPK | 9 | [10.1016/0002-9149(88)90466-3](https://doi.org/10.1016/0002-9149(88)90466-3) | [2894159](https://pubmed.ncbi.nlm.nih.gov/2894159) | The study reports quantitative PK parameters (CL, V, t1/2) for rilmenidine in humans, but the evidence only provides percentage changes relative to a baseline rather than absolute numeric values. |
+| `Frey_1998_PAGE.pdf` | N. Frey et al., Population pharmacokinetics/pharmacodyn…, PAGE (1998) | popPK | 10 |  |  | The paper describes a population PK study for rilmenidine in humans using a two-compartment model, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which appears to be a conference abstract. |
 | `Dollery_1988.pdf` | Dollery CT et al., Dose and concentration-effect relations…, The American journal of car… (1988) | pd | 5 |  | [2894161](https://www.ncbi.nlm.nih.gov/pubmed/2894161) | metadata signals extractable PD data (concentration-effect) |
 | `Wethmar_2001.pdf` | Wethmar U et al., Interactions of ligands at angiotensin…, Japanese journal of pharmac… (2001) | pd | 5 | [10.1254/jjp.85.167](https://doi.org/10.1254/jjp.85.167) | [11286399](https://www.ncbi.nlm.nih.gov/pubmed/11286399) | metadata signals extractable PD data (IC50) |
 | `de_2002.pdf` | de Visser SJ et al., Concentration-effect relationships of t…, Clinical pharmacology and t… (2002) | pd | 5 | [10.1067/mcp.2002.127638](https://doi.org/10.1067/mcp.2002.127638) | [12386644](https://www.ncbi.nlm.nih.gov/pubmed/12386644) | metadata signals extractable PD data (Concentration-effect) |
@@ -68,7 +75,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Pineda_1993.pdf` | Pineda J et al., Stimulatory effects of clonidine, ciraz…, Naunyn-Schmiedeberg's archi… (1993) | pd | 4 | [10.1007/BF00164789](https://doi.org/10.1007/BF00164789) | [7901773](https://www.ncbi.nlm.nih.gov/pubmed/7901773) | metadata signals extractable PD data (Emax) |
 | `Ruiz-Ortega_1995.pdf` | Ruiz-Ortega JA et al., The stimulatory effect of clonidine thr…, Naunyn-Schmiedeberg's archi… (1995) | pd | 4 | [10.1007/BF00176764](https://doi.org/10.1007/BF00176764) | [7477433](https://www.ncbi.nlm.nih.gov/pubmed/7477433) | metadata signals extractable PD data (Emax) |
 
-<sub>queue written 2026-10-06 12:58 UTC</sub>
+<sub>queue written 2026-12-08 09:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +102,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Evans_1994 | not_relevant | 0 | 0 | The paper reports in vitro receptor binding affinities (KD, Bmax, Ki) for various ligands, including rilmenidine, but does not report a pharmacodynamic exposure-response or dose-response relationship for the drug's physiological effect. |
 | popPK | Fauvel_1999 | irrelevant | 0 | 0 | The study focuses on hemodynamic and renal functional effects (blood pressure, GFR, sodium handling) rather than pharmacokinetic disposition parameters. |
 | popPK | Feldman_1990 | irrelevant | 0 | 0 | The study is a pharmacodynamic investigation of central hypotensive effects in rabbits, reporting no pharmacokinetic parameters such as clearance, volume, or half-life. |
+| popPK | Frey_1998_PAGE | relevant | 10 | 0 | The paper describes a population PK study for rilmenidine in humans using a two-compartment model, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which appears to be a conference abstract. |
 | popPK | Galli_2025 | irrelevant | 0 | 0 | The paper is a high-throughput screening study for anthelmintic activity in nematodes and does not involve rilmenidine or its pharmacokinetics. |
 | PD | Galli_2025 | not_relevant | 0 | 0 | The paper reports in vitro anthelmintic activity (EC50) for flavonoids and other compounds, but does not mention rilmenidine or report any pharmacodynamic parameters for it. |
 | popPK | Hosseini_1997 | irrelevant | 0 | 0 | The paper is an in-vitro receptor binding study characterizing a radioligand, not a pharmacokinetic study, and rilmenidine is only used as a comparator ligand. |

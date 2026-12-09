@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Defaulted absorption rate constant (ka) caused tmax to be 5.05 h vs reported 0.5 h, and a unit conversion failure resulted in Cmax 9.01e-08 vs 6.45e-07.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 6.45e-07, model 9.01e-08); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 5.05) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Dihydroergotamine" model-id="Dihydroergotamine_Albrecht2020_migranal" status="needs_review" stale="false" population="Healthy Adult Subjects" measured-compound="Dihydroergotamine" parameterization="apparent" topology="1C"></div>
 
@@ -59,11 +59,11 @@ Albrecht D, Iwashima M, Dillon D, Harris S, Levy J. A Phase 1, Randomized, Open-
 
 ### Reviewer guidance
 
-**Defaulted absorption rate constant (ka) caused tmax to be 5.05 h vs reported 0.5 h, and a unit conversion failure resulted in Cmax 9.01e-08 vs 6.45e-07.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 6.45e-07, model 9.01e-08); the model does not reproduce the paper's time of the peak (tmax) (paper 0.5, model 5.05) (+2 more).**
 
-The absorption rate constant (ka) and lag time were left at default values because they were not reported, causing the model to predict a time to peak concentration (tmax) of 5.05 h instead of the observed 0.5 h. Additionally, a reported unit could not be converted to SI units, leading to a simulated peak concentration (Cmax) of 9.01e-08 kg/m³ against the paper's value of 6.45e-07 kg/m³. Extracted — dihydroergotamine: Cmax 961 pg/mL, AUC 152 h × pg/mL, AUClast 1.32e+03 h × pg/mL, AUC∞ 6.5e+03 h × pg/mL, t1/2z 13 h, CL/F 478 L/h, V/F 8.39e+03 L.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC and AUClast), so that value has no SI equivalent. Extracted — dihydroergotamine: Cmax 961 pg/mL, AUC 152 h × pg/mL, AUClast 1.32e+03 h × pg/mL, AUC∞ 6.5e+03 h × pg/mL, t1/2z 13 h, CL/F 478 L/h, V/F 8.39e+03 L.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -147,23 +147,24 @@ The absorption rate constant (ka) and lag time were left at default values becau
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=Dihydroergotamine) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=Dihydroergotamine) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 6.45e-07 | 9.015e-08 | 0.1398 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.244e-06 | 9.015e-08 | 0.0725 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.87e-06 | 9.015e-08 | 0.0482 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2.175e-06 | 9.015e-08 | 0.0414 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.368e-06 | 9.015e-08 | 0.0268 | pg/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9.61e-07 | 9.015e-08 | 0.0938 | pg/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 6.45e-07 | 9.015e-08 | 0.1398 | reported 645.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.244e-06 | 9.015e-08 | 0.0725 | reported 1244.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.87e-06 | 9.015e-08 | 0.0482 | reported 1870.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.175e-06 | 9.015e-08 | 0.0414 | reported 2175.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.368e-06 | 9.015e-08 | 0.0268 | reported 3368.0 pg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.61e-07 | 9.015e-08 | 0.0938 | reported 961.0 pg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 41 | 9.015e-08 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 76 | 9.015e-08 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 61 | 9.015e-08 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 283 | 9.015e-08 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_tmax | reference | fail | 0.5 | 5.05 | 10.1 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 0.25 | 5.05 | 20.2 | minutes→SI vs simulated h |
-| T1_tmax | reference | fail | 1 | 5.05 | 5.05 | minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 5.05 | 10.1 | reported 30.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.25 | 5.05 | 20.2 | reported 15.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 5.05 | 5.05 | reported 60.0 minutes→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -179,13 +180,13 @@ The absorption rate constant (ka) and lag time were left at default values becau
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_modelica.zip" download>Dihydroergotamine_Albrecht2020_migranal_modelica.zip</a> <span class="pk-size">(5.4 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_modelica.zip" download>Dihydroergotamine_Albrecht2020_migranal_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_fmi.zip" download>Dihydroergotamine_Albrecht2020_migranal_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_matlab.zip" download>Dihydroergotamine_Albrecht2020_migranal_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_matlab.zip" download>Dihydroergotamine_Albrecht2020_migranal_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_matlab_simbio.zip" download>Dihydroergotamine_Albrecht2020_migranal_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_sbml.zip" download>Dihydroergotamine_Albrecht2020_migranal_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_cellml.zip" download>Dihydroergotamine_Albrecht2020_migranal_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_sbml.zip" download>Dihydroergotamine_Albrecht2020_migranal_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_cellml.zip" download>Dihydroergotamine_Albrecht2020_migranal_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_dihydroergotamine/Dihydroergotamine_Albrecht2020_migranal/Dihydroergotamine_Albrecht2020_migranal_nlmixr2.zip" download>Dihydroergotamine_Albrecht2020_migranal_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -207,7 +208,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.1199 | m3/kg |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

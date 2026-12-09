@@ -17,7 +17,10 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Visscher_2025_reference](drugs/drug_parathyroid_hormone/ParathyroidHormone_Visscher2025_reference.md) | — | 1-compartment (no model) | 0 | Visscher M et al., Personalized parathyroid hormone therap…, British journal of clinical… (2025) | [10.1111/bcp.16342](https://doi.org/10.1111/bcp.16342) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states PTH, PTpool, PThypertrophy, calcitriol…</sub> | [Riggs_2012_nlmixr2lib_ckd_mbd_qsp](drugs/drug_parathyroid_hormone/ParathyroidHormone_Riggs2012_nlmixr2lib_ckd_mbd_qsp.md) | — | nonlinear / manual (no model) | 0 | Riggs (2012) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states PTH, PTpool, PThypertrophy, calcitriol…</sub> | [Stodtmann_2021_nlmixr2lib_elagolix](drugs/drug_parathyroid_hormone/ParathyroidHormone_Stodtmann2021_nlmixr2lib_elagolix.md) | — | nonlinear / manual (no model) | 0 | Stodtmann (2021) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Visscher_2025_nlmixr2lib](drugs/drug_parathyroid_hormone/ParathyroidHormone_Visscher2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Visscher M et al., Personalized parathyroid hormone therap…, British journal of clinical… (2025) | [10.1111/bcp.16342](https://doi.org/10.1111/bcp.16342) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_parathyroid_hormone/ParathyroidHormone_Visscher2025_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -27,6 +30,18 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Endlich_1995_preglomerular_vasodilatation](drugs/drug_parathyroid_hormone/pd_Endlich_1995_preglomerular_vasodilatation.md) | preglomerular vasodilatation ← parathyroid hormone · direct Emax (saturable) effect | — | Endlich K et al., Vascular effects of parathyroid hormone…, The Journal of physiology 4… (1995) | [10.1113/jphysiol.1995.sp020599](https://doi.org/10.1113/jphysiol.1995.sp020599) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Visscher_2025_Ca_clearance](drugs/drug_parathyroid_hormone/pd_Visscher_2025_Ca_clearance.md) | calcium clearance biomarker turnover ← parathyroid hormone | — | Visscher M et al., Personalized parathyroid hormone therap…, British journal of clinical… (2025) | [10.1111/bcp.16342](https://doi.org/10.1111/bcp.16342) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Visscher_2025_P_clearance](drugs/drug_parathyroid_hormone/pd_Visscher_2025_P_clearance.md) | phosphate clearance biomarker turnover ← parathyroid hormone | — | Visscher M et al., Personalized parathyroid hormone therap…, British journal of clinical… (2025) | [10.1111/bcp.16342](https://doi.org/10.1111/bcp.16342) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=parathyroid_hormone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: PTH1R (activator), PTH2R (activator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,13 +55,13 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:57 | 0:01 | 0/1/0 | 4/0/0 | 0/0/0 | 5,093/110 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 14:57 | 0:01 | 3/1/0 | 4/0/0 | 0/0/0 | 5,093/110 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 220 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

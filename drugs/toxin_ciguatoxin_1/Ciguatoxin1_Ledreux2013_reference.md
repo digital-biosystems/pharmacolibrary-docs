@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record for ciguatoxin 1 was held back because the retention function lacks coefficients A1 and A2, preventing the model from being completed.
+> disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Ciguatoxin 1" model-id="Ciguatoxin1_Ledreux2013_reference" status="needs_review" stale="false" population="rats" measured-compound="Ciguatoxin activity (P-CTX-1)" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Ledreux A, Ramsdell JS. Bioavailability and intravenous toxicokinetic parameters
 
 ### Reviewer guidance
 
-**The record for ciguatoxin 1 was held back because the retention function lacks coefficients A1 and A2, preventing the model from being completed.**
+**disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.**
 
-Although the abstract reported an alpha half-life of 6 minutes, a volume of distribution of 7.8 L, and a terminal half-life of 35.5 hours, these summary statistics do not provide the specific coefficients required for the retention function. Consequently, the retention function remains unfilled, leaving the model incomplete for publication. Since the record was built solely from the abstract, these reported values stand in for a fully fitted model. Extracted — Ciguatoxin activity (P-CTX-1): t1/2α 6 min, Vss 7.8 L, t1/2β 35.5 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is ciguatoxin 1's own; they describe Ciguatoxin activity (P-CTX-1). Extracted — Ciguatoxin activity (P-CTX-1): t1/2α 6 min, Vss 7.8 L, t1/2β 35.5 h.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -122,31 +122,14 @@ Although the abstract reported an alpha half-life of 6 minutes, a volume of dist
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Ledreux2013_reference/Ciguatoxin1_Ledreux2013_reference_matlab.zip" download>Ciguatoxin1_Ledreux2013_reference_matlab.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Ledreux2013_reference/Ciguatoxin1_Ledreux2013_reference_sbml.zip" download>Ciguatoxin1_Ledreux2013_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciguatoxin_1/Ciguatoxin1_Ledreux2013_reference/Ciguatoxin1_Ledreux2013_reference_cellml.zip" download>Ciguatoxin1_Ledreux2013_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Ledreux A, Ramsdell JS. Bioavailability and intravenous toxicokinetic parameters for Pacific ciguatoxin P-CTX-1 in rats. Toxicon : official journal of the International Society on Toxinology 64:81–86 (2013). [doi:10.1016/j.toxicon.2012.12.026](https://doi.org/10.1016/j.toxicon.2012.12.026)
-
-**This record:** Pharmacolibrary, model `Ciguatoxin1_Ledreux2013_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_ciguatoxin_1/Ciguatoxin1_Ledreux2013_reference>
-
-```bibtex
-@misc{pharmacolibrary_Ciguatoxin1Ledreux2013reference,
-  title  = {{Pharmacolibrary model Ciguatoxin1_Ledreux2013_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_ciguatoxin_1/Ciguatoxin1_Ledreux2013_reference},
-  note   = {Parameters from doi:10.1016/j.toxicon.2012.12.026},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

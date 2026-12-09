@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Daidzein AUC values are reported in ng·h·mL, a unit dimensionally inconsistent with standard concentration-time area.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Teekachunhatean2012_daidzein_single_iso" status="rejected" stale="false" population="healthy postmenopausal women" measured-compound="daidzein" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Teekachunhatean S, Techatoei S, Rojanasthein N, Manorot M, Sangdee C. Influence 
 
 ### Reviewer guidance
 
-**Daidzein AUC values are reported in ng·h·mL, a unit dimensionally inconsistent with standard concentration-time area.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The record lists AUC0–32 and AUC0–∞ as 2753.71 and 3399.35 ng·h·mL. This unit places volume in the numerator, conflicting with the mass-time-per-volume dimension required for area under the curve. Since the unit could not be converted to standard SI units, the parameters lacked valid values for review. Extracted — daidzein: Cmax 363 ng/mL, AUCt 2.75e+03 ng·h·mL, AUC∞ 3.4e+03 ng·h·mL, tmax 6.67 h, t1/2z 4.65 h.
+A reported unit could not be converted (AUCt and AUC∞), so that value has no SI equivalent. Extracted — daidzein: Cmax 363 ng/mL, AUCt 2.75e+03 ng·h·mL, AUC∞ 3.4e+03 ng·h·mL, tmax 6.67 h, t1/2z 4.65 h.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -20,7 +20,7 @@ Desflurane is a halogenated hydrocarbon inhalational anaesthetic used to induce 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| desflurane | parent | 168.038 | C3H2F6O | DrugBank | [42113](https://pubchem.ncbi.nlm.nih.gov/compound/42113) | Hendrickx_2003, Wissing_2000 |
+| desflurane | parent | 168.038 | C3H2F6O | DrugBank | [42113](https://pubchem.ncbi.nlm.nih.gov/compound/42113) | Hendrickx_2003, Lu_2024_2, Wissing_2000 |
 
 ## popPK records
 
@@ -28,19 +28,35 @@ Desflurane is a halogenated hydrocarbon inhalational anaesthetic used to induce 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hendrickx_2003_reference](drugs/drug_desflurane/Desflurane_Hendrickx2003_reference.md) | — | 1-compartment (no model) | 0 | Hendrickx JF et al., Isoflurane and desflurane uptake during…, Anesthesia and analgesia (2003) | [10.1097/00000539-200302000-00011](https://doi.org/10.1097/00000539-200302000-00011) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hendrickx_2006_reference](drugs/drug_desflurane/Desflurane_Hendrickx2006_reference.md) | — | 1-compartment (no model) | 0 | Hendrickx JF et al., Do distribution volumes and clearances…, BMC anesthesiology (2006) | [10.1186/1471-2253-6-7](https://doi.org/10.1186/1471-2253-6-7) |
+| <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Lu_2024_2_nlmixr2lib_pig_arterial](drugs/drug_desflurane/Desflurane_Lu2024v2_nlmixr2lib_pig_arterial.md) | — | 2-compartment (no model) | 4 | Lu CC et al., Pharmacokinetics of desflurane uptake a…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1339690](https://doi.org/10.3389/fphar.2024.1339690) |
+| <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ nlmixr2lib_pig_endtidal](drugs/drug_desflurane/Desflurane_Lu2024v2_nlmixr2lib_pig_endtidal.md) | — | 2-compartment (no model) | 4 |  |  |
+| <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ nlmixr2lib_pig_mixedvenous](drugs/drug_desflurane/Desflurane_Lu2024v2_nlmixr2lib_pig_mixedvenous.md) | — | 2-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Wissing_2000_reference](drugs/drug_desflurane/Desflurane_Wissing2000_reference.md) | — | 1-compartment (no model) | 2 | Wissing H et al., Pharmacokinetics of inhaled anaesthetic…, British journal of anaesthe… (2000) | [10.1093/oxfordjournals.bja.a013467](https://doi.org/10.1093/oxfordjournals.bja.a013467) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cheung_2020_BIS](drugs/drug_desflurane/pd_Cheung_2020_BIS.md) | bispectral index ← desflurane · direct sigmoid Emax (Hill) effect | — | Cheung YM et al., Monitoring Depth of Hypnosis: Mid-Laten…, Anesthesia and analgesia (2020) | [10.1213/ANE.0000000000003546](https://doi.org/10.1213/ANE.0000000000003546) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cheung_2020_aepEX](drugs/drug_desflurane/pd_Cheung_2020_aepEX.md) | aepEXplus monitor index values ← desflurane · direct sigmoid Emax (Hill) effect | — | Cheung YM et al., Monitoring Depth of Hypnosis: Mid-Laten…, Anesthesia and analgesia (2020) | [10.1213/ANE.0000000000003546](https://doi.org/10.1213/ANE.0000000000003546) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kreuer_2009_BIS](drugs/drug_desflurane/pd_Kreuer_2009_BIS.md) | Bispectral index ← desflurane · direct sigmoid Emax (Hill) effect | — | Kreuer S et al., Comparative pharmacodynamic modeling of…, Journal of clinical monitor… (2009) | [10.1007/s10877-009-9196-6](https://doi.org/10.1007/s10877-009-9196-6) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kreuer_2009_Narcotrend_index](drugs/drug_desflurane/pd_Kreuer_2009_Narcotrend_index.md) | Narcotrend index ← desflurane · direct sigmoid Emax (Hill) effect | — | Kreuer S et al., Comparative pharmacodynamic modeling of…, Journal of clinical monitor… (2009) | [10.1007/s10877-009-9196-6](https://doi.org/10.1007/s10877-009-9196-6) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Onishi_2025_EPSP_slope](drugs/drug_desflurane/pd_Onishi_2025_EPSP_slope.md) | excitatory postsynaptic potential slope ← desflurane · direct sigmoid Emax (Hill) effect | — | Onishi K et al., Environmental enrichment enhances anest…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1732630](https://doi.org/10.3389/fphar.2025.1732630) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Onishi_2025_PS](drugs/drug_desflurane/pd_Onishi_2025_PS.md) | population spike amplitude ← desflurane · direct sigmoid Emax (Hill) effect | — | Onishi K et al., Environmental enrichment enhances anest…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1732630](https://doi.org/10.3389/fphar.2025.1732630) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rehberg_1999_SEF95](drugs/drug_desflurane/pd_Rehberg_1999_SEF95.md) | spectral edge frequency at the 95th percentile of the power spectrum ← desflurane · direct sigmoid Emax (Hill) effect | — | Rehberg B et al., Comparative pharmacodynamic modeling of…, Anesthesiology (1999) | [10.1097/00000542-199908000-00013](https://doi.org/10.1097/00000542-199908000-00013) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cheung_2020_BIS](drugs/drug_desflurane/pd_Cheung_2020_BIS.md) | bispectral index ← desflurane · direct sigmoid Emax (Hill) effect | — | Cheung YM et al., Monitoring Depth of Hypnosis: Mid-Laten…, Anesthesia and analgesia (2020) | [10.1213/ANE.0000000000003546](https://doi.org/10.1213/ANE.0000000000003546) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cheung_2020_aepEX](drugs/drug_desflurane/pd_Cheung_2020_aepEX.md) | aepEXplus monitor index values ← desflurane · direct sigmoid Emax (Hill) effect | — | Cheung YM et al., Monitoring Depth of Hypnosis: Mid-Laten…, Anesthesia and analgesia (2020) | [10.1213/ANE.0000000000003546](https://doi.org/10.1213/ANE.0000000000003546) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=desflurane).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `CYP2E1` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ATP2C1 (inhibitor), ATP5F1D (other/unknown), GABRA1 (positive allosteric modulator), GLRA1 (target), GRIA1 (target), KCNA1 (inducer), MT-ND1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +70,13 @@ Desflurane is a halogenated hydrocarbon inhalational anaesthetic used to induce 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:12 | 2:45 | 0/3/0 | 7/0/0 | 0/0/0 | 189,848/46,882 | einfracz / qwen3.8-27b | 15 | 2/4 | 6/0 | 0 |
+| 2026-10-07 04:12 | 2:45 | 0/6/0 | 7/0/0 | 0/0/0 | 189,848/46,882 | einfracz / qwen3.8-27b | 15 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 49 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 0  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

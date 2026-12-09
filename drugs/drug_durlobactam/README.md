@@ -22,14 +22,26 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| durlobactam | parent | 277.25 | C8H11N3O6S | DrugBank | — | Cammarata_2025 |
+| durlobactam | parent | 277.25 | C8H11N3O6S | DrugBank | — | Abouelhassan_2025, Cammarata_2025, Larson_2026 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Cammarata_2025_final](drugs/drug_durlobactam/Durlobactam_Cammarata2025_final.md) | — | 3-compartment (no model) | 9 (+1 cov.) | Cammarata AP et al., Population pharmacokinetic analyses for…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00485-24](https://doi.org/10.1128/aac.00485-24) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates RRT_CRRT_EF…</sub> | [Abouelhassan_2025_nlmixr2lib](drugs/drug_durlobactam/Durlobactam_Abouelhassan2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Abouelhassan Y et al., Ex vivo assessment of sulbactam-durloba…, Antimicrobial agents and ch… (2025) | [10.1128/aac.01674-23](https://doi.org/10.1128/aac.01674-23) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_sbt, peripheral1_sbt</sub> | [Cammarata_2025_nlmixr2lib_sulbactam](drugs/drug_durlobactam/Durlobactam_Cammarata2025_nlmixr2lib_sulbactam.md) | — | nonlinear / manual (no model) | 0 | Cammarata AP et al., Population pharmacokinetic analyses for…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00485-24](https://doi.org/10.1128/aac.00485-24) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ final](drugs/drug_durlobactam/Durlobactam_Cammarata2025_final.md) | — | 3-compartment (no model) | 9 (+1 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ final_final_model_shrink](drugs/drug_durlobactam/Durlobactam_Cammarata2025_final_final_model_shrink.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_sbt, peripheral1_sbt</sub> | [Larson_2026_nlmixr2lib_sulbactam_pediatric_allometry](drugs/drug_durlobactam/Durlobactam_Larson2026_nlmixr2lib_sulbactam_pediatric_allome.md) | — | nonlinear / manual (no model) | 0 | Larson (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_sbt, peripheral1_sbt</sub> | [↳ nlmixr2lib_sulbactam_pediatric_allometry_crcl](drugs/drug_durlobactam/Durlobactam_Larson2026_nlmixr2lib_sulbactam_pediatric_allome.md) | — | nonlinear / manual (no model) | 0 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=durlobactam).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | `SLC22A6` substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -43,13 +55,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:36 | 6:38 | 0/2/0 | 0/0/0 | 0/0/0 | 235,833/15,594 | einfracz / qwen3.8-27b | 26 | 0/12 | 26/0 | 0 |
+| 2026-10-22 10:36 | 6:38 | 4/2/0 | 0/0/0 | 0/0/0 | 235,833/15,594 | einfracz / qwen3.8-27b | 26 | 0/12 | 26/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 82 matched, 54 returned
 - **screened:** 5  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

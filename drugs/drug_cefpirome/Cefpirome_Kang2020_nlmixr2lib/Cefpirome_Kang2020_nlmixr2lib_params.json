@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 4000 mg parenteral (J01DE02)",
+ "model_id": "Cefpirome_Kang2020_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.514577
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.724361111111112e-07,
+  "F": 1.0,
+  "MM": 0.514577,
+  "VdPerKg": 3.9142857142857145e-05,
+  "VdpPerKg": 0.00023857142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.004,
+  "k12": 2.6194444444444443e-06,
+  "k21": 2.6194444444444443e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662056
+ },
+ "reference_peaks": {
+  "C_central": 1.039275886680451
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

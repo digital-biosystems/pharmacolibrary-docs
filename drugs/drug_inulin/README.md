@@ -18,7 +18,18 @@ Inulin is a diagnostic agent used to assess renal function and ureteral injuries
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="cat" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Haller_2003_reference](drugs/drug_inulin/Inulin_Haller2003_reference.md) | — | 1-compartment (no model) | 1 | Haller M et al., Single-injection inulin clearance for r…, Journal of feline medicine… (2003) | [10.1016/S1098-612X(03)00005-6](https://doi.org/10.1016/S1098-612X(03)00005-6) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_choroid_plexus_v…</sub> | [Hirasawa_2022_nlmixr2lib_rat_pbpk](drugs/drug_inulin/Inulin_Hirasawa2022_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 | Hirasawa (2022) | — |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Hwang_2021_reference](drugs/drug_inulin/Inulin_Hwang2021_reference.md) | — | 1-compartment (no model) | 1 | Hwang SK et al., Novel in vivo and ex vivo hybrid in viv…, Journal of pharmacological… (2021) | [10.1016/j.vascn.2021.107084](https://doi.org/10.1016/j.vascn.2021.107084) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=inulin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: INS (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -32,13 +43,13 @@ Inulin is a diagnostic agent used to assess renal function and ureteral injuries
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:16 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,507/78 | einfracz / qwen3.8-27b | 23 | 7/13 | 21/2 | 0 |
+| 2026-12-07 00:16 | 0:00 | 2/1/0 | 0/0/0 | 0/0/0 | 1,507/78 | einfracz / qwen3.8-27b | 23 | 7/13 | 21/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 359 matched, 85 returned
 - **screened:** 4  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

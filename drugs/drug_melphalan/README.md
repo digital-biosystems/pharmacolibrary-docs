@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01A&quot;,&quot;href&quot;:&quot;atc/L01A.md&quot;},{&quot;label&quot;:&quot;melphalan&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Melphalan_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_melphalan/Melphalan_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Melphalan_Choi2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Choi_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_melphalan/Melphalan_Choi2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Melphalan_Nath2007_nlmixr2lib&quot;,&quot;label&quot;:&quot;Nath_2007_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_melphalan/Melphalan_Nath2007_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Melphalan_Nath2010_nlmixr2lib_total&quot;,&quot;label&quot;:&quot;Nath_2010_nlmixr2lib_total&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_melphalan/Melphalan_Nath2010_nlmixr2lib_total.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Melphalan_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_melphalan/Melphalan_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # melphalan
 
@@ -21,17 +21,17 @@ Melphalan is an alkylating agent chemotherapy medication used to treat multiple 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| melphalan | parent | 305.2 | C13H18Cl2N2O2 | DrugBank | [460612](https://pubchem.ncbi.nlm.nih.gov/compound/460612) | Buitrago_2016, Li_2022, Shah_2022 |
+| melphalan | parent | 305.2 | C13H18Cl2N2O2 | DrugBank | [460612](https://pubchem.ncbi.nlm.nih.gov/compound/460612) | Buitrago_2016, Choi_2026, Li_2022, Nath_2007, Nath_2010, Shah_2022 |
 
 ## Start here
 
-> **Li_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> pediatric patients undergoing hematopoietic cell transplantation. [Run it in the simulator](drugs/drug_melphalan/Melphalan_Li2022_reference.md?tab=Simulation) · [record](drugs/drug_melphalan/Melphalan_Li2022_reference.md)
+> **Nath_2007_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Paediatric autologous or allogeneic blood or marrow transplant recipients with malignant diseases. Diagnoses (development cohort): neuroblastoma (13), Acute lymphoblastic leukaemia (6), Acute myeloid leukaemia (5), rhabdomyosarcoma (5), non-Hodgkin's lymphoma (4), soft tissue sarcoma (2), Ewing's sa, n = 59. [Run it in the simulator](drugs/drug_melphalan/Melphalan_Nath2007_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_melphalan/Melphalan_Nath2007_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Shah_2022 · V</text><circle cx="324.3" cy="30.0" r="4" fill="#ef6c00"><title>Shah_2022 · V: 24.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Li_2022 · V1 ·/kg</text><circle cx="321.8" cy="46.0" r="4" fill="#ef6c00"><title>Li_2022 · V1 ·/kg: 23.8 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Nath_2007 · CL</text><circle cx="191.2" cy="30.0" r="4" fill="#66bb6a"><title>Nath_2007 · CL: 10.16 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Choi_2026 · CL</text><circle cx="259.3" cy="46.0" r="4" fill="#66bb6a"><title>Choi_2026 · CL: 24.9 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Nath_2010 · CL</text><circle cx="268.5" cy="62.0" r="4" fill="#66bb6a"><title>Nath_2010 · CL: 28.1 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Li_2022 · CL ·/kg</text><circle cx="317.4" cy="78.0" r="4" fill="#ef6c00"><title>Li_2022 · CL ·/kg: 53.48 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Nath_2010 · CL</text><circle cx="385.2" cy="94.0" r="4" fill="#ef6c00"><title>Nath_2010 · CL: 130.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="122" stroke="#ddd"/><text x="190.0" y="136" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="122" stroke="#ddd"/><text x="365.0" y="136" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="122" stroke="#ddd"/><text x="540.0" y="136" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Shah_2022 · V</text><circle cx="432.2" cy="30.0" r="4" fill="#ef6c00"><title>Shah_2022 · V: 24.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Nath_2007 · V1</text><circle cx="303.7" cy="46.0" r="4" fill="#66bb6a"><title>Nath_2007 · V1: 4.466 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Nath_2010 · V1</text><circle cx="386.1" cy="62.0" r="4" fill="#66bb6a"><title>Nath_2010 · V1: 13.2 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Choi_2026 · V1</text><circle cx="387.2" cy="78.0" r="4" fill="#66bb6a"><title>Choi_2026 · V1: 13.4 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Li_2022 · V1 ·/kg</text><circle cx="430.9" cy="94.0" r="4" fill="#ef6c00"><title>Li_2022 · V1 ·/kg: 23.8 L</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Nath_2010 · V1</text><circle cx="505.8" cy="110.0" r="4" fill="#ef6c00"><title>Nath_2010 · V1: 63.8 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,17 +39,38 @@ Melphalan is an alkylating agent chemotherapy medication used to treat multiple 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Choi_2026_nlmixr2lib](drugs/drug_melphalan/Melphalan_Choi2026_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Choi (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Nath_2007_nlmixr2lib](drugs/drug_melphalan/Melphalan_Nath2007_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Nath CE et al., Population pharmacokinetics of melphala…, British journal of clinical… (2007) | [10.1111/j.1365-2125.2007.02862.x](https://doi.org/10.1111/j.1365-2125.2007.02862.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_melphalan/Melphalan_Nath2007_reference.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Nath_2010_nlmixr2lib_total](drugs/drug_melphalan/Melphalan_Nath2010_nlmixr2lib_total.md) | ▶ model + simulator | 2-compartment, IV | 4 | Nath (2010) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ nlmixr2lib_unbound](drugs/drug_melphalan/Melphalan_Nath2010_nlmixr2lib_unbound.md) | — | 2-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Buitrago_2016_reference](drugs/drug_melphalan/Melphalan_Buitrago2016_reference.md) | — | 1-compartment (no model) | 2 | Buitrago E et al., Pharmacokinetics of Melphalan After Int…, Journal of ocular pharmacol… (2016) | [10.1089/jop.2015.0088](https://doi.org/10.1089/jop.2015.0088) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Li_2022_reference](drugs/drug_melphalan/Melphalan_Li2022_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Li S et al., Population Pharmacokinetics of Melphala…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2030](https://doi.org/10.1002/jcph.2030) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Shah_2022_reference](drugs/drug_melphalan/Melphalan_Shah2022_reference.md) | — | 1-compartment (no model) | 1 | Shah GL et al., Population Pharmacokinetics of Melphala…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01093-z](https://doi.org/10.1007/s40262-021-01093-z) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chandra_2022_reference](drugs/drug_melphalan/Melphalan_Chandra2022_reference.md) | — | 1-compartment (no model) | 0 | Chandra S et al., Test-dose pharmacokinetics guided melph…, British journal of clinical… (2022) | [10.1111/bcp.14932](https://doi.org/10.1111/bcp.14932) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nath_2007_reference](drugs/drug_melphalan/Melphalan_Nath2007_reference.md) | — | 1-compartment (no model) | 0 | Nath CE et al., Population pharmacokinetics of melphala…, British journal of clinical… (2007) | [10.1111/j.1365-2125.2007.02862.x](https://doi.org/10.1111/j.1365-2125.2007.02862.x) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Cho_2018_ANC](drugs/drug_melphalan/pd_Cho_2018_ANC.md) | absolute neutrophil count (ANC) biomarker turnover ← melphalan | — | Cho YK et al., Pharmacokinetic-Pharmacodynamic Model o…, CPT: pharmacometrics & syst… (2018) | [10.1002/psp4.12345](https://doi.org/10.1002/psp4.12345) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tranchand_1997_PAGE_Neutropenic_Effect](drugs/drug_melphalan/pd_Tranchand_1997_PAGE_Neutropenic_Effect.md) | Neutropenic Effect biomarker turnover ← melphalan | — | Tranchand B et al., Pharmacokinetic-Dynamic Modelling Of Ne…, PAGE (1997) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=melphalan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | placenta | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: DNA (cross-linking/alkylation), SLC7A10 (substrate), SLC7A5 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,33 +84,28 @@ Melphalan is an alkylating agent chemotherapy medication used to treat multiple 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:34 | 3:10 | 3/2/0 | 1/0/0 | 0/0/0 | 166,485/11,704 | einfracz / qwen3.8-27b | 12 | 3/9 | 10/2 | 0 |
+| 2026-12-08 10:07 | 0:00 | 7/2/0 | 2/0/0 | 0/0/0 | 946/66 | einfracz / qwen3.8-27b | 12 | 3/9 | 10/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 114 matched, 63 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **records:** 9  ·  extracted 3  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Buitrago_2016.pdf` | Buitrago E et al., Pharmacokinetics of Melphalan After Int…, Journal of ocular pharmacol… (2016) | popPK | 10 | [10.1089/jop.2015.0088](https://doi.org/10.1089/jop.2015.0088) | [26785130](https://pubmed.ncbi.nlm.nih.gov/26785130) | The study reports quantitative PK parameters (t1/2, Cmax, AUC ratios) for melphalan in rabbits. |
-| `Dahi_2022.pdf` | Dahi PB et al., Evaluation of Melphalan Exposure in Lym…, Transplantation and cellula… (2022) | popPK | 10 | [10.1016/j.jtct.2022.05.003](https://doi.org/10.1016/j.jtct.2022.05.003) | [35545213](https://pubmed.ncbi.nlm.nih.gov/35545213) | The abstract describes a population-PK study with a specific AUC target, but the actual numeric parameter values (CL, V, etc.) are not explicitly listed in the provided text. |
-| `Li_2022.pdf` | Li S et al., Population Pharmacokinetics of Melphala…, Journal of clinical pharmac… (2022) | popPK | 10 | [10.1002/jcph.2030](https://doi.org/10.1002/jcph.2030) | [35048362](https://pubmed.ncbi.nlm.nih.gov/35048362) | The paper reports a population PK model for melphalan with explicit numeric values for clearance, volumes, and intercompartmental clearance in the abstract. |
-| `Nath_2007.pdf` | Nath CE et al., Population pharmacokinetics of melphala…, British journal of clinical… (2007) | popPK | 10 | [10.1111/j.1365-2125.2007.02862.x](https://doi.org/10.1111/j.1365-2125.2007.02862.x) | [17324241](https://pubmed.ncbi.nlm.nih.gov/17324241) | The abstract provides explicit quantitative values for the population pharmacokinetic model parameters (clearance and volume of distribution equations and interpatient variability) for melphalan in humans. |
-| `Chandra_2022.pdf` | Chandra S et al., Test-dose pharmacokinetics guided melph…, British journal of clinical… (2022) | popPK | 8 | [10.1111/bcp.14932](https://doi.org/10.1111/bcp.14932) | [34075614](https://pubmed.ncbi.nlm.nih.gov/34075614) | The study reports quantitative population-PK parameters including AUC, clearance ratios, and target AUC ranges for melphalan in humans. |
-| `Taich_2014.pdf` | Taich P et al., Clinical pharmacokinetics of intra-arte…, Ophthalmology (2014) | popPK | 8 | [10.1016/j.ophtha.2013.10.045](https://doi.org/10.1016/j.ophtha.2013.10.045) | [24359624](https://pubmed.ncbi.nlm.nih.gov/24359624) | The study reports a population pharmacokinetic model for melphalan in humans, but the specific numeric parameter estimates are not provided in the abstract or text evidence. |
+| `Tranchand_1995_PAGE.pdf` | B. Tranchand et al., Population Pharmacokinetics of Intraven…, PAGE (1995) | popPK | 9 |  |  | The study describes a population PK model for melphalan with specific parameters (Cl, V1), but the actual numeric parameter estimates are not provided in the text. |
 | `Gallo_1995.pdf` | Gallo JM et al., Time-dependent pharmacodynamic models i…, Cancer research (1995) | pd | 5 |  | [7553617](https://www.ncbi.nlm.nih.gov/pubmed/7553617) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Cho_2017.pdf` | Cho YK et al., Associations of High-Dose Melphalan Pha…, Clinical pharmacology and t… (2017) | pgx | 8 | [10.1002/cpt.644](https://doi.org/10.1002/cpt.644) | [28160288](https://www.ncbi.nlm.nih.gov/pubmed/28160288) | metadata signals extractable PGX data (SLC7A5, PK/PD-context) |
 | `Li_2023.pdf` | Li J et al., Evaluating the Impacts of CYP3A4*1B and…, Cancer genomics & proteomics (2023) | pgx | 8 | [10.21873/cgp.20360](https://doi.org/10.21873/cgp.20360) | [36581339](https://www.ncbi.nlm.nih.gov/pubmed/36581339) | metadata signals extractable PGX data (CYP3A4*1B, PK/PD-context) |
 | `Giglia_2014.pdf` | Giglia JL et al., A single nucleotide polymorphism in SLC…, Biology of blood and marrow… (2014) | pgx | 5 | [10.1016/j.bbmt.2014.03.022](https://doi.org/10.1016/j.bbmt.2014.03.022) | [24704384](https://www.ncbi.nlm.nih.gov/pubmed/24704384) | metadata signals extractable PGX data (SLC7A5) |
 
-<sub>queue written 2026-10-07 17:32 UTC</sub>
+<sub>queue written 2026-12-08 10:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +128,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Giglia_2014 | not_relevant | 3 | 5 | The paper reports an association between a genotype and a clinical toxicity outcome (TPN use), not a change in a specific pharmacokinetic or pharmacodynamic parameter. |
 | PGx | Grazziutti_2006 | not_relevant | 0 | 0 | The paper investigates clinical risk factors (creatinine, dose) for oral mucositis and explicitly states that pharmacogenomic studies are needed but not performed. |
 | PGx | Hao_2021 | not_relevant | 0 | 0 | The paper reports busulfan drug-drug interactions involving melphalan, not pharmacogenomic effects on melphalan PK/PD. |
+| popPK | Irby_2018_ACoP | relevant | 9 | 0 | The paper describes a 2-compartment PK model for melphalan in humans, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence. |
 | popPK | Ishida_1982 | irrelevant | 0 | 0 | This is an in-vitro cytotoxicity study measuring EC50 values for DNA damage, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Joerger_2012 | irrelevant | 1 | 0 | The paper is a review describing the methodology of covariate modeling and lists melphalan as an example but does not provide original quantitative PK parameter values. |
 | PGx | Joerger_2012 | not_relevant | 1 | 0 | This is a methodological review article on pharmacokinetic modeling that mentions melphalan as an example of a drug studied, but does not report specific pharmacogenomic effects. |
@@ -131,11 +148,14 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Nath_2016 | not_relevant | 0 | 0 | The paper discusses the mechanism of action of lonidamine, not melphalan, and does not report any pharmacodynamic or exposure-response data for melphalan. |
 | PGx | Ocanto_2020 | not_relevant | 0 | 0 | The paper reports clinical outcomes (GVHD, survival, rejection) of a conditioning regimen but does not investigate the impact of any gene variants on the pharmacokinetics or pharmacodynamics of melphalan. |
 | PGx | Paioli_2014 | not_relevant | 0 | 0 | The paper analyzes the influence of sex and age on toxicity, not the influence of gene variants/genotypes on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Pobel_1996_PAGE | irrelevant | 2 | 0 | The paper is an oral presentation on neural network methodology using melphalan as one of four examples, but no specific numeric pharmacokinetic parameter values for melphalan are provided in the evidence. |
 | PGx | Rabier_1991 | not_relevant | 0 | 0 | The study investigates multifactorial drug resistance in cell lines, not the effect of a specific germline gene variant or genotype on melphalan pharmacokinetics or pharmacodynamics. |
 | PGx | Rapoport_2002 | not_relevant | 0 | 0 | The paper reports clinical outcomes of a high-dose chemotherapy/autotransplant protocol but contains no pharmacogenomic data or analysis of gene variants affecting melphalan PK/PD. |
 | popPK | Taich_2014 | relevant | 8 | 3 | The study reports a population pharmacokinetic model for melphalan in humans, but the specific numeric parameter estimates are not provided in the abstract or text evidence. |
 | popPK | Testart-Paillet_2007 | irrelevant | 0 | 0 | The paper is a review of pharmacodynamic models for hematological toxicity, not a study reporting quantitative pharmacokinetic parameters for melphalan. |
 | PD | Testart-Paillet_2007 | not_relevant | 2 | 0 | The text is a review abstract that mentions melphalan as an example of a drug for which PD models exist, but it does not report specific numeric PD parameters or extractable concentration-effect data in this snippet. |
+| popPK | Tranchand_1995_PAGE | relevant | 9 | 1 | The study describes a population PK model for melphalan with specific parameters (Cl, V1), but the actual numeric parameter estimates are not provided in the text. |
+| popPK | Tranchand_1997_PAGE | relevant | 5 | 2 | The study performs a PK/PD model for melphalan in humans but only reports AUC and PD parameters (AUC50, Emax), lacking standard quantitative disposition parameters (CL, Vd, t1/2) in the provided evidence. |
 | popPK | Trudel_2007 | irrelevant | 0 | 0 | The study focuses on the antimyeloma activity of ABT-737 and its synergy with melphalan, with no pharmacokinetic parameters reported for melphalan. |
 | PD | Trudel_2007 | not_relevant | 0 | 0 | The paper reports PD parameters (EC50) for ABT-737, not melphalan; melphalan is only mentioned as a combination partner without specific dose-response data. |
 | PGx | Winter_2016 | not_relevant | 0 | 0 | The paper investigates the effect of different chemotherapy schedules (conventional vs. metronomic) on cytotoxicity and angiogenesis, but does not report on pharmacogenomic factors (genotypes/variants) influencing PK or PD parameters. |

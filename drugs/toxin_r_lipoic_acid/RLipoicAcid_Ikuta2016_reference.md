@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.30).">human + animal</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.955); x1_cross_check.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.955); the model does not reproduce the paper's terminal half-life (paper 0.233, model 0.234) (+1 more).
 
 <div class="pk-model-meta" hidden drug="(R)-lipoic acid" model-id="RLipoicAcid_Ikuta2016_reference" status="needs_review" stale="false" population="six healthy volunteers" measured-compound="R-α-lipoic acid" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,9 +55,9 @@ Ikuta N, Okamoto H, Furune T, Uekaji Y, Terao K, Uchida R et al. Bioavailability
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.955); x1_cross_check.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00168, model 0.955); the model does not reproduce the paper's terminal half-life (paper 0.233, model 0.234) (+1 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — r lipoic acid: Cmax 1.02 µg/mL, AUCt 43.6 µg·min/mL, t1/2z 14 min.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — r lipoic acid: Cmax 1.02 µg/mL, AUCt 43.6 µg·min/mL, t1/2z 14 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has R-α-lipoic acid (as free R-LA or R-LA/γ-cyclodextrin complex), the second reading R-α-lipoic acid/γ-cyclodextrin; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -152,11 +152,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T1_cmax | reference | fail | 0.0034 | 0.9547 | 280.8 | reported 3.4 µg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped |  | 0.9547 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.9547 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | skipped | 14 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 17.5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 23.3 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | pass | 0.2333 | 0.2336 | 1.001 | reported 14.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 0.2917 | 0.2336 | 0.8008 | reported 17.5 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.3883 | 0.2336 | 0.6015 | reported 23.3 min→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 0.2336 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 0.2336 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | skipped |  | 0.0481 |  | the transcribed record carries no number for this value |
 

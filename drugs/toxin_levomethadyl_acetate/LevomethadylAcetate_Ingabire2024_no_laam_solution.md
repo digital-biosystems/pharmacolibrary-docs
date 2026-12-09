@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 3.7e-05, model 0.997); the model does not reproduce the paper's terminal half-life (paper 3.3, model 13.7).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 3.7e-05, model 0.997); the model does not reproduce the paper's terminal half-life (paper 3.3, model 13.7) (+1 more).
 
 <div class="pk-model-meta" hidden drug="Levomethadyl Acetate" model-id="LevomethadylAcetate_Ingabire2024_no_laam_solution" status="needs_review" stale="false" population="rabbits" measured-compound="Nor-Levo-α-acetylmethadol (nor-LAAM)" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,11 +58,11 @@ Ingabire D, Qin C, Meng T, Raynold AAM, Sudarjat H, Townsend EA et al. Nor-LAAM 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 3.7e-05, model 0.997); the model does not reproduce the paper's terminal half-life (paper 3.3, model 13.7).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 3.7e-05, model 0.997); the model does not reproduce the paper's terminal half-life (paper 3.3, model 13.7) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Fab), so that value has no SI equivalent. None of the extracted parameters is levomethadyl acetate's own; they describe Nor-Levo-α-acetylmethadol. Extracted — Nor-Levo-α-acetylmethadol: AUC∞ 344 h×ng/mL, AUCt 300 h×ng/mL, Cmax 37 ng/mL, tmax 0.25 h, t1/2z 13.7 h, Fab 27.6 %.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -126,12 +126,13 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Nor-Levo-α-acetylmethadol (nor-LAAM)) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 3.7e-05 | 0.9968 | 2.694e+04 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 6.45e-05 | 0.9968 | 1.545e+04 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 3.7e-05 | 0.9968 | 2.694e+04 | reported 37.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 6.45e-05 | 0.9968 | 1.545e+04 | reported 64.5 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.25 | 0.9968 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 8 | 0.9968 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_t_half_beta | reference | fail | 3.3 | 13.7 | 4.152 | hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 3.3 | 13.7 | 4.152 | reported 3.3 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

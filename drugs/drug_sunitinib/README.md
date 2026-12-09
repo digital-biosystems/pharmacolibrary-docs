@@ -105,6 +105,10 @@ Sunitinib is a small-molecule protein kinase inhibitor used to treat renal cell 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Elishmereni_2014_PAGE_tumor_progression](drugs/drug_sunitinib/pd_Elishmereni_2014_PAGE_tumor_progression.md) | tumor progression ← sunitinib · disease-progression model | — | Moran Elishmereni et al., Improved sunitinib therapy in non-small…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hansson_2009_PAGE_VEGF](drugs/drug_sunitinib/pd_Hansson_2009_PAGE_VEGF.md) | VEGF ← sunitinib · indirect response — drug stimulates the loss of VEGF | — | Emma K. Hansson et al., Pharmacokinetic-Pharmacodynamic Modelin…, PAGE (2009) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hansson_2009_PAGE_sKIT](drugs/drug_sunitinib/pd_Hansson_2009_PAGE_sKIT.md) | sKIT ← sunitinib · indirect response — drug inhibits the production of sKIT | — | Emma K. Hansson et al., Pharmacokinetic-Pharmacodynamic Modelin…, PAGE (2009) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hansson_2009_PAGE_sVEGFR_2](drugs/drug_sunitinib/pd_Hansson_2009_PAGE_sVEGFR_2.md) | sVEGFR-2 ← sunitinib · indirect response — drug inhibits the production of sVEGFR-2 | — | Emma K. Hansson et al., Pharmacokinetic-Pharmacodynamic Modelin…, PAGE (2009) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hansson_2009_PAGE_sVEGFR_3](drugs/drug_sunitinib/pd_Hansson_2009_PAGE_sVEGFR_3.md) | sVEGFR-3 ← sunitinib · indirect response — drug inhibits the production of sVEGFR-3 | — | Emma K. Hansson et al., Pharmacokinetic-Pharmacodynamic Modelin…, PAGE (2009) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hansson_2013_ANC](drugs/drug_sunitinib/pd_Hansson_2013_ANC.md) | absolute neutrophil count ← sunitinib · direct Emax (saturable) effect | — | Hansson EK et al., PKPD Modeling of Predictors for Adverse…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.62](https://doi.org/10.1038/psp.2013.62) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hansson_2013_dBP](drugs/drug_sunitinib/pd_Hansson_2013_dBP.md) | diastolic blood pressure ← sunitinib · indirect response — drug stimulates the production of diastolic blood pressure | — | Hansson EK et al., PKPD Modeling of Predictors for Adverse…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.62](https://doi.org/10.1038/psp.2013.62) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Hao_2016_PAGE_tumor_burden](drugs/drug_sunitinib/pd_Hao_2016_PAGE_tumor_burden.md) | tumor burden ← sunitinib · disease-progression model | — | Fangran Hao et al., Pharmacokinetic-pharmacodynamic modelin…, PAGE (2016) | — |
@@ -173,7 +177,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:40 | 0:06 | 57/2/0 | 21/0/0 | 1/0/2 | 3,758/112 | einfracz / qwen3.8-27b | 31 | 4/27 | 30/1 | 0 |
+| 2026-12-08 04:49 | 0:35 | 57/2/0 | 25/0/0 | 1/0/2 | 6,271/3,140 | einfracz / qwen3.8-27b | 31 | 4/27 | 30/1 | 0 |
 
 ## Coverage
 
@@ -184,11 +188,10 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hansson_2012_PAGE.pdf` | Emma K. Hansson et al., PKPD Modeling of Predictors for Side Ef…, PAGE (2012) | popPK | 5 |  |  | The paper describes a PKPD model where sunitinib exposure drives PD effects (hypertension, etc.), but no quantitative sunitinib disposition parameter values (CL, V, ka) are reported in the provided evidence. |
 | `Hamuro_2022.pdf` | Hamuro L et al., Exposure-Response Analysis to Support N…, Clinical cancer research :… (2022) | pd | 5 | [10.1158/1078-0432.CCR-21-3149](https://doi.org/10.1158/1078-0432.CCR-21-3149) | [34980597](https://www.ncbi.nlm.nih.gov/pubmed/34980597) | metadata signals extractable PD data (Exposure-Response) |
 | `Chen_2024.pdf` | Chen Y et al., Development of a new class of potent an…, European journal of medicin… (2024) | pd | 4 | [10.1016/j.ejmech.2023.115931](https://doi.org/10.1016/j.ejmech.2023.115931) | [38016297](https://www.ncbi.nlm.nih.gov/pubmed/38016297) | metadata signals extractable PD data (IC50) |
 | `Mashkani_2016.pdf` | Mashkani B et al., FMS-like tyrosine kinase 3 (FLT3) inhib…, European journal of pharmac… (2016) | pd | 4 | [10.1016/j.ejphar.2016.02.048](https://doi.org/10.1016/j.ejphar.2016.02.048) | [26896780](https://www.ncbi.nlm.nih.gov/pubmed/26896780) | metadata signals extractable PD data (EC50) |
@@ -197,7 +200,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Ding_2013.pdf` | Ding JF et al., [Clinical pharmacokinetics of small mol…, Yao xue xue bao = Acta phar… (2013) | pgx | 7 |  | [24133973](https://www.ncbi.nlm.nih.gov/pubmed/24133973) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Jiang_2020.pdf` | Jiang L et al., The pharmacokinetic interaction between…, Cancer chemotherapy and pha… (2020) | pgx | 7 | [10.1007/s00280-019-03985-1](https://doi.org/10.1007/s00280-019-03985-1) | [31691077](https://www.ncbi.nlm.nih.gov/pubmed/31691077) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
 
-<sub>queue written 2026-12-08 01:40 UTC</sub>
+<sub>queue written 2026-12-08 04:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -212,6 +215,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Beretta_2017 | not_relevant | 0 | 0 | The paper is a review of ABC transporter interactions with TKIs like sunitinib and does not report pharmacogenomic effects of specific gene variants on PK/PD parameters. |
 | popPK | Bilbao-Meseguer_2015 | irrelevant | 0 | 0 | This is a narrative review on drug interactions and contains no original quantitative pharmacokinetic parameter values for sunitinib. |
 | PGx | Bilbao-Meseguer_2015 | not_relevant | 1 | 0 | The paper discusses drug-drug interactions with sunitinib, not pharmacogenomic effects on PK/PD parameters. |
+| popPK | Block_2011_PAGE | irrelevant | 2 | 0 | This is a poster abstract describing a mechanistic modeling approach without providing specific numeric PK parameter values (CL, V, Q) for sunitinib. |
 | popPK | Cassol_2014 | irrelevant | 0 | 0 | The paper is a mechanistic in vitro and immunohistochemistry study of sunitinib's molecular targets and cell cycle effects, containing no pharmacokinetic data. |
 | PGx | Cassol_2014 | not_relevant | 2 | 1 | The paper describes in vitro PD and protein expression in tumors but does not report genotype-dependent changes in sunitinib PK or PD parameters in humans. |
 | popPK | Castellano_2009 | irrelevant | 0 | 0 | This is a human quality-of-life study and reports no quantitative sunitinib pharmacokinetic parameters. |
@@ -251,6 +255,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Gudisela_2017 | not_relevant | 0 | 0 | The paper discusses the synthesis and activity of novel compounds, not sunitinib, and does not report pharmacogenomic effects on sunitinib PK/PD parameters. |
 | popPK | Hamuro_2022 | irrelevant | 0 | 0 | no_text gate: only 130 chars of text extracted (&lt; 400) |
 | PGx | Hamuro_2022 | not_relevant | 0 | 0 | The paper analyzes nivolumab and cabozantinib, not sunitinib. |
+| popPK | Hansson_2009_PAGE | irrelevant | 2 | 0 | The study focuses on pharmacodynamic biomarkers (VEGF, sVEGFR-2, sVEGFR-3, sKIT) and does not report quantitative population PK parameters (CL, V, etc.) for sunitinib itself in the provided text. |
 | popPK | Hansson_2012_PAGE | irrelevant | 5 | 0 | The paper describes a PKPD model where sunitinib exposure drives PD effects (hypertension, etc.), but no quantitative sunitinib disposition parameter values (CL, V, ka) are reported in the provided evidence. |
 | popPK | Hansson_2013 | irrelevant | 3 | 0 | The study uses sunitinib AUC as a fixed exposure predictor for PK/PD modeling of adverse events and does not report quantitative population PK parameters (CL, V, ka, Q) for sunitinib itself. |
 | PGx | Hansson_2013 | not_relevant | 0 | 0 | The paper models PK/PD parameters and adverse effects for sunitinib but does not report any gene variants, genotypes, or pharmacogenomic effects. |
@@ -277,6 +282,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lagache_2026 | irrelevant | 0 | 0 | This is a breast-cancer proteomics and tumoroid drug-testing study with no quantitative sunitinib disposition parameters. |
 | popPK | LeLouedec_2025_PAGE | irrelevant | 3 | 2 | The paper reports a validation study for Model-Informed Precision Dosing (MIPD) using Bayesian estimation, but does not present the original population PK parameter estimates (CL, V, Q, ka) for sunitinib itself. |
 | popPK | Li_2012 | irrelevant | 0 | 0 | The study is a clinical efficacy and safety trial for gastrointestinal stromal tumors and does not report any quantitative pharmacokinetic parameters or population-PK models for sunitinib. |
+| popPK | Lindauer_2009_PAGE | irrelevant | 5 | 1 | The text describes the development of PK models for sunitinib but contains no specific numeric parameter values (CL, V, etc.), only qualitative statements that they were similar to published data. |
 | popPK | Lindauer_2010 | irrelevant | 2 | 0 | The study reports PK/PD model predictions for biomarkers (BP, VEGF) but does not provide numeric quantitative disposition parameters (CL, V, ka, t1/2) for sunitinib in the evidence provided. |
 | PGx | Lindauer_2010 | not_relevant | 0 | 0 | The study describes standard PK/PD modeling in healthy volunteers and does not investigate the impact of genetic variants or genotypes on pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Liu_2020 | not_relevant | 0 | 0 | The paper reports a mechanistic PK/PD model in rats but does not report any gene variant, genotype, or phenotype effects on pharmacokinetic or pharmacodynamic parameters. |

@@ -20,26 +20,50 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| quizartinib | parent | 560.67 | C29H32N6O4S | DrugBank | [24889392](https://pubchem.ncbi.nlm.nih.gov/compound/24889392) | Kang_2020, Solana-Altabella_2025 |
+| quizartinib | parent | 560.67 | C29H32N6O4S | DrugBank | [24889392](https://pubchem.ncbi.nlm.nih.gov/compound/24889392) | Kang_2020, Solana-Altabella_2025, Vaddady_2024 |
 | AC886 | metabolite | — (mass units only) | — | — | — | — |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ac886, peripheral1_ac886</sub> | [Kang_2020_nlmixr2lib](drugs/drug_quizartinib/Quizartinib_Kang2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kang D et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1680](https://doi.org/10.1002/jcph.1680) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ final](drugs/drug_quizartinib/Quizartinib_Kang2020_final.md) | — | parent + metabolite (no model) | 5 (+22 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ final_magnitude_of_interindividual_variability_final_estimate](drugs/drug_quizartinib/Quizartinib_Kang2020_final_magnitude_of_interindividual_vari.md) | — | parent + metabolite (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q61 — no SI value to build from</sub> | [Solana-Altabella_2025_mean](drugs/drug_quizartinib/Quizartinib_SolanaAltabella2025_mean.md) | — | 2-compartment (no model) | 10 | Solana-Altabella A et al., Validation of pharmacokinetic model for…, European journal of clinica… (2025) | [10.1007/s00228-025-03909-4](https://doi.org/10.1007/s00228-025-03909-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ median](drugs/drug_quizartinib/Quizartinib_SolanaAltabella2025_median.md) | — | 2-compartment (no model) | 9 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Kang_2020_final](drugs/drug_quizartinib/Quizartinib_Kang2020_final.md) | — | parent + metabolite (no model) | 5 (+22 cov.) | Kang D et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1680](https://doi.org/10.1002/jcph.1680) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ final_magnitude_of_interindividual_variability_final_estimate](drugs/drug_quizartinib/Quizartinib_Kang2020_final_magnitude_of_interindividual_vari.md) | — | parent + metabolite (no model) | 0 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Vaddady_2024_final](drugs/drug_quizartinib/Quizartinib_Vaddady2024_final.md) | — | parent + metabolite (no model) | 0 | Vaddady P et al., Population pharmacokinetic analysis of…, Clinical and translational… (2024) | [10.1111/cts.70074](https://doi.org/10.1111/cts.70074) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ac886, peripheral1_ac886</sub> | [Vaddady_2024_nlmixr2lib](drugs/drug_quizartinib/Quizartinib_Vaddady2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Vaddady P et al., Population pharmacokinetic analysis of…, Clinical and translational… (2024) | [10.1111/cts.70074](https://doi.org/10.1111/cts.70074) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ final](drugs/drug_quizartinib/Quizartinib_Vaddady2024_final.md) | — | parent + metabolite (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ final_final_quizartinib_model](drugs/drug_quizartinib/Quizartinib_Vaddady2024_final_final_quizartinib_model.md) | — | parent + metabolite (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kang_2021_QTcF](drugs/drug_quizartinib/pd_Kang_2021_QTcF.md) | QTcF ← quizartinib and AC886 · direct sigmoid Emax (Hill) effect | — | Kang D et al., Concentration-QTc analysis of quizartin…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04204-y](https://doi.org/10.1007/s00280-020-04204-y) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vaddady_2024_2_QTcF](drugs/drug_quizartinib/pd_Vaddady_2024_2_QTcF.md) | Fridericia‐corrected QT interval (QTcF) ← quizartinib · direct sigmoid Emax (Hill) effect | — | Vaddady P et al., Concentration-QTcF analysis of quizarti…, Clinical and translational… (2024) | [10.1111/cts.70065](https://doi.org/10.1111/cts.70065) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kang_2018_ACoP_QTcF](drugs/drug_quizartinib/pd_Kang_2018_ACoP_QTcF.md) | QTcF ← quizartinib · direct linear effect | — | Dongwoo Kang et al., Concentration-QT Analysis of Quizartini… (2018) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Kang_2021_QTcF](drugs/drug_quizartinib/pd_Kang_2021_QTcF.md) | QTcF ← quizartinib and AC886 · direct sigmoid Emax (Hill) effect | — | Kang D et al., Concentration-QTc analysis of quizartin…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04204-y](https://doi.org/10.1007/s00280-020-04204-y) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Vaddady_2024_2_QTcF](drugs/drug_quizartinib/pd_Vaddady_2024_2_QTcF.md) | Fridericia‐corrected QT interval (QTcF) ← quizartinib · direct sigmoid Emax (Hill) effect | — | Vaddady P et al., Concentration-QTcF analysis of quizarti…, Clinical and translational… (2024) | [10.1111/cts.70065](https://doi.org/10.1111/cts.70065) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=quizartinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` substrate, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: FLT3 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +77,13 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:09 | 0:04 | 1/5/0 | 2/0/0 | 0/0/0 | 6,269/176 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-08 06:15 | 0:13 | 3/5/0 | 3/0/0 | 0/0/0 | 6,614/1,651 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 3  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -68,6 +92,7 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 |---|---|---|---|---|---|
 | popPK | Glatard_2025_PAGE | irrelevant | 1 | 0 | The paper is a methodology poster describing workflow efficiency for a population PK study; it summarizes qualitative findings (no dose adjustments needed) but does not report specific quantitative parameter values (CL, V, t1/2) in the provided text. |
 | PGx | Glatard_2025_PAGE | not_relevant | 0 | 0 | The paper describes MIDD workflows for quizartinib using demographic covariates (age, weight, CYP3A inhibitors) and does not analyze genetic variants or pharmacogenomic genotypes. |
+| popPK | Kang_2018_ACoP | irrelevant | 2 | 0 | The paper focuses on a concentration-QT relationship analysis and does not report quantitative disposition parameters (CL, V, Q, ka, t1/2 with volume) or a population-PK model for quizartinib. |
 | PGx | Kang_2020 | not_relevant | 1 | 0 | The paper reports population PK covariates like race and CYP3A inhibitors but does not report specific gene variants/genotypes affecting quizartinib PK. |
 | popPK | Kang_2021 | irrelevant | 1 | 0 | This is a human concentration–QTc analysis, not a disposition study, and no quizartinib PK parameter values are reported here. |
 | popPK | Olíva_2026 | irrelevant | 0 | 0 | The paper focuses on patient-reported outcomes and quality of life in a clinical trial, containing no pharmacokinetic parameters or disposition data for quizartinib. |

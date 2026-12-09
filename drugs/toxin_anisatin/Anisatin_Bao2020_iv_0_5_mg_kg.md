@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> Anisatin’s terminal half-life was 1.42 h versus the paper’s 5.1 h, and its absorption-rate parameter lacked a reported estimate, so the record was held back.
+> The model does not reproduce the paper's terminal half-life (paper 5.1, model 1.42); ka use library defaults, not estimates from this paper (+1 more).
 
 <div class="pk-model-meta" hidden drug="Anisatin" model-id="Anisatin_Bao2020_iv_0_5_mg_kg" status="needs_review" stale="false" population="mice" measured-compound="Anisatin" parameterization="apparent" topology="1C"></div>
 
@@ -60,11 +60,11 @@ Bao X, Jiang X, Ma J, Wang X, Zhou Q. Bioavailability and Pharmacokinetics of An
 
 ### Reviewer guidance
 
-**Anisatin’s terminal half-life was 1.42 h versus the paper’s 5.1 h, and its absorption-rate parameter lacked a reported estimate, so the record was held back.**
+**The model does not reproduce the paper's terminal half-life (paper 5.1, model 1.42); ka use library defaults, not estimates from this paper (+1 more).**
 
-The model does not reproduce the paper's terminal half-life (paper 5.1, model 1.42); simulated as the paper dosed it, the model's terminal half-life differs from the reported value by more than the tolerance. The absorption rate and absorption lag time were left at library placeholders rather than estimated from the paper, so these profile-affecting values are unsupported. The model assumed first-order depot absorption, F=1 and Fm=1, with no molar correction; one reported parameter had a unit that could not be converted to SI, leaving its SI value unavailable. Extracted — anisatin: AUC 804 ng/mL·h, MRT 1.2 h, t1/2z 1.2 h, CL/F 0.7 l/h/kg, V/F 1.1 l/kg, Cmax 795 ng/ml.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — anisatin: AUC 804 ng/mL·h, MRT 1.2 h, t1/2z 1.2 h, CL/F 0.7 l/h/kg, V/F 1.1 l/kg, Cmax 795 ng/ml.
 
-<sub>reviewed by gpt-6-luna</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -135,9 +135,9 @@ The model does not reproduce the paper's terminal half-life (paper 5.1, model 1.
 | T3_output_variable |  | pass | C_central (measured=Anisatin) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable; input_model: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_t_half_terminal | reference | fail | 5.1 | 1.418 | 0.2781 | reported 5.1 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 5.1 | 1.423 | 0.279 | reported 5.1 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

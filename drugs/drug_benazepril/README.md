@@ -20,13 +20,14 @@ Benazepril is an ACE inhibitor prescribed for hypertension, congestive heart fai
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| benazepril | parent | 424.49 | C24H28N2O5 | DrugBank | [5362124](https://pubchem.ncbi.nlm.nih.gov/compound/5362124) | King_2003 |
+| benazepril | parent | 424.49 | C24H28N2O5 | DrugBank | [5362124](https://pubchem.ncbi.nlm.nih.gov/compound/5362124) | King_2003, Luo_2024 |
 | benazeprilat | metabolite | 396.45 | — | the paper | — | King_2003 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, wal…</sub> | [Luo_2024_nlmixr2lib_pbpk](drugs/drug_benazepril/Benazepril_Luo2024_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Luo (2024) | — |
 | <span class="pk-rf" hidden data-species="cat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [King_2003_repeated_administration_n_6](drugs/drug_benazepril/Benazepril_King2003_repeated_administration_n_6.md) | — | 1-compartment (no model) | 8 | King JN et al., Pharmacokinetic/pharmacodynamic modelli…, Journal of veterinary pharm… (2003) | [10.1046/j.1365-2885.2003.00468.x](https://doi.org/10.1046/j.1365-2885.2003.00468.x) |
 | <span class="pk-rf" hidden data-species="cat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ single_administration_n_5](drugs/drug_benazepril/Benazepril_King2003_single_administration_n_5.md) | — | 1-compartment (no model) | 8 |  |  |
 
@@ -53,6 +54,20 @@ Benazepril is an ACE inhibitor prescribed for hypertension, congestive heart fai
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=benazepril).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC15A1` substrate | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC15A2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ACE (inhibitor), ACE (target), ACE2 (target), ADRB2 (target), MTHFR (safety_allele), MTHFR (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -65,22 +80,21 @@ Benazepril is an ACE inhibitor prescribed for hypertension, congestive heart fai
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 11:35 | 0:01 | 0/2/0 | 1/0/0 | 2/0/3 | 5,048/112 | einfracz / qwen3.8-27b | 8 | 8/0 | 1/7 | 0 |
+| 2026-12-08 00:40 | 0:02 | 1/2/0 | 1/0/0 | 2/0/3 | 3,892/127 | einfracz / qwen3.8-27b | 8 | 8/0 | 1/7 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 19 matched, 19 returned
 - **screened:** 8  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Schneider_2021_PAGE.pdf` | Benjamin K. Schneider et al., A Quantitative Systems Pharmacology Mod…, PAGE (2021) | popPK | 8 |  |  | The study models benazepril pharmacokinetics (via its active metabolite benazeprilat) in dogs, but the specific numeric parameter values (CL, V, ka, etc.) are not listed in the provided evidence text. |
 | `King_1997.pdf` | King JN et al., Pharmacokinetics of the angiotensin-con…, Xenobiotica; the fate of fo… (1997) | pd | 5 | [10.1080/004982597240181](https://doi.org/10.1080/004982597240181) | [9293618](https://www.ncbi.nlm.nih.gov/pubmed/9293618) | metadata signals extractable PD data (Emax) |
 | `King_1999.pdf` | King JN et al., Plasma angiotensin converting enzyme ac…, Journal of veterinary pharm… (1999) | pd | 5 | [10.1046/j.1365-2885.1999.00230.x](https://doi.org/10.1046/j.1365-2885.1999.00230.x) | [10651464](https://www.ncbi.nlm.nih.gov/pubmed/10651464) | metadata signals extractable PD data (Emax) |
 | `Manson_2025.pdf` | Manson E et al., Dose-exposure-response of CARDALIS® (be…, Journal of veterinary inter… (2025) | pd | 5 | [10.1111/jvim.17255](https://doi.org/10.1111/jvim.17255) | [39601373](https://www.ncbi.nlm.nih.gov/pubmed/39601373) | metadata signals extractable PD data (exposure-response) |
@@ -88,7 +102,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Serrano-Rodríguez_2017.pdf` | Serrano-Rodríguez JM et al., Pharmacokinetic/pharmacodynamic modelin…, Research in veterinary scie… (2017) | pd | 5 | [10.1016/j.rvsc.2017.03.016](https://doi.org/10.1016/j.rvsc.2017.03.016) | [28371693](https://www.ncbi.nlm.nih.gov/pubmed/28371693) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Toutain_2000.pdf` | Toutain PL et al., Benazeprilat disposition and effect in…, The Journal of pharmacology… (2000) | pd | 5 |  | [10688627](https://www.ncbi.nlm.nih.gov/pubmed/10688627) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-12-07 11:35 UTC</sub>
+<sub>queue written 2026-12-08 00:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -100,6 +114,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | King_1997 | not_relevant | 0 | 0 | The paper reports only pharmacokinetics of benazepril and benazeprilat in dogs, with no concentration-effect or dose-response relationship or PD parameters described. |
 | popPK | King_1999 | irrelevant | 0 | 0 | no_text gate: only 169 chars of text extracted (&lt; 400) |
 | popPK | Manson_2025 | irrelevant | 0 | 0 | no_text gate: only 161 chars of text extracted (&lt; 400) |
+| popPK | Mochel_2012_PAGE | irrelevant | 2 | 0 | The study describes a PK/PD model of the pharmacodynamic effect on the RAAS cascade (Renin, Angiotensin II, Aldosterone) rather than reporting quantitative disposition parameters (CL, V, Q) for benazepril itself, and no numeric parameter values are present in the text. |
 | popPK | Mochel_2015 | irrelevant | 0 | 0 | no_text gate: only 173 chars of text extracted (&lt; 400) |
 | popPK | Reinisch_2023 | relevant | 8 | 0 | The paper describes a PBPK and population PK model for benazepril/benazeprilat, but the specific numeric parameter values are not present in the provided evidence. |
 | popPK | Schneider_2021_PAGE | relevant | 8 | 0 | The study models benazepril pharmacokinetics (via its active metabolite benazeprilat) in dogs, but the specific numeric parameter values (CL, V, ka, etc.) are not listed in the provided evidence text. |

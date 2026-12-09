@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Bioavailability (F) and lag time (Tlag) were unreported in the abstract and filled with library defaults, lacking extraction or justification for ergonovine.
+> The model does not reproduce the paper's terminal half-life (paper 2.06, model 1.36); f use library defaults, not estimates from this paper (+1 more).
 
 <div class="pk-model-meta" hidden drug="Ergonovine" model-id="Ergonovine_de1994_reference" status="needs_review" stale="false" population="six human male subjects" measured-compound="ergonovine" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,11 +55,11 @@ de Groot AN, Vree TB, Hekster YA, van den Biggelaar-Martea M, van Dongen PW, van
 
 ### Reviewer guidance
 
-**Bioavailability (F) and lag time (Tlag) were unreported in the abstract and filled with library defaults, lacking extraction or justification for ergonovine.**
+**The model does not reproduce the paper's terminal half-life (paper 2.06, model 1.36); f use library defaults, not estimates from this paper (+1 more).**
 
-The model was built from abstract summary statistics, lacking a fitted model for these structural parameters. While clearance, volumes, and half-lives were extracted, bioavailability and lag time were not, necessitating the use of unconstrained placeholder values. This substitution prevents validation of the simulated ergonovine profile against the actual study data. Extracted — ergonovine: t1/2α 0.18 h, t1/2β 2.06 h, CL 35.9 l h-1, Vss 73.4 L, t1/2ka 0.19 h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ergonovine: t1/2α 0.18 h, t1/2β 2.06 h, CL 35.9 l h-1, Vss 73.4 L, t1/2ka 0.19 h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -121,14 +121,16 @@ The model was built from abstract summary statistics, lacking a fitted model for
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=ergonovine) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=ergonovine) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 2.06 | 1.361 | 0.6606 | reported 2.06 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -144,13 +146,13 @@ The model was built from abstract summary statistics, lacking a fitted model for
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_modelica.zip" download>Ergonovine_de1994_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_modelica.zip" download>Ergonovine_de1994_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_fmi.zip" download>Ergonovine_de1994_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_matlab.zip" download>Ergonovine_de1994_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_matlab.zip" download>Ergonovine_de1994_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_matlab_simbio.zip" download>Ergonovine_de1994_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_sbml.zip" download>Ergonovine_de1994_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_cellml.zip" download>Ergonovine_de1994_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_sbml.zip" download>Ergonovine_de1994_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_cellml.zip" download>Ergonovine_de1994_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_ergonovine/Ergonovine_de1994_reference/Ergonovine_de1994_reference_nlmixr2.zip" download>Ergonovine_de1994_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -172,7 +174,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdPerKg` | 0.001049 | m3/kg |
 | input | model | `ka` | 0.001013 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

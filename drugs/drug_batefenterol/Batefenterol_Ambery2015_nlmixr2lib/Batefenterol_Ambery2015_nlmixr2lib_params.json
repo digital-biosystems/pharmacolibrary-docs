@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Batefenterol_Ambery2015_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.74025
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 0.00026218916666666665,
+  "F": 1.0,
+  "MM": 0.74025,
+  "Tlag": 0.0,
+  "VdPerKg": 0.007474557142857144,
+  "VdpPerKg": 0.3053642857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 0.00039113888888888884,
+  "k21": 0.00039113888888888884,
+  "ka": 0.00011407111111111112,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2597.194388777555
+ },
+ "reference_peaks": {
+  "C_central": 1.384298145489249e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

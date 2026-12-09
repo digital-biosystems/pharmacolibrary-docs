@@ -43,7 +43,28 @@ Prazosin is an alpha-adrenoreceptor antagonist used to treat high blood pressure
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Grahnén_1981_reference](drugs/drug_prazosin/Prazosin_Grahnn1981_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Grahnén A et al., Prazosin kinetics in hypertension, Clinical pharmacology and t… (1981) | [10.1038/clpt.1981.186](https://doi.org/10.1038/clpt.1981.186) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Meredith_1985_reference](drugs/drug_prazosin/Prazosin_Meredith1985_reference.md) | — | parent + metabolite (no model) | 2 | Meredith PA et al., Application of pharmacokinetic-pharmaco…, Journal of cardiovascular p… (1985) | [10.1097/00005344-198505000-00019](https://doi.org/10.1097/00005344-198505000-00019) |
-| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Rubin_1979_reference](drugs/drug_prazosin/Prazosin_Rubin1979_reference.md) | held back | 1-compartment, IV | 4 | Rubin P et al., Prazosin first-pass metabolism and hepa…, Journal of cardiovascular p… (1979) | [10.1097/00005344-197911000-00005](https://doi.org/10.1097/00005344-197911000-00005) |
+| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Rubin_1979_reference](drugs/drug_prazosin/Prazosin_Rubin1979_reference.md) | held back | 1-compartment, IV | 4 | Rubin P et al., Prazosin first-pass metabolism and hepa…, Journal of cardiovascular p… (1979) | [10.1097/00005344-197911000-00005](https://doi.org/10.1097/00005344-197911000-00005) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=prazosin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/modulator/substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood | `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/modulator/substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/modulator/substrate, `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/modulator/substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | `SLC22A1` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/modulator/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/modulator/substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA1D (target), ADRA2A (binder), ADRA2B (binder), KCNH2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

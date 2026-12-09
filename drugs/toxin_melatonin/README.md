@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Melatonin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Melatonin_Merchant2013_reference&quot;,&quot;label&quot;:&quot;Merchant_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Melatonin_Merchant2013_reference&quot;,&quot;label&quot;:&quot;Merchant_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Melatonin
 
@@ -34,7 +34,7 @@ Melatonin is a biogenic amine that is found in animals, plants and microbes. Aar
 
 ## Start here
 
-> **Merchant_2013_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> preterm infants, n = 18. [Run it in the simulator](drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md?tab=Simulation) · [record](drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md)
+> **Merchant_2013_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> preterm infants, n = 18. [Run it in the simulator](drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md?tab=Simulation) · [record](drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -42,7 +42,7 @@ Melatonin is a biogenic amine that is found in animals, plants and microbes. Aar
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Merchant_2013_reference](drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Merchant NM et al., Pharmacokinetics of melatonin in preter…, British journal of clinical… (2013) | [10.1111/bcp.12092](https://doi.org/10.1111/bcp.12092) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Merchant_2013_reference](drugs/toxin_melatonin/Melatonin_Merchant2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Merchant NM et al., Pharmacokinetics of melatonin in preter…, British journal of clinical… (2013) | [10.1111/bcp.12092](https://doi.org/10.1111/bcp.12092) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Charles_2009_reference](drugs/toxin_melatonin/Melatonin_Charles2009_reference.md) | — | 1-compartment (no model) | 0 | Charles B et al., A population pharmacokinetic turnover a…, Journal of pharmaceutical s… (2009) | [10.1002/jps.21407](https://doi.org/10.1002/jps.21407) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'CLint (L/min)' N…</sub> | [Galley_2022_reference](drugs/toxin_melatonin/Melatonin_Galley2022_reference.md) | — | parent + metabolite (no model) | 6 | Galley HF et al., Dose assessment of melatonin in sepsis…, Journal of pineal research (2022) | [10.1111/jpi.12830](https://doi.org/10.1111/jpi.12830) |
 
@@ -88,7 +88,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 - **PubMed hits:** 593 matched, 161 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

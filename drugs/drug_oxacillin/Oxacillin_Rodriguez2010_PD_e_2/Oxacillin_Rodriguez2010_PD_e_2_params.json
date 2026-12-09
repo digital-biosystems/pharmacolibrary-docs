@@ -6,15 +6,15 @@
  ],
  "parameters": {
   "E0": 0.0,
-  "EC50": 1.78,
+  "EC50": 2.06018518519e-11,
   "Emax": -5.1,
-  "exposure_per_s": 1.0,
+  "exposure_per_s": 1.15740740741e-11,
   "gamma": 1.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "1.78": -2.55
+  "2.060185185185185e-11": -2.55
  },
  "stop_time": 18.0,
  "subtitle": "net antibacterial effect (log10 CFU/g) after 24 h of treatment (E) against dose",
@@ -23,10 +23,10 @@
  "title": "Dose–response simulated by the PD model",
  "units": {
   "EC50": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "mg/kg per day",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 1.1574074074074074e-11,
+   "si_unit": "1/s"
   },
   "Emax": {
    "display_only": true,
@@ -35,18 +35,18 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "mg/kg per day",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 1.1574074074074074e-11,
+   "si_unit": "1/s"
   },
   "response_unit": "log10 CFU/g"
  },
  "x_axis": {
   "display_unit": "mg/kg per day",
-  "factor": 1.0,
+  "factor": 1.1574074074074074e-11,
   "label": "dose",
-  "per_s": 1.0,
+  "per_s": 1.15740740741e-11,
   "variable": "exposure"
  },
  "y_axis": {

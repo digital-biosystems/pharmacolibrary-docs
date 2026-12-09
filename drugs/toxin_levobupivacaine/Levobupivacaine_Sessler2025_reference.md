@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Record rejected because k12 and Tlag were defaulted rather than extracted from the paper, affecting the simulated pharmacokinetic profile for levobupivacaine.
+> K12 use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Levobupivacaine" model-id="Levobupivacaine_Sessler2025_reference" status="needs_review" stale="false" population="adults undergoing bunionectomy" measured-compound="Bupivacaine" parameterization="apparent" topology="2C"></div>
 
@@ -60,11 +60,11 @@ Sessler DI, Bao X, Leiman D, Song J, Chittenden J, Voelkner A et al. A Phase I S
 
 ### Reviewer guidance
 
-**Record rejected because k12 and Tlag were defaulted rather than extracted from the paper, affecting the simulated pharmacokinetic profile for levobupivacaine.**
+**K12 use library defaults, not estimates from this paper; t6_deviations.**
 
-The model builder substituted library defaults for the intercompartmental transfer rate constant (k12) and lag time (Tlag) instead of extracting estimates from the source. These unspecified values directly influence the shape of the predicted concentration-time profile, rendering the model unsupported by the published data. Extracted — levobupivacaine: MRT 58.1 h, V1/F 171 L, CL/F 13.5 L/h, kabs 3.51 h−1, V2/F 91.9 L, Q/F 30 L/h.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — levobupivacaine: MRT 58.1 h, V1/F 171 L, CL/F 13.5 L/h, kabs 3.51 h−1, V2/F 91.9 L, Q/F 30 L/h.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -139,6 +139,7 @@ The model builder substituted library defaults for the intercompartmental transf
 | T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

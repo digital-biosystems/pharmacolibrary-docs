@@ -39,10 +39,11 @@ Fexofenadine is a second-generation antihistamine used to treat allergic rhiniti
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Gaspar_2025_nlmixr2lib](drugs/drug_fexofenadine/Fexofenadine_Gaspar2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Gaspar F et al., Improving Understanding of Fexofenadine…, Clinical pharmacokinetics (2025) | [10.1007/s40262-024-01470-4](https://doi.org/10.1007/s40262-024-01470-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: biomarker_kinetics_as_drug_pk</sub> | [↳ reference](drugs/drug_fexofenadine/Fexofenadine_Gaspar2025_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub><br><sub>blocking: T1_cmax</sub> | [Jang_2023_reference](drugs/drug_fexofenadine/Fexofenadine_Jang2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Jang JH et al., Quantitative assessment of the relevanc…, Journal of pharmaceutical a… (2023) | [10.1016/j.jpha.2023.04.001](https://doi.org/10.1016/j.jpha.2023.04.001) |
 | <span class="pk-rf" hidden data-species="horse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88 — no SI value to build from</sub> | [Olsén_2006_reference](drugs/drug_fexofenadine/Fexofenadine_Olsn2006_reference.md) | — | 1-compartment (no model) | 5 | Olsén L et al., Fexofenadine in horses: pharmacokinetic…, Journal of veterinary pharm… (2006) | [10.1111/j.1365-2885.2006.00724.x](https://doi.org/10.1111/j.1365-2885.2006.00724.x) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Sjögren_2014_reference](drugs/drug_fexofenadine/Fexofenadine_Sjgren2014_reference.md) | — | 1-compartment (no model) | 4 | Sjögren E et al., Effects of verapamil on the pharmacokin…, European journal of pharmac… (2014) | [10.1016/j.ejps.2013.09.014](https://doi.org/10.1016/j.ejps.2013.09.014) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: biomarker_kinetics_as_drug_pk</sub> | [Gaspar_2025_reference](drugs/drug_fexofenadine/Fexofenadine_Gaspar2025_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Gaspar F et al., Improving Understanding of Fexofenadine…, Clinical pharmacokinetics (2025) | [10.1007/s40262-024-01470-4](https://doi.org/10.1007/s40262-024-01470-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Krishna_2004_reference](drugs/drug_fexofenadine/Fexofenadine_Krishna2004_reference.md) | — | 1-compartment (no model) | 0 | Krishna R et al., The utility of mixed-effects covariate…, Biopharmaceutics & drug dis… (2004) | [10.1002/bdd.425](https://doi.org/10.1002/bdd.425) |
 
 ## Pharmacodynamics (PD)
@@ -53,6 +54,8 @@ Fexofenadine is a second-generation antihistamine used to treat allergic rhiniti
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Peniche_2020_parasite_inhibition](drugs/drug_fexofenadine/pd_Peniche_2020_parasite_inhibition.md) | parasite inhibition ← Fexofenadine · inhibition effect | — | Peniche AG et al., Efficacy of histamine H1 receptor antag…, PLoS neglected tropical dis… (2020) | [10.1371/journal.pntd.0008482](https://doi.org/10.1371/journal.pntd.0008482) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Triggiani_2001_IL_6](drugs/drug_fexofenadine/pd_Triggiani_2001_IL_6.md) | IL-6 release ← fexofenadine · inhibition effect | — | Triggiani M et al., Histamine induces exocytosis and IL-6 p…, Journal of immunology (Balt… (2001) | [10.4049/jimmunol.166.6.4083](https://doi.org/10.4049/jimmunol.166.6.4083) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Triggiani_2001_beta_glucuronidase_release](drugs/drug_fexofenadine/pd_Triggiani_2001_beta_glucuronidase_release.md) | beta-glucuronidase release ← fexofenadine · inhibition effect | — | Triggiani M et al., Histamine induces exocytosis and IL-6 p…, Journal of immunology (Balt… (2001) | [10.4049/jimmunol.166.6.4083](https://doi.org/10.4049/jimmunol.166.6.4083) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Schoemaker_2011_PAGE_TSSC](drugs/drug_fexofenadine/pd_Schoemaker_2011_PAGE_TSSC.md) | Total Symptom Severity Complex ← fexofenadine · categorical (graded) response model | — | Rik Schoemaker et al., Modelling Ordered Categorical Allergic…, PAGE (2011) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Schoemaker_2011_PAGE_allergic_rhinitis_scores](drugs/drug_fexofenadine/pd_Schoemaker_2011_PAGE_allergic_rhinitis_scores.md) | allergic rhinitis scores ← fexofenadine · categorical (graded) response model | — | Rik Schoemaker et al., Modelling Ordered Categorical Allergic…, PAGE (2011) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -68,6 +71,25 @@ Fexofenadine is a second-generation antihistamine used to treat allergic rhiniti
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fexofenadine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCC2` substrate, `SLCO1A2` substrate, `SLCO2B1` substrate/transport | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `SLCO1A2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `SLCO1B1` substrate/transport, `SLCO1B3` substrate, `SLCO2B1` substrate/transport | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC2` substrate, `SLC22A8` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCC2` substrate, `ABCC3` substrate | DrugBank actor |
+| excretion | small intestine | `ABCC3` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HRH1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -80,24 +102,14 @@ Fexofenadine is a second-generation antihistamine used to treat allergic rhiniti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:22 | 0:02 | 3/2/0 | 4/0/0 | 0/0/2 | 3,210/159 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 02:17 | 0:08 | 4/2/0 | 6/0/0 | 0/0/2 | 5,090/1,182 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 18 matched, 15 returned
 - **screened:** 7  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kilford_2025_PAGE.pdf` | Peter Kilford et al., Development of network-based PBPK model…, PAGE (2025) | popPK | 8 |  |  | The paper describes a PBPK model for fexofenadine as a P-gp substrate, but specific quantitative parameter values are not provided in the text, only general verification statements. |
-
-<sub>queue written 2026-12-07 02:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +121,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper reports the development and validation of PBPK models for drug-drug interactions (DDIs) involving fexofenadine as a P-gp substrate, but it does not report pharmacogenomic effects (gene variants/genotypes) on its PK or PD parameters. |
 | popPK | Krishna_2004 | relevant | 8 | 2 | The paper reports a population pharmacokinetic analysis for fexofenadine, but specific numeric parameter estimates (CL, V, etc.) are not explicitly listed in the provided text, only relative differences and dose recommendations. |
 | PGx | Krishna_2004 | not_relevant | 0 | 0 | The study analyzes the effect of age and body weight on fexofenadine pharmacokinetics, but does not report any pharmacogenomic (gene variant/genotype) effects. |
+| popPK | MangasSanjuan_2012_PAGE | irrelevant | 0 | 0 | The study is an in-vitro mechanistic permeability study using Caco-2 cells, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.) in an organism. |
 | popPK | Martinez_2014 | relevant | 10 | 0 | A population PK model is described, but no numeric disposition parameter values are provided in the evidence. |
 | popPK | McAleer_2019 | irrelevant | 1 | 1 | Fexofenadine is measured only as a metabolite of terfenadine, and model parameter values are referenced in a supplement not provided. |
 | PGx | Olsén_2006 | not_relevant | 0 | 0 | The study examines the effect of ivermectin pretreatment on fexofenadine PK/PD, not the effect of a genetic variant. |

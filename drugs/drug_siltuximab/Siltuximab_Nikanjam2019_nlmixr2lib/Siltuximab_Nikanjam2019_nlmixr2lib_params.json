@@ -1,0 +1,29 @@
+{
+ "dose_source": "WHO ATC DDD 37 mg parenteral (L04AC11)",
+ "model_id": "Siltuximab_Nikanjam2019_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.679225e-08,
+  "F": 1.0,
+  "VdPerKg": 0.00011607000000000002,
+  "VdpPerKg": 9.926214285714285e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3.7e-05,
+  "k12": 7.222222222222222e-09,
+  "k21": 7.222222222222222e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662114
+ },
+ "reference_peaks": {
+  "C_central": 0.004549866912745869
+ },
+ "stop_time": 1728000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

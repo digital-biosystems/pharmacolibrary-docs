@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Fenoxaprop-ethyl&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FenoxapropEthyl_Jing2017_reference&quot;,&quot;label&quot;:&quot;Jing_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FenoxapropEthyl_Jing2017_reference&quot;,&quot;label&quot;:&quot;Jing_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Fenoxaprop-ethyl
 
@@ -30,7 +30,7 @@ ACCLAIM (organic nitrate combined with L-arginine), is an oral proprietary nitra
 
 ## Start here
 
-> **Jing_2017_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> frogs and tadpoles. [Run it in the simulator](drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md?tab=Simulation) · [record](drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md)
+> **Jing_2017_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> frogs and tadpoles. [Run it in the simulator](drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md?tab=Simulation) · [record](drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,7 +38,7 @@ ACCLAIM (organic nitrate combined with L-arginine), is an oral proprietary nitra
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="other animal" data-age="mixed" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Jing_2017_reference](drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Jing X et al., Exposure of frogs and tadpoles to chira…, Chemosphere (2017) | [10.1016/j.chemosphere.2017.07.132](https://doi.org/10.1016/j.chemosphere.2017.07.132) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="mixed" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Jing_2017_reference](drugs/toxin_fenoxaprop_ethyl/FenoxapropEthyl_Jing2017_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Jing X et al., Exposure of frogs and tadpoles to chira…, Chemosphere (2017) | [10.1016/j.chemosphere.2017.07.132](https://doi.org/10.1016/j.chemosphere.2017.07.132) |
 
 ## ADME sites
 

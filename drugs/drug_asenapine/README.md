@@ -40,13 +40,14 @@ Asenapine is an atypical antipsychotic used to treat schizophrenia, acute mania,
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Dogterom_2018_nlmixr2lib](drugs/drug_asenapine/Asenapine_Dogterom2018_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Dogterom P et al., Asenapine pharmacokinetics and tolerabi…, Drug design, development an… (2018) | [10.2147/DDDT.S171475](https://doi.org/10.2147/DDDT.S171475) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Vd, Tlag left at base-class defaults</sub> | [↳ reference](drugs/drug_asenapine/Asenapine_Dogterom2018_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: T3_topology_template</sub> | [↳ reference](drugs/drug_asenapine/Asenapine_Dogterom2018_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Dogterom_2015_reference](drugs/drug_asenapine/Asenapine_Dogterom2015_reference.md) | — | 1-compartment (no model) | 0 | Dogterom P et al., The effect of food on the high clearanc…, European journal of clinica… (2015) | [10.1007/s00228-013-1587-4](https://doi.org/10.1007/s00228-013-1587-4) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Friberg_2008_PAGE_Total_PANSS](drugs/drug_asenapine/pd_Friberg_2008_PAGE_Total_PANSS.md) | Total PANSS ← asenapine · direct linear effect | — | Lena E. Friberg et al., Modeling and Simulation of the Asenapin…, PAGE (2008) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Friberg_2009_PANSS](drugs/drug_asenapine/pd_Friberg_2009_PANSS.md) | total Positive and Negative Syndrome Scale scores ← asenapine · direct Emax (saturable) effect | — | Friberg LE et al., Modeling and simulation of the time cou…, Clinical pharmacology and t… (2009) | [10.1038/clpt.2009.44](https://doi.org/10.1038/clpt.2009.44) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span> | [Seo_2022_Kv_current](drugs/drug_asenapine/pd_Seo_2022_Kv_current.md) | Kv current ← asenapine · direct sigmoid Emax (Hill) effect | — | Seo MS et al., Asenapine, an atypical antipsychotic, b…, European journal of pharmac… (2022) | [10.1016/j.ejphar.2022.175318](https://doi.org/10.1016/j.ejphar.2022.175318) |
 
@@ -77,7 +78,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:18 | 0:01 | 2/1/0 | 2/0/0 | 0/0/0 | 2,935/32 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-08 05:05 | 0:01 | 2/1/0 | 3/0/0 | 0/0/0 | 3,904/108 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -85,6 +86,16 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `DeGreef_2008_PAGE.pdf` | Rik de Greef et al., Modeling and Simulation to Integrate Ef…, PAGE (2008) | popPK | 7 |  |  | The paper describes a population PK model for asenapine but provides no numeric parameter values in the abstract; specific estimates are likely in the full text or supplementary material not included in the evidence. |
+
+<sub>queue written 2026-12-08 05:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +107,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | Chapel_2011 | not_relevant | 0 | 0 | The study evaluates QTc analysis methods (IUT vs E-R) in a TQT study and does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters of asenapine. |
 | popPK | Citrome_2022 | irrelevant | 0 | 0 | The paper is a post hoc analysis of the efficacy (hostility symptoms) of an asenapine transdermal patch and does not report any pharmacokinetic parameters or disposition data. |
 | PGx | Citrome_2022 | not_relevant | 0 | 0 | The paper reports clinical efficacy outcomes (PANSS scores) and does not investigate the impact of gene variants or genotypes on pharmacokinetics or pharmacodynamics. |
+| popPK | DeGreef_2008_PAGE | relevant | 7 | 1 | The paper describes a population PK model for asenapine but provides no numeric parameter values in the abstract; specific estimates are likely in the full text or supplementary material not included in the evidence. |
 | PGx | Dogterom_2015 | not_relevant | 0 | 0 | The study investigates the effect of food intake on the pharmacokinetics of asenapine in healthy volunteers and does not report any pharmacogenomic (gene variant/genotype) influences. |
 | popPK | Friberg_2009 | irrelevant | 2 | 0 | The paper describes a pharmacokinetic-pharmacodynamic (PK-PD) model focused on efficacy and dropout, but does not report quantitative disposition parameters (CL, V, etc.) for asenapine in the provided evidence. |
 | PGx | Friberg_2009 | not_relevant | 0 | 0 | The paper focuses on general pharmacokinetic-pharmacodynamic modeling and trial simulation for asenapine, with no mention of gene variants or pharmacogenomic factors. |

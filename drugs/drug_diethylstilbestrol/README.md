@@ -14,9 +14,19 @@ Diethylstilbestrol is a synthetic, nonsteroidal estrogen used to treat breast an
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q423989](https://www.wikidata.org/wiki/Q423989), [Wikipedia](https://en.wikipedia.org/wiki/Diethylstilbestrol?oldid=1380662792) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| diethylstilbestrol | parent | 268.356 | C18H20O2 | DrugBank | [3054](https://pubchem.ncbi.nlm.nih.gov/compound/3054) | PK_2cmt_transit_mm_des |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [PK_2cmt_transit_mm_des_nlmixr2lib_pk_2cmt_transit_mm](drugs/drug_diethylstilbestrol/Diethylstilbestrol_PK2cmttransitmmdes_nlmixr2lib_pk_2cmt_tra.md) | — | nonlinear / manual (no model) | 0 | PK_2cmt_transit_mm_des | — |
 
 ## Pharmacodynamics (PD)
 
@@ -34,6 +44,30 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Huang_2014_luciferase_activity](drugs/drug_diethylstilbestrol/pd_Huang_2014_luciferase_activity.md) | luciferase activity ← diethylstilbestrol · direct sigmoid Emax (Hill) effect | — | Huang X et al., A novel ERα-mediated reporter gene assa…, Toxicology mechanisms and m… (2014) | [10.3109/15376516.2014.945107](https://doi.org/10.3109/15376516.2014.945107) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.99).">bird</span> | [Ishihara_2003_125I_T3_binding_to_qTR_LBD](drugs/drug_diethylstilbestrol/pd_Ishihara_2003_125I_T3_binding_to_qTR_LBD.md) | [125I]triiodothyronine binding to the ligand-binding domain of thyroid hormone receptor beta ← diethylstilbestrol · model not identified | — | Ishihara A et al., The effect of endocrine disrupting chem…, General and comparative end… (2003) | [10.1016/s0016-6480(03)00197-7](https://doi.org/10.1016/s0016-6480(03)00197-7) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=diethylstilbestrol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` inhibitor, `SLCO2B1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `COMT` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate | DrugBank actor |
+| metabolism | liver | `COMT` substrate, `CYP2C8` inhibitor/substrate, `CYP2C9` inhibitor, `CYP2E1` inhibitor, `CYP3A4` inhibitor/substrate, `SLCO1B1` inhibitor, `SLCO2B1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCB11` substrate, `ABCG2` inhibitor | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | prostate gland | `AR` target | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ESR1 (target), ESR2 (target), ESRRA (unknown), ESRRB (unknown), ESRRG (target), NCOA2 (unknown), NR1I2 (unknown), SHBG (unknown), TTR (unknown).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -46,13 +80,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:58 | 13:31 | 0/0/0 | 6/5/0 | 0/0/0 | 977,286/11,735 | einfracz / qwen3.8-27b | 35 | 4/30 | 35/0 | 0 |
+| 2026-10-07 08:58 | 13:31 | 1/0/0 | 6/5/0 | 0/0/0 | 977,286/11,735 | einfracz / qwen3.8-27b | 35 | 4/30 | 35/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 296 matched, 116 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

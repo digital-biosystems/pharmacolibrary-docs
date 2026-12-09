@@ -56,7 +56,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:36 | 0:02 | 1/2/0 | 2/0/0 | 0/0/0 | 2,545/31 | einfracz / qwen3.8-27b | 27 | 5/28 | 26/1 | 0 |
+| 2026-12-08 05:31 | 0:03 | 1/2/0 | 2/0/0 | 0/0/0 | 4,872/108 | einfracz / qwen3.8-27b | 27 | 5/28 | 26/1 | 0 |
 
 ## Coverage
 
@@ -73,7 +73,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|---|
 | `Tang_2024.pdf` | Tang CC et al., Practical Applications of a Nausea and…, Journal of clinical pharmac… (2024) | pd | 5 | [10.1002/jcph.2373](https://doi.org/10.1002/jcph.2373) | [37853524](https://www.ncbi.nlm.nih.gov/pubmed/37853524) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-12-07 23:24 UTC</sub>
+<sub>queue written 2026-12-08 05:31 UTC</sub>
 
 ## Screened and excluded
 
@@ -139,6 +139,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Terauchi_2014 | irrelevant | 0 | 0 | This is a clinical efficacy study focusing on glycaemic control and safety, reporting no quantitative pharmacokinetic disposition parameters (CL, V, etc.) for dulaglutide. |
 | popPK | Terui_2026 | irrelevant | 0 | 0 | The paper is a review of tirzepatide's efficacy and safety, and dulaglutide is included only as a comparator arm without any population pharmacokinetic modeling or quantitative disposition parameters for dulaglutide. |
 | PD | Terui_2026 | not_relevant | 2 | 1 | The paper is a review of tirzepatide clinical trials; it mentions dulaglutide only as a comparator for efficacy outcomes (HbA1c, weight) but does not report any pharmacodynamic modeling, exposure-response analysis, or numeric PD parameters (Emax, EC50, etc.) for dulaglutide. |
+| popPK | Tham_2018_ACoP | irrelevant | 4 | 2 | The paper focuses on drug-drug interactions (DDIs) of other drugs with dulaglutide and does not report quantitative PK parameter values (CL, V, ka) for dulaglutide itself in the evidence. |
 | popPK | Tham_2022 | relevant | 7 | 0 | The study uses a population PK model for dulaglutide (referencing Geiser et al.) to drive PD simulations, but the specific numeric PK parameter estimates (CL, V, Q, Ka) are not explicitly listed in the provided evidence, only the model schematic and PD outcome values. |
 | popPK | Tuttle_2023 | irrelevant | 0 | 0 | The study evaluates kidney fibrosis biomarkers (PRO-C6, C3M) rather than reporting pharmacokinetic parameters for dulaglutide. |
 | popPK | Urva_2022 | irrelevant | 1 | 1 | The study focuses on the novel triple agonist LY3437943, with dulaglutide serving only as a comparator arm in a very small subset of patients (n=5) without reported quantitative PK parameters. |

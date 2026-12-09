@@ -25,6 +25,16 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Höglund_1998_CD34_CFU_GM](drugs/drug_lenograstim/pd_H_glund_1998_CD34_CFU_GM.md) | blood stem cells ← lenograstim · stimulation effect | — | Höglund M, Glycosylated and non-glycosylated recom…, Medical oncology (Northwood… (1998) | [10.1007/BF02787205](https://doi.org/10.1007/BF02787205) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Park_2022_ANC](drugs/drug_lenograstim/pd_Park_2022_ANC.md) | absolute neutrophil count ← G-CSF · indirect response — drug stimulates the production of absolute neutrophil count | — | Park K et al., A Pharmacometric Model to Predict Chemo…, Pharmaceutics (2022) | [10.3390/pharmaceutics14050914](https://doi.org/10.3390/pharmaceutics14050914) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lenograstim).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CSF3R (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -37,7 +47,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 14:45 | 0:01 | 0/0/0 | 3/0/0 | 0/0/0 | 4,785/112 | einfracz / qwen3.8-27b | 5 | 4/0 | 5/0 | 0 |
+| 2026-12-07 21:08 | 0:02 | 0/0/0 | 3/0/0 | 0/0/0 | 3,663/107 | einfracz / qwen3.8-27b | 5 | 4/0 | 5/0 | 0 |
 
 ## Coverage
 
@@ -52,9 +62,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jost_2019_PAGE.pdf` | Felix Jost et al., Application of a feedback optimal contr…, PAGE (2019) | popPK | 8 |  |  | The paper reports a population PK/PD model for lenograstim in humans, but the specific quantitative parameter values (CL, V, etc.) are not listed in the evidence, likely residing in supplementary material or being fixed values from cited references. |
+| `Pentafragka_2015_PAGE.pdf` | Christina Pentafragka et al., Population PK/PD modeling of granocyte…, PAGE (2015) | popPK | 9 |  |  | The paper describes a population PK model for lenograstim in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/evidence. |
 
-<sub>queue written 2026-12-07 14:45 UTC</sub>
+<sub>queue written 2026-12-07 21:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -67,6 +77,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Jost_2019_PAGE | relevant | 8 | 2 | The paper reports a population PK/PD model for lenograstim in humans, but the specific quantitative parameter values (CL, V, etc.) are not listed in the evidence, likely residing in supplementary material or being fixed values from cited references. |
 | popPK | Macaire_2020 | irrelevant | 0 | 0 | The study focuses on the PK/PD of FOLFIRINOX chemotherapy and the effect of G-CSF on neutrophil counts, with no specific mention of lenograstim or its PK parameters. |
 | popPK | Park_2022 | irrelevant | 0 | 0 | The study models the pharmacodynamics of neutrophil counts (ANC) after chemotherapy and G-CSF administration, treating lenograstim as a binary treatment effect without estimating any pharmacokinetic parameters (CL, V, etc.) for lenograstim itself. |
+| popPK | Pentafragka_2015_PAGE | relevant | 9 | 0 | The paper describes a population PK model for lenograstim in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/evidence. |
 | PGx | Phelip_2016 | not_relevant | 0 | 0 | The paper focuses on pharmacogenomic dose adaptation for irinotecan (UGT1A1), whereas lenograstim is only mentioned as a supportive care agent without any analysis of its PK/PD parameters. |
 | popPK | unknown_2015 | irrelevant | 0 | 0 | no_text gate: only 48 chars of text extracted (&lt; 400) |
 | popPK | unknown_2017 | irrelevant | 0 | 0 | The paper discusses G-CSF, plerixafor, and fludarabine pharmacokinetics/immunology, but contains no data on lenograstim. |

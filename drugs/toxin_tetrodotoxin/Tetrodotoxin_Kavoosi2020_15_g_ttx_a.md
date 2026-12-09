@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Animal toxins&quot;,&quot;href&quot;:&quot;toxins/ANIM.md&quot;},{&quot;label&quot;:&quot;Tetrodotoxin&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/&quot;},{&quot;label&quot;:&quot;Kavoosi_2020 \u00b7 15_g_ttx_a&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tetrodotoxin_Kavoosi2020_15_g_ttx_a&quot;,&quot;label&quot;:&quot;Kavoosi_2020_15_g_ttx_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Kavoosi2020_15_g_ttx_a.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tetrodotoxin_Kavoosi2020_30_g_ttx&quot;,&quot;label&quot;:&quot;Kavoosi_2020_30_g_ttx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Kavoosi2020_30_g_ttx.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Kavoosi2020_45_g_ttx&quot;,&quot;label&quot;:&quot;Kavoosi_2020_45_g_ttx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Kavoosi2020_45_g_ttx.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_av&quot;,&quot;label&quot;:&quot;Hong_2017_total_radioactivity_in_dried_plasma_average&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_av.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe&quot;,&quot;label&quot;:&quot;Hong_2017_total_radioactivity_in_dried_plasma_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_ma&quot;,&quot;label&quot;:&quot;Hong_2017_total_radioactivity_in_dried_plasma_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_ma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2018_intragastric_tetrodotoxin_of_100_g_kg&quot;,&quot;label&quot;:&quot;Hong_2018_intragastric_tetrodotoxin_of_100_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2018_intragastric_tetrodotoxin_of_100_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2018_intravenous_tetrodotoxin_of_6_g_kg&quot;,&quot;label&quot;:&quot;Hong_2018_intravenous_tetrodotoxin_of_6_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2018_intravenous_tetrodotoxin_of_6_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tetrodotoxin_Kavoosi2020_45_g_ttx&quot;,&quot;label&quot;:&quot;Kavoosi_2020_45_g_ttx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Kavoosi2020_45_g_ttx.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_av&quot;,&quot;label&quot;:&quot;Hong_2017_total_radioactivity_in_dried_plasma_average&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_av.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe&quot;,&quot;label&quot;:&quot;Hong_2017_total_radioactivity_in_dried_plasma_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_ma&quot;,&quot;label&quot;:&quot;Hong_2017_total_radioactivity_in_dried_plasma_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_ma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2018_intragastric_tetrodotoxin_of_100_g_kg&quot;,&quot;label&quot;:&quot;Hong_2018_intragastric_tetrodotoxin_of_100_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2018_intragastric_tetrodotoxin_of_100_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Hong2018_intravenous_tetrodotoxin_of_6_g_kg&quot;,&quot;label&quot;:&quot;Hong_2018_intravenous_tetrodotoxin_of_6_g_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2018_intravenous_tetrodotoxin_of_6_g_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tetrodotoxin_Kavoosi2020_15_g_ttx_a&quot;,&quot;label&quot;:&quot;Kavoosi_2020_15_g_ttx_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Kavoosi2020_15_g_ttx_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tetrodotoxin_Kavoosi2020_30_g_ttx&quot;,&quot;label&quot;:&quot;Kavoosi_2020_30_g_ttx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetrodotoxin/Tetrodotoxin_Kavoosi2020_30_g_ttx.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Tetrodotoxin — `Tetrodotoxin_Kavoosi2020_15_g_ttx_a`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Tetrodotoxin" model-id="Tetrodotoxin_Kavoosi2020_15_g_ttx_a" status="curated_candidate" stale="false" population="healthy adults" measured-compound="Tetrodotoxin" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Tetrodotoxin" model-id="Tetrodotoxin_Kavoosi2020_15_g_ttx_a" status="needs_review" stale="false" population="healthy adults" measured-compound="Tetrodotoxin" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Kavoosi M, O'Reilly TE, Kavoosi M, Chai P, Engel C, Korz W et al. Safety, Tolerability, Pharmacokinetics, and Concentration-QTc Analysis of Tetrodotoxin: A Randomized, Dose Escalation Study in Healthy Adults. Toxins 12(8) (2020).
@@ -27,6 +29,8 @@ Kavoosi M, O'Reilly TE, Kavoosi M, Chai P, Engel C, Korz W et al. Safety, Tolera
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_tetrodotoxin"></div>
 
 | label | parameter | value | unit |
@@ -37,7 +41,7 @@ Kavoosi M, O'Reilly TE, Kavoosi M, Chai P, Engel C, Korz W et al. Safety, Tolera
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,9 +51,11 @@ Kavoosi M, O'Reilly TE, Kavoosi M, Chai P, Engel C, Korz W et al. Safety, Tolera
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — tetrodotoxin: t1/2z 4.5 h.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -108,7 +114,8 @@ Kavoosi M, O'Reilly TE, Kavoosi M, Chai P, Engel C, Korz W et al. Safety, Tolera
 | T3_output_variable |  | pass | retainedFraction (measured=Tetrodotoxin) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 0.95 | 0.9976 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.82 | 0.9976 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.11 | 0.9976 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
@@ -118,7 +125,7 @@ Kavoosi M, O'Reilly TE, Kavoosi M, Chai P, Engel C, Korz W et al. Safety, Tolera
 | T1_cmax | reference | skipped | 0.9914 | 0.9976 |  | unresolved concentration unit (exp 'ng mL−1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 3.3 | 0.9976 |  | unresolved concentration unit (exp 'fold', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 1.5 | 0.9976 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 4.5 | 4.5 | 1 | h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 4.5 | 4.5 | 1 | reported 4.5 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

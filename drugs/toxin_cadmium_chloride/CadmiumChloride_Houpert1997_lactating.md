@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Cadmium chloride&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/&quot;},{&quot;label&quot;:&quot;Houpert_1997 \u00b7 lactating&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CadmiumChloride_Han1994_reference&quot;,&quot;label&quot;:&quot;Han_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Han1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Houpert1997_ewe_7&quot;,&quot;label&quot;:&quot;Houpert_1997_ewe_7&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_ewe_7.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Houpert1997_lactating&quot;,&quot;label&quot;:&quot;Houpert_1997_lactating&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CadmiumChloride_Matsuno1991_reference&quot;,&quot;label&quot;:&quot;Matsuno_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Matsuno1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Houpert1997_nonlactating&quot;,&quot;label&quot;:&quot;Houpert_1997_nonlactating&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_nonlactating.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Klimisch1993_reference&quot;,&quot;label&quot;:&quot;Klimisch_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Klimisch1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CadmiumChloride_Houpert1997_ewe_7&quot;,&quot;label&quot;:&quot;Houpert_1997_ewe_7&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_ewe_7.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Houpert1997_lactating&quot;,&quot;label&quot;:&quot;Houpert_1997_lactating&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;CadmiumChloride_Matsuno1991_reference&quot;,&quot;label&quot;:&quot;Matsuno_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Matsuno1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Han1994_reference&quot;,&quot;label&quot;:&quot;Han_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Han1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Houpert1997_nonlactating&quot;,&quot;label&quot;:&quot;Houpert_1997_nonlactating&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_nonlactating.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CadmiumChloride_Klimisch1993_reference&quot;,&quot;label&quot;:&quot;Klimisch_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cadmium_chloride/CadmiumChloride_Klimisch1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -58,7 +58,7 @@ Houpert P, Federspiel B, Milhaud G. Toxicokinetics of cadmium in lactating and n
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 A reported unit could not be converted (Fab), so that value has no SI equivalent.
 
@@ -121,10 +121,11 @@ A reported unit could not be converted (Fab), so that value has no SI equivalent
 |---|---|---|---|---|
 | T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=Cadmium) | central.C | output must be the measured/analyte compartment |
+| T3_output_variable | pass | C_central (measured=Cadmium) | C_central | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -142,11 +143,11 @@ A reported unit could not be converted (Fab), so that value has no SI equivalent
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_modelica.zip" download>CadmiumChloride_Houpert1997_lactating_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_fmi.zip" download>CadmiumChloride_Houpert1997_lactating_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_matlab.zip" download>CadmiumChloride_Houpert1997_lactating_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_matlab.zip" download>CadmiumChloride_Houpert1997_lactating_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_matlab_simbio.zip" download>CadmiumChloride_Houpert1997_lactating_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_sbml.zip" download>CadmiumChloride_Houpert1997_lactating_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_cellml.zip" download>CadmiumChloride_Houpert1997_lactating_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_sbml.zip" download>CadmiumChloride_Houpert1997_lactating_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_cellml.zip" download>CadmiumChloride_Houpert1997_lactating_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_cadmium_chloride/CadmiumChloride_Houpert1997_lactating/CadmiumChloride_Houpert1997_lactating_nlmixr2.zip" download>CadmiumChloride_Houpert1997_lactating_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -166,7 +167,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 3.727e-07 | m3/s |
 | input | model | `VdPerKg` | 9.7e-05 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

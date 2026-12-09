@@ -21,7 +21,7 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lefamulin | parent | 507.73 | C28H45NO5S | DrugBank | [25185057](https://pubchem.ncbi.nlm.nih.gov/compound/25185057) | Bhavnani_2019, Zhang_2019, van_2024 |
+| lefamulin | parent | 507.73 | C28H45NO5S | DrugBank | [25185057](https://pubchem.ncbi.nlm.nih.gov/compound/25185057) | Bhavnani_2019, Bian_2024, Zhang_2019, van_2024 |
 
 ## Start here
 
@@ -41,9 +41,11 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Bhavnani_2019_route_of_administration](drugs/drug_lefamulin/Lefamulin_Bhavnani2019_route_of_administration.md) | — | 1-compartment (no model) | 2 | Bhavnani SM et al., Pharmacokinetic/pharmacodynamic target…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz089](https://doi.org/10.1093/jac/dkz089) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ mean_cv](drugs/drug_lefamulin/Lefamulin_Bhavnani2019_mean_cv.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, transit1, transit2, transit3</sub> | [Bian_2024_nlmixr2lib_higher_ppb](drugs/drug_lefamulin/Lefamulin_Bian2024_nlmixr2lib_higher_ppb.md) | — | nonlinear / manual (no model) | 0 | Bian X et al., Lefamulin dosing optimization using pop…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1456741](https://doi.org/10.3389/fphar.2024.1456741) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, transit1, transit2, transit3,…</sub> | [↳ nlmixr2lib_original_ppb](drugs/drug_lefamulin/Lefamulin_Bian2024_nlmixr2lib_original_ppb.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_lefamulin/Lefamulin_Bian2024_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Hu_2023_reference](drugs/drug_lefamulin/Lefamulin_Hu2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Hu Y et al., Pharmacokinetic, Pharmacokinetic/Pharma…, Antibiotics (Basel, Switzer… (2023) | [10.3390/antibiotics12091391](https://doi.org/10.3390/antibiotics12091391) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49, Q95 — no SI value to build from</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Zhang_2019_reference](drugs/drug_lefamulin/Lefamulin_Zhang2019_reference.md) | — | 2-compartment (no model) | 7 | Zhang L et al., Prediction of lefamulin epithelial lini…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz088](https://doi.org/10.1093/jac/dkz088) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Bian_2024_reference](drugs/drug_lefamulin/Lefamulin_Bian2024_reference.md) | — | 1-compartment (no model) | 0 | Bian X et al., Lefamulin dosing optimization using pop…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1456741](https://doi.org/10.3389/fphar.2024.1456741) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [van_2024_reference](drugs/drug_lefamulin/Lefamulin_van2024_reference.md) | — | 3-compartment (no model) | 8 | van Os W et al., Integrative model-based comparison of t…, International journal of an… (2024) | [10.1016/j.ijantimicag.2024.107148](https://doi.org/10.1016/j.ijantimicag.2024.107148) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [van_2024_2_reference](drugs/drug_lefamulin/Lefamulin_van2024v2_reference.md) | — | 1-compartment (no model) | 0 | van Os W et al., Target attainment of intravenous lefamu…, The Journal of antimicrobia… (2024) | [10.1093/jac/dkad401](https://doi.org/10.1093/jac/dkad401) |
 
@@ -53,6 +55,23 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rodvold_2019_MIC](drugs/drug_lefamulin/pd_Rodvold_2019_MIC.md) | Minimum inhibitory concentration (MIC) distribution of pathogens (S. pneumoniae, H. influenzae, M. catarrhalis, etc.) ← lefamulin · inhibition effect | — | Rodvold KA, Introduction: lefamulin and pharmacokin…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz084](https://doi.org/10.1093/jac/dkz084) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanOs_2023_PAGE_bacterial_count](drugs/drug_lefamulin/pd_VanOs_2023_PAGE_bacterial_count.md) | bacterial count ← lefamulin · direct sigmoid Emax (Hill) effect | — | Wisse van Os et al., Model-based comparison of antibiotic ac…, PAGE (2023) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lefamulin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+| excretion | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,13 +85,13 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:34 | 0:02 | 3/4/0 | 2/0/0 | 0/0/0 | 4,480/96 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
+| 2026-12-07 10:34 | 0:02 | 5/4/0 | 2/0/0 | 0/0/0 | 4,480/96 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 8  ·  **relevant:** 3
-- **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 5  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

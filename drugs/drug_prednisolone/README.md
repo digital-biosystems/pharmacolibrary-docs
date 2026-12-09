@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A01A&quot;,&quot;href&quot;:&quot;atc/A01A.md&quot;},{&quot;label&quot;:&quot;prednisolone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Prednisolone_Bouazza2025_reference&quot;,&quot;label&quot;:&quot;Bouazza_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Prednisolone_Guan2013_reference&quot;,&quot;label&quot;:&quot;Guan_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_prednisolone/Prednisolone_Guan2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Prednisolone_Bouazza2025_reference&quot;,&quot;label&quot;:&quot;Bouazza_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # prednisolone
 
@@ -21,20 +21,28 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| prednisolone | parent | 360.444 | C21H28O5 | DrugBank | [5755](https://pubchem.ncbi.nlm.nih.gov/compound/5755) | Bouazza_2025, Möhlmann_2025_PAGE, Purcell_2025, de_2023 |
+| prednisolone | parent | 360.444 | C21H28O5 | DrugBank | [5755](https://pubchem.ncbi.nlm.nih.gov/compound/5755) | Bouazza_2025, Guan_2013_PAGE, Mohlmann_2026, Möhlmann_2025_PAGE, Purcell_2025, de_2023 |
 | prednisone | metabolite | 358.434 | C21H26O5 | PubChem | [5865](https://pubchem.ncbi.nlm.nih.gov/compound/5865) | Bouazza_2025, de_2023 |
 
 ## Start here
 
-> **Bouazza_2025_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> systemic lupus erythematosus patients. [Run it in the simulator](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md?tab=Simulation) · [record](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md)
+> **Guan_2013_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> children with nephrotic syndrome, n = 104. [Run it in the simulator](drugs/drug_prednisolone/Prednisolone_Guan2013_reference.md?tab=Simulation) · [record](drugs/drug_prednisolone/Prednisolone_Guan2013_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Möhlmann_2025_PAGE · CL</text><circle cx="190.0" cy="30.0" r="4" fill="#ef6c00"><title>Möhlmann_2025_PAGE · CL: 10 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Guan_2013_PAGE · CL</text><circle cx="285.1" cy="46.0" r="4" fill="#78909c"><title>Guan_2013_PAGE · CL: 18.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="277.5" y1="18" x2="277.5" y2="58" stroke="#ddd"/><text x="277.5" y="72" font-size="10" text-anchor="middle">100</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="452.5" y1="18" x2="452.5" y2="58" stroke="#ddd"/><text x="452.5" y="72" font-size="10" text-anchor="middle">10000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Guan_2013_PAGE · V</text><circle cx="266.3" cy="30.0" r="4" fill="#78909c"><title>Guan_2013_PAGE · V: 74.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bouazza_2025 · V/F ·/kg</text><circle cx="471.4" cy="46.0" r="4" fill="#ef6c00"><title>Bouazza_2025 · V/F ·/kg: 1.645e+04 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Guan_2013_PAGE_reference](drugs/drug_prednisolone/Prednisolone_Guan2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Zheng Guan et al., The influence of variability in serum p…, PAGE (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Bouazza_2025_reference](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Bouazza N et al., Population pharmacokinetic modelling of…, British journal of clinical… (2025) | [10.1002/bcp.70103](https://doi.org/10.1002/bcp.70103) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates TRANSCORTIN</sub> | [Mohlmann_2026_nlmixr2lib](drugs/drug_prednisolone/Prednisolone_Mohlmann2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Mohlmann (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Möhlmann_2025_PAGE_reference](drugs/drug_prednisolone/Prednisolone_Mhlmann2025PAGE_reference.md) | — | 1-compartment (no model) | 1 | JE Möhlmann et al., Population pharmacokinetics of total an…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Magee_2002_reference](drugs/drug_prednisolone/Prednisolone_Magee2002_reference.md) | — | 1-compartment (no model) | 0 | Magee MH et al., Pharmacokinetic/pharmacodynamic model f…, British journal of clinical… (2002) | [10.1046/j.1365-2125.2002.01567.x](https://doi.org/10.1046/j.1365-2125.2002.01567.x) |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Purcell_2025_reference](drugs/drug_prednisolone/Prednisolone_Purcell2025_reference.md) | — | 1-compartment (no model) | 1 | Purcell BL et al., Influence of bodyweight on prednisolone…, PloS one (2025) | [10.1371/journal.pone.0326586](https://doi.org/10.1371/journal.pone.0326586) |
@@ -164,6 +172,28 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=prednisolone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate/transport, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` substrate/transport | DrugBank actor |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `CYP1A2` metabolism, `CYP2A6` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP2E1` metabolism, `CYP3A4` inducer/metabolism/substrate, `CYP3A5` metabolism | DrugBank actor |
+| metabolism | lung | `CYP1B1` metabolism | PGx paper |
+| metabolism | skin | `CYP1B1` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` inducer/metabolism/substrate, `CYP3A5` metabolism | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate/transport | DrugBank actor |
+| excretion | liver | `ABCB1` substrate/transport | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CYP2C18 (metabolism), CYP2C29 (metabolism), CYP2F1 (metabolism), CYP2F10 (metabolism), CYP2F11 (metabolism), CYP2F12 (metabolism), CYP2F13 (metabolism), CYP2F14 (metabolism), CYP2F15 (metabolism), CYP2F16 (metabolism), CYP2F17 (metabolism), CYP2F18 (metabolism), CYP2F19 (metabolism), CYP2F2 (metabolism), CYP2F20 (metabolism), CYP2F21 (metabolism), CYP2F22 (metabolism), CYP2F23 (metabolism), CYP2F24 (metabolism), CYP2F25 (metabolism), CYP2F26 (metabolism), CYP2F27 (metabolism), CYP2F28 (metabolism), CYP2F29 (metabolism), CYP2F30 (metabolism), CYP2F31 (metabolism), CYP2F32 (metabolism), CYP2F33 (metabolism), CYP2F34 (metabolism), CYP2F35 (metabolism), CYP2F36 (metabolism), CYP2F37 (metabolism), CYP2F38 (metabolism), CYP2F39 (metabolism), CYP2F40 (metabolism), CYP2F41 (metabolism), CYP2F42 (metabolism), CYP2F43 (metabolism), CYP2F44 (metabolism), CYP2F45 (metabolism), CYP2F46 (metabolism), CYP2F47 (metabolism), CYP2F48 (metabolism), CYP2F49 (metabolism), CYP2F50 (metabolism), CYP2F51 (metabolism), CYP2F52 (metabolism), CYP2F53 (metabolism), CYP2F54 (metabolism), CYP2F55 (metabolism), CYP2F56 (metabolism), CYP2F57 (metabolism), CYP2F58 (metabolism), CYP2F59 (metabolism), CYP2F60 (metabolism), CYP2F61 (metabolism), CYP2F62 (metabolism), CYP2F63 (metabolism), CYP2F64 (metabolism), CYP2F65 (metabolism), CYP2F66 (metabolism), CYP2F67 (metabolism), CYP2F68 (metabolism), CYP2F69 (metabolism), CYP2F70 (metabolism), CYP2F71 (metabolism), CYP2F72 (metabolism), CYP2F73 (metabolism), CYP2F74 (metabolism), CYP2F75 (metabolism), CYP2F76 (metabolism), CYP2F77 (metabolism), CYP2F78 (metabolism), CYP2F79 (metabolism), CYP2F8 (metabolism), CYP2F80 (metabolism), CYP2F81 (metabolism), CYP2F82 (metabolism), CYP2F83 (metabolism), CYP2F84 (metabolism), CYP2F85 (metabolism), CYP2F86 (metabolism), CYP2F87 (metabolism), CYP2F9 (metabolism), FRMD4B/MITF (target), HSD11B1 (metabolism), NR3C1 (target), NR3C2 (target), PLEKHA8 (target), SERPINA6 (binder), TGFBR3 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -176,13 +206,13 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:55 | 0:01 | 2/3/0 | 7/0/0 | 1/0/99 | 4,023/101 | einfracz / qwen3.8-27b | 29 | 10/19 | 27/2 | 0 |
+| 2026-12-07 23:49 | 0:02 | 4/3/0 | 7/0/0 | 1/0/99 | 1,169/76 | einfracz / qwen3.8-27b | 29 | 10/19 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 340 matched, 78 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 7  ·  extracted 1  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -207,7 +237,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Zhang_2009.pdf` | Zhang ZY et al., Biotransformation and in vitro assessme…, Journal of pharmaceutical a… (2009) | pgx | 7 | [10.1016/j.jpba.2009.04.013](https://doi.org/10.1016/j.jpba.2009.04.013) | [19467820](https://www.ncbi.nlm.nih.gov/pubmed/19467820) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `van_2003.pdf` | van Duijnhoven EM et al., Increase in tacrolimus trough levels af…, Transplant international :… (2003) | pgx | 7 | [10.1007/s00147-003-0615-1](https://doi.org/10.1007/s00147-003-0615-1) | [12827231](https://www.ncbi.nlm.nih.gov/pubmed/12827231) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 16:55 UTC</sub>
+<sub>queue written 2026-12-07 23:49 UTC</sub>
 
 ## Screened and excluded
 
@@ -229,6 +259,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Czock_2005 | irrelevant | 2 | 0 | This is a review article that discusses glucocorticoid pharmacokinetics generally and presents simulations for methylprednisolone, but it does not report original quantitative disposition parameters (CL, V, etc.) for prednisolone. |
 | PGx | Dai_2026 | not_relevant | 0 | 0 | The paper is a genomic study on IgA nephropathy and cardiometabolic diseases that identifies prednisolone as a potential drug repurposing candidate, but it does not report any pharmacogenomic effects on the PK or PD parameters of prednisolone. |
 | PGx | Dorji_2022 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (omeprazole/tacrolimus) and an adverse event, but does not report a pharmacogenomic effect on prednisolone PK/PD. |
+| popPK | Dubois_2013_PAGE_2 | irrelevant | 1 | 0 | Prednisolone is used as a probe to evaluate drug interaction with an undisclosed drug S, and the paper does not report any quantitative PK parameter values (CL, V, etc.) for prednisolone. |
 | PGx | Fakhfakh_2021 | not_relevant | 0 | 0 | The study investigates the association between CYP27B1 polymorphism and Vitamin D levels in SLE patients, not the pharmacokinetics or pharmacodynamics of prednisolone. |
 | PGx | Farooq_2016 | not_relevant | 0 | 0 | The paper investigates the induction of CYP2D6 by corticosteroids (including prednisolone) but does not report how a gene variant or genotype affects the PK/PD of prednisolone. |
 | PGx | Gummert_1995 | not_relevant | 0 | 0 | The paper focuses on the pharmacogenomics of azathioprine (TPMT), not prednisolone. |
@@ -283,4 +314,4 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprednisolone%5D&amp;body=Drug%3A%20prednisolone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_prednisolone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 03:07 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 23:48 UTC</sub>

@@ -48,6 +48,7 @@ Quetiapine is an atypical antipsychotic used to treat schizophrenia, bipolar dis
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Isbister_2007_reference](drugs/drug_quetiapine/Quetiapine_Isbister2007_reference.md) | — | 1-compartment (no model) | 4 | Isbister GK et al., Pharmacokinetics of quetiapine in overd…, Clinical pharmacology and t… (2007) | [10.1038/sj.clpt.6100193](https://doi.org/10.1038/sj.clpt.6100193) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Li_2026_reference](drugs/drug_quetiapine/Quetiapine_Li2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Li X et al., Multi-objective optimization in populat…, Journal of pharmacokinetics… (2026) | [10.1007/s10928-026-10036-9](https://doi.org/10.1007/s10928-026-10036-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Zhou_2015_reference](drugs/drug_quetiapine/Quetiapine_Zhou2015_reference.md) | — | 1-compartment (no model) | 4 | Zhou D et al., Population pharmacokinetic modeling of…, Journal of clinical pharmac… (2015) | [10.1002/jcph.544](https://doi.org/10.1002/jcph.544) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Brogren_2010_PAGE_reference](drugs/drug_quetiapine/Quetiapine_Brogren2010_reference.md) | — | 1-compartment (no model) | 0 | Jacob Brogren et al., Transit Compartment Model Useful for De…, PAGE (2010) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Li_2024_reference](drugs/drug_quetiapine/Quetiapine_Li2024_reference.md) | — | 1-compartment (no model) | 5 (+3 cov.) | Li X et al., pyDarwin: A Machine Learning Enhanced A…, Clinical pharmacology and t… (2024) | [10.1002/cpt.3114](https://doi.org/10.1002/cpt.3114) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lin_2024_reference](drugs/drug_quetiapine/Quetiapine_Lin2024_reference.md) | — | 1-compartment (no model) | 0 | Lin M et al., The impact of CYP3A5*3 on oral quetiapi…, Journal of affective disord… (2024) | [10.1016/j.jad.2024.01.170](https://doi.org/10.1016/j.jad.2024.01.170) |
 
@@ -59,12 +60,33 @@ Quetiapine is an atypical antipsychotic used to treat schizophrenia, bipolar dis
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Dias_2023_PAGE_DA](drugs/drug_quetiapine/pd_Dias_2023_PAGE_DA.md) | extracellular DA concentrations ← QTP · indirect response — drug inhibits the production of extracellular DA concentrations | — | Bruna Bernar Dias et al., PK/PD modelling of the effect of nanoen…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Dias_2024_DA](drugs/drug_quetiapine/pd_Dias_2024_DA.md) | dopamine (DA) medial prefrontal cortex extracellular concentrations ← quetiapine · indirect response — drug stimulates the production of dopamine (DA) medial prefrontal cortex extracellular concentrations | — | Dias BB et al., Pharmacokinetic/pharmacodynamic modelin…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13107](https://doi.org/10.1002/psp4.13107) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kimko_2000_BPRS](drugs/drug_quetiapine/pd_Kimko_2000_BPRS.md) | Brief Psychiatric Rating Scale ← quetiapine · direct Emax (saturable) effect | — | Kimko HC et al., Prediction of the outcome of a phase 3…, Clinical pharmacology and t… (2000) | [10.1067/mcp.2000.110975](https://doi.org/10.1067/mcp.2000.110975) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nucci_2008_PAGE_2_D2RO](drugs/drug_quetiapine/pd_Nucci_2008_PAGE_2_D2RO.md) | D2RO ← quetiapine · direct Emax (saturable) effect | — | Gianluca Nucci et al., A sparse sample PK & PKPD approach to e…, PAGE (2008) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Park_2025_5_HT3_current](drugs/drug_quetiapine/pd_Park_2025_5_HT3_current.md) | 5-HT3 receptor-mediated peak current (inhibition by quetiapine, co-application with 3 μM 5-HT) ← quetiapine · direct sigmoid Emax (Hill) effect | — | Park YS et al., Quetiapine competitively inhibits 5-HT, The Korean journal of physi… (2025) | [10.4196/kjpp.24.363](https://doi.org/10.4196/kjpp.24.363) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Park_2025_5_HT3_current_2](drugs/drug_quetiapine/pd_Park_2025_5_HT3_current_2.md) | 5-HT3 receptor-mediated peak current (inhibition by quetiapine, co-application with 10 μM 5-HT) ← quetiapine · direct sigmoid Emax (Hill) effect | — | Park YS et al., Quetiapine competitively inhibits 5-HT, The Korean journal of physi… (2025) | [10.4196/kjpp.24.363](https://doi.org/10.4196/kjpp.24.363) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Park_2025_5_HT3_current_3](drugs/drug_quetiapine/pd_Park_2025_5_HT3_current_3.md) | 5-HT3 receptor-mediated peak current (inhibition by quetiapine, pretreatment before co-application with 10 μM 5-HT) ← quetiapine · direct sigmoid Emax (Hill) effect | — | Park YS et al., Quetiapine competitively inhibits 5-HT, The Korean journal of physi… (2025) | [10.4196/kjpp.24.363](https://doi.org/10.4196/kjpp.24.363) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Park_2025_5_HT3_current_4](drugs/drug_quetiapine/pd_Park_2025_5_HT3_current_4.md) | 5-HT3 receptor-mediated peak current (5-HT concentration-response, quetiapine co-application) ← 5-HT (with quetiapine co-application) · direct sigmoid Emax (Hill) effect | — | Park YS et al., Quetiapine competitively inhibits 5-HT, The Korean journal of physi… (2025) | [10.4196/kjpp.24.363](https://doi.org/10.4196/kjpp.24.363) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Park_2025_open_state_current_decay](drugs/drug_quetiapine/pd_Park_2025_open_state_current_decay.md) | 5-HT3 receptor open-state current decay (association kinetics of quetiapine) ← quetiapine · direct linear effect | — | Park YS et al., Quetiapine competitively inhibits 5-HT, The Korean journal of physi… (2025) | [10.4196/kjpp.24.363](https://doi.org/10.4196/kjpp.24.363) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Wang_2006_P_gp](drugs/drug_quetiapine/pd_Wang_2006_P_gp.md) | inhibition of P-gp activity ← quetiapine · direct sigmoid Emax (Hill) effect | — | Wang JS et al., Evaluation of antipsychotic drugs as in…, Psychopharmacology (2006) | [10.1007/s00213-006-0437-9](https://doi.org/10.1007/s00213-006-0437-9) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=quetiapine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `CYP3A7` unknown | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (target), ADRA2A (target), ADRA2B (target), ADRA2C (target), CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target), DRD1 (target), DRD2 (target), DRD3 (target), DRD4 (target), DRD5 (target), HRH1 (target), HTR1A (partial agonist), HTR1A (target), HTR1B (target), HTR1D (target), HTR1E (target), HTR2A (target), HTR2C (target), HTR3A (target), HTR6 (target), HTR7 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -78,13 +100,13 @@ Quetiapine is an atypical antipsychotic used to treat schizophrenia, bipolar dis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:01 | 0:04 | 9/2/0 | 10/0/0 | 0/0/0 | 4,032/104 | einfracz / qwen3.8-27b | 10 | 1/4 | 5/0 | 0 |
+| 2026-12-08 06:15 | 0:02 | 9/3/0 | 11/0/0 | 0/0/0 | 3,474/104 | einfracz / qwen3.8-27b | 10 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 56 matched, 20 returned
-- **screened:** 10  ·  **relevant:** 8
-- **records:** 11  ·  extracted 2  ·  needs review 7  ·  rejected 2  ·  stale 0
+- **screened:** 11  ·  **relevant:** 9
+- **records:** 12  ·  extracted 2  ·  needs review 7  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -92,6 +114,7 @@ Quetiapine is an atypical antipsychotic used to treat schizophrenia, bipolar dis
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Alqahtani_2016 | irrelevant | 6 | 0 | The paper describes a PBPK model for quetiapine, but the provided evidence contains no quantitative PK parameter values (e.g., clearance, volume) that can be extracted. |
+| popPK | Bies_2008_PAGE | irrelevant | 1 | 0 | The study is a methodological comparison of model building algorithms and does not report quantitative PK parameter values (CL, V, etc.) for quetiapine or any other drug. |
 | popPK | Ceci_1999 | irrelevant | 0 | 0 | The study is an in vitro electrophysiological investigation of dopamine receptors in neurons and does not report any pharmacokinetic parameters for quetiapine. |
 | PGx | Ceci_1999 | not_relevant | 0 | 0 | The paper is an in vitro study of neuronal electrophysiology and does not involve human genetics or pharmacogenomic analysis of quetiapine. |
 | popPK | Chapel_2009 | irrelevant | 0 | 0 | The study focuses on the exposure-response relationship for QTc prolongation in asenapine, with quetiapine serving only as a positive control for assay sensitivity, and no population pharmacokinetic parameters for quetiapine are reported. |
@@ -114,7 +137,9 @@ Quetiapine is an atypical antipsychotic used to treat schizophrenia, bipolar dis
 | PGx | Matsui-Sakata_2005 | not_relevant | 0 | 0 | The paper describes a general PK-PD model for antipsychotic-induced EPS based on receptor occupancy and endogenous dopamine, but does not report any genetic variants or pharmacogenomic effects on quetiapine's parameters. |
 | popPK | Newman-Tancredi_1998 | irrelevant | 0 | 0 | This is an in-vitro pharmacological study measuring receptor affinity and G-protein coupling, not a pharmacokinetic study. |
 | PGx | Newman-Tancredi_1998 | not_relevant | 0 | 0 | The study characterizes receptor binding properties of quetiapine in recombinant cells and does not report pharmacogenomic effects on pharmacokinetics or pharmacodynamics. |
+| popPK | Nucci_2008_PAGE_2 | irrelevant | 1 | 0 | The study focuses on PK-PD modeling of D2 receptor occupancy for multiple antipsychotics (including quetiapine) and reports no specific quantitative disposition parameters (CL, V, etc.) for quetiapine in the provided text. |
 | popPK | Park_2025 | irrelevant | 0 | 0 | In-vitro electrophysiology study of quetiapine's antagonism at 5-HT3 receptors in NCB20 cells; no PK disposition parameters (CL, V, ka, half-life, or population-PK model) are reported. |
+| PGx | Spiros_2018_ACoP | not_relevant | 1 | 0 | The paper reports a qualitative assessment that quetiapine is "much less affected" by genotypes, without providing a specific pharmacokinetic or pharmacodynamic parameter value change or fitted effect size. |
 | popPK | Wallen_2022 | irrelevant | 0 | 0 | The study investigates clinical sedation/analgesia requirements in ICU patients and does not report pharmacokinetic parameters for quetiapine. |
 | PGx | Wallen_2022 | not_relevant | 0 | 0 | The study examines the impact of tracheostomy on sedation/analgesia requirements and does not investigate pharmacogenomic variants or their effects on quetiapine PK/PD parameters. |
 | popPK | Wang_2006 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic assay of P-glycoprotein inhibition by quetiapine, not a pharmacokinetic study, and reports no disposition parameters for quetiapine. |
@@ -129,4 +154,4 @@ Quetiapine is an atypical antipsychotic used to treat schizophrenia, bipolar dis
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D&amp;body=Drug%3A%20quetiapine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quetiapine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 20:00 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 03:48 UTC</sub>

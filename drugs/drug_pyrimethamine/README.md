@@ -20,7 +20,7 @@ Pyrimethamine is a folic acid antagonist used primarily to treat toxoplasmosis a
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| pyrimethamine | parent | 248.711 | C12H13ClN4 | DrugBank | [4993](https://pubchem.ncbi.nlm.nih.gov/compound/4993) | Falloon_1994, Odongo_2015, Salman_2011, de_2017 |
+| pyrimethamine | parent | 248.711 | C12H13ClN4 | DrugBank | [4993](https://pubchem.ncbi.nlm.nih.gov/compound/4993) | Falloon_1994, Karunajeewa_2009, Odongo_2015, Salman_2011, de_2017 |
 | N(4)-acetylsulfadoxine | metabolite | 352.365 | C14H16N4O5S | PubChem | [160773](https://pubchem.ncbi.nlm.nih.gov/compound/160773) | Salman_2011 |
 | sulfadoxine | metabolite | 310.328 | C12H14N4O4S | PubChem | [17134](https://pubchem.ncbi.nlm.nih.gov/compound/17134) | Salman_2011 |
 
@@ -28,6 +28,7 @@ Pyrimethamine is a folic acid antagonist used primarily to treat toxoplasmosis a
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg',…</sub> | [Karunajeewa_2009_nlmixr2lib](drugs/drug_pyrimethamine/Pyrimethamine_Karunajeewa2009_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Karunajeewa (2009) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Falloon_1994_reference](drugs/drug_pyrimethamine/Pyrimethamine_Falloon1994_reference.md) | — | 1-compartment (no model) | 1 | Falloon J et al., Pharmacokinetics and safety of weekly d…, Antimicrobial agents and ch… (1994) | [10.1128/AAC.38.7.1580](https://doi.org/10.1128/AAC.38.7.1580) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Odongo_2015_reference](drugs/drug_pyrimethamine/Pyrimethamine_Odongo2015_reference.md) | — | 2-compartment (no model) | 8 (+2 cov.) | Odongo CO et al., Trimester-Specific Population Pharmacok…, Drugs in R&D (2015) | [10.1007/s40268-015-0110-z](https://doi.org/10.1007/s40268-015-0110-z) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Salman_2011_reference](drugs/drug_pyrimethamine/Pyrimethamine_Salman2011_reference.md) | — | parent + metabolite (no model) | 1 | Salman S et al., Pharmacokinetic properties of conventio…, Antimicrobial agents and ch… (2011) | [10.1128/AAC.01075-10](https://doi.org/10.1128/AAC.01075-10) |
@@ -38,6 +39,18 @@ Pyrimethamine is a folic acid antagonist used primarily to treat toxoplasmosis a
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Adeyemi_2023_T_gondii_parasite_viability_RH_2F_tachyzoites_luciferase_reporter_assay](drugs/drug_pyrimethamine/pd_Adeyemi_2023_T_gondii_parasite_viability_RH_2F_tachyzoites_l.md) | T. gondii parasite viability (RH-2F tachyzoites, luciferase reporter assay) ← pyrimethamine · inhibition effect | — | Adeyemi OS et al., The In Vitro Anti-Parasitic Activities…, Pharmaceuticals (Basel, Swi… (2023) | [10.3390/ph16030447](https://doi.org/10.3390/ph16030447) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pyrimethamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP2C8` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC47A1` inhibitor, `SLC47A2` inhibitor | DrugBank actor |
+| excretion | liver | `SLC47A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DHFR (inhibitor), FOLR1 (modulator), HEXB (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,24 +64,14 @@ Pyrimethamine is a folic acid antagonist used primarily to treat toxoplasmosis a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:40 | 0:01 | 0/4/0 | 1/0/0 | 0/0/0 | 1,303/89 | einfracz / qwen3.8-27b | 11 | 2/9 | 11/0 | 0 |
+| 2026-12-08 09:28 | 0:00 | 1/4/0 | 1/0/0 | 0/0/0 | 1,175/63 | einfracz / qwen3.8-27b | 11 | 2/9 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 72 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `DeKock_2016_PAGE.pdf` | M de Kock et al., Pharmacokinetics of Sulfadoxine and Pyr…, PAGE (2016) | popPK | 9 |  |  | The paper describes a population PK model for pyrimethamine, but the extracted evidence only contains percentage changes in clearance relative to post-delivery, not the actual numeric values for CL, V, or t1/2 which are likely in the full text or tables not provided. |
-
-<sub>queue written 2026-12-07 19:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -79,6 +82,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Adeyemi_2023 | irrelevant | 0 | 0 | In vitro anti-Toxoplasma study of emodin; pyrimethamine is only a positive-control comparator with no PK parameters. |
 | popPK | Bell_2011 | relevant | 10 | 0 | The paper describes a population PK study for pyrimethamine, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
 | PGx | Bell_2011 | not_relevant | 0 | 0 | The study focuses on population pharmacokinetics of pyrimethamine in children but does not investigate the effects of any gene variants or pharmacogenomic factors on drug exposure. |
+| popPK | Corvaisier_1999_PAGE | irrelevant | 2 | 0 | The paper proposes a design for a future PK study and cites literature values for adults, but does not report original quantitative PK parameters from a completed study. |
 | popPK | DeKock_2016_PAGE | relevant | 9 | 2 | The paper describes a population PK model for pyrimethamine, but the extracted evidence only contains percentage changes in clearance relative to post-delivery, not the actual numeric values for CL, V, or t1/2 which are likely in the full text or tables not provided. |
 | popPK | DeKock_2017_PAGE | relevant | 10 | 0 | The paper describes a population PK model for pyrimethamine but does not provide the specific numeric parameter estimates (CL, V, etc.) in the text; only relative changes in bioavailability and simulation results are detailed. |
 | popPK | Elati_2026 | irrelevant | 0 | 0 | The study reports in vitro pharmacodynamic activity (EC50) of new compounds and pyrimethamine against T. gondii, but contains no pharmacokinetic parameters (CL, V, ka, etc.). |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.59); the model does not reproduce the paper's terminal half-life (paper 0.83, model 0.95).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.59); the model does not reproduce the paper's terminal half-life (paper 0.83, model 1.13).
 
 <div class="pk-model-meta" hidden drug="methylprednisolone" model-id="Methylprednisolone_Coll2026_reference" status="needs_review" stale="false" population="healthy male adults" measured-compound="methylprednisolone" parameterization="apparent" topology="1C"></div>
 
@@ -64,7 +64,7 @@ Coll S, Bressan C, Monfort N, Aldea-Perona A, Carbó ML, Ventura R. Revisited Ph
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.59); the model does not reproduce the paper's terminal half-life (paper 0.83, model 0.95).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.59); the model does not reproduce the paper's terminal half-life (paper 0.83, model 1.13).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUClast, AUC∞ and Cmax), so that value has no SI equivalent. Extracted — methylprednisolone: AUClast 473 ng·h/mL, AUC∞ 479 ng·h/mL, Cmax 82.7 ng/mL, tmax 2.25 h, kabs 0.69 1/h, kel 0.71 1/h, t1/2z 1.07 h, CL 31.7 L/h, … (+4).
 
@@ -191,11 +191,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | pass | 9.08e-05 | 9.842e-05 | 1.084 | reported 90.8 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | pass | 8.27e-05 | 9.842e-05 | 1.19 | reported 82.7 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 0.83 | 0.9503 | 1.145 | reported 0.83 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.07 | 0.9503 | 0.8881 | reported 1.07 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.5 | 0.9503 | 0.6335 | reported 1.5 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.3 | 0.9503 | 0.731 | reported 1.3 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.5 | 0.9503 | 0.6335 | reported 1.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.83 | 1.128 | 1.359 | reported 0.83 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.07 | 1.128 | 1.054 | reported 1.07 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.5 | 1.128 | 0.7519 | reported 1.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.3 | 1.128 | 0.8676 | reported 1.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.5 | 1.128 | 0.7519 | reported 1.5 h→SI vs simulated h |
 | T1_tmax | reference | pass | 1.6 | 1.587 | 0.992 | reported 1.6 hours→SI vs simulated h |
 | T1_tmax | reference | fail | 2.25 | 1.587 | 0.7054 | reported 2.25 hours→SI vs simulated h |
 

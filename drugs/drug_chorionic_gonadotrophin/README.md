@@ -15,7 +15,18 @@ Chorionic gonadotrophin is a gonadotropin hormone used to treat infertility. It 
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states hCG</sub> | [You_2013_nlmixr2lib_gtn](drugs/drug_chorionic_gonadotrophin/ChorionicGonadotrophin_You2013_nlmixr2lib_gtn.md) | — | nonlinear / manual (no model) | 0 | You (2013) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=chorionic_gonadotrophin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: LHCGR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +40,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:50 | 1:30 | 0/0/0 | 0/0/0 | 0/0/0 | 132,411/2,891 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-10-07 08:50 | 1:30 | 1/0/0 | 0/0/0 | 0/0/0 | 132,411/2,891 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 47 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -31,7 +31,17 @@ Bulevirtide is a synthetic peptide antiviral medication used to treat chronic he
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VelezdeMendizabal_2024_PAGE_bile_salts](drugs/drug_bulevirtide/pd_VelezdeMendizabal_2024_PAGE_bile_salts.md) | bile salts ← bulevirtide · indirect response — drug inhibits the loss of bile salts | — | Nieves Velez de Mendizabal et al., A circular PK/PD/PK model explains the…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [VelezdeMendizabal_2024_PAGE_bile_salts](drugs/drug_bulevirtide/pd_VelezdeMendizabal_2024_PAGE_bile_salts.md) | bile salts ← bulevirtide · indirect response — drug inhibits the loss of bile salts | — | Nieves Velez de Mendizabal et al., A circular PK/PD/PK model explains the…, PAGE (2024) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=bulevirtide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `SLC10A1` inhibitor | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

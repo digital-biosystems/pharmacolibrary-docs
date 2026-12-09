@@ -4,9 +4,11 @@
 
 # Mandelonitrile — `Mandelonitrile_Dirikolu2003_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-<div class="pk-model-meta" hidden drug="Mandelonitrile" model-id="Mandelonitrile_Dirikolu2003_reference" status="not_simulated" stale="false" population="four horses" measured-compound="Cyanide" parameterization="apparent" topology="general_linear"></div>
+> The model does not reproduce the paper's terminal half-life (paper 13, model 8.39); ka use library defaults, not estimates from this paper (+1 more).
+
+<div class="pk-model-meta" hidden drug="Mandelonitrile" model-id="Mandelonitrile_Dirikolu2003_reference" status="needs_review" stale="false" population="four horses" measured-compound="Cyanide" parameterization="apparent" topology="general_linear"></div>
 
 ## Citation
 Dirikolu L, Hughes C, Harkins D, Boyles J, Bosken J, Lehner F et al. The toxicokinetics of cyanide and mandelonitrile in the horse and their relevance to the mare reproductive loss syndrome. Toxicology mechanisms and methods 13(3):199–211 (2003).
@@ -28,7 +30,7 @@ Dirikolu L, Hughes C, Harkins D, Boyles J, Bosken J, Lehner F et al. The toxicok
 **Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="t1_2_cyanide t1_2_cyanide_2 mrt_cyanide vss_cyanide clm_norm_f_cyanide frel_cyanide t1_2z_cyanide"></div>
 
@@ -46,7 +48,7 @@ Dirikolu L, Hughes C, Harkins D, Boyles J, Bosken J, Lehner F et al. The toxicok
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,11 +58,11 @@ Dirikolu L, Hughes C, Harkins D, Boyles J, Bosken J, Lehner F et al. The toxicok
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet.**
+**The model does not reproduce the paper's terminal half-life (paper 13, model 8.39); ka use library defaults, not estimates from this paper (+1 more).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is mandelonitrile's own; they describe Cyanide.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is mandelonitrile's own; they describe Cyanide. Extracted — Cyanide: t1/2α 0.74 h, t1/2β 16.2 h, MRT 12.4 h, Vss 2.21 L/kg, CLm,norm/F 0.182 L/h/kg, Frel 57, t1/2z 13 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -82,7 +84,9 @@ Only the abstract was available, so reported summary statistics stand in for a f
 ## Departures & gaps
 
 **Deviations:**
+- `defaulted_parameters`: ['ka', 'Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `invented_absorption`: ka defaulted — not reported in source
 - `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
 - `vss_as_v`: Vss (Q65) used as the distribution volume — no Vc/V reported
 
@@ -130,14 +134,17 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_param_coverage | skipped |  |  | no structural disposition parameters in record |
-| T3_topology_template | pass | general_linear → PK_General_Linear* | PK_General_Linear | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=Cyanide) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | skipped |  |  |  | no structural disposition parameters in record |
+| T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 13 | 8.394 | 0.6457 | reported 13.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -153,13 +160,13 @@ Only the abstract was available, so reported summary statistics stand in for a f
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_modelica.zip" download>Mandelonitrile_Dirikolu2003_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_modelica.zip" download>Mandelonitrile_Dirikolu2003_reference_modelica.zip</a> <span class="pk-size">(5.4 kB)</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_matlab.zip" download>Mandelonitrile_Dirikolu2003_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_matlab_simbio.zip" download>Mandelonitrile_Dirikolu2003_reference_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_sbml.zip" download>Mandelonitrile_Dirikolu2003_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_cellml.zip" download>Mandelonitrile_Dirikolu2003_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_mandelonitrile/Mandelonitrile_Dirikolu2003_reference/Mandelonitrile_Dirikolu2003_reference_nlmixr2.zip" download>Mandelonitrile_Dirikolu2003_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>

@@ -132,10 +132,10 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T1_cmax | reference | fail | 0.0136 | 0.004343 | 0.3193 | reported 13.6 μg/mL→SI vs simulated kg/m3 |
 | T1_nlmixr2lib_auc | reference | pass | 1877 | 1876 | 0.9999 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
 | T1_nlmixr2lib_cmax | reference | pass | 4.342 | 4.343 | 1 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 100 mg and pulse), over the Modelica run |
-| T1_t_half_terminal | reference | pass | 235.2 | 214.5 | 0.9119 | reported 9.8 days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 223.2 | 214.5 | 0.9609 | reported 9.3 days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 235.2 | 214.5 | 0.9119 | reported 9.8 days→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 223.2 | 214.5 | 0.9609 | reported 9.3 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 235.2 | 215.1 | 0.9146 | reported 9.8 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 223.2 | 215.1 | 0.9638 | reported 9.3 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 235.2 | 215.1 | 0.9146 | reported 9.8 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 223.2 | 215.1 | 0.9638 | reported 9.3 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Ropinirole&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/&quot;},{&quot;label&quot;:&quot;Adamiak-Giera_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ropinirole_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ropinirole_Liu2019_reference&quot;,&quot;label&quot;:&quot;Liu_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Liu2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2b11&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2c21&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2d15&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Shill2009_reference&quot;,&quot;label&quot;:&quot;Shill_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Shill2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2c21&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2c.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2d15&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2d.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_AdamiakGiera2021_reference&quot;,&quot;label&quot;:&quot;Adamiak-Giera_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_AdamiakGiera2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ropinirole_Liu2019_reference&quot;,&quot;label&quot;:&quot;Liu_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Liu2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Shill2009_reference&quot;,&quot;label&quot;:&quot;Shill_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Shill2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp1a2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp1a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b&quot;,&quot;label&quot;:&quot;Tervahauta_2023_inhibited_by_1_m_fluvoxamine_cyp2b11&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ropinirole/Ropinirole_Tervahauta2023_inhibited_by_1_m_fluvoxamine_cyp2b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Ropinirole — `Ropinirole_AdamiakGiera2021_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Ropinirole" model-id="Ropinirole_AdamiakGiera2021_reference" status="simulated" stale="false" population="" measured-compound="ropinirole" parameterization="apparent" topology="1C"></div>
+> param_derived: model built from the paper's reported values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="Ropinirole" model-id="Ropinirole_AdamiakGiera2021_reference" status="needs_review" stale="false" population="" measured-compound="ropinirole" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T et al. Pharmacokinetics of Levodopa and 3-O-Methyldopa in Parkinsonian Patients Treated with Levodopa and Ropinirole and in Patients with Motor Complications. Pharmaceutics 13(9):1395 (2021).
@@ -27,6 +29,8 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 <figure class="pk-models-diagram"><img src="drugs/toxin_ropinirole/Ropinirole_AdamiakGiera2021_reference/Ropinirole_AdamiakGiera2021_reference.svg" alt="Ropinirole_AdamiakGiera2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_ropinirole v_f_ropinirole kabs_ropinirole tlag_ropinirole"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +44,7 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +54,11 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**param_derived: model built from the paper's reported values, not a model the paper fitted.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — ropinirole: CL/F 0.816 L/min, V/F 32.4 L, kabs 0.18 min−1, tlag 9.97 min.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -106,6 +112,7 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 | T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

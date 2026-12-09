@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Melamine_Pang2013_reference",
  "molar_masses": {
-  "central.C": 0.126123
+  "C_central": 0.126123
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.1179497183776103e-08,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662037
+  "C_central": 660.0000000662037
  },
  "reference_peaks": {
-  "central.C": 0.01288043444920985
+  "C_central": 0.01288043444920985
  },
  "stop_time": 126000.0,
  "template": "PK_1C",

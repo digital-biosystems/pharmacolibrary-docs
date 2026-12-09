@@ -1,0 +1,29 @@
+{
+ "dose_source": "WHO ATC DDD 20 mg parenteral (L01FD02)",
+ "model_id": "Pertuzumab_Garg2014_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.8869444444444445e-08,
+  "F": 1.0,
+  "VdPerKg": 4.442857142857143e-05,
+  "VdpPerKg": 3.514285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-05,
+  "k12": 6.180555555555555e-09,
+  "k21": 6.180555555555555e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662144
+ },
+ "reference_peaks": {
+  "C_central": 0.006409176104198867
+ },
+ "stop_time": 432000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

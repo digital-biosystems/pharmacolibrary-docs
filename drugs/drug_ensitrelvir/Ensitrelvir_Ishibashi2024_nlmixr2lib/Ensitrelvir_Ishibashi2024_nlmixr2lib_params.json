@@ -1,0 +1,175 @@
+{
+ "dose_source": "WHO ATC DDD 175 mg oral (J05AE16)",
+ "model_id": "Ensitrelvir_Ishibashi2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.53188
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.9430000000000001
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0234
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.005
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0213
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0103
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0229
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.041
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.925
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.026600000000000002
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.00487
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0183
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0143
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0262
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0468
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.00488
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.9420000000000001
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0489
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0107
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0219
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0249
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.047700000000000006
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0869
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.92
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0564
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.011
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.019600000000000003
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0319
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0551
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.10400000000000001
+   },
+   {
+    "source": "Ishibashi_2024:other_prose",
+    "value_si": 0.0195
+   },
+   {
+    "source": "Ishibashi_2024:discussion_prose",
+    "value_si": 0.41
+   },
+   {
+    "source": "Ishibashi_2024:discussion_prose",
+    "value_si": 1.741
+   },
+   {
+    "source": "Ishibashi_2024:discussion_prose",
+    "value_si": 2.5
+   },
+   {
+    "source": "Ishibashi_2024:discussion_prose",
+    "value_si": 6.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 5.8611111111111115e-08,
+  "F": 1.0,
+  "MM": 0.53188,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00020999999999999998,
+  "VdpPerKg": 3.571428571428572e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.000175,
+  "k12": 1.4972222222222225e-07,
+  "k21": 1.4972222222222225e-07,
+  "ka": 0.00041666666666666664,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 9420.250799472684
+ },
+ "reference_peaks": {
+  "C_central": 0.01070085025112776
+ },
+ "stop_time": 950400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

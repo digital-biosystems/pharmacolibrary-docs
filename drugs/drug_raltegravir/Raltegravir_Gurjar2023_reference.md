@@ -146,7 +146,7 @@ _All readers agree on the compared fields of this record._
 | T1_cmax | reference | pass | 0.00144 | 0.001215 | 0.8434 | reported 1.44 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped |  | 0.001215 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 0.001215 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | pass | 9.13 | 7.218 | 0.7906 | reported 9.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 9.13 | 7.32 | 0.8017 | reported 9.13 h→SI vs simulated h |
 | T1_tmax | reference | pass | 1.5 | 1.621 | 1.081 | reported 1.5 h→SI vs simulated h |
 
 <details class="legend">

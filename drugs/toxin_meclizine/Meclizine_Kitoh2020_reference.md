@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00013, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 0.0862) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00013, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 0.0862) (+2 more).
 
 <div class="pk-model-meta" hidden drug="Meclizine" model-id="Meclizine_Kitoh2020_reference" status="needs_review" stale="false" population="children with achondroplasia" measured-compound="Meclizine" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,11 +55,11 @@ Kitoh H, Matsushita M, Mishima K, Nagata T, Kamiya Y, Ueda K et al. Pharmacokine
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00013, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 0.0862) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00013, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 0.0862) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — meclizine: Ct 66.2 ng/mL, Cmax 130 ng/mL, tmax 1.7 h, AUC 671 ng.h/mL, t1/2z 8.5 h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -133,20 +133,21 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=Meclizine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 0.00013 | 0.9972 | 7671 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000223 | 0.9972 | 4472 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.000149 | 0.9972 | 6692 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.00013 | 0.9972 | 7671 | ng/mL→SI vs simulated kg/m3 |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.00013 | 0.9972 | 7671 | reported 130.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000223 | 0.9972 | 4472 | reported 223.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000149 | 0.9972 | 6692 | reported 149.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.00013 | 0.9972 | 7671 | reported 130.0 ng/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 54 | 0.9972 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 31 | 0.9972 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_t_half_terminal | reference | pass | 8.5 | 8.5 | 1 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 3.6 | 8.5 | 2.361 | hours→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 8.5 | 8.5 | 1 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 1.7 | 0.08617 | 0.0507 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2.6 | 0.08617 | 0.0331 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 13.6 | 0.08617 | 0.0063 | hours→SI vs simulated h |
-| T1_tmax | reference | fail | 1.7 | 0.08617 | 0.0507 | hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 8.5 | 8.5 | 1 | reported 8.5 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.6 | 8.5 | 2.361 | reported 3.6 hours→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 8.5 | 8.5 | 1 | reported 8.5 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 1.7 | 0.08617 | 0.0507 | reported 1.7 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2.6 | 0.08617 | 0.0331 | reported 2.6 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 13.6 | 0.08617 | 0.0063 | reported 13.6 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 1.7 | 0.08617 | 0.0507 | reported 1.7 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>

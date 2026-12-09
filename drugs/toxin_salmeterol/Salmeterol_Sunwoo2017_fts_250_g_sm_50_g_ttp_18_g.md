@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Unit dimensions for Salmeterol's dose-normalized Cmax, AUC, and terminal half-life mismatch their physical quantities, preventing valid unit conversion.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q174 unit pg/mL/µg (1 / [length] ** 3) vs [mass] / [length] ** 3; Q189 unit h*pg/mL/µg ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q57 unit L/h ([length] ** 3 / [time]) vs [time].
 
 <div class="pk-model-meta" hidden drug="Salmeterol" model-id="Salmeterol_Sunwoo2017_fts_250_g_sm_50_g_ttp_18_g" status="rejected" stale="false" population="10 healthy male subjects" measured-compound="Salmeterol" parameterization="apparent" topology="1C"></div>
 
@@ -58,11 +58,11 @@ Sunwoo J, Rhee SJ, Lee S, Lee SW, Jung J, Son H et al. Pharmacokinetic character
 
 ### Reviewer guidance
 
-**Unit dimensions for Salmeterol's dose-normalized Cmax, AUC, and terminal half-life mismatch their physical quantities, preventing valid unit conversion.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q174 unit pg/mL/µg (1 / [length] ** 3) vs [mass] / [length] ** 3; Q189 unit h*pg/mL/µg ([time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q57 unit L/h ([length] ** 3 / [time]) vs [time].**
 
-The dose-normalized Cmax and AUC parameters carry inverse volume units (pg/mL/µg and h*pg/mL/µg) that conflict with the expected mass/volume and mass*time/volume dimensions. Additionally, the terminal half-life is recorded in L/h, a clearance unit, rather than hours. These dimensional conflicts rendered the values incompatible with SI conversion standards. Extracted — salmeterol: Cmax 174 pg/mL, Cmax/dose 0.35 pg/mL/µg, AUClast 1.25e+03 h*pg/mL, AUC/dose 2.5 h*pg/mL/µg, AUC∞ 1.49e+03 h*pg/mL, t1/2z 10.4 L/h, CL/F 356 L/h, AUCt 3.54 h*pg/mL.
+A reported unit could not be converted (Cmax/dose, AUC/dose and t1/2z), so that value has no SI equivalent. Extracted — salmeterol: Cmax 174 pg/mL, Cmax/dose 0.35 pg/mL/µg, AUClast 1.25e+03 h*pg/mL, AUC/dose 2.5 h*pg/mL/µg, AUC∞ 1.49e+03 h*pg/mL, t1/2z 10.4 L/h, CL/F 356 L/h, AUCt 3.54 h*pg/mL.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

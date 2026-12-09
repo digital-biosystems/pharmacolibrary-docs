@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Record rejected because cis-permethrin parameters use non-standard units, preventing kinetic quantity extraction.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Personne2021_posterior_distribution_trans_permeth" status="rejected" stale="false" population="Pregnant Sprague-Dawley rats" measured-compound="cis-" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,13 +58,13 @@ Personne S, Brochot C, Marcelo P, Corona A, Desmots S, Robidel F et al. Evaluati
 
 ### Reviewer guidance
 
-**Record rejected because cis-permethrin parameters use non-standard units, preventing kinetic quantity extraction.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The unbound fraction in fat and fecal excretion fraction use units 'PCFat' and 'KFec', which are not standard pharmacokinetic units. Consequently, these parameters lacked valid SI values, so no valid clearance or rate constant could be computed. A second reader also noted missing brain partition and half-life parameters. Extracted — cis-: fu_tissue 60.5 PCFat, ktr 0.058 h−1, fe 0.09 KFec, Q3 1.91 L/h.
+A reported unit could not be converted (fu_tissue and fe), so that value has no SI equivalent. None of the extracted parameters is permethrin's own; they describe cis-. Extracted — cis-: fu_tissue 60.5 PCFat, ktr 0.058 h−1, fe 0.09 KFec, Q3 1.91 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cis-, the second reading Permethrin; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

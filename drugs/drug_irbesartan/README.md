@@ -51,6 +51,7 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Elmfeldt_2002_DBP](drugs/drug_irbesartan/pd_Elmfeldt_2002_DBP.md) | reduction in trough (24 h post-dose) supine or sitting diastolic blood pressure ← irbesartan · direct Emax (saturable) effect | — | Elmfeldt D et al., The relationships between dose and anti…, Blood pressure (2002) | [10.1080/080370502320779502](https://doi.org/10.1080/080370502320779502) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hedaya_2015_DBP](drugs/drug_irbesartan/pd_Hedaya_2015_DBP.md) | diastolic blood pressure ← irbesartan · direct Emax (saturable) effect | — | Hedaya MA et al., Modeling of the pharmacokinetic/pharmac…, Biopharmaceutics & drug dis… (2015) | [10.1002/bdd.1935](https://doi.org/10.1002/bdd.1935) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hedaya_2015_SBP](drugs/drug_irbesartan/pd_Hedaya_2015_SBP.md) | systolic blood pressure ← irbesartan · direct Emax (saturable) effect | — | Hedaya MA et al., Modeling of the pharmacokinetic/pharmac…, Biopharmaceutics & drug dis… (2015) | [10.1002/bdd.1935](https://doi.org/10.1002/bdd.1935) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Csajka_2001_PAGE_peak_blood_pressure_responses_to_iv_angiotensin_challenge_injections](drugs/drug_irbesartan/pd_Csajka_2001_PAGE_peak_blood_pressure_responses_to_iv_angiote.md) | peak blood pressure responses to iv angiotensin challenge injections ← drug and metabolite · direct sigmoid Emax (Hill) effect | — | C. Csajka et al., Population PK-PD Modelling of Angiotens…, PAGE (2001) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Huang_2006_DBP](drugs/drug_irbesartan/pd_Huang_2006_DBP.md) | diastolic blood pressure ← irbesartan · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Huang XH et al., PK-PD modeling of irbesartan in healthy…, European journal of drug me… (2006) | [10.1007/BF03190465](https://doi.org/10.1007/BF03190465) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Huang_2006_SBP](drugs/drug_irbesartan/pd_Huang_2006_SBP.md) | systolic blood pressure ← irbesartan · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Huang XH et al., PK-PD modeling of irbesartan in healthy…, European journal of drug me… (2006) | [10.1007/BF03190465](https://doi.org/10.1007/BF03190465) |
 
@@ -93,7 +94,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:53 | 0:08 | 3/0/0 | 6/0/0 | 0/0/1 | 5,231/1,264 | einfracz / qwen3.8-27b | 8 | 4/4 | 6/2 | 0 |
+| 2026-12-08 08:44 | 0:09 | 3/0/0 | 7/0/0 | 0/0/1 | 5,906/1,336 | einfracz / qwen3.8-27b | 8 | 4/4 | 6/2 | 0 |
 
 ## Coverage
 
@@ -108,7 +109,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Karatza_2019_PAGE_2.pdf` | Eleni Karatza et al., An In Vitro – In Vivo Simulation Method…, PAGE (2019) | popPK | 9 |  |  | The text explicitly reports quantitative population PK parameters (ka, CL/F, V1/F, Q/F, V2/F) for irbesartan derived from NLME modeling. |
+| `Csajka_2001_PAGE.pdf` | C. Csajka et al., Population PK-PD Modelling of Angiotens…, PAGE (2001) | popPK | 5 |  |  | The paper describes a population PK model for irbesartan, but it is a conference poster abstract that reports no specific numeric parameter values (CL, V, etc.) in the provided evidence. |
 | `Huang_2005.pdf` | Huang XH et al., Pharmacokinetic and pharmacodynamic int…, Journal of cardiovascular p… (2005) | pd | 5 | [10.1097/01.fjc.0000191289.35182.7e](https://doi.org/10.1097/01.fjc.0000191289.35182.7e) | [16306814](https://www.ncbi.nlm.nih.gov/pubmed/16306814) | metadata signals extractable PD data (PK/PD) |
 | `García-Sáinz_1997.pdf` | García-Sáinz JA et al., Characterization of the AT1 angiotensin…, The Journal of endocrinology (1997) | pd | 4 | [10.1677/joe.0.1540133](https://doi.org/10.1677/joe.0.1540133) | [9246947](https://www.ncbi.nlm.nih.gov/pubmed/9246947) | metadata signals extractable PD data (EC50) |
 | `Choi_2012.pdf` | Choi CI et al., CYP2C9 3 and 13 alleles significantly a…, European journal of clinica… (2012) | pgx | 8 | [10.1007/s00228-011-1098-0](https://doi.org/10.1007/s00228-011-1098-0) | [21842338](https://www.ncbi.nlm.nih.gov/pubmed/21842338) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
@@ -121,12 +122,13 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Kurland_2002.pdf` | Kurland L et al., Polymorphisms in the angiotensinogen an…, Journal of hypertension (2002) | pgx | 5 | [10.1097/00004872-200204000-00023](https://doi.org/10.1097/00004872-200204000-00023) | [11910301](https://www.ncbi.nlm.nih.gov/pubmed/11910301) | metadata signals extractable PGX data (CYP11B2) |
 | `Wen_2003.pdf` | Wen SY et al., Rapid detection of the known SNPs of CY…, World journal of gastroente… (2003) | pgx | 5 | [10.3748/wjg.v9.i6.1342](https://doi.org/10.3748/wjg.v9.i6.1342) | [12800253](https://www.ncbi.nlm.nih.gov/pubmed/12800253) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-12-07 14:35 UTC</sub>
+<sub>queue written 2026-12-08 08:44 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Csajka_2001_PAGE | irrelevant | 5 | 0 | The paper describes a population PK model for irbesartan, but it is a conference poster abstract that reports no specific numeric parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Elmfeldt_2002 | irrelevant | 0 | 0 | The study is a pharmacodynamic meta-analysis of antihypertensive efficacy (blood pressure reduction) and does not report pharmacokinetic parameters like clearance or volume. |
 | popPK | Evans_2012 | irrelevant | 0 | 0 | The study is a clinical trial analyzing renal outcomes (eGFR decline) and does not report pharmacokinetic parameters (CL, V, ka, etc.) for irbesartan. |
 | PGx | Gallo_2013 | not_relevant | 2 | 0 | The paper is a case report hypothesizing a genetic susceptibility to oxidative stress and increased drug concentration, but it does not report specific pharmacogenomic data or quantitative PK/PD parameters for irbesartan. |

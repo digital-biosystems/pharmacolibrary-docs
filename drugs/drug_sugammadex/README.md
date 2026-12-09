@@ -21,7 +21,7 @@ Sugammadex is an antidote used to reverse neuromuscular blockade. It is administ
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sugammadex | parent | 2002.12 | C72H112O48S8 | DrugBank | [6918585](https://pubchem.ncbi.nlm.nih.gov/compound/6918585) | Hodge_2026, Ji_2023 |
+| sugammadex | parent | 2002.12 | C72H112O48S8 | DrugBank | [6918585](https://pubchem.ncbi.nlm.nih.gov/compound/6918585) | Grześkowiak_2023, Hodge_2026, Ji_2023, Kleijn_2011, Smeets_2008_PAGE |
 
 ## Start here
 
@@ -50,7 +50,10 @@ Sugammadex is an antidote used to reverse neuromuscular blockade. It is administ
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ age_group_12_to_17_yrs](drugs/drug_sugammadex/Sugammadex_Ji2023_age_group_12_to_17_yrs.md) | — | 1-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ age_group_2_to_6_yrs](drugs/drug_sugammadex/Sugammadex_Ji2023_age_group_2_to_6_yrs.md) | — | 1-compartment (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ age_group_6_to_12_yrs](drugs/drug_sugammadex/Sugammadex_Ji2023_age_group_6_to_12_yrs.md) | — | 1-compartment (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_roc, peripheral1_roc, central_…</sub> | [Grześkowiak_2023_nlmixr2lib_rocuronium](drugs/drug_sugammadex/Sugammadex_Grzekowiak2023_nlmixr2lib_rocuronium.md) | — | nonlinear / manual (no model) | 0 | Grześkowiak M et al., Population Pharmacokinetic-Pharmacodyna…, European journal of drug me… (2023) | [10.1007/s13318-022-00809-1](https://doi.org/10.1007/s13318-022-00809-1) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Ji_2023_2_reference](drugs/drug_sugammadex/Sugammadex_Ji2023v2_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Ji SH et al., Conventional reversal of rocuronium-ind…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1127932](https://doi.org/10.3389/fphar.2023.1127932) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_roc, peripheral1_roc, central_…</sub> | [Kleijn_2011_nlmixr2lib_rocuronium](drugs/drug_sugammadex/Sugammadex_Kleijn2011_nlmixr2lib_rocuronium.md) | — | nonlinear / manual (no model) | 0 | Kleijn HJ et al., Population pharmacokinetic-pharmacodyna…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.04000.x](https://doi.org/10.1111/j.1365-2125.2011.04000.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Smeets_2008_PAGE_reference](drugs/drug_sugammadex/Sugammadex_Smeets2008_reference.md) | — | general linear (no model) | 1 | J. Smeets et al., A Mechanism-based Pharmacokinetic Model…, PAGE (2008) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Hodge_2026_reference](drugs/drug_sugammadex/Sugammadex_Hodge2026_reference.md) | — | general linear (no model) | 2 | Hodge AT et al., Plasma levels and postpartum breastmilk…, International journal of ob… (2026) | [10.1016/j.ijoa.2026.104874](https://doi.org/10.1016/j.ijoa.2026.104874) |
 
 ## Pharmacodynamics (PD)
@@ -62,6 +65,15 @@ Sugammadex is an antidote used to reverse neuromuscular blockade. It is administ
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Fedor_2026_ST_force_amplitude](drugs/drug_sugammadex/pd_Fedor_2026_ST_force_amplitude.md) | Recovery of ST force amplitude (reversal of rocuronium-induced neuromuscular blockade) ← sugammadex · direct sigmoid Emax (Hill) effect | — | Fedor M et al., The effect of dexmedetomidine on rocuro…, Intensive care medicine exp… (2026) | [10.1186/s40635-025-00850-9](https://doi.org/10.1186/s40635-025-00850-9) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Grześkowiak_2023_TOF](drugs/drug_sugammadex/pd_Grze_kowiak_2023_TOF.md) | Train-of-Four (TOF) ratio ← rocuronium (biophase; reversal by sugammadex via rocuronium–sugammadex complexation) · direct sigmoid Emax (Hill) effect | — | Grześkowiak M et al., Population Pharmacokinetic-Pharmacodyna…, European journal of drug me… (2023) | [10.1007/s13318-022-00809-1](https://doi.org/10.1007/s13318-022-00809-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ploeger_2009_reversal_of_neuromuscular_blockade](drugs/drug_sugammadex/pd_Ploeger_2009_reversal_of_neuromuscular_blockade.md) | reversal of neuromuscular blockade ← sugammadex · model not identified | — | Ploeger BA et al., Pharmacokinetic-pharmacodynamic model f…, Anesthesiology (2009) | [10.1097/ALN.0b013e318190bc32](https://doi.org/10.1097/ALN.0b013e318190bc32) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sugammadex).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -75,14 +87,24 @@ Sugammadex is an antidote used to reverse neuromuscular blockade. It is administ
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:04 | 0:06 | 9/4/0 | 5/0/0 | 0/0/0 | 5,037/216 | einfracz / qwen3.8-27b | 8 | 0/8 | 7/1 | 0 |
+| 2026-12-08 05:50 | 1:09 | 12/4/0 | 5/0/0 | 0/0/0 | 15,668/7,127 | einfracz / qwen3.8-27b | 8 | 0/8 | 7/1 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 25 matched, 20 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 13  ·  extracted 1  ·  needs review 8  ·  rejected 4  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 16  ·  extracted 1  ·  needs review 11  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Smeets_2008_PAGE.pdf` | J. Smeets et al., A Mechanism-based Pharmacokinetic Model…, PAGE (2008) | popPK | 10 |  |  | The study presents a population PK model for sugammadex and provides a quantitative description of clearance reduction (90% lower) in renal impairment, though specific absolute parameter values are summarized rather than fully listed. |
+
+<sub>queue written 2026-12-08 05:49 UTC</sub>
 
 ## Screened and excluded
 
@@ -119,4 +141,4 @@ Sugammadex is an antidote used to reverse neuromuscular blockade. It is administ
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsugammadex%5D&amp;body=Drug%3A%20sugammadex%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sugammadex%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 05:02 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 05:49 UTC</sub>

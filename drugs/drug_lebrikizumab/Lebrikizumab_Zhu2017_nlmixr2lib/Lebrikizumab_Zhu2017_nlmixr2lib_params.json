@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Lebrikizumab_Zhu2017_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.8055555555555555e-09,
+  "F": 0.856,
+  "Tlag": 0.0,
+  "VdPerKg": 5.857142857142856e-05,
+  "VdpPerKg": 2.071428571428571e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.287027777777778e-09,
+  "k21": 3.287027777777778e-09,
+  "ka": 2.7662027777777775e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 691260.0000000056
+ },
+ "reference_peaks": {
+  "C_central": 0.0121401449999618
+ },
+ "stop_time": 9072000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

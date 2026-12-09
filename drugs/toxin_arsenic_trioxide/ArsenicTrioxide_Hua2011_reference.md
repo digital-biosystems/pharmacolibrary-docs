@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The record was rejected because the area under the curve unit μg/h/L is dimensionally inconsistent with a concentration-time integral.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit μg/h/L ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Hua2011_reference" status="rejected" stale="false" population="Chinese primary hepatocarcinoma patients" measured-compound="Arsenic trioxide" parameterization="mechanistic" topology="2C"></div>
 
@@ -54,13 +54,13 @@ Hua H, Qin S, Rui J, Li J. Pharmacokinetics of arsenic trioxide (As₂O₃) in C
 
 ### Reviewer guidance
 
-**The record was rejected because the area under the curve unit μg/h/L is dimensionally inconsistent with a concentration-time integral.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit μg/h/L ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The paper is abstract-only, meaning the reported summary statistics stand in for a fitted model. The area under the curve value of 1128.5 μg/h/L presents a unit conflict, as the dimensions of mass per time per volume do not match the required mass times time per volume. Additionally, the second reader could not verify the apparent distribution volume of 335.1 L or the central volume of 20.3 L, marking them as null. Extracted — arsenic trioxide: Cmax 136 μg/L, t1/2α 0.071 hours, t1/2β 23.9 hours, V 335 L, V1 20.3 L, CL 8.65 L/h, AUCt 1.13e+03 μg/h/L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — arsenic trioxide: Cmax 136 μg/L, t1/2α 0.071 hours, t1/2β 23.9 hours, V 335 L, V1 20.3 L, CL 8.65 L/h, AUCt 1.13e+03 μg/h/L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Arsenic trioxide, the second reading arsenic trioxide (As₂O₃); it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

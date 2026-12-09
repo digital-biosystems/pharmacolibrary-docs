@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlordecone&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/&quot;},{&quot;label&quot;:&quot;Emond_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Chlordecone — `Chlordecone_Emond2022_reference`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-<div class="pk-model-meta" hidden drug="Chlordecone" model-id="Chlordecone_Emond2022_reference" status="curated_candidate" stale="false" population="rat and human" measured-compound="Chlordecone" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Chlordecone" model-id="Chlordecone_Emond2022_reference" status="needs_review" stale="false" population="rat and human" measured-compound="Chlordecone" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Emond C, Multigner L. Chlordecone: development of a physiologically based pharmacokinetic tool to support human health risks assessments. Archives of toxicology 96(4):1009–1019 (2022).
@@ -29,6 +31,8 @@ Emond C, Multigner L. Chlordecone: development of a physiologically based pharma
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_chlordecone"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Emond C, Multigner L. Chlordecone: development of a physiologically based pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,11 +53,13 @@ Emond C, Multigner L. Chlordecone: development of a physiologically based pharma
 
 ### Reviewer guidance
 
-**Reproduces paper: every check that could be run on this record passed.**
+**T6_deviations.**
+
+Extracted — chlordecone: t1/2z 131 days.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -120,7 +126,7 @@ _All readers agree on the compared fields of this record._
 | T3_output_variable |  | pass | retainedFraction (measured=Chlordecone) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (5 of 5 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_t_half_terminal | reference | pass | 3144 | 3144 | 1 | reported 131.0 days→SI vs simulated h |
 

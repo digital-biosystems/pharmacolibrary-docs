@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Fenofibrate's absorption rate constant was assigned a library default instead of an estimate, and the model relied solely on abstract-derived summary statistics.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Fenofibrate" model-id="Fenofibrate_Najib2002_reference" status="needs_review" stale="false" population="healthy volunteers and hyperlipidemic patients" measured-compound="Fenofibrate" parameterization="apparent" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Najib J. Fenofibrate in the treatment of dyslipidemia: a review of the data as t
 
 ### Reviewer guidance
 
-**Fenofibrate's absorption rate constant was assigned a library default instead of an estimate, and the model relied solely on abstract-derived summary statistics.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The absorption rate constant (ka) was not reported in the source and was set to a default value, creating an unsupported assumption in the pharmacokinetic profile. The record was constructed from the abstract alone, meaning reported summary statistics served as stand-ins for a fully fitted model. Additionally, bioavailability factors for fenofibrate and fenofibric acid were assumed to be unity with no molar correction applied. Extracted — fenofibrate: V/F 0.89 L/kg, fu 99, t1/2z 20 hours, tlag 8 hours.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — fenofibrate: V/F 0.89 L/kg, fu 99, t1/2z 20 hours, tlag 8 hours.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -130,6 +130,7 @@ The absorption rate constant (ka) was not reported in the source and was set to 
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

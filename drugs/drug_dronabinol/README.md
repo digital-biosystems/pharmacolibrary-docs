@@ -14,9 +14,25 @@ Dronabinol is a cannabinoid receptor agonist used to treat vomiting and anorexia
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q190067](https://www.wikidata.org/wiki/Q190067), [Wikipedia](https://en.wikipedia.org/wiki/Tetrahydrocannabinol?oldid=1385575600) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| dronabinol | parent | 314.462 | C21H30O2 | DrugBank | [16078](https://pubchem.ncbi.nlm.nih.gov/compound/16078) | Henthorn_2024, Li_2025, Qian_2025, Storgaard_2026, Wolowich_2025 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 733.3%…</sub> | [Henthorn_2024_nlmixr2lib](drugs/drug_dronabinol/Dronabinol_Henthorn2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 6 | Henthorn (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states adipose, central_11oh, peripheral1_11o…</sub> | [Li_2025_nlmixr2lib](drugs/drug_dronabinol/Dronabinol_Li2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Li (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, effect_11oh</sub> | [Qian_2025_nlmixr2lib](drugs/drug_dronabinol/Dronabinol_Qian2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Qian (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, central_11oh, peri…</sub> | [Storgaard_2026_nlmixr2lib](drugs/drug_dronabinol/Dronabinol_Storgaard2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Storgaard IK et al., Population pharmacokinetic modelling re…, British journal of clinical… (2026) | [10.1002/bcp.70284](https://doi.org/10.1002/bcp.70284) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1_11oh, central_11oh, periphera…</sub> | [Wolowich_2025_nlmixr2lib](drugs/drug_dronabinol/Dronabinol_Wolowich2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wolowich (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1_11oh, central_11oh, periphera…</sub> | [↳ nlmixr2lib_11oh](drugs/drug_dronabinol/Dronabinol_Wolowich2025_nlmixr2lib_11oh.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1_11oh, central_11oh, periphera…</sub> | [↳ nlmixr2lib_gedm](drugs/drug_dronabinol/Dronabinol_Wolowich2025_nlmixr2lib_gedm.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -25,7 +41,38 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Joerger_2012_individual_heart_rate](drugs/drug_dronabinol/pd_Joerger_2012_individual_heart_rate.md) | individual heart rate ← hydroxy-THC (THC-OH) · direct Emax (saturable) effect | — | Joerger M et al., Single-dose pharmacokinetics and tolera…, Drug metabolism letters (2012) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Simon_2024_PAGE_VAS](drugs/drug_dronabinol/pd_Simon_2024_PAGE_VAS.md) | Driving Confidence ← THC · delayed effect through an effect compartment | — | Nicolas Simon et al., PKPD Relationship between THC Levels an…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Simon_2024_PAGE_VAS_2](drugs/drug_dronabinol/pd_Simon_2024_PAGE_VAS_2.md) | Mental sharpness ← THC · delayed effect through an effect compartment | — | Nicolas Simon et al., PKPD Relationship between THC Levels an…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Strougo_2005_PAGE_HR](drugs/drug_dronabinol/pd_Strougo_2005_PAGE_HR.md) | heart rate ← THC · direct Emax (saturable) effect | — | A. Strougo et al., PK and PK/PD Modelling of CNS Effects a…, PAGE (2005) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Strougo_2005_PAGE_VAS_alertness](drugs/drug_dronabinol/pd_Strougo_2005_PAGE_VAS_alertness.md) | VAS for subjective effects on alertness ← THC · direct linear effect | — | A. Strougo et al., PK and PK/PD Modelling of CNS Effects a…, PAGE (2005) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Strougo_2005_PAGE_VAS_external_perception](drugs/drug_dronabinol/pd_Strougo_2005_PAGE_VAS_external_perception.md) | VAS for subjective effects on external perception ← THC · direct Emax (saturable) effect | — | A. Strougo et al., PK and PK/PD Modelling of CNS Effects a…, PAGE (2005) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Strougo_2005_PAGE_VAS_feeling_high](drugs/drug_dronabinol/pd_Strougo_2005_PAGE_VAS_feeling_high.md) | VAS for subjective effects on “feeling high” ← THC · direct Emax (saturable) effect | — | A. Strougo et al., PK and PK/PD Modelling of CNS Effects a…, PAGE (2005) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Strougo_2005_PAGE_body_sway](drugs/drug_dronabinol/pd_Strougo_2005_PAGE_body_sway.md) | body sway ← THC · direct Emax (saturable) effect | — | A. Strougo et al., PK and PK/PD Modelling of CNS Effects a…, PAGE (2005) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Ravula_2019_ICSS](drugs/drug_dronabinol/pd_Ravula_2019_ICSS.md) | changes in ICSS thresholds ← THC · delayed effect through an effect compartment | — | Ravula A et al., Pharmacokinetic and Pharmacodynamic Cha…, Cannabis and cannabinoid re… (2019) | [10.1089/can.2019.0049](https://doi.org/10.1089/can.2019.0049) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dronabinol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCC1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | heart | `CYP2J2` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor, `UGT1A9` substrate | DrugBank actor |
+| metabolism | liver | `CES1` inhibitor, `CYP1A2` inhibitor, `CYP2A6` inhibitor, `CYP2B6` inhibitor, `CYP2C19` inhibitor/substrate, `CYP2C9` inducer/inhibitor/substrate, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `CYP3A7` inhibitor, `UGT1A1` substrate, `UGT1A3` substrate, `UGT1A9` substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer/inhibitor, `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | skin | `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer/inhibitor, `CYP2J2` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CNR1 (target), CNR2 (target), PTGS1 (inhibitor), UGT1A10 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +86,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 18:51 | 0:00 | 0/0/0 | 3/1/0 | 0/0/0 | 1,349/61 | einfracz / qwen3.8-27b | 4 | 2/6 | 4/0 | 0 |
+| 2026-12-08 07:10 | 0:19 | 7/0/0 | 8/1/0 | 0/0/0 | 7,049/2,999 | einfracz / qwen3.8-27b | 4 | 2/6 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 32 matched, 30 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 7  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -57,7 +104,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Schoedel_2018.pdf` | Schoedel KA et al., Abuse potential assessment of cannabidi…, Epilepsy & behavior : E&B (2018) | pd | 5 | [10.1016/j.yebeh.2018.07.027](https://doi.org/10.1016/j.yebeh.2018.07.027) | [30286443](https://www.ncbi.nlm.nih.gov/pubmed/30286443) | metadata signals extractable PD data (Emax) |
 | `Patar_2023.pdf` | Patar AK et al., Dronabinol as an answer to flavivirus i…, Journal of biomolecular str… (2023) | pd | 4 | [10.1080/07391102.2022.2160817](https://doi.org/10.1080/07391102.2022.2160817) | [36576139](https://www.ncbi.nlm.nih.gov/pubmed/36576139) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-12-07 18:51 UTC</sub>
+<sub>queue written 2026-12-08 07:10 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,11 +130,14 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | De_2023 | irrelevant | 0 | 0 | The study is a pharmacodynamic/clinical trial investigating pain sensitivity and abuse potential, not a pharmacokinetic study reporting quantitative disposition parameters for dronabinol. |
 | popPK | EFSA_2025 | irrelevant | 0 | 0 | The paper focuses on toxicological guidance values and food occurrence of THC isomers, not on reporting quantitative pharmacokinetic parameters (CL, V, etc.) for dronabinol. |
 | PGx | EFSA_2025 | not_relevant | 0 | 0 | The paper concerns Δ8-THC (a different cannabinoid) and food safety guidance, not pharmacogenomics of dronabinol. |
+| popPK | Ferron_2008_PAGE | irrelevant | 1 | 0 | Dronabinol (THC) is used as a probe drug for a CB1 blocker (surinabant), and no specific dronabinol PK parameter values are provided in the text. |
 | popPK | Formukong_1989 | irrelevant | 0 | 0 | The study investigates the inhibitory effects of cannabinoids on platelet aggregation (pharmacodynamics) and does not report any pharmacokinetic parameters for dronabinol. |
 | popPK | Goodwin_2006 | irrelevant | 2 | 0 | The study reports only plasma concentration data (Cmax, detection times) and correlations, lacking compartmental PK parameters (CL, V, ka) or population model estimates for dronabinol. |
 | PD | Goodwin_2006 | not_relevant | 0 | 0 | The paper reports only pharmacokinetic parameters (concentrations, detection times, Cmax) and correlations with BMI, but does not report any pharmacodynamic effects or exposure-response/dose-response relationships. |
+| popPK | Guan_2012_PAGE | irrelevant | 0 | 0 | The study focuses on the PK/PD of THC and cannabinoid receptor antagonists (drinabant, surinabant, rimonabant, TM38837); dronabinol is not a subject drug (THC is the challenge drug, and dronabinol is not explicitly modeled or distinguished from THC in the provided text, nor are any dronabinol parameters reported). |
 | popPK | Henthorn_2019_PAGE | irrelevant | 0 | 0 | The study focuses on delta-9-tetrahydrocannabinol (THC) and its metabolites, not dronabinol. |
 | popPK | Henthorn_2024_PAGE | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of Delta-9-Tetrahydrocannabinol (THC), not dronabinol, despite their chemical similarity, and dronabinol is not the subject drug. |
+| popPK | Heuberger_2014_PAGE | irrelevant | 0 | 0 | The study models the pharmacokinetics of THC, not dronabinol (dronabinol is a synthetic form of THC, but this paper explicitly reports on "THC" from clinical datasets likely involving smoking or other natural sources, and does not specify dronabinol as the subject drug; even if equated, the paper is a methodological comparison on THC data, but the strict requirement for "dronabinol" as the named subject drug makes it a poor fit, and typically dronabinol studies are distinct. However, the primary issue is the drug name mismatch in the title/objectives which specify THC). |
 | popPK | Hillard_1986 | irrelevant | 0 | 0 | The study investigates in vitro mechanistic effects of THC on receptor coupling in rat liver membranes, not pharmacokinetic disposition parameters. |
 | PGx | Hillard_1986 | not_relevant | 0 | 0 | The paper investigates the mechanism of action of THC on liver enzymes and does not involve gene variants, genotypes, or human PK/PD parameters of dronabinol. |
 | popPK | Huestis_2002 | irrelevant | 1 | 0 | The paper is a review of cannabis effects on performance and behavior, and the provided evidence contains no quantitative pharmacokinetic parameter values for dronabinol. |
@@ -119,6 +169,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Simon_2024_PAGE | irrelevant | 0 | 0 | The study models the pharmacokinetics of THC (tetrahydrocannabinol), not dronabinol (dronabinol is a synthetic formulation of THC, but this specific analysis is on inhaled THC/cannabis smoke and uses the term THC, distinct from the specific drug product dronabinol usually associated with oral dosing, and no dronabinol-specific PK parameters are reported). |
 | popPK | Storgaard_2026 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of THC (dronabinol is a stereoisomer) and its metabolite, not dronabinol specifically. |
 | PGx | Storgaard_2026 | not_relevant | 0 | 0 | The study models population PK for THC but explicitly reports that covariate analysis showed no significant effects of physiological characteristics on PK parameters and does not investigate genetic variants. |
+| popPK | Strougo_2005_PAGE | irrelevant | 2 | 0 | The study examines the PK of delta9-tetrahydrocannabinol (THC), which is a different drug than dronabinol (the pharmaceutical form of THC), and no numeric PK parameter values are provided in the text. |
 | popPK | Wolkowicz_2024 | irrelevant | 0 | 0 | The study investigates attentional bias and pain effects, not pharmacokinetic parameters, and no PK data are reported. |
 | popPK | Wong_2012 | irrelevant | 0 | 0 | The study is a pharmacodynamic and pharmacogenetic trial assessing gut transit, with no pharmacokinetic parameters (CL, V, ka, etc.) reported for dronabinol. |
 | PD | Wong_2012 | not_relevant | 2 | 1 | The study reports a lack of significant dose-response effect on gut transit and focuses on pharmacogenetics, providing no numeric PD parameters or concentration-effect curves. |
@@ -132,4 +183,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdronabinol%5D&amp;body=Drug%3A%20dronabinol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dronabinol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-11-25 05:34 UTC</sub>

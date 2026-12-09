@@ -22,7 +22,18 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Guedj_2013_PAGE_viral_load](drugs/drug_alisporivir/pd_Guedj_2013_PAGE_viral_load.md) | viral load ← alisporivir · disease-progression model | — | Jeremie Guedj et al., Modeling Early Viral Kinetics with Alis…, PAGE (2013) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Nguyen_2014_ACoP_2_VK](drugs/drug_alisporivir/pd_Nguyen_2014_ACoP_2_VK.md) | Viral load ← alisporivir · disease-progression model | — | Thi Huyen Tram Nguyen et al., Pharmacokinetic/Viral Kinetic Modeling… (2014) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Nguyen_2014_PAGE_VL](drugs/drug_alisporivir/pd_Nguyen_2014_PAGE_VL.md) | viral load biomarker turnover ← alisporivir | — | Thi Huyen Tram Nguyen et al., Handling data below the quantification…, PAGE (2014) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=alisporivir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CAMLG (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +47,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:17 | 0:11 | 0/0/0 | 1/0/0 | 0/0/0 | 6,872/1,383 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 23:15 | 2:28 | 0/0/0 | 3/0/0 | 0/0/0 | 6,325/1,977 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -45,21 +56,13 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Nguyen_2014_ACoP_2.pdf` | Thi Huyen Tram Nguyen et al., Pharmacokinetic/Viral Kinetic Modeling… (2014) | popPK | 10 |  |  | The study reports a compartmental pharmacokinetic model for alisporivir (two-compartment, Michaelis-Menten elimination) in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract/evidence. |
-
-<sub>queue written 2026-12-07 19:16 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Guedj_2013_PAGE | irrelevant | 3 | 0 | This is a viral kinetics (VK) study that mentions integrating PK effects, but the evidence provided contains no quantitative disposition parameters (CL, V, ka, etc.) for alisporivir, only viral decay rates and effectiveness. |
 | popPK | Nguyen_2014_ACoP_2 | relevant | 10 | 2 | The study reports a compartmental pharmacokinetic model for alisporivir (two-compartment, Michaelis-Menten elimination) in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract/evidence. |
+| popPK | Nguyen_2014_PAGE | relevant | 4 | 0 | The paper describes a PK model for alisporivir as part of a PK-VK analysis, but no specific numeric PK parameter values (CL, V, ka) are reported in the text. |
 
 
 </details>

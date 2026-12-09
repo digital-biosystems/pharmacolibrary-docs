@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Synthetic toxins&quot;,&quot;href&quot;:&quot;toxins/SYN.md&quot;},{&quot;label&quot;:&quot;Tacrine&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/&quot;},{&quot;label&quot;:&quot;Holford_1992 \u00b7 PD cognitive component of the Alzheimer disease assessment scale&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tacrine_TeltingDiaz1993_reference&quot;,&quot;label&quot;:&quot;Telting-Diaz_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_TeltingDiaz1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tacrine_Johansson1993_reference&quot;,&quot;label&quot;:&quot;Johansson_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # cognitive component of the Alzheimer disease assessment scale — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
@@ -17,6 +17,10 @@
 **As extracted:** Tacrine (concentrations from the PK model of Johansson_1993) drives cognitive component of the Alzheimer disease assessment scale: indirect response — drug stimulates the production of cognitive component of the Alzheimer disease assessment scale.
 
 **Model:** No model was generated from this record.
+
+> The paper does not provide the full text or mechanism details, and no quantitative parameters (Imax, IC50, kin, kout, ke0, gamma) are stated in the available excerpts. The record indicates a cited PK/PD link for tacrine on ADAS-Cog, but the specific mechanism and potency values cannot be confirmed without the source text.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Holford_1992`
 - **model family:** `indirect_response_iii`

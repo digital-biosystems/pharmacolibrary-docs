@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Flurbiprofen&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/&quot;},{&quot;label&quot;:&quot;Sodano_2022 \u00b7 flugal&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flurbiprofen_Aarons1991_reference&quot;,&quot;label&quot;:&quot;Aarons_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Aarons1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Kumpulainen2010_reference&quot;,&quot;label&quot;:&quot;Kumpulainen_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Kumpulainen2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Sodano2022_flugal&quot;,&quot;label&quot;:&quot;Sodano_2022_flugal&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Flurbiprofen_Sodano2022_flurbiprofen&quot;,&quot;label&quot;:&quot;Sodano_2022_flurbiprofen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flurbiprofen.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Sodano2022_flurbiprofen_flugal&quot;,&quot;label&quot;:&quot;Sodano_2022_flurbiprofen_flugal&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flurbiprofen_flugal.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Wang2010_reference&quot;,&quot;label&quot;:&quot;Wang_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Wang2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Bosilkovska2019_reference&quot;,&quot;label&quot;:&quot;Bosilkovska_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Bosilkovska2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_child_a&quot;,&quot;label&quot;:&quot;Duthaler_2022_child_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_child_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_child_b&quot;,&quot;label&quot;:&quot;Duthaler_2022_child_b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_child_b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_child_c&quot;,&quot;label&quot;:&quot;Duthaler_2022_child_c&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_child_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_con&quot;,&quot;label&quot;:&quot;Duthaler_2022_con&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_con.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Hussain2020_hpc_flb_conjugate_3&quot;,&quot;label&quot;:&quot;Hussain_2020_hpc_flb_conjugate_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Hussain2020_hpc_flb_conjugate_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Hussain2020_standard_flb&quot;,&quot;label&quot;:&quot;Hussain_2020_standard_flb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Hussain2020_standard_flb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_10_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_10_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_20_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_20_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_20_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_2_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_2_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_2_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_40_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_40_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_40_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_5_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_5_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_5_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_60_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_60_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_60_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Young1991_reference&quot;,&quot;label&quot;:&quot;Young_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Young1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flurbiprofen_Aarons1991_reference&quot;,&quot;label&quot;:&quot;Aarons_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Aarons1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Kumpulainen2010_reference&quot;,&quot;label&quot;:&quot;Kumpulainen_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Kumpulainen2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Wang2010_reference&quot;,&quot;label&quot;:&quot;Wang_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Wang2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_child_a&quot;,&quot;label&quot;:&quot;Duthaler_2022_child_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_child_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_child_b&quot;,&quot;label&quot;:&quot;Duthaler_2022_child_b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_child_b.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_child_c&quot;,&quot;label&quot;:&quot;Duthaler_2022_child_c&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_child_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Duthaler2022_con&quot;,&quot;label&quot;:&quot;Duthaler_2022_con&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Duthaler2022_con.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Hussain2020_hpc_flb_conjugate_3&quot;,&quot;label&quot;:&quot;Hussain_2020_hpc_flb_conjugate_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Hussain2020_hpc_flb_conjugate_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Hussain2020_standard_flb&quot;,&quot;label&quot;:&quot;Hussain_2020_standard_flb&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Hussain2020_standard_flb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_10_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_10_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_10_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_20_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_20_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_20_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_2_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_2_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_2_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_40_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_40_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_40_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_5_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_5_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_5_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Yataba2016v2_60_mg&quot;,&quot;label&quot;:&quot;Yataba_2016_2_60_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Yataba2016v2_60_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Young1991_reference&quot;,&quot;label&quot;:&quot;Young_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Young1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Bosilkovska2019_reference&quot;,&quot;label&quot;:&quot;Bosilkovska_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Bosilkovska2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Sodano2022_flugal&quot;,&quot;label&quot;:&quot;Sodano_2022_flugal&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Flurbiprofen_Sodano2022_flurbiprofen&quot;,&quot;label&quot;:&quot;Sodano_2022_flurbiprofen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flurbiprofen.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flurbiprofen_Sodano2022_flurbiprofen_flugal&quot;,&quot;label&quot;:&quot;Sodano_2022_flurbiprofen_flugal&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flurbiprofen_flugal.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Flurbiprofen — `Flurbiprofen_Sodano2022_flugal`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-<div class="pk-model-meta" hidden drug="Flurbiprofen" model-id="Flurbiprofen_Sodano2022_flugal" status="curated_candidate" stale="false" population="rat intestinal segments (ex vivo) and mice (in vivo)" measured-compound="flurbiprofen" parameterization="mechanistic" topology="retention"></div>
+> paper_subject_is_other_drug; t0_analyte_identity (+1 more).
+
+<div class="pk-model-meta" hidden drug="Flurbiprofen" model-id="Flurbiprofen_Sodano2022_flugal" status="rejected" stale="false" population="rat intestinal segments (ex vivo) and mice (in vivo)" measured-compound="flurbiprofen" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galactosylated Prodrugs: A Strategy to Improve the Profile of Nonsteroidal Anti-Inflammatory Drugs. Pharmaceuticals (Basel, Switzerland) 15(5) (2022).
@@ -29,6 +31,8 @@ Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galacto
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="fab_flugal t1_2z_flurbiprofen"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +44,7 @@ Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galacto
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--orange" title="a second model re-read this paper; the two readings agree on 0.0 of the compared fields. Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="a second model re-read this paper; the two readings agree on 0.0 of the compared fields. Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +54,11 @@ Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galacto
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**paper_subject_is_other_drug; t0_analyte_identity (+1 more).**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — FluGAL: Fab 0.06; flurbiprofen: t1/2z 24 h.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -106,16 +112,17 @@ Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galacto
 
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity |  | fail | flurbiprofen (or metabolite) | paper about another drug |  | paper subject is not flurbiprofen: the screen says the paper does not model this drug: Reports flurbiprofen absorption fractions (Fa 0.57–0.69 in ex vivo rat intestine) and protein binding; the ~24 h half-life belongs to the pr |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | retainedFraction (measured=flurbiprofen) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_t_half_terminal | reference | pass | 24 | 24 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 24 | 24 | 0.9999 | h→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 24 |  | non-numeric value |
-| T1_t_half_terminal | reference | skipped |  | 24 |  | non-numeric value |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 24 | 24 | 0.9999 | reported 24.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 24 | 24 | 0.9999 | reported 24.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 24 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 24 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -127,58 +134,9 @@ Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galacto
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal/Flurbiprofen_Sodano2022_flugal_modelica.zip" download>Flurbiprofen_Sodano2022_flugal_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal/Flurbiprofen_Sodano2022_flugal_fmi.zip" download>Flurbiprofen_Sodano2022_flugal_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal/Flurbiprofen_Sodano2022_flugal_matlab.zip" download>Flurbiprofen_Sodano2022_flugal_matlab.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal/Flurbiprofen_Sodano2022_flugal_sbml.zip" download>Flurbiprofen_Sodano2022_flugal_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal/Flurbiprofen_Sodano2022_flugal_cellml.zip" download>Flurbiprofen_Sodano2022_flugal_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.2443 | kg/mol |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 8.64e+04 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Sodano F, Cristiano C, Rolando B, Marini E, Lazzarato L, Cuozzo M et al. Galactosylated Prodrugs: A Strategy to Improve the Profile of Nonsteroidal Anti-Inflammatory Drugs. Pharmaceuticals (Basel, Switzerland) 15(5) (2022). [doi:10.3390/ph15050552](https://doi.org/10.3390/ph15050552)
-
-**This record:** Pharmacolibrary, model `Flurbiprofen_Sodano2022_flugal`. <https://pharmacolibrary.github.io/#/drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal>
-
-```bibtex
-@misc{pharmacolibrary_FlurbiprofenSodano2022flugal,
-  title  = {{Pharmacolibrary model Flurbiprofen_Sodano2022_flugal}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_flurbiprofen/Flurbiprofen_Sodano2022_flugal},
-  note   = {Parameters from doi:10.3390/ph15050552},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

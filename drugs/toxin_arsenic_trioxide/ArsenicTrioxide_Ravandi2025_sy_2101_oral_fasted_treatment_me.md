@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The AUClast parameter is labeled 'Tlast, h' with value 95.32, causing a unit dimension conflict with the mass-based AUC quantity.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit h ([time]) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_me" status="rejected" stale="false" population="patients with acute promyelocytic leukemia" measured-compound="As(III)" parameterization="mechanistic" topology="1C"></div>
 
@@ -60,13 +60,13 @@ Ravandi F, Rangaraju S, Kantarjian H, Garcia-Manero G, Yilmaz M, Baker K et al. 
 
 ### Reviewer guidance
 
-**The AUClast parameter is labeled 'Tlast, h' with value 95.32, causing a unit dimension conflict with the mass-based AUC quantity.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit h ([time]) vs [mass] * [time] / [length] ** 3.**
 
-The record lists a parameter labeled 'AUClast' with the verbatim label 'Tlast, h' and value 95.32 in hours. The definition for AUClast describes it as an area under the curve, which requires units of mass per volume times time, conflicting with the hour unit. A second reader disagreed on the values for AUC0-inf (324.20 vs 316.58), AUC0-last (297.71 vs 270.24), clearance (40.10 vs 47.38), Cmax (32.70 vs 22.60), and half-life (22.47 vs 18.72), and noted that a 'Tlast' value was not present in the paper. Extracted — arsenic trioxide: CL 47.4 L/h, V 1.11e+03 L, t1/2z 18.7 h, Cmax 22.6 ng/mL, tmax 3.05 h, AUCt 95.3 h, AUClast 270 ng/mL•h, AUC∞ 317 ng/mL•h.
+A reported unit could not be converted (AUCt), so that value has no SI equivalent. Extracted — arsenic trioxide: CL 47.4 L/h, V 1.11e+03 L, t1/2z 18.7 h, Cmax 22.6 ng/mL, tmax 3.05 h, AUCt 95.3 h, AUClast 270 ng/mL•h, AUC∞ 317 ng/mL•h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

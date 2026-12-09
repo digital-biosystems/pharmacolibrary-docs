@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> cross_check_disputed; x1_cross_check.
+> T6_deviations; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Thiocyanate" model-id="Thiocyanate_Bhandari2014_reference" status="needs_review" stale="false" population="rats, rabbits and swine administered cyanide" measured-compound="thiocyanate" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,7 +54,7 @@ Bhandari RK, Oda RP, Petrikovics I, Thompson DE, Brenner M, Mahon SB et al. Cyan
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**T6_deviations; x1_cross_check.**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — thiocyanate: t1/2z 1.51e+03 min, V 1.36e+04 mL•kg−1.
 
@@ -152,7 +152,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_output_variable | pass | retainedFraction (measured=thiocyanate) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.6 (3 of 5 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.6 | cross-check contradicted by a second reader: verdict disputed; agreement 0.6 (3 of 5 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">

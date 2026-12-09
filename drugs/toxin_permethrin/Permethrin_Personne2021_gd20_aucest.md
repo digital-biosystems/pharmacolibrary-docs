@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record lacks kinetic quantities like clearance or half-life for cis-permethrin, relying on non-pharmacokinetic volume and bioavailability values.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Personne2021_gd20_aucest" status="rejected" stale="false" population="Pregnant Sprague-Dawley rats" measured-compound="cis-" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,13 +56,13 @@ Personne S, Brochot C, Marcelo P, Corona A, Desmots S, Robidel F et al. Evaluati
 
 ### Reviewer guidance
 
-**The record lacks kinetic quantities like clearance or half-life for cis-permethrin, relying on non-pharmacokinetic volume and bioavailability values.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
 
-The extracted parameters define a liver volume of 10.75 L and gut-wall bioavailability of 1357.83, which are not rate constants. The record is an exposure paper providing no fitted kinetic data for the model. A second reader identified missing kinetic parameters such as half-life of 6.5 and tissue distribution values. Extracted — cis-: VH 10.8 L, FG 1.36e+03.
+None of the extracted parameters is permethrin's own; they describe cis-. Extracted — cis-: VH 10.8 L, FG 1.36e+03.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cis-, the second reading Permethrin; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

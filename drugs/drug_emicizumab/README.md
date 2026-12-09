@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B02B&quot;,&quot;href&quot;:&quot;atc/B02B.md&quot;},{&quot;label&quot;:&quot;emicizumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emicizumab_Retout2020_estimate&quot;,&quot;label&quot;:&quot;Retout_2020_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emicizumab/Emicizumab_Retout2020_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emicizumab_Retout2020_estimate&quot;,&quot;label&quot;:&quot;Retout_2020_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emicizumab/Emicizumab_Retout2020_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Emicizumab_Retout2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Retout_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emicizumab/Emicizumab_Retout2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Emicizumab_Yoneyama2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yoneyama_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emicizumab/Emicizumab_Yoneyama2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jonsson_2018_PAGE_daily_bleed_frequency&quot;,&quot;label&quot;:&quot;Jonsson_2018_PAGE \u00b7 daily bleed frequency&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_emicizumab/pd_Jonsson_2018_PAGE_daily_bleed_frequency.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # emicizumab
 
@@ -20,6 +20,12 @@ Emicizumab is a bispecific monoclonal antibody used to treat hemophilia A. It is
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.01</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Retout_2020 · CL</text><circle cx="199.5" cy="30.0" r="4" fill="#ef6c00"><title>Retout_2020 · CL: 0.01133 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yoneyama_2018 · CL/F</text><circle cx="201.7" cy="46.0" r="4" fill="#ef6c00"><title>Yoneyama_2018 · CL/F: 0.01167 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Retout_2020 · CL/F</text><circle cx="441.0" cy="62.0" r="4" fill="#ef6c00"><title>Retout_2020 · CL/F: 0.272 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Retout_2020 · V/F</text><circle cx="196.0" cy="30.0" r="4" fill="#ef6c00"><title>Retout_2020 · V/F: 10.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Retout_2020 · V1</text><circle cx="196.0" cy="46.0" r="4" fill="#ef6c00"><title>Retout_2020 · V1: 10.4 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Yoneyama_2018 · V1/F</text><circle cx="219.6" cy="62.0" r="4" fill="#ef6c00"><title>Yoneyama_2018 · V1/F: 12.15 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
@@ -28,14 +34,25 @@ Emicizumab is a bispecific monoclonal antibody used to treat hemophilia A. It is
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q18, Q27, Q76 — no SI value to buil…</sub> | [↳ 3_mg_kg_q2w](drugs/drug_emicizumab/Emicizumab_Retout2020_3_mg_kg_q2w.md) | — | 1-compartment (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q18, Q27, Q76 — no SI value to buil…</sub> | [↳ 6_mg_kg_q4w](drugs/drug_emicizumab/Emicizumab_Retout2020_6_mg_kg_q4w.md) | — | 1-compartment (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ estimate](drugs/drug_emicizumab/Emicizumab_Retout2020_estimate.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: T1_nlmixr2lib_auc</sub> | [↳ nlmixr2lib](drugs/drug_emicizumab/Emicizumab_Retout2020_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_nlmixr2lib_auc</sub> | [Yoneyama_2018_nlmixr2lib](drugs/drug_emicizumab/Emicizumab_Yoneyama2018_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Yoneyama K et al., A Pharmacometric Approach to Substitute…, Clinical pharmacokinetics (2018) | [10.1007/s40262-017-0616-3](https://doi.org/10.1007/s40262-017-0616-3) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Donners_2021_ABR](drugs/drug_emicizumab/pd_Donners_2021_ABR.md) | annualized bleeding rate of treated [joint] bleeds ← emicizumab · direct Emax (saturable) effect | — | Donners AAMT et al., Pharmacokinetics and Associated Efficac…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01042-w](https://doi.org/10.1007/s40262-021-01042-w) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonsson_2018_PAGE_daily_bleed_frequency](drugs/drug_emicizumab/pd_Jonsson_2018_PAGE_daily_bleed_frequency.md) | daily bleed frequency ← emicizumab · direct Emax (saturable) effect | — | F. Jonsson et al., Exposure-Response Modeling of Emicizuma…, PAGE (2018) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Jonsson_2018_PAGE_daily_bleed_frequency](drugs/drug_emicizumab/pd_Jonsson_2018_PAGE_daily_bleed_frequency.md) | daily bleed frequency ← emicizumab · direct Emax (saturable) effect | ▶ model + simulator | F. Jonsson et al., Exposure-Response Modeling of Emicizuma…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonsson_2021_ABR](drugs/drug_emicizumab/pd_Jonsson_2021_ABR.md) | bleeding frequency ← emicizumab · direct Emax (saturable) effect | — | Jonsson F et al., Exposure-Bleeding Count Modeling of Emi…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01006-0](https://doi.org/10.1007/s40262-021-01006-0) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=emicizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: F10 (activator), F9 (cofactor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +66,13 @@ Emicizumab is a bispecific monoclonal antibody used to treat hemophilia A. It is
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 16:10 | 0:18 | 4/0/0 | 3/0/0 | 0/0/0 | 7,664/2,786 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 16:10 | 0:18 | 6/0/0 | 3/0/0 | 0/0/0 | 7,664/2,786 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 6  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

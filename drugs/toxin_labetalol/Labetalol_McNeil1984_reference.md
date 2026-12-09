@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Labetalol clearance (8.0 mL/min) is an endogenous baseline value, not a fitted drug parameter; the model was held back as abstract-only data replaced fitting.
+> a value printed only as a range — the record carries its midpoint.
 
 <div class="pk-model-meta" hidden drug="Labetalol" model-id="Labetalol_McNeil1984_reference" status="needs_review" stale="false" population="unknown" measured-compound="Labetalol" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,11 +53,11 @@ McNeil JJ, Louis WJ. Clinical pharmacokinetics of labetalol. Clinical pharmacoki
 
 ### Reviewer guidance
 
-**Labetalol clearance (8.0 mL/min) is an endogenous baseline value, not a fitted drug parameter; the model was held back as abstract-only data replaced fitting.**
+**a value printed only as a range — the record carries its midpoint.**
 
-The clearance parameter is explicitly labeled 'Endogenous CL' with a value of 8.0 mL/min, indicating a physiological baseline rather than labetalol-specific elimination. The structure is marked 'retention' with source text 'abstract-only', confirming no kinetic model was fitted from full data. Consequently, summary statistics like the 3.25 h half-life and 4.0 L/kg volume are reported estimates, not optimized parameters. Extracted — labetalol: FG 85, t1/2z 3.25 hours, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — labetalol: FG 85, t1/2z 3.25 hours, CL 8 mL/min, V 4 L/kg, kabs 19.8 h−1.
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

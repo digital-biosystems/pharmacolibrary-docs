@@ -20,21 +20,35 @@ Lumiracoxib is a COX-2 selective nonsteroidal anti-inflammatory drug used for mu
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lumiracoxib | parent | 293.721 | C15H13ClFNO2 | DrugBank | [151166](https://pubchem.ncbi.nlm.nih.gov/compound/151166) | Vásquez-Bahena_2010_2 |
+| lumiracoxib | parent | 293.721 | C15H13ClFNO2 | DrugBank | [151166](https://pubchem.ncbi.nlm.nih.gov/compound/151166) | Vásquez-Bahena_2010_2, Vélez_2012 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Vásquez-Bahena_2010_2_estimate](drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_estimate.md) | — | 1-compartment (no model) | 7 | Vásquez-Bahena DA et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2010) | [10.1111/j.1476-5381.2009.00508.x](https://doi.org/10.1111/j.1476-5381.2009.00508.x) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cox2</sub> | [Vásquez-Bahena_2010_2_nlmixr2lib_rat](drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 0 | Vásquez-Bahena DA et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2010) | [10.1111/j.1476-5381.2009.00508.x](https://doi.org/10.1111/j.1476-5381.2009.00508.x) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ estimate](drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_estimate.md) | — | 1-compartment (no model) | 7 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ experiment_i](drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_experiment_i.md) | — | 1-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ experiment_i_and_ii](drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_experiment_i_and_ii.md) | — | 1-compartment (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states lumxLocal, lumxCns</sub> | [Vélez_2012_nlmixr2lib_rat](drugs/drug_lumiracoxib/Lumiracoxib_Vlez2012_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 0 | Vélez de Mendizábal N et al., Semi-mechanistic modeling of the intera…, The AAPS journal (2012) | [10.1208/s12248-012-9405-y](https://doi.org/10.1208/s12248-012-9405-y) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [VásquezBahena_2009_PAGE_LT](drugs/drug_lumiracoxib/pd_V_squezBahena_2009_PAGE_LT.md) | latency time (LT) to express a nociceptive behavior ← lumiracoxib · target-mediated drug disposition | — | Dalia A. Vásquez-Bahena et al., Population Pharmacokinetic-pharmacodyna…, PAGE (2009) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Vásquez-Bahena_2010_2_LT](drugs/drug_lumiracoxib/pd_V_squez_Bahena_2010_2_LT.md) | latency time (LT) to a thermal stimulus biomarker turnover ← lumiracoxib | — | Vásquez-Bahena DA et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2010) | [10.1111/j.1476-5381.2009.00508.x](https://doi.org/10.1111/j.1476-5381.2009.00508.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lumiracoxib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `UGT1A9` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C19` substrate, `CYP2C9` substrate, `UGT1A9` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: PTGS1 (inhibitor), PTGS2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +62,13 @@ Lumiracoxib is a COX-2 selective nonsteroidal anti-inflammatory drug used for mu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:55 | 0:45 | 0/3/0 | 1/0/0 | 0/0/0 | 103,233/6,253 | einfracz / qwen3.8-27b | 13 | 1/0 | 1/0 | 0 |
+| 2026-12-08 04:30 | 0:12 | 2/3/0 | 2/0/0 | 0/0/0 | 6,705/1,755 | einfracz / qwen3.8-27b | 13 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -63,9 +77,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Scott_2004_2.pdf` | Scott G et al., Pharmacokinetics of lumiracoxib in plas…, Clinical pharmacokinetics (2004) | popPK | 6 | [10.2165/00003088-200443070-00003](https://doi.org/10.2165/00003088-200443070-00003) | [15139795](https://pubmed.ncbi.nlm.nih.gov/15139795) | Reports PK of lumiracoxib in humans (RA patients) with some quantitative values (Cmax time, half-life, concentrations, AUC ratio) but lacks explicit CL, V, or full population model parameter estimates in the provided evidence. |
+| `VásquezBahena_2009_PAGE.pdf` | Dalia A. Vásquez-Bahena et al., Population Pharmacokinetic-pharmacodyna…, PAGE (2009) | popPK | 9 |  |  | The paper describes a population PK/PD model for lumiracoxib in rats with a two-compartment disposition, but specific numeric parameter values (CL, V, etc.) are not provided in the evidence, only the KD constant. |
 
-<sub>queue written 2026-10-07 01:54 UTC</sub>
+<sub>queue written 2026-12-08 04:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -75,6 +89,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kindla_2011 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transporter interactions using lumiracoxib as an inhibitor, not a pharmacokinetic study reporting disposition parameters for lumiracoxib. |
 | popPK | Klein_2007 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of celecoxib's vascular effects, where lumiracoxib is only mentioned as a comparator that failed to increase coronary flow, with no PK parameters reported. |
 | popPK | Scott_2004_2 | relevant | 6 | 4 | Reports PK of lumiracoxib in humans (RA patients) with some quantitative values (Cmax time, half-life, concentrations, AUC ratio) but lacks explicit CL, V, or full population model parameter estimates in the provided evidence. |
+| popPK | VásquezBahena_2009_PAGE | relevant | 9 | 1 | The paper describes a population PK/PD model for lumiracoxib in rats with a two-compartment disposition, but specific numeric parameter values (CL, V, etc.) are not provided in the evidence, only the KD constant. |
 | popPK | Vélez_2012 | irrelevant | 1 | 0 | This is a pharmacodynamic study modeling the mechanism of analgesic effects (pain behavior) in rats, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 
 

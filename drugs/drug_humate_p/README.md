@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Humate-P&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;HumateP_DeJager2018_reference&quot;,&quot;label&quot;:&quot;DeJager_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_humate_p/HumateP_DeJager2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Humate-P
 
@@ -13,11 +14,17 @@ _Introductory text not cached; see the linked source._
 
 <p><small>Source: <a href="https://en.wikipedia.org/wiki/Factor_VIII">Wikipedia</a></small></p>
 
+## Start here
+
+> **DeJager_2018_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with von Willebrand Disease undergoing surgery. [Run it in the simulator](drugs/drug_humate_p/HumateP_DeJager2018_reference.md?tab=Simulation) · [record](drugs/drug_humate_p/HumateP_DeJager2018_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [DeJager_2018_PAGE_reference](drugs/drug_humate_p/HumateP_DeJager2018_reference.md) | — | 1-compartment (no model) | 2 | NCB de Jager et al., Population pharmacokinetic modelling of…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [DeJager_2018_PAGE_reference](drugs/drug_humate_p/HumateP_DeJager2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | NCB de Jager et al., Population pharmacokinetic modelling of…, PAGE (2018) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +44,7 @@ _Introductory text not cached; see the linked source._
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

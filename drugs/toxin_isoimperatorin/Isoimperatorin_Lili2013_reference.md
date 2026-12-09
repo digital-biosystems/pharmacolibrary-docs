@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Isoimperatorin&quot;,&quot;href&quot;:&quot;drugs/toxin_isoimperatorin/&quot;},{&quot;label&quot;:&quot;Lili_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isoimperatorin_Yang2018_reference&quot;,&quot;label&quot;:&quot;Yang_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_isoimperatorin/Isoimperatorin_Yang2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoimperatorin_Lili2013_reference&quot;,&quot;label&quot;:&quot;Lili_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_isoimperatorin/Isoimperatorin_Lili2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isoimperatorin_Lili2013_reference&quot;,&quot;label&quot;:&quot;Lili_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_isoimperatorin/Isoimperatorin_Lili2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Isoimperatorin_Yang2018_reference&quot;,&quot;label&quot;:&quot;Yang_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_isoimperatorin/Isoimperatorin_Yang2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record refused due to a unit-code mismatch for AUC(0-t) in brain and reliance on abstract-only summary statistics for isoimperatorin.
 
 <div class="pk-model-meta" hidden drug="Isoimperatorin" model-id="Isoimperatorin_Lili2013_reference" status="needs_review" stale="false" population="mice" measured-compound="isoimperatorin" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,9 +55,13 @@ Lili W, Yehong S, Qi Y, Yan H, Jinhui Z, Yan L et al. In vitro permeability anal
 
 ### Reviewer guidance
 
+**Record refused due to a unit-code mismatch for AUC(0-t) in brain and reliance on abstract-only summary statistics for isoimperatorin.**
+
+The record flags a mismatch where the reported brain AUC unit of ng*h/g does not align with its assigned parameter code. Additionally, the model lacks fitted parameter estimates because it was constructed solely from abstract summary statistics for isoimperatorin. This abstract-only source means the listed clearance and half-life values are reported summaries rather than model outputs. Extracted — isoimperatorin: AUCt 1.7e+03 mg*h/L, t1/2z 0.66 h, CL 0.44 L/h/kg.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

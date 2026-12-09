@@ -116,10 +116,11 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| T1_cmax | reference | fail | 3e-06 | 0.9991 | 3.33e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 2e-06 | 0.9991 | 4.996e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1e-06 | 0.9991 | 9.991e+05 | ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 9e-06 | 0.9991 | 1.11e+05 | ng/mL→SI vs simulated kg/m3 |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 3e-06 | 0.9991 | 3.33e+05 | reported 3.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2e-06 | 0.9991 | 4.996e+05 | reported 2.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1e-06 | 0.9991 | 9.991e+05 | reported 1.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9e-06 | 0.9991 | 1.11e+05 | reported 9.0 ng/mL→SI vs simulated kg/m3 |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -26,6 +26,20 @@ Memantine is an anti-dementia medication used to treat moderate-to-severe Alzhei
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Ridley_2022_ASIC1a_current](drugs/drug_memantine/pd_Ridley_2022_ASIC1a_current.md) | hASIC1a current biomarker turnover ← Memantine | — | Ridley J et al., Development of ASIC1a ligand-gated ion…, Frontiers in molecular neur… (2022) | [10.3389/fnmol.2022.982689](https://doi.org/10.3389/fnmol.2022.982689) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Stevens_2012_PAGE_HDRS](drugs/drug_memantine/pd_Stevens_2012_PAGE_HDRS.md) | Hamilton Depression Rating Score ← memantine · stimulation effect | — | Jasper Stevens et al., Nonlinear mixed effects evaluation of H…, PAGE (2012) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=memantine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A4` unknown | DrugBank actor |
+| metabolism | liver | `CYP2A6` inhibitor, `CYP2B6` inhibitor, `CYP2C19` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC22A2` substrate, `SLC22A4` unknown, `SLC47A1` unknown | DrugBank actor |
+| excretion | liver | `SLC47A1` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRNA7 (target), DRD2 (target), GABRA1 (binder), GRIN1 (binder), GRIN1 (target), HTR3A (target), SLC9A1 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,7 +53,7 @@ Memantine is an anti-dementia medication used to treat moderate-to-severe Alzhei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:33 | 0:00 | 0/2/0 | 1/0/0 | 0/0/0 | 1,193/71 | einfracz / qwen3.8-27b | 9 | 2/7 | 8/1 | 0 |
+| 2026-12-08 01:21 | 0:09 | 0/2/0 | 2/0/0 | 0/0/0 | 4,901/1,281 | einfracz / qwen3.8-27b | 9 | 2/7 | 8/1 | 0 |
 
 ## Coverage
 

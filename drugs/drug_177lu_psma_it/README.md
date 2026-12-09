@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;177Lu-PSMA-I&amp;T&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_177luPsmaIt_VanAsten2025_reference&quot;,&quot;label&quot;:&quot;VanAsten_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_177lu_psma_it/D_177luPsmaIt_VanAsten2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # 177Lu-PSMA-I&T
 
@@ -13,11 +14,19 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB22176">DrugBank DB22176</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Start here
+
+> **VanAsten_2025_PAGE_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults with metastatic castration-resistant prostate cancer, n = 139. [Run it in the simulator](drugs/drug_177lu_psma_it/D_177luPsmaIt_VanAsten2025_reference.md?tab=Simulation) · [record](drugs/drug_177lu_psma_it/D_177luPsmaIt_VanAsten2025_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanAsten_2025_PAGE_reference](drugs/drug_177lu_psma_it/D_177luPsmaIT_VanAsten2025_reference.md) | — | 1-compartment (no model) | 5 | Debra van Asten et al., Quantifying the exposure-toxicity relat…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states part_lab, pven_lab, pprp_lab, pv_tumor…</sub> | [Golzaryan_2025_nlmixr2lib_lu177psmait_pbpk](drugs/drug_177lu_psma_it/D_177luPsmaIT_Golzaryan2025_nlmixr2lib_lu177psmait_pbpk.md) | — | nonlinear / manual (no model) | 0 | Golzaryan (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states part_lab, pven_lab, pprp_lab, pv_tumor…</sub> | [Kletting_2016_nlmixr2lib_lu177psmait_pbpk](drugs/drug_177lu_psma_it/D_177luPsmaIT_Kletting2016_nlmixr2lib_lu177psmait_pbpk.md) | — | nonlinear / manual (no model) | 0 | Kletting (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [VanAsten_2025_PAGE_reference](drugs/drug_177lu_psma_it/D_177luPsmaIt_VanAsten2025_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Debra van Asten et al., Quantifying the exposure-toxicity relat…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +40,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:46 | 0:36 | 1/0/0 | 0/0/0 | 0/0/0 | 19,093/6,611 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 01:46 | 0:36 | 3/0/0 | 0/0/0 | 0/0/0 | 19,093/6,611 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

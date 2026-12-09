@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model's simulated terminal half-life for cis-permethrin is 3.7 h, significantly shorter than the paper's reported 7.9 h.
+> The model does not reproduce the paper's terminal half-life; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Personne2021_reference" status="needs_review" stale="false" population="Pregnant Sprague-Dawley rats" measured-compound="cis-" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,13 +56,13 @@ Personne S, Brochot C, Marcelo P, Corona A, Desmots S, Robidel F et al. Evaluati
 
 ### Reviewer guidance
 
-**The model's simulated terminal half-life for cis-permethrin is 3.7 h, significantly shorter than the paper's reported 7.9 h.**
+**The model does not reproduce the paper's terminal half-life; x1_cross_check.**
 
-The model uses a single retention pool parameterized by the paper's 3.7 h terminal half-life. However, a second reader extracted additional disposition parameters (liver metabolism 19.4, dam-to-fetus 1.91) that this record lacks. These missing links likely cause the simulated clearance to be much faster than the observed 7.9 h. Extracted — cis-: tmax 6 h, t1/2z 3.7 h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is permethrin's own; they describe cis-. Extracted — cis-: tmax 6 h, t1/2z 3.7 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cis-, the second reading Permethrin; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

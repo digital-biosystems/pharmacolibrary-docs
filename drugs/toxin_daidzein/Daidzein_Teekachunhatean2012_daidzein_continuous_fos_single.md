@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Record rejected because the AUC units were parsed incorrectly, causing a dimension mismatch in the pharmacokinetic calculation.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Daidzein" model-id="Daidzein_Teekachunhatean2012_daidzein_continuous_fos_single" status="rejected" stale="false" population="healthy postmenopausal women" measured-compound="daidzein" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,11 +57,11 @@ Teekachunhatean S, Techatoei S, Rojanasthein N, Manorot M, Sangdee C. Influence 
 
 ### Reviewer guidance
 
-**Record rejected because the AUC units were parsed incorrectly, causing a dimension mismatch in the pharmacokinetic calculation.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng·h·mL ([mass] * [time] * [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-The area under the curve parameters for daidzein, listed as ng·h·mL, were misinterpreted as containing volume rather than being divided by volume. This specific unit error caused the system to flag a dimension conflict where the volume term had the wrong exponent. Consequently, the model was refused despite the numerical values for AUC0–32 and AUC0–∞ being clearly reported. Extracted — daidzein: Cmax 413 ng/mL, AUCt 3.18e+03 ng·h·mL, AUC∞ 3.74e+03 ng·h·mL, tmax 6.67 h, t1/2z 5.27 h.
+A reported unit could not be converted (AUCt and AUC∞), so that value has no SI equivalent. Extracted — daidzein: Cmax 413 ng/mL, AUCt 3.18e+03 ng·h·mL, AUC∞ 3.74e+03 ng·h·mL, tmax 6.67 h, t1/2z 5.27 h.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

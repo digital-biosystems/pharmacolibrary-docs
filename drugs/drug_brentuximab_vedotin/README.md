@@ -28,11 +28,13 @@ Brentuximab vedotin is an antibody-drug conjugate used to treat certain types of
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q67 — no SI value to build from</sub> | [Li_2017_reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Li2017_reference.md) | — | parent + metabolite (no model) | 15 | Li H et al., Population Pharmacokinetics of Brentuxi…, Journal of clinical pharmac… (2017) | [10.1002/jcph.920](https://doi.org/10.1002/jcph.920) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_mmae, peripheral1_mmae, pathwa…</sub> | [Li_2017_nlmixr2lib](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Li2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Li H et al., Population Pharmacokinetics of Brentuxi…, Journal of clinical pharmac… (2017) | [10.1002/jcph.920](https://doi.org/10.1002/jcph.920) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q67 — no SI value to build from</sub> | [↳ reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Li2017_reference.md) | — | parent + metabolite (no model) | 15 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states target, lag, central_mmae, peripheral1…</sub> | [Suri_2018_nlmixr2lib](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Suri A et al., Population PK and Exposure-Response Rel…, Clinical pharmacology and t… (2018) | [10.1002/cpt.1037](https://doi.org/10.1002/cpt.1037) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2018_reference.md) | — | parent + metabolite (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q63, Q61, Q64, Q30 — no SI val…</sub> | [Suri_2019_reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2019_reference.md) | — | parent + metabolite (no model) | 6 | Suri A et al., Population Pharmacokinetic Modeling and…, Clinical pharmacology and t… (2019) | [10.1002/cpt.1530](https://doi.org/10.1002/cpt.1530) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Suri_2020_reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2020_reference.md) | — | parent + metabolite (no model) | 2 | Suri A et al., Population Pharmacokinetics of Brentuxi…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1682](https://doi.org/10.1002/jcph.1682) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ait-Oudhia_2017_reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_AitOudhia2017_reference.md) | — | general linear (no model) | 0 | Ait-Oudhia S et al., A Mechanism-Based PK/PD Model for Hemat…, The AAPS journal (2017) | [10.1208/s12248-017-0113-5](https://doi.org/10.1208/s12248-017-0113-5) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Suri_2018_reference](drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2018_reference.md) | — | parent + metabolite (no model) | 3 | Suri A et al., Population PK and Exposure-Response Rel…, Clinical pharmacology and t… (2018) | [10.1002/cpt.1037](https://doi.org/10.1002/cpt.1037) |
 
 ## Pharmacodynamics (PD)
 
@@ -42,6 +44,20 @@ Brentuximab vedotin is an antibody-drug conjugate used to treat certain types of
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Shah_2012_CR](drugs/drug_brentuximab_vedotin/pd_Shah_2012_CR.md) | Complete response rate ← monomethyl auristatin E · categorical (graded) response model | — | Shah DK et al., Bench to bedside translation of antibod…, Journal of pharmacokinetics… (2012) | [10.1007/s10928-012-9276-y](https://doi.org/10.1007/s10928-012-9276-y) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Shah_2012_PFS](drugs/drug_brentuximab_vedotin/pd_Shah_2012_PFS.md) | Progression free survival ← monomethyl auristatin E · time-to-event model | — | Shah DK et al., Bench to bedside translation of antibod…, Journal of pharmacokinetics… (2012) | [10.1007/s10928-012-9276-y](https://doi.org/10.1007/s10928-012-9276-y) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Shah_2012_Tumor_growth](drugs/drug_brentuximab_vedotin/pd_Shah_2012_Tumor_growth.md) | Tumor growth ← monomethyl auristatin E · disease-progression model | — | Shah DK et al., Bench to bedside translation of antibod…, Journal of pharmacokinetics… (2012) | [10.1007/s10928-012-9276-y](https://doi.org/10.1007/s10928-012-9276-y) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=brentuximab_vedotin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ABCB5 (substrate), TNFRSF8 (antibody), TNFRSF8 (binder), TNFRSF8 (regulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +71,13 @@ Brentuximab vedotin is an antibody-drug conjugate used to treat certain types of
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 19:22 | 0:00 | 3/2/0 | 3/1/0 | 0/0/0 | 1,304/74 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 19:22 | 0:00 | 5/2/0 | 3/1/0 | 0/0/0 | 1,304/74 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 20 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

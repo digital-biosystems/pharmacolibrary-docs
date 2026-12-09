@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="sevoflurane" model-id="Sevoflurane_Morse2024_reference" status="needs_review" stale="false" population="adults undergoing elective surgery" measured-compound="sevoflurane" parameterization="mechanistic" topology="2C"></div>
 
@@ -55,9 +55,13 @@ James D Morse, Nick HG Holford, Brian J Anderson, Jacqueline A Hannam, Robin Kan
 
 ### Reviewer guidance
 
+**The clearance plausibility check could not be computed.**
+
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — sevoflurane: fu_tissue 3.72, CL 1.05e+03 L/h/70 kg, Q 636 L/h/70 kg, Q3 405 L/h/70 kg, V1 27 L/70 kg, V2 83.5 L/70 kg, V3 1.38e+03 L/70 kg, Ct 4.4 mg/L, … (+1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ce50 sevo: this record has 4.4, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -158,6 +162,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -178,8 +178,8 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T1_cmin_ss | reference | skipped | 18.3 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 36.8 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 36 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  | 432.3 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | fail | 223.2 | 432.3 | 1.937 | reported 223.16 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 423.3 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 223.2 | 423.3 | 1.897 | reported 223.16 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 637 |  | the transcribed record carries no number for this value |
 | T1_tmax | reference | pass | 552 | 637 | 1.154 | reported 552.03 h→SI vs simulated h |
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="ibrutinib" model-id="Ibrutinib_Gallais2019_reference" status="rejected" stale="false" population="patients with lymphoid malignancies" measured-compound="ibrutinib" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -48,9 +48,13 @@ Fanny Gallais, Loïc Yseabert, Anne Quillet-Mary, Loïc Dupre, Ben Allal, Etienn
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 

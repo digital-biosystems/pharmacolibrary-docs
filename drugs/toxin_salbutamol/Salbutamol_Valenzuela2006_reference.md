@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Dimension mismatches rejected salbutamol parameters Vmax and Vm/F, and the abstract-only source lacked fitted metabolite data.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mM/h ([length] / [time]) vs [mass] / [time]; Q1 unit mM ([length]) vs [mass] / [length] ** 3; Q367 unit mM/h ([length] / [time]) vs [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Valenzuela2006_reference" status="rejected" stale="false" population="rat small intestine" measured-compound="Salbutamol sulphate" parameterization="apparent" topology="1C"></div>
 
@@ -55,13 +55,13 @@ Valenzuela B, López-Pintor E, Pérez-Ruixo JJ, Nácher A, Martín-Villodre A, C
 
 ### Reviewer guidance
 
-**Dimension mismatches rejected salbutamol parameters Vmax and Vm/F, and the abstract-only source lacked fitted metabolite data.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mM/h ([length] / [time]) vs [mass] / [time]; Q1 unit mM ([length]) vs [mass] / [length] ** 3; Q367 unit mM/h ([length] / [time]) vs [length] ** 3.**
 
-The dimension check failed because the units for maximum metabolic rate (Vmax) and apparent metabolite volume (Vm/F) did not align with their structural definitions. The record relies on abstract summary statistics rather than a fitted model, causing the apparent metabolite volume value of 0.678 to conflict with the mechanistic interpretation preferred by the second reader. Extracted — salbutamol: kabs 0.636 h(-1), Vmax 0.726 mM/h, Km 0.54 mM, Vm/F 0.678 mM/h, CL/F 13.1 l h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — salbutamol: kabs 0.636 h(-1), Vmax 0.726 mM/h, Km 0.54 mM, Vm/F 0.678 mM/h, CL/F 13.1 l h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

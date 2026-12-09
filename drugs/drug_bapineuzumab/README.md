@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Bapineuzumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bapineuzumab_Adedokun2013_reference&quot;,&quot;label&quot;:&quot;Adedokun_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bapineuzumab/Bapineuzumab_Adedokun2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bapineuzumab_Adedokun2013_reference&quot;,&quot;label&quot;:&quot;Adedokun_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bapineuzumab/Bapineuzumab_Adedokun2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bapineuzumab_Hu2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hu_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bapineuzumab/Bapineuzumab_Hu2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # Bapineuzumab
 
@@ -16,13 +16,13 @@
 
 ## Start here
 
-> **Adedokun_2013_ACoP_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> subjects with mild to moderate Alzheimer's disease, n = 1458. [Run it in the simulator](drugs/drug_bapineuzumab/Bapineuzumab_Adedokun2013_reference.md?tab=Simulation) · [record](drugs/drug_bapineuzumab/Bapineuzumab_Adedokun2013_reference.md)
+> **Hu_2014_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Mild-to-moderate Alzheimer's disease (baseline SCORE_MMSE 16-26), n = 1458. [Run it in the simulator](drugs/drug_bapineuzumab/Bapineuzumab_Hu2014_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_bapineuzumab/Bapineuzumab_Hu2014_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adedokun_2013_ACoP · CL</text><circle cx="487.6" cy="30.0" r="4" fill="#78909c"><title>Adedokun_2013_ACoP · CL: 0.007083 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hu_2014 · CL</text><circle cx="508.8" cy="46.0" r="4" fill="#78909c"><title>Hu_2014 · CL: 0.008146 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adedokun_2013_ACoP · V</text><circle cx="363.4" cy="30.0" r="4" fill="#78909c"><title>Adedokun_2013_ACoP · V: 3.13 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hu_2014 · V1</text><circle cx="363.4" cy="46.0" r="4" fill="#78909c"><title>Hu_2014 · V1: 3.13 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adedokun_2013_ACoP · CL</text><circle cx="487.6" cy="30.0" r="4" fill="#78909c"><title>Adedokun_2013_ACoP · CL: 0.007083 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hu_2014 · CL</text><circle cx="508.8" cy="46.0" r="4" fill="#66bb6a"><title>Hu_2014 · CL: 0.008146 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adedokun_2013_ACoP · V</text><circle cx="363.4" cy="30.0" r="4" fill="#78909c"><title>Adedokun_2013_ACoP · V: 3.13 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hu_2014 · V1</text><circle cx="363.4" cy="46.0" r="4" fill="#66bb6a"><title>Hu_2014 · V1: 3.13 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -31,7 +31,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Adedokun_2013_ACoP_reference](drugs/drug_bapineuzumab/Bapineuzumab_Adedokun2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Omoniyi Adedokun et al., Conﬁrmatory Population Pharmacokinetic… (2013) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hu_2014_nlmixr2lib](drugs/drug_bapineuzumab/Bapineuzumab_Hu2014_nlmixr2lib.md) | — | 2-compartment (no model) | 4 | Hu (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hu_2014_nlmixr2lib](drugs/drug_bapineuzumab/Bapineuzumab_Hu2014_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Hu (2014) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -55,7 +55,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 02:38 | 0:01 | 2/0/0 | 5/0/0 | 0/0/0 | 2,607/33 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 05:05 | 0:00 | 2/0/0 | 5/0/0 | 0/0/0 | 2,546/29 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

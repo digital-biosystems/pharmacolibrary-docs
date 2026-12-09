@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;regular human insulin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;RegularHumanInsulin_Trujillo2017_reference&quot;,&quot;label&quot;:&quot;Trujillo_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;RegularHumanInsulin_Trujillo2017_reference&quot;,&quot;label&quot;:&quot;Trujillo_2017_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # regular human insulin
 
@@ -10,7 +10,7 @@
 
 ## Start here
 
-> **Trujillo_2017_ACoP_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> healthy dogs, n = 56. [Run it in the simulator](drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md?tab=Simulation) · [record](drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md)
+> **Trujillo_2017_ACoP_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy dogs, n = 56. [Run it in the simulator](drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md?tab=Simulation) · [record](drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -18,7 +18,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Trujillo_2017_ACoP_reference](drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Maria E. Trujillo et al., Semi-mechanistic modeling of dog tracer… (2017) | — |
+| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Trujillo_2017_ACoP_reference](drugs/drug_regular_human_insulin/RegularHumanInsulin_Trujillo2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Maria E. Trujillo et al., Semi-mechanistic modeling of dog tracer… (2017) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

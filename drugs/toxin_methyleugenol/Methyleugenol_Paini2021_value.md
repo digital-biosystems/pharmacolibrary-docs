@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Methyleugenol record was rejected because the source paper is an exposure study providing no kinetic parameters like clearance or half-life.
 
 <div class="pk-model-meta" hidden drug="Methyleugenol" model-id="Methyleugenol_Paini2021_value" status="rejected" stale="false" population="human" measured-compound="Methyleugenol" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -52,9 +52,13 @@ Paini A, Worth A, Kulkarni S, Ebbrell D, Madden J. Assessment of the predictive 
 
 ### Reviewer guidance
 
+**Methyleugenol record was rejected because the source paper is an exposure study providing no kinetic parameters like clearance or half-life.**
+
+The model includes a complex metabolic network from methyleugenol to three distinct metabolites that exceeds standard structural templates. A second reader disagreed on several extracted values, such as the fat tissue volume fraction and the presence of specific metabolic links. The record contains only physiological constants like cardiac output, lacking the specific pharmacokinetic data required for simulation. Extracted — methyleugenol: Qb 15 L/hr/ -1kg, QH 0.227, Vnorm 0.214, VH 0.026.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has methyleugenol → 1'-hydroxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-sulfooxymethyleugenol (metabolism); 1'-hydroxymethyleugenol → 1'-glucuronidymethyleugenol (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

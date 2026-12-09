@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Esomeprazole&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/&quot;},{&quot;label&quot;:&quot;Chung_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Esomeprazole_Chung2022_reference&quot;,&quot;label&quot;:&quot;Chung_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Esomeprazole_Kim2022_reference&quot;,&quot;label&quot;:&quot;Kim_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Kim2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Seo2019_reference&quot;,&quot;label&quot;:&quot;Seo_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Seo2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_p_brain&quot;,&quot;label&quot;:&quot;Shin_2020_i_p_brain&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_p_brain.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_p_plasma&quot;,&quot;label&quot;:&quot;Shin_2020_i_p_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_p_plasma.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_v_plasma&quot;,&quot;label&quot;:&quot;Shin_2020_i_v_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_v_plasma.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_p_o_brain&quot;,&quot;label&quot;:&quot;Shin_2020_p_o_brain&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_p_o_brain.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_p_o_plasma&quot;,&quot;label&quot;:&quot;Shin_2020_p_o_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_p_o_plasma.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Bae2021_reference&quot;,&quot;label&quot;:&quot;Bae_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Bae2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Gebreyesus2022_reference&quot;,&quot;label&quot;:&quot;Gebreyesus_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Gebreyesus2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Kaur2022_reference&quot;,&quot;label&quot;:&quot;Kaur_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Kaur2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Kim2018_reference&quot;,&quot;label&quot;:&quot;Kim_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Kim2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_v_brain&quot;,&quot;label&quot;:&quot;Shin_2020_i_v_brain&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_v_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Tian2018_hpag_34_82_3_05&quot;,&quot;label&quot;:&quot;Tian_2018_hpag_34_82_3_05&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Tian2018_hpag_34_82_3_05.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Tian2018_lpag_26_29_3_55&quot;,&quot;label&quot;:&quot;Tian_2018_lpag_26_29_3_55&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Tian2018_lpag_26_29_3_55.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Xu2022_reference&quot;,&quot;label&quot;:&quot;Xu_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Xu2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Smith2023_reference&quot;,&quot;label&quot;:&quot;Smith_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Smith2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_v_plasma&quot;,&quot;label&quot;:&quot;Shin_2020_i_v_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_v_plasma.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Bae2021_reference&quot;,&quot;label&quot;:&quot;Bae_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Bae2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Gebreyesus2022_reference&quot;,&quot;label&quot;:&quot;Gebreyesus_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Gebreyesus2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Kaur2022_reference&quot;,&quot;label&quot;:&quot;Kaur_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Kaur2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Kim2018_reference&quot;,&quot;label&quot;:&quot;Kim_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Kim2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Kim2022_reference&quot;,&quot;label&quot;:&quot;Kim_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Kim2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Seo2019_reference&quot;,&quot;label&quot;:&quot;Seo_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Seo2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_p_brain&quot;,&quot;label&quot;:&quot;Shin_2020_i_p_brain&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_p_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_p_plasma&quot;,&quot;label&quot;:&quot;Shin_2020_i_p_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_p_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_i_v_brain&quot;,&quot;label&quot;:&quot;Shin_2020_i_v_brain&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_i_v_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_p_o_brain&quot;,&quot;label&quot;:&quot;Shin_2020_p_o_brain&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_p_o_brain.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Shin2020_p_o_plasma&quot;,&quot;label&quot;:&quot;Shin_2020_p_o_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Shin2020_p_o_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Tian2018_hpag_34_82_3_05&quot;,&quot;label&quot;:&quot;Tian_2018_hpag_34_82_3_05&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Tian2018_hpag_34_82_3_05.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Tian2018_lpag_26_29_3_55&quot;,&quot;label&quot;:&quot;Tian_2018_lpag_26_29_3_55&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Tian2018_lpag_26_29_3_55.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Xu2022_reference&quot;,&quot;label&quot;:&quot;Xu_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Xu2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Esomeprazole_Chung2022_reference&quot;,&quot;label&quot;:&quot;Chung_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Esomeprazole_Smith2023_reference&quot;,&quot;label&quot;:&quot;Smith_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_esomeprazole/Esomeprazole_Smith2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Esomeprazole — `Esomeprazole_Chung2022_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-<div class="pk-model-meta" hidden drug="Esomeprazole" model-id="Esomeprazole_Chung2022_reference" status="simulated" stale="false" population="" measured-compound="esomeprazole" parameterization="apparent" topology="1C"></div>
+> paper_subject_is_other_drug; t0_analyte_identity.
+
+<div class="pk-model-meta" hidden drug="Esomeprazole" model-id="Esomeprazole_Chung2022_reference" status="rejected" stale="false" population="" measured-compound="esomeprazole" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4808, a novel P-CAB, and intragastric pH that incorporated negative feedback by increased intragastric pH onto the systemic exposure to YH4808. CPT: pharmacometrics & systems pharmacology 11(9):1223-1233 (2022).
@@ -27,6 +29,8 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 <figure class="pk-models-diagram"><img src="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference.svg" alt="Esomeprazole_Chung2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_esomeprazole v1_f_esomeprazole kabs_esomeprazole"></div>
 
 | label | parameter | value | unit |
@@ -39,7 +43,7 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +53,11 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**paper_subject_is_other_drug; t0_analyte_identity.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — esomeprazole: CL/F 221 L/h, V1/F 121 L, kabs 0.95 h−1.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -97,13 +103,14 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 
 | check | status | expected | obtained | note |
 |---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T0_analyte_identity | fail | esomeprazole (or metabolite) | paper about another drug | paper subject is not esomeprazole: the paper is about another drug; this one is a co-medication or covariate: The study focuses entirely on YH4808, a different drug, with esomeprazole appearing only as a pharmacodynamic comparator without any reported kinetic parameters |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
 | T3_output_variable | pass | C_central (measured=esomeprazole) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -115,63 +122,9 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_modelica.zip" download>Esomeprazole_Chung2022_reference_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_fmi.zip" download>Esomeprazole_Chung2022_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_matlab.zip" download>Esomeprazole_Chung2022_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_matlab_simbio.zip" download>Esomeprazole_Chung2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_sbml.zip" download>Esomeprazole_Chung2022_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_cellml.zip" download>Esomeprazole_Chung2022_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.3454 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 3e-05 | kg |
-| input | model | `Cl` | 6.139e-05 | m3/s |
-| input | model | `VdPerKg` | 0.001729 | m3/kg |
-| input | model | `ka` | 0.0002639 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4808, a novel P-CAB, and intragastric pH that incorporated negative feedback by increased intragastric pH onto the systemic exposure to YH4808. CPT: pharmacometrics & systems pharmacology 11(9):1223-1233 (2022). [doi:10.1002/psp4.12839](https://doi.org/10.1002/psp4.12839)
-
-**This record:** Pharmacolibrary, model `Esomeprazole_Chung2022_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference>
-
-```bibtex
-@misc{pharmacolibrary_EsomeprazoleChung2022reference,
-  title  = {{Pharmacolibrary model Esomeprazole_Chung2022_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_esomeprazole/Esomeprazole_Chung2022_reference},
-  note   = {Parameters from doi:10.1002/psp4.12839},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

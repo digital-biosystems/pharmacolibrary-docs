@@ -111,7 +111,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 23:00 | 0:06 | 10/1/0 | 4/0/0 | 1/0/5 | 3,931/118 | einfracz / qwen3.8-27b | 63 | 44/27 | 26/37 | 0 |
+| 2026-12-08 06:26 | 0:05 | 10/1/0 | 4/0/0 | 1/0/5 | 3,871/97 | einfracz / qwen3.8-27b | 63 | 44/27 | 26/37 | 0 |
 
 ## Coverage
 
@@ -202,6 +202,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PD | Perrone_2020 | not_relevant | 2 | 1 | The paper is a clinical trial comparing formulations that reports group-level mean changes in efficacy endpoints (TKV, urine volume) but does not provide individual subject concentration data or fit a pharmacodynamic model to derive numeric PD parameters like Emax or EC50. |
 | popPK | Perrone_2020_2 | relevant | 4 | 6 | The study reports standard non-compartmental PK parameters (Cmax, AUC, CL/F) for tolvaptan in humans, but lacks the compartmental or population-PK specific parameters (V, Q, ka) required by the high-relevance criteria. |
 | PD | Plosker_2010 | not_relevant | 0 | 0 | The text describes a safety/tolerability analysis from clinical trials and does not report any pharmacodynamic modeling, exposure-response analysis, or numeric PD parameters. |
+| popPK | Rahman_2018_ACoP | irrelevant | 0 | 0 | The study uses published PK data for tolvaptan to model sodium homeostasis but does not report new or original quantitative PK parameters for tolvaptan itself. |
 | popPK | Rangasetty_2006 | irrelevant | 0 | 0 | The paper is a review discussing the pharmacology and potential uses of tolvaptan without providing original quantitative pharmacokinetic parameter values. |
 | popPK | Saha_2022 | irrelevant | 0 | 0 | The paper is a review of electron crystallography and contains no pharmacokinetic data for tolvaptan. |
 | PD | Saha_2022 | not_relevant | 0 | 0 | The paper is a review on electron diffraction crystallography and contains no pharmacodynamic or exposure-response data for tolvaptan. |

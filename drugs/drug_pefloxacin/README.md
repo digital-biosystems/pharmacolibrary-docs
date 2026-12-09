@@ -20,7 +20,7 @@ Pefloxacin is a fluoroquinolone antibiotic used to treat bacterial infections. I
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| pefloxacin | parent | 333.357 | C17H20FN3O3 | DrugBank | [51081](https://pubchem.ncbi.nlm.nih.gov/compound/51081) | Bruno_1991, Bruno_1992, Malik_2002, Martínez_2017, Pant_2005 |
+| pefloxacin | parent | 333.357 | C17H20FN3O3 | DrugBank | [51081](https://pubchem.ncbi.nlm.nih.gov/compound/51081) | Bruno_1991, Bruno_1992, Bulitta_2019, Malik_2002, Martínez_2017, Pant_2005, SanchezDengra_2021, Wahlby_2004 |
 | N-demethyl pefloxacin (norfloxacin) | metabolite | 319.336 | C16H18FN3O3 | PubChem | [4539](https://pubchem.ncbi.nlm.nih.gov/compound/4539) | Martínez_2017, Pant_2005 |
 
 ## popPK records
@@ -29,10 +29,25 @@ Pefloxacin is a fluoroquinolone antibiotic used to treat bacterial infections. I
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Bruno_1991_reference](drugs/drug_pefloxacin/Pefloxacin_Bruno1991_reference.md) | — | 1-compartment (no model) | 1 | Bruno R et al., Evaluation of Bayesian estimation to di…, European journal of drug me… (1991) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Bruno_1992_reference](drugs/drug_pefloxacin/Pefloxacin_Bruno1992_reference.md) | — | 1-compartment (no model) | 1 | Bruno R et al., Evaluation of Bayesian estimation in co…, Journal of pharmacokinetics… (1992) | [10.1007/BF01064424](https://doi.org/10.1007/BF01064424) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states gut_lumen, urine, urine_norflox, urine…</sub> | [Bulitta_2019_nlmixr2lib](drugs/drug_pefloxacin/Pefloxacin_Bulitta2019_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bulitta JB et al., Comparable Bioavailability and Disposit…, Pharmaceutics (2019) | [10.3390/pharmaceutics11070323](https://doi.org/10.3390/pharmaceutics11070323) |
 | <span class="pk-rf" hidden data-species="goat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Malik_2002_reference](drugs/drug_pefloxacin/Pefloxacin_Malik2002_reference.md) | — | 1-compartment (no model) | 11 | Malik JK et al., Pharmacokinetics of pefloxacin in goats…, Veterinary research communi… (2002) | [10.1023/a:1014047702196](https://doi.org/10.1023/a:1014047702196) |
 | <span class="pk-rf" hidden data-species="bird" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Pant_2005_reference](drugs/drug_pefloxacin/Pefloxacin_Pant2005_reference.md) | — | parent + metabolite (no model) | 8 | Pant S et al., Pharmacokinetics and tissue residues of…, British poultry science (2005) | [10.1080/00071660500255323](https://doi.org/10.1080/00071660500255323) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain, csf</sub> | [SanchezDengra_2021_nlmixr2lib_rat_pbpk_hcmec](drugs/drug_pefloxacin/Pefloxacin_SanchezDengra2021_nlmixr2lib_rat_pbpk_hcmec.md) | — | nonlinear / manual (no model) | 0 | SanchezDengra (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain, csf</sub> | [↳ nlmixr2lib_rat_pbpk_mdck](drugs/drug_pefloxacin/Pefloxacin_SanchezDengra2021_nlmixr2lib_rat_pbpk_mdck.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain, csf</sub> | [↳ nlmixr2lib_rat_pbpk_mdckmdr1](drugs/drug_pefloxacin/Pefloxacin_SanchezDengra2021_nlmixr2lib_rat_pbpk_mdckmdr1.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates WT_BASE</sub> | [Wahlby_2004_nlmixr2lib](drugs/drug_pefloxacin/Pefloxacin_Wahlby2004_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wahlby (2004) | — |
 | <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Martínez_2017_iv](drugs/drug_pefloxacin/Pefloxacin_Martnez2017_iv.md) | — | parent + metabolite (no model) | 12 | Martínez MA et al., Oral Bioavailability and Plasma Disposi…, Frontiers in veterinary sci… (2017) | [10.3389/fvets.2017.00077](https://doi.org/10.3389/fvets.2017.00077) |
 | <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ oral](drugs/drug_pefloxacin/Pefloxacin_Martnez2017_oral.md) | — | parent + metabolite (no model) | 16 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pefloxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TOP2A (inhibitor), TOP2B (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,13 +61,13 @@ Pefloxacin is a fluoroquinolone antibiotic used to treat bacterial infections. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 10:52 | 0:00 | 4/2/0 | 0/0/0 | 0/0/0 | 1,352/75 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-08 08:30 | 0:00 | 9/2/0 | 0/0/0 | 0/0/0 | 2,231/28 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
+- **records:** 11  ·  extracted 0  ·  needs review 9  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -63,6 +78,7 @@ Pefloxacin is a fluoroquinolone antibiotic used to treat bacterial infections. I
 | popPK | Delon_1999 | relevant | 6 | 0 | The study reports pharmacokinetic data (CSF-to-plasma ratios) for pefloxacin in rats, but no specific numeric disposition parameters (CL, V, ka, t1/2) are provided in the evidence. |
 | popPK | Fantin_1991 | irrelevant | 1 | 0 | The study focuses on pharmacodynamic parameters (Emax, P50, static dose) and in vivo activity correlations rather than quantitative pharmacokinetic parameters (CL, V, ka) for pefloxacin. |
 | popPK | Huang_2022_PAGE_2 | irrelevant | 0 | 0 | The paper is a methodological study on data transformation where pefloxacin is only one of ten example drugs used to demonstrate the technique, and no specific PK parameter values for pefloxacin are reported. |
+| popPK | Katsube_2011_PAGE | irrelevant | 1 | 0 | This is a methodological study evaluating covariate model building procedures, using pefloxacin data only as a test case without reporting specific PK parameter values. |
 | popPK | Mirasbekov_2023_PAGE | irrelevant | 3 | 0 | The paper is a methodological study using pefloxacin as one of four test datasets, and while it mentions parameter variability, it does not report specific numeric PK parameter values (CL, V, etc.) for pefloxacin in the evidence provided. |
 
 

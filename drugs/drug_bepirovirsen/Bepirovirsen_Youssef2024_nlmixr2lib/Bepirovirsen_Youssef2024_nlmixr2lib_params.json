@@ -1,0 +1,34 @@
+{
+ "dose_source": "library default",
+ "model_id": "Bepirovirsen_Youssef2024_nlmixr2lib",
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.611111111111112e-07,
+  "F": 1.0,
+  "Tlag": 835.2,
+  "VdPerKg": 0.00016714285714285716,
+  "Vdp2PerKg": 0.0009100000000000001,
+  "VdpPerKg": 0.0004742857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.972222222222222e-08,
+  "k13": 1.1888888888888887e-08,
+  "k21": 2.972222222222222e-08,
+  "k31": 1.1888888888888887e-08,
+  "ka": 6.583333333333333e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 15223.85870273669
+ },
+ "reference_peaks": {
+  "C_central": 0.002898406588160595
+ },
+ "stop_time": 93600.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

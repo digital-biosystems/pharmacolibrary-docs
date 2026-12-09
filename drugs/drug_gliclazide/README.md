@@ -35,8 +35,26 @@ It is taken by mouth, where it is well absorbed. Gliclazide is listed as a WHO e
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Holford_2008_PAGE_2_BF](drugs/drug_gliclazide/pd_Holford_2008_PAGE_2_BF.md) | beta cell function ← gliclazide · disease-progression model | — | Nick Holford et al., Delayed response to hypoglycaemic agent…, PAGE (2008) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Holford_2008_PAGE_2_IP](drugs/drug_gliclazide/pd_Holford_2008_PAGE_2_IP.md) | insulin potency ← gliclazide · disease-progression model | — | Nick Holford et al., Delayed response to hypoglycaemic agent…, PAGE (2008) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Frey_2003_FPG](drugs/drug_gliclazide/pd_Frey_2003_FPG.md) | fasting plasma glucose (FPG) ← gliclazide AUC · delayed effect through an effect compartment | ▶ model + simulator | Frey N et al., Population PKPD modelling of the long-t…, British journal of clinical… (2003) | [10.1046/j.1365-2125.2003.01751.x](https://doi.org/10.1046/j.1365-2125.2003.01751.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Holford_2008_PAGE_2_glucose](drugs/drug_gliclazide/pd_Holford_2008_PAGE_2_glucose.md) | glucose ← none · disease-progression model | — | Nick Holford et al., Delayed response to hypoglycaemic agent…, PAGE (2008) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Holford_2008_PAGE_2_insulin](drugs/drug_gliclazide/pd_Holford_2008_PAGE_2_insulin.md) | insulin ← none · disease-progression model | — | Nick Holford et al., Delayed response to hypoglycaemic agent…, PAGE (2008) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Frey_2003_disease_progression](drugs/drug_gliclazide/pd_Frey_2003_disease_progression.md) | disease progression ← none · disease-progression model | — | Frey N et al., Population PKPD modelling of the long-t…, British journal of clinical… (2003) | [10.1046/j.1365-2125.2003.01751.x](https://doi.org/10.1046/j.1365-2125.2003.01751.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gliclazide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` unknown | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C9` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ABCC8 (binder), VEGFA (other/unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,7 +68,7 @@ It is taken by mouth, where it is well absorbed. Gliclazide is listed as a WHO e
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:16 | 1:29 | 1/4/0 | 1/1/0 | 0/0/0 | 68,522/5,483 | einfracz / qwen3.8-27b | 11 | 2/1 | 3/0 | 0 |
+| 2026-12-08 09:44 | 0:02 | 1/4/0 | 5/1/0 | 0/0/0 | 3,716/112 | einfracz / qwen3.8-27b | 11 | 2/1 | 3/0 | 0 |
 
 ## Coverage
 
@@ -61,16 +79,13 @@ It is taken by mouth, where it is well absorbed. Gliclazide is listed as a WHO e
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Shaik_2018_2.pdf` | Shaik M et al., Population pharmacokinetics of gliclazi…, Biopharmaceutics & drug dis… (2018) | popPK | 10 | [10.1002/bdd.2132](https://doi.org/10.1002/bdd.2132) | [29679474](https://pubmed.ncbi.nlm.nih.gov/29679474) | The study reports quantitative population pharmacokinetic parameters (CL, V, ka) for gliclazide in rabbits directly in the text. |
-| `Cho_2009.pdf` | Cho HY et al., Pharmacokinetics and bioequivalence eva…, International journal of cl… (2009) | popPK | 8 | [10.5414/cpp47770](https://doi.org/10.5414/cpp47770) | [19954716](https://pubmed.ncbi.nlm.nih.gov/19954716) | The study is a PK study for gliclazide in humans, but it only reports bioequivalence ratios (point estimates) and qualitative findings (like tmax and t1/2 existence) without providing the absolute numeric values for clearance, volume, or half-life in the provided text. |
-| `Stetinová_2007.pdf` | Stetinová V et al., Gliclazide: pharmacokinetic-pharmacodyn…, Biopharmaceutics & drug dis… (2007) | popPK | 7 | [10.1002/bdd.550](https://doi.org/10.1002/bdd.550) | [17415747](https://pubmed.ncbi.nlm.nih.gov/17415747) | The study investigates gliclazide PK in rats and reports parameters, but the specific numeric values (CL, V, etc.) are not provided in the abstract or evidence text. |
-| `Adiwidjaja_2021.pdf` | Adiwidjaja J et al., Effect of Nigella sativa oil on pharmac…, Biopharmaceutics & drug dis… (2021) | popPK | 5 | [10.1002/bdd.2300](https://doi.org/10.1002/bdd.2300) | [34327715](https://pubmed.ncbi.nlm.nih.gov/34327715) | The study reports population PK parameters (clearance, volume, bioavailability changes) for gliclazide in rats, but the specific numeric values for these parameters are not present in the provided abstract text. |
+| `Frey_1997_PAGE.pdf` | Frey et al., Population Pharmacokinetics/Pharmacodyn…, PAGE (1997) | popPK | 8 |  |  | The paper describes a population PK study of gliclazide using NONMEM, but it is a conference abstract that lacks specific numeric parameter estimates (CL, V, etc.), stating only that results are "in progress" or to be presented later. |
 
-<sub>queue written 2026-10-07 21:15 UTC</sub>
+<sub>queue written 2026-12-08 09:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,7 +95,9 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Brendel_2006 | irrelevant | 3 | 0 | The paper focuses on defining statistical metrics for model validation rather than reporting new population pharmacokinetic parameter estimates, and the evidence provided does not contain any specific numeric values for CL, V, or other PK parameters. |
 | popPK | Brendel_2010 | irrelevant | 1 | 0 | The paper is a methodological simulation study on external model evaluation statistics that uses gliclazide data as a background example, but it does not report the underlying quantitative pharmacokinetic parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Cho_2009 | relevant | 8 | 2 | The study is a PK study for gliclazide in humans, but it only reports bioequivalence ratios (point estimates) and qualitative findings (like tmax and t1/2 existence) without providing the absolute numeric values for clearance, volume, or half-life in the provided text. |
+| popPK | Frey_1997_PAGE | relevant | 8 | 0 | The paper describes a population PK study of gliclazide using NONMEM, but it is a conference abstract that lacks specific numeric parameter estimates (CL, V, etc.), stating only that results are "in progress" or to be presented later. |
 | popPK | Frey_2003 | relevant | 4 | 2 | The study describes a population PK/PD model for gliclazide, but the specific quantitative PK parameters (clearance, volume) are reported as being published elsewhere and are not provided in the text, only used as covariates/inputs for the PD model. |
+| popPK | LemenuelDiot_2004_PAGE | irrelevant | 2 | 0 | This is a methodological oral presentation on mixture modeling applied to gliclazide PK/PD, but no quantitative pharmacokinetic parameter values (CL, V, etc.) are reported in the evidence. |
 | popPK | Lim_2004 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology/binding assay in Xenopus oocytes focused on the mechanism of taurine on KATP channels, not a pharmacokinetic study, and gliclazide is only used as a comparator ligand in binding assays. |
 | PD | Lim_2004 | not_relevant | 0 | 0 | The paper reports IC50 values for taurine (not gliclazide) and states that gliclazide binding was not modified by taurine, but it does not provide a concentration-effect curve or numeric PD parameters for gliclazide itself. |
 | popPK | Mim_2023 | relevant | 10 | 2 | The paper develops a compartmental PK model for gliclazide, but the specific numeric parameter estimates (CL, V, Q, ka) are stated to be in Appendix B (Table B2) which is not provided in the evidence; only PD/glucose-insulin model parameters are explicitly listed in the main text. |

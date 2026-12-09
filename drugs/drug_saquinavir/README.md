@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;saquinavir&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Saquinavir_von2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;von_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_saquinavir/Saquinavir_von2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Gieschke_1999_HIV_RNA&quot;,&quot;label&quot;:&quot;Gieschke_1999 \u00b7 HIV RNA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # saquinavir
 
@@ -20,11 +21,17 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| saquinavir | parent | 670.841 | C38H50N6O5 | DrugBank | [441243](https://pubchem.ncbi.nlm.nih.gov/compound/441243) | Dickinson_2008, Lavielle_2007 |
+| saquinavir | parent | 670.841 | C38H50N6O5 | DrugBank | [441243](https://pubchem.ncbi.nlm.nih.gov/compound/441243) | Dickinson_2008, Lavielle_2005_PAGE, Lavielle_2007, LledóGarcía_2007_PAGE, von_2009 |
+
+## Start here
+
+> **von_2009_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> HIV-1 infection; Child-Pugh class B/C and CYP3A4-modulating non-antiretroviral cotherapies excluded; 13 of 32 women pregnant (mean GA 32 wk 4 d), n = 136. [Run it in the simulator](drugs/drug_saquinavir/Saquinavir_von2009_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_saquinavir/Saquinavir_von2009_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lavielle_2007 · CL/F</text><circle cx="207.6" cy="30.0" r="4" fill="#ef6c00"><title>Lavielle_2007 · CL/F: 1.26 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dickinson_2008 · CL/F</text><circle cx="531.1" cy="46.0" r="4" fill="#ef6c00"><title>Dickinson_2008 · CL/F: 89 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="277.5" y1="18" x2="277.5" y2="90" stroke="#ddd"/><text x="277.5" y="104" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">100</text><line x1="452.5" y1="18" x2="452.5" y2="90" stroke="#ddd"/><text x="452.5" y="104" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lavielle_2007 · CL/F</text><circle cx="198.8" cy="30.0" r="4" fill="#ef6c00"><title>Lavielle_2007 · CL/F: 1.26 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">von_2009 · CL/F</text><circle cx="345.8" cy="46.0" r="4" fill="#66bb6a"><title>von_2009 · CL/F: 60.4 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Dickinson_2008 · CL/F</text><circle cx="360.6" cy="62.0" r="4" fill="#ef6c00"><title>Dickinson_2008 · CL/F: 89 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Lavielle_2005_PAGE · CL/F</text><circle cx="459.7" cy="78.0" r="4" fill="#ef6c00"><title>Lavielle_2005_PAGE · CL/F: 1210 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">0.1</text><line x1="277.5" y1="18" x2="277.5" y2="90" stroke="#ddd"/><text x="277.5" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="452.5" y1="18" x2="452.5" y2="90" stroke="#ddd"/><text x="452.5" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">LledóGarcía_2007_PAGE · V</text><circle cx="223.9" cy="30.0" r="4" fill="#ef6c00"><title>LledóGarcía_2007_PAGE · V: 0.244 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lavielle_2005_PAGE · V</text><circle cx="528.5" cy="46.0" r="4" fill="#ef6c00"><title>Lavielle_2005_PAGE · V: 738 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Lavielle_2005_PAGE · V/F</text><circle cx="316.4" cy="62.0" r="4" fill="#ef6c00"><title>Lavielle_2005_PAGE · V/F: 2.78 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">von_2009 · V1/F</text><circle cx="461.3" cy="78.0" r="4" fill="#66bb6a"><title>von_2009 · V1/F: 126 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -32,8 +39,11 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [von_2009_nlmixr2lib](drugs/drug_saquinavir/Saquinavir_von2009_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | von Hentig N et al., Cytochrome P450 3A inhibition by atazan…, Antimicrobial agents and ch… (2009) | [10.1128/AAC.00025-09](https://doi.org/10.1128/AAC.00025-09) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Dickinson_2008_reference](drugs/drug_saquinavir/Saquinavir_Dickinson2008_reference.md) | — | 1-compartment (no model) | 1 | Dickinson L et al., Population pharmacokinetics of ritonavi…, The Journal of antimicrobia… (2008) | [10.1093/jac/dkn399](https://doi.org/10.1093/jac/dkn399) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: the record is a 2C model but reports no peripheral parameter…</sub> | [Lavielle_2005_PAGE_reference](drugs/drug_saquinavir/Saquinavir_Lavielle2005_reference.md) | held back | 1-compartment, oral | 5 | Marc Lavielle et al., Estimation of population pharmacokineti…, PAGE (2005) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lavielle_2007_reference](drugs/drug_saquinavir/Saquinavir_Lavielle2007_reference.md) | — | 1-compartment (no model) | 1 | Lavielle M et al., Estimation of population pharmacokineti…, Journal of pharmacokinetics… (2007) | [10.1007/s10928-006-9043-z](https://doi.org/10.1007/s10928-006-9043-z) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Kb' 2.71 L/mg.h…</sub> | [LledóGarcía_2007_PAGE_reference](drugs/drug_saquinavir/Saquinavir_LledGarca2007PAGE_reference.md) | — | 1-compartment (no model) | 4 | R. Lledó-García et al., Population Pharmacokinetics of Saquinav…, PAGE (2007) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hsu_1998_reference](drugs/drug_saquinavir/Saquinavir_Hsu1998_reference.md) | — | 1-compartment (no model) | 0 | Hsu A et al., Pharmacokinetic interactions between tw…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90041-8](https://doi.org/10.1016/S0009-9236(98)90041-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Trout_2004_reference](drugs/drug_saquinavir/Saquinavir_Trout2004_reference.md) | — | 1-compartment (no model) | 0 | Trout H et al., Enhanced saquinavir exposure in human i…, Antimicrobial agents and ch… (2004) | [10.1128/AAC.48.2.538-545.2004](https://doi.org/10.1128/AAC.48.2.538-545.2004) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Usansky_2014_ACoP_reference](drugs/drug_saquinavir/Saquinavir_Usansky2014_reference.md) | — | 1-compartment (no model) | 0 | Helen H. Usansky et al., Experimental Veriﬁcation of an Absorpti… (2014) | — |
@@ -43,7 +53,29 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 0.90).">in vitro</span> | [Sato_2017_OATP4C1_mediated_triiodothyronine_transport](drugs/drug_saquinavir/pd_Sato_2017_OATP4C1_mediated_triiodothyronine_transport.md) | OATP4C1-mediated triiodothyronine transport ← saquinavir · inhibition effect | — | Sato T et al., Potential Drug Interactions Mediated by…, The Journal of pharmacology… (2017) | [10.1124/jpet.117.241703](https://doi.org/10.1124/jpet.117.241703) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gieschke_1999_HIV_RNA](drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md) | plasma HIV RNA ← saquinavir Cmin · direct Emax (saturable) effect | — | Gieschke R et al., Relationships between exposure to saqui…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937010-00005](https://doi.org/10.2165/00003088-199937010-00005) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gieschke_1999_HIV_RNA](drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md) | plasma HIV RNA ← saquinavir Cmin · direct Emax (saturable) effect | ▶ model + simulator | Gieschke R et al., Relationships between exposure to saqui…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937010-00005](https://doi.org/10.2165/00003088-199937010-00005) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=saquinavir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inducer/inhibitor/substrate, `ABCC2` substrate, `ABCG2` inhibitor, `SLCO1A2` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` unknown, `ORM1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/inhibitor/substrate, `ABCC1` substrate, `ABCG2` inhibitor, `SLCO1A2` inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `CYP3A7` inhibitor/substrate, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/inhibitor/substrate, `ABCB11` substrate, `ABCC2` substrate, `ABCG2` inhibitor | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,13 +89,13 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 20:03 | 0:38 | 2/3/0 | 2/0/0 | 0/0/0 | 10,492/3,867 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
+| 2026-12-08 09:46 | 0:01 | 5/3/0 | 2/0/0 | 0/0/0 | 914/65 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 477 matched, 174 returned
-- **screened:** 8  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 10  ·  **relevant:** 7
+- **records:** 8  ·  extracted 1  ·  needs review 4  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -72,9 +104,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Usansky_2014_ACoP.pdf` | Helen H. Usansky et al., Experimental Veriﬁcation of an Absorpti… (2014) | popPK | 5 |  |  | The paper reports an in situ rat pharmacokinetic study for saquinavir providing quantitative permeability and absorption rate constants, though it lacks systemic clearance or volume of distribution. |
+| `Lunn_1997_PAGE.pdf` | David J. Lunn et al., The pharmacokinetics of saquinavir: a M…, PAGE (1997) | popPK | 9 |  |  | The paper describes a population PK model for saquinavir in humans, but the provided text is an abstract for an oral presentation containing no numeric parameter values. |
 
-<sub>queue written 2026-12-07 20:02 UTC</sub>
+<sub>queue written 2026-12-08 09:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +116,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Abel_2008 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (CYP3A4 inducers/inhibitors) on maraviroc PK, not pharmacogenomic effects (gene variants) on saquinavir. |
 | popPK | Albengres_1998 | irrelevant | 0 | 0 | The paper is a review of antifungal drug interactions and mentions saquinavir only as a drug whose metabolism is affected by azoles, without reporting any quantitative PK parameters for saquinavir. |
 | PGx | Albengres_1998 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions with azoles affecting saquinavir, but does not report any pharmacogenomic effects (gene variants) on saquinavir's PK or PD parameters. |
+| popPK | Almond_2007_PAGE | irrelevant | 4 | 2 | The paper uses saquinavir as a probe drug to validate a mechanistic IVIVE model for ritonavir inhibition, reporting observed fold-changes in exposure ratios but lacking explicit quantitative PK parameter values (CL, V, ka) for saquinavir in the evidence. |
 | popPK | Amadi_2018 | irrelevant | 1 | 0 | The paper is a narrative review of food/herb-drug interactions and mentions saquinavir only as an example of a drug with altered bioavailability by grape juice, without reporting original quantitative PK parameter values. |
 | PGx | Amadi_2018 | not_relevant | 0 | 0 | The paper discusses food-drug interactions, not the impact of gene variants/genotypes (pharmacogenomics) on PK/PD parameters. |
 | popPK | Amano_2007 | irrelevant | 0 | 0 | The study is an in vitro virology/structural paper focused on a new HIV protease inhibitor (GRL-98065), where saquinavir is used only as a comparator to select resistant viral strains; it contains no pharmacokinetic parameters for saquinavir. |
@@ -104,6 +137,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Boffito_2004 | not_relevant | 0 | 0 | The paper evaluates dose-escalation pharmacokinetics but does not report any pharmacogenomic analysis (gene variants) or genotype-stratified data. |
 | popPK | Brouwers_2011 | irrelevant | 0 | 0 | The study is an in vitro investigation of solubility and precipitation behavior in simulants, reporting no pharmacokinetic parameters (CL, V, etc.) for saquinavir. |
 | PGx | Brouwers_2011 | not_relevant | 0 | 0 | The paper focuses on the physical-chemical properties (solubility and precipitation) of saquinavir in biorelevant fluids, not on pharmacogenomic effects. |
+| popPK | Budha_2012_PAGE | irrelevant | 0 | 0 | Saquinavir is used only as a probe drug in a simulation study, and no quantitative PK parameter values are reported in the provided evidence. |
 | popPK | Caon_2017 | relevant | 10 | 2 | The study reports compartmental PK parameters for saquinavir in Beagle dogs, but the specific numeric values are not listed in the provided text. |
 | PGx | Caon_2017 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of different saquinavir formulations in beagle dogs and does not report any genetic variants, genotypes, or pharmacogenomic effects. |
 | PGx | Cardiello_2003 | not_relevant | 0 | 1 | The study compares pharmacokinetic parameters across different dosing regimens and boosters but does not report any pharmacogenomic effects (gene variants/genotypes) on saquinavir. |
@@ -204,6 +238,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Lohitnavy_2015 | not_relevant | 0 | 0 | The paper models a drug-drug interaction (CYP3A4 inhibition by itraconazole) rather than a pharmacogenomic effect (genotype variant) on saquinavir PK. |
 | popPK | Lueangaramkul_2026 | irrelevant | 0 | 0 | The paper is an in vitro mechanistic and antiviral efficacy study using in silico PK modeling, reporting no experimental quantitative disposition parameters (CL, V, etc.) for saquinavir. |
 | PGx | Lueangaramkul_2026 | not_relevant | 0 | 0 | The paper investigates the antiviral activity and in silico PK/PD in felines, with no data on human pharmacogenomic effects on saquinavir. |
+| popPK | Lunn_1997_PAGE | relevant | 9 | 0 | The paper describes a population PK model for saquinavir in humans, but the provided text is an abstract for an oral presentation containing no numeric parameter values. |
 | popPK | Lunn_1998 | relevant | 10 | 0 | The paper describes a population pharmacokinetic study of saquinavir in humans, but the specific numeric parameter values are not present in the provided evidence text. |
 | PGx | Lunn_1998 | not_relevant | 0 | 0 | The paper describes a population PK analysis in healthy volunteers but contains no mention of genetic variants, genotypes, or pharmacogenomic effects. |
 | popPK | López_2011 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of lopinavir and ritonavir, and saquinavir is only listed as a covariate for ritonavir clearance, not the subject drug. |
@@ -279,6 +314,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Shelton_2004 | irrelevant | 1 | 0 | Saquinavir is used as a co-administered agent to study its effect on methadone pharmacokinetics; no quantitative PK parameters for saquinavir itself are reported. |
 | PGx | Shelton_2004 | not_relevant | 0 | 0 | The paper investigates a drug-drug interaction between saquinavir and methadone in HIV-negative subjects, but it does not report on any genetic variants, genotypes, or pharmacogenomic effects. |
 | popPK | Shivarov_2026 | irrelevant | 0 | 0 | FAERS pharmacovigilance study of ibrutinib co-exposures; no saquinavir PK parameters reported. |
+| popPK | Steimer_1997_PAGE | relevant | 8 | 3 | The study describes a population PK model for saquinavir in humans, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the text, only ranges and qualitative descriptions. |
+| popPK | Steimer_1998_PAGE | relevant | 8 | 0 | The paper describes a population PK model for saquinavir with quantitative parameters (clearance, bioavailability), but the actual numeric values are not provided in the evidence text, only discussed qualitatively or referenced as results of simulations. |
 | popPK | Takeuchi_2006 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of P-glycoprotein efflux transporters, not a population pharmacokinetic study reporting disposition parameters (CL, V, etc.) for saquinavir. |
 | PGx | Takeuchi_2006 | not_relevant | 1 | 5 | The paper investigates species differences in P-gp efflux using animal MDR1 isoforms in cell lines, not human genetic variants affecting saquinavir PK/PD. |
 | popPK | Taylor_2000 | irrelevant | 0 | 0 | The study investigates the antiviral efficacy and resistance profile of the nucleoside analogue dOTC in vitro, with saquinavir used only as a comparator agent in drug combination assays rather than being the subject of pharmacokinetic analysis. |
@@ -329,4 +366,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsaquinavir%5D&amp;body=Drug%3A%20saquinavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_saquinavir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 20:02 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 07:32 UTC</sub>

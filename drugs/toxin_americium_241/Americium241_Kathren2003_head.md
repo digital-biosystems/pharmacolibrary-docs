@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Airborne pollutants&quot;,&quot;href&quot;:&quot;toxins/AIR.md&quot;},{&quot;label&quot;:&quot;Americium-241&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/&quot;},{&quot;label&quot;:&quot;Kathren_2003 \u00b7 head&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Americium241_Kathren2003_ankle&quot;,&quot;label&quot;:&quot;Kathren_2003_ankle&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_ankle.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Kathren2003_head&quot;,&quot;label&quot;:&quot;Kathren_2003_head&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_head.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Americium241_Kathren2003_knee&quot;,&quot;label&quot;:&quot;Kathren_2003_knee&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_knee.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Kathren2003_wrist&quot;,&quot;label&quot;:&quot;Kathren_2003_wrist&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_wrist.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Stanley1982_reference&quot;,&quot;label&quot;:&quot;Stanley_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Stanley1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Carbaugh2010_reference&quot;,&quot;label&quot;:&quot;Carbaugh_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Carbaugh2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Newton1983_reference&quot;,&quot;label&quot;:&quot;Newton_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Newton1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Taylor1985_a_dose_g&quot;,&quot;label&quot;:&quot;Taylor_1985_a_dose_g&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Taylor1985_a_dose_g.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Taylor1985_reference&quot;,&quot;label&quot;:&quot;Taylor_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Taylor1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Taylor1985_t_days&quot;,&quot;label&quot;:&quot;Taylor_1985_t_days&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Taylor1985_t_days.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Americium241_Kathren2003_ankle&quot;,&quot;label&quot;:&quot;Kathren_2003_ankle&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_ankle.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Kathren2003_knee&quot;,&quot;label&quot;:&quot;Kathren_2003_knee&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_knee.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Stanley1982_reference&quot;,&quot;label&quot;:&quot;Stanley_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Stanley1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Carbaugh2010_reference&quot;,&quot;label&quot;:&quot;Carbaugh_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Carbaugh2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Kathren2003_head&quot;,&quot;label&quot;:&quot;Kathren_2003_head&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_head.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Americium241_Kathren2003_wrist&quot;,&quot;label&quot;:&quot;Kathren_2003_wrist&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Kathren2003_wrist.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Newton1983_reference&quot;,&quot;label&quot;:&quot;Newton_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Newton1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Taylor1985_a_dose_g&quot;,&quot;label&quot;:&quot;Taylor_1985_a_dose_g&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Taylor1985_a_dose_g.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Taylor1985_reference&quot;,&quot;label&quot;:&quot;Taylor_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Taylor1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Americium241_Taylor1985_t_days&quot;,&quot;label&quot;:&quot;Taylor_1985_t_days&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_americium_241/Americium241_Taylor1985_t_days.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Americium-241 — `Americium241_Kathren2003_head`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Americium-241" model-id="Americium241_Kathren2003_head" status="simulated" stale="false" population="Caucasian male" measured-compound="Americium-241" parameterization="mechanistic" topology="retention"></div>
+> T6_deviations.
+
+<div class="pk-model-meta" hidden drug="Americium-241" model-id="Americium241_Kathren2003_head" status="needs_review" stale="false" population="Caucasian male" measured-compound="Americium-241" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Kathren RL, Lynch TP, Traub RJ. Six-year follow-up of an acute 241Am inhalation intake. Health physics 84(5):576–581 (2003).
@@ -25,6 +27,8 @@ Kathren RL, Lynch TP, Traub RJ. Six-year follow-up of an acute 241Am inhalation 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="equation_variable_americium_241 t1_2z_americium_241"></div>
 
 | label | parameter | value | unit |
@@ -36,7 +40,7 @@ Kathren RL, Lynch TP, Traub RJ. Six-year follow-up of an acute 241Am inhalation 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,9 +50,11 @@ Kathren RL, Lynch TP, Traub RJ. Six-year follow-up of an acute 241Am inhalation 
 
 ### Reviewer guidance
 
-**Every check that could be run on this record passed.**
+**T6_deviations.**
 
-<sub>reviewed by rule template (no LLM)</sub>
+Extracted — americium 241: t1/2z 110 d.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -111,7 +117,8 @@ Kathren RL, Lynch TP, Traub RJ. Six-year follow-up of an acute 241Am inhalation 
 | T3_output_variable | pass | retainedFraction (measured=Americium-241) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | retention_function: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

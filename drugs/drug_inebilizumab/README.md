@@ -17,13 +17,23 @@ Inebilizumab is a monoclonal antibody used to treat neuromyelitis optica spectru
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Yan_2022_reference](drugs/drug_inebilizumab/Inebilizumab_Yan2022_reference.md) | — | 2-compartment (no model) | 7 (+4 cov.) | Yan L et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01071-5](https://doi.org/10.1007/s40262-021-01071-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Yan_2022_nlmixr2lib](drugs/drug_inebilizumab/Inebilizumab_Yan2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yan L et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01071-5](https://doi.org/10.1007/s40262-021-01071-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_inebilizumab/Inebilizumab_Yan2022_reference.md) | — | 2-compartment (no model) | 7 (+4 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yan_2022_2_CD20](drugs/drug_inebilizumab/pd_Yan_2022_2_CD20.md) | CD20+ B-cell count ← inebilizumab · delayed effect through transit (transduction) compartments | — | Yan L et al., Pharmacodynamic modelling and exposure-…, British journal of clinical… (2022) | [10.1111/bcp.15332](https://doi.org/10.1111/bcp.15332) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Yan_2022_2_CD20](drugs/drug_inebilizumab/pd_Yan_2022_2_CD20.md) | CD20+ B-cell count ← inebilizumab · delayed effect through transit (transduction) compartments | — | Yan L et al., Pharmacodynamic modelling and exposure-…, British journal of clinical… (2022) | [10.1111/bcp.15332](https://doi.org/10.1111/bcp.15332) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=inebilizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CD19 (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +47,13 @@ Inebilizumab is a monoclonal antibody used to treat neuromyelitis optica spectru
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:52 | 1:21 | 0/1/0 | 1/0/0 | 0/0/0 | 72,759/11,593 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-10-06 23:52 | 1:21 | 1/1/0 | 1/0/0 | 0/0/0 | 72,759/11,593 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

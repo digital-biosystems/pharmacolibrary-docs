@@ -3,7 +3,7 @@
  "model_id": "Paraoxon_Abbas1996_reference",
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 4.161111111111111e-07,
@@ -15,10 +15,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662185
+  "C_central": 660.0000000662185
  },
  "reference_peaks": {
-  "central.C": 0.0001041396685733246
+  "C_central": 0.0001041396685733246
  },
  "stop_time": 1036800.0,
  "template": "PK_1C",

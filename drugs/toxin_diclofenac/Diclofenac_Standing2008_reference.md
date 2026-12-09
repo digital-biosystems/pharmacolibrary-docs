@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Record refused because ka and Tlag use library defaults instead of paper estimates, while clearance and volume are abstract summary statistics, not fitted values.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="Diclofenac" model-id="Diclofenac_Standing2008_reference" status="needs_review" stale="false" population="children aged 1 to 12 years and adult volunteers" measured-compound="Diclofenac" parameterization="apparent" topology="1C"></div>
 
@@ -52,11 +52,11 @@ Standing JF, Howard RF, Johnson A, Savage I, Wong IC. Population pharmacokinetic
 
 ### Reviewer guidance
 
-**Record refused because ka and Tlag use library defaults instead of paper estimates, while clearance and volume are abstract summary statistics, not fitted values.**
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
 
-The absorption rate constant (ka) and lag time (Tlag) were not extracted, forcing the model to use library defaults unsupported by this source. Clearance and volume of distribution were taken from abstract summary statistics rather than full parameter estimates. The record was held back for review to address these unsubstantiated absorption parameters and abstract-derived pharmacokinetic values. Extracted — diclofenac: CL/F 54 l h(-1) 70 kg(-1), V/F 4.84 l 70 kg(-1).
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — diclofenac: CL/F 54 l h(-1) 70 kg(-1), V/F 4.84 l 70 kg(-1).
 
-<sub>reviewed by qwen3.8-flash-next</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -116,6 +116,7 @@ The absorption rate constant (ka) and lag time (Tlag) were not extracted, forcin
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>

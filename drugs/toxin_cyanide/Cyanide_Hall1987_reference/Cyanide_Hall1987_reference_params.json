@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Cyanide_Hall1987_reference",
  "molar_masses": {
-  "central.C": 0.026018
+  "C_central": 0.026018
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 2.7166666666666668e-06,
@@ -19,10 +19,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662083
+  "C_central": 660.0000000662083
  },
  "reference_peaks": {
-  "central.C": 0.0003387226389979404
+  "C_central": 0.0003387226389979404
  },
  "review_status": "needs_review",
  "stop_time": 345600.0,

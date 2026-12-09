@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A16A&quot;,&quot;href&quot;:&quot;atc/A16A.md&quot;},{&quot;label&quot;:&quot;lumasiran&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lumasiran_Sten2023_nlmixr2lib_healthy&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_healthy&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumasiran/Lumasiran_Sten2023_nlmixr2lib_healthy.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lumasiran_Sten2023_nlmixr2lib_ph1&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_ph1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumasiran/Lumasiran_Sten2023_nlmixr2lib_ph1.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # lumasiran
 
@@ -13,9 +14,15 @@ Lumasiran is a small interfering ribonucleic acid drug used to treat primary hyp
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q100692768](https://www.wikidata.org/wiki/Q100692768), [Wikipedia](https://en.wikipedia.org/wiki/Lumasiran?oldid=1328964433) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Start here
+
+> **Sten_2023_nlmixr2lib_healthy** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy volunteers, n = 24. [Run it in the simulator](drugs/drug_lumasiran/Lumasiran_Sten2023_nlmixr2lib_healthy.md?tab=Simulation) · [record](drugs/drug_lumasiran/Lumasiran_Sten2023_nlmixr2lib_healthy.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="321.8" cy="30.0" r="4" fill="#ef6c00"><title>Sten_2023 · CL/F: 23.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="344.9" cy="46.0" r="4" fill="#ef6c00"><title>Sten_2023 · CL/F: 27.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="280.2" cy="30.0" r="4" fill="#ef6c00"><title>Sten_2023 · V1/F: 18.1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="346.0" cy="46.0" r="4" fill="#ef6c00"><title>Sten_2023 · V1/F: 27.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="295.4" cy="30.0" r="4" fill="#2e7d32"><title>Sten_2023 · CL/F: 20 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="321.8" cy="46.0" r="4" fill="#ef6c00"><title>Sten_2023 · CL/F: 23.8 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="329.9" cy="62.0" r="4" fill="#2e7d32"><title>Sten_2023 · CL/F: 25.1 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="344.9" cy="78.0" r="4" fill="#ef6c00"><title>Sten_2023 · CL/F: 27.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="296.5" cy="30.0" r="4" fill="#2e7d32"><title>Sten_2023 · V1/F: 4.06 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="363.4" cy="46.0" r="4" fill="#2e7d32"><title>Sten_2023 · V1/F: 9.79 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="410.1" cy="62.0" r="4" fill="#ef6c00"><title>Sten_2023 · V1/F: 18.1 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="443.0" cy="78.0" r="4" fill="#ef6c00"><title>Sten_2023 · V1/F: 27.9 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -23,8 +30,23 @@ Lumasiran is a small interfering ribonucleic acid drug used to treat primary hyp
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub> | [Sten_2023_model_fitted_to_olpasiran_data_only_estimate_se](drugs/drug_lumasiran/Lumasiran_Sten2023_model_fitted_to_olpasiran_data_only_estim.md) | — | 2-compartment (no model) | 6 | Sten S et al., Plasma Pharmacokinetics of N-Acetylgala…, Clinical pharmacokinetics (2023) | [10.1007/s40262-023-01314-7](https://doi.org/10.1007/s40262-023-01314-7) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span> | [Sten_2023_nlmixr2lib_healthy](drugs/drug_lumasiran/Lumasiran_Sten2023_nlmixr2lib_healthy.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten S et al., Plasma Pharmacokinetics of N-Acetylgala…, Clinical pharmacokinetics (2023) | [10.1007/s40262-023-01314-7](https://doi.org/10.1007/s40262-023-01314-7) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span> | [↳ nlmixr2lib_ph1](drugs/drug_lumasiran/Lumasiran_Sten2023_nlmixr2lib_ph1.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub> | [↳ model_fitted_to_olpasiran_data_only_estimate_se](drugs/drug_lumasiran/Lumasiran_Sten2023_model_fitted_to_olpasiran_data_only_estim.md) | — | 2-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd; periph…</sub> | [↳ model_simultaneously_fitted_to_all_data_estimate_se](drugs/drug_lumasiran/Lumasiran_Sten2023_model_simultaneously_fitted_to_all_data_e.md) | held back | 3-compartment, oral | 6 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lumasiran).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: Hydroxyacid oxidase 1 mRNA (antisense oligonucleotide).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +60,13 @@ Lumasiran is a small interfering ribonucleic acid drug used to treat primary hyp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:51 | 1:34 | 2/0/0 | 0/0/0 | 0/0/0 | 151,840/7,051 | einfracz / qwen3.8-27b | 5 | 0/7 | 5/0 | 0 |
+| 2026-10-07 17:51 | 1:34 | 4/0/0 | 0/0/0 | 0/0/0 | 151,840/7,051 | einfracz / qwen3.8-27b | 5 | 0/7 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 25 matched, 23 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 2  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

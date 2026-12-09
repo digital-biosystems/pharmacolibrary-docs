@@ -14,9 +14,19 @@ Brompheniramine is a first-generation antihistamine of the alkylamine class used
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q2606497](https://www.wikidata.org/wiki/Q2606497), [Wikipedia](https://en.wikipedia.org/wiki/Brompheniramine?oldid=1312520050) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| brompheniramine | parent | 319.239 | C16H19BrN2 | DrugBank | [6834](https://pubchem.ncbi.nlm.nih.gov/compound/6834) | Bjornsson_2023 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_sl1, depot_sl2, depot_q1w1, depo…</sub> | [Bjornsson_2023_nlmixr2lib_buprenorphine](drugs/drug_brompheniramine/Brompheniramine_Bjornsson2023_nlmixr2lib_buprenorphine.md) | — | nonlinear / manual (no model) | 0 | Bjornsson (2023) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -25,6 +35,18 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Shin_2006_I_Ca](drugs/drug_brompheniramine/pd_Shin_2006_I_Ca.md) | I(Ca) ← brompheniramine · direct sigmoid Emax (Hill) effect | — | Shin WH et al., Electrophysiological effects of bromphe…, Pharmacological research (2006) | [10.1016/j.phrs.2006.08.004](https://doi.org/10.1016/j.phrs.2006.08.004) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Shin_2006_I_Na](drugs/drug_brompheniramine/pd_Shin_2006_I_Na.md) | I(Na) ← brompheniramine · direct sigmoid Emax (Hill) effect | — | Shin WH et al., Electrophysiological effects of bromphe…, Pharmacological research (2006) | [10.1016/j.phrs.2006.08.004](https://doi.org/10.1016/j.phrs.2006.08.004) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Shin_2006_I_hERG](drugs/drug_brompheniramine/pd_Shin_2006_I_hERG.md) | I(hERG) ← brompheniramine · direct sigmoid Emax (Hill) effect | — | Shin WH et al., Electrophysiological effects of bromphe…, Pharmacological research (2006) | [10.1016/j.phrs.2006.08.004](https://doi.org/10.1016/j.phrs.2006.08.004) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=brompheniramine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target), HRH1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,13 +60,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:43 | 1:06 | 0/0/0 | 0/3/0 | 0/0/0 | 13,054/1,453 | ollama / qwen3.8:27b-mtp-q8_0 | 0 | 0/0 | 0/0 | 0 |
+| 2026-10-07 22:43 | 1:06 | 1/0/0 | 0/3/0 | 0/0/0 | 13,054/1,453 | ollama / qwen3.8:27b-mtp-q8_0 | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

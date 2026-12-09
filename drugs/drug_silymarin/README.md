@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 16:08 | 8:36 | 0/0/0 | 1/1/0 | 0/0/0 | 324,448/7,890 | ollama / qwen3.8:27b-mtp-q8_0 | 28 | 7/60 | 27/1 | 0 |
+| 2026-12-08 04:46 | 0:01 | 0/0/0 | 1/1/0 | 0/0/0 | 1,285/76 | einfracz / qwen3.8-27b | 28 | 7/60 | 27/1 | 0 |
 
 ## Coverage
 
@@ -47,12 +47,11 @@ _not available_
 
 ## Full-text requests
 
-_19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ashraf_2015.pdf` | Ashraf M et al., RATIONALIZED AND COMPLEMENTARY FINDINGS…, Acta poloniae pharmaceutica (2015) | popPK | 9 |  | [26642669](https://pubmed.ncbi.nlm.nih.gov/26642669) | The study reports pharmacokinetic parameters for silymarin in humans, but the specific numeric values are not present in the provided evidence text. |
-| `Christodoulou_2015.pdf` | Christodoulou E et al., Serum and tissue pharmacokinetics of si…, International journal of ph… (2015) | popPK | 9 | [10.1016/j.ijpharm.2015.07.060](https://doi.org/10.1016/j.ijpharm.2015.07.060) | [26222744](https://pubmed.ncbi.nlm.nih.gov/26222744) | The study reports quantitative PK parameters (2-compartment model, bioavailability) for silibinin (silymarin's main component) in mice, but the specific numeric values are not present in the provided evidence text. |
+| `Locatelli_2009_PAGE.pdf` | I. Locatelli et al., Population Pharmacokinetic Analysis of…, PAGE (2009) | popPK | 10 |  |  | The paper describes a population PK analysis of silymarin components in rats but the evidence only reports relative bioavailability ratios, not the specific numeric parameter values for CL, V, ka, or half-life. |
 | `Hamrouni_2023.pdf` | Hamrouni H et al., Phenolic Profiling, Antioxidant, and An…, Chemistry & biodiversity (2023) | pd | 4 | [10.1002/cbdv.202300265](https://doi.org/10.1002/cbdv.202300265) | [37369625](https://www.ncbi.nlm.nih.gov/pubmed/37369625) | metadata signals extractable PD data (EC50) |
 | `Kazmi_2018.pdf` | Kazmi STB et al., Quercus dilatata Lindl. ex Royle amelio…, Biomedicine & pharmacothera… (2018) | pd | 4 | [10.1016/j.biopha.2018.03.097](https://doi.org/10.1016/j.biopha.2018.03.097) | [29604592](https://www.ncbi.nlm.nih.gov/pubmed/29604592) | metadata signals extractable PD data (IC50) |
 | `Ko_2011.pdf` | Ko HJ et al., Hepatoprotection of Gentiana scabra ext…, Journal of environmental pa… (2011) | pd | 4 | [10.1615/jenvironpatholtoxicoloncol.v30.i3.10](https://doi.org/10.1615/jenvironpatholtoxicoloncol.v30.i3.10) | [22126611](https://www.ncbi.nlm.nih.gov/pubmed/22126611) | metadata signals extractable PD data (IC50) |
@@ -71,7 +70,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Venkataramanan_2000.pdf` | Venkataramanan R et al., Milk thistle, a herbal supplement, decr…, Drug metabolism and disposi… (2000) | pgx | 7 |  | [11038151](https://www.ncbi.nlm.nih.gov/pubmed/11038151) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Yamsani_2014.pdf` | Yamsani SK et al., Effect of silymarin pretreatment on the…, Drug metabolism and drug in… (2014) | pgx | 7 | [10.1515/dmdi-2014-0013](https://doi.org/10.1515/dmdi-2014-0013) | [25029082](https://www.ncbi.nlm.nih.gov/pubmed/25029082) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 
-<sub>queue written 2026-10-04 16:02 UTC</sub>
+<sub>queue written 2026-12-08 04:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -168,6 +167,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Lee_2012 | not_relevant | 2 | 1 | Silymarin is used only as a single-dose positive control (100 μg/ml in vitro, 50 mg/kg in vivo) without a dose-response curve or derived PD parameters. |
 | popPK | Li_2019 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of simvastatin and its metabolite in the presence of silymarin, not the pharmacokinetic parameters of silymarin itself. |
 | PGx | Li_2022 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (silybin inhibiting UGT1A1) affecting SN-38 metabolism, not a pharmacogenomic effect of a gene variant on silymarin's PK/PD. |
+| popPK | Locatelli_2009_PAGE | relevant | 10 | 2 | The paper describes a population PK analysis of silymarin components in rats but the evidence only reports relative bioavailability ratios, not the specific numeric parameter values for CL, V, ka, or half-life. |
 | popPK | Loutfy_2022 | irrelevant | 0 | 0 | The study is an in silico and in vitro investigation of antiviral activity and nanoparticle characterization, containing no pharmacokinetic parameters for silymarin. |
 | popPK | Majnooni_2020 | irrelevant | 0 | 0 | The paper is a review of phytochemicals for lung injury and does not report any quantitative pharmacokinetic parameters for silymarin. |
 | PD | Majnooni_2020 | not_relevant | 0 | 0 | The paper is a narrative review of phytochemical mechanisms and does not report any specific pharmacokinetic or pharmacodynamic data, exposure-response relationships, or numeric PD parameters for silymarin. |

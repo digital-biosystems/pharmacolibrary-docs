@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg oral (J05AG01)",
+ "model_id": "Nevirapine_Frank2008_reference",
+ "molar_masses": {
+  "C_central": 0.26629790000000003
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.0277777777777773e-07,
+  "F": 1.0,
+  "MM": 0.26629790000000003,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00149,
+  "VdpPerKg": 0.0003242857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "k12": 3.388888888888889e-05,
+  "k21": 3.388888888888889e-05,
+  "ka": 0.00125,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4742.007298557149
+ },
+ "reference_peaks": {
+  "C_central": 0.003104117049594055
+ },
+ "stop_time": 950400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

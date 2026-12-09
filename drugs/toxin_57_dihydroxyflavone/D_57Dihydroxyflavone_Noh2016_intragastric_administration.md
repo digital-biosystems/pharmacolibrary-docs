@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0038, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.8, model 3) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0038, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.8, model 3) (+2 more).
 
 <div class="pk-model-meta" hidden drug="5,7-Dihydroxyflavone" model-id="D_57Dihydroxyflavone_Noh2016_intragastric_administration" status="needs_review" stale="false" population="male Sprague-Dawley rats" measured-compound="chrysin" parameterization="mechanistic" topology="retention"></div>
 
@@ -60,11 +60,11 @@ Noh K, Oh do G, Nepal MR, Jeong KS, Choi Y, Kang MJ et al. Pharmacokinetic Inter
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0038, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.8, model 3) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0038, model 0.996); the model does not reproduce the paper's terminal half-life (paper 0.8, model 3) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — 57 dihydroxyflavone: Cmax 365 μg/L, tmax 3.6 hr, AUC∞ 2.7e+03 μg·hr/L, t1/2z 3 hr, CL 5.61 mL/min/kg, V 1.25 L/kg.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -150,7 +150,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 | T3_output_variable |  | pass | retainedFraction (measured=chrysin) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | retention_function: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 0.0038 | 0.9964 | 262.2 | reported 3.8 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | skipped | 0.9 | 0.9964 |  | unresolved concentration unit (exp 'hr', sim 'kg/m3') |

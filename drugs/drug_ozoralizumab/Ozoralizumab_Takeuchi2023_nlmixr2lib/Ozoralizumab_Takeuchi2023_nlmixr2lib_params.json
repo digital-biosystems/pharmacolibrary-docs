@@ -1,0 +1,28 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ozoralizumab_Takeuchi2023_nlmixr2lib",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.2142222222222224e-09,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 7.9542e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 9.527777777777778e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 314812.8738765448
+ },
+ "reference_peaks": {
+  "C_central": 0.01498905491005331
+ },
+ "stop_time": 6652800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

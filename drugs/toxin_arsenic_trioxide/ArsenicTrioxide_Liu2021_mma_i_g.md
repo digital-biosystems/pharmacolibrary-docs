@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The record lacks kinetic parameters, reports dimensionally invalid AUC units, and fails to convert exposure metrics to standard SI units.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Liu2021_mma_i_g" status="rejected" stale="false" population="Rats" measured-compound="Arsenite (AsIII)" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,13 +59,13 @@ Liu W, Wang B, Zhao Y, Wu Z, Dong A, Chen H et al. Pharmacokinetic Characteristi
 
 ### Reviewer guidance
 
-**The record lacks kinetic parameters, reports dimensionally invalid AUC units, and fails to convert exposure metrics to standard SI units.**
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q17 unit ng h−1 ml−1 ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-Only summary statistics like Cmax (6.40 ng mL⁻¹) and AUC0-∞ (36.15 ng h⁻¹ mL⁻¹) are present, with no half-life or clearance. The AUC units were flagged for dimension mismatch, conflicting with expected mass·time·length⁻³. The reported ng h⁻¹ mL⁻¹ unit could not be converted to SI, leaving the parameter without a standardized value. Extracted — Arsenite (AsIII): Cmax 6.4 ng ml−1, tmax 2.6 h, MRT 3.89 h, AUCt 29 ng h−1 ml−1, AUC∞ 36.1 ng h−1 ml−1.
+A reported unit could not be converted (AUCt and AUC∞), so that value has no SI equivalent. None of the extracted parameters is arsenic trioxide's own; they describe Arsenite (AsIII). Extracted — Arsenite (AsIII): Cmax 6.4 ng ml−1, tmax 2.6 h, MRT 3.89 h, AUCt 29 ng h−1 ml−1, AUC∞ 36.1 ng h−1 ml−1.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

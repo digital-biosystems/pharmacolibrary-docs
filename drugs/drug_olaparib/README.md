@@ -98,7 +98,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:38 | 0:19 | 7/2/0 | 10/0/0 | 0/0/0 | 6,258/2,485 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
+| 2026-12-08 06:05 | 0:02 | 7/2/0 | 10/0/0 | 0/0/0 | 3,912/101 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
 
 ## Coverage
 
@@ -113,9 +113,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Li_2017_ACoP_7.pdf` | Jianguo Li et al., Population Pharmacokinetic (PopPK) and… (2017) | popPK | 10 |  |  | The paper describes a population PK model for olaparib, but the specific quantitative parameter values (CL, V, etc.) are not provided in the text, likely residing in the referenced presentation or supplementary material. |
+| `Xu_2018_ACoP.pdf` | Hongmei Xu et al., Population Pharmacokinetic (PK) and Pha… (2018) | popPK | 9 |  |  | The paper describes a population PK model for olaparib, but specific numeric values for clearance, volume, or rate constants are not provided in the text (only AUC and relative changes). |
 
-<sub>queue written 2026-12-08 03:37 UTC</sub>
+<sub>queue written 2026-12-08 06:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -138,6 +138,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper focuses on PBPK modelling of brain distribution for various oncology drugs including olaparib, but does not report pharmacogenomic effects or genotype-specific PK/PD parameters. |
 | popPK | Richardson_2024_PAGE | irrelevant | 3 | 0 | The study is a methodology paper on automating model development; olaparib is used only as a test case with no specific numeric PK parameter values reported in the text. |
 | PGx | Staudinger_2025_PAGE | not_relevant | 5 | 0 | The paper tested ABCB1/ABCG2 genotypes and CYP phenotypes as covariates for olaparib PK but found no significant effects, likely due to the small sample size. |
+| popPK | Xu_2018_ACoP | relevant | 9 | 2 | The paper describes a population PK model for olaparib, but specific numeric values for clearance, volume, or rate constants are not provided in the text (only AUC and relative changes). |
 | popPK | Zhou_2019 | relevant | 10 | 1 | The study reports a population PK model, but the specific numeric parameter values (CL, V, Ka, etc.) are not explicitly listed in the provided abstract text, appearing only as qualitative descriptions or exposure metrics like AUC/Cmax. |
 | popPK | Zhou_2019_2 | irrelevant | 1 | 0 | The study focuses on exposure-response relationships for efficacy and safety, not the quantification of population pharmacokinetic parameters (CL, V, ka, etc.). |
 

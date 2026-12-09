@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Mitotane_Yin2021_nlmixr2lib_nogenotype",
+ "molar_masses": {
+  "C_central": 0.320041
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.511575e-06,
+  "F": 1.0,
+  "MM": 0.320041,
+  "Tlag": 0.0,
+  "VdPerKg": 0.26619428571428566,
+  "VdpPerKg": 0.22142857142857142,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 7.048611111111112e-06,
+  "k21": 7.048611111111112e-06,
+  "ka": 0.00017361111111111112,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 31166.33266533066
+ },
+ "reference_peaks": {
+  "C_central": 5.272855355999634e-06
+ },
+ "stop_time": 15552000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}
