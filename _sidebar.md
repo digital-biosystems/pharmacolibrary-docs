@@ -9,6 +9,7 @@
 - [Ledger](/ledger/)
 - [Conference abstracts](/conferences/)
 - [Curator queue](/review/)
+- [nlmixr2lib models](/nlmixr2lib/)
 - <span class="pk-sb-group">Site</span>
 - [Downloads](/data)
 - [About & citation](/pipeline)
