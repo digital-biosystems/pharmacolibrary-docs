@@ -11,12 +11,36 @@
     "dbs-fmusim": [
       "dbs-shared.js",
       "dbs-fmusim.js"
+    ],
+    "dbs-combosim": [
+      "dbs-shared.js",
+      "dbs-combosim.js"
+    ],
+    "dbs-pksites": [
+      "dbs-shared.js",
+      "dbs-pksites.js"
+    ],
+    "dbs-provenance": [
+      "dbs-shared.js",
+      "dbs-provenance.js"
     ]
   },
   "files": {
+    "dbs-combosim.js": {
+      "sha256": "b7b6b4adba575c54c31c89765cbda7a98882bf28789b8b6f2581ed2c82a47dab",
+      "bytes": 26099
+    },
     "dbs-fmusim.js": {
       "sha256": "5f0f34b6efffaea77037d557dec45a58cace00652ee65d1f3503d79fe5c5dda7",
       "bytes": 44548
+    },
+    "dbs-pksites.js": {
+      "sha256": "7a783957bc9520721f10d946d020f77212304fd8e232a678f8f2a6549329df8f",
+      "bytes": 181665
+    },
+    "dbs-provenance.js": {
+      "sha256": "3212aece6a5312a916cdcd2a54d36de48523dbd1ce67303235e2a6c7cefc8976",
+      "bytes": 27171
     },
     "dbs-shared.js": {
       "sha256": "c20b4eb66febd69a2d7e911483b59a2fca241a2c763e410f65eaaa76d7b6c515",

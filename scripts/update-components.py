@@ -18,6 +18,12 @@ def update(source, tags):
     release = manifest["release"]
     if manifest.get("schema") != 1 or not re.fullmatch(r"[a-f0-9]{16}", release):
         raise ValueError("Unsupported release manifest")
+    # Without an explicit list, pin every entrypoint the release offers: a re-pin that
+    # names only some of them would silently drop the others from the lock file.
+    tags = list(tags) if tags else list(manifest["entrypoints"])
+    missing = [tag for tag in tags if tag not in manifest["entrypoints"]]
+    if missing:
+        raise ValueError(f"Not in release {release}: {', '.join(missing)}")
     entrypoints = {tag: manifest["entrypoints"][tag] for tag in tags}
     names = set(name for files in entrypoints.values() for name in files)
     for name in list(names):
@@ -38,9 +44,14 @@ def update(source, tags):
             shutil.copy2(source / "dist" / name, staging / name)
         shutil.copy2(source / "dist/release.json", staging / "release.json")
         if dest.exists():
+            # Releases are content-addressed: a file already there must match, and a file
+            # the release has but an earlier, narrower pin left out is added.
             for p in staging.iterdir():
-                if not (dest / p.name).exists() or p.read_bytes() != (dest / p.name).read_bytes():
-                    raise ValueError(f"Release directory already exists with different contents: {dest}")
+                if (dest / p.name).exists() and p.read_bytes() != (dest / p.name).read_bytes():
+                    raise ValueError(f"Release directory already exists with different contents: {dest / p.name}")
+            for p in staging.iterdir():
+                if not (dest / p.name).exists():
+                    shutil.copy2(p, dest / p.name)
         else:
             staging.rename(dest)
     lock = {
@@ -68,6 +79,7 @@ def update(source, tags):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("release_checkout", type=Path)
-    parser.add_argument("--components", nargs="+", default=["dbs-fmusim"])
+    parser.add_argument("--components", nargs="+", default=None,
+                        help="entrypoints to pin (default: every entrypoint in the release)")
     args = parser.parse_args()
     update(args.release_checkout, args.components)

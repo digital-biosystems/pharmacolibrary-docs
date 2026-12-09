@@ -138,8 +138,8 @@ python3 scripts/update-components.py ../dbs-components
 python3 scripts/check-site.py
 ```
 
-The importer checks hashes, copies the simulator and its matched shared chunk plus
-license files into `assets/vendor/dbs-components/<release-id>/`, and writes
+The importer checks hashes, copies every component entrypoint of the release (or only
+those named with `--components`) with its matched shared chunk plus license files into `assets/vendor/dbs-components/<release-id>/`, and writes
 `components.lock.json`. Releases are content-addressed; the full manifest records
 source commit, source-file hashes, build inputs and Node version. A locally staged,
 uncommitted release is explicitly marked as such in the lock file. Re-run the importer
