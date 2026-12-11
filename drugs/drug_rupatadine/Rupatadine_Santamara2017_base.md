@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R06A&quot;,&quot;href&quot;:&quot;atc/R06A.md&quot;},{&quot;label&quot;:&quot;rupatadine&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/&quot;},{&quot;label&quot;:&quot;Santamar\u00eda_2017 \u00b7 base&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rupatadine_Santamara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rupatadine_Santamara2017_base&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rupatadine_Santamara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rupatadine_Santamara2017_base&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -45,6 +45,38 @@ Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokin
 | Vp/F (L) | V2/F | 1540 | L |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rupatadine/Rupatadine_Santamara2017_base/Rupatadine_Santamara2017_base_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Santamaria_2017_rupatadine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Santamaria_2017_rupatadine.R) (commit `2a61de6bd8`), imported as [`Rupatadine_Santamara2017_nlmixr2lib`](drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — different typical body weight: the pipeline's model 70 kg, the nlmixr2lib typical subject 38.5 kg (Cmax ratio 1.023, AUC ratio 1.014).  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.001437 | 0.001405 | 1.023 |
+| AUC (mg·h/L) | 0.004412 | 0.004353 | 1.014 |
+
+<sub>Dose 2.5 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 547 L/h | 558 L/h | 0.9803 | ✓ |
+| V1 | 102 L | 108 L | 0.9444 | ✗ |
+| Q | 208 L/h | 209 L/h | 0.9952 | ✓ |
+| V2 | 1540 L | 1430 L | 1.077 | ✗ |
+| ka | 0.53 h–1 | 0.53 1/h | 1 | ✓ |
+| tlag | 0.22 h | 0.22 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Vd | 0.102 | 0.108 | 0.9444 |
+| Vdp | 1.54 | 1.43 | 1.077 |
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -171,11 +203,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_base/Rupatadine_Santamara2017_base_matlab_simbio.zip" download>Rupatadine_Santamara2017_base_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_base/Rupatadine_Santamara2017_base_sbml.zip" download>Rupatadine_Santamara2017_base_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_base/Rupatadine_Santamara2017_base_cellml.zip" download>Rupatadine_Santamara2017_base_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_base/Rupatadine_Santamara2017_base_nlmixr2.zip" download>Rupatadine_Santamara2017_base_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_base/Rupatadine_Santamara2017_base_nlmixr2.zip" download>Rupatadine_Santamara2017_base_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

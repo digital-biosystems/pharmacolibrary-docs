@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Faraj_2022_nlmixr2lib_marzeptacogalfa](drugs/drug_marzeptacog_alfa_activated/MarzeptacogAlfaActivated_Faraj2022_nlmixr2lib_marzeptacogalf.md) | — | nonlinear / manual (no model) | 0 | Faraj (2022) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Faraj_2022_nlmixr2lib_marzeptacogalfa](drugs/drug_marzeptacog_alfa_activated/MarzeptacogAlfaActivated_Faraj2022_nlmixr2lib_marzeptacogalf.md) | — | nonlinear / manual (no model) | 0 | Faraj A et al., Phase III dose selection of marzeptacog…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12872](https://doi.org/10.1002/psp4.12872) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 11 matched, 6 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

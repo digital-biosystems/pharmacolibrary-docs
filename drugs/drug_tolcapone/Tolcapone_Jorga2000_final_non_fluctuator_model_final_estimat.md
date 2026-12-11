@@ -5,9 +5,9 @@
 
 # tolcapone — `Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters in one model only: tlag">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
+> F use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 1.2, model 1.8) (+5 more).
 
 <div class="pk-model-meta" hidden drug="tolcapone" model-id="Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat" status="needs_review" stale="false" population="patients with Parkinson&#39;s disease" measured-compound="tolcapone" parameterization="mechanistic" topology="2C"></div>
 
@@ -47,9 +47,38 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolcapone/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters in one model only: tlag
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Jorga_2000_tolcapone_nonfluctuators`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jorga_2000_tolcapone_nonfluctuators.R) (commit `2a61de6bd8`), imported as [`Tolcapone_Jorga2000_nlmixr2lib_nonfluctuators`](drugs/drug_tolcapone/Tolcapone_Jorga2000_nlmixr2lib_nonfluctuators.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.500, AUC ratio 1.500).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 1.8 | 1.2 | 1.5 |
+| AUC (mg·h/L) | 9.42 | 6.281 | 1.5 |
+
+<sub>Dose 50 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 4.5 l h⁻¹ | 4.5 L/h | 1 | ✓ |
+| V1 | 3.5 l | 3.5 L | 1 | ✓ |
+| Q | 7.7 l h⁻¹ | 7.7 L/h | 1 | ✓ |
+| V2 | 24 l | 24 L | 1 | ✓ |
+| ka | 0.7 h⁻¹ | 0.7 1/h | 1 | ✓ |
+| tlag | 0.4 h | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.917). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters in one model only: tlag">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.917). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +88,9 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
+**F use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 1.2, model 1.8) (+5 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — tolcapone: CL 4.5 l h⁻¹, V1 3.5 l, V2 24 l, Q 7.7 l h⁻¹, kabs 0.7 h⁻¹, tlag 0.4 h.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Extracted — tolcapone: CL 4.5 l h⁻¹, V1 3.5 l, V2 24 l, Q 7.7 l h⁻¹, kabs 0.7 h⁻¹, tlag 0.4 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[θfood].parameter_id`: this record has Q900, the second reading Q87. That field shapes the model, so the record is marked disputed.
 
@@ -149,15 +178,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=tolcapone) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.917 | cross-check contradicted by a second reader: verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters in one model only: tlag |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=tolcapone) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.917 | cross-check contradicted by a second reader: verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 6.281 | 9.42 | 1.5 | this record's Modelica model vs the nlmixr2lib model of the same paper (Jorga_2000_tolcapone_nonfluctuators) solved in rxode2, same dose 50 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 1.2 | 1.8 | 1.5 | this record's Modelica model vs the nlmixr2lib model of the same paper (Jorga_2000_tolcapone_nonfluctuators) solved in rxode2, same dose 50 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -179,11 +211,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tolcapone/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_matlab_simbio.zip" download>Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tolcapone/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_sbml.zip" download>Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tolcapone/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_cellml.zip" download>Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tolcapone/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_nlmixr2.zip" download>Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tolcapone/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat/Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_nlmixr2.zip" download>Tolcapone_Jorga2000_final_non_fluctuator_model_final_estimat_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

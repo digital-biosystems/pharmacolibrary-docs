@@ -45,7 +45,7 @@ _Introductory text not cached; see the linked source._
 
 ## Coverage
 
-- **PubMed hits:** 4 matched, 4 returned
+- **PubMed hits:** 45 matched, 36 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

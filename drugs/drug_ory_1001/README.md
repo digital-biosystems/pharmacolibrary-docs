@@ -20,7 +20,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states roc, lsd1b, grp, prolif, quiesc</sub> | [Bouhaddou_2020_nlmixr2lib_invitro](drugs/drug_ory_1001/Ory1001_Bouhaddou2020_nlmixr2lib_invitro.md) | — | nonlinear / manual (no model) | 0 | Bouhaddou (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states roc, lsd1b, grp, prolif, quiesc</sub> | [Bouhaddou_2020_nlmixr2lib_invitro](drugs/drug_ory_1001/Ory1001_Bouhaddou2020_nlmixr2lib_invitro.md) | — | nonlinear / manual (no model) | 0 | Bouhaddou M et al., Predicting In Vivo Efficacy from In Vit…, Clinical and translational… (2020) | [10.1111/cts.12727](https://doi.org/10.1111/cts.12727) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states lsd1b, grp, prolif, quiesc</sub> | [↳ nlmixr2lib_mouse](drugs/drug_ory_1001/Ory1001_Bouhaddou2020_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 <details class="legend">
@@ -39,7 +39,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 30 matched, 18 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

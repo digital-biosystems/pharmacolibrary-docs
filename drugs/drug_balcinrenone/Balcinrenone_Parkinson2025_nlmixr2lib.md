@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Balcinrenone" model-id="Balcinrenone_Parkinson2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="balcinrenone" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Parkinson_2025)
+Parkinson J, Åstrand M, Melin J, Ericsson H. Population Pharmacokinetic Analysis of Balcinrenone in Healthy Participants and Participants with Heart Failure and Chronic Kidney Disease. Clinical pharmacokinetics (2025).
+  ·  DOI: [10.1007/s40262-025-01572-7](https://doi.org/10.1007/s40262-025-01572-7)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Parkinson_2025_balcinrenone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Parkinson_2025_balcinrenone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 57.68, DOSE_BALCINRENONE_MG = 150, FED = 0, STUDY_BALCINRENONE_PHASE1 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

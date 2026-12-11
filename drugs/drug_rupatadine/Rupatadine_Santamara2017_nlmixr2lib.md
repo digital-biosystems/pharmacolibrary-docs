@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R06A&quot;,&quot;href&quot;:&quot;atc/R06A.md&quot;},{&quot;label&quot;:&quot;rupatadine&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/&quot;},{&quot;label&quot;:&quot;Santamar\u00eda_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rupatadine_Santamara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Rupatadine_Santamara2017_base&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rupatadine_Santamara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Rupatadine_Santamara2017_base&quot;,&quot;label&quot;:&quot;Santamar\u00eda_2017_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rupatadine/Rupatadine_Santamara2017_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # rupatadine — `Rupatadine_Santamara2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="rupatadine" model-id="Rupatadine_Santamara2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="rupatadine" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="rupatadine" model-id="Rupatadine_Santamara2017_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="rupatadine" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokinetic modelling of rupatadine solution in 6-11 year olds and optimisation of the experimental design in younger children. PloS one 12(4):e0176091 (2017).
@@ -63,9 +63,41 @@ Every fixed effect of `Santamaria_2017_rupatadine` as the library estimates it, 
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Rupatadine_Santamara2017_base`](drugs/drug_rupatadine/Rupatadine_Santamara2017_base.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — different typical body weight: the pipeline's model 70 kg, the nlmixr2lib typical subject 38.5 kg (Cmax ratio 1.023, AUC ratio 1.014).  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.001437 | 0.001405 | 1.023 |
+| AUC (mg·h/L) | 0.004412 | 0.004353 | 1.014 |
+
+<sub>Dose 2.5 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 547 L/h | 558 L/h | 0.9803 | ✓ |
+| V1 | 102 L | 108 L | 0.9444 | ✗ |
+| Q | 208 L/h | 209 L/h | 0.9952 | ✓ |
+| V2 | 1540 L | 1430 L | 1.077 | ✗ |
+| ka | 0.53 h–1 | 0.53 1/h | 1 | ✓ |
+| tlag | 0.22 h | 0.22 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Vd | 0.102 | 0.108 | 0.9444 |
+| Vdp | 1.54 | 1.43 | 1.077 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -154,17 +186,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_modelica.zip" download>Rupatadine_Santamara2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_fmi.zip" download>Rupatadine_Santamara2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_matlab.zip" download>Rupatadine_Santamara2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_matlab_simbio.zip" download>Rupatadine_Santamara2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_sbml.zip" download>Rupatadine_Santamara2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_cellml.zip" download>Rupatadine_Santamara2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_nlmixr2.zip" download>Rupatadine_Santamara2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_modelica.zip" download>Rupatadine_Santamara2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_fmi.zip" download>Rupatadine_Santamara2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_matlab.zip" download>Rupatadine_Santamara2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_matlab_simbio.zip" download>Rupatadine_Santamara2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_sbml.zip" download>Rupatadine_Santamara2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_cellml.zip" download>Rupatadine_Santamara2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_nlmixr2.zip" download>Rupatadine_Santamara2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

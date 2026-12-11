@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;indinavir&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/&quot;},{&quot;label&quot;:&quot;Kappelhoff_2005 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Indinavir_Csajka2004_nlmixr2lib&quot;,&quot;label&quot;:&quot;Csajka_2004_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Csajka2004_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Dubois2008_reference&quot;,&quot;label&quot;:&quot;Dubois_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Dubois2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Kappelhoff2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kappelhoff_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Indinavir_Brendel2003_reference&quot;,&quot;label&quot;:&quot;Brendel_2003_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Brendel2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Cressey2011_reference&quot;,&quot;label&quot;:&quot;Cressey_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Cressey2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Csajka2004_reference&quot;,&quot;label&quot;:&quot;Csajka_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Csajka2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Kappelhoff2005_reference&quot;,&quot;label&quot;:&quot;Kappelhoff_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Indinavir_Csajka2004_nlmixr2lib&quot;,&quot;label&quot;:&quot;Csajka_2004_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Csajka2004_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Dubois2008_reference&quot;,&quot;label&quot;:&quot;Dubois_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Dubois2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Kappelhoff2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kappelhoff_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Indinavir_Brendel2003_reference&quot;,&quot;label&quot;:&quot;Brendel_2003_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Brendel2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Cressey2011_reference&quot;,&quot;label&quot;:&quot;Cressey_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Cressey2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Csajka2004_reference&quot;,&quot;label&quot;:&quot;Csajka_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Csajka2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Indinavir_Kappelhoff2005_reference&quot;,&quot;label&quot;:&quot;Kappelhoff_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # indinavir — `Indinavir_Kappelhoff2005_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="indinavir" model-id="Indinavir_Kappelhoff2005_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="indinavir" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="indinavir" model-id="Indinavir_Kappelhoff2005_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="indinavir" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Kappelhoff BS, Huitema AD, Sankatsing SU, Meenhorst PL, Van Gorp EC, Mulder JW et al. Population pharmacokinetics of indinavir alone and in combination with ritonavir in HIV-1-infected patients. British journal of clinical pharmacology 60(3):276–286 (2005).
@@ -62,9 +62,43 @@ Every fixed effect of `Kappelhoff_2005_indinavir` as the library estimates it, u
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Indinavir_Kappelhoff2005_reference`](drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.872, AUC ratio 3.913).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 16.62 | 19.06 | 0.8721 |
+| AUC (mg·h/L) | 200.7 | 51.3 | 3.913 |
+
+<sub>Dose 2400 mg, over 36 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 10.5 l h -1 | 46.8 L/h | 0.2244 | ✗ |
+| V1 | 96.6 l | 82.3 L | 1.174 | ✗ |
+| ka | 0.871 h -1 | 2.62 1/h | 0.3324 | ✗ |
+| tlag | 0.485 h | — | — | pipeline only |
+| F | — | 1 | — | default on the other side |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 2.917e-06 | 1.3e-05 | 0.2244 |
+| F | 0.9 | 1 | 0.9 |
+| Tlag | 1746 | 0 | — |
+| Vd | 0.0966 | 0.0823 | 1.174 |
+| ka | 0.0002419 | 0.0007278 | 0.3324 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -146,17 +180,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_modelica.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_fmi.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_matlab.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_matlab_simbio.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_sbml.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_cellml.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_nlmixr2.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_modelica.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_fmi.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_matlab.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_matlab_simbio.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_sbml.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_cellml.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_nlmixr2lib/Indinavir_Kappelhoff2005_nlmixr2lib_nlmixr2.zip" download>Indinavir_Kappelhoff2005_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

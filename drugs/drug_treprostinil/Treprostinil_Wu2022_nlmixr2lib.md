@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;treprostinil&quot;,&quot;href&quot;:&quot;drugs/drug_treprostinil/&quot;},{&quot;label&quot;:&quot;Wu_2022 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Treprostinil_Wu2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Treprostinil_Wu2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # treprostinil — `Treprostinil_Wu2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="treprostinil" model-id="Treprostinil_Wu2022_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="treprostinil" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="treprostinil" model-id="Treprostinil_Wu2022_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="treprostinil" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Wu S, Hoang HB, Yang JZ, Papamatheakis DG, Poch DS, Alotaibi M et al. Drug-Drug Interactions in the Management of Patients With Pulmonary Arterial Hypertension. Chest 162(6):1360–1372 (2022).
@@ -53,7 +53,7 @@ Every fixed effect of `Wu_2022_treprostinil` as the library estimates it, under 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -127,17 +127,18 @@ Every fixed effect of `Wu_2022_treprostinil` as the library estimates it, under 
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_modelica.zip" download>Treprostinil_Wu2022_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_fmi.zip" download>Treprostinil_Wu2022_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_matlab.zip" download>Treprostinil_Wu2022_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_matlab_simbio.zip" download>Treprostinil_Wu2022_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_sbml.zip" download>Treprostinil_Wu2022_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_cellml.zip" download>Treprostinil_Wu2022_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_nlmixr2.zip" download>Treprostinil_Wu2022_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_modelica.zip" download>Treprostinil_Wu2022_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_fmi.zip" download>Treprostinil_Wu2022_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_matlab.zip" download>Treprostinil_Wu2022_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_matlab_simbio.zip" download>Treprostinil_Wu2022_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_sbml.zip" download>Treprostinil_Wu2022_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_cellml.zip" download>Treprostinil_Wu2022_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_nlmixr2.zip" download>Treprostinil_Wu2022_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

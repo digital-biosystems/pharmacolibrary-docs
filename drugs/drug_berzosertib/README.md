@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;berzosertib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Berzosertib_Terranova2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Terranova_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Berzosertib_Terranova2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Terranova_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # berzosertib
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Terranova_2021_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Advanced solid tumors (and DDR-defective lymphoma in Study 002 Part C): NSCLC 20.0%, CRC 18.3%, TNBC 13.8%, SCLC 6.7%, mesothelioma 5.0%, non-TNBC breast 4.6%, ovarian 3.8%, prostate 2.9%, head and neck 0.4%, other 24.6%., n = 240. [Run it in the simulator](drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md)
+> **Terranova_2021_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Advanced solid tumors (and DDR-defective lymphoma in Study 002 Part C): NSCLC 20.0%, CRC 18.3%, TNBC 13.8%, SCLC 6.7%, mesothelioma 5.0%, non-TNBC breast 4.6%, ovarian 3.8%, prostate 2.9%, head and neck 0.4%, other 24.6%., n = 240. [Run it in the simulator](drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Terranova_2021_nlmixr2lib](drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Terranova N et al., Population pharmacokinetics of ATR inhi…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04184-z](https://doi.org/10.1007/s00280-020-04184-z) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Terranova_2021_nlmixr2lib](drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Terranova N et al., Population pharmacokinetics of ATR inhi…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04184-z](https://doi.org/10.1007/s00280-020-04184-z) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states parasites</sub> | [Redhi_2026_nlmixr2lib_human](drugs/drug_berzosertib/Berzosertib_Redhi2026_nlmixr2lib_human.md) | — | nonlinear / manual (no model) | 0 | Redhi (2026) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states parasites</sub> | [↳ nlmixr2lib_mouse](drugs/drug_berzosertib/Berzosertib_Redhi2026_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
@@ -62,7 +62,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 10 matched, 7 returned
+- **PubMed hits:** 13 matched, 10 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

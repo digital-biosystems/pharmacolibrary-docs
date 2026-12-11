@@ -5,9 +5,9 @@
 
 # furosemide — `Furosemide_Hornik2025_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: simulations differ by 6.3% (Cmax ratio 0.938, AUC ratio 0.937) · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).
+> F use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement note (+2 more).
 
 <div class="pk-model-meta" hidden drug="furosemide" model-id="Furosemide_Hornik2025_reference" status="needs_review" stale="false" population="adults with heart failure" measured-compound="furosemide" parameterization="mechanistic" topology="2C"></div>
 
@@ -48,11 +48,36 @@ Hornik CP, Foote HP, Kendig E, Mohr J. An Adult Population Pharmacokinetic Model
 
 ## Caveats
 
+- simulations differ by 6.3% (Cmax ratio 0.938, AUC ratio 0.937)
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Hornik_2025_furosemide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hornik_2025_furosemide.R) (commit `2a61de6bd8`), imported as [`Furosemide_Hornik2025_nlmixr2lib`](drugs/drug_furosemide/Furosemide_Hornik2025_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Close** — simulations differ by 6.3% (Cmax ratio 0.938, AUC ratio 0.937).  
+_Cmax or AUC differs by 2–10 %. A note on the record; the status is not changed by it._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 2.077 | 2.216 | 0.9376 |
+| AUC (mg·h/L) | 5.529 | 5.899 | 0.9373 |
+
+<sub>Dose 40 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 6.51 L/h | 6.51 L/h | 1 | ✓ |
+| V1 | 5.37 L | 5.37 L | 1 | ✓ |
+| Q | 3.74 L/h | 3.74 L/h | 1 | ✓ |
+| V2 | 5.95 L | 5.95 L | 1 | ✓ |
+| ka | 1.30 h–1 | 1.3 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.882). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: simulations differ by 6.3% (Cmax ratio 0.938, AUC ratio 0.937) · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.882). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,9 +87,9 @@ Hornik CP, Foote HP, Kendig E, Mohr J. An Adult Population Pharmacokinetic Model
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).**
+**F use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement note (+2 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — furosemide: kabs 1.3 h–1, CL 6.51 L/h, V1 5.37 L, Q 3.74 L/h, V2 5.95 L.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. The check could not compute a comparison, so this is inconclusive rather than a demonstrated error. Extracted — furosemide: kabs 1.3 h–1, CL 6.51 L/h, V1 5.37 L, Q 3.74 L/h, V2 5.95 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of egfr_on_cl: this record has 0.74, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -169,6 +194,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | simulations differ by 6.3% (Cmax ratio 0.938, AUC ratio 0.937) |
 | T3_output_variable |  | pass | C_central (measured=furosemide) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
@@ -202,11 +228,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_furosemide/Furosemide_Hornik2025_reference/Furosemide_Hornik2025_reference_matlab_simbio.zip" download>Furosemide_Hornik2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Hornik2025_reference/Furosemide_Hornik2025_reference_sbml.zip" download>Furosemide_Hornik2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Hornik2025_reference/Furosemide_Hornik2025_reference_cellml.zip" download>Furosemide_Hornik2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_furosemide/Furosemide_Hornik2025_reference/Furosemide_Hornik2025_reference_nlmixr2.zip" download>Furosemide_Hornik2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_furosemide/Furosemide_Hornik2025_reference/Furosemide_Hornik2025_reference_nlmixr2.zip" download>Furosemide_Hornik2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

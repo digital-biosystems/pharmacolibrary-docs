@@ -4,9 +4,9 @@
 
 # mab — `Mab_Betts2018_nlmixr2lib_combined`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_combined" status="accepted_with_caveats" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_combined" status="simulated" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Betts_2018)
@@ -60,7 +60,7 @@ Every fixed effect of `Betts_2018_mAb_combined` as the library estimates it, und
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

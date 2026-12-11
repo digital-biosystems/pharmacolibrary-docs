@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="SN-38" model-id="Sn38_Sathe2024_nlmixr2lib_sacituzumab" status="needs_review" stale="false" population="" measured-compound="sn-38" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Sathe_2024)
+Sathe AG, Singh I, Singh P, Diderichsen PM, Wang X, Chang P et al. Population Pharmacokinetics of Sacituzumab Govitecan in Patients with Metastatic Triple-Negative Breast Cancer and Other Solid Tumors. Clinical pharmacokinetics (2024).
+  ·  DOI: [10.1007/s40262-024-01366-3](https://doi.org/10.1007/s40262-024-01366-3)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sathe_2024_sacituzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sathe_2024_sacituzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38, SEXF = 0, TUMTP_OTHER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

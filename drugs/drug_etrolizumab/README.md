@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 8 matched, 7 returned
+- **PubMed hits:** 13 matched, 12 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 8  ·  extracted 0  ·  needs review 8  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

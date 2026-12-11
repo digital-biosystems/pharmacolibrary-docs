@@ -5,7 +5,7 @@
 
 # atezolizumab — `Atezolizumab_Shemesh2019_pediatric_young_adult_model`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--green" title="The nlmixr2lib model of the same paper gives the same curve and parameters">nlmixr2lib agrees</span>
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.27, model 0.019); the covariate scenarios were not simulated (+1 more).
 
@@ -52,6 +52,29 @@ Shemesh CS, Chanu P, Jamsen K, Wada R, Rossato G, Donaldson F et al. Population 
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Shemesh_2019_atezolizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shemesh_2019_atezolizumab.R) (commit `2a61de6bd8`), imported as [`Atezolizumab_Shemesh2019_nlmixr2lib`](drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Agrees** — simulations agree (Cmax ratio 1.000, AUC ratio 1.000); 4 shared parameter(s) agree.  
+_Cmax and AUC within 2 % of the nlmixr2lib model's solve, the same template, and every parameter both carry within 5 %. The reviewer counts this as a replication: the record can be "Reproduces"._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 18.96 | 18.96 | 1 |
+| AUC (mg·h/L) | 5678 | 5679 | 0.9999 |
+
+<sub>Dose 57.1 mg, over 1176 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.217 L/day | 0.00904167 L/h | 1 | ✓ |
+| V1 | 3.01 L | 3.01 L | 1 | ✓ |
+| Q | 0.183 L/day | 0.007625 L/h | 1 | ✓ |
+| V2 | 1.36 L | 1.36 L | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -162,6 +185,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | pass |  |  |  | 4 of 4 shared parameters agree with the nlmixr2lib model |
 | T3_output_variable |  | pass | C_central (measured=atezolizumab) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
@@ -191,6 +215,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T1_cmin_ss | reference | skipped | 171 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 164 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 88.1 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_nlmixr2lib_agreement_auc | reference | pass | 5679 | 5678 | 0.9999 | this record's Modelica model vs the nlmixr2lib model of the same paper (Shemesh_2019_atezolizumab) solved in rxode2, same dose 57.1 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | pass | 18.96 | 18.96 | 1 | this record's Modelica model vs the nlmixr2lib model of the same paper (Shemesh_2019_atezolizumab) solved in rxode2, same dose 57.1 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -212,11 +238,11 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_pediatric_young_adult_model/Atezolizumab_Shemesh2019_pediatric_young_adult_model_matlab_simbio.zip" download>Atezolizumab_Shemesh2019_pediatric_young_adult_model_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_pediatric_young_adult_model/Atezolizumab_Shemesh2019_pediatric_young_adult_model_sbml.zip" download>Atezolizumab_Shemesh2019_pediatric_young_adult_model_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_pediatric_young_adult_model/Atezolizumab_Shemesh2019_pediatric_young_adult_model_cellml.zip" download>Atezolizumab_Shemesh2019_pediatric_young_adult_model_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_pediatric_young_adult_model/Atezolizumab_Shemesh2019_pediatric_young_adult_model_nlmixr2.zip" download>Atezolizumab_Shemesh2019_pediatric_young_adult_model_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_pediatric_young_adult_model/Atezolizumab_Shemesh2019_pediatric_young_adult_model_nlmixr2.zip" download>Atezolizumab_Shemesh2019_pediatric_young_adult_model_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

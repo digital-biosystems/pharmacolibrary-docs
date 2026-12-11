@@ -1,0 +1,38 @@
+{
+ "dose_source": "paper",
+ "model_id": "Ceftolozane_Cojutti2025_value",
+ "molar_masses": {
+  "central.C": 0.66669
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  900.0,
+  1500.0,
+  2000.0,
+  3000.0,
+  6000.0
+ ],
+ "parameters": {
+  "Cl": 8.555555555555556e-07,
+  "F": 1.0,
+  "MM": 0.66669,
+  "VdPerKg": 0.00045857142857142863,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0009,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662114
+ },
+ "reference_peaks": {
+  "central.C": 0.02781439076132916
+ },
+ "stop_time": 133200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

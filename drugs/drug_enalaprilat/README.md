@@ -30,7 +30,7 @@ Enalaprilat is poorly orally available and is therefore only available as an int
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Steichert_2025_nlmixr2lib_angiotensin_adult](drugs/drug_enalaprilat/Enalaprilat_Steichert2025_nlmixr2lib_angiotensin_adult.md) | — | nonlinear / manual (no model) | 0 | Steichert M et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01520-5](https://doi.org/10.1007/s40262-025-01520-5) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Steichert_2025_nlmixr2lib_angiotensin_adult](drugs/drug_enalaprilat/Enalaprilat_Steichert2025_nlmixr2lib_angiotensin_adult.md) | — | nonlinear / manual (no model) | 0 | Steichert (2025) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_angiotensin_pediatric](drugs/drug_enalaprilat/Enalaprilat_Steichert2025_nlmixr2lib_angiotensin_pediatric.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## ADME sites
@@ -60,7 +60,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 48 matched, 10 returned
+- **PubMed hits:** 72 matched, 34 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

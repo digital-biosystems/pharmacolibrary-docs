@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Berges_2015_nlmixr2lib](drugs/drug_ozanezumab/Ozanezumab_Berges2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Berges (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Berges_2015_nlmixr2lib](drugs/drug_ozanezumab/Ozanezumab_Berges2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Berges A et al., Ozanezumab dose selection for amyotroph…, PloS one (2015) | [10.1371/journal.pone.0117355](https://doi.org/10.1371/journal.pone.0117355) |
 
 ## Pharmacodynamics (PD)
 
@@ -41,7 +41,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

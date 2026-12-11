@@ -28,7 +28,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cage6, cage10</sub> | [Munn_2024_nlmixr2lib_moxidectincorrected](drugs/drug_carprofen/Carprofen_Munn2024_nlmixr2lib_moxidectincorrected.md) | — | nonlinear / manual (no model) | 0 | Munn (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cage6, cage10</sub> | [Munn_2024_nlmixr2lib_moxidectincorrected](drugs/drug_carprofen/Carprofen_Munn2024_nlmixr2lib_moxidectincorrected.md) | — | nonlinear / manual (no model) | 0 | Munn R et al., Moxidectin is a candidate for use as an…, Frontiers in veterinary sci… (2024) | [10.3389/fvets.2024.1332974](https://doi.org/10.3389/fvets.2024.1332974) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cage6, cage10</sub> | [↳ nlmixr2lib_raw](drugs/drug_carprofen/Carprofen_Munn2024_nlmixr2lib_raw.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## ADME sites
@@ -58,7 +58,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 37 matched, 10 returned
+- **PubMed hits:** 61 matched, 34 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

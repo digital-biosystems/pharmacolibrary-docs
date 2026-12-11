@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="carprofen" model-id="Carprofen_Munn2024_nlmixr2lib_moxidectincorrected" status="needs_review" stale="false" population="" measured-compound="carprofen" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Munn_2024)
+Munn R, Whittem T. Moxidectin is a candidate for use as an in vivo internal standard in pharmacokinetic studies, as demonstrated with use in simultaneous tissue cage and ultrafiltration fluid collection. Frontiers in veterinary science (2024).
+  ·  DOI: [10.3389/fvets.2024.1332974](https://doi.org/10.3389/fvets.2024.1332974)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Munn_2024_carprofen_moxidectinCorrected`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Munn_2024_carprofen_moxidectinCorrected.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

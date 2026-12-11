@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_ecf, brain_cell_…</sub> | [Saleh_2023_nlmixr2lib_mouse_pbpk](drugs/drug_prexasertib/Prexasertib_Saleh2023_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 | Saleh (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_ecf, brain_cell_…</sub> | [Saleh_2023_nlmixr2lib_mouse_pbpk](drugs/drug_prexasertib/Prexasertib_Saleh2023_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 | Saleh MAA et al., Using the LeiCNS-PK3.0 Physiologically-…, Pharmaceutical research (2023) | [10.1007/s11095-023-03554-5](https://doi.org/10.1007/s11095-023-03554-5) |
 
 ## ADME sites
 
@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 17 matched, 15 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

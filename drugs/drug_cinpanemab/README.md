@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states csf</sub> | [Kuchimanchi_2020_nlmixr2lib](drugs/drug_cinpanemab/Cinpanemab_Kuchimanchi2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kuchimanchi (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states csf</sub> | [Kuchimanchi_2020_nlmixr2lib](drugs/drug_cinpanemab/Cinpanemab_Kuchimanchi2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kuchimanchi M et al., Phase II Dose Selection for Alpha Synuc…, CPT: pharmacometrics & syst… (2020) | [10.1002/psp4.12538](https://doi.org/10.1002/psp4.12538) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 1 matched, 1 returned
+- **PubMed hits:** 2 matched, 2 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

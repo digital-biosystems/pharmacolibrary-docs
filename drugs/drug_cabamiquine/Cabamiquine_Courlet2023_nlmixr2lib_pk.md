@@ -11,7 +11,7 @@
 <div class="pk-model-meta" hidden drug="Cabamiquine" model-id="Cabamiquine_Courlet2023_nlmixr2lib_pk" status="needs_review" stale="false" population="" measured-compound="cabamiquine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-Courlet P, Wilkins JJ, Oeuvray C, Gao W, Khandelwal A. Semi-mechanistic population pharmacokinetic/pharmacodynamic modeling of a. Antimicrobial agents and chemotherapy (2023).
+Courlet P, Wilkins JJ, Oeuvray C, Gao W, Khandelwal A. Semi-mechanistic population pharmacokinetic/pharmacodynamic modeling of a Plasmodium elongation factor 2 inhibitor cabamiquine for prevention and cure of malaria. Antimicrobial agents and chemotherapy (2023).
   ·  DOI: [10.1128/aac.00891-23](https://doi.org/10.1128/aac.00891-23)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Courlet_2023_cabamiquine_pk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Courlet_2023_cabamiquine_pk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_CABAMIQUINE_MG = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)

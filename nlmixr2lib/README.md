@@ -2,18 +2,18 @@
 
 # nlmixr2lib models
 
-5,122 popPK records of 1,269 drugs are imported from [nlmixr2lib](https://github.com/nlmixr2/nlmixr2lib), a library of published population models (commit `2a61de6bd837`). Each record takes its parameter values from the library's model of the paper, not from this pipeline's reading of the paper. The model code itself is not copied (GPL-2.0-or-later). Where the model fits a Modelica template, the engineer builds it (1,280 records), and the reviewer compares the simulation with the library's own solve.
+5,122 popPK records of 1,269 drugs are imported from [nlmixr2lib](https://github.com/nlmixr2/nlmixr2lib), a library of published population models (commit `2a61de6bd837`). Each record takes its parameter values from the library's model of the paper, not from this pipeline's reading of the paper. The model code itself is not copied (GPL-2.0-or-later). Where the model fits a Modelica template, the engineer builds it (1,291 records), and the reviewer compares the simulation with the library's own solve. That match shows the translation is faithful; it is not evidence the values are right, so an imported record is at most Simulated unless it also reproduces a value the paper reported. Records this pipeline extracted from the same papers are [compared with these models](/nlmixr2lib/agreement).
 
 | Reviewer verdict | Records | Page(s) |
 |---|---|---|
-| Reproduces the nlmixr2lib model | 139 | [curated_candidate](/nlmixr2lib/curated_candidate) |
-| Reproduces it, with caveats | 1,012 | [1](/nlmixr2lib/accepted_with_caveats-1), [2](/nlmixr2lib/accepted_with_caveats-2), [3](/nlmixr2lib/accepted_with_caveats-3) |
-| Simulated | 33 | [simulated](/nlmixr2lib/simulated) |
-| Needs review | 3,876 | [1](/nlmixr2lib/needs_review-1), [2](/nlmixr2lib/needs_review-2), [3](/nlmixr2lib/needs_review-3), [4](/nlmixr2lib/needs_review-4), [5](/nlmixr2lib/needs_review-5), [6](/nlmixr2lib/needs_review-6), [7](/nlmixr2lib/needs_review-7), [8](/nlmixr2lib/needs_review-8) |
+| Reproduces the paper | 2 | [curated_candidate](/nlmixr2lib/curated_candidate) |
+| Reproduces the paper, with caveats | 16 | [accepted_with_caveats](/nlmixr2lib/accepted_with_caveats) |
+| Simulated | 1,172 | [1](/nlmixr2lib/simulated-1), [2](/nlmixr2lib/simulated-2), [3](/nlmixr2lib/simulated-3) |
+| Needs review | 3,870 | [1](/nlmixr2lib/needs_review-1), [2](/nlmixr2lib/needs_review-2), [3](/nlmixr2lib/needs_review-3), [4](/nlmixr2lib/needs_review-4), [5](/nlmixr2lib/needs_review-5), [6](/nlmixr2lib/needs_review-6), [7](/nlmixr2lib/needs_review-7), [8](/nlmixr2lib/needs_review-8) |
 | Rejected | 35 | [rejected](/nlmixr2lib/rejected) |
 | Not modelled | 27 | [not_modelled](/nlmixr2lib/not_modelled) |
 
-Modelica model: 1,280 built, 0 quarantined, 3,842 none.
+Modelica model: 1,291 built, 0 quarantined, 3,831 none.
 
 ## Why a model is not built
 
@@ -37,5 +37,9 @@ Reasons from the latest import (2026-12-08). A record can have more than one.
 | no reference value for covariates LVEDV_BL, LVESV_BL, HR_BL | 19 |
 | no reference value for covariates POD | 19 |
 | 788 other reasons | 1,333 |
+
+## Compared with this pipeline's extraction
+
+Where this pipeline also extracted the paper, its model is compared with the nlmixr2lib model: [agreement by pair](/nlmixr2lib/agreement).
 
 <p class="pnote"><a href="nlmixr2lib/records.csv" download>All records as CSV</a> (drug, record, model id, nlmixr2lib model and file, DOI, verdict, Modelica, page).</p>

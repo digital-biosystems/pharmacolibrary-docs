@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Ontamalimab" model-id="Ontamalimab_Wang2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ontamalimab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Wang_2020)
+Wang Y, Marier JF, Lavigne J, Kassir N, Martin P. Population Pharmacokinetics and Pharmacodynamics of Ontamalimab (SHP647), a Fully Human Monoclonal Antibody Against Mucosal Addressin Cell Adhesion Molecule-1 (MAdCAM-1), in Patients With Ulcerative Colitis or Crohn's Disease. Journal of clinical pharmacology (2020).
+  ·  DOI: [10.1002/jcph.1590](https://doi.org/10.1002/jcph.1590)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2020_ontamalimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2020_ontamalimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 39, CRP = 0.837, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

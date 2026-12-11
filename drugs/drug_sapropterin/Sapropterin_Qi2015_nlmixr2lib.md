@@ -61,6 +61,22 @@ Every fixed effect of `Qi_2014_sapropterin` as the library estimates it, under t
 | `lvc` | 3010 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Sapropterin_Qi2015_reference`](drugs/drug_sapropterin/Sapropterin_Qi2015_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 2710 L/h | 8.7797 L/h | 308.7 | ✗ |
+| V1 | 3010 L | 9.75163 L | 308.7 | ✗ |
+| ka | — | 0.235 1/h | — | nlmixr2lib only |
+| tlag | 0.321 h | 0.321 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

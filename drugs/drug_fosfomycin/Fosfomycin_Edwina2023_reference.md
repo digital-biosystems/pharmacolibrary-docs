@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01X&quot;,&quot;href&quot;:&quot;atc/J01X.md&quot;},{&quot;label&quot;:&quot;fosfomycin&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/&quot;},{&quot;label&quot;:&quot;Edwina_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fosfomycin_Cojutti2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cojutti_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_Cojutti2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosfomycin_Isla2024_nlmixr2lib_fosfomycincalcium&quot;,&quot;label&quot;:&quot;Isla_2024_nlmixr2lib_fosfomycincalcium&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_Isla2024_nlmixr2lib_fosfomycincalcium.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;OrtizZacarias_2018_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fosfomycin_Cojutti2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cojutti_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_Cojutti2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosfomycin_Isla2024_nlmixr2lib_fosfomycincalcium&quot;,&quot;label&quot;:&quot;Isla_2024_nlmixr2lib_fosfomycincalcium&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_Isla2024_nlmixr2lib_fosfomycincalcium.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;OrtizZacarias_2018_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -41,6 +41,22 @@ Edwina AE, Koch BCP, Muller AE, Al Jalali V, Matzneller P, Zeitlinger M et al. P
 | Vp (L) | V2 | 9.74 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosfomycin/Fosfomycin_Edwina2023_reference/Fosfomycin_Edwina2023_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Edwina_2023_fosfomycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Edwina_2023_fosfomycin.R) (commit `2a61de6bd8`), imported as [`Fosfomycin_Edwina2023_nlmixr2lib`](drugs/drug_fosfomycin/Fosfomycin_Edwina2023_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the import kept no rxode2 curve for this nlmixr2lib model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| V1 | 10.2 L | — | — | pipeline only |
+| Q | 11.8 L/h | — | — | pipeline only |
+| V2 | 9.74 L | — | — | pipeline only |
+| kel | 0.774 1/h | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

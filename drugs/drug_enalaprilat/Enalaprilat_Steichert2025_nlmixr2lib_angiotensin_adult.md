@@ -11,8 +11,7 @@
 <div class="pk-model-meta" hidden drug="Enalaprilat" model-id="Enalaprilat_Steichert2025_nlmixr2lib_angiotensin_adult" status="needs_review" stale="false" population="" measured-compound="enalaprilat" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-Steichert M, Cawello W, Laeer S. Population Pharmacokinetic Analysis of Enalapril and Enalaprilat in Newly Treated Children with Heart Failure: Implications for Safe Dosing of Enalapril (LENA Studies). Clinical pharmacokinetics (2025).
-  ·  DOI: [10.1007/s40262-025-01520-5](https://doi.org/10.1007/s40262-025-01520-5)
+not matched (stem Steichert_2025)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Steichert_2025_enalaprilat_angiotensin_adult`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Steichert_2025_enalaprilat_angiotensin_adult.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

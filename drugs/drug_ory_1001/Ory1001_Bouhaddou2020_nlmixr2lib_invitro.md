@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="ORY-1001" model-id="Ory1001_Bouhaddou2020_nlmixr2lib_invitro" status="needs_review" stale="false" population="" measured-compound="ory-1001" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Bouhaddou_2020)
+Bouhaddou M, Yu LJ, Lunardi S, Stamatelos SK, Mack F, Gallo JM et al. Predicting In Vivo Efficacy from In Vitro Data: Quantitative Systems Pharmacology Modeling for an Epigenetic Modifier Drug in Cancer. Clinical and translational science (2020).
+  ·  DOI: [10.1111/cts.12727](https://doi.org/10.1111/cts.12727)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bouhaddou_2020_iadademstat_invitro`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bouhaddou_2020_iadademstat_invitro.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Camptothecin" model-id="Camptothecin_Schmidt2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="camptothecin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Schmidt_2020)
+Schmidt KT, Huitema ADR, Dorlo TPC, Peer CJ, Cordes LM, Sciuto L et al. Population pharmacokinetic analysis of nanoparticle-bound and free camptothecin after administration of NLG207 in adults with advanced solid tumors. Cancer chemotherapy and pharmacology (2020).
+  ·  DOI: [10.1007/s00280-020-04134-9](https://doi.org/10.1007/s00280-020-04134-9)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schmidt_2020_camptothecin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schmidt_2020_camptothecin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

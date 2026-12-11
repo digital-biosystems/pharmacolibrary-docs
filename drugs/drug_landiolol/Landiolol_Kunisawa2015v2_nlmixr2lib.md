@@ -61,6 +61,30 @@ Every fixed effect of `Kunisawa_2015_landiolol` as the library estimates it, und
 | `lvp` | 3.808 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Landiolol_Kunisawa2015v2_reference`](drugs/drug_landiolol/Landiolol_Kunisawa2015v2_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.807, AUC ratio 0.832).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.3444 | 0.4266 | 0.8072 |
+| AUC (mg·h/L) | 0.06522 | 0.0784 | 0.8319 |
+
+<sub>Dose 10 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 36.6 ml/min/kg | 128.94 L/h | 1.192 | ✗ |
+| V1 | 101 ml/kg | 4.55 L | 1.554 | ✗ |
+| Q | 16.1 ml/min/kg | 202.86 L/h | 0.3333 | ✗ |
+| V2 | 55.6 ml/kg | 3.808 L | 1.022 | ✓ |
+| tlag | 0.820 min | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

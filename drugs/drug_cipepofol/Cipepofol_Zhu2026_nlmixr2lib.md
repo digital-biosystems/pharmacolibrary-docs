@@ -11,8 +11,7 @@
 <div class="pk-model-meta" hidden drug="Cipepofol" model-id="Cipepofol_Zhu2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="cipepofol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-Zhu J, He J, Zhong B, Cao Y, Zhang X, Xu B. From pharmacokinetics to precision dosing: optimizing continuous infusion regimens of ciprofol for elderly patients. Frontiers in pharmacology (2026).
-  ·  DOI: [10.3389/fphar.2026.1764590](https://doi.org/10.3389/fphar.2026.1764590)
+not matched (stem Zhu_2026)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2026_ciprofol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2026_ciprofol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 72.5, WT = 66, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

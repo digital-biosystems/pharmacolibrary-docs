@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;eptinezumab&quot;,&quot;href&quot;:&quot;drugs/drug_eptinezumab/&quot;},{&quot;label&quot;:&quot;Baker_2020 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eptinezumab_Baker2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Baker_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Eptinezumab_Baker2020_reference&quot;,&quot;label&quot;:&quot;Baker_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eptinezumab/Eptinezumab_Baker2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eptinezumab_Baker2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Baker_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Eptinezumab_Baker2020_reference&quot;,&quot;label&quot;:&quot;Baker_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eptinezumab/Eptinezumab_Baker2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # eptinezumab — `Eptinezumab_Baker2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="eptinezumab" model-id="Eptinezumab_Baker2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="eptinezumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="eptinezumab" model-id="Eptinezumab_Baker2020_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="eptinezumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Baker B, Schaeffler B, Beliveau M, Rubets I, Pederson S, Trinh M et al. Population pharmacokinetic and exposure-response analysis of eptinezumab in the treatment of episodic and chronic migraine. Pharmacology research & perspectives 8(2):e00567 (2020).
@@ -67,9 +67,32 @@ Every fixed effect of `Baker_2020_eptinezumab` as the library estimates it, unde
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Eptinezumab_Baker2020_reference`](drugs/drug_eptinezumab/Eptinezumab_Baker2020_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Close** — simulations differ by 9.5% (Cmax ratio 1.095, AUC ratio 1.073).  
+_Cmax or AUC differs by 2–10 %. A note on the record; the status is not changed by it._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 2.747 | 2.509 | 1.095 |
+| AUC (mg·h/L) | 1572 | 1464 | 1.073 |
+
+<sub>Dose 10 mg, over 2184 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.0062 L h−1 | 0.00603597 L/h | 1.027 | ✓ |
+| V1 | 3.64 L | 3.9824 L | 0.914 | ✗ |
+| Q | — | 0.039 L/h | — | nlmixr2lib only |
+| V2 | — | 2.012 L | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -157,17 +180,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_modelica.zip" download>Eptinezumab_Baker2020_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_fmi.zip" download>Eptinezumab_Baker2020_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_matlab.zip" download>Eptinezumab_Baker2020_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_matlab_simbio.zip" download>Eptinezumab_Baker2020_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_sbml.zip" download>Eptinezumab_Baker2020_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_cellml.zip" download>Eptinezumab_Baker2020_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_nlmixr2.zip" download>Eptinezumab_Baker2020_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_modelica.zip" download>Eptinezumab_Baker2020_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_fmi.zip" download>Eptinezumab_Baker2020_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_matlab.zip" download>Eptinezumab_Baker2020_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_matlab_simbio.zip" download>Eptinezumab_Baker2020_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_sbml.zip" download>Eptinezumab_Baker2020_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_cellml.zip" download>Eptinezumab_Baker2020_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib/Eptinezumab_Baker2020_nlmixr2lib_nlmixr2.zip" download>Eptinezumab_Baker2020_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

@@ -46,6 +46,22 @@ Every fixed effect of `Koenig_2025_cefiderocol` as the library estimates it, und
 | `lvc` | 5.81 | L | log (shown back-transformed) | 60.63 |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Cefiderocol_Koenig2025_reference`](drugs/drug_cefiderocol/Cefiderocol_Koenig2025_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — paper not confirmed: the stem's DOI (10.1016/j.ijantimicag.2025.107465) is not the nlmixr2lib model's (10.1128/aac.01539-24).  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 2.3 L/h | — | — | pipeline only |
+| V1 | 4.8 L | — | — | pipeline only |
+| k12 | 5.1 h-1 | — | — | pipeline only |
+| k21 | 3.9 h-1 | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states peripheral3</sub> | [Peters_2016_nlmixr2lib](drugs/drug_recombinant_human_alkaline_phosphatase/RecombinantHumanAlkalinePhosphatase_Peters2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Peters (2016) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states peripheral3</sub> | [Peters_2016_nlmixr2lib](drugs/drug_recombinant_human_alkaline_phosphatase/RecombinantHumanAlkalinePhosphatase_Peters2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Peters E et al., Pharmacokinetic Modeling and Dose Selec…, Clinical pharmacokinetics (2016) | [10.1007/s40262-016-0399-y](https://doi.org/10.1007/s40262-016-0399-y) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,7 +29,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 24 matched, 17 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

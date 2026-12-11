@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Rivipansel&quot;,&quot;href&quot;:&quot;drugs/drug_rivipansel/&quot;},{&quot;label&quot;:&quot;Nayak_2021 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rivipansel_Tammara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tammara_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rivipansel/Rivipansel_Tammara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rivipansel_Tammara2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tammara_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rivipansel/Rivipansel_Tammara2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Rivipansel" model-id="Rivipansel_Nayak2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="rivipansel" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Nayak_2021)
+Nayak S, Tammara B, Harnisch LO. Population Pharmacokinetic Analysis of Rivipansel in Healthy Subjects and Subjects with Sickle Cell Disease. Drugs in R&D (2021).
+  ·  DOI: [10.1007/s40268-021-00346-3](https://doi.org/10.1007/s40268-021-00346-3)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nayak_2021_rivipansel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nayak_2021_rivipansel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 119, STUDY_RIV201 = 0, URINE_VOL_INTERVAL = None, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

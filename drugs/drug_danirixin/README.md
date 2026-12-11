@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prob0_exact1, prob1_exact1, prob2_exac…</sub> | [LlanosPaez_2021_nlmixr2lib](drugs/drug_danirixin/Danirixin_LlanosPaez2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | LlanosPaez (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prob0_exact1, prob1_exact1, prob2_exac…</sub> | [LlanosPaez_2021_nlmixr2lib](drugs/drug_danirixin/Danirixin_LlanosPaez2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Llanos-Paez C et al., Improved Decision-Making Confidence Usi…, The AAPS journal (2021) | [10.1208/s12248-021-00600-1](https://doi.org/10.1208/s12248-021-00600-1) |
 
 ## ADME sites
 
@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 2 matched, 2 returned
+- **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

@@ -1,0 +1,16 @@
+<div class="pk-crumbs" data-crumbs='[{"label":"nlmixr2lib models","href":"nlmixr2lib/README.md"},{"label":"Agreement","href":"nlmixr2lib/agreement.md"},{"label":"Close"}]'></div>
+
+# Close (6)
+
+Cmax or AUC differs by 2–10 %. A note on the record; the status is not changed by it.
+
+| Drug | Pipeline record | nlmixr2lib record | nlmixr2lib model | Cmax ratio | AUC ratio | Parameters agree | Differences | Status |
+|---|---|---|---|---|---|---|---|---|
+| [benzylpenicillin](/drugs/drug_benzylpenicillin/) | [`Shah_2023::reference`](/drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_reference.md) | [`Shah_2023::nlmixr2lib`](/drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_nlmixr2lib.md) | [Shah_2023_benzylpenicillin](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shah_2023_benzylpenicillin.R) | 0.9954 | 0.9618 | 4/4 |  | Needs review |
+| [caspofungin](/drugs/drug_caspofungin/) | [`Abdul-Aziz_2025::reference`](/drugs/drug_caspofungin/Caspofungin_AbdulAziz2025_reference.md) | [`Abdul-Aziz_2025::nlmixr2lib`](/drugs/drug_caspofungin/Caspofungin_AbdulAziz2025_nlmixr2lib.md) | [AbdulAziz_2025_caspofungin](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/AbdulAziz_2025_caspofungin.R) | 0.9397 | 0.9977 | 1/2 | V1 8.13 L vs 7.63661 L; model Vd 0.00813 vs 0.007637 | Needs review |
+| [durvalumab](/drugs/drug_durvalumab/) | [`Abegesah_2025::reference`](/drugs/drug_durvalumab/Durvalumab_Abegesah2025_reference.md) | [`Abegesah_2025::nlmixr2lib`](/drugs/drug_durvalumab/Durvalumab_Abegesah2025_nlmixr2lib.md) | [Abegesah_2025_durvalumab](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Abegesah_2025_durvalumab.R) | 1 | 0.9522 | 4/4 |  | Needs review |
+| [durvalumab](/drugs/drug_durvalumab/) | [`Zhao_2026::reference`](/drugs/drug_durvalumab/Durvalumab_Zhao2026_reference.md) | [`Zhao_2026::nlmixr2lib`](/drugs/drug_durvalumab/Durvalumab_Zhao2026_nlmixr2lib.md) | [Zhao_2026_durvalumab](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhao_2026_durvalumab.R) | 1 | 0.9543 | 4/4 |  | Needs review |
+| [eptinezumab](/drugs/drug_eptinezumab/) | [`Baker_2020::reference`](/drugs/drug_eptinezumab/Eptinezumab_Baker2020_reference.md) | [`Baker_2020::nlmixr2lib`](/drugs/drug_eptinezumab/Eptinezumab_Baker2020_nlmixr2lib.md) | [Baker_2020_eptinezumab](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Baker_2020_eptinezumab.R) | 1.095 | 1.073 | 1/2 · one side: Q, V2 | V1 3.64 L vs 3.9824 L | Needs review |
+| [furosemide](/drugs/drug_furosemide/) | [`Hornik_2025::reference`](/drugs/drug_furosemide/Furosemide_Hornik2025_reference.md) | [`Hornik_2025::nlmixr2lib`](/drugs/drug_furosemide/Furosemide_Hornik2025_nlmixr2lib.md) | [Hornik_2025_furosemide](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hornik_2025_furosemide.R) | 0.9376 | 0.9373 | 5/5 |  | Needs review |
+
+<sub>Ratios are this pipeline's model over the nlmixr2lib model. "Parameters agree" counts the parameters both carry that agree within 5%. Status is the pipeline record's reviewer verdict.</sub>

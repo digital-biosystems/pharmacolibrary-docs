@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Ozanezumab" model-id="Ozanezumab_Berges2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ozanezumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Berges_2015)
+Berges A, Bullman J, Bates S, Krull D, Williams N, Chen C. Ozanezumab dose selection for amyotrophic lateral sclerosis by pharmacokinetic-pharmacodynamic modelling of immunohistochemistry data from patient muscle biopsies. PloS one (2015).
+  ·  DOI: [10.1371/journal.pone.0117355](https://doi.org/10.1371/journal.pone.0117355)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Berges_2015_ozanezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Berges_2015_ozanezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

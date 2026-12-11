@@ -4,9 +4,9 @@
 
 # mab — `Mab_Davda2014_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Davda2014_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Davda2014_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Davda_2014)
@@ -62,7 +62,7 @@ Every fixed effect of `PK_2cmt_mAb_Davda_2014` as the library estimates it, unde
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

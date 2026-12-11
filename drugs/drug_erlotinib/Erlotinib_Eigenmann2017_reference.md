@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;erlotinib&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/&quot;},{&quot;label&quot;:&quot;Eigenmann_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Erlotinib_Cardoso2018_reference&quot;,&quot;label&quot;:&quot;Cardoso_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Cardoso2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erlotinib_Takeda2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takeda_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Takeda2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erlotinib_Yin2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yin_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Erlotinib_Cardoso2018_reference&quot;,&quot;label&quot;:&quot;Cardoso_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Cardoso2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erlotinib_Takeda2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takeda_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Takeda2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erlotinib_Yin2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yin_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -32,6 +32,13 @@ Eigenmann MJ, Frances N, Lavé T, Walz AC. PKPD modeling of acquired resistance 
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 _No resolved parameters._
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Eigenmann_2017_erlotinib_gefitinib_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Eigenmann_2017_erlotinib_gefitinib_mouse.R) (commit `2a61de6bd8`), imported as [`Erlotinib_Eigenmann2017_nlmixr2lib_gefitinib_mouse`](drugs/drug_erlotinib/Erlotinib_Eigenmann2017_nlmixr2lib_gefitinib_mouse.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the import kept no rxode2 curve for this nlmixr2lib model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01B&quot;,&quot;href&quot;:&quot;atc/C01B.md&quot;},{&quot;label&quot;:&quot;quinidine&quot;,&quot;href&quot;:&quot;drugs/drug_quinidine/&quot;},{&quot;label&quot;:&quot;Kuroda_2024 \u00b7 nlmixr2lib_horse&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinidine_Kuroda2024_nlmixr2lib_horse&quot;,&quot;label&quot;:&quot;Kuroda_2024_nlmixr2lib_horse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinidine_Kuroda2024_nlmixr2lib_horse&quot;,&quot;label&quot;:&quot;Kuroda_2024_nlmixr2lib_horse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # quinidine — `Quinidine_Kuroda2024_nlmixr2lib_horse`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
-<div class="pk-model-meta" hidden drug="quinidine" model-id="Quinidine_Kuroda2024_nlmixr2lib_horse" status="accepted_with_caveats" stale="false" population="" measured-compound="quinidine" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="quinidine" model-id="Quinidine_Kuroda2024_nlmixr2lib_horse" status="simulated" stale="false" population="" measured-compound="quinidine" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Kuroda T, Minamijima Y, Kinman CK, Takahashi Y, Ebisuda Y, Inoue K et al. Rational quinidine dosage regimen for atrial fibrillation in Thoroughbred racehorses based on population pharmacokinetics. Frontiers in veterinary science 11:1454342 (2024).
@@ -72,9 +72,36 @@ Every fixed effect of `Kuroda_2024_quinidine_horse` as the library estimates it,
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Quinidine_Kuroda2024_reference`](drugs/drug_quinidine/Quinidine_Kuroda2024_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 15410.554, AUC ratio 7912.921).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 5553 | 0.3604 | 1.541e+04 |
+| AUC (mg·h/L) | 2.6e+04 | 3.285 | 7913 |
+
+<sub>Dose 350 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.49 L/h | 34.3 L/h | 0.0143 | ✗ |
+| V1 | 0.63 L | 44.1 L | 0.0143 | ✗ |
+| Q | 2.87 L/h | 200.9 L/h | 0.0143 | ✗ |
+| V2 | 0.59 L | 41.3 L | 0.0143 | ✗ |
+| Q2 | — | 170.8 L/h | — | nlmixr2lib only |
+| V3 | 3.68 L | 257.6 L | 0.0143 | ✗ |
+| ka | 1.00 1/h | 1 1/h | 1 | ✓ |
+| F | — | 0.364 | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -165,17 +192,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_modelica.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_fmi.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_matlab.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_matlab_simbio.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_sbml.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_cellml.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_nlmixr2.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_modelica.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_fmi.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_matlab.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_matlab_simbio.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_sbml.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_cellml.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse/Quinidine_Kuroda2024_nlmixr2lib_horse_nlmixr2.zip" download>Quinidine_Kuroda2024_nlmixr2lib_horse_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

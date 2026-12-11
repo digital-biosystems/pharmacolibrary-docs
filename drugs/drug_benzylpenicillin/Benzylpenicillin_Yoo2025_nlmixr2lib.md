@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;benzylpenicillin&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/&quot;},{&quot;label&quot;:&quot;Yoo_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzylpenicillin_Komatsu2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Komatsu_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Komatsu2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Padari2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Padari_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Padari2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Shah2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Shah_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Yoo2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yoo_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Benzylpenicillin_Barker2016_reference&quot;,&quot;label&quot;:&quot;Barker_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Barker2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Shah2023_reference&quot;,&quot;label&quot;:&quot;Shah_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Benzylpenicillin_Komatsu2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Komatsu_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Komatsu2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Padari2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Padari_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Padari2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Shah2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Shah_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Yoo2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yoo_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Benzylpenicillin_Barker2016_reference&quot;,&quot;label&quot;:&quot;Barker_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Barker2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Benzylpenicillin_Shah2023_reference&quot;,&quot;label&quot;:&quot;Shah_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # benzylpenicillin — `Benzylpenicillin_Yoo2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="benzylpenicillin" model-id="Benzylpenicillin_Yoo2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="benzylpenicillin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="benzylpenicillin" model-id="Benzylpenicillin_Yoo2025_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="benzylpenicillin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Yoo O, Salman S, Hla TK, Osowicki J, Page-Sharp M, Marsh JA et al. Population pharmacokinetics of penicillin G: insights into increased clearance at low concentrations to guide development of improved long-acting formulations for syphilis and prevention of rheumatic fever. Antimicrobial agents and chemotherapy 69(7):e0026925 (2025).
@@ -63,9 +63,25 @@ Every fixed effect of `Yoo_2025_benzylpenicillin` as the library estimates it, u
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Benzylpenicillin_Yoo2025_reference`](drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 22.1667 L/h | — | nlmixr2lib only |
+| V1 | 14.6 l.70kg−1 | 14.6 L | 70 | ✗ |
+| Q | 13.3 L/h | 5.34 L/h | 2.491 | ✗ |
+| V2 | 5.77 l.70kg−1 | 5.77 L | 70 | ✗ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -146,17 +162,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_modelica.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_fmi.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_matlab.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_matlab_simbio.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_sbml.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_cellml.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_nlmixr2.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_modelica.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_fmi.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_matlab.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_matlab_simbio.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_sbml.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_cellml.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_nlmixr2lib/Benzylpenicillin_Yoo2025_nlmixr2lib_nlmixr2.zip" download>Benzylpenicillin_Yoo2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Magnesium&quot;,&quot;href&quot;:&quot;drugs/drug_magnesium/&quot;},{&quot;label&quot;:&quot;Deng_2024 \u00b7 nlmixr2lib_magnesiumsulfate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate&quot;,&quot;label&quot;:&quot;Deng_2024_nlmixr2lib_magnesiumsulfate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Magnesium_daCosta2020_nlmixr2lib_magnesiumsulfate&quot;,&quot;label&quot;:&quot;daCosta_2020_nlmixr2lib_magnesiumsulfate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_magnesium/Magnesium_daCosta2020_nlmixr2lib_magnesiumsulfate.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate&quot;,&quot;label&quot;:&quot;Deng_2024_nlmixr2lib_magnesiumsulfate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Magnesium_daCosta2020_nlmixr2lib_magnesiumsulfate&quot;,&quot;label&quot;:&quot;daCosta_2020_nlmixr2lib_magnesiumsulfate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_magnesium/Magnesium_daCosta2020_nlmixr2lib_magnesiumsulfate.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Magnesium — `Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Magnesium" model-id="Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate" status="accepted_with_caveats" stale="false" population="" measured-compound="magnesium" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Magnesium" model-id="Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate" status="simulated" stale="false" population="" measured-compound="magnesium" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-not matched (stem Deng_2024)
+Deng J, Peng L, Wang Y, Li J, Tang L, Yu Y. Population pharmacokinetics and dose optimization of magnesium sulfate in Chinese preeclampsia population. BMC pregnancy and childbirth (2024).
+  ·  DOI: [10.1186/s12884-024-06620-x](https://doi.org/10.1186/s12884-024-06620-x)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Deng_2024_magnesiumSulfate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Deng_2024_magnesiumSulfate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 29, CONMED_FUROSEMIDE = 0, CRCL = 175, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -59,7 +60,7 @@ Every fixed effect of `Deng_2024_magnesiumSulfate` as the library estimates it, 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -135,17 +136,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_modelica.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_fmi.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab_simbio.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_sbml.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_cellml.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_nlmixr2.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_modelica.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_fmi.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab_simbio.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_sbml.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_cellml.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_nlmixr2.zip" download>Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -172,6 +174,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Deng J, Peng L, Wang Y, Li J, Tang L, Yu Y. Population pharmacokinetics and dose optimization of magnesium sulfate in Chinese preeclampsia population. BMC pregnancy and childbirth (2024). [doi:10.1186/s12884-024-06620-x](https://doi.org/10.1186/s12884-024-06620-x)
+
 **This record:** Pharmacolibrary, model `Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate`. <https://pharmacolibrary.github.io/#/drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate>
 
 ```bibtex
@@ -179,6 +183,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_magnesium/Magnesium_Deng2024_nlmixr2lib_magnesiumsulfate},
+  note   = {Parameters from doi:10.1186/s12884-024-06620-x},
 }
 ```
 

@@ -28,7 +28,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_np, peripheral1_np</sub> | [Schmidt_2020_nlmixr2lib](drugs/drug_camptothecin/Camptothecin_Schmidt2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Schmidt (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_np, peripheral1_np</sub> | [Schmidt_2020_nlmixr2lib](drugs/drug_camptothecin/Camptothecin_Schmidt2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Schmidt KT et al., Population pharmacokinetic analysis of…, Cancer chemotherapy and pha… (2020) | [10.1007/s00280-020-04134-9](https://doi.org/10.1007/s00280-020-04134-9) |
 
 ## ADME sites
 
@@ -63,7 +63,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 115 matched, 10 returned
+- **PubMed hits:** 175 matched, 69 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

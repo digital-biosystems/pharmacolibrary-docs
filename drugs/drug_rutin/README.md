@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Rutin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rutin_DominguezMore2024_nlmixr2lib_human&quot;,&quot;label&quot;:&quot;DominguezMore_2024_nlmixr2lib_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rutin_DominguezMore2024_nlmixr2lib_human&quot;,&quot;label&quot;:&quot;DominguezMore_2024_nlmixr2lib_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Rutin
 
@@ -16,7 +16,7 @@
 
 ## Start here
 
-> **DominguezMore_2024_nlmixr2lib_human** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> not applicable -- forward projection, no human subjects were studied, n = 0. [Run it in the simulator](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md?tab=Simulation) · [record](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md)
+> **DominguezMore_2024_nlmixr2lib_human** — <span class="pk-badge pk-badge--blue">Simulated</span> not applicable -- forward projection, no human subjects were studied, n = 0. [Run it in the simulator](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md?tab=Simulation) · [record](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [DominguezMore_2024_nlmixr2lib_human](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md) | ▶ model + simulator | 1-compartment, IV | 2 | DominguezMore (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [DominguezMore_2024_nlmixr2lib_human](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_human.md) | ▶ model + simulator | 1-compartment, IV | 2 | DominguezMore (2024) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'ug/k…</sub> | [↳ nlmixr2lib_rabbit](drugs/drug_rutin/Rutin_DominguezMore2024_nlmixr2lib_rabbit.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_GHI_ML…</sub> | [Chen_2024_nlmixr2lib_rat](drugs/drug_rutin/Rutin_Chen2024_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 0 | Chen (2024) | — |
 

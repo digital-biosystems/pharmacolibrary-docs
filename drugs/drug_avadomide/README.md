@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Avadomide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Avadomide_Cheng2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cheng_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Avadomide_Cheng2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cheng_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Avadomide
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Cheng_2021_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adults (26.2%; CC-122-CP-002 and the matched-control arm of CC-122-CP-005), adults with mild, moderate or severe renal impairment (CC-122-CP-005), and patients with advanced solid tumors, NHL or MM (CC-122-ST-001): DLBCL 20.1%, GBM 14.8%, NHL 10.1%, MM 9.7%, HCC 9.1%, other solid tumor 6.4%,, n = 298. [Run it in the simulator](drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md)
+> **Cheng_2021_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy adults (26.2%; CC-122-CP-002 and the matched-control arm of CC-122-CP-005), adults with mild, moderate or severe renal impairment (CC-122-CP-005), and patients with advanced solid tumors, NHL or MM (CC-122-ST-001): DLBCL 20.1%, GBM 14.8%, NHL 10.1%, MM 9.7%, HCC 9.1%, other solid tumor 6.4%,, n = 298. [Run it in the simulator](drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Cheng_2021_nlmixr2lib](drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Cheng (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Cheng_2021_nlmixr2lib](drugs/drug_avadomide/Avadomide_Cheng2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Cheng (2021) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prol, transit1, transit2, transit3, re…</sub> | [Abbiati_2021_nlmixr2lib_dlbcl](drugs/drug_avadomide/Avadomide_Abbiati2021_nlmixr2lib_dlbcl.md) | — | nonlinear / manual (no model) | 0 | Abbiati RA et al., Quantitative Systems Pharmacology Model…, The AAPS journal (2021) | [10.1208/s12248-021-00623-8](https://doi.org/10.1208/s12248-021-00623-8) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prol, transit1, transit2, transit3, re…</sub> | [↳ nlmixr2lib_gbm](drugs/drug_avadomide/Avadomide_Abbiati2021_nlmixr2lib_gbm.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states prol, transit1, transit2, transit3, re…</sub> | [↳ nlmixr2lib_mm](drugs/drug_avadomide/Avadomide_Abbiati2021_nlmixr2lib_mm.md) | — | nonlinear / manual (no model) | 0 |  |  |

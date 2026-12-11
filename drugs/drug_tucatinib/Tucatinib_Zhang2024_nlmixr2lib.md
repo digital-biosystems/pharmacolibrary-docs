@@ -65,6 +65,32 @@ Every fixed effect of `Zhang_2024_tucatinib` as the library estimates it, under 
 | `lvp` | 635 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Tucatinib_Zhang2024_final_population_pk_model_estimate_rse`](drugs/drug_tucatinib/Tucatinib_Zhang2024_final_population_pk_model_estimate_rse.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Agrees** — simulations agree (Cmax ratio 1.000, AUC ratio 1.000); 6 shared parameter(s) agree.  
+_Cmax and AUC within 2 % of the nlmixr2lib model's solve, the same template, and every parameter both carry within 5 %. The reviewer counts this as a replication: the record can be "Reproduces"._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.4006 | 0.4006 | 1 |
+| AUC (mg·h/L) | 2.408 | 2.408 | 0.9999 |
+
+<sub>Dose 300 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 112 L/h | 112 L/h | 1 | ✓ |
+| V1 | 125 L | 125 L | 1 | ✓ |
+| Q | 89.9 L/h | 89.9 L/h | 1 | ✓ |
+| V2 | 635 L | 635 L | 1 | ✓ |
+| ka | 0.424 1/h | 0.424 1/h | 1 | ✓ |
+| tlag | 0.392 h | 0.392 h | 1 | ✓ |
+| F | — | 1 | — | default on the other side |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

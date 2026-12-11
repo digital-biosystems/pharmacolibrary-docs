@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Fosdagrocorat" model-id="Fosdagrocorat_Shoji2017_nlmixr2lib_p1np" status="needs_review" stale="false" population="" measured-compound="fosdagrocorat" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Shoji_2017)
+Shoji S, Suzuki A, Conrado DJ, Peterson MC, Hey-Hadavi J, McCabe D et al. Dissociated Agonist of Glucocorticoid Receptor or Prednisone for Active Rheumatoid Arthritis: Effects on P1NP and Osteocalcin Pharmacodynamics. CPT: pharmacometrics & systems pharmacology (2017).
+  ·  DOI: [10.1002/psp4.12201](https://doi.org/10.1002/psp4.12201)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Shoji_2017_fosdagrocorat_p1np`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shoji_2017_fosdagrocorat_p1np.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 1, DRUG_PRED = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

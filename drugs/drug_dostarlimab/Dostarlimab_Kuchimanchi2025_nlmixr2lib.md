@@ -68,6 +68,29 @@ Every fixed effect of `Kuchimanchi_2024_dostarlimab` as the library estimates it
 | `lvp` | 2.48 | L | log (shown back-transformed) |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Dostarlimab_Kuchimanchi2025_reference`](drugs/drug_dostarlimab/Dostarlimab_Kuchimanchi2025_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.137, AUC ratio 1.117).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 161.7 | 142.2 | 1.137 |
+| AUC (mg·h/L) | 6.373e+04 | 5.705e+04 | 1.117 |
+
+<sub>Dose 500 mg, over 4320 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.00732 L/h | 0.00824747 L/h | 0.8875 | ✗ |
+| V1 | 3.09 L | 3.51333 L | 0.8795 | ✗ |
+| Q | 0.0191 L/h | 0.0191 L/h | 1 | ✓ |
+| V2 | 2.48 L | 2.48 L | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

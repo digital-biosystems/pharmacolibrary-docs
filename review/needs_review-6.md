@@ -1,12 +1,427 @@
 <div class="pk-crumbs" data-crumbs='[{"label":"Curator queue","href":"review/README.md"},{"label":"Needs review"}]'></div>
 
 
-## Needs review (6819) · rows 6001–6819 of 6819
+## Needs review (7285) · rows 6001–7200 of 7285
 
 Incomplete, inconsistent or implausible extraction, or a failed replication.
 
 | Drug | Record | Status | Second reading |
 |---|---|---|---|
+| [salbutamol](/drugs/drug_salbutamol/) | [Wen_2025 · nlmixr2lib_rat_pbpk](/drugs/drug_salbutamol/Salbutamol_Wen2025_nlmixr2lib_rat_pbpk.md) | needs_review | unchecked |
+| [salbutamol](/drugs/drug_salbutamol/) | [Wen_2026 · nlmixr2lib_pbpk](/drugs/drug_salbutamol/Salbutamol_Wen2026_nlmixr2lib_pbpk.md) | needs_review | unchecked |
+| [Salbutamol](/drugs/toxin_salbutamol/) | [Heuberger_2018 · reference](/drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md) | needs_review | partial |
+| [salmeterol](/drugs/drug_salmeterol/) | [Himstedt_2020 · t_human_2](/drugs/drug_salmeterol/Salmeterol_Himstedt2020_t_human_2.md) | needs_review | partial |
+| [salmeterol](/drugs/drug_salmeterol/) | [Himstedt_2020 · t_rat](/drugs/drug_salmeterol/Salmeterol_Himstedt2020_t_rat.md) | needs_review | partial |
+| [salmeterol](/drugs/drug_salmeterol/) | [Rosenborg_2025 · nlmixr2lib](/drugs/drug_salmeterol/Salmeterol_Rosenborg2025_nlmixr2lib.md) | needs_review | unchecked |
+| [salmeterol](/drugs/drug_salmeterol/) | [Soulele_2016_PAGE · reference](/drugs/drug_salmeterol/Salmeterol_Soulele2016_reference.md) | needs_review | partial |
+| [salmeterol](/drugs/drug_salmeterol/) | [Thoueille_2026 · nlmixr2lib](/drugs/drug_salmeterol/Salmeterol_Thoueille2026_nlmixr2lib.md) | needs_review | unchecked |
+| [Salmeterol](/drugs/toxin_salmeterol/) | [Cazzola_2002 · reference](/drugs/toxin_salmeterol/Salmeterol_Cazzola2002_reference.md) | needs_review | unchecked |
+| [Salmeterol](/drugs/toxin_salmeterol/) | [Kirjavainen_2018 · easyhaler_b](/drugs/toxin_salmeterol/Salmeterol_Kirjavainen2018_easyhaler_b.md) | needs_review | unchecked |
+| [Salmeterol](/drugs/toxin_salmeterol/) | [Kirjavainen_2018 · seretide_diskus](/drugs/toxin_salmeterol/Salmeterol_Kirjavainen2018_seretide_diskus.md) | needs_review | unchecked |
+| [Salmeterol](/drugs/toxin_salmeterol/) | [Manchee_1993 · reference](/drugs/toxin_salmeterol/Salmeterol_Manchee1993_reference.md) | needs_review | unchecked |
+| [Sanguinarine](/drugs/toxin_sanguinarine/) | [Sun_2025 · reference](/drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference.md) | needs_review | confirmed |
+| [Sanguinarine](/drugs/toxin_sanguinarine/) | [Wu_2020 · reference](/drugs/toxin_sanguinarine/Sanguinarine_Wu2020_reference.md) | needs_review | partial |
+| [Sapanisertib](/drugs/drug_sapanisertib/) | [Patel_2020 · nlmixr2lib_qtcf](/drugs/drug_sapanisertib/Sapanisertib_Patel2020_nlmixr2lib_qtcf.md) | needs_review | unchecked |
+| [Sapanisertib](/drugs/drug_sapanisertib/) | [Patel_2020 · nlmixr2lib_qtci](/drugs/drug_sapanisertib/Sapanisertib_Patel2020_nlmixr2lib_qtci.md) | needs_review | unchecked |
+| [Sapanisertib](/drugs/drug_sapanisertib/) | [Patel_2020 · nlmixr2lib_rr](/drugs/drug_sapanisertib/Sapanisertib_Patel2020_nlmixr2lib_rr.md) | needs_review | unchecked |
+| [sapropterin](/drugs/drug_sapropterin/) | [Feillet_2008 · nlmixr2lib](/drugs/drug_sapropterin/Sapropterin_Feillet2008_nlmixr2lib.md) | needs_review | unchecked |
+| [sapropterin](/drugs/drug_sapropterin/) | [Feillet_2008 · reference](/drugs/drug_sapropterin/Sapropterin_Feillet2008_reference.md) | needs_review | confirmed |
+| [sapropterin](/drugs/drug_sapropterin/) | [Muntau_2017 · nlmixr2lib](/drugs/drug_sapropterin/Sapropterin_Muntau2017_nlmixr2lib.md) | needs_review | unchecked |
+| [sapropterin](/drugs/drug_sapropterin/) | [Qi_2014_PAGE · reference](/drugs/drug_sapropterin/Sapropterin_Qi2014_reference.md) | needs_review | confirmed |
+| [sapropterin](/drugs/drug_sapropterin/) | [Qi_2015 · nlmixr2lib](/drugs/drug_sapropterin/Sapropterin_Qi2015_nlmixr2lib.md) | needs_review | unchecked |
+| [saquinavir](/drugs/drug_saquinavir/) | [Dickinson_2008 · reference](/drugs/drug_saquinavir/Saquinavir_Dickinson2008_reference.md) | needs_review | confirmed |
+| [saquinavir](/drugs/drug_saquinavir/) | [Lavielle_2007 · reference](/drugs/drug_saquinavir/Saquinavir_Lavielle2007_reference.md) | needs_review | confirmed |
+| [saquinavir](/drugs/drug_saquinavir/) | [LledóGarcía_2007_PAGE · reference](/drugs/drug_saquinavir/Saquinavir_LledGarca2007PAGE_reference.md) | needs_review | partial |
+| [sarilumab](/drugs/drug_sarilumab/) | [Kovalenko_2020 · nlmixr2lib_tocilizumab_anc](/drugs/drug_sarilumab/Sarilumab_Kovalenko2020_nlmixr2lib_tocilizumab_anc.md) | needs_review | unchecked |
+| [sarilumab](/drugs/drug_sarilumab/) | [Ma_2020 · nlmixr2lib_anc](/drugs/drug_sarilumab/Sarilumab_Ma2020_nlmixr2lib_anc.md) | needs_review | unchecked |
+| [sarilumab](/drugs/drug_sarilumab/) | [Ma_2020 · nlmixr2lib_das28crp](/drugs/drug_sarilumab/Sarilumab_Ma2020_nlmixr2lib_das28crp.md) | needs_review | unchecked |
+| [sarilumab](/drugs/drug_sarilumab/) | [Xu_2019 · nlmixr2lib](/drugs/drug_sarilumab/Sarilumab_Xu2019_nlmixr2lib.md) | needs_review | unchecked |
+| [saruplase](/drugs/drug_saruplase/) | [de_1993 · reference](/drugs/drug_saruplase/Saruplase_de1993_reference.md) | needs_review | confirmed |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib_cr](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib_cr.md) | needs_review | unchecked |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib_efs](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib_efs.md) | needs_review | unchecked |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib_irae](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib_irae.md) | needs_review | unchecked |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib_irae_grade3](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib_irae_grade3.md) | needs_review | unchecked |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib_teae_grade2](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib_teae_grade2.md) | needs_review | unchecked |
+| [sasanlimab](/drugs/drug_sasanlimab/) | [Masters_2026 · nlmixr2lib_teae_grade3](/drugs/drug_sasanlimab/Sasanlimab_Masters2026_nlmixr2lib_teae_grade3.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib_orr_allcomers](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib_orr_allcomers.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib_orr_highmet](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib_orr_highmet.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib_orr_highmet_2l](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib_orr_highmet_2l.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib_orr_lowmet](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib_orr_lowmet.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib_safety_auc](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib_safety_auc.md) | needs_review | unchecked |
+| [savolitinib](/drugs/drug_savolitinib/) | [Shahraz_2026 · nlmixr2lib_safety_cmax](/drugs/drug_savolitinib/Savolitinib_Shahraz2026_nlmixr2lib_safety_cmax.md) | needs_review | unchecked |
+| [saxagliptin](/drugs/drug_saxagliptin/) | [Wang_2024 · nlmixr2lib_rat](/drugs/drug_saxagliptin/Saxagliptin_Wang2024_nlmixr2lib_rat.md) | needs_review | unchecked |
+| [scopolamine](/drugs/drug_scopolamine/) | [Alvarez-Jimenez_2016 · nlmixr2lib](/drugs/drug_scopolamine/Scopolamine_AlvarezJimenez2016_nlmixr2lib.md) | needs_review | unchecked |
+| [scopolamine](/drugs/drug_scopolamine/) | [Liem-Moolenaar_2011 · nlmixr2lib](/drugs/drug_scopolamine/Scopolamine_LiemMoolenaar2011_nlmixr2lib.md) | needs_review | unchecked |
+| [scopolamine](/drugs/drug_scopolamine/) | [Liem-Moolenaar_2011 · reference](/drugs/drug_scopolamine/Scopolamine_LiemMoolenaar2011_reference.md) | needs_review | confirmed |
+| [Scopolamine](/drugs/toxin_scopolamine/) | [Ebert_2001 · reference](/drugs/toxin_scopolamine/Scopolamine_Ebert2001_reference.md) | needs_review | partial |
+| [Sebacic acid](/drugs/toxin_sebacic_acid/) | [Mingrone_1992 · reference](/drugs/toxin_sebacic_acid/SebacicAcid_Mingrone1992_reference.md) | needs_review | unchecked |
+| [Sebacic acid](/drugs/toxin_sebacic_acid/) | [Tataranni_1992 · reference](/drugs/toxin_sebacic_acid/SebacicAcid_Tataranni1992_reference.md) | needs_review | unchecked |
+| [secretin](/drugs/drug_secretin/) | [Windstetter_1997 · reference](/drugs/drug_secretin/Secretin_Windstetter1997_reference.md) | needs_review | confirmed |
+| [secukinumab](/drugs/drug_secukinumab/) | [Ayyar_2022 · nlmixr2lib_mbma](/drugs/drug_secukinumab/Secukinumab_Ayyar2022_nlmixr2lib_mbma.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Ayyar_2022 · nlmixr2lib_mpbpk](/drugs/drug_secukinumab/Secukinumab_Ayyar2022_nlmixr2lib_mpbpk.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Bruin_2017 · reference](/drugs/drug_secukinumab/Secukinumab_Bruin2017_reference.md) | needs_review | confirmed |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_asas20](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_asas20.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_asas40](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_asas40.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_asas56](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_asas56.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_asaspr](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_asaspr.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_asdasid](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_asdasid.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_asdasmi](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_asdasmi.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w16_basdai50](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w16_basdai50.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_asas20](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_asas20.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_asas40](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_asas40.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_asas56](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_asas56.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_asaspr](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_asaspr.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_asdasid](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_asdasid.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_asdasmi](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_asdasmi.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_as_w52_basdai50](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_as_w52_basdai50.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_acr20](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_acr20.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_acr50](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_acr50.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_acr70](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_acr70.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_dactylitis](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_dactylitis.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_enthesitis](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_enthesitis.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_haqdi](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_haqdi.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_mda](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_mda.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_pasdaslda](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_pasdaslda.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w16_pasi90](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w16_pasi90.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_acr20](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_acr20.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_acr50](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_acr50.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_acr70](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_acr70.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_dactylitis](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_dactylitis.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_enthesitis](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_enthesitis.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_haqdi](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_haqdi.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_mda](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_mda.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_pasdaslda](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_pasdaslda.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Dumortier_2025 · nlmixr2lib_psa_w52_pasi90](/drugs/drug_secukinumab/Secukinumab_Dumortier2025_nlmixr2lib_psa_w52_pasi90.md) | needs_review | unchecked |
+| [secukinumab](/drugs/drug_secukinumab/) | [Rodríguez-Fernández_2022 · reference](/drugs/drug_secukinumab/Secukinumab_RodrguezFernndez2022_reference.md) | needs_review | partial |
+| [Selegiline](/drugs/toxin_selegiline/) | [Barrett_1996_3 · reference](/drugs/toxin_selegiline/Selegiline_Barrett1996v3_reference.md) | needs_review | unchecked |
+| [Selegiline](/drugs/toxin_selegiline/) | [Mahmood_1994 · reference](/drugs/toxin_selegiline/Selegiline_Mahmood1994_reference.md) | needs_review | unchecked |
+| [Selegiline](/drugs/toxin_selegiline/) | [Mahmood_1997 · reference](/drugs/toxin_selegiline/Selegiline_Mahmood1997_reference.md) | needs_review | unchecked |
+| [Selenic acid](/drugs/toxin_selenic_acid/) | [Lanctôt_2017 · seiv](/drugs/toxin_selenic_acid/SelenicAcid_Lanctt2017_seiv.md) | needs_review | unchecked |
+| [selexipag](/drugs/drug_selexipag/) | [Axelsen_2024 · nlmixr2lib_adult](/drugs/drug_selexipag/Selexipag_Axelsen2024_nlmixr2lib_adult.md) | needs_review | unchecked |
+| [selexipag](/drugs/drug_selexipag/) | [Axelsen_2024 · nlmixr2lib_pediatric](/drugs/drug_selexipag/Selexipag_Axelsen2024_nlmixr2lib_pediatric.md) | needs_review | unchecked |
+| [selexipag](/drugs/drug_selexipag/) | [Krause_2017 · nlmixr2lib](/drugs/drug_selexipag/Selexipag_Krause2017_nlmixr2lib.md) | needs_review | unchecked |
+| [selpercatinib](/drugs/drug_selpercatinib/) | [Liu_2025 · nlmixr2lib](/drugs/drug_selpercatinib/Selpercatinib_Liu2025_nlmixr2lib.md) | needs_review | unchecked |
+| [selumetinib](/drugs/drug_selumetinib/) | [Köllő_2026 · nlmixr2lib](/drugs/drug_selumetinib/Selumetinib_Kll2026_nlmixr2lib.md) | needs_review | unchecked |
+| [selumetinib](/drugs/drug_selumetinib/) | [Patel_2017 · nlmixr2lib](/drugs/drug_selumetinib/Selumetinib_Patel2017_nlmixr2lib.md) | needs_review | unchecked |
+| [semaglutide](/drugs/drug_semaglutide/) | [Carlsson_2018 · nlmixr2lib](/drugs/drug_semaglutide/Semaglutide_Carlsson2018_nlmixr2lib.md) | needs_review | unchecked |
+| [semaglutide](/drugs/drug_semaglutide/) | [Goryanin_2026 · nlmixr2lib_aging_qsp](/drugs/drug_semaglutide/Semaglutide_Goryanin2026_nlmixr2lib_aging_qsp.md) | needs_review | unchecked |
+| [semaglutide](/drugs/drug_semaglutide/) | [Jensen_2017 · reference](/drugs/drug_semaglutide/Semaglutide_Jensen2017_reference.md) | needs_review | partial |
+| [semaglutide](/drugs/drug_semaglutide/) | [Overgaard_2019 · nlmixr2lib](/drugs/drug_semaglutide/Semaglutide_Overgaard2019_nlmixr2lib.md) | needs_review | unchecked |
+| [Sembragiline](/drugs/drug_sembragiline/) | [Sturm_2017 · nlmixr2lib_frontalcortex_ad](/drugs/drug_sembragiline/Sembragiline_Sturm2017_nlmixr2lib_frontalcortex_ad.md) | needs_review | unchecked |
+| [Sembragiline](/drugs/drug_sembragiline/) | [Sturm_2017 · nlmixr2lib_frontalcortex_ec](/drugs/drug_sembragiline/Sembragiline_Sturm2017_nlmixr2lib_frontalcortex_ec.md) | needs_review | unchecked |
+| [Sembragiline](/drugs/drug_sembragiline/) | [Sturm_2017 · nlmixr2lib_hippocampus_ad](/drugs/drug_sembragiline/Sembragiline_Sturm2017_nlmixr2lib_hippocampus_ad.md) | needs_review | unchecked |
+| [Sembragiline](/drugs/drug_sembragiline/) | [Sturm_2017 · nlmixr2lib_hippocampus_ec](/drugs/drug_sembragiline/Sembragiline_Sturm2017_nlmixr2lib_hippocampus_ec.md) | needs_review | unchecked |
+| [Sembragiline](/drugs/drug_sembragiline/) | [Sturm_2017 · nlmixr2lib_striatum_ad](/drugs/drug_sembragiline/Sembragiline_Sturm2017_nlmixr2lib_striatum_ad.md) | needs_review | unchecked |
+| [Sembragiline](/drugs/drug_sembragiline/) | [Sturm_2017 · nlmixr2lib_striatum_ec](/drugs/drug_sembragiline/Sembragiline_Sturm2017_nlmixr2lib_striatum_ec.md) | needs_review | unchecked |
+| [serplulimab](/drugs/drug_serplulimab/) | [Wang_2025 · nlmixr2lib](/drugs/drug_serplulimab/Serplulimab_Wang2025_nlmixr2lib.md) | needs_review | unchecked |
+| [serplulimab](/drugs/drug_serplulimab/) | [Wang_2026 · nlmixr2lib](/drugs/drug_serplulimab/Serplulimab_Wang2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sertraline](/drugs/drug_sertraline/) | [Abbas_2020 · nlmixr2lib_ddqtcf](/drugs/drug_sertraline/Sertraline_Abbas2020_nlmixr2lib_ddqtcf.md) | needs_review | unchecked |
+| [sertraline](/drugs/drug_sertraline/) | [Abbas_2020 · nlmixr2lib_dqtcf](/drugs/drug_sertraline/Sertraline_Abbas2020_nlmixr2lib_dqtcf.md) | needs_review | unchecked |
+| [sertraline](/drugs/drug_sertraline/) | [Cooper_2015 · base](/drugs/drug_sertraline/Sertraline_Cooper2015_base.md) | needs_review | partial |
+| [sertraline](/drugs/drug_sertraline/) | [Cooper_2015 · final](/drugs/drug_sertraline/Sertraline_Cooper2015_final.md) | needs_review | partial |
+| [sertraline](/drugs/drug_sertraline/) | [Cooper_2015 · model_1_sdac_f_char_mean_value_rse](/drugs/drug_sertraline/Sertraline_Cooper2015_model_1_sdac_f_char_mean_value_rse.md) | needs_review | partial |
+| [sertraline](/drugs/drug_sertraline/) | [Cooper_2015 · nlmixr2lib](/drugs/drug_sertraline/Sertraline_Cooper2015_nlmixr2lib.md) | needs_review | unchecked |
+| [sertraline](/drugs/drug_sertraline/) | [Monfort_2023_PAGE · reference](/drugs/drug_sertraline/Sertraline_Monfort2023_reference.md) | needs_review | partial |
+| [sertraline](/drugs/drug_sertraline/) | [Poweleit_2023 · reference](/drugs/drug_sertraline/Sertraline_Poweleit2023_reference.md) | needs_review | partial |
+| [sertraline](/drugs/drug_sertraline/) | [Zhang_2024 · reference](/drugs/drug_sertraline/Sertraline_Zhang2024_reference.md) | needs_review | partial |
+| [Sertraline](/drugs/toxin_sertraline/) | [Cooper_2015 · reference](/drugs/toxin_sertraline/Sertraline_Cooper2015_reference.md) | needs_review | unchecked |
+| [Sertraline](/drugs/toxin_sertraline/) | [George_2020 · reference](/drugs/toxin_sertraline/Sertraline_George2020_reference.md) | needs_review | unchecked |
+| [Sertraline](/drugs/toxin_sertraline/) | [Hanan_2019 · reference](/drugs/toxin_sertraline/Sertraline_Hanan2019_reference.md) | needs_review | unchecked |
+| [Sertraline](/drugs/toxin_sertraline/) | [Li_2013 · reference](/drugs/toxin_sertraline/Sertraline_Li2013_reference.md) | needs_review | unchecked |
+| [Sertraline](/drugs/toxin_sertraline/) | [Zhang_2024 · final](/drugs/toxin_sertraline/Sertraline_Zhang2024_final.md) | needs_review | unchecked |
+| [Setrobuvir](/drugs/drug_setrobuvir/) | [Canini_2018 · nlmixr2lib](/drugs/drug_setrobuvir/Setrobuvir_Canini2018_nlmixr2lib.md) | needs_review | unchecked |
+| [sevoflurane](/drugs/drug_sevoflurane/) | [Shin_2014 · nlmixr2lib](/drugs/drug_sevoflurane/Sevoflurane_Shin2014_nlmixr2lib.md) | needs_review | unchecked |
+| [Sevoflurane](/drugs/toxin_sevoflurane/) | [Weber_2021 · reference](/drugs/toxin_sevoflurane/Sevoflurane_Weber2021_reference.md) | needs_review | unchecked |
+| [Sibrotuzumab](/drugs/drug_sibrotuzumab/) | [Kloft_2004 · nlmixr2lib](/drugs/drug_sibrotuzumab/Sibrotuzumab_Kloft2004_nlmixr2lib.md) | needs_review | unchecked |
+| [sibutramine](/drugs/drug_sibutramine/) | [Han_2015 · nlmixr2lib](/drugs/drug_sibutramine/Sibutramine_Han2015_nlmixr2lib.md) | needs_review | unchecked |
+| [sildenafil](/drugs/drug_sildenafil/) | [Kim_2019 · nlmixr2lib_dog](/drugs/drug_sildenafil/Sildenafil_Kim2019_nlmixr2lib_dog.md) | needs_review | unchecked |
+| [sildenafil](/drugs/drug_sildenafil/) | [Kim_2019 · nlmixr2lib_dog_ivivc](/drugs/drug_sildenafil/Sildenafil_Kim2019_nlmixr2lib_dog_ivivc.md) | needs_review | unchecked |
+| [sildenafil](/drugs/drug_sildenafil/) | [Kim_2019 · nlmixr2lib_invitro](/drugs/drug_sildenafil/Sildenafil_Kim2019_nlmixr2lib_invitro.md) | needs_review | unchecked |
+| [sildenafil](/drugs/drug_sildenafil/) | [Rhee_2022 · nlmixr2lib](/drugs/drug_sildenafil/Sildenafil_Rhee2022_nlmixr2lib.md) | needs_review | unchecked |
+| [sildenafil](/drugs/drug_sildenafil/) | [Yata_2026 · nlmixr2lib_dog](/drugs/drug_sildenafil/Sildenafil_Yata2026_nlmixr2lib_dog.md) | needs_review | unchecked |
+| [siltuximab](/drugs/drug_siltuximab/) | [Cao_2013 · nlmixr2lib](/drugs/drug_siltuximab/Siltuximab_Cao2013_nlmixr2lib.md) | needs_review | unchecked |
+| [Silver](/drugs/toxin_silver/) | [Khodaparast_2023 · reference](/drugs/toxin_silver/Silver_Khodaparast2023_reference.md) | needs_review | unchecked |
+| [Silver](/drugs/toxin_silver/) | [Lee_2013 · reference](/drugs/toxin_silver/Silver_Lee2013_reference.md) | needs_review | unchecked |
+| [Silver](/drugs/toxin_silver/) | [Lee_2023 · reference](/drugs/toxin_silver/Silver_Lee2023_reference.md) | needs_review | unchecked |
+| [Silver](/drugs/toxin_silver/) | [Santos_2023 · reference](/drugs/toxin_silver/Silver_Santos2023_reference.md) | needs_review | unchecked |
+| [Silver nitrate](/drugs/toxin_silver_nitrate/) | [Andriamasinoro_2023 · reference](/drugs/toxin_silver_nitrate/SilverNitrate_Andriamasinoro2023_reference.md) | needs_review | unchecked |
+| [Silver nitrate](/drugs/toxin_silver_nitrate/) | [Mertens_2023 · agac](/drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agac.md) | needs_review | unchecked |
+| [Silver nitrate](/drugs/toxin_silver_nitrate/) | [Mertens_2023 · agno3](/drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agno3.md) | needs_review | unchecked |
+| [Silver nitrate](/drugs/toxin_silver_nitrate/) | [Mertens_2023 · agnp](/drugs/toxin_silver_nitrate/SilverNitrate_Mertens2023_agnp.md) | needs_review | unchecked |
+| [Silver nitrate](/drugs/toxin_silver_nitrate/) | [Santos_2023 · reference](/drugs/toxin_silver_nitrate/SilverNitrate_Santos2023_reference.md) | needs_review | unchecked |
+| [Silver nitrate](/drugs/toxin_silver_nitrate/) | [Straub_2001 · reference](/drugs/toxin_silver_nitrate/SilverNitrate_Straub2001_reference.md) | needs_review | unchecked |
+| [Silver sulfide](/drugs/toxin_silver_sulfide/) | [Hsu_2019 · reference](/drugs/toxin_silver_sulfide/SilverSulfide_Hsu2019_reference.md) | needs_review | unchecked |
+| [Simurosertib](/drugs/drug_simurosertib/) | [Zhou_2022 · nlmixr2lib](/drugs/drug_simurosertib/Simurosertib_Zhou2022_nlmixr2lib.md) | needs_review | unchecked |
+| [simvastatin](/drugs/drug_simvastatin/) | [Corsini_1999 · reference](/drugs/drug_simvastatin/Simvastatin_Corsini1999_reference.md) | needs_review | partial |
+| [simvastatin](/drugs/drug_simvastatin/) | [Jin_2014 · nlmixr2lib](/drugs/drug_simvastatin/Simvastatin_Jin2014_nlmixr2lib.md) | needs_review | unchecked |
+| [simvastatin](/drugs/drug_simvastatin/) | [Jin_2014 · reference](/drugs/drug_simvastatin/Simvastatin_Jin2014_reference.md) | needs_review | partial |
+| [simvastatin](/drugs/drug_simvastatin/) | [Kaleem_2018 · simvastatin_20_mg_with_clarithromycin_250_mg](/drugs/drug_simvastatin/Simvastatin_Kaleem2018_simvastatin_20_mg_with_clarithromycin.md) | needs_review | confirmed |
+| [simvastatin](/drugs/drug_simvastatin/) | [Kim_2021 · reference](/drugs/drug_simvastatin/Simvastatin_Kim2021_reference.md) | needs_review | confirmed |
+| [simvastatin](/drugs/drug_simvastatin/) | [Li_2019 · reference](/drugs/drug_simvastatin/Simvastatin_Li2019_reference.md) | needs_review | partial |
+| [simvastatin](/drugs/drug_simvastatin/) | [Ogungbenro_2019 · nlmixr2lib](/drugs/drug_simvastatin/Simvastatin_Ogungbenro2019_nlmixr2lib.md) | needs_review | unchecked |
+| [simvastatin](/drugs/drug_simvastatin/) | [PichardoAlmarza_2017 · nlmixr2lib_qsp](/drugs/drug_simvastatin/Simvastatin_PichardoAlmarza2017_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [Simvastatin](/drugs/toxin_simvastatin/) | [Kumagai_2020 · simvastatin_tas_303_day_19](/drugs/toxin_simvastatin/Simvastatin_Kumagai2020_simvastatin_tas_303_day_19.md) | needs_review | unchecked |
+| [Sipoglitazar](/drugs/drug_sipoglitazar/) | [Stringer_2013 · nlmixr2lib](/drugs/drug_sipoglitazar/Sipoglitazar_Stringer2013_nlmixr2lib.md) | needs_review | unchecked |
+| [Sipoglitazar](/drugs/drug_sipoglitazar/) | [Stringer_2013 · nlmixr2lib_mixture](/drugs/drug_sipoglitazar/Sipoglitazar_Stringer2013_nlmixr2lib_mixture.md) | needs_review | unchecked |
+| [Siremadlin](/drugs/drug_siremadlin/) | [Sou_2026 · nlmixr2lib](/drugs/drug_siremadlin/Siremadlin_Sou2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Cheng_2020 · nlmixr2lib](/drugs/drug_sirolimus/Sirolimus_Cheng2020_nlmixr2lib.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Dansirikul_2004_PAGE · reference](/drugs/drug_sirolimus/Sirolimus_Dansirikul2004_reference.md) | needs_review | partial |
+| [sirolimus](/drugs/drug_sirolimus/) | [Djebli_2006_PAGE · reference](/drugs/drug_sirolimus/Sirolimus_Djebli2006_reference.md) | needs_review | partial |
+| [sirolimus](/drugs/drug_sirolimus/) | [Emoto_2016 · nlmixr2lib](/drugs/drug_sirolimus/Sirolimus_Emoto2016_nlmixr2lib.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Emoto_2016 · nlmixr2lib_16odm_ratio](/drugs/drug_sirolimus/Sirolimus_Emoto2016_nlmixr2lib_16odm_ratio.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Emoto_2016 · nlmixr2lib_25oh_ratio](/drugs/drug_sirolimus/Sirolimus_Emoto2016_nlmixr2lib_25oh_ratio.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Golubovic_2014_PAGE · reference](/drugs/drug_sirolimus/Sirolimus_Golubovic2014_reference.md) | needs_review | partial |
+| [sirolimus](/drugs/drug_sirolimus/) | [Jeong_2026 · nlmixr2lib](/drugs/drug_sirolimus/Sirolimus_Jeong2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Jiao_2009 · nlmixr2lib](/drugs/drug_sirolimus/Sirolimus_Jiao2009_nlmixr2lib.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Lee_2015 · reference](/drugs/drug_sirolimus/Sirolimus_Lee2015_reference.md) | needs_review | confirmed |
+| [sirolimus](/drugs/drug_sirolimus/) | [Li_2022 · reference](/drugs/drug_sirolimus/Sirolimus_Li2022_reference.md) | needs_review | majority |
+| [sirolimus](/drugs/drug_sirolimus/) | [Piotrovsky_2004_PAGE · reference](/drugs/drug_sirolimus/Sirolimus_Piotrovsky2004_reference.md) | needs_review | confirmed |
+| [sirolimus](/drugs/drug_sirolimus/) | [Wang_2019 · nlmixr2lib](/drugs/drug_sirolimus/Sirolimus_Wang2019_nlmixr2lib.md) | needs_review | unchecked |
+| [sirolimus](/drugs/drug_sirolimus/) | [Wu_2012 · nlmixr2lib](/drugs/drug_sirolimus/Sirolimus_Wu2012_nlmixr2lib.md) | needs_review | unchecked |
+| [Sirolimus](/drugs/toxin_sirolimus/) | [Emoto_2013 · reference](/drugs/toxin_sirolimus/Sirolimus_Emoto2013_reference.md) | needs_review | partial |
+| [Sirolimus](/drugs/toxin_sirolimus/) | [Larson_2016 · reference](/drugs/toxin_sirolimus/Sirolimus_Larson2016_reference.md) | needs_review | partial |
+| [sisomicin](/drugs/drug_sisomicin/) | [Meyers_1976 · reference](/drugs/drug_sisomicin/Sisomicin_Meyers1976_reference.md) | needs_review | confirmed |
+| [sitafloxacin](/drugs/drug_sitafloxacin/) | [Paiboonvong_2018_PAGE · reference](/drugs/drug_sitafloxacin/Sitafloxacin_Paiboonvong2018_reference.md) | needs_review | confirmed |
+| [sitafloxacin](/drugs/drug_sitafloxacin/) | [Paiboonvong_2025 · nlmixr2lib](/drugs/drug_sitafloxacin/Sitafloxacin_Paiboonvong2025_nlmixr2lib.md) | needs_review | unchecked |
+| [sitafloxacin](/drugs/drug_sitafloxacin/) | [Wu_2025 · nlmixr2lib](/drugs/drug_sitafloxacin/Sitafloxacin_Wu2025_nlmixr2lib.md) | needs_review | unchecked |
+| [skl10406](/drugs/drug_skl10406/) | [Park_2014 · nlmixr2lib](/drugs/drug_skl10406/Skl10406_Park2014_nlmixr2lib.md) | needs_review | unchecked |
+| [SN-38](/drugs/drug_sn_38/) | [Sathe_2024 · nlmixr2lib_sacituzumab](/drugs/drug_sn_38/Sn38_Sathe2024_nlmixr2lib_sacituzumab.md) | needs_review | unchecked |
+| [SNX-2112](/drugs/drug_snx_2112/) | [Dong_2015 · nlmixr2lib_nanocrystal_rat_pbpk](/drugs/drug_snx_2112/Snx2112_Dong2015_nlmixr2lib_nanocrystal_rat_pbpk.md) | needs_review | unchecked |
+| [SNX-2112](/drugs/drug_snx_2112/) | [Dong_2015 · nlmixr2lib_rat_pbpk](/drugs/drug_snx_2112/Snx2112_Dong2015_nlmixr2lib_rat_pbpk.md) | needs_review | unchecked |
+| [Sodium arsenate](/drugs/toxin_sodium_arsenate/) | [Diacomanolis_2013 · reference](/drugs/toxin_sodium_arsenate/SodiumArsenate_Diacomanolis2013_reference.md) | needs_review | unchecked |
+| [Sodium arsenate](/drugs/toxin_sodium_arsenate/) | [Diacomanolis_2014 · reference](/drugs/toxin_sodium_arsenate/SodiumArsenate_Diacomanolis2014_reference.md) | needs_review | unchecked |
+| [Sodium arsenate](/drugs/toxin_sodium_arsenate/) | [Liu_2006 · naaso_4](/drugs/toxin_sodium_arsenate/SodiumArsenate_Liu2006_naaso_4.md) | needs_review | unchecked |
+| [Sodium arsenate](/drugs/toxin_sodium_arsenate/) | [Liu_2006 · reference](/drugs/toxin_sodium_arsenate/SodiumArsenate_Liu2006_reference.md) | needs_review | unchecked |
+| [Sodium chloride](/drugs/toxin_sodium_chloride/) | [Hahn_2020 · reference](/drugs/toxin_sodium_chloride/SodiumChloride_Hahn2020_reference.md) | needs_review | unchecked |
+| [Sodium cyanide](/drugs/toxin_sodium_cyanide/) | [Sousa_2003 · goats](/drugs/toxin_sodium_cyanide/SodiumCyanide_Sousa2003_goats.md) | needs_review | unchecked |
+| [Sodium cyanide](/drugs/toxin_sodium_cyanide/) | [Sousa_2003 · pigs](/drugs/toxin_sodium_cyanide/SodiumCyanide_Sousa2003_pigs.md) | needs_review | unchecked |
+| [Sodium cyanide](/drugs/toxin_sodium_cyanide/) | [Sousa_2003 · rats](/drugs/toxin_sodium_cyanide/SodiumCyanide_Sousa2003_rats.md) | needs_review | unchecked |
+| [Sodium dehydroacetate](/drugs/toxin_sodium_dehydroacetate/) | [Chen_2021 · pop](/drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop.md) | needs_review | confirmed |
+| [Sodium dehydroacetate](/drugs/toxin_sodium_dehydroacetate/) | [Chen_2021 · pop_2](/drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2.md) | needs_review | confirmed |
+| [Sodium dehydroacetate](/drugs/toxin_sodium_dehydroacetate/) | [Liu_2018 · reference](/drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Liu2018_reference.md) | needs_review | confirmed |
+| [sodium fluoride (18F)](/drugs/drug_sodium_fluoride_18f/) | [Cook_2002 · reference](/drugs/drug_sodium_fluoride_18f/SodiumFluoride18f_Cook2002_reference.md) | needs_review | partial |
+| [sodium iodide (131I)](/drugs/drug_sodium_iodide_131i/) | [Hardiansyah_2025 · reference](/drugs/drug_sodium_iodide_131i/SodiumIodide131i_Hardiansyah2025_reference.md) | needs_review | partial |
+| [Sodium nitrite](/drugs/toxin_sodium_nitrite/) | [Rix_2015 · reference](/drugs/toxin_sodium_nitrite/SodiumNitrite_Rix2015_reference.md) | needs_review | unchecked |
+| [sodium oxybate](/drugs/drug_sodium_oxybate/) | [Chen_2020 · nlmixr2lib](/drugs/drug_sodium_oxybate/SodiumOxybate_Chen2020_nlmixr2lib.md) | needs_review | unchecked |
+| [Sodium perchlorate](/drugs/toxin_sodium_perchlorate/) | [Eder_2020 · reference](/drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Eder2020_reference.md) | needs_review | unchecked |
+| [Sodium perchlorate](/drugs/toxin_sodium_perchlorate/) | [Yu_2002 · reference](/drugs/toxin_sodium_perchlorate/SodiumPerchlorate_Yu2002_reference.md) | needs_review | unchecked |
+| [sodium salicylate](/drugs/drug_sodium_salicylate/) | [Kotschwar_2009 · reference](/drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md) | needs_review | partial |
+| [Sodium selenite](/drugs/toxin_sodium_selenite/) | [Brodin_2015 · reference](/drugs/toxin_sodium_selenite/SodiumSelenite_Brodin2015_reference.md) | needs_review | unchecked |
+| [Sodium selenite](/drugs/toxin_sodium_selenite/) | [Jäger_2016 · reference](/drugs/toxin_sodium_selenite/SodiumSelenite_Jger2016_reference.md) | needs_review | unchecked |
+| [Sodium selenite](/drugs/toxin_sodium_selenite/) | [Patterson_1992 · reference](/drugs/toxin_sodium_selenite/SodiumSelenite_Patterson1992_reference.md) | needs_review | unchecked |
+| [Sodium selenite](/drugs/toxin_sodium_selenite/) | [Xing_2019 · reference](/drugs/toxin_sodium_selenite/SodiumSelenite_Xing2019_reference.md) | needs_review | unchecked |
+| [Sodium selenite](/drugs/toxin_sodium_selenite/) | [Zhang_2020 · reference](/drugs/toxin_sodium_selenite/SodiumSelenite_Zhang2020_reference.md) | needs_review | unchecked |
+| [sodium zirconium cyclosilicate](/drugs/drug_sodium_zirconium_cyclosilicate/) | [Penland_2024 · nlmixr2lib](/drugs/drug_sodium_zirconium_cyclosilicate/SodiumZirconiumCyclosilicate_Penland2024_nlmixr2lib.md) | needs_review | unchecked |
+| [sofosbuvir](/drugs/drug_sofosbuvir/) | [Rower_2015_2 · reference](/drugs/drug_sofosbuvir/Sofosbuvir_Rower2015v2_reference.md) | needs_review | partial |
+| [solifenacin](/drugs/drug_solifenacin/) | [Tannenbaum_2020 · nlmixr2lib_ndo](/drugs/drug_solifenacin/Solifenacin_Tannenbaum2020_nlmixr2lib_ndo.md) | needs_review | unchecked |
+| [solifenacin](/drugs/drug_solifenacin/) | [Tannenbaum_2020 · nlmixr2lib_ndo_under5](/drugs/drug_solifenacin/Solifenacin_Tannenbaum2020_nlmixr2lib_ndo_under5.md) | needs_review | unchecked |
+| [solifenacin](/drugs/drug_solifenacin/) | [Tannenbaum_2020 · nlmixr2lib_oab](/drugs/drug_solifenacin/Solifenacin_Tannenbaum2020_nlmixr2lib_oab.md) | needs_review | unchecked |
+| [solriamfetol](/drugs/drug_solriamfetol/) | [Zomorodi_2018_ACoP · reference](/drugs/drug_solriamfetol/Solriamfetol_Zomorodi2018_reference.md) | needs_review | partial |
+| [somapacitan](/drugs/drug_somapacitan/) | [Juul_2019 · nlmixr2lib](/drugs/drug_somapacitan/Somapacitan_Juul2019_nlmixr2lib.md) | needs_review | unchecked |
+| [somatropin](/drugs/drug_somatropin/) | [Papathanasiou_2021 · nlmixr2lib](/drugs/drug_somatropin/Somatropin_Papathanasiou2021_nlmixr2lib.md) | needs_review | unchecked |
+| [somatropin](/drugs/drug_somatropin/) | [Thorsted_2016 · nlmixr2lib](/drugs/drug_somatropin/Somatropin_Thorsted2016_nlmixr2lib.md) | needs_review | unchecked |
+| [somatropin](/drugs/drug_somatropin/) | [Thorsted_2016 · nlmixr2lib_rat](/drugs/drug_somatropin/Somatropin_Thorsted2016_nlmixr2lib_rat.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Agarwal_2011 · nlmixr2lib_bcrp](/drugs/drug_sorafenib/Sorafenib_Agarwal2011_nlmixr2lib_bcrp.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Agarwal_2011 · nlmixr2lib_pgp](/drugs/drug_sorafenib/Sorafenib_Agarwal2011_nlmixr2lib_pgp.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Altalal_2023 · reference](/drugs/drug_sorafenib/Sorafenib_Altalal2023_reference.md) | needs_review | confirmed |
+| [sorafenib](/drugs/drug_sorafenib/) | [Choi_2021 · nlmixr2lib_mouse](/drugs/drug_sorafenib/Sorafenib_Choi2021_nlmixr2lib_mouse.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Grevel_2019 · nlmixr2lib](/drugs/drug_sorafenib/Sorafenib_Grevel2019_nlmixr2lib.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Huh_2021 · nexavar_200_mg](/drugs/drug_sorafenib/Sorafenib_Huh2021_nexavar_200_mg.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Huh_2021 · nlmixr2lib](/drugs/drug_sorafenib/Sorafenib_Huh2021_nlmixr2lib.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Huh_2021 · parameter_estimates_relative_standard_error](/drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Huh_2021 · syo_1644_100_mg](/drugs/drug_sorafenib/Sorafenib_Huh2021_syo_1644_100_mg.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Huh_2021 · syo_1644_150_mg](/drugs/drug_sorafenib/Sorafenib_Huh2021_syo_1644_150_mg.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Huh_2021 · syo_1644_200_mg](/drugs/drug_sorafenib/Sorafenib_Huh2021_syo_1644_200_mg.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Jain_2011 · nlmixr2lib](/drugs/drug_sorafenib/Sorafenib_Jain2011_nlmixr2lib.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [LE_2019_PAGE · reference](/drugs/drug_sorafenib/Sorafenib_LE2019_reference.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Liu_2015_ACoP_2 · reference](/drugs/drug_sorafenib/Sorafenib_Liu2015_reference.md) | needs_review | confirmed |
+| [sorafenib](/drugs/drug_sorafenib/) | [Liu_2018 · nlmixr2lib](/drugs/drug_sorafenib/Sorafenib_Liu2018_nlmixr2lib.md) | needs_review | unchecked |
+| [sorafenib](/drugs/drug_sorafenib/) | [Prins_2014_ACoP · reference](/drugs/drug_sorafenib/Sorafenib_Prins2014_reference.md) | needs_review | partial |
+| [sorafenib](/drugs/drug_sorafenib/) | [Wan_2025 · nlmixr2lib_qsp](/drugs/drug_sorafenib/Sorafenib_Wan2025_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [Sorafenib](/drugs/toxin_sorafenib/) | [Karovic_2014 · reference](/drugs/toxin_sorafenib/Sorafenib_Karovic2014_reference.md) | needs_review | unchecked |
+| [Sorfequiline](/drugs/drug_sorfequiline/) | [Calderin_2026 · nlmixr2lib](/drugs/drug_sorfequiline/Sorfequiline_Calderin2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sotalol](/drugs/drug_sotalol/) | [Hanyok_1993_2 · reference](/drugs/drug_sotalol/Sotalol_Hanyok1993v2_reference.md) | needs_review | partial |
+| [sotalol](/drugs/drug_sotalol/) | [Salazar_1997 · reference](/drugs/drug_sotalol/Sotalol_Salazar1997_reference.md) | needs_review | partial |
+| [sotalol](/drugs/drug_sotalol/) | [Yellepeddi_2025 · nlmixr2lib](/drugs/drug_sotalol/Sotalol_Yellepeddi2025_nlmixr2lib.md) | needs_review | unchecked |
+| [soticlestat](/drugs/drug_soticlestat/) | [Yin_2023 · nlmixr2lib](/drugs/drug_soticlestat/Soticlestat_Yin2023_nlmixr2lib.md) | needs_review | unchecked |
+| [soticlestat](/drugs/drug_soticlestat/) | [Yin_2024 · nlmixr2lib](/drugs/drug_soticlestat/Soticlestat_Yin2024_nlmixr2lib.md) | needs_review | unchecked |
+| [sotrovimab](/drugs/drug_sotrovimab/) | [Sager_2023 · nlmixr2lib](/drugs/drug_sotrovimab/Sotrovimab_Sager2023_nlmixr2lib.md) | needs_review | unchecked |
+| [sotrovimab](/drugs/drug_sotrovimab/) | [Sager_2023 · nlmixr2lib_progression](/drugs/drug_sotrovimab/Sotrovimab_Sager2023_nlmixr2lib_progression.md) | needs_review | unchecked |
+| [sotrovimab](/drugs/drug_sotrovimab/) | [Sánchez-Pearson_2025 · reference](/drugs/drug_sotrovimab/Sotrovimab_SnchezPearson2025_reference.md) | needs_review | partial |
+| [sparsentan](/drugs/drug_sparsentan/) | [Wada_2023 · nlmixr2lib](/drugs/drug_sparsentan/Sparsentan_Wada2023_nlmixr2lib.md) | needs_review | unchecked |
+| [sparteine](/drugs/drug_sparteine/) | [Brøsen_2001 · reference](/drugs/drug_sparteine/Sparteine_Brsen2001_reference.md) | needs_review | partial |
+| [sparteine](/drugs/drug_sparteine/) | [Eichelbaum_1997 · reference](/drugs/drug_sparteine/Sparteine_Eichelbaum1997_reference.md) | needs_review | partial |
+| [spectinamide 1599](/drugs/drug_spectinamide_1599/) | [Wagh_2018_ACoP · reference](/drugs/drug_spectinamide_1599/Spectinamide1599_Wagh2018_reference.md) | needs_review | partial |
+| [spesolimab](/drugs/drug_spesolimab/) | [Ahlberg_2019 · nlmixr2lib](/drugs/drug_spesolimab/Spesolimab_Ahlberg2019_nlmixr2lib.md) | needs_review | unchecked |
+| [spesolimab](/drugs/drug_spesolimab/) | [Ahlberg_2019 · nlmixr2lib_dedrick](/drugs/drug_spesolimab/Spesolimab_Ahlberg2019_nlmixr2lib_dedrick.md) | needs_review | unchecked |
+| [Spiradoline](/drugs/drug_spiradoline/) | [Chang_2011 · nlmixr2lib_pf04455242_rat](/drugs/drug_spiradoline/Spiradoline_Chang2011_nlmixr2lib_pf04455242_rat.md) | needs_review | unchecked |
+| [spironolactone](/drugs/drug_spironolactone/) | [Chaiben_2026 · reference](/drugs/drug_spironolactone/Spironolactone_Chaiben2026_reference.md) | needs_review | partial |
+| [spironolactone](/drugs/drug_spironolactone/) | [Meid_2024 · nlmixr2lib_qsp](/drugs/drug_spironolactone/Spironolactone_Meid2024_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [Spironolactone](/drugs/toxin_spironolactone/) | [Tatipalli_2021 · reference](/drugs/toxin_spironolactone/Spironolactone_Tatipalli2021_reference.md) | needs_review | unchecked |
+| [Stamulumab](/drugs/drug_stamulumab/) | [Singh_2016 · nlmixr2lib_cyno_circumference](/drugs/drug_stamulumab/Stamulumab_Singh2016_nlmixr2lib_cyno_circumference.md) | needs_review | unchecked |
+| [Stamulumab](/drugs/drug_stamulumab/) | [Singh_2016 · nlmixr2lib_mouse](/drugs/drug_stamulumab/Stamulumab_Singh2016_nlmixr2lib_mouse.md) | needs_review | unchecked |
+| [Stamulumab](/drugs/drug_stamulumab/) | [Singh_2016 · nlmixr2lib_mouse_muscle](/drugs/drug_stamulumab/Stamulumab_Singh2016_nlmixr2lib_mouse_muscle.md) | needs_review | unchecked |
+| [stavudine](/drugs/drug_stavudine/) | [Innes_2018 · nlmixr2lib](/drugs/drug_stavudine/Stavudine_Innes2018_nlmixr2lib.md) | needs_review | unchecked |
+| [stavudine](/drugs/drug_stavudine/) | [Innes_2018 · reference](/drugs/drug_stavudine/Stavudine_Innes2018_reference.md) | needs_review | partial |
+| [stavudine](/drugs/drug_stavudine/) | [Panhard_2005_PAGE · reference](/drugs/drug_stavudine/Stavudine_Panhard2005_reference.md) | needs_review | partial |
+| [stavudine](/drugs/drug_stavudine/) | [Tatsunami_2001 · reference](/drugs/drug_stavudine/Stavudine_Tatsunami2001_reference.md) | needs_review | confirmed |
+| [stavudine](/drugs/drug_stavudine/) | [VanderWalt_2009_PAGE · reference](/drugs/drug_stavudine/Stavudine_VanderWalt2009_reference.md) | needs_review | partial |
+| [Stavudine](/drugs/toxin_stavudine/) | [Sinxadi_2010 · reference](/drugs/toxin_stavudine/Stavudine_Sinxadi2010_reference.md) | needs_review | partial |
+| [Streptokinase](/drugs/toxin_streptokinase/) | [Gemmill_1991 · reference](/drugs/toxin_streptokinase/Streptokinase_Gemmill1991_reference.md) | needs_review | partial |
+| [streptomycin](/drugs/drug_streptomycin/) | [Srivastava_2016 · nlmixr2lib_mrsa_ph50](/drugs/drug_streptomycin/Streptomycin_Srivastava2016_nlmixr2lib_mrsa_ph50.md) | needs_review | unchecked |
+| [streptomycin](/drugs/drug_streptomycin/) | [Srivastava_2016 · nlmixr2lib_mrsa_ph73](/drugs/drug_streptomycin/Streptomycin_Srivastava2016_nlmixr2lib_mrsa_ph73.md) | needs_review | unchecked |
+| [Strychnine](/drugs/toxin_strychnine/) | [Palatnick_1997 · reference](/drugs/toxin_strychnine/Strychnine_Palatnick1997_reference.md) | needs_review | partial |
+| [Strychnine](/drugs/toxin_strychnine/) | [Wood_2002 · reference](/drugs/toxin_strychnine/Strychnine_Wood2002_reference.md) | needs_review | confirmed |
+| [Succinic acid](/drugs/toxin_succinic_acid/) | [Jung_2022 · 13c4sa_po](/drugs/toxin_succinic_acid/SuccinicAcid_Jung2022_13c4sa_po.md) | needs_review | unchecked |
+| [Succinic acid](/drugs/toxin_succinic_acid/) | [Wang_2021 · reference](/drugs/toxin_succinic_acid/SuccinicAcid_Wang2021_reference.md) | needs_review | unchecked |
+| [Sucrose](/drugs/drug_sucrose/) | [Hirasawa_2022 · nlmixr2lib_rat_pbpk](/drugs/drug_sucrose/Sucrose_Hirasawa2022_nlmixr2lib_rat_pbpk.md) | needs_review | unchecked |
+| [Sudapyridine](/drugs/drug_sudapyridine/) | [Kong_2025 · nlmixr2lib](/drugs/drug_sudapyridine/Sudapyridine_Kong2025_nlmixr2lib.md) | needs_review | unchecked |
+| [sufentanil](/drugs/drug_sufentanil/) | [Bienert_2025 · nlmixr2lib](/drugs/drug_sufentanil/Sufentanil_Bienert2025_nlmixr2lib.md) | needs_review | unchecked |
+| [sufentanil](/drugs/drug_sufentanil/) | [Han_2025 · nlmixr2lib_pbpk](/drugs/drug_sufentanil/Sufentanil_Han2025_nlmixr2lib_pbpk.md) | needs_review | unchecked |
+| [sufentanil](/drugs/drug_sufentanil/) | [Nie_2025 · nlmixr2lib](/drugs/drug_sufentanil/Sufentanil_Nie2025_nlmixr2lib.md) | needs_review | unchecked |
+| [Sufentanil](/drugs/toxin_sufentanil/) | [Borsuk_2017 · reference](/drugs/toxin_sufentanil/Sufentanil_Borsuk2017_reference.md) | needs_review | partial |
+| [sugammadex](/drugs/drug_sugammadex/) | [Grześkowiak_2023 · nlmixr2lib_rocuronium](/drugs/drug_sugammadex/Sugammadex_Grzekowiak2023_nlmixr2lib_rocuronium.md) | needs_review | unchecked |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · placebo_intense_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_placebo_intense_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · placebo_moderate_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_placebo_moderate_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · sugammadex_2_mg_kg_intense_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_2_mg_kg_intense_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · sugammadex_4_mg_kg_intense_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_4_mg_kg_intense_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · sugammadex_4_mg_kg_moderate_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_4_mg_kg_moderate_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · sugammadex_8_mg_kg_intense_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_8_mg_kg_intense_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023 · sugammadex_8_mg_kg_moderate_blockade](/drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_8_mg_kg_moderate_blockade.md) | needs_review | confirmed |
+| [sugammadex](/drugs/drug_sugammadex/) | [Ji_2023_2 · reference](/drugs/drug_sugammadex/Sugammadex_Ji2023v2_reference.md) | needs_review | partial |
+| [sugammadex](/drugs/drug_sugammadex/) | [Kleijn_2011 · nlmixr2lib_rocuronium](/drugs/drug_sugammadex/Sugammadex_Kleijn2011_nlmixr2lib_rocuronium.md) | needs_review | unchecked |
+| [sugemalimab](/drugs/drug_sugemalimab/) | [Sheng_2026 · nlmixr2lib](/drugs/drug_sugemalimab/Sugemalimab_Sheng2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sugemalimab](/drugs/drug_sugemalimab/) | [Sheng_2026 · nlmixr2lib_os](/drugs/drug_sugemalimab/Sugemalimab_Sheng2026_nlmixr2lib_os.md) | needs_review | unchecked |
+| [sugemalimab](/drugs/drug_sugemalimab/) | [Sheng_2026 · nlmixr2lib_pfs_bicr](/drugs/drug_sugemalimab/Sugemalimab_Sheng2026_nlmixr2lib_pfs_bicr.md) | needs_review | unchecked |
+| [sugemalimab](/drugs/drug_sugemalimab/) | [Sheng_2026 · nlmixr2lib_pfs_inv](/drugs/drug_sugemalimab/Sugemalimab_Sheng2026_nlmixr2lib_pfs_inv.md) | needs_review | unchecked |
+| [sugemalimab](/drugs/drug_sugemalimab/) | [Wang_2025 · nlmixr2lib](/drugs/drug_sugemalimab/Sugemalimab_Wang2025_nlmixr2lib.md) | needs_review | unchecked |
+| [sulbactam](/drugs/drug_sulbactam/) | [Abouelhassan_2024_2 · nlmixr2lib_human](/drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_nlmixr2lib_human.md) | needs_review | unchecked |
+| [sulbactam](/drugs/drug_sulbactam/) | [Abouelhassan_2024_2 · nlmixr2lib_mouse](/drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_nlmixr2lib_mouse.md) | needs_review | unchecked |
+| [sulbactam](/drugs/drug_sulbactam/) | [Abouelhassan_2025 · nlmixr2lib](/drugs/drug_sulbactam/Sulbactam_Abouelhassan2025_nlmixr2lib.md) | needs_review | unchecked |
+| [sulbactam](/drugs/drug_sulbactam/) | [Foulds_1983 · reference](/drugs/drug_sulbactam/Sulbactam_Foulds1983_reference.md) | needs_review | partial |
+| [sulbactam](/drugs/drug_sulbactam/) | [Jaruratanasirikul_2019 · reference](/drugs/drug_sulbactam/Sulbactam_Jaruratanasirikul2019_reference.md) | needs_review | partial |
+| [sulbactam](/drugs/drug_sulbactam/) | [LopezArguello_2023 · nlmixr2lib_qsp](/drugs/drug_sulbactam/Sulbactam_LopezArguello2023_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [Sulfadoxine](/drugs/drug_sulfadoxine/) | [Karunajeewa_2009 · nlmixr2lib](/drugs/drug_sulfadoxine/Sulfadoxine_Karunajeewa2009_nlmixr2lib.md) | needs_review | unchecked |
+| [Sulfadoxine](/drugs/drug_sulfadoxine/) | [Odongo_2015 · nlmixr2lib_sulfadoxinepyrimethamine](/drugs/drug_sulfadoxine/Sulfadoxine_Odongo2015_nlmixr2lib_sulfadoxinepyrimethamine.md) | needs_review | unchecked |
+| [Sulfadoxine](/drugs/drug_sulfadoxine/) | [de_2017 · nlmixr2lib_sulfadoxinepyrimethamine](/drugs/drug_sulfadoxine/Sulfadoxine_de2017_nlmixr2lib_sulfadoxinepyrimethamine.md) | needs_review | unchecked |
+| [Sulfadoxine](/drugs/drug_sulfadoxine/) | [de_2018 · nlmixr2lib_sulfadoxinepyrimethamine](/drugs/drug_sulfadoxine/Sulfadoxine_de2018_nlmixr2lib_sulfadoxinepyrimethamine.md) | needs_review | unchecked |
+| [sulfamethoxazole](/drugs/drug_sulfamethoxazole/) | [Chen_2025 · reference](/drugs/drug_sulfamethoxazole/Sulfamethoxazole_Chen2025_reference.md) | needs_review | confirmed |
+| [sulfamethoxazole](/drugs/drug_sulfamethoxazole/) | [Leegwater_2025 · nlmixr2lib](/drugs/drug_sulfamethoxazole/Sulfamethoxazole_Leegwater2025_nlmixr2lib.md) | needs_review | unchecked |
+| [sulfamethoxazole](/drugs/drug_sulfamethoxazole/) | [Liu_2018 · nlmixr2lib_mouse_qsp](/drugs/drug_sulfamethoxazole/Sulfamethoxazole_Liu2018_nlmixr2lib_mouse_qsp.md) | needs_review | unchecked |
+| [Sulfasalazine](/drugs/toxin_sulfasalazine/) | [Gotanda_2016 · reference](/drugs/toxin_sulfasalazine/Sulfasalazine_Gotanda2016_reference.md) | needs_review | confirmed |
+| [sulindac](/drugs/drug_sulindac/) | [Song_2016_PAGE · reference](/drugs/drug_sulindac/Sulindac_Song2016_reference.md) | needs_review | confirmed |
+| [sultiame](/drugs/drug_sultiame/) | [Dao_2020 · nlmixr2lib](/drugs/drug_sultiame/Sultiame_Dao2020_nlmixr2lib.md) | needs_review | unchecked |
+| [sultiame](/drugs/drug_sultiame/) | [Dao_2020 · reference](/drugs/drug_sultiame/Sultiame_Dao2020_reference.md) | needs_review | partial |
+| [sumatriptan](/drugs/drug_sumatriptan/) | [Lee_2015 · nlmixr2lib](/drugs/drug_sumatriptan/Sumatriptan_Lee2015_nlmixr2lib.md) | needs_review | unchecked |
+| [sumatriptan](/drugs/drug_sumatriptan/) | [Ohk_2018_PAGE · reference](/drugs/drug_sumatriptan/Sumatriptan_Ohk2018_reference.md) | needs_review | partial |
+| [sumatriptan](/drugs/drug_sumatriptan/) | [Ohk_2022 · nlmixr2lib](/drugs/drug_sumatriptan/Sumatriptan_Ohk2022_nlmixr2lib.md) | needs_review | unchecked |
+| [sumatriptan](/drugs/drug_sumatriptan/) | [Ohk_2022 · total](/drugs/drug_sumatriptan/Sumatriptan_Ohk2022_total.md) | needs_review | unchecked |
+| [Sumatriptan](/drugs/toxin_sumatriptan/) | [Humphrey_1991 · reference](/drugs/toxin_sumatriptan/Sumatriptan_Humphrey1991_reference.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [AitOudhia_2016 · nlmixr2lib](/drugs/drug_sunitinib/Sunitinib_AitOudhia2016_nlmixr2lib.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Centanni_2025 · nlmixr2lib_thrombocytopenia](/drugs/drug_sunitinib/Sunitinib_Centanni2025_nlmixr2lib_thrombocytopenia.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013 · nlmixr2lib_dbp](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_dbp.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013 · nlmixr2lib_hansson_2013c](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_hansson_2013c.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013 · nlmixr2lib_hfs](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_hfs.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013 · nlmixr2lib_myelosuppression](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_myelosuppression.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013 · nlmixr2lib_os](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_os.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013 · nlmixr2lib_svegfr3_os](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_svegfr3_os.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013a_sunitinib · nlmixr2lib_hansson_2013a](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_hansson_2013a.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Hansson_2013b_sunitinib · nlmixr2lib_hansson_2013b](/drugs/drug_sunitinib/Sunitinib_Hansson2013_nlmixr2lib_hansson_2013b.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_alt](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_alt.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_anc](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_anc.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_ast](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_ast.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_dbp](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_dbp.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_fatigue](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_fatigue.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_hb](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_hb.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_hfs](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_hfs.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_lvef](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_lvef.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_lymphocytes](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_lymphocytes.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_nausea](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_nausea.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_plt](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_plt.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_sld](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_sld.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_su12662](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_su12662.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Khosravan_2021 · nlmixr2lib_vomiting](/drugs/drug_sunitinib/Sunitinib_Khosravan2021_nlmixr2lib_vomiting.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Liu_2020 · reference](/drugs/drug_sunitinib/Sunitinib_Liu2020_reference.md) | needs_review | partial |
+| [sunitinib](/drugs/drug_sunitinib/) | [Liu_2026 · nlmixr2lib](/drugs/drug_sunitinib/Sunitinib_Liu2026_nlmixr2lib.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Liu_2026 · nlmixr2lib_multistate](/drugs/drug_sunitinib/Sunitinib_Liu2026_nlmixr2lib_multistate.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [NA_NA_sunitinib · nlmixr2lib_na_na](/drugs/drug_sunitinib/Sunitinib_NANAsunitinib_nlmixr2lib_na_na.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Naeem_2024 · reference](/drugs/drug_sunitinib/Sunitinib_Naeem2024_reference.md) | needs_review | confirmed |
+| [sunitinib](/drugs/drug_sunitinib/) | [Schindler_2016 · nlmixr2lib](/drugs/drug_sunitinib/Sunitinib_Schindler2016_nlmixr2lib.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Schindler_2017 · nlmixr2lib_fatigue](/drugs/drug_sunitinib/Sunitinib_Schindler2017_nlmixr2lib_fatigue.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Schindler_2017 · nlmixr2lib_hfs](/drugs/drug_sunitinib/Sunitinib_Schindler2017_nlmixr2lib_hfs.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wan_2025 · nlmixr2lib_qsp](/drugs/drug_sunitinib/Sunitinib_Wan2025_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_alt](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_alt.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_anc](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_anc.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_dbp](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_dbp.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_hb](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_hb.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_lymphocytes](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_lymphocytes.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_plt](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_plt.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_su12662](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_su12662.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2020 · nlmixr2lib_wbc](/drugs/drug_sunitinib/Sunitinib_Wang2020_nlmixr2lib_wbc.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Wang_2021 · nlmixr2lib_su12662](/drugs/drug_sunitinib/Sunitinib_Wang2021_nlmixr2lib_su12662.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Yu_2015 · nlmixr2lib](/drugs/drug_sunitinib/Sunitinib_Yu2015_nlmixr2lib.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Yu_2015 · reference](/drugs/drug_sunitinib/Sunitinib_Yu2015_reference.md) | needs_review | partial |
+| [sunitinib](/drugs/drug_sunitinib/) | [Zhang_2014 · nlmixr2lib_vegfr_qsp](/drugs/drug_sunitinib/Sunitinib_Zhang2014_nlmixr2lib_vegfr_qsp.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [Zhang_2018 · nlmixr2lib](/drugs/drug_sunitinib/Sunitinib_Zhang2018_nlmixr2lib.md) | needs_review | unchecked |
+| [sunitinib](/drugs/drug_sunitinib/) | [van_2011 · nlmixr2lib](/drugs/drug_sunitinib/Sunitinib_van2011_nlmixr2lib.md) | needs_review | unchecked |
+| [Suramin](/drugs/drug_suramin/) | [Kosarek_2006 · reference](/drugs/drug_suramin/Suramin_Kosarek2006_reference.md) | needs_review | partial |
+| [sutimlimab](/drugs/drug_sutimlimab/) | [Bartko_2018 · nlmixr2lib](/drugs/drug_sutimlimab/Sutimlimab_Bartko2018_nlmixr2lib.md) | needs_review | unchecked |
+| [Symmetric dimethylarginine](/drugs/drug_symmetric_dimethylarginine/) | [Guo_2022 · nlmixr2lib_pf_06939999](/drugs/drug_symmetric_dimethylarginine/SymmetricDimethylarginine_Guo2022_nlmixr2lib_pf_06939999.md) | needs_review | unchecked |
+| [T2 Toxin](/drugs/toxin_t2_toxin/) | [Beasley_1986 · reference](/drugs/toxin_t2_toxin/T2Toxin_Beasley1986_reference.md) | needs_review | unchecked |
+| [Tabalumab](/drugs/drug_tabalumab/) | [Ji_2013_ACoP_2 · reference](/drugs/drug_tabalumab/Tabalumab_Ji2013_reference.md) | needs_review | partial |
+| [tacrine](/drugs/drug_tacrine/) | [Holford_1992 · nlmixr2lib](/drugs/drug_tacrine/Tacrine_Holford1992_nlmixr2lib.md) | needs_review | unchecked |
+| [Tacrine](/drugs/toxin_tacrine/) | [Johansson_1993 · reference](/drugs/toxin_tacrine/Tacrine_Johansson1993_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [AbdelJalil_2013 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_AbdelJalil2013_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Agergaard_2024_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Agergaard2024_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Andreu_2013_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Andreu2013_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Andrews_2017_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Andrews2017_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Antignac_2007 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Antignac2007_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Bai_2024 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Bai2024_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Benkali_2010 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Benkali2010_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Bergmann_2014 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Bergmann2014_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Bruce_1996_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Bruce1996_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Cai_2022 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Cai2022_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Cai_2022 · nlmixr2lib_mm](/drugs/drug_tacrolimus/Tacrolimus_Cai2022_nlmixr2lib_mm.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Chamzas_2024 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Chamzas2024_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Chen_2022b_tacrolimus · nlmixr2lib_chen_2022b](/drugs/drug_tacrolimus/Tacrolimus_Chen2022_nlmixr2lib_chen_2022b.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Chen_2023 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Chen2023_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Choi_2022_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Choi2022_reference.md) | needs_review | confirmed |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [CirrincioneDall_2011 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_CirrincioneDall2011_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [ElKhateeb_2023 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_ElKhateeb2023_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [ElKhateeb_2023 · nlmixr2lib_ckdstage](/drugs/drug_tacrolimus/Tacrolimus_ElKhateeb2023_nlmixr2lib_ckdstage.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [ElKhateeb_2023 · nlmixr2lib_egfr](/drugs/drug_tacrolimus/Tacrolimus_ElKhateeb2023_nlmixr2lib_egfr.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Farandzha_2018_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Farandzha2018_reference.md) | needs_review | confirmed |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Fontova_2023 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Fontova2023_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Franken_2022 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Franken2022_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Golubović_2015_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Golubovi2015PAGE_reference.md) | needs_review | confirmed |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Hoffert_2026_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Hoffert2026_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Hou_2025 · reference](/drugs/drug_tacrolimus/Tacrolimus_Hou2025_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Itohara_2019 · nlmixr2lib_pbpk](/drugs/drug_tacrolimus/Tacrolimus_Itohara2019_nlmixr2lib_pbpk.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Ji_2018 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Ji2018_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Kamp_2023 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Kamp2023_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Kim_2018 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Kim2018_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Kim_2019 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Kim2019_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Kirubakaran_2021_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Kirubakaran2021_reference.md) | needs_review | partial |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Koomen_2023 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Koomen2023_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Leber_2023 · nlmixr2lib_sheep](/drugs/drug_tacrolimus/Tacrolimus_Leber2023_nlmixr2lib_sheep.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Liu_2022 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Liu2022_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Liu_2022 · nlmixr2lib_cyp3a5](/drugs/drug_tacrolimus/Tacrolimus_Liu2022_nlmixr2lib_cyp3a5.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Lu_2019 · nlmixr2lib_industry_meta](/drugs/drug_tacrolimus/Tacrolimus_Lu2019_nlmixr2lib_industry_meta.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Martial_2021 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Martial2021_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Miano_2024 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Miano2024_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Moes_2016 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Moes2016_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Mohamed_2026 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Mohamed2026_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [MohammedAli_2023 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_MohammedAli2023_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [MohammedAli_2025 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_MohammedAli2025_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Nanga_2019 · nlmixr2lib_metaanalysis](/drugs/drug_tacrolimus/Tacrolimus_Nanga2019_nlmixr2lib_metaanalysis.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Ohk_2016_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Ohk2016_reference.md) | needs_review | confirmed |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Ohk_2017_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Ohk2017_reference.md) | needs_review | confirmed |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Passey_2011 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Passey2011_nlmixr2lib.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Pei_2023 · nlmixr2lib_pbpk](/drugs/drug_tacrolimus/Tacrolimus_Pei2023_nlmixr2lib_pbpk.md) | needs_review | unchecked |
+| [tacrolimus](/drugs/drug_tacrolimus/) | [Press_2007_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Press2007_reference.md) | needs_review | partial |
 | [tacrolimus](/drugs/drug_tacrolimus/) | [Press_2008_PAGE · reference](/drugs/drug_tacrolimus/Tacrolimus_Press2008_reference.md) | needs_review | confirmed |
 | [tacrolimus](/drugs/drug_tacrolimus/) | [Saqr_2024 · nlmixr2lib](/drugs/drug_tacrolimus/Tacrolimus_Saqr2024_nlmixr2lib.md) | needs_review | unchecked |
 | [tacrolimus](/drugs/drug_tacrolimus/) | [Sikma_2020 · nlmixr2lib_unbound_plasma](/drugs/drug_tacrolimus/Tacrolimus_Sikma2020_nlmixr2lib_unbound_plasma.md) | needs_review | unchecked |
@@ -33,7 +448,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [tadalafil](/drugs/drug_tadalafil/) | [Na_2019 · group_t](/drugs/drug_tadalafil/Tadalafil_Na2019_group_t.md) | needs_review | partial |
 | [tafamidis](/drugs/drug_tafamidis/) | [Ulaszek_2026 · nlmixr2lib_qsp](/drugs/drug_tafamidis/Tafamidis_Ulaszek2026_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [tafenoquine](/drugs/drug_tafenoquine/) | [Bachhav_2023 · reference](/drugs/drug_tafenoquine/Tafenoquine_Bachhav2023_reference.md) | needs_review | confirmed |
-| [tafenoquine](/drugs/drug_tafenoquine/) | [Edstein_2001 · nlmixr2lib](/drugs/drug_tafenoquine/Tafenoquine_Edstein2001_nlmixr2lib.md) | needs_review | partial |
+| [tafenoquine](/drugs/drug_tafenoquine/) | [Edstein_2001 · nlmixr2lib](/drugs/drug_tafenoquine/Tafenoquine_Edstein2001_nlmixr2lib.md) | needs_review | unchecked |
 | [tafenoquine](/drugs/drug_tafenoquine/) | [Tenero_2015_ACoP · reference](/drugs/drug_tafenoquine/Tafenoquine_Tenero2015_reference.md) | needs_review | partial |
 | [tafenoquine](/drugs/drug_tafenoquine/) | [Watson_2022 · reference](/drugs/drug_tafenoquine/Tafenoquine_Watson2022_reference.md) | needs_review | partial |
 | [Tafolecimab](/drugs/drug_tafolecimab/) | [Yan_2023 · nlmixr2lib](/drugs/drug_tafolecimab/Tafolecimab_Yan2023_nlmixr2lib.md) | needs_review | unchecked |
@@ -43,11 +458,15 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [talazoparib](/drugs/drug_talazoparib/) | [Guo_2022 · moderate_hepatic](/drugs/drug_talazoparib/Talazoparib_Guo2022_moderate_hepatic.md) | needs_review | partial |
 | [talazoparib](/drugs/drug_talazoparib/) | [Guo_2022 · normal_hepatic](/drugs/drug_talazoparib/Talazoparib_Guo2022_normal_hepatic.md) | needs_review | partial |
 | [talazoparib](/drugs/drug_talazoparib/) | [Guo_2022 · severe_hepatic](/drugs/drug_talazoparib/Talazoparib_Guo2022_severe_hepatic.md) | needs_review | partial |
+| [talazoparib](/drugs/drug_talazoparib/) | [Hadigol_2026 · nlmixr2lib_enzalutamide](/drugs/drug_talazoparib/Talazoparib_Hadigol2026_nlmixr2lib_enzalutamide.md) | needs_review | unchecked |
 | [talinolol](/drugs/drug_talinolol/) | [Asaumi_2022 · nlmixr2lib_rifampicin_pbpk](/drugs/drug_talinolol/Talinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk.md) | needs_review | unchecked |
 | [talquetamab](/drugs/drug_talquetamab/) | [Gong_2025 · nlmixr2lib](/drugs/drug_talquetamab/Talquetamab_Gong2025_nlmixr2lib.md) | needs_review | unchecked |
 | [tamoxifen](/drugs/drug_tamoxifen/) | [Nakamura_2018 · nlmixr2lib_pbpk](/drugs/drug_tamoxifen/Tamoxifen_Nakamura2018_nlmixr2lib_pbpk.md) | needs_review | unchecked |
+| [tamoxifen](/drugs/drug_tamoxifen/) | [ter_2014 · nlmixr2lib](/drugs/drug_tamoxifen/Tamoxifen_ter2014_nlmixr2lib.md) | needs_review | unchecked |
 | [Tamoxifen](/drugs/toxin_tamoxifen/) | [Oturkar_2024 · reference](/drugs/toxin_tamoxifen/Tamoxifen_Oturkar2024_reference.md) | needs_review | partial |
 | [tanezumab](/drugs/drug_tanezumab/) | [Cleton_2011_PAGE · reference](/drugs/drug_tanezumab/Tanezumab_Cleton2011_reference.md) | needs_review | confirmed |
+| [tanezumab](/drugs/drug_tanezumab/) | [Jonsson_2016 · nlmixr2lib](/drugs/drug_tanezumab/Tanezumab_Jonsson2016_nlmixr2lib.md) | needs_review | unchecked |
+| [Taniborbactam](/drugs/drug_taniborbactam/) | [Fouad_2025 · nlmixr2lib](/drugs/drug_taniborbactam/Taniborbactam_Fouad2025_nlmixr2lib.md) | needs_review | unchecked |
 | [Taniborbactam](/drugs/drug_taniborbactam/) | [Principe_2022 · reference](/drugs/drug_taniborbactam/Taniborbactam_Principe2022_reference.md) | needs_review | partial |
 | [tapentadol](/drugs/drug_tapentadol/) | [Khalil_2020 · final_final_model_with_fixed_exponents](/drugs/drug_tapentadol/Tapentadol_Khalil2020_final_final_model_with_fixed_exponents.md) | needs_review | confirmed |
 | [tapentadol](/drugs/drug_tapentadol/) | [Khalil_2020 · nlmixr2lib_allometryestimated](/drugs/drug_tapentadol/Tapentadol_Khalil2020_nlmixr2lib_allometryestimated.md) | needs_review | unchecked |
@@ -68,6 +487,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [tebipenem](/drugs/drug_tebipenem/) | [Ganesan_2023 · nlmixr2lib](/drugs/drug_tebipenem/Tebipenem_Ganesan2023_nlmixr2lib.md) | needs_review | unchecked |
 | [teclistamab](/drugs/drug_teclistamab/) | [ChandralayamAyyappaMenon_2026 · nlmixr2lib_qsp](/drugs/drug_teclistamab/Teclistamab_ChandralayamAyyappaMenon2026_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [teclistamab](/drugs/drug_teclistamab/) | [Gevertz_2025 · nlmixr2lib_qsp](/drugs/drug_teclistamab/Teclistamab_Gevertz2025_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [teclistamab](/drugs/drug_teclistamab/) | [Miao_2023 · nlmixr2lib](/drugs/drug_teclistamab/Teclistamab_Miao2023_nlmixr2lib.md) | needs_review | unchecked |
 | [Tedatioxetine](/drugs/drug_tedatioxetine/) | [Frederiksen_2021 · nlmixr2lib](/drugs/drug_tedatioxetine/Tedatioxetine_Frederiksen2021_nlmixr2lib.md) | needs_review | unchecked |
 | [tedizolid](/drugs/drug_tedizolid/) | [Li_2021 · nlmixr2lib](/drugs/drug_tedizolid/Tedizolid_Li2021_nlmixr2lib.md) | needs_review | unchecked |
 | [teduglutide](/drugs/drug_teduglutide/) | [Marier_2021 · nlmixr2lib_ppsv](/drugs/drug_teduglutide/Teduglutide_Marier2021_nlmixr2lib_ppsv.md) | needs_review | unchecked |
@@ -103,20 +523,25 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Temazepam](/drugs/toxin_temazepam/) | [Müller_1987 · reference](/drugs/toxin_temazepam/Temazepam_Mller1987_reference.md) | needs_review | partial |
 | [Temazepam](/drugs/toxin_temazepam/) | [Wang_2022 · reference](/drugs/toxin_temazepam/Temazepam_Wang2022_reference.md) | needs_review | confirmed |
 | [Temazepam](/drugs/toxin_temazepam/) | [Zhao_2017 · reference](/drugs/toxin_temazepam/Temazepam_Zhao2017_reference.md) | needs_review | partial |
+| [temocapril](/drugs/drug_temocapril/) | [Luo_2024 · nlmixr2lib_pbpk](/drugs/drug_temocapril/Temocapril_Luo2024_nlmixr2lib_pbpk.md) | needs_review | unchecked |
 | [temocillin](/drugs/drug_temocillin/) | [Bastos_2014_PAGE · reference](/drugs/drug_temocillin/Temocillin_Bastos2014_reference.md) | needs_review | partial |
 | [temocillin](/drugs/drug_temocillin/) | [Bastos_2015_PAGE · reference](/drugs/drug_temocillin/Temocillin_Bastos2015_reference.md) | needs_review | confirmed |
 | [temocillin](/drugs/drug_temocillin/) | [Bastos_2016_PAGE · reference](/drugs/drug_temocillin/Temocillin_Bastos2016_reference.md) | needs_review | confirmed |
-| [temocillin](/drugs/drug_temocillin/) | [Ngougni_2022 · nlmixr2lib](/drugs/drug_temocillin/Temocillin_Ngougni2022_nlmixr2lib.md) | needs_review | partial |
+| [temocillin](/drugs/drug_temocillin/) | [Ngougni_2022 · nlmixr2lib](/drugs/drug_temocillin/Temocillin_Ngougni2022_nlmixr2lib.md) | needs_review | unchecked |
 | [temocillin](/drugs/drug_temocillin/) | [Ngougni_2022 · reference](/drugs/drug_temocillin/Temocillin_Ngougni2022_reference.md) | needs_review | partial |
-| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_atcc25922](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_atcc25922.md) | needs_review | partial |
-| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_isolmic16](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_isolmic16.md) | needs_review | partial |
-| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_isolmic4](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_isolmic4.md) | needs_review | partial |
-| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_isolmic8](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_isolmic8.md) | needs_review | partial |
+| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_atcc25922](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_atcc25922.md) | needs_review | unchecked |
+| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_isolmic16](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_isolmic16.md) | needs_review | unchecked |
+| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_isolmic4](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_isolmic4.md) | needs_review | unchecked |
+| [temocillin](/drugs/drug_temocillin/) | [van_2024 · nlmixr2lib_isolmic8](/drugs/drug_temocillin/Temocillin_van2024_nlmixr2lib_isolmic8.md) | needs_review | unchecked |
 | [temocillin](/drugs/drug_temocillin/) | [van_2024 · reference](/drugs/drug_temocillin/Temocillin_van2024_reference.md) | needs_review | partial |
 | [temozolomide](/drugs/drug_temozolomide/) | [Crowley_2026_PAGE · reference](/drugs/drug_temozolomide/Temozolomide_Crowley2026_reference.md) | needs_review | confirmed |
 | [temozolomide](/drugs/drug_temozolomide/) | [Mazzocco_2015 · nlmixr2lib](/drugs/drug_temozolomide/Temozolomide_Mazzocco2015_nlmixr2lib.md) | needs_review | unchecked |
 | [temozolomide](/drugs/drug_temozolomide/) | [Panetta_2003 · reference](/drugs/drug_temozolomide/Temozolomide_Panetta2003_reference.md) | needs_review | confirmed |
 | [Temsavir](/drugs/drug_temsavir/) | [Lagishetty_2020 · nlmixr2lib](/drugs/drug_temsavir/Temsavir_Lagishetty2020_nlmixr2lib.md) | needs_review | unchecked |
+| [Temsavir](/drugs/drug_temsavir/) | [Parasrampuria_2025 · nlmixr2lib](/drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib.md) | needs_review | unchecked |
+| [Temsavir](/drugs/drug_temsavir/) | [Parasrampuria_2025 · nlmixr2lib_hivrna_day8](/drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib_hivrna_day8.md) | needs_review | unchecked |
+| [Temsavir](/drugs/drug_temsavir/) | [Parasrampuria_2025 · nlmixr2lib_resp05log_day8](/drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib_resp05log_day8.md) | needs_review | unchecked |
+| [Temsavir](/drugs/drug_temsavir/) | [Parasrampuria_2025 · nlmixr2lib_resp1log_day8](/drugs/drug_temsavir/Temsavir_Parasrampuria2025_nlmixr2lib_resp1log_day8.md) | needs_review | unchecked |
 | [Tenamfetamine](/drugs/drug_tenamfetamine/) | [Shen_2026 · nlmixr2lib_shikimicacid_broiler](/drugs/drug_tenamfetamine/Tenamfetamine_Shen2026_nlmixr2lib_shikimicacid_broiler.md) | needs_review | unchecked |
 | [tenecteplase](/drugs/drug_tenecteplase/) | [Tang_2023 · final_model_value](/drugs/drug_tenecteplase/Tenecteplase_Tang2023_final_model_value.md) | needs_review | partial |
 | [tenecteplase](/drugs/drug_tenecteplase/) | [Tang_2023 · nlmixr2lib](/drugs/drug_tenecteplase/Tenecteplase_Tang2023_nlmixr2lib.md) | needs_review | unchecked |
@@ -149,6 +574,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [tenofovir disoproxil](/drugs/drug_tenofovir_disoproxil/) | [Madrasi_2014 · nlmixr2lib_qsp](/drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Madrasi2014_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [tepotinib](/drugs/drug_tepotinib/) | [Xiong_2021 · nlmixr2lib](/drugs/drug_tepotinib/Tepotinib_Xiong2021_nlmixr2lib.md) | needs_review | unchecked |
 | [tepotinib](/drugs/drug_tepotinib/) | [Xiong_2021 · nlmixr2lib_mouse](/drugs/drug_tepotinib/Tepotinib_Xiong2021_nlmixr2lib_mouse.md) | needs_review | unchecked |
+| [tepotinib](/drugs/drug_tepotinib/) | [Xiong_2022 · nlmixr2lib](/drugs/drug_tepotinib/Tepotinib_Xiong2022_nlmixr2lib.md) | needs_review | unchecked |
 | [Terazosin](/drugs/toxin_terazosin/) | [Bahrpeyma_2022 · values](/drugs/toxin_terazosin/Terazosin_Bahrpeyma2022_values.md) | needs_review | partial |
 | [Terazosin](/drugs/toxin_terazosin/) | [Kang_2001 · reference](/drugs/toxin_terazosin/Terazosin_Kang2001_reference.md) | needs_review | partial |
 | [Terazosin](/drugs/toxin_terazosin/) | [Somberg_1991 · reference](/drugs/toxin_terazosin/Terazosin_Somberg1991_reference.md) | needs_review | confirmed |
@@ -219,10 +645,12 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Tiagabine](/drugs/toxin_tiagabine/) | [Lau_1997 · reference](/drugs/toxin_tiagabine/Tiagabine_Lau1997_reference.md) | needs_review | partial |
 | [Tiagabine](/drugs/toxin_tiagabine/) | [Schachter_1998 · reference](/drugs/toxin_tiagabine/Tiagabine_Schachter1998_reference.md) | needs_review | confirmed |
 | [Tiagabine](/drugs/toxin_tiagabine/) | [So_1995 · reference](/drugs/toxin_tiagabine/Tiagabine_So1995_reference.md) | needs_review | partial |
+| [tiapride](/drugs/drug_tiapride/) | [Huang_2026 · nlmixr2lib](/drugs/drug_tiapride/Tiapride_Huang2026_nlmixr2lib.md) | needs_review | unchecked |
 | [ticagrelor](/drugs/drug_ticagrelor/) | [Almquist_2016 · nlmixr2lib](/drugs/drug_ticagrelor/Ticagrelor_Almquist2016_nlmixr2lib.md) | needs_review | unchecked |
 | [ticagrelor](/drugs/drug_ticagrelor/) | [Kang_2026 · nlmixr2lib](/drugs/drug_ticagrelor/Ticagrelor_Kang2026_nlmixr2lib.md) | needs_review | unchecked |
+| [ticagrelor](/drugs/drug_ticagrelor/) | [Kathman_2022 · nlmixr2lib_bentracimab](/drugs/drug_ticagrelor/Ticagrelor_Kathman2022_nlmixr2lib_bentracimab.md) | needs_review | unchecked |
 | [ticagrelor](/drugs/drug_ticagrelor/) | [Kim_2014_PAGE · reference](/drugs/drug_ticagrelor/Ticagrelor_Kim2014_reference.md) | needs_review | confirmed |
-| [ticagrelor](/drugs/drug_ticagrelor/) | [Åstrand_2019 · nlmixr2lib](/drugs/drug_ticagrelor/Ticagrelor_strand2019_nlmixr2lib.md) | needs_review | confirmed |
+| [ticagrelor](/drugs/drug_ticagrelor/) | [Åstrand_2019 · nlmixr2lib](/drugs/drug_ticagrelor/Ticagrelor_strand2019_nlmixr2lib.md) | needs_review | unchecked |
 | [ticarcillin](/drugs/drug_ticarcillin/) | [LopezArguello_2023 · nlmixr2lib_qsp](/drugs/drug_ticarcillin/Ticarcillin_LopezArguello2023_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [ticarcillin](/drugs/drug_ticarcillin/) | [Watt_2019 · reference](/drugs/drug_ticarcillin/Ticarcillin_Watt2019_reference.md) | needs_review | partial |
 | [tideglusib](/drugs/drug_tideglusib/) | [Boles_2026_PAGE · reference](/drugs/drug_tideglusib/Tideglusib_Boles2026_reference.md) | needs_review | partial |
@@ -244,9 +672,10 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Tilmicosin](/drugs/drug_tilmicosin/) | [Sun_2026 · nlmixr2lib_pkpd_plasma](/drugs/drug_tilmicosin/Tilmicosin_Sun2026_nlmixr2lib_pkpd_plasma.md) | needs_review | unchecked |
 | [Tioguanine](/drugs/toxin_tioguanine/) | [Maybaum_1987 · reference](/drugs/toxin_tioguanine/Tioguanine_Maybaum1987_reference.md) | needs_review | confirmed |
 | [tipifarnib](/drugs/drug_tipifarnib/) | [PerezRuixo_2006 · nlmixr2lib](/drugs/drug_tipifarnib/Tipifarnib_PerezRuixo2006_nlmixr2lib.md) | needs_review | unchecked |
-| [tiropramide](/drugs/drug_tiropramide/) | [Jeong_2020 · nlmixr2lib](/drugs/drug_tiropramide/Tiropramide_Jeong2020_nlmixr2lib.md) | needs_review | partial |
+| [tiropramide](/drugs/drug_tiropramide/) | [Jeong_2020 · nlmixr2lib](/drugs/drug_tiropramide/Tiropramide_Jeong2020_nlmixr2lib.md) | needs_review | unchecked |
 | [tirzepatide](/drugs/drug_tirzepatide/) | [Chigutsa_2025 · nlmixr2lib](/drugs/drug_tirzepatide/Tirzepatide_Chigutsa2025_nlmixr2lib.md) | needs_review | unchecked |
 | [tisagenlecleucel](/drugs/drug_tisagenlecleucel/) | [Stein_2019 · nlmixr2lib](/drugs/drug_tisagenlecleucel/Tisagenlecleucel_Stein2019_nlmixr2lib.md) | needs_review | unchecked |
+| [tislelizumab](/drugs/drug_tislelizumab/) | [Liu_2026 · nlmixr2lib](/drugs/drug_tislelizumab/Tislelizumab_Liu2026_nlmixr2lib.md) | needs_review | unchecked |
 | [tisotumab vedotin](/drugs/drug_tisotumab_vedotin/) | [Gibiansky_2022 · reference](/drugs/drug_tisotumab_vedotin/TisotumabVedotin_Gibiansky2022_reference.md) | needs_review | partial |
 | [Tixagevimab](/drugs/drug_tixagevimab/) | [Clegg_2024 · nlmixr2lib](/drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib.md) | needs_review | unchecked |
 | [tixagevimab;cilgavimab](/drugs/drug_tixagevimab_cilgavimab/) | [Clegg_2024 · nlmixr2lib](/drugs/drug_tixagevimab_cilgavimab/TixagevimabCilgavimab_Clegg2024_nlmixr2lib.md) | needs_review | unchecked |
@@ -283,20 +712,21 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Menon_2025 · nlmixr2lib_acr](/drugs/drug_tofacitinib/Tofacitinib_Menon2025_nlmixr2lib_acr.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Menon_2025 · nlmixr2lib_hb_decrease](/drugs/drug_tofacitinib/Tofacitinib_Menon2025_nlmixr2lib_hb_decrease.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Mohamed_2020 · reference](/drugs/drug_tofacitinib/Tofacitinib_Mohamed2020_reference.md) | needs_review | partial |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinrem_cav](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinrem_cav.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinrem_ctrough](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinrem_ctrough.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinrem_dose](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinrem_dose.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinresp_cav](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinresp_cav.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinresp_ctrough](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinresp_ctrough.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinresp_dose](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinresp_dose.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_endoimp_cav](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_endoimp_cav.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_endoimp_ctrough](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_endoimp_ctrough.md) | needs_review | confirmed |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_endoimp_dose](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_endoimp_dose.md) | needs_review | confirmed |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinrem_cav](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinrem_cav.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinrem_ctrough](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinrem_ctrough.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinrem_dose](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinrem_dose.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinresp_cav](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinresp_cav.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinresp_ctrough](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinresp_ctrough.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_clinresp_dose](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_clinresp_dose.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_endoimp_cav](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_endoimp_cav.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_endoimp_ctrough](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_endoimp_ctrough.md) | needs_review | unchecked |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Mukherjee_2018 · nlmixr2lib_endoimp_dose](/drugs/drug_tofacitinib/Tofacitinib_Mukherjee2018_nlmixr2lib_endoimp_dose.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Suzuki_2020 · nlmixr2lib_acr20](/drugs/drug_tofacitinib/Tofacitinib_Suzuki2020_nlmixr2lib_acr20.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Suzuki_2020 · nlmixr2lib_acr50](/drugs/drug_tofacitinib/Tofacitinib_Suzuki2020_nlmixr2lib_acr50.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Suzuki_2020 · nlmixr2lib_acr70](/drugs/drug_tofacitinib/Tofacitinib_Suzuki2020_nlmixr2lib_acr70.md) | needs_review | unchecked |
-| [tofacitinib](/drugs/drug_tofacitinib/) | [Tsuchiwata_2026 · nlmixr2lib](/drugs/drug_tofacitinib/Tofacitinib_Tsuchiwata2026_nlmixr2lib.md) | needs_review | confirmed |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Tsuchiwata_2026 · nlmixr2lib](/drugs/drug_tofacitinib/Tofacitinib_Tsuchiwata2026_nlmixr2lib.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Tsuchiwata_2026 · reference](/drugs/drug_tofacitinib/Tofacitinib_Tsuchiwata2026_reference.md) | needs_review | confirmed |
+| [tofacitinib](/drugs/drug_tofacitinib/) | [Vong_2021 · nlmixr2lib](/drugs/drug_tofacitinib/Tofacitinib_Vong2021_nlmixr2lib.md) | needs_review | unchecked |
 | [tofacitinib](/drugs/drug_tofacitinib/) | [Yang_2023_PAGE · reference](/drugs/drug_tofacitinib/Tofacitinib_Yang2023_reference.md) | needs_review | partial |
 | [Tofisopam](/drugs/toxin_tofisopam/) | [Klebovich_1993 · reference](/drugs/toxin_tofisopam/Tofisopam_Klebovich1993_reference.md) | needs_review | partial |
 | [Tofogliflozin](/drugs/drug_tofogliflozin/) | [Saito_2019_PAGE · reference](/drugs/drug_tofogliflozin/Tofogliflozin_Saito2019_reference.md) | needs_review | partial |
@@ -314,6 +744,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Toluene](/drugs/toxin_toluene/) | [Hartwig_2024 · value](/drugs/toxin_toluene/Toluene_Hartwig2024_value.md) | needs_review | unchecked |
 | [tolvaptan](/drugs/drug_tolvaptan/) | [Lanke_2018_PAGE · reference](/drugs/drug_tolvaptan/Tolvaptan_Lanke2018_reference.md) | needs_review | partial |
 | [tolvaptan](/drugs/drug_tolvaptan/) | [Lanke_2019 · base](/drugs/drug_tolvaptan/Tolvaptan_Lanke2019_base.md) | needs_review | confirmed |
+| [tolvaptan](/drugs/drug_tolvaptan/) | [Lanke_2019 · nlmixr2lib](/drugs/drug_tolvaptan/Tolvaptan_Lanke2019_nlmixr2lib.md) | needs_review | unchecked |
 | [tolvaptan](/drugs/drug_tolvaptan/) | [Moola_2015 · reference](/drugs/drug_tolvaptan/Tolvaptan_Moola2015_reference.md) | needs_review | partial |
 | [tolvaptan](/drugs/drug_tolvaptan/) | [Shoaf_2017_2 · reference](/drugs/drug_tolvaptan/Tolvaptan_Shoaf2017v2_reference.md) | needs_review | confirmed |
 | [tolvaptan](/drugs/drug_tolvaptan/) | [Van_2013 · reference](/drugs/drug_tolvaptan/Tolvaptan_Van2013_reference.md) | needs_review | partial |
@@ -321,29 +752,34 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [topiramate](/drugs/drug_topiramate/) | [Ahmed_2015 · nlmixr2lib](/drugs/drug_topiramate/Topiramate_Ahmed2015_nlmixr2lib.md) | needs_review | unchecked |
 | [topiramate](/drugs/drug_topiramate/) | [Boucher_2016 · nlmixr2lib_mbma](/drugs/drug_topiramate/Topiramate_Boucher2016_nlmixr2lib_mbma.md) | needs_review | unchecked |
 | [topiramate](/drugs/drug_topiramate/) | [Jovanovic_2013_PAGE · reference](/drugs/drug_topiramate/Topiramate_Jovanovic2013_reference.md) | needs_review | partial |
+| [topiramate](/drugs/drug_topiramate/) | [Lee_2024 · nlmixr2lib](/drugs/drug_topiramate/Topiramate_Lee2024_nlmixr2lib.md) | needs_review | unchecked |
+| [topiramate](/drugs/drug_topiramate/) | [Majid_2016 · nlmixr2lib](/drugs/drug_topiramate/Topiramate_Majid2016_nlmixr2lib.md) | needs_review | unchecked |
 | [topiramate](/drugs/drug_topiramate/) | [Vuu_2016 · nlmixr2lib_dog](/drugs/drug_topiramate/Topiramate_Vuu2016_nlmixr2lib_dog.md) | needs_review | unchecked |
 | [Topiramate](/drugs/toxin_topiramate/) | [Donovan_2016 · reference](/drugs/toxin_topiramate/Topiramate_Donovan2016_reference.md) | needs_review | unchecked |
 | [Topiramate](/drugs/toxin_topiramate/) | [Elewa_2023 · reference](/drugs/toxin_topiramate/Topiramate_Elewa2023_reference.md) | needs_review | unchecked |
 | [Topiramate](/drugs/toxin_topiramate/) | [Hoebregts_2021 · general_population](/drugs/toxin_topiramate/Topiramate_Hoebregts2021_general_population.md) | needs_review | unchecked |
 | [Topiramate](/drugs/toxin_topiramate/) | [Lynch_2010 · reference](/drugs/toxin_topiramate/Topiramate_Lynch2010_reference.md) | needs_review | unchecked |
-| [topotecan](/drugs/drug_topotecan/) | [Léger_2004 · nlmixr2lib](/drugs/drug_topotecan/Topotecan_Lger2004_nlmixr2lib.md) | needs_review | partial |
+| [topotecan](/drugs/drug_topotecan/) | [Léger_2004 · nlmixr2lib](/drugs/drug_topotecan/Topotecan_Lger2004_nlmixr2lib.md) | needs_review | unchecked |
 | [topotecan](/drugs/drug_topotecan/) | [Saleh_2023 · nlmixr2lib_mouse_pbpk](/drugs/drug_topotecan/Topotecan_Saleh2023_nlmixr2lib_mouse_pbpk.md) | needs_review | unchecked |
 | [topotecan](/drugs/drug_topotecan/) | [van_1995 · reference](/drugs/drug_topotecan/Topotecan_van1995_reference.md) | needs_review | majority |
 | [torasemide](/drugs/drug_torasemide/) | [Gu_2025 · nlmixr2lib_pbpk](/drugs/drug_torasemide/Torasemide_Gu2025_nlmixr2lib_pbpk.md) | needs_review | unchecked |
 | [torasemide](/drugs/drug_torasemide/) | [Jeong_2022 · nlmixr2lib_pbpk](/drugs/drug_torasemide/Torasemide_Jeong2022_nlmixr2lib_pbpk.md) | needs_review | unchecked |
+| [torasemide](/drugs/drug_torasemide/) | [Pelligand_2020 · nlmixr2lib_dog](/drugs/drug_torasemide/Torasemide_Pelligand2020_nlmixr2lib_dog.md) | needs_review | unchecked |
 | [Tovecimig](/drugs/drug_tovecimig/) | [Na_2024 · nlmixr2lib](/drugs/drug_tovecimig/Tovecimig_Na2024_nlmixr2lib.md) | needs_review | unchecked |
 | [Tozorakimab](/drugs/drug_tozorakimab/) | [Sadiq_2024 · nlmixr2lib](/drugs/drug_tozorakimab/Tozorakimab_Sadiq2024_nlmixr2lib.md) | needs_review | unchecked |
 | [trabectedin](/drugs/drug_trabectedin/) | [Perez-Ruixo_2007 · reference](/drugs/drug_trabectedin/Trabectedin_PerezRuixo2007_reference.md) | needs_review | majority |
 | [trabectedin](/drugs/drug_trabectedin/) | [Poggesi_2019 · reference](/drugs/drug_trabectedin/Trabectedin_Poggesi2019_reference.md) | needs_review | partial |
-| [tralokinumab](/drugs/drug_tralokinumab/) | [Baverel_2015 · nlmixr2lib](/drugs/drug_tralokinumab/Tralokinumab_Baverel2015_nlmixr2lib.md) | needs_review | partial |
+| [tralokinumab](/drugs/drug_tralokinumab/) | [Baverel_2015 · nlmixr2lib](/drugs/drug_tralokinumab/Tralokinumab_Baverel2015_nlmixr2lib.md) | needs_review | unchecked |
 | [tramadol](/drugs/drug_tramadol/) | [Al-Qurain_2022 · nlmixr2lib](/drugs/drug_tramadol/Tramadol_AlQurain2022_nlmixr2lib.md) | needs_review | unchecked |
-| [tramadol](/drugs/drug_tramadol/) | [Chun_2025 · nlmixr2lib_rr](/drugs/drug_tramadol/Tramadol_Chun2025_nlmixr2lib_rr.md) | needs_review | confirmed |
-| [tramadol](/drugs/drug_tramadol/) | [Chun_2025 · nlmixr2lib_ss](/drugs/drug_tramadol/Tramadol_Chun2025_nlmixr2lib_ss.md) | needs_review | confirmed |
+| [tramadol](/drugs/drug_tramadol/) | [Chun_2025 · nlmixr2lib_rr](/drugs/drug_tramadol/Tramadol_Chun2025_nlmixr2lib_rr.md) | needs_review | unchecked |
+| [tramadol](/drugs/drug_tramadol/) | [Chun_2025 · nlmixr2lib_ss](/drugs/drug_tramadol/Tramadol_Chun2025_nlmixr2lib_ss.md) | needs_review | unchecked |
 | [tramadol](/drugs/drug_tramadol/) | [Elghazali_2008 · reference](/drugs/drug_tramadol/Tramadol_Elghazali2008_reference.md) | needs_review | partial |
 | [tramadol](/drugs/drug_tramadol/) | [Garrido_2003 · reference](/drugs/drug_tramadol/Tramadol_Garrido2003_reference.md) | needs_review | partial |
 | [tramadol](/drugs/drug_tramadol/) | [Giorgi_2010 · reference](/drugs/drug_tramadol/Tramadol_Giorgi2010_reference.md) | needs_review | partial |
+| [tramadol](/drugs/drug_tramadol/) | [Healy_2025 · nlmixr2lib](/drugs/drug_tramadol/Tramadol_Healy2025_nlmixr2lib.md) | needs_review | unchecked |
+| [tramadol](/drugs/drug_tramadol/) | [Lee_2019 · nlmixr2lib](/drugs/drug_tramadol/Tramadol_Lee2019_nlmixr2lib.md) | needs_review | unchecked |
 | [tramadol](/drugs/drug_tramadol/) | [Mercier_2014 · nlmixr2lib_tapentadol_mbma](/drugs/drug_tramadol/Tramadol_Mercier2014_nlmixr2lib_tapentadol_mbma.md) | needs_review | unchecked |
-| [tramadol](/drugs/drug_tramadol/) | [Soria-Chacartegui_2026 · nlmixr2lib](/drugs/drug_tramadol/Tramadol_SoriaChacartegui2026_nlmixr2lib.md) | needs_review | confirmed |
+| [tramadol](/drugs/drug_tramadol/) | [Soria-Chacartegui_2026 · nlmixr2lib](/drugs/drug_tramadol/Tramadol_SoriaChacartegui2026_nlmixr2lib.md) | needs_review | unchecked |
 | [tramadol](/drugs/drug_tramadol/) | [Soria-Chacartegui_2026 · reference](/drugs/drug_tramadol/Tramadol_SoriaChacartegui2026_reference.md) | needs_review | confirmed |
 | [Tramadol](/drugs/toxin_tramadol/) | [Bressolle_2009 · reference](/drugs/toxin_tramadol/Tramadol_Bressolle2009_reference.md) | needs_review | unchecked |
 | [Tramadol](/drugs/toxin_tramadol/) | [Nordmeier_2021 · tramadol_estimate](/drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate.md) | needs_review | unchecked |
@@ -351,6 +787,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [trametinib](/drugs/drug_trametinib/) | [Mistry_2018 · nlmixr2lib_tumor](/drugs/drug_trametinib/Trametinib_Mistry2018_nlmixr2lib_tumor.md) | needs_review | unchecked |
 | [trametinib](/drugs/drug_trametinib/) | [Ouellet_2016 · reference](/drugs/drug_trametinib/Trametinib_Ouellet2016_reference.md) | needs_review | partial |
 | [trametinib](/drugs/drug_trametinib/) | [Wan_2025 · nlmixr2lib_qsp](/drugs/drug_trametinib/Trametinib_Wan2025_nlmixr2lib_qsp.md) | needs_review | unchecked |
+| [tranexamic acid](/drugs/drug_tranexamic_acid/) | [Dunn_2025 · nlmixr2lib](/drugs/drug_tranexamic_acid/TranexamicAcid_Dunn2025_nlmixr2lib.md) | needs_review | unchecked |
 | [tranexamic acid](/drugs/drug_tranexamic_acid/) | [Stitt_2026 · nlmixr2lib](/drugs/drug_tranexamic_acid/TranexamicAcid_Stitt2026_nlmixr2lib.md) | needs_review | unchecked |
 | [trans-1,3-Dichloropropene](/drugs/toxin_trans_13_dichloropropene/) | [Stott_1986 · reference](/drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Stott1986_reference.md) | needs_review | unchecked |
 | [Tranylcypromine](/drugs/toxin_tranylcypromine/) | [Mallinger_1986 · reference](/drugs/toxin_tranylcypromine/Tranylcypromine_Mallinger1986_reference.md) | needs_review | unchecked |
@@ -370,6 +807,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [trastuzumab](/drugs/drug_trastuzumab/) | [Reijers_2016 · nlmixr2lib](/drugs/drug_trastuzumab/Trastuzumab_Reijers2016_nlmixr2lib.md) | needs_review | unchecked |
 | [trastuzumab](/drugs/drug_trastuzumab/) | [Salgado_2022 · nlmixr2lib_breast_pbpk](/drugs/drug_trastuzumab/Trastuzumab_Salgado2022_nlmixr2lib_breast_pbpk.md) | needs_review | unchecked |
 | [trastuzumab](/drugs/drug_trastuzumab/) | [Salgado_2022 · nlmixr2lib_esophagogastric_pbpk](/drugs/drug_trastuzumab/Trastuzumab_Salgado2022_nlmixr2lib_esophagogastric_pbpk.md) | needs_review | unchecked |
+| [trastuzumab](/drugs/drug_trastuzumab/) | [Singh_2019 · nlmixr2lib_vc_mmae_mouse_qsp](/drugs/drug_trastuzumab/Trastuzumab_Singh2019_nlmixr2lib_vc_mmae_mouse_qsp.md) | needs_review | unchecked |
 | [trastuzumab](/drugs/drug_trastuzumab/) | [Tosca_2023 · nlmixr2lib_mouse](/drugs/drug_trastuzumab/Trastuzumab_Tosca2023_nlmixr2lib_mouse.md) | needs_review | unchecked |
 | [trastuzumab](/drugs/drug_trastuzumab/) | [Verma_2025 · mouse](/drugs/drug_trastuzumab/Trastuzumab_Verma2025_mouse.md) | needs_review | confirmed |
 | [trastuzumab](/drugs/drug_trastuzumab/) | [deVriesSchultink_2018 · nlmixr2lib_lvef](/drugs/drug_trastuzumab/Trastuzumab_deVriesSchultink2018_nlmixr2lib_lvef.md) | needs_review | unchecked |
@@ -388,9 +826,10 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [trebananib](/drugs/drug_trebananib/) | [Abdelrahman_2016_ACoP · reference](/drugs/drug_trebananib/Trebananib_Abdelrahman2016_reference.md) | needs_review | confirmed |
 | [trebananib](/drugs/drug_trebananib/) | [Pitzonka_2014_ACoP · reference](/drugs/drug_trebananib/Trebananib_Pitzonka2014_reference.md) | needs_review | partial |
 | [tremelimumab](/drugs/drug_tremelimumab/) | [Baverel_2019 · reference](/drugs/drug_tremelimumab/Tremelimumab_Baverel2019_reference.md) | needs_review | partial |
-| [tremelimumab](/drugs/drug_tremelimumab/) | [Hwang_2023 · nlmixr2lib](/drugs/drug_tremelimumab/Tremelimumab_Hwang2023_nlmixr2lib.md) | needs_review | partial |
+| [tremelimumab](/drugs/drug_tremelimumab/) | [Hwang_2023 · nlmixr2lib](/drugs/drug_tremelimumab/Tremelimumab_Hwang2023_nlmixr2lib.md) | needs_review | unchecked |
 | [tremelimumab](/drugs/drug_tremelimumab/) | [Hwang_2023 · reference](/drugs/drug_tremelimumab/Tremelimumab_Hwang2023_reference.md) | needs_review | partial |
 | [Tremolite Asbestos](/drugs/toxin_tremolite_asbestos/) | [Bernstein_2005_2 · reference](/drugs/toxin_tremolite_asbestos/TremoliteAsbestos_Bernstein2005v2_reference.md) | needs_review | unchecked |
+| [treosulfan](/drugs/drug_treosulfan/) | [Danielak_2020 · nlmixr2lib_rat](/drugs/drug_treosulfan/Treosulfan_Danielak2020_nlmixr2lib_rat.md) | needs_review | unchecked |
 | [treosulfan](/drugs/drug_treosulfan/) | [van_2019 · nlmixr2lib](/drugs/drug_treosulfan/Treosulfan_van2019_nlmixr2lib.md) | needs_review | unchecked |
 | [Triamcinolone](/drugs/toxin_triamcinolone/) | [Beer_2003 · reference](/drugs/toxin_triamcinolone/Triamcinolone_Beer2003_reference.md) | needs_review | unchecked |
 | [Triamcinolone](/drugs/toxin_triamcinolone/) | [Kraus_2018 · fx006_pooled_cohorts_5_ml_injection_volume](/drugs/toxin_triamcinolone/Triamcinolone_Kraus2018_fx006_pooled_cohorts_5_ml_injection.md) | needs_review | unchecked |
@@ -400,7 +839,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [triamterene](/drugs/drug_triamterene/) | [Hamid_2000 · reference](/drugs/drug_triamterene/Triamterene_Hamid2000_reference.md) | needs_review | partial |
 | [Triapine](/drugs/drug_triapine/) | [Lee_2026 · nlmixr2lib](/drugs/drug_triapine/Triapine_Lee2026_nlmixr2lib.md) | needs_review | unchecked |
 | [triazolam](/drugs/drug_triazolam/) | [Derry_1995 · reference](/drugs/drug_triazolam/Triazolam_Derry1995_reference.md) | needs_review | partial |
-| [triazolam](/drugs/drug_triazolam/) | [Okada_2024 · nlmixr2lib](/drugs/drug_triazolam/Triazolam_Okada2024_nlmixr2lib.md) | needs_review | partial |
+| [triazolam](/drugs/drug_triazolam/) | [Okada_2024 · nlmixr2lib](/drugs/drug_triazolam/Triazolam_Okada2024_nlmixr2lib.md) | needs_review | unchecked |
 | [tribendimidine](/drugs/drug_tribendimidine/) | [Meister_2019 · nlmixr2lib](/drugs/drug_tribendimidine/Tribendimidine_Meister2019_nlmixr2lib.md) | needs_review | unchecked |
 | [tribendimidine](/drugs/drug_tribendimidine/) | [Vanobberghen_2016 · nlmixr2lib](/drugs/drug_tribendimidine/Tribendimidine_Vanobberghen2016_nlmixr2lib.md) | needs_review | unchecked |
 | [Tributyltin](/drugs/toxin_tributyltin/) | [Bartlett_2004 · reference](/drugs/toxin_tributyltin/Tributyltin_Bartlett2004_reference.md) | needs_review | unchecked |
@@ -412,6 +851,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [triclosan](/drugs/drug_triclosan/) | [Siddiqui_1979 · reference](/drugs/drug_triclosan/Triclosan_Siddiqui1979_reference.md) | needs_review | confirmed |
 | [Triclosan](/drugs/toxin_triclosan/) | [Nguyen_2024 · reference](/drugs/toxin_triclosan/Triclosan_Nguyen2024_reference.md) | needs_review | unchecked |
 | [Triethyl citrate](/drugs/toxin_triethyl_citrate/) | [Kim_2019 · reference](/drugs/toxin_triethyl_citrate/TriethylCitrate_Kim2019_reference.md) | needs_review | unchecked |
+| [triheptanoin](/drugs/drug_triheptanoin/) | [Lee_2022 · nlmixr2lib](/drugs/drug_triheptanoin/Triheptanoin_Lee2022_nlmixr2lib.md) | needs_review | unchecked |
 | [trilaciclib](/drugs/drug_trilaciclib/) | [Dai_2024 · reference](/drugs/drug_trilaciclib/Trilaciclib_Dai2024_reference.md) | needs_review | confirmed |
 | [trimazosin](/drugs/drug_trimazosin/) | [Meredith_1985 · reference](/drugs/drug_trimazosin/Trimazosin_Meredith1985_reference.md) | needs_review | partial |
 | [trimethoprim](/drugs/drug_trimethoprim/) | [Boulanger_2024 · reference](/drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md) | needs_review | partial |
@@ -445,7 +885,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Tylosin](/drugs/drug_tylosin/) | [Lee_2023 · nlmixr2lib_pmultocida_infected](/drugs/drug_tylosin/Tylosin_Lee2023_nlmixr2lib_pmultocida_infected.md) | needs_review | unchecked |
 | [udenafil](/drugs/drug_udenafil/) | [Kim_2016 · nlmixr2lib](/drugs/drug_udenafil/Udenafil_Kim2016_nlmixr2lib.md) | needs_review | unchecked |
 | [ulocuplumab](/drugs/drug_ulocuplumab/) | [Zhu_2016_PAGE · reference](/drugs/drug_ulocuplumab/Ulocuplumab_Zhu2016_reference.md) | needs_review | partial |
-| [umeclidinium](/drugs/drug_umeclidinium/) | [Pene_2016 · nlmixr2lib](/drugs/drug_umeclidinium/Umeclidinium_Pene2016_nlmixr2lib.md) | needs_review | confirmed |
+| [umeclidinium](/drugs/drug_umeclidinium/) | [Pene_2016 · nlmixr2lib](/drugs/drug_umeclidinium/Umeclidinium_Pene2016_nlmixr2lib.md) | needs_review | unchecked |
 | [umeclidinium](/drugs/drug_umeclidinium/) | [Yang_2017 · reference](/drugs/drug_umeclidinium/Umeclidinium_Yang2017_reference.md) | needs_review | partial |
 | [umeclidinium bromide](/drugs/drug_umeclidinium_bromide/) | [Goyal_2014 · reference](/drugs/drug_umeclidinium_bromide/UmeclidiniumBromide_Goyal2014_reference.md) | needs_review | partial |
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Bhatnagar_2024 · nlmixr2lib](/drugs/drug_upadacitinib/Upadacitinib_Bhatnagar2024_nlmixr2lib.md) | needs_review | unchecked |
@@ -453,6 +893,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Bhatnagar_2024 · nlmixr2lib_asas20_nraxspa](/drugs/drug_upadacitinib/Upadacitinib_Bhatnagar2024_nlmixr2lib_asas20_nraxspa.md) | needs_review | unchecked |
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Bhatnagar_2024 · nlmixr2lib_asas40_as](/drugs/drug_upadacitinib/Upadacitinib_Bhatnagar2024_nlmixr2lib_asas40_as.md) | needs_review | unchecked |
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Bhatnagar_2024 · nlmixr2lib_asas40_nraxspa](/drugs/drug_upadacitinib/Upadacitinib_Bhatnagar2024_nlmixr2lib_asas40_nraxspa.md) | needs_review | unchecked |
+| [upadacitinib](/drugs/drug_upadacitinib/) | [Klünder_2019 · nlmixr2lib](/drugs/drug_upadacitinib/Upadacitinib_Klnder2019_nlmixr2lib.md) | needs_review | unchecked |
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Mohamed_2019 · nlmixr2lib_mtxir](/drugs/drug_upadacitinib/Upadacitinib_Mohamed2019_nlmixr2lib_mtxir.md) | needs_review | unchecked |
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Mohamed_2019 · nlmixr2lib_tnfir](/drugs/drug_upadacitinib/Upadacitinib_Mohamed2019_nlmixr2lib_tnfir.md) | needs_review | unchecked |
 | [upadacitinib](/drugs/drug_upadacitinib/) | [Mohamed_2020 · nlmixr2lib](/drugs/drug_upadacitinib/Upadacitinib_Mohamed2020_nlmixr2lib.md) | needs_review | unchecked |
@@ -508,6 +949,8 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [vadadustat](/drugs/drug_vadadustat/) | [Roberts_2023_PAGE · reference](/drugs/drug_vadadustat/Vadadustat_Roberts2023_reference.md) | needs_review | partial |
 | [valaciclovir](/drugs/drug_valaciclovir/) | [Sun_2025 · nlmixr2lib_acyclovir_pbpk](/drugs/drug_valaciclovir/Valaciclovir_Sun2025_nlmixr2lib_acyclovir_pbpk.md) | needs_review | unchecked |
 | [Valaciclovir](/drugs/toxin_valaciclovir/) | [Wang_1996 · reference](/drugs/toxin_valaciclovir/Valaciclovir_Wang1996_reference.md) | needs_review | unchecked |
+| [valbenazine](/drugs/drug_valbenazine/) | [Nguyen_2025 · nlmixr2lib](/drugs/drug_valbenazine/Valbenazine_Nguyen2025_nlmixr2lib.md) | needs_review | unchecked |
+| [valbenazine](/drugs/drug_valbenazine/) | [Nguyen_2025 · nlmixr2lib_tmc](/drugs/drug_valbenazine/Valbenazine_Nguyen2025_nlmixr2lib_tmc.md) | needs_review | unchecked |
 | [Valemetostat](/drugs/drug_valemetostat/) | [Fukae_2024 · nlmixr2lib_anc_decrease](/drugs/drug_valemetostat/Valemetostat_Fukae2024_nlmixr2lib_anc_decrease.md) | needs_review | unchecked |
 | [Valemetostat](/drugs/drug_valemetostat/) | [Fukae_2024 · nlmixr2lib_anemia](/drugs/drug_valemetostat/Valemetostat_Fukae2024_nlmixr2lib_anemia.md) | needs_review | unchecked |
 | [Valemetostat](/drugs/drug_valemetostat/) | [Fukae_2024 · nlmixr2lib_dose_interruption](/drugs/drug_valemetostat/Valemetostat_Fukae2024_nlmixr2lib_dose_interruption.md) | needs_review | unchecked |
@@ -564,7 +1007,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [vancomycin](/drugs/drug_vancomycin/) | [Tanaka_2026 · nlmixr2lib](/drugs/drug_vancomycin/Vancomycin_Tanaka2026_nlmixr2lib.md) | needs_review | unchecked |
 | [vancomycin](/drugs/drug_vancomycin/) | [Westra_2019 · nlmixr2lib](/drugs/drug_vancomycin/Vancomycin_Westra2019_nlmixr2lib.md) | needs_review | unchecked |
 | [vancomycin](/drugs/drug_vancomycin/) | [Yellepeddi_2023_PAGE · reference](/drugs/drug_vancomycin/Vancomycin_Yellepeddi2023_reference.md) | needs_review | partial |
-| [vancomycin](/drugs/drug_vancomycin/) | [Yoon_2023 · nlmixr2lib](/drugs/drug_vancomycin/Vancomycin_Yoon2023_nlmixr2lib.md) | needs_review | partial |
+| [vancomycin](/drugs/drug_vancomycin/) | [Yoon_2023 · nlmixr2lib](/drugs/drug_vancomycin/Vancomycin_Yoon2023_nlmixr2lib.md) | needs_review | unchecked |
 | [vancomycin](/drugs/drug_vancomycin/) | [Yu_2023 · nlmixr2lib](/drugs/drug_vancomycin/Vancomycin_Yu2023_nlmixr2lib.md) | needs_review | unchecked |
 | [vancomycin](/drugs/drug_vancomycin/) | [Yu_2025b_vancomycin · nlmixr2lib_yu_2025b](/drugs/drug_vancomycin/Vancomycin_Yu2025_nlmixr2lib_yu_2025b.md) | needs_review | unchecked |
 | [Vancomycin](/drugs/toxin_vancomycin/) | [Emoto_2018 · healthy](/drugs/toxin_vancomycin/Vancomycin_Emoto2018_healthy.md) | needs_review | unchecked |
@@ -592,8 +1035,9 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Vancomycin](/drugs/toxin_vancomycin/) | [Ferreira_2021_2 · reference](/drugs/toxin_vancomycin/Vancomycin_Ferreira2021v2_reference.md) | needs_review | unchecked |
 | [vandetanib](/drugs/drug_vandetanib/) | [Wan_2025 · nlmixr2lib_qsp](/drugs/drug_vandetanib/Vandetanib_Wan2025_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [vandetanib](/drugs/drug_vandetanib/) | [Zhang_2011 · reference](/drugs/drug_vandetanib/Vandetanib_Zhang2011_reference.md) | needs_review | partial |
-| [varenicline](/drugs/drug_varenicline/) | [Fediuk_2021 · nlmixr2lib_car_w9_12](/drugs/drug_varenicline/Varenicline_Fediuk2021_nlmixr2lib_car_w9_12.md) | needs_review | partial |
-| [varenicline](/drugs/drug_varenicline/) | [Fediuk_2021 · nlmixr2lib_nausea](/drugs/drug_varenicline/Varenicline_Fediuk2021_nlmixr2lib_nausea.md) | needs_review | partial |
+| [varenicline](/drugs/drug_varenicline/) | [Fediuk_2021 · nlmixr2lib_car_w9_12](/drugs/drug_varenicline/Varenicline_Fediuk2021_nlmixr2lib_car_w9_12.md) | needs_review | unchecked |
+| [varenicline](/drugs/drug_varenicline/) | [Fediuk_2021 · nlmixr2lib_nausea](/drugs/drug_varenicline/Varenicline_Fediuk2021_nlmixr2lib_nausea.md) | needs_review | unchecked |
+| [varenicline](/drugs/drug_varenicline/) | [Ravva_2009 · nlmixr2lib](/drugs/drug_varenicline/Varenicline_Ravva2009_nlmixr2lib.md) | needs_review | unchecked |
 | [varenicline](/drugs/drug_varenicline/) | [Ravva_2010 · nlmixr2lib_car_w4_7_study1](/drugs/drug_varenicline/Varenicline_Ravva2010_nlmixr2lib_car_w4_7_study1.md) | needs_review | unchecked |
 | [varenicline](/drugs/drug_varenicline/) | [Ravva_2010 · nlmixr2lib_car_w4_7_study2](/drugs/drug_varenicline/Varenicline_Ravva2010_nlmixr2lib_car_w4_7_study2.md) | needs_review | unchecked |
 | [varenicline](/drugs/drug_varenicline/) | [Ravva_2010 · nlmixr2lib_car_w9_12](/drugs/drug_varenicline/Varenicline_Ravva2010_nlmixr2lib_car_w9_12.md) | needs_review | unchecked |
@@ -604,16 +1048,21 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Varenicline](/drugs/toxin_varenicline/) | [Wu_2022 · result_of_fit_2](/drugs/toxin_varenicline/Varenicline_Wu2022_result_of_fit_2.md) | needs_review | unchecked |
 | [Vatalanib](/drugs/drug_vatalanib/) | [Wang_2014 · nlmixr2lib](/drugs/drug_vatalanib/Vatalanib_Wang2014_nlmixr2lib.md) | needs_review | unchecked |
 | [vatiquinone](/drugs/drug_vatiquinone/) | [Hu_2025 · nlmixr2lib](/drugs/drug_vatiquinone/Vatiquinone_Hu2025_nlmixr2lib.md) | needs_review | unchecked |
-| [vedolizumab](/drugs/drug_vedolizumab/) | [Hanzel_2022 · nlmixr2lib](/drugs/drug_vedolizumab/Vedolizumab_Hanzel2022_nlmixr2lib.md) | needs_review | confirmed |
-| [vedolizumab](/drugs/drug_vedolizumab/) | [Rosario_2015 · nlmixr2lib](/drugs/drug_vedolizumab/Vedolizumab_Rosario2015_nlmixr2lib.md) | needs_review | confirmed |
+| [vedolizumab](/drugs/drug_vedolizumab/) | [Hanzel_2022 · nlmixr2lib](/drugs/drug_vedolizumab/Vedolizumab_Hanzel2022_nlmixr2lib.md) | needs_review | unchecked |
+| [vedolizumab](/drugs/drug_vedolizumab/) | [Okamoto_2021 · nlmixr2lib](/drugs/drug_vedolizumab/Vedolizumab_Okamoto2021_nlmixr2lib.md) | needs_review | unchecked |
+| [vedolizumab](/drugs/drug_vedolizumab/) | [Rosario_2015 · nlmixr2lib](/drugs/drug_vedolizumab/Vedolizumab_Rosario2015_nlmixr2lib.md) | needs_review | unchecked |
+| [vedolizumab](/drugs/drug_vedolizumab/) | [Waterhouse_2024 · nlmixr2lib](/drugs/drug_vedolizumab/Vedolizumab_Waterhouse2024_nlmixr2lib.md) | needs_review | unchecked |
+| [veliparib](/drugs/drug_veliparib/) | [Niu_2017 · nlmixr2lib](/drugs/drug_veliparib/Veliparib_Niu2017_nlmixr2lib.md) | needs_review | unchecked |
 | [veliparib](/drugs/drug_veliparib/) | [Singh_2015_ACoP · reference](/drugs/drug_veliparib/Veliparib_Singh2015_reference.md) | needs_review | confirmed |
+| [veliparib](/drugs/drug_veliparib/) | [Stodtmann_2021 · nlmixr2lib](/drugs/drug_veliparib/Veliparib_Stodtmann2021_nlmixr2lib.md) | needs_review | unchecked |
 | [Velsecorat](/drugs/drug_velsecorat/) | [Jakobsson_2026 · nlmixr2lib](/drugs/drug_velsecorat/Velsecorat_Jakobsson2026_nlmixr2lib.md) | needs_review | unchecked |
 | [vemurafenib](/drugs/drug_vemurafenib/) | [Mistry_2018 · nlmixr2lib_tumor](/drugs/drug_vemurafenib/Vemurafenib_Mistry2018_nlmixr2lib_tumor.md) | needs_review | unchecked |
 | [vemurafenib](/drugs/drug_vemurafenib/) | [Wan_2025 · nlmixr2lib_qsp](/drugs/drug_vemurafenib/Vemurafenib_Wan2025_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [venetoclax](/drugs/drug_venetoclax/) | [Alimpertis_2026_PAGE_3 · reference](/drugs/drug_venetoclax/Venetoclax_Alimpertis2026_reference.md) | needs_review | partial |
+| [venetoclax](/drugs/drug_venetoclax/) | [Dave_2019 · nlmixr2lib](/drugs/drug_venetoclax/Venetoclax_Dave2019_nlmixr2lib.md) | needs_review | unchecked |
 | [venetoclax](/drugs/drug_venetoclax/) | [Derippe_2024 · nlmixr2lib_apoptosis_qsp](/drugs/drug_venetoclax/Venetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp.md) | needs_review | unchecked |
 | [venetoclax](/drugs/drug_venetoclax/) | [Derippe_2024 · nlmixr2lib_mouse](/drugs/drug_venetoclax/Venetoclax_Derippe2024_nlmixr2lib_mouse.md) | needs_review | unchecked |
-| [venetoclax](/drugs/drug_venetoclax/) | [Liu_2026 · nlmixr2lib_orr](/drugs/drug_venetoclax/Venetoclax_Liu2026_nlmixr2lib_orr.md) | needs_review | confirmed |
+| [venetoclax](/drugs/drug_venetoclax/) | [Liu_2026 · nlmixr2lib_orr](/drugs/drug_venetoclax/Venetoclax_Liu2026_nlmixr2lib_orr.md) | needs_review | unchecked |
 | [venetoclax](/drugs/drug_venetoclax/) | [Samineni_2022_2 · nlmixr2lib](/drugs/drug_venetoclax/Venetoclax_Samineni2022v2_nlmixr2lib.md) | needs_review | unchecked |
 | [venetoclax](/drugs/drug_venetoclax/) | [Samineni_2022_2 · nlmixr2lib_febrile_neutropenia](/drugs/drug_venetoclax/Venetoclax_Samineni2022v2_nlmixr2lib_febrile_neutropenia.md) | needs_review | unchecked |
 | [venetoclax](/drugs/drug_venetoclax/) | [Samineni_2022_2 · nlmixr2lib_febrile_neutropenia_base](/drugs/drug_venetoclax/Venetoclax_Samineni2022v2_nlmixr2lib_febrile_neutropenia_bas.md) | needs_review | unchecked |
@@ -636,7 +1085,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [venetoclax](/drugs/drug_venetoclax/) | [Zhao_2024 · samineni_2022a18](/drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022a18.md) | needs_review | partial |
 | [venetoclax](/drugs/drug_venetoclax/) | [Zhao_2024 · samineni_2022b19](/drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022b19.md) | needs_review | partial |
 | [venlafaxine](/drugs/drug_venlafaxine/) | [Maringwa_2025 · nlmixr2lib_fluoxetine_mbma](/drugs/drug_venlafaxine/Venlafaxine_Maringwa2025_nlmixr2lib_fluoxetine_mbma.md) | needs_review | unchecked |
-| [venlafaxine](/drugs/drug_venlafaxine/) | [Wang_2022 · nlmixr2lib](/drugs/drug_venlafaxine/Venlafaxine_Wang2022_nlmixr2lib.md) | needs_review | confirmed |
+| [venlafaxine](/drugs/drug_venlafaxine/) | [Wang_2022 · nlmixr2lib](/drugs/drug_venlafaxine/Venlafaxine_Wang2022_nlmixr2lib.md) | needs_review | unchecked |
 | [venlafaxine](/drugs/drug_venlafaxine/) | [Wang_2022 · reference](/drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference.md) | needs_review | confirmed |
 | [Venlafaxine](/drugs/toxin_venlafaxine/) | [Krivošová_2026 · day_0_14_36](/drugs/toxin_venlafaxine/Venlafaxine_Krivoov2026_day_0_14_36.md) | needs_review | partial |
 | [Venlafaxine](/drugs/toxin_venlafaxine/) | [Krivošová_2026 · day_0_20_53](/drugs/toxin_venlafaxine/Venlafaxine_Krivoov2026_day_0_20_53.md) | needs_review | partial |
@@ -666,7 +1115,11 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Veratramine](/drugs/toxin_veratramine/) | [Lyu_2016 · veratramine_3_o_sulfate_female](/drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_female.md) | needs_review | partial |
 | [Veratramine](/drugs/toxin_veratramine/) | [Lyu_2016 · veratramine_3_o_sulfate_male](/drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_male.md) | needs_review | partial |
 | [vericiguat](/drugs/drug_vericiguat/) | [Fritsch_2024 · reference](/drugs/drug_vericiguat/Vericiguat_Fritsch2024_reference.md) | needs_review | partial |
+| [vericiguat](/drugs/drug_vericiguat/) | [Ruehs_2021 · nlmixr2lib](/drugs/drug_vericiguat/Vericiguat_Ruehs2021_nlmixr2lib.md) | needs_review | unchecked |
+| [vericiguat](/drugs/drug_vericiguat/) | [Ruehs_2021 · nlmixr2lib_ntprobnp](/drugs/drug_vericiguat/Vericiguat_Ruehs2021_nlmixr2lib_ntprobnp.md) | needs_review | unchecked |
 | [vernakalant](/drugs/drug_vernakalant/) | [Mao_2012 · estimate](/drugs/drug_vernakalant/Vernakalant_Mao2012_estimate.md) | needs_review | partial |
+| [vernakalant](/drugs/drug_vernakalant/) | [Mao_2012 · nlmixr2lib](/drugs/drug_vernakalant/Vernakalant_Mao2012_nlmixr2lib.md) | needs_review | unchecked |
+| [vestronidase alfa](/drugs/drug_vestronidase_alfa/) | [Qi_2019 · nlmixr2lib](/drugs/drug_vestronidase_alfa/VestronidaseAlfa_Qi2019_nlmixr2lib.md) | needs_review | unchecked |
 | [vigabatrin](/drugs/drug_vigabatrin/) | [Nielsen_2015 · nlmixr2lib](/drugs/drug_vigabatrin/Vigabatrin_Nielsen2015_nlmixr2lib.md) | needs_review | unchecked |
 | [vigabatrin](/drugs/drug_vigabatrin/) | [Ounissi_2019 · reference](/drugs/drug_vigabatrin/Vigabatrin_Ounissi2019_reference.md) | needs_review | partial |
 | [Vigabatrin](/drugs/toxin_vigabatrin/) | [Bachmann_1996 · reference](/drugs/toxin_vigabatrin/Vigabatrin_Bachmann1996_reference.md) | needs_review | unchecked |
@@ -680,14 +1133,20 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Vigabatrin](/drugs/toxin_vigabatrin/) | [Zheng_2024 · single_enantiomer_s_vgb](/drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_single_enantiomer_s_vgb.md) | needs_review | unchecked |
 | [Vigabatrin](/drugs/toxin_vigabatrin/) | [Zheng_2024 · vgb_racemate_r_vgb](/drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_r_vgb.md) | needs_review | unchecked |
 | [Vigabatrin](/drugs/toxin_vigabatrin/) | [Zheng_2024 · vgb_racemate_s_vgb](/drugs/toxin_vigabatrin/Vigabatrin_Zheng2024_vgb_racemate_s_vgb.md) | needs_review | unchecked |
+| [Vilanterol](/drugs/drug_vilanterol/) | [Siederer_2016 · nlmixr2lib](/drugs/drug_vilanterol/Vilanterol_Siederer2016_nlmixr2lib.md) | needs_review | unchecked |
+| [vildagliptin](/drugs/drug_vildagliptin/) | [Dias_2026 · nlmixr2lib_human](/drugs/drug_vildagliptin/Vildagliptin_Dias2026_nlmixr2lib_human.md) | needs_review | unchecked |
+| [vildagliptin](/drugs/drug_vildagliptin/) | [Dias_2026 · nlmixr2lib_rat](/drugs/drug_vildagliptin/Vildagliptin_Dias2026_nlmixr2lib_rat.md) | needs_review | unchecked |
 | [vildagliptin](/drugs/drug_vildagliptin/) | [He_2007_2 · reference](/drugs/drug_vildagliptin/Vildagliptin_He2007v2_reference.md) | needs_review | partial |
+| [vildagliptin](/drugs/drug_vildagliptin/) | [Landersdorfer_2012 · nlmixr2lib](/drugs/drug_vildagliptin/Vildagliptin_Landersdorfer2012_nlmixr2lib.md) | needs_review | unchecked |
 | [vildagliptin](/drugs/drug_vildagliptin/) | [Landersdorfer_2012_2 · nlmixr2lib_qsp](/drugs/drug_vildagliptin/Vildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp.md) | needs_review | unchecked |
-| [viloxazine](/drugs/drug_viloxazine/) | [Nasser_2021 · nlmixr2lib](/drugs/drug_viloxazine/Viloxazine_Nasser2021_nlmixr2lib.md) | needs_review | confirmed |
+| [viloxazine](/drugs/drug_viloxazine/) | [Nasser_2021 · nlmixr2lib](/drugs/drug_viloxazine/Viloxazine_Nasser2021_nlmixr2lib.md) | needs_review | unchecked |
 | [vinblastine](/drugs/drug_vinblastine/) | [Ratain_1987 · reference](/drugs/drug_vinblastine/Vinblastine_Ratain1987_reference.md) | needs_review | partial |
 | [Vinblastine](/drugs/toxin_vinblastine/) | [Malik_2016 · reference](/drugs/toxin_vinblastine/Vinblastine_Malik2016_reference.md) | needs_review | unchecked |
 | [Vinblastine](/drugs/toxin_vinblastine/) | [Malik_2016 · vinblastine](/drugs/toxin_vinblastine/Vinblastine_Malik2016_vinblastine.md) | needs_review | unchecked |
 | [Vinblastine](/drugs/toxin_vinblastine/) | [Owellen_1975 · reference](/drugs/toxin_vinblastine/Vinblastine_Owellen1975_reference.md) | needs_review | unchecked |
 | [Vinblastine](/drugs/toxin_vinblastine/) | [Sethi_1984 · reference](/drugs/toxin_vinblastine/Vinblastine_Sethi1984_reference.md) | needs_review | unchecked |
+| [vincristine](/drugs/drug_vincristine/) | [Centanni_2024 · nlmixr2lib](/drugs/drug_vincristine/Vincristine_Centanni2024_nlmixr2lib.md) | needs_review | unchecked |
+| [vincristine](/drugs/drug_vincristine/) | [Centanni_2024 · nlmixr2lib_mipd](/drugs/drug_vincristine/Vincristine_Centanni2024_nlmixr2lib_mipd.md) | needs_review | unchecked |
 | [vincristine](/drugs/drug_vincristine/) | [Centanni_2026 · nlmixr2lib](/drugs/drug_vincristine/Vincristine_Centanni2026_nlmixr2lib.md) | needs_review | unchecked |
 | [vincristine](/drugs/drug_vincristine/) | [Moore_2011 · reference](/drugs/drug_vincristine/Vincristine_Moore2011_reference.md) | needs_review | partial |
 | [vincristine](/drugs/drug_vincristine/) | [Nijstad_2022 · nlmixr2lib](/drugs/drug_vincristine/Vincristine_Nijstad2022_nlmixr2lib.md) | needs_review | unchecked |
@@ -704,13 +1163,14 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [vinflunine](/drugs/drug_vinflunine/) | [Delord_2013 · reference](/drugs/drug_vinflunine/Vinflunine_Delord2013_reference.md) | needs_review | partial |
 | [vinflunine](/drugs/drug_vinflunine/) | [NGUYEN_2001_PAGE · reference](/drugs/drug_vinflunine/Vinflunine_NGUYEN2001_reference.md) | needs_review | confirmed |
 | [vinflunine](/drugs/drug_vinflunine/) | [Nguyen_2002_PAGE · reference](/drugs/drug_vinflunine/Vinflunine_Nguyen2002_reference.md) | needs_review | partial |
-| [vinflunine](/drugs/drug_vinflunine/) | [Schmitt_2018 · nlmixr2lib](/drugs/drug_vinflunine/Vinflunine_Schmitt2018_nlmixr2lib.md) | needs_review | confirmed |
+| [vinflunine](/drugs/drug_vinflunine/) | [Schmitt_2018 · nlmixr2lib](/drugs/drug_vinflunine/Vinflunine_Schmitt2018_nlmixr2lib.md) | needs_review | unchecked |
 | [vinorelbine](/drugs/drug_vinorelbine/) | [Gauvin_2002 · reference](/drugs/drug_vinorelbine/Vinorelbine_Gauvin2002_reference.md) | needs_review | partial |
 | [vinorelbine](/drugs/drug_vinorelbine/) | [Puisset_2005 · reference](/drugs/drug_vinorelbine/Vinorelbine_Puisset2005_reference.md) | needs_review | confirmed |
 | [vinorelbine](/drugs/drug_vinorelbine/) | [Pétain_2019 · intravenous_vinorelbine](/drugs/drug_vinorelbine/Vinorelbine_Ptain2019_intravenous_vinorelbine.md) | needs_review | partial |
 | [vinorelbine](/drugs/drug_vinorelbine/) | [Pétain_2019 · oral_vinorelbine](/drugs/drug_vinorelbine/Vinorelbine_Ptain2019_oral_vinorelbine.md) | needs_review | partial |
+| [vinpocetine](/drugs/drug_vinpocetine/) | [Petric_2023 · nlmixr2lib](/drugs/drug_vinpocetine/Vinpocetine_Petric2023_nlmixr2lib.md) | needs_review | unchecked |
 | [Visilizumab](/drugs/drug_visilizumab/) | [Cao_2013 · nlmixr2lib](/drugs/drug_visilizumab/Visilizumab_Cao2013_nlmixr2lib.md) | needs_review | unchecked |
-| [vismodegib](/drugs/drug_vismodegib/) | [Lu_2015 · nlmixr2lib](/drugs/drug_vismodegib/Vismodegib_Lu2015_nlmixr2lib.md) | needs_review | partial |
+| [vismodegib](/drugs/drug_vismodegib/) | [Lu_2015 · nlmixr2lib](/drugs/drug_vismodegib/Vismodegib_Lu2015_nlmixr2lib.md) | needs_review | unchecked |
 | [Vixarelimab](/drugs/drug_vixarelimab/) | [Tang_2026 · nlmixr2lib](/drugs/drug_vixarelimab/Vixarelimab_Tang2026_nlmixr2lib.md) | needs_review | unchecked |
 | [vonicog alfa](/drugs/drug_vonicog_alfa/) | [Bauer_2023 · nlmixr2lib](/drugs/drug_vonicog_alfa/VonicogAlfa_Bauer2023_nlmixr2lib.md) | needs_review | unchecked |
 | [vonoprazan](/drugs/drug_vonoprazan/) | [Kong_2020 · nlmixr2lib_dog_pbpk](/drugs/drug_vonoprazan/Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk.md) | needs_review | unchecked |
@@ -742,87 +1202,10 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [voriconazole](/drugs/drug_voriconazole/) | [Yang_2021 · reference](/drugs/drug_voriconazole/Voriconazole_Yang2021_reference.md) | needs_review | confirmed |
 | [voriconazole](/drugs/drug_voriconazole/) | [Yusuff_2026 · nlmixr2lib](/drugs/drug_voriconazole/Voriconazole_Yusuff2026_nlmixr2lib.md) | needs_review | unchecked |
 | [vosoritide](/drugs/drug_vosoritide/) | [Qi_2024 · nlmixr2lib](/drugs/drug_vosoritide/Vosoritide_Qi2024_nlmixr2lib.md) | needs_review | unchecked |
+| [voxelotor](/drugs/drug_voxelotor/) | [Savic_2022 · nlmixr2lib](/drugs/drug_voxelotor/Voxelotor_Savic2022_nlmixr2lib.md) | needs_review | unchecked |
 | [warfarin](/drugs/drug_warfarin/) | [Augustin_2023 · nlmixr2lib_qsp](/drugs/drug_warfarin/Warfarin_Augustin2023_nlmixr2lib_qsp.md) | needs_review | unchecked |
 | [warfarin](/drugs/drug_warfarin/) | [Bram_2026 · nlmixr2lib_node](/drugs/drug_warfarin/Warfarin_Bram2026_nlmixr2lib_node.md) | needs_review | unchecked |
 | [warfarin](/drugs/drug_warfarin/) | [Cao_2007 · effect_compartment_model](/drugs/drug_warfarin/Warfarin_Cao2007_effect_compartment_model.md) | needs_review | partial |
 | [warfarin](/drugs/drug_warfarin/) | [Duconge_2023_PAGE · reference](/drugs/drug_warfarin/Warfarin_Duconge2023_reference.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Falkenhagen_2023 · nlmixr2lib_qsp](/drugs/drug_warfarin/Warfarin_Falkenhagen2023_nlmixr2lib_qsp.md) | needs_review | unchecked |
-| [warfarin](/drugs/drug_warfarin/) | [Gomeni_2026 · reference](/drugs/drug_warfarin/Warfarin_Gomeni2026_reference.md) | needs_review | confirmed |
-| [warfarin](/drugs/drug_warfarin/) | [Nguyen_2017 · nlmixr2lib](/drugs/drug_warfarin/Warfarin_Nguyen2017_nlmixr2lib.md) | needs_review | unchecked |
-| [warfarin](/drugs/drug_warfarin/) | [Ohara_2019 · african_american_patients](/drugs/drug_warfarin/Warfarin_Ohara2019_african_american_patients.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Ohara_2019 · white_patients](/drugs/drug_warfarin/Warfarin_Ohara2019_white_patients.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Ooi_2017 · reference](/drugs/drug_warfarin/Warfarin_Ooi2017_reference.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Reyes-González_2020 · reference](/drugs/drug_warfarin/Warfarin_ReyesGonzlez2020_reference.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Rodríguez-Fernández_2024 · nlmixr2lib](/drugs/drug_warfarin/Warfarin_RodrguezFernndez2024_nlmixr2lib.md) | needs_review | unchecked |
-| [warfarin](/drugs/drug_warfarin/) | [Savic_2010 · nlmixr2lib](/drugs/drug_warfarin/Warfarin_Savic2010_nlmixr2lib.md) | needs_review | unchecked |
-| [warfarin](/drugs/drug_warfarin/) | [Sridharan_2021 · reference](/drugs/drug_warfarin/Warfarin_Sridharan2021_reference.md) | needs_review | confirmed |
-| [warfarin](/drugs/drug_warfarin/) | [Wanika_2025_PAGE · reference](/drugs/drug_warfarin/Warfarin_Wanika2025_reference.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Xia_2024 · nlmixr2lib](/drugs/drug_warfarin/Warfarin_Xia2024_nlmixr2lib.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Yacobi_1977 · reference](/drugs/drug_warfarin/Warfarin_Yacobi1977_reference.md) | needs_review | partial |
-| [warfarin](/drugs/drug_warfarin/) | [Zhou_2016 · nlmixr2lib_vk2](/drugs/drug_warfarin/Warfarin_Zhou2016_nlmixr2lib_vk2.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Brantley_2014 · reference](/drugs/toxin_warfarin/Warfarin_Brantley2014_reference.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Gomeni_2026 · reference](/drugs/toxin_warfarin/Warfarin_Gomeni2026_reference.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Hamberg_2014 · base](/drugs/toxin_warfarin/Warfarin_Hamberg2014_base.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Hamberg_2014 · base_ii_base_model_with_parameters_estimated_in_children](/drugs/toxin_warfarin/Warfarin_Hamberg2014_base_ii_base_model_with_parameters_esti.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Kwack_2026 · reference](/drugs/toxin_warfarin/Warfarin_Kwack2026_reference.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Rodríguez-Fernández_2024 · population_pk_model_estimates_value](/drugs/toxin_warfarin/Warfarin_RodrguezFernndez2024_population_pk_model_estimates.md) | needs_review | unchecked |
-| [Warfarin](/drugs/toxin_warfarin/) | [Zhao_2026_2 · reference](/drugs/toxin_warfarin/Warfarin_Zhao2026v2_reference.md) | needs_review | unchecked |
-| [wilate](/drugs/drug_wilate/) | [DenHollander_2026_PAGE · reference](/drugs/drug_wilate/Wilate_DenHollander2026_reference.md) | needs_review | confirmed |
-| [Yimitasvir](/drugs/drug_yimitasvir/) | [Guan_2021 · nlmixr2lib](/drugs/drug_yimitasvir/Yimitasvir_Guan2021_nlmixr2lib.md) | needs_review | unchecked |
-| [yohimbine](/drugs/drug_yohimbine/) | [Dimaio_2011_2 · reference](/drugs/drug_yohimbine/Yohimbine_Dimaio2011v2_reference.md) | needs_review | partial |
-| [Zabedosertib](/drugs/drug_zabedosertib/) | [Feldmuller_2025 · nlmixr2lib](/drugs/drug_zabedosertib/Zabedosertib_Feldmuller2025_nlmixr2lib.md) | needs_review | unchecked |
-| [Zalcitabine](/drugs/toxin_zalcitabine/) | [Adams_1998 · reference](/drugs/toxin_zalcitabine/Zalcitabine_Adams1998_reference.md) | needs_review | unchecked |
-| [Zalcitabine](/drugs/toxin_zalcitabine/) | [Ibrahim_1989 · reference](/drugs/toxin_zalcitabine/Zalcitabine_Ibrahim1989_reference.md) | needs_review | unchecked |
-| [Zalcitabine](/drugs/toxin_zalcitabine/) | [Klecker_1988 · reference](/drugs/toxin_zalcitabine/Zalcitabine_Klecker1988_reference.md) | needs_review | unchecked |
-| [Zalcitabine](/drugs/toxin_zalcitabine/) | [Tuntland_1997 · reference](/drugs/toxin_zalcitabine/Zalcitabine_Tuntland1997_reference.md) | needs_review | unchecked |
-| [Zalutumumab](/drugs/drug_zalutumumab/) | [Krippendorff_2012 · nlmixr2lib_cyno](/drugs/drug_zalutumumab/Zalutumumab_Krippendorff2012_nlmixr2lib_cyno.md) | needs_review | unchecked |
-| [zanamivir](/drugs/drug_zanamivir/) | [Brown_2011 · reference](/drugs/drug_zanamivir/Zanamivir_Brown2011_reference.md) | needs_review | partial |
-| [zanamivir](/drugs/drug_zanamivir/) | [Zuo_2020 · full](/drugs/drug_zanamivir/Zanamivir_Zuo2020_full.md) | needs_review | majority |
-| [zanubrutinib](/drugs/drug_zanubrutinib/) | [Demin_2025 · nlmixr2lib_acalabrutinib_ibrutinib_qsp](/drugs/drug_zanubrutinib/Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs.md) | needs_review | unchecked |
-| [zavegepant](/drugs/drug_zavegepant/) | [Comisar_2025 · nlmixr2lib](/drugs/drug_zavegepant/Zavegepant_Comisar2025_nlmixr2lib.md) | needs_review | confirmed |
-| [zavegepant](/drugs/drug_zavegepant/) | [Shahin_2025 · reference](/drugs/drug_zavegepant/Zavegepant_Shahin2025_reference.md) | needs_review | partial |
-| [Zenocutuzumab](/drugs/drug_zenocutuzumab/) | [deVriesSchultink_2020 · nlmixr2lib](/drugs/drug_zenocutuzumab/Zenocutuzumab_deVriesSchultink2020_nlmixr2lib.md) | needs_review | unchecked |
-| [Zeranol](/drugs/toxin_zeranol/) | [Qu_2024 · mass_value_mg](/drugs/toxin_zeranol/Zeranol_Qu2024_mass_value_mg.md) | needs_review | unchecked |
-| [Zeranol](/drugs/toxin_zeranol/) | [Qu_2024 · value](/drugs/toxin_zeranol/Zeranol_Qu2024_value.md) | needs_review | unchecked |
-| [ziconotide](/drugs/drug_ziconotide/) | [Hirasawa_2022 · nlmixr2lib_rat_pbpk](/drugs/drug_ziconotide/Ziconotide_Hirasawa2022_nlmixr2lib_rat_pbpk.md) | needs_review | unchecked |
-| [zidovudine](/drugs/drug_zidovudine/) | [Fauchet_2014_PAGE · reference](/drugs/drug_zidovudine/Zidovudine_Fauchet2014_reference.md) | needs_review | partial |
-| [zidovudine](/drugs/drug_zidovudine/) | [Neely_2012_PAGE · reference](/drugs/drug_zidovudine/Zidovudine_Neely2012_reference.md) | needs_review | partial |
-| [Zidovudine](/drugs/toxin_zidovudine/) | [Velasque_2007 · reference](/drugs/toxin_zidovudine/Zidovudine_Velasque2007_reference.md) | needs_review | unchecked |
-| [ziftomenib](/drugs/drug_ziftomenib/) | [Mitra_2026 · nlmixr2lib](/drugs/drug_ziftomenib/Ziftomenib_Mitra2026_nlmixr2lib.md) | needs_review | unchecked |
-| [Zinc](/drugs/toxin_zinc/) | [Chen_2015 · 10_nm_65zno_nps](/drugs/toxin_zinc/Zinc_Chen2015_10_nm_65zno_nps.md) | needs_review | unchecked |
-| [Zinc](/drugs/toxin_zinc/) | [Chen_2015 · 71_nm_65zno_nps](/drugs/toxin_zinc/Zinc_Chen2015_71_nm_65zno_nps.md) | needs_review | unchecked |
-| [Zinc](/drugs/toxin_zinc/) | [Chen_2015 · reference](/drugs/toxin_zinc/Zinc_Chen2015_reference.md) | needs_review | unchecked |
-| [Zinc](/drugs/toxin_zinc/) | [Choi_2014 · 70_nm](/drugs/toxin_zinc/Zinc_Choi2014_70_nm.md) | needs_review | partial |
-| [Zinc oxide](/drugs/toxin_zinc_oxide/) | [Yu_2021 · zn_ions](/drugs/toxin_zinc_oxide/ZincOxide_Yu2021_zn_ions.md) | needs_review | unchecked |
-| [zinc preparations](/drugs/drug_zinc_preparations/) | [Vale_2014 · reference](/drugs/drug_zinc_preparations/ZincPreparations_Vale2014_reference.md) | needs_review | partial |
-| [Zinc sulfate](/drugs/toxin_zinc_sulfate/) | [Mehra_1987 · reference](/drugs/toxin_zinc_sulfate/ZincSulfate_Mehra1987_reference.md) | needs_review | partial |
-| [ziprasidone](/drugs/drug_ziprasidone/) | [Bao_2024 · reference](/drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md) | needs_review | partial |
-| [ziprasidone](/drugs/drug_ziprasidone/) | [Li_2026 · reference](/drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md) | needs_review | partial |
-| [zolbetuximab](/drugs/drug_zolbetuximab/) | [Yamada_2025_2 · nlmixr2lib](/drugs/drug_zolbetuximab/Zolbetuximab_Yamada2025v2_nlmixr2lib.md) | needs_review | confirmed |
-| [zolbetuximab](/drugs/drug_zolbetuximab/) | [Yamada_2025_2 · reference](/drugs/drug_zolbetuximab/Zolbetuximab_Yamada2025v2_reference.md) | needs_review | confirmed |
-| [zolbetuximab](/drugs/drug_zolbetuximab/) | [Yang_2025 · first_dose_800_mg_m2](/drugs/drug_zolbetuximab/Zolbetuximab_Yang2025_first_dose_800_mg_m2.md) | needs_review | partial |
-| [zolbetuximab](/drugs/drug_zolbetuximab/) | [Yang_2025 · steady_state_600_mg_m2_q3w](/drugs/drug_zolbetuximab/Zolbetuximab_Yang2025_steady_state_600_mg_m2_q3w.md) | needs_review | partial |
-| [zoledronic acid](/drugs/drug_zoledronic_acid/) | [Mori_2018 · nlmixr2lib](/drugs/drug_zoledronic_acid/ZoledronicAcid_Mori2018_nlmixr2lib.md) | needs_review | unchecked |
-| [zoledronic acid](/drugs/drug_zoledronic_acid/) | [Wang_2023 · nlmixr2lib_mbma](/drugs/drug_zoledronic_acid/ZoledronicAcid_Wang2023_nlmixr2lib_mbma.md) | needs_review | unchecked |
-| [Zolmitriptan](/drugs/toxin_zolmitriptan/) | [El-Nabarawy_2019 · group_3_ntg_commercial_zomig_2_5_mg_tablet_peroral](/drugs/toxin_zolmitriptan/Zolmitriptan_ElNabarawy2019_group_3_ntg_commercial_zomig_2_5.md) | needs_review | unchecked |
-| [Zolmitriptan](/drugs/toxin_zolmitriptan/) | [El-Nabarawy_2019 · group_4_ntg_zolmitriptan_solution_intranasal](/drugs/toxin_zolmitriptan/Zolmitriptan_ElNabarawy2019_group_4_ntg_zolmitriptan_solutio.md) | needs_review | unchecked |
-| [Zolmitriptan](/drugs/toxin_zolmitriptan/) | [El-Nabarawy_2019 · group_5_ntg_zolmitriptan_spanlastic_dispersion_intranasal](/drugs/toxin_zolmitriptan/Zolmitriptan_ElNabarawy2019_group_5_ntg_zolmitriptan_spanlas.md) | needs_review | unchecked |
-| [Zolmitriptan](/drugs/toxin_zolmitriptan/) | [Seaber_1997 · reference](/drugs/toxin_zolmitriptan/Zolmitriptan_Seaber1997_reference.md) | needs_review | unchecked |
-| [zolpidem](/drugs/drug_zolpidem/) | [SanchezDengra_2021 · nlmixr2lib_rat_pbpk_hcmec](/drugs/drug_zolpidem/Zolpidem_SanchezDengra2021_nlmixr2lib_rat_pbpk_hcmec.md) | needs_review | unchecked |
-| [zolpidem](/drugs/drug_zolpidem/) | [SanchezDengra_2021 · nlmixr2lib_rat_pbpk_mdck](/drugs/drug_zolpidem/Zolpidem_SanchezDengra2021_nlmixr2lib_rat_pbpk_mdck.md) | needs_review | unchecked |
-| [zolpidem](/drugs/drug_zolpidem/) | [SanchezDengra_2021 · nlmixr2lib_rat_pbpk_mdckmdr1](/drugs/drug_zolpidem/Zolpidem_SanchezDengra2021_nlmixr2lib_rat_pbpk_mdckmdr1.md) | needs_review | unchecked |
-| [Zolpidem](/drugs/toxin_zolpidem/) | [Cha_2024 · reference](/drugs/toxin_zolpidem/Zolpidem_Cha2024_reference.md) | needs_review | confirmed |
-| [Zolpidem](/drugs/toxin_zolpidem/) | [Feng_2019 · reference](/drugs/toxin_zolpidem/Zolpidem_Feng2019_reference.md) | needs_review | partial |
-| [Zolpidem](/drugs/toxin_zolpidem/) | [Greenblatt_1998 · reference](/drugs/toxin_zolpidem/Zolpidem_Greenblatt1998_reference.md) | needs_review | partial |
-| [Zolpidem](/drugs/toxin_zolpidem/) | [Pons_1989 · reference](/drugs/toxin_zolpidem/Zolpidem_Pons1989_reference.md) | needs_review | partial |
-| [Zoniporide](/drugs/drug_zoniporide/) | [Izat_2025 · nlmixr2lib](/drugs/drug_zoniporide/Zoniporide_Izat2025_nlmixr2lib.md) | needs_review | unchecked |
-| [zonisamide](/drugs/drug_zonisamide/) | [Hashimoto_1994 · nlmixr2lib](/drugs/drug_zonisamide/Zonisamide_Hashimoto1994_nlmixr2lib.md) | needs_review | unchecked |
-| [zonisamide](/drugs/drug_zonisamide/) | [Majid_2016 · nlmixr2lib](/drugs/drug_zonisamide/Zonisamide_Majid2016_nlmixr2lib.md) | needs_review | unchecked |
-| [Zonisamide](/drugs/toxin_zonisamide/) | [Qiu_2016 · reference](/drugs/toxin_zonisamide/Zonisamide_Qiu2016_reference.md) | needs_review | unchecked |
-| [Zonisamide](/drugs/toxin_zonisamide/) | [Sackellares_1985 · reference](/drugs/toxin_zonisamide/Zonisamide_Sackellares1985_reference.md) | needs_review | unchecked |
-| [Zonisamide](/drugs/toxin_zonisamide/) | [de_2021 · reference](/drugs/toxin_zonisamide/Zonisamide_de2021_reference.md) | needs_review | unchecked |
-| [Zopiclone](/drugs/toxin_zopiclone/) | [Fernandez_1993 · reference](/drugs/toxin_zopiclone/Zopiclone_Fernandez1993_reference.md) | needs_review | unchecked |
-| [Zopiclone](/drugs/toxin_zopiclone/) | [Luurila_1996 · reference](/drugs/toxin_zopiclone/Zopiclone_Luurila1996_reference.md) | needs_review | unchecked |
-| [Zorifertinib](/drugs/drug_zorifertinib/) | [Martin_2018 · nlmixr2lib_brainmet_h12_mouse](/drugs/drug_zorifertinib/Zorifertinib_Martin2018_nlmixr2lib_brainmet_h12_mouse.md) | needs_review | unchecked |
-| [Zorifertinib](/drugs/drug_zorifertinib/) | [Martin_2018 · nlmixr2lib_brainmet_mouse](/drugs/drug_zorifertinib/Zorifertinib_Martin2018_nlmixr2lib_brainmet_mouse.md) | needs_review | unchecked |
-| [Zorifertinib](/drugs/drug_zorifertinib/) | [Martin_2018 · nlmixr2lib_sc_mouse](/drugs/drug_zorifertinib/Zorifertinib_Martin2018_nlmixr2lib_sc_mouse.md) | needs_review | unchecked |
+
+<p class="pnote">Continued on <a href="#/review/needs_review-7">needs_review-7</a></p>

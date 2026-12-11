@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;pemigatinib&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/&quot;},{&quot;label&quot;:&quot;Ji_2022 \u00b7 final&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pemigatinib_Ji2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ji_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/Pemigatinib_Ji2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemigatinib_Ji2022_final&quot;,&quot;label&quot;:&quot;Ji_2022_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/Pemigatinib_Ji2022_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pemigatinib_Ji2022_final_magnitude_of_interindividual_variab&quot;,&quot;label&quot;:&quot;Ji_2022_final_magnitude_of_interindividual_variability_cv_final_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/Pemigatinib_Ji2022_final_magnitude_of_interindividual_variab.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pemigatinib_Ji2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ji_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/Pemigatinib_Ji2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemigatinib_Ji2022_final&quot;,&quot;label&quot;:&quot;Ji_2022_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/Pemigatinib_Ji2022_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pemigatinib_Ji2022_final_magnitude_of_interindividual_variab&quot;,&quot;label&quot;:&quot;Ji_2022_final_magnitude_of_interindividual_variability_cv_final_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemigatinib/Pemigatinib_Ji2022_final_magnitude_of_interindividual_variab.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # pemigatinib — `Pemigatinib_Ji2022_final`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; model values that differ from the nlmixr2lib model's: Cl, Vd · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
+> The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.00602, model 0.00485); the model does not reproduce the paper's nlmixr2lib agreement note (+3 more).
 
 <div class="pk-model-meta" hidden drug="pemigatinib" model-id="Pemigatinib_Ji2022_final" status="needs_review" stale="false" population="patients with advanced malignancies" measured-compound="pemigatinib" parameterization="apparent" topology="2C"></div>
 
@@ -50,11 +50,43 @@ Ji T, Chen X, Liu X, Yeleswaram S. Population Pharmacokinetics Analysis of Pemig
 
 ## Caveats
 
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; model values that differ from the nlmixr2lib model's: Cl, Vd
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Ji_2022_pemigatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ji_2022_pemigatinib.R) (commit `2a61de6bd8`), imported as [`Pemigatinib_Ji2022_nlmixr2lib`](drugs/drug_pemigatinib/Pemigatinib_Ji2022_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.806, AUC ratio 1.090).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.004848 | 0.006015 | 0.8061 |
+| AUC (mg·h/L) | 0.1025 | 0.09405 | 1.09 |
+
+<sub>Dose 1 mg, over 72 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 9.00 L/h | 10.269 L/h | 0.8764 | ✗ |
+| V1 | 161 L | 121.716 L | 1.323 | ✗ |
+| Q | 16.0 L/h | 16 L/h | 1 | ✓ |
+| V2 | 80.1 L | 80.1 L | 1 | ✓ |
+| ka | 1.49 h−1 | 1.49 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 2.5e-06 | 2.853e-06 | 0.8764 |
+| Vd | 0.161 | 0.1217 | 1.323 |
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.583). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; model values that differ from the nlmixr2lib model's: Cl, Vd · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.583). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,9 +96,9 @@ Ji T, Chen X, Liu X, Yeleswaram S. Population Pharmacokinetics Analysis of Pemig
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.00602, model 0.00485); the model does not reproduce the paper's nlmixr2lib agreement note (+3 more).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — pemigatinib: kabs 1.49 h−1, CL/F 9 L/h, V1/F 161 L, V2/F 80.1 L, Q/F 16 L/h.
+Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — pemigatinib: kabs 1.49 h−1, CL/F 9 L/h, V1/F 161 L, V2/F 80.1 L, Q/F 16 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of body_weight_median_73.3_kg_on_vc_f: this record has 0.738, the second reading none; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -168,12 +200,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; model values that differ from the nlmixr2lib model's: Cl, Vd |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=pemigatinib) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.583 (14 of 24 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.583 | cross-check contradicted by a second reader: verdict disputed; agreement 0.583 (14 of 24 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 0.006015 | 0.004848 | 0.8061 | this record's Modelica model vs the nlmixr2lib model of the same paper (Ji_2022_pemigatinib) solved in rxode2, same dose 1 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -195,11 +229,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_matlab_simbio.zip" download>Pemigatinib_Ji2022_final_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_sbml.zip" download>Pemigatinib_Ji2022_final_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_cellml.zip" download>Pemigatinib_Ji2022_final_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_nlmixr2.zip" download>Pemigatinib_Ji2022_final_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_nlmixr2.zip" download>Pemigatinib_Ji2022_final_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

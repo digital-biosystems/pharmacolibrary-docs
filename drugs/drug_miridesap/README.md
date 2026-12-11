@@ -27,7 +27,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, target_peripheral, compl…</sub> | [NA_NA_miridesap_nlmixr2lib_na_na](drugs/drug_miridesap/Miridesap_NANAmiridesap_nlmixr2lib_na_na.md) | — | nonlinear / manual (no model) | 0 | NA_NA_miridesap | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, target_peripheral, compl…</sub> | [Sahota_2015_nlmixr2lib](drugs/drug_miridesap/Miridesap_Sahota2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sahota (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, target_peripheral, compl…</sub> | [Sahota_2015_nlmixr2lib](drugs/drug_miridesap/Miridesap_Sahota2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sahota T et al., Target Mediated Drug Disposition Model…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.15](https://doi.org/10.1002/psp4.15) |
 
 ## Pharmacodynamics (PD)
 
@@ -60,7 +60,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 7 matched, 7 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

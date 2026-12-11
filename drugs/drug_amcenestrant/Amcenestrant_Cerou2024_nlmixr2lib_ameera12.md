@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Amcenestrant" model-id="Amcenestrant_Cerou2024_nlmixr2lib_ameera12" status="needs_review" stale="false" population="" measured-compound="amcenestrant" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Cerou_2024)
+Cerou M, Thai HT, Deyme L, Fliscounakis-Huynh S, Comets E, Cohen P et al. Joint modeling of tumor dynamics and progression-free survival in advanced breast cancer: Leveraging data from amcenestrant early phase I-II trials. CPT: pharmacometrics & systems pharmacology (2024).
+  ·  DOI: [10.1002/psp4.13128](https://doi.org/10.1002/psp4.13128)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cerou_2024_amcenestrant_ameera12`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cerou_2024_amcenestrant_ameera12.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALBR = 0.74, ALPR = 0.89, CL_INDIV = None, KTR_INDIV = None, LMET = 0, MET_GE3 = 0, MET_LYMPHNODE = 0, PRIOR_CDK46I = 0, Q_INDIV = None, VC_INDIV = None, VP_INDIV = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

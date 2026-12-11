@@ -67,6 +67,37 @@ Every fixed effect of `AitOudhia_2024_sotatercept` as the library estimates it, 
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Sotatercept_AitOudhia2024_reference`](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.366, AUC ratio 1.366).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.09166 | 0.06712 | 1.366 |
+| AUC (mg·h/L) | 79.13 | 57.95 | 1.366 |
+
+<sub>Dose 0.7 mg, over 2016 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.177 L/day | 0.007375 L/h | 1 | ✓ |
+| V1 | 3.60 L | 3.6 L | 1 | ✓ |
+| Q | 0.487 L/day | 0.0202917 L/h | 1 | ✓ |
+| V2 | 1.71 L | 1.71 L | 1 | ✓ |
+| ka | 0.273 1/day | 0.011375 1/h | 1 | ✓ |
+| F | 0.659 | 0.659 | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| F | 0.9 | 0.659 | 1.366 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
@@ -171,7 +202,7 @@ The base model was simulated, not the covariate effects the record defines.
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

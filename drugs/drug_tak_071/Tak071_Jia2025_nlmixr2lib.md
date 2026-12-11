@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="TAK-071" model-id="Tak071_Jia2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tak-071" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Jia_2025)
+Jia H, Facius A, Jennings R, Hang Y, Padmanabhan J, Shanbhag NM et al. Population Pharmacokinetic and Exposure-Response Analysis of the Cognitive Effects of TAK-071 in Participants With Parkinson Disease and Cognitive Impairment. Clinical pharmacology in drug development (2025).
+  ·  DOI: [10.1002/cpdd.1579](https://doi.org/10.1002/cpdd.1579)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jia_2025_tak_071`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jia_2025_tak_071.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 70, DOSE_TAK071_MG = 5, FORM_TABLET = 0, SAMPLE_INTENSIVE = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

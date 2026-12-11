@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;dasabuvir&quot;,&quot;href&quot;:&quot;drugs/drug_dasabuvir/&quot;},{&quot;label&quot;:&quot;Mensing_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dasabuvir_Mensing2016_dasabuvir&quot;,&quot;label&quot;:&quot;Mensing_2016_dasabuvir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dasabuvir/Dasabuvir_Mensing2016_dasabuvir.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dasabuvir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dasabuvir_Mensing2016_dasabuvir&quot;,&quot;label&quot;:&quot;Mensing_2016_dasabuvir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dasabuvir/Dasabuvir_Mensing2016_dasabuvir.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dasabuvir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # dasabuvir — `Dasabuvir_Mensing2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="dasabuvir" model-id="Dasabuvir_Mensing2017_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="dasabuvir" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="dasabuvir" model-id="Dasabuvir_Mensing2017_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="dasabuvir" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Mensing S, Eckert D, Sharma S, Polepally AR, Khatri A, Podsadecki TJ et al. Population pharmacokinetics of paritaprevir, ombitasvir, dasabuvir, ritonavir and ribavirin in hepatitis C virus genotype 1 infection: analysis of six phase III trials. British journal of clinical pharmacology 83(3):527–539 (2017).
@@ -56,9 +56,26 @@ Every fixed effect of `Mensing_2017_dasabuvir` as the library estimates it, unde
 | `lvp` | 286 | L | log (shown back-transformed) |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Dasabuvir_Mensing2017_reference`](drugs/drug_dasabuvir/Dasabuvir_Mensing2017_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 47.9167 L/h | — | nlmixr2lib only |
+| V1 | — | 110 L | — | nlmixr2lib only |
+| Q | — | 7.58333 L/h | — | nlmixr2lib only |
+| V2 | — | 286 L | — | nlmixr2lib only |
+| ka | — | 0.192083 1/h | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -144,17 +161,18 @@ Every fixed effect of `Mensing_2017_dasabuvir` as the library estimates it, unde
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_modelica.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_fmi.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_matlab.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_matlab_simbio.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_sbml.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_cellml.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_nlmixr2.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_modelica.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_fmi.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_matlab.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_matlab_simbio.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_sbml.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_cellml.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dasabuvir/Dasabuvir_Mensing2017_nlmixr2lib/Dasabuvir_Mensing2017_nlmixr2lib_nlmixr2.zip" download>Dasabuvir_Mensing2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

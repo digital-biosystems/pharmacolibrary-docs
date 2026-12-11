@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Ceftolozane&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/&quot;},{&quot;label&quot;:&quot;Cojutti_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ceftolozane_Chandorkar2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chandorkar_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Chandorkar2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Cojutti2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cojutti_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ceftolozane_Sime2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sime_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Sime2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ceftolozane_Chandorkar2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chandorkar_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Chandorkar2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Cojutti2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cojutti_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ceftolozane_Sime2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sime_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Sime2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Zhang2021_final_tazobactam_final_parameter_estim&quot;,&quot;label&quot;:&quot;Zhang_2021_final_tazobactam_final_parameter_estimate_typical_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Zhang2021_final_tazobactam_final_parameter_estim.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_BentezCano2026_reference&quot;,&quot;label&quot;:&quot;Ben\u00edtez-Cano_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_BentezCano2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_ButragueoLaiseca2020_dose_30_mg_kg&quot;,&quot;label&quot;:&quot;Butrague\u00f1o-Laiseca_2020_dose_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_ButragueoLaiseca2020_dose_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_ButragueoLaiseca2020_patient_a_dose_40_mg_kg&quot;,&quot;label&quot;:&quot;Butrague\u00f1o-Laiseca_2020_patient_a_dose_40_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_ButragueoLaiseca2020_patient_a_dose_40_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Cojutti2025_pop_pk_merck_co_inc&quot;,&quot;label&quot;:&quot;Cojutti_2025_pop_pk_merck_co_inc&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_pop_pk_merck_co_inc.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Cojutti2025_value&quot;,&quot;label&quot;:&quot;Cojutti_2025_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Man2020_model_mean&quot;,&quot;label&quot;:&quot;Man\u00e9_2020_model_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Man2020_model_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Sime2019_reference&quot;,&quot;label&quot;:&quot;Sime_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Sime2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Sime2020_reference&quot;,&quot;label&quot;:&quot;Sime_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Sime2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Xiao2016_reference&quot;,&quot;label&quot;:&quot;Xiao_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Xiao2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ceftolozane_Zhang2021_final_tazobactam_final_parameter_estim&quot;,&quot;label&quot;:&quot;Zhang_2021_final_tazobactam_final_parameter_estimate_rse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftolozane/Ceftolozane_Zhang2021_final_tazobactam_final_parameter_estim.md&quot;,&quot;status&quot;:&quot;not_reviewed&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Ceftolozane — `Ceftolozane_Cojutti2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Ceftolozane" model-id="Ceftolozane_Cojutti2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="ceftolozane" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Ceftolozane" model-id="Ceftolozane_Cojutti2025_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="ceftolozane" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-not matched (stem Cojutti_2025)
+Cojutti PG, Pai MP, Gatti M, Rinaldi M, Tonetti T, Siniscalchi A et al. Targeting Pseudomonas aeruginosa resistance at the exposure frontier: a population PK/PD blueprint for ceftolozane/tazobactam continuous infusion. Antimicrobial agents and chemotherapy 69(11):e0104225 (2025).
+  ·  DOI: [10.1128/aac.01042-25](https://doi.org/10.1128/aac.01042-25)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cojutti_2025_ceftolozane`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cojutti_2025_ceftolozane.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -54,9 +55,36 @@ Every fixed effect of `Cojutti_2025_ceftolozane` as the library estimates it, un
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Ceftolozane_Cojutti2025_pop_pk_merck_co_inc`](drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_pop_pk_merck_co_inc.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.998, AUC ratio 0.836).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 27.65 | 27.72 | 0.9975 |
+| AUC (mg·h/L) | 163.7 | 195.8 | 0.8358 |
+
+<sub>Dose 900 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 5.4 L/h | 4.42653 L/h | 1.22 | ✗ |
+| V1 | 32.1 L | 32.1 L | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 1.5e-06 | 1.23e-06 | 1.22 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -132,17 +160,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_modelica.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_fmi.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_matlab.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_matlab_simbio.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_sbml.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_cellml.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_nlmixr2.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_modelica.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_fmi.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_matlab.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_matlab_simbio.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_sbml.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_cellml.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib/Ceftolozane_Cojutti2025_nlmixr2lib_nlmixr2.zip" download>Ceftolozane_Cojutti2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -169,6 +198,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Cojutti PG, Pai MP, Gatti M, Rinaldi M, Tonetti T, Siniscalchi A et al. Targeting Pseudomonas aeruginosa resistance at the exposure frontier: a population PK/PD blueprint for ceftolozane/tazobactam continuous infusion. Antimicrobial agents and chemotherapy 69(11):e0104225 (2025). [doi:10.1128/aac.01042-25](https://doi.org/10.1128/aac.01042-25)
+
 **This record:** Pharmacolibrary, model `Ceftolozane_Cojutti2025_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib>
 
 ```bibtex
@@ -176,6 +207,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Ceftolozane_Cojutti2025_nlmixr2lib}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_ceftolozane/Ceftolozane_Cojutti2025_nlmixr2lib},
+  note   = {Parameters from doi:10.1128/aac.01042-25},
 }
 ```
 

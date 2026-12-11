@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;efaproxiral&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efaproxiral_Gastonguay2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gastonguay_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efaproxiral_Gastonguay2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gastonguay_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # efaproxiral
 
@@ -25,7 +25,7 @@ Efaproxiral is an investigational radio sensitizer developed for use in radiatio
 
 ## Start here
 
-> **Gastonguay_2005_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adults with cancer receiving radiation therapy. Primary tumor types: lung (50.8%), breast (17.3%), cranial glioblastoma multiforme (16.0%), other (16.0%)., n = 451. [Run it in the simulator](drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md)
+> **Gastonguay_2005_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adults with cancer receiving radiation therapy. Primary tumor types: lung (50.8%), breast (17.3%), cranial glioblastoma multiforme (16.0%), other (16.0%)., n = 451. [Run it in the simulator](drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Efaproxiral is an investigational radio sensitizer developed for use in radiatio
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Gastonguay_2005_nlmixr2lib](drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Gastonguay (2005) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Gastonguay_2005_nlmixr2lib](drugs/drug_efaproxiral/Efaproxiral_Gastonguay2005_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Gastonguay (2005) | — |
 
 ## Pharmacodynamics (PD)
 

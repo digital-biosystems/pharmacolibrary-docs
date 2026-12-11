@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;ilaprazole&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ilaprazole_Yu2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yu_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ilaprazole_Yu2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yu_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # ilaprazole
 
@@ -25,7 +25,7 @@ Ilaprazole is a proton pump inhibitor prescribed for conditions like peptic ulce
 
 ## Start here
 
-> **Yu_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> 48 healthy subjects (four phase I studies: CTR20132848 single-dose 4x4 crossover, CTR20140147 multiple-dose, CTR20150686 high-dose, CTR20150685 loading-dose) and 10 patients with duodenal ulcer (phase IIa CTR20132846; ulcer diameter &lt;= 15 mm, no combined ulcer bleeding, no history of smoking or drin, n = 58. [Run it in the simulator](drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md)
+> **Yu_2023_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> 48 healthy subjects (four phase I studies: CTR20132848 single-dose 4x4 crossover, CTR20140147 multiple-dose, CTR20150686 high-dose, CTR20150685 loading-dose) and 10 patients with duodenal ulcer (phase IIa CTR20132846; ulcer diameter &lt;= 15 mm, no combined ulcer bleeding, no history of smoking or drin, n = 58. [Run it in the simulator](drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Ilaprazole is a proton pump inhibitor prescribed for conditions like peptic ulce
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Yu_2023_nlmixr2lib](drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Yu M et al., Population pharmacokinetic modeling of…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1306222](https://doi.org/10.3389/fphar.2023.1306222) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Yu_2023_nlmixr2lib](drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Yu M et al., Population pharmacokinetic modeling of…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1306222](https://doi.org/10.3389/fphar.2023.1306222) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_ilaprazole/Ilaprazole_Yu2023_reference.md) | — | 2-compartment (no model) | 3 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Jia_2021_reference](drugs/drug_ilaprazole/Ilaprazole_Jia2021_reference.md) | — | 2-compartment (no model) | 3 | Jia R et al., Accelerating Development of Benziamidaz…, Pharmaceutics (2021) | [10.3390/pharmaceutics13030392](https://doi.org/10.3390/pharmaceutics13030392) |
 

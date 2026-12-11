@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01B&quot;,&quot;href&quot;:&quot;atc/C01B.md&quot;},{&quot;label&quot;:&quot;quinidine&quot;,&quot;href&quot;:&quot;drugs/drug_quinidine/&quot;},{&quot;label&quot;:&quot;Kuroda_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinidine_Kuroda2024_nlmixr2lib_horse&quot;,&quot;label&quot;:&quot;Kuroda_2024_nlmixr2lib_horse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quinidine_Kuroda2024_nlmixr2lib_horse&quot;,&quot;label&quot;:&quot;Kuroda_2024_nlmixr2lib_horse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # quinidine — `Quinidine_Kuroda2024_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3; parameters in one model only: Q2, F">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
-> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).
+> The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.36, model 5.55e+03); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 3.29, model 2.6e+04) (+4 more).
 
 <div class="pk-model-meta" hidden drug="quinidine" model-id="Quinidine_Kuroda2024_reference" status="model_quarantined" stale="false" population="Thoroughbred racehorses" measured-compound="quinidine" parameterization="mechanistic" topology="2C"></div>
 
@@ -55,9 +55,40 @@ Kuroda T, Minamijima Y, Kinman CK, Takahashi Y, Ebisuda Y, Inoue K et al. Ration
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinidine/Quinidine_Kuroda2024_reference/Quinidine_Kuroda2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3; parameters in one model only: Q2, F
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Kuroda_2024_quinidine_horse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kuroda_2024_quinidine_horse.R) (commit `2a61de6bd8`), imported as [`Quinidine_Kuroda2024_nlmixr2lib_horse`](drugs/drug_quinidine/Quinidine_Kuroda2024_nlmixr2lib_horse.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 15410.554, AUC ratio 7912.921).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 5553 | 0.3604 | 1.541e+04 |
+| AUC (mg·h/L) | 2.6e+04 | 3.285 | 7913 |
+
+<sub>Dose 350 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.49 L/h | 34.3 L/h | 0.0143 | ✗ |
+| V1 | 0.63 L | 44.1 L | 0.0143 | ✗ |
+| Q | 2.87 L/h | 200.9 L/h | 0.0143 | ✗ |
+| V2 | 0.59 L | 41.3 L | 0.0143 | ✗ |
+| Q2 | — | 170.8 L/h | — | nlmixr2lib only |
+| V3 | 3.68 L | 257.6 L | 0.0143 | ✗ |
+| ka | 1.00 1/h | 1 1/h | 1 | ✓ |
+| F | — | 0.364 | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3; parameters in one model only: Q2, F">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,9 +98,9 @@ Kuroda T, Minamijima Y, Kinman CK, Takahashi Y, Ebisuda Y, Inoue K et al. Ration
 
 ### Reviewer guidance
 
-**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).**
+**The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.36, model 5.55e+03); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 3.29, model 2.6e+04) (+4 more).**
 
-Extracted — quinidine: V1 0.63 L, V2 0.59 L, V3 3.68 L, CL 0.49 L/h, Q 2.87 L/h, kabs 1 1/h, Fab 36.4, t1/2α 0.06 h, … (+5).
+Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Extracted — quinidine: V1 0.63 L, V2 0.59 L, V3 3.68 L, CL 0.49 L/h, Q 2.87 L/h, kabs 1 1/h, Fab 36.4, t1/2α 0.06 h, … (+5).
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -177,15 +208,18 @@ _All readers agree on the compared fields of this record._
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=quinidine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (31 of 31 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3; parameters in one model only: Q2, F |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=quinidine) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (31 of 31 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 3.285 | 2.6e+04 | 7913 | this record's Modelica model vs the nlmixr2lib model of the same paper (Kuroda_2024_quinidine_horse) solved in rxode2, same dose 350 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 0.3604 | 5553 | 1.541e+04 | this record's Modelica model vs the nlmixr2lib model of the same paper (Kuroda_2024_quinidine_horse) solved in rxode2, same dose 350 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>

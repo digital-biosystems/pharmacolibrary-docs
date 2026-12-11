@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Clobetasol propionate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ClobetasolPropionate_Duong2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Duong_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ClobetasolPropionate_Duong2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Duong_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Clobetasol propionate
 
@@ -31,7 +31,7 @@ The ophthalmic suspension of clobetasol propionate is indicated for the treatmen
 
 ## Start here
 
-> **Duong_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy adult male volunteers (intravenous Study A)., n = 6. [Run it in the simulator](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md)
+> **Duong_2025_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy adult male volunteers (intravenous Study A)., n = 6. [Run it in the simulator](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ The ophthalmic suspension of clobetasol propionate is indicated for the treatmen
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Duong_2025_nlmixr2lib](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Duong (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Duong_2025_nlmixr2lib](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Duong (2025) | — |
 
 ## ADME sites
 
@@ -71,7 +71,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 12 matched, 7 returned
+- **PubMed hits:** 20 matched, 15 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

@@ -17,7 +17,7 @@ Peginterferon beta-1a is an immunostimulant used to treat multiple sclerosis. It
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="no"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hu_2017_nlmixr2lib](drugs/drug_peginterferon_beta_1a/PeginterferonBeta1a_Hu2017_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Hu X et al., Population-Based Pharmacokinetic and Ex…, Journal of clinical pharmac… (2017) | [10.1002/jcph.883](https://doi.org/10.1002/jcph.883) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="no"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hu_2017_nlmixr2lib](drugs/drug_peginterferon_beta_1a/PeginterferonBeta1a_Hu2017_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Hu X et al., Population-Based Pharmacokinetic and Ex…, Journal of clinical pharmac… (2017) | [10.1002/jcph.883](https://doi.org/10.1002/jcph.883) |
 
 ## Pharmacodynamics (PD)
 

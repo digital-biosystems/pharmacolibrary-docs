@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Wang_2020_nlmixr2lib](drugs/drug_ontamalimab/Ontamalimab_Wang2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wang (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Wang_2020_nlmixr2lib](drugs/drug_ontamalimab/Ontamalimab_Wang2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wang Y et al., Population Pharmacokinetics and Pharmac…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1590](https://doi.org/10.1002/jcph.1590) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 6 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

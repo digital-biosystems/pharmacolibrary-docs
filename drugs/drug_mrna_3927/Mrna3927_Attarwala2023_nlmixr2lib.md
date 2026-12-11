@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="mRNA-3927" model-id="Mrna3927_Attarwala2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="mrna-3927" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Attarwala_2023)
+Attarwala H, Lumley M, Liang M, Ivaturi V, Senn J. Translational Pharmacokinetic/Pharmacodynamic Model for mRNA-3927, an Investigational Therapeutic for the Treatment of Propionic Acidemia. Nucleic acid therapeutics (2023).
+  ·  DOI: [10.1089/nat.2022.0036](https://doi.org/10.1089/nat.2022.0036)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Attarwala_2023_mRNA3927`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Attarwala_2023_mRNA3927.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 0.025, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

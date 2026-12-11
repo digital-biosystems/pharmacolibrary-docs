@@ -5,9 +5,9 @@
 
 # Bictegravir — `Bictegravir_Ekobena2025_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: model values that differ from the nlmixr2lib model's: F">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations.
+> F use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement auc (paper 107, model 96) (+3 more).
 
 <div class="pk-model-meta" hidden drug="Bictegravir" model-id="Bictegravir_Ekobena2025_reference" status="needs_review" stale="false" population="people with HIV" measured-compound="bictegravir" parameterization="mechanistic" topology="1C"></div>
 
@@ -43,9 +43,41 @@ Ekobena P, Briki M, Dao K, Marzolini C, Andre P, Buclin T et al. Population phar
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- model values that differ from the nlmixr2lib model's: F
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Ekobena_2025_bictegravir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ekobena_2025_bictegravir.R) (commit `2a61de6bd8`), imported as [`Bictegravir_Ekobena2025_nlmixr2lib`](drugs/drug_bictegravir/Bictegravir_Ekobena2025_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.900, AUC ratio 0.900).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 3.407 | 3.786 | 0.9001 |
+| AUC (mg·h/L) | 95.99 | 106.7 | 0.8998 |
+
+<sub>Dose 50 mg, over 96 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.46 L/h | 0.46 L/h | 1 | ✓ |
+| V1 | 10.9 L | 10.9 L | 1 | ✓ |
+| ka | 0.64 h−1 | 0.64 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| F | 0.9 | 1 | 0.9 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: model values that differ from the nlmixr2lib model's: F">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +87,9 @@ Ekobena P, Briki M, Dao K, Marzolini C, Andre P, Buclin T et al. Population phar
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations.**
+**F use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement auc (paper 107, model 96) (+3 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — bictegravir: kabs 0.64 h−1, V 10.9 L, CL 0.46 L/h.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Extracted — bictegravir: kabs 0.64 h−1, V 10.9 L, CL 0.46 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of βbodyweight: this record has none, the second reading 0.35. That field does not shape the model.
 
@@ -146,12 +178,14 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | model values that differ from the nlmixr2lib model's: F |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=bictegravir) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.875 (7 of 8 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | a second reader did not contradict the extraction |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 106.7 | 95.99 | 0.8998 | this record's Modelica model vs the nlmixr2lib model of the same paper (Ekobena_2025_bictegravir) solved in rxode2, same dose 50 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_terminal | reference | pass | 17.3 | 16.42 | 0.9493 | reported 17.3 h→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 16.3 | 16.42 | 1.008 | reported 16.3 h→SI vs simulated h |
 | T1_tmax | reference | pass | 4.5 | 4.653 | 1.034 | reported 4.5 h→SI vs simulated h |
@@ -176,11 +210,11 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_matlab_simbio.zip" download>Bictegravir_Ekobena2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_sbml.zip" download>Bictegravir_Ekobena2025_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_cellml.zip" download>Bictegravir_Ekobena2025_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_nlmixr2.zip" download>Bictegravir_Ekobena2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_nlmixr2.zip" download>Bictegravir_Ekobena2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

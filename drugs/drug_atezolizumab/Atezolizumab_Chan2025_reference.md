@@ -51,6 +51,37 @@ Chan P, Liu SN, Gosselin N, Sauve Z, Marchand M, Lin A et al. Population Pharmac
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Chan_2025_atezolizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chan_2025_atezolizumab.R) (commit `2a61de6bd8`), imported as [`Atezolizumab_Chan2025_nlmixr2lib`](drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — different typical body weight: the pipeline's model 70 kg, the nlmixr2lib typical subject 77 kg (Cmax ratio 1.254, AUC ratio 1.253).  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 151.1 | 120.6 | 1.254 |
+| AUC (mg·h/L) | 1.092e+05 | 8.712e+04 | 1.253 |
+
+<sub>Dose 1200 mg, over 1680 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.200 L/d | 0.00833333 L/h | 1 | ✓ |
+| V1 | 3.28 L | 3.28 L | 1 | ✓ |
+| Q | 0.546 L/d | 0.02275 L/h | 1 | ✓ |
+| V2 | 3.63 L | 3.63 L | 1 | ✓ |
+| ka | 0.304 1/d | 0.0126667 1/h | 1 | ✓ |
+| F | 0.718 | 0.718 | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| F | 0.9 | 0.718 | 1.254 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.48), qwen3.8-27b (not confirmed, agreement 0.542). Primary extraction retained.">cross-check: disputed 0/2</span>
@@ -221,11 +252,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference/Atezolizumab_Chan2025_reference_matlab_simbio.zip" download>Atezolizumab_Chan2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference/Atezolizumab_Chan2025_reference_sbml.zip" download>Atezolizumab_Chan2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference/Atezolizumab_Chan2025_reference_cellml.zip" download>Atezolizumab_Chan2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference/Atezolizumab_Chan2025_reference_nlmixr2.zip" download>Atezolizumab_Chan2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference/Atezolizumab_Chan2025_reference_nlmixr2.zip" download>Atezolizumab_Chan2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

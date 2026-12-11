@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;mavacoxib&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/&quot;},{&quot;label&quot;:&quot;Dhondt_2017 \u00b7 nlmixr2lib_cockatiel_iv&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv&quot;,&quot;label&quot;:&quot;Dhondt_2017_nlmixr2lib_cockatiel_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_cf&quot;,&quot;label&quot;:&quot;Dhondt_2017_nlmixr2lib_cockatiel_oral_cf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_cf.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_std&quot;,&quot;label&quot;:&quot;Dhondt_2017_nlmixr2lib_cockatiel_oral_std&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_std.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv&quot;,&quot;label&quot;:&quot;Dhondt_2017_nlmixr2lib_cockatiel_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_cf&quot;,&quot;label&quot;:&quot;Dhondt_2017_nlmixr2lib_cockatiel_oral_cf&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_cf.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_std&quot;,&quot;label&quot;:&quot;Dhondt_2017_nlmixr2lib_cockatiel_oral_std&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_oral_std.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # mavacoxib — `Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="mavacoxib" model-id="Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv" status="curated_candidate" stale="false" population="" measured-compound="mavacoxib" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="mavacoxib" model-id="Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv" status="simulated" stale="false" population="" measured-compound="mavacoxib" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 not matched (stem Dhondt_2017)
@@ -51,7 +51,7 @@ Every fixed effect of `Dhondt_2017_mavacoxib_cockatiel_iv` as the library estima
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -125,17 +125,18 @@ Every fixed effect of `Dhondt_2017_mavacoxib_cockatiel_iv` as the library estima
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_modelica.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_modelica.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_fmi.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab_simbio.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_sbml.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_cellml.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_nlmixr2.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_modelica.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_modelica.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_fmi.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab_simbio.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_sbml.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_cellml.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_mavacoxib/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_nlmixr2.zip" download>Mavacoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

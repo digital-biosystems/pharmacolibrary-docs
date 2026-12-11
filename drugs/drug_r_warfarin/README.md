@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;(R)-warfarin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;RWarfarin_Hamberg2007_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hamberg_2007_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;RWarfarin_Hamberg2007_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hamberg_2007_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # (R)-warfarin
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Hamberg_2007_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adults on long-term warfarin anticoagulant therapy for thromboembolic prophylaxis, n = 150. [Run it in the simulator](drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md)
+> **Hamberg_2007_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adults on long-term warfarin anticoagulant therapy for thromboembolic prophylaxis, n = 150. [Run it in the simulator](drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hamberg_2007_nlmixr2lib](drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Hamberg (2007) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hamberg_2007_nlmixr2lib](drugs/drug_r_warfarin/RWarfarin_Hamberg2007_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Hamberg (2007) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates SNP_CYP2C19…</sub> | [Lane_2011_nlmixr2lib](drugs/drug_r_warfarin/RWarfarin_Lane2011_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lane (2011) | — |
 
 ## ADME sites

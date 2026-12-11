@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="no"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Li_2010_nlmixr2lib](drugs/drug_taranabant/Taranabant_Li2010_nlmixr2lib.md) | — | 3-compartment (no model) | 7 | Li (2010) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="no"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Li_2010_nlmixr2lib](drugs/drug_taranabant/Taranabant_Li2010_nlmixr2lib.md) | — | 3-compartment (no model) | 7 | Li XS et al., Development of a population pharmacokin…, The AAPS journal (2010) | [10.1208/s12248-010-9212-2](https://doi.org/10.1208/s12248-010-9212-2) |
 
 ## Pharmacodynamics (PD)
 
@@ -59,7 +59,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 12 matched, 12 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

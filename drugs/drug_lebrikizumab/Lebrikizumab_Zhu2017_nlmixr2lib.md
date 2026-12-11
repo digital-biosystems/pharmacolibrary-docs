@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D11A&quot;,&quot;href&quot;:&quot;atc/D11A.md&quot;},{&quot;label&quot;:&quot;lebrikizumab&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/&quot;},{&quot;label&quot;:&quot;Zhu_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhu_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_reference&quot;,&quot;label&quot;:&quot;Zhu_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhu_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lebrikizumab_Zhu2017_reference&quot;,&quot;label&quot;:&quot;Zhu_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lebrikizumab — `Lebrikizumab_Zhu2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="lebrikizumab" model-id="Lebrikizumab_Zhu2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="lebrikizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="lebrikizumab" model-id="Lebrikizumab_Zhu2017_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="lebrikizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinical pharmacology profiling and exposure-response relationships of the efficacy and biomarker of lebrikizumab in patients with moderate-to-severe asthma. Pulmonary pharmacology & therapeutics 46:88–98 (2017).
@@ -76,9 +76,34 @@ Every fixed effect of `Zhu_2017_lebrikizumab` as the library estimates it, under
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Lebrikizumab_Zhu2017_reference`](drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 121.444, AUC ratio 106.227).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 1474 | 12.14 | 121.4 |
+| AUC (mg·h/L) | 1.266e+06 | 1.191e+04 | 106.2 |
+
+<sub>Dose 100 mg, over 3528 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.156 L/day | 0.0065 L/h | 1 | ✓ |
+| V1 | 4.1 L | 4.1 L | 1 | ✓ |
+| Q | — | 0.0118333 L/h | — | nlmixr2lib only |
+| V2 | — | 1.45 L | — | nlmixr2lib only |
+| ka | 0.239 day-1 | 0.00995833 1/h | 1 | ✓ |
+| F | — | 0.856 | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -165,17 +190,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_modelica.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_fmi.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_matlab.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_matlab_simbio.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_sbml.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_cellml.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_nlmixr2.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_modelica.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_fmi.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_matlab.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_matlab_simbio.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_sbml.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_cellml.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib/Lebrikizumab_Zhu2017_nlmixr2lib_nlmixr2.zip" download>Lebrikizumab_Zhu2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

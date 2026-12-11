@@ -42,6 +42,33 @@ Lee A, Liu C, Tran MT, Phal S, Peloquin CA, Nieves D et al. Population pharmacok
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Lee_2026_oxacillin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lee_2026_oxacillin.R) (commit `2a61de6bd8`), imported as [`Oxacillin_Lee2026_nlmixr2lib`](drugs/drug_oxacillin/Oxacillin_Lee2026_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — different typical body weight: the pipeline's model 70 kg, the nlmixr2lib typical subject 3.4 kg (Cmax ratio 0.998, AUC ratio 0.950).  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 894.9 | 896.9 | 0.9978 |
+| AUC (mg·h/L) | 1733 | 1824 | 0.9499 |
+
+<sub>Dose 1750 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 1.01 L/h | 0.959768 L/h | 1.052 | ✗ |
+| V1 | 1.87 L | 1.87 L | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 2.806e-07 | 2.666e-07 | 1.052 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
@@ -157,11 +184,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_matlab_simbio.zip" download>Oxacillin_Lee2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_sbml.zip" download>Oxacillin_Lee2026_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_cellml.zip" download>Oxacillin_Lee2026_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_nlmixr2.zip" download>Oxacillin_Lee2026_reference_nlmixr2.zip</a> <span class="pk-size">(2.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_nlmixr2.zip" download>Oxacillin_Lee2026_reference_nlmixr2.zip</a> <span class="pk-size">(2.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

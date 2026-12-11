@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Ombitasvir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ombitasvir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ombitasvir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Ombitasvir
 
@@ -37,7 +37,7 @@ When used in combination with [DB09297], [DB00503], and [DB09183] (as the fixed 
 
 ## Start here
 
-> **Mensing_2017_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Adults with chronic hepatitis C virus (HCV) genotype 1 infection (HCV RNA &gt; 10,000 IU/mL). 16% had compensated cirrhosis (Child-Pugh A); none had moderate or severe hepatic impairment. 34% were peg-IFN/RBV treatment-experienced., n = 2348. [Run it in the simulator](drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md)
+> **Mensing_2017_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adults with chronic hepatitis C virus (HCV) genotype 1 infection (HCV RNA &gt; 10,000 IU/mL). 16% had compensated cirrhosis (Child-Pugh A); none had moderate or severe hepatic impairment. 34% were peg-IFN/RBV treatment-experienced., n = 2348. [Run it in the simulator](drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,7 +45,7 @@ When used in combination with [DB09297], [DB00503], and [DB09183] (as the fixed 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Mensing_2017_nlmixr2lib](drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Mensing (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Mensing_2017_nlmixr2lib](drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Mensing S et al., Population pharmacokinetics of paritapr…, British journal of clinical… (2017) | [10.1111/bcp.13138](https://doi.org/10.1111/bcp.13138) |
 
 ## ADME sites
 
@@ -82,7 +82,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 43 matched, 36 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

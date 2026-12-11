@@ -5,9 +5,9 @@
 
 # cefiderocol — `Cefiderocol_SanzCodina2024_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, V2; parameters in one model only: Q, Q2; model values that differ from the nlmixr2lib model's: Cl, Vd, Vdp, k12, k21">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0399, model 0.139); x1_cross_check.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0399, model 0.139); the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 218, model 139) (+4 more).
 
 <div class="pk-model-meta" hidden drug="cefiderocol" model-id="Cefiderocol_SanzCodina2024_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="cefiderocol" parameterization="mechanistic" topology="2C"></div>
 
@@ -45,9 +45,47 @@ Sanz-Codina M, van Os W, Pham AD, Jorda A, Wölf-Duchek M, Bergmann F et al. Tar
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, V2; parameters in one model only: Q, Q2; model values that differ from the nlmixr2lib model's: Cl, Vd, Vdp, k12, k21
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`SanzCodina_2024_cefiderocol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/SanzCodina_2024_cefiderocol.R) (commit `2a61de6bd8`), imported as [`Cefiderocol_SanzCodina2024_nlmixr2lib`](drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.639, AUC ratio 0.639).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 139.3 | 217.9 | 0.639 |
+| AUC (mg·h/L) | 181.8 | 284.7 | 0.6387 |
+
+<sub>Dose 2000 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 11.0 L/h | 7.029 L/h | 1.565 | ✗ |
+| V1 | 11.3 L | 7.2207 L | 1.565 | ✗ |
+| Q | — | 16.1667 L/h | — | nlmixr2lib only |
+| V2 | 15.1 L | 9.6489 L | 1.565 | ✗ |
+| Q2 | 25.3 L/h | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 3.056e-06 | 1.952e-06 | 1.565 |
+| Vd | 0.0113 | 0.007221 | 1.565 |
+| Vdp | 0.0151 | 0.009649 | 1.565 |
+| k12 | 7.028e-06 | 4.491e-06 | 1.565 |
+| k21 | 7.028e-06 | 4.491e-06 | 1.565 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.154). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, V2; parameters in one model only: Q, Q2; model values that differ from the nlmixr2lib model's: Cl, Vd, Vdp, k12, k21">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.154). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +95,9 @@ Sanz-Codina M, van Os W, Pham AD, Jorda A, Wölf-Duchek M, Bergmann F et al. Tar
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0399, model 0.139); x1_cross_check.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0399, model 0.139); the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 218, model 139) (+4 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — cefiderocol: CL 11 L/h, V1 11.3 L, fu 0.639, Q2 25.3 L/h, V2 15.1 L.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Extracted — cefiderocol: CL 11 L/h, V1 11.3 L, fu 0.639, Q2 25.3 L/h, V2 15.1 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cefiderocol, the second reading unknown; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -152,6 +190,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, V2; parameters in one model only: Q, Q2; model values that differ from the nlmixr2lib model's: Cl, Vd, Vdp, k12, k21 |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=cefiderocol) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
@@ -161,6 +200,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T1_cmax | reference | fail | 0.0399 | 0.1393 | 3.49 | reported 39.9 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0409 | 0.1393 | 3.405 | reported 40.9 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0416 | 0.1393 | 3.348 | reported 41.6 mg/L→SI vs simulated kg/m3 |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 284.7 | 181.8 | 0.6387 | this record's Modelica model vs the nlmixr2lib model of the same paper (SanzCodina_2024_cefiderocol) solved in rxode2, same dose 2000 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 217.9 | 139.3 | 0.639 | this record's Modelica model vs the nlmixr2lib model of the same paper (SanzCodina_2024_cefiderocol) solved in rxode2, same dose 2000 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -182,11 +223,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_matlab_simbio.zip" download>Cefiderocol_SanzCodina2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_sbml.zip" download>Cefiderocol_SanzCodina2024_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_cellml.zip" download>Cefiderocol_SanzCodina2024_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_nlmixr2.zip" download>Cefiderocol_SanzCodina2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_nlmixr2.zip" download>Cefiderocol_SanzCodina2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

@@ -45,6 +45,22 @@ Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharma
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sapropterin/Sapropterin_Qi2015_reference/Sapropterin_Qi2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Qi_2014_sapropterin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Qi_2014_sapropterin.R) (commit `2a61de6bd8`), imported as [`Sapropterin_Qi2015_nlmixr2lib`](drugs/drug_sapropterin/Sapropterin_Qi2015_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 2710 L/h | 8.7797 L/h | 308.7 | ✗ |
+| V1 | 3010 L | 9.75163 L | 308.7 | ✗ |
+| ka | — | 0.235 1/h | — | nlmixr2lib only |
+| tlag | 0.321 h | 0.321 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.857). Primary extraction retained.">cross-check: disputed</span>

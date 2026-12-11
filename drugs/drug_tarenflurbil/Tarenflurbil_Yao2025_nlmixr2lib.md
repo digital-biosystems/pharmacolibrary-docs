@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Tarenflurbil" model-id="Tarenflurbil_Yao2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tarenflurbil" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Yao_2025)
+Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacokinetic and Pharmacogenetics Characteristics of Flurbiprofen Isomers in Selective Joint Replacement Patients with Postoperative Pain. Drug design, development and therapy (2025).
+  ·  DOI: [10.2147/DDDT.S542722](https://doi.org/10.2147/DDDT.S542722)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yao_2025_flurbiprofen_r`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yao_2025_flurbiprofen_r.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 2.6, SNP_POR_RS1057868_GA = 0, SNP_POR_RS1057868_GG = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

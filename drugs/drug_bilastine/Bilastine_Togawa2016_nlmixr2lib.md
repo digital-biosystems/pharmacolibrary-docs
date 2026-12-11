@@ -58,6 +58,30 @@ Every fixed effect of `Togawa_2016_bilastine` as the library estimates it, under
 | `lvp` | 20.2 | L | log (shown back-transformed) |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Bilastine_Togawa2016_caucasianb_5`](drugs/drug_bilastine/Bilastine_Togawa2016_caucasianb_5.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 741.518, AUC ratio 713.331).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.09898 | 0.000133 | 741.5 |
+| AUC (mg·h/L) | 0.479 | 0.000671 | 713.3 |
+
+<sub>Dose 10 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 18.1 L/h | 14400 L/h | 0.0013 | ✗ |
+| V1 | 59.2 L | 51200 L | 0.0012 | ✗ |
+| Q | 1.59 L/h | 1550 L/h | 0.001 | ✗ |
+| V2 | 30.2 L | 20200 L | 0.0015 | ✗ |
+| ka | 1.5 h−1 | 1.7 1/h | 0.8824 | ✗ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>

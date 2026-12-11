@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M09A&quot;,&quot;href&quot;:&quot;atc/M09A.md&quot;},{&quot;label&quot;:&quot;eteplirsen&quot;,&quot;href&quot;:&quot;drugs/drug_eteplirsen/&quot;},{&quot;label&quot;:&quot;Patel_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eteplirsen_Patel2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Patel_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eteplirsen_Patel2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Patel_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -39,6 +39,24 @@ Patel Y, Orogun L, Yocum N, Rodino-Klapac LR, East L. A Population Pharmacokinet
 | θ 2 | Q2 | 4.97 | L/h | 0.295 (None% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eteplirsen/Eteplirsen_Patel2025_reference/Eteplirsen_Patel2025_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Patel_2025_eteplirsen`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patel_2025_eteplirsen.R) (commit `2a61de6bd8`), imported as [`Eteplirsen_Patel2025_nlmixr2lib`](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 6.98 L/h | — | nlmixr2lib only |
+| V1 | — | 2.21 L | — | nlmixr2lib only |
+| Q | — | 0.334 L/h | — | nlmixr2lib only |
+| V2 | — | 2.23 L | — | nlmixr2lib only |
+| Q2 | 4.97 L/h | 3.49 L/h | 1.424 | ✗ |
+| V3 | — | 4.12 L | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

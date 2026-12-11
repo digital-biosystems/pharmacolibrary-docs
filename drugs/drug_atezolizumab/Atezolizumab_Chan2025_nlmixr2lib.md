@@ -76,6 +76,37 @@ Every fixed effect of `Chan_2025_atezolizumab` as the library estimates it, unde
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Atezolizumab_Chan2025_reference`](drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — different typical body weight: the pipeline's model 70 kg, the nlmixr2lib typical subject 77 kg (Cmax ratio 1.254, AUC ratio 1.253).  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 151.1 | 120.6 | 1.254 |
+| AUC (mg·h/L) | 1.092e+05 | 8.712e+04 | 1.253 |
+
+<sub>Dose 1200 mg, over 1680 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.200 L/d | 0.00833333 L/h | 1 | ✓ |
+| V1 | 3.28 L | 3.28 L | 1 | ✓ |
+| Q | 0.546 L/d | 0.02275 L/h | 1 | ✓ |
+| V2 | 3.63 L | 3.63 L | 1 | ✓ |
+| ka | 0.304 1/d | 0.0126667 1/h | 1 | ✓ |
+| F | 0.718 | 0.718 | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| F | 0.9 | 0.718 | 1.254 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
@@ -170,17 +201,18 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_modelica.zip" download>Atezolizumab_Chan2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_fmi.zip" download>Atezolizumab_Chan2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_matlab.zip" download>Atezolizumab_Chan2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_matlab_simbio.zip" download>Atezolizumab_Chan2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_sbml.zip" download>Atezolizumab_Chan2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_cellml.zip" download>Atezolizumab_Chan2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_nlmixr2.zip" download>Atezolizumab_Chan2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_modelica.zip" download>Atezolizumab_Chan2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_fmi.zip" download>Atezolizumab_Chan2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_matlab.zip" download>Atezolizumab_Chan2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_matlab_simbio.zip" download>Atezolizumab_Chan2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_sbml.zip" download>Atezolizumab_Chan2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_cellml.zip" download>Atezolizumab_Chan2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atezolizumab/Atezolizumab_Chan2025_nlmixr2lib/Atezolizumab_Chan2025_nlmixr2lib_nlmixr2.zip" download>Atezolizumab_Chan2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

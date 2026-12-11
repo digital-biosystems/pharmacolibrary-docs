@@ -5,9 +5,9 @@
 
 # sapropterin — `Sapropterin_Feillet2008_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2, ka, tlag">Needs review</span>
 
-> Ka use library defaults, not estimates from this paper; t6_deviations.
+> Ka use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 1.36, model 0.00597) (+4 more).
 
 <div class="pk-model-meta" hidden drug="sapropterin" model-id="Sapropterin_Feillet2008_reference" status="needs_review" stale="false" population="patients with phenylketonuria" measured-compound="sapropterin" parameterization="apparent" topology="1C"></div>
 
@@ -41,9 +41,38 @@ Feillet F, Clarke L, Meli C, Lipson M, Morris AA, Harmatz P et al. Pharmacokinet
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2, ka, tlag
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Feillet_2008_sapropterin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Feillet_2008_sapropterin.R) (commit `2a61de6bd8`), imported as [`Sapropterin_Feillet2008_nlmixr2lib`](drugs/drug_sapropterin/Sapropterin_Feillet2008_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.004, AUC ratio 0.001).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.005973 | 1.355 | 0.0044 |
+| AUC (mg·h/L) | 0.0476 | 45.81 | 0.001 |
+
+<sub>Dose 100 mg, over 34 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 2100 L/h/70 kg | 8.34728 L/h | 251.6 | ✗ |
+| V1 | 8350 L/70 kg | 33.1904 L | 251.6 | ✗ |
+| Q | — | 3.42636 L/h | — | nlmixr2lib only |
+| V2 | — | 16.8536 L | — | nlmixr2lib only |
+| ka | — | 0.518 1/h | — | nlmixr2lib only |
+| tlag | — | 0.275 h | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2, ka, tlag">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +82,9 @@ Feillet F, Clarke L, Meli C, Lipson M, Morris AA, Harmatz P et al. Pharmacokinet
 
 ### Reviewer guidance
 
-**Ka use library defaults, not estimates from this paper; t6_deviations.**
+**Ka use library defaults, not estimates from this paper; the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 1.36, model 0.00597) (+4 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sapropterin: CL/F 2.1e+03 L/h/70 kg, V 8.35e+03 L/70 kg, t1/2z 6.69 hours.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sapropterin: CL/F 2.1e+03 L/h/70 kg, V 8.35e+03 L/70 kg, t1/2z 6.69 hours.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -124,16 +153,19 @@ _All readers agree on the compared fields of this record._
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=sapropterin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (7 of 7 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2, ka, tlag |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=sapropterin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (7 of 7 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 45.81 | 0.0476 | 0.001 | this record's Modelica model vs the nlmixr2lib model of the same paper (Feillet_2008_sapropterin) solved in rxode2, same dose 100 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 1.355 | 0.005973 | 0.0044 | this record's Modelica model vs the nlmixr2lib model of the same paper (Feillet_2008_sapropterin) solved in rxode2, same dose 100 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -155,11 +187,11 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_matlab_simbio.zip" download>Sapropterin_Feillet2008_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_sbml.zip" download>Sapropterin_Feillet2008_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_cellml.zip" download>Sapropterin_Feillet2008_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_nlmixr2.zip" download>Sapropterin_Feillet2008_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_nlmixr2.zip" download>Sapropterin_Feillet2008_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

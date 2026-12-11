@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;rucaparib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rucaparib_Wang2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rucaparib_Wang2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # rucaparib
 
@@ -25,13 +25,13 @@ Rucaparib is a PARP inhibitor used to treat cancers of the ovary, fallopian tube
 
 ## Start here
 
-> **Wang_2015_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adults with advanced solid tumors (Part 1: any tumor type meeting eligibility criteria; Part 2: metastatic malignant melanoma) participating in a Phase 1 first-in-patient dose-escalation study A4991002., n = 32. [Run it in the simulator](drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md)
+> **Wang_2015_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adults with advanced solid tumors (Part 1: any tumor type meeting eligibility criteria; Part 2: metastatic malignant melanoma) participating in a Phase 1 first-in-patient dose-escalation study A4991002., n = 32. [Run it in the simulator](drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Liao_2022 · CL</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Liao_2022 · CL: 11.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2015 · CL</text><circle cx="275.1" cy="46.0" r="4" fill="#66bb6a"><title>Wang_2015 · CL: 17.5 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Liao_2022 · CL</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Liao_2022 · CL: 11.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2015 · CL</text><circle cx="275.1" cy="46.0" r="4" fill="#78909c"><title>Wang_2015 · CL: 17.5 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,7 +39,7 @@ Rucaparib is a PARP inhibitor used to treat cancers of the ovary, fallopian tube
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Wang_2015_nlmixr2lib](drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Wang DD et al., PARP activity in peripheral blood lymph…, Clinical pharmacology in dr… (2015) | [10.1002/cpdd.176](https://doi.org/10.1002/cpdd.176) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Wang_2015_nlmixr2lib](drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Wang DD et al., PARP activity in peripheral blood lymph…, Clinical pharmacology in dr… (2015) | [10.1002/cpdd.176](https://doi.org/10.1002/cpdd.176) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'AUC0–inf (h ng·h…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Liao_2022_reference](drugs/drug_rucaparib/Rucaparib_Liao2022_reference.md) | — | 1-compartment (no model) | 7 | Liao M et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01157-8](https://doi.org/10.1007/s40262-022-01157-8) |
 
 ## Pharmacodynamics (PD)

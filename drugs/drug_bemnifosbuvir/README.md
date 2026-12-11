@@ -44,7 +44,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 1 matched, 1 returned
+- **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

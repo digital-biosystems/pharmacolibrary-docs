@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Sepantronium&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sepantronium_Aoyama2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Aoyama_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sepantronium_Aoyama2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Aoyama_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Sepantronium
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Aoyama_2012_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Advanced solid tumors: non-small cell lung cancer (NSCLC) 34.4%, hormone-refractory prostate cancer (HRPC; modern term castration-resistant prostate cancer / CRPC) 35.4%, unresectable stage III or IV melanoma (MM = melanoma) 30.2%, n = 96. [Run it in the simulator](drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md)
+> **Aoyama_2012_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Advanced solid tumors: non-small cell lung cancer (NSCLC) 34.4%, hormone-refractory prostate cancer (HRPC; modern term castration-resistant prostate cancer / CRPC) 35.4%, unresectable stage III or IV melanoma (MM = melanoma) 30.2%, n = 96. [Run it in the simulator](drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Aoyama_2012_nlmixr2lib](drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Aoyama (2012) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Aoyama_2012_nlmixr2lib](drugs/drug_sepantronium/Sepantronium_Aoyama2012_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Aoyama (2012) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,7 +51,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 11 matched, 11 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

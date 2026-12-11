@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Oxypurinol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxypurinol_Stocker2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Stocker_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxypurinol_Stocker2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Stocker_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Oxypurinol
 
@@ -27,7 +27,7 @@
 
 ## Start here
 
-> **Stocker_2012_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Gout (n = 146) or asymptomatic hyperuricaemia (n = 9); all on chronic allopurinol for at least 7 days; 13% with tophi present; 28% (n = 44) with BMI &gt; 30 kg/m^2., n = 155. [Run it in the simulator](drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md)
+> **Stocker_2012_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Gout (n = 146) or asymptomatic hyperuricaemia (n = 9); all on chronic allopurinol for at least 7 days; 13% with tophi present; 28% (n = 44) with BMI &gt; 30 kg/m^2., n = 155. [Run it in the simulator](drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -35,7 +35,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Stocker_2012_nlmixr2lib](drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Stocker (2012) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Stocker_2012_nlmixr2lib](drugs/drug_oxypurinol/Oxypurinol_Stocker2012_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Stocker SL et al., The pharmacokinetics of oxypurinol in p…, British journal of clinical… (2012) | [10.1111/j.1365-2125.2012.04207.x](https://doi.org/10.1111/j.1365-2125.2012.04207.x) |
 
 ## ADME sites
 
@@ -62,7 +62,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 63 matched, 57 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

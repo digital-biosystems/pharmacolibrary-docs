@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Tafolecimab" model-id="Tafolecimab_Yan2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tafolecimab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Yan_2023)
+Yan S, Zhao X, Xie Q, Du W, Ma Q, Zhu T et al. Pharmacokinetic/LDL-C and exposure-response analysis of tafolecimab in Chinese hypercholesterolemia patients: Results from phase I, II, and III studies. Clinical and translational science (2023).
+  ·  DOI: [10.1111/cts.13674](https://doi.org/10.1111/cts.13674)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yan_2023_tafolecimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yan_2023_tafolecimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, DIS_HEFH = 0, DIS_HOFH = 0, LDLC = 112.129, PCSK9 = 775.762, SEXF = 0, WT = 70.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

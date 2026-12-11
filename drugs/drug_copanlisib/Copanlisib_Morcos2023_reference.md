@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;copanlisib&quot;,&quot;href&quot;:&quot;drugs/drug_copanlisib/&quot;},{&quot;label&quot;:&quot;Morcos_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copanlisib_Morcos2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Morcos_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_copanlisib/Copanlisib_Morcos2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b&quot;,&quot;label&quot;:&quot;Morcos_2023_2_nlmixr2lib_morcos_2023b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_copanlisib/Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Copanlisib_Morcos2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Morcos_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_copanlisib/Copanlisib_Morcos2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b&quot;,&quot;label&quot;:&quot;Morcos_2023_2_nlmixr2lib_morcos_2023b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_copanlisib/Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -45,6 +45,25 @@ Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib
 | ΘJAPCL | CL/F | -0.204 | THETA | 29.3 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_copanlisib/Copanlisib_Morcos2023_reference/Copanlisib_Morcos2023_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Morcos_2023_copanlisib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Morcos_2023_copanlisib.R) (commit `2a61de6bd8`), imported as [`Copanlisib_Morcos2023_nlmixr2lib`](drugs/drug_copanlisib/Copanlisib_Morcos2023_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 22.2 L/h | 22.2 L/h | 1 | ✓ |
+| V1 | 92.1 L | 92.1 L | 1 | ✓ |
+| Q | 79.3 L/h | 79.3 L/h | 1 | ✓ |
+| V2 | 508 L | 508 L | 1 | ✓ |
+| Q2 | — | 7.34 L/h | — | nlmixr2lib only |
+| V3 | 522 L | 522 L | 1 | ✓ |
+| Q3 | 7.34 L/h | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

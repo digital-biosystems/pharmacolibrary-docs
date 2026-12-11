@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Mavoglurant" model-id="Mavoglurant_Elmokadem2023_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="mavoglurant" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Elmokadem_2023)
+Elmokadem A, Zhang Y, Knab T, Jordie E, Gillespie WR. Bayesian PBPK modeling using R/Stan/Torsten and Julia/SciML/Turing.Jl. CPT: pharmacometrics & systems pharmacology (2023).
+  ·  DOI: [10.1002/psp4.12926](https://doi.org/10.1002/psp4.12926)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Elmokadem_2023_mavoglurant_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Elmokadem_2023_mavoglurant_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 78.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

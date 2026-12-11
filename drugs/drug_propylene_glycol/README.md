@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Propylene glycol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PropyleneGlycol_DeCock2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;DeCock_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PropyleneGlycol_DeCock2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;DeCock_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Propylene glycol
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **DeCock_2012_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Preterm and term neonates receiving intravenous paracetamol-PG or phenobarbital-PG for analgesia / sedation; some after perinatal asphyxia, n = 62. [Run it in the simulator](drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md)
+> **DeCock_2012_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Preterm and term neonates receiving intravenous paracetamol-PG or phenobarbital-PG for analgesia / sedation; some after perinatal asphyxia, n = 62. [Run it in the simulator](drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [DeCock_2012_nlmixr2lib](drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | DeCock (2012) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [DeCock_2012_nlmixr2lib](drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | DeCock (2012) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Olafuyi_2025_nlmixr2lib_adult](drugs/drug_propylene_glycol/PropyleneGlycol_Olafuyi2025_nlmixr2lib_adult.md) | — | nonlinear / manual (no model) | 0 | Olafuyi (2025) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [↳ nlmixr2lib_neonate](drugs/drug_propylene_glycol/PropyleneGlycol_Olafuyi2025_nlmixr2lib_neonate.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
@@ -53,7 +53,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 272 matched, 97 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

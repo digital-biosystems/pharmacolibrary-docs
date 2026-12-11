@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07X&quot;,&quot;href&quot;:&quot;atc/N07X.md&quot;},{&quot;label&quot;:&quot;vutrisiran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vutrisiran_Sten2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vutrisiran_Sten2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # vutrisiran
 
@@ -16,7 +16,7 @@ Vutrisiran is a small interfering RNA therapeutic used to treat hereditary trans
 
 ## Start here
 
-> **Sten_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy volunteers, n = 48. [Run it in the simulator](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md)
+> **Sten_2023_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy volunteers, n = 48. [Run it in the simulator](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@ Vutrisiran is a small interfering RNA therapeutic used to treat hereditary trans
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Sten_2023_nlmixr2lib](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Sten_2023_nlmixr2lib](drugs/drug_vutrisiran/Vutrisiran_Sten2023_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten (2023) | — |
 
 ## ADME sites
 

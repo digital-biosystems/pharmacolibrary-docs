@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Farletuzumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Farletuzumab_Farrell2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Farrell_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Farletuzumab_Farrell2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Farrell_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Farletuzumab
 
@@ -18,7 +18,7 @@
 
 ## Start here
 
-> **Farrell_2012_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Advanced epithelial ovarian, fallopian tube, or primary peritoneal cancer (Phase I relapsed after standard chemotherapy; Phase II relapsed platinum-sensitive)., n = 79. [Run it in the simulator](drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md)
+> **Farrell_2012_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Advanced epithelial ovarian, fallopian tube, or primary peritoneal cancer (Phase I relapsed after standard chemotherapy; Phase II relapsed platinum-sensitive)., n = 79. [Run it in the simulator](drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Farrell_2012_nlmixr2lib](drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Farrell (2012) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Farrell_2012_nlmixr2lib](drugs/drug_farletuzumab/Farletuzumab_Farrell2012_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Farrell C et al., Population pharmacokinetics of farletuz…, Cancer chemotherapy and pha… (2012) | [10.1007/s00280-012-1959-y](https://doi.org/10.1007/s00280-012-1959-y) |
 
 ## ADME sites
 
@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 10 matched, 10 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

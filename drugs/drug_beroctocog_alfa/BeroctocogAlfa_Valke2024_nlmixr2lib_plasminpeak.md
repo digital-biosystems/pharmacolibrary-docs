@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Beroctocog alfa" model-id="BeroctocogAlfa_Valke2024_nlmixr2lib_plasminpeak" status="needs_review" stale="false" population="" measured-compound="beroctocog alfa" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Valke_2024)
+Valke LLFG, Cloesmeijer ME, Mansouritorghabeh H, Barteling W, Blijlevens NMA, Cnossen MH et al. Pharmacokinetic-Pharmacodynamic Modelling in Hemophilia A: Relating Thrombin and Plasmin Generation to Factor VIII Activity After Administration of a VWF/FVIII Concentrate. European journal of drug metabolism and pharmacokinetics (2024).
+  ·  DOI: [10.1007/s13318-024-00876-6](https://doi.org/10.1007/s13318-024-00876-6)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Valke_2024_factorviii_plasminPeak`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Valke_2024_factorviii_plasminPeak.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ASSAY_OSA = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

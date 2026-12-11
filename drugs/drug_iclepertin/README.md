@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="no"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hanke_2026_nlmixr2lib](drugs/drug_iclepertin/Iclepertin_Hanke2026_nlmixr2lib.md) | — | 2-compartment (no model) | 7 | Hanke (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="no"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Hanke_2026_nlmixr2lib](drugs/drug_iclepertin/Iclepertin_Hanke2026_nlmixr2lib.md) | — | 2-compartment (no model) | 7 | Hanke N et al., Pharmacokinetic/pharmacodynamic analysi…, Frontiers in pharmacology (2026) | [10.3389/fphar.2026.1770980](https://doi.org/10.3389/fphar.2026.1770980) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states mch1, mch2, mch3, mch4, erythrocytes1,…</sub> | [↳ nlmixr2lib_hemoglobin](drugs/drug_iclepertin/Iclepertin_Hanke2026_nlmixr2lib_hemoglobin.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
@@ -60,7 +60,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Olpasiran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Olpasiran_Sten2023_nlmixr2lib_1cmt&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_1cmt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Olpasiran_Sten2023_nlmixr2lib_3cmt&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_3cmt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_3cmt.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Olpasiran_Sten2023_nlmixr2lib_1cmt&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_1cmt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Olpasiran_Sten2023_nlmixr2lib_3cmt&quot;,&quot;label&quot;:&quot;Sten_2023_nlmixr2lib_3cmt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_3cmt.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Olpasiran
 
@@ -16,13 +16,13 @@
 
 ## Start here
 
-> **Sten_2023_nlmixr2lib_1cmt** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Elevated lipoprotein(a) concentration, n = 48. [Run it in the simulator](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md?tab=Simulation) · [record](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md)
+> **Sten_2023_nlmixr2lib_1cmt** — <span class="pk-badge pk-badge--blue">Simulated</span> Elevated lipoprotein(a) concentration, n = 48. [Run it in the simulator](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md?tab=Simulation) · [record](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="344.9" cy="30.0" r="4" fill="#2e7d32"><title>Sten_2023 · CL/F: 27.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="363.9" cy="46.0" r="4" fill="#2e7d32"><title>Sten_2023 · CL/F: 31.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="215.2" cy="30.0" r="4" fill="#2e7d32"><title>Sten_2023 · V1/F: 11.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="346.0" cy="46.0" r="4" fill="#2e7d32"><title>Sten_2023 · V1/F: 27.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="344.9" cy="30.0" r="4" fill="#78909c"><title>Sten_2023 · CL/F: 27.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="363.9" cy="46.0" r="4" fill="#78909c"><title>Sten_2023 · CL/F: 31.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="215.2" cy="30.0" r="4" fill="#78909c"><title>Sten_2023 · V1/F: 11.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="346.0" cy="46.0" r="4" fill="#78909c"><title>Sten_2023 · V1/F: 27.9 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -30,8 +30,8 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Sten_2023_nlmixr2lib_1cmt](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten (2023) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [↳ nlmixr2lib_3cmt](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_3cmt.md) | ▶ model + simulator | 3-compartment, oral | 7 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Sten_2023_nlmixr2lib_1cmt](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_1cmt.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sten (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [↳ nlmixr2lib_3cmt](drugs/drug_olpasiran/Olpasiran_Sten2023_nlmixr2lib_3cmt.md) | ▶ model + simulator | 3-compartment, oral | 7 |  |  |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,7 +49,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 7 matched, 7 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

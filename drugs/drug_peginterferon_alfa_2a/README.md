@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;peginterferon alfa-2a&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PeginterferonAlfa2a_Bi2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bi_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PeginterferonAlfa2a_Bi2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bi_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # peginterferon alfa-2a
 
@@ -16,7 +16,7 @@ Peginterferon alfa-2a is a pegylated immunostimulant medication used to treat ch
 
 ## Start here
 
-> **Bi_2017_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Chronic hepatitis B (HBsAg+, HBeAg+, Anti-HBeAg-, HBV DNA &gt;= 1e5 copies/mL, 2x ULN &lt;= ALT &lt;= 10x ULN, serum total bilirubin &lt;= 2x ULN). Disease grade either hepatitis (APRI &lt;= 2) or compensated cirrhosis (APRI &gt; 2)., n = 178. [Run it in the simulator](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md)
+> **Bi_2017_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Chronic hepatitis B (HBsAg+, HBeAg+, Anti-HBeAg-, HBV DNA &gt;= 1e5 copies/mL, 2x ULN &lt;= ALT &lt;= 10x ULN, serum total bilirubin &lt;= 2x ULN). Disease grade either hepatitis (APRI &lt;= 2) or compensated cirrhosis (APRI &gt; 2)., n = 178. [Run it in the simulator](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@ Peginterferon alfa-2a is a pegylated immunostimulant medication used to treat ch
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Bi_2017_nlmixr2lib](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bi (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Bi_2017_nlmixr2lib](drugs/drug_peginterferon_alfa_2a/PeginterferonAlfa2a_Bi2017_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bi (2017) | — |
 
 ## Pharmacodynamics (PD)
 

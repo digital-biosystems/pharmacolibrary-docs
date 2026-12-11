@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;treprostinil&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Treprostinil_Wu2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Treprostinil_Wu2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # treprostinil
 
@@ -25,7 +25,7 @@ Treprostinil is a prostaglandin-based vasodilator used to treat pulmonary arteri
 
 ## Start here
 
-> **Wu_2022_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy adult volunteers., n = 90. [Run it in the simulator](drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md)
+> **Wu_2022_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy adult volunteers., n = 90. [Run it in the simulator](drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Treprostinil is a prostaglandin-based vasodilator used to treat pulmonary arteri
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Wu_2022_nlmixr2lib](drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Wu S et al., Drug-Drug Interactions in the Managemen…, Chest (2022) | [10.1016/j.chest.2022.06.042](https://doi.org/10.1016/j.chest.2022.06.042) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Wu_2022_nlmixr2lib](drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Wu S et al., Drug-Drug Interactions in the Managemen…, Chest (2022) | [10.1016/j.chest.2022.06.042](https://doi.org/10.1016/j.chest.2022.06.042) |
 
 ## Pharmacodynamics (PD)
 

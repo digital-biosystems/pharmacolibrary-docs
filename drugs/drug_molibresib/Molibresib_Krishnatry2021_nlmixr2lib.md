@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Molibresib" model-id="Molibresib_Krishnatry2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="molibresib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Krishnatry_2021)
+Krishnatry AS, Voelkner A, Dhar A, Prohn M, Ferron-Brady G. Population pharmacokinetic modeling of molibresib and its active metabolites in patients with solid tumors: A semimechanistic autoinduction model. CPT: pharmacometrics & systems pharmacology (2021).
+  ·  DOI: [10.1002/psp4.12639](https://doi.org/10.1002/psp4.12639)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Krishnatry_2021_molibresib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Krishnatry_2021_molibresib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AST = 28, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

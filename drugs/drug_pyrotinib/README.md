@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Pyrotinib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pyrotinib_Zhu2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhu_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pyrotinib_Zhu2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhu_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Pyrotinib
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Zhu_2024_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> HER2-positive advanced or metastatic breast cancer, n = 50. [Run it in the simulator](drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md)
+> **Zhu_2024_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> HER2-positive advanced or metastatic breast cancer, n = 50. [Run it in the simulator](drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zhu_2024_nlmixr2lib](drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhu (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zhu_2024_nlmixr2lib](drugs/drug_pyrotinib/Pyrotinib_Zhu2024_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhu Y et al., A validated UPLC-MS/MS method for quant…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1432944](https://doi.org/10.3389/fphar.2024.1432944) |
 
 ## ADME sites
 
@@ -60,7 +60,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 11 matched, 11 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;rucaparib&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/&quot;},{&quot;label&quot;:&quot;Wang_2015 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rucaparib_Wang2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rucaparib_Wang2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # rucaparib — `Rucaparib_Wang2015_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="rucaparib" model-id="Rucaparib_Wang2015_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="rucaparib" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="rucaparib" model-id="Rucaparib_Wang2015_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="rucaparib" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Wang DD, Li C, Sun W, Zhang S, Shalinsky DR, Kern KA et al. PARP activity in peripheral blood lymphocytes as a predictive biomarker for PARP inhibition in tumor tissues - A population pharmacokinetic/pharmacodynamic analysis of rucaparib. Clinical pharmacology in drug development 4(2):89–98 (2015).
@@ -68,7 +68,7 @@ Every fixed effect of `Wang_2015_rucaparib` as the library estimates it, under t
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -164,7 +164,7 @@ The base model was simulated, not the covariate effects the record defines.
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

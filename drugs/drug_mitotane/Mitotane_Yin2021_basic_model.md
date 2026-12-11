@@ -41,6 +41,23 @@ Yin A, Ettaieb MHT, Swen JJ, van Deun L, Kerkhofs TMA, van der Straaten RJHM et 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitotane/Mitotane_Yin2021_basic_model/Mitotane_Yin2021_basic_model_provenance.json" list="off"></dbs-provenance></details>
 
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Yin_2021_mitotane_nogenotype`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yin_2021_mitotane_nogenotype.R) (commit `2a61de6bd8`), imported as [`Mitotane_Yin2021_nlmixr2lib_nogenotype`](drugs/drug_mitotane/Mitotane_Yin2021_nlmixr2lib_nogenotype.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 217 L/day | 9.04167 L/h | 1 | ✓ |
+| V1 | 4790 L | 18633.6 L | 0.2571 | ✗ |
+| Q | — | 25.375 L/h | — | nlmixr2lib only |
+| V2 | 19300 L | 15500 L | 1.245 | ✗ |
+| ka | 15.0 /day | 0.625 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>

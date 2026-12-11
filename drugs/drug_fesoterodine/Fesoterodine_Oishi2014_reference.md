@@ -33,6 +33,22 @@ Oishi M, Tomono Y, Yamagami H, Malhotra B. Population pharmacokinetics of the 5-
 
 _No resolved parameters._
 
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Oishi_2014_fesoterodine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Oishi_2014_fesoterodine.R) (commit `2a61de6bd8`), imported as [`Fesoterodine_Oishi2014_nlmixr2lib`](drugs/drug_fesoterodine/Fesoterodine_Oishi2014_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 93.8 L/h | — | nlmixr2lib only |
+| V1 | — | 144 L | — | nlmixr2lib only |
+| ka | — | 0.0935 1/h | — | nlmixr2lib only |
+| tlag | — | 0.447 h | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.429). Primary extraction retained.">cross-check: partial</span>

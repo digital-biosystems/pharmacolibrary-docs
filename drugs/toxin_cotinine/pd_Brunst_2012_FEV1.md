@@ -81,16 +81,17 @@ Advisory:
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_modelica.zip" download>Cotinine_Brunst2012_PD_fev1_modelica.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_matlab.zip" download>Cotinine_Brunst2012_PD_fev1_matlab.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_sbml.zip" download>Cotinine_Brunst2012_PD_fev1_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_cellml.zip" download>Cotinine_Brunst2012_PD_fev1_cellml.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_modelica.zip" download>Cotinine_Brunst2012_PD_fev1_modelica.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_matlab.zip" download>Cotinine_Brunst2012_PD_fev1_matlab.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_sbml.zip" download>Cotinine_Brunst2012_PD_fev1_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fev1/Cotinine_Brunst2012_PD_fev1_cellml.zip" download>Cotinine_Brunst2012_PD_fev1_cellml.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## How to cite

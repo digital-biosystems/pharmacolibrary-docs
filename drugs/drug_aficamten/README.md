@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;aficamten&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aficamten_Xu2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Xu_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aficamten_Xu2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Xu_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # aficamten
 
@@ -27,7 +27,7 @@
 
 ## Start here
 
-> **Xu_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> 264 healthy participants (7 phase 1 studies) and 183 participants with symptomatic obstructive hypertrophic cardiomyopathy (phase 2 REDWOOD-HCM, NCT04219826; phase 3 SEQUOIA-HCM, NCT05186818), n = 447. [Run it in the simulator](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md)
+> **Xu_2025_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> 264 healthy participants (7 phase 1 studies) and 183 participants with symptomatic obstructive hypertrophic cardiomyopathy (phase 2 REDWOOD-HCM, NCT04219826; phase 3 SEQUOIA-HCM, NCT05186818), n = 447. [Run it in the simulator](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -35,7 +35,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Xu_2025_nlmixr2lib](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Xu D et al., Toward a Quantitative Understanding of…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70099](https://doi.org/10.1002/psp4.70099) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Xu_2025_nlmixr2lib](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Xu (2025) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Lutz_2026_nlmixr2lib_lvef](drugs/drug_aficamten/Aficamten_Lutz2026_nlmixr2lib_lvef.md) | — | nonlinear / manual (no model) | 0 | Lutz JD et al., Towards a Quantitative Understanding of…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70237](https://doi.org/10.1002/psp4.70237) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_lvot_gradient_valsalva](drugs/drug_aficamten/Aficamten_Lutz2026_nlmixr2lib_lvot_gradient_valsalva.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
@@ -69,7 +69,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 8 matched, 6 returned
+- **PubMed hits:** 11 matched, 9 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

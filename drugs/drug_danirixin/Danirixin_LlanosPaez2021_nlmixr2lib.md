@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Danirixin" model-id="Danirixin_LlanosPaez2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="danirixin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem LlanosPaez_2021)
+Llanos-Paez C, Ambery C, Yang S, Tabberer M, Beerahee M, Plan EL et al. Improved Decision-Making Confidence Using Item-Based Pharmacometric Model: Illustration with a Phase II Placebo-Controlled Trial. The AAPS journal (2021).
+  ·  DOI: [10.1208/s12248-021-00600-1](https://doi.org/10.1208/s12248-021-00600-1)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`LlanosPaez_2021_danirixin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/LlanosPaez_2021_danirixin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TRT_DANIRIXIN = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

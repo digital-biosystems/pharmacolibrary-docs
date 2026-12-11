@@ -1,0 +1,49 @@
+{
+ "dose_source": "paper",
+ "model_id": "ClavulanicAcid_Vegas2021_reference",
+ "molar_masses": {
+  "central.C": 0.365404,
+  "peripheral.C": 0.365404,
+  "peripheral2.C": 0.365404
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment",
+  "peripheral2.C": "second peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C",
+  "peripheral2.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  1400.0
+ ],
+ "parameters": {
+  "Cl": 6.533333333333334e-06,
+  "F": 1.0,
+  "MM": 0.365404,
+  "VdPerKg": 0.000173,
+  "Vdp2PerKg": 7.76e-05,
+  "VdpPerKg": 0.000174,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0014,
+  "k12": 1.6741666666666666e-05,
+  "k13": 7.252777777777777e-07,
+  "k21": 1.6741666666666666e-05,
+  "k31": 7.252777777777777e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662066
+ },
+ "reference_peaks": {
+  "central.C": 0.07391151912196607
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

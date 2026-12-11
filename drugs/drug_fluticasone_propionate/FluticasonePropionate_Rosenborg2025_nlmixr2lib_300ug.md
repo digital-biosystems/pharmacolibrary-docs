@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;fluticasone propionate&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/&quot;},{&quot;label&quot;:&quot;Rosenborg_2025 \u00b7 nlmixr2lib_300ug&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_1500ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_300ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_750ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_1500ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_1500ug.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_300ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug&quot;,&quot;label&quot;:&quot;Rosenborg_2025_nlmixr2lib_750ug&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_750ug.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # fluticasone propionate — `FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="fluticasone propionate" model-id="FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug" status="accepted_with_caveats" stale="false" population="" measured-compound="fluticasone propionate" parameterization="apparent" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="fluticasone propionate" model-id="FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug" status="simulated" stale="false" population="" measured-compound="fluticasone propionate" parameterization="apparent" topology="3C"></div>
 
 ## Citation
-not matched (stem Rosenborg_2025)
+Rosenborg J, Bäckman P, Bengtsson T, Haughie S. Relative Bioavailability of Inhaled Fluticasone Propionate and Salmeterol - is Population Pharmacokinetic Modelling a Relevant Alternative to a Non-Compartmental Approach?. Drug design, development and therapy (2025).
+  ·  DOI: [10.2147/DDDT.S480189](https://doi.org/10.2147/DDDT.S480189)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rosenborg_2025_fluticasone_300ug`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rosenborg_2025_fluticasone_300ug.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_WIXELA_INHUB = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -67,7 +68,7 @@ Every fixed effect of `Rosenborg_2025_fluticasone_300ug` as the library estimate
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -159,17 +160,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_modelica.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_fmi.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab_simbio.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_sbml.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_cellml.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_nlmixr2.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_nlmixr2.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_modelica.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_fmi.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab_simbio.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_sbml.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_cellml.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_nlmixr2.zip" download>FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug_nlmixr2.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -204,6 +206,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Rosenborg J, Bäckman P, Bengtsson T, Haughie S. Relative Bioavailability of Inhaled Fluticasone Propionate and Salmeterol - is Population Pharmacokinetic Modelling a Relevant Alternative to a Non-Compartmental Approach?. Drug design, development and therapy (2025). [doi:10.2147/DDDT.S480189](https://doi.org/10.2147/DDDT.S480189)
+
 **This record:** Pharmacolibrary, model `FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug`. <https://pharmacolibrary.github.io/#/drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug>
 
 ```bibtex
@@ -211,6 +215,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_fluticasone_propionate/FluticasonePropionate_Rosenborg2025_nlmixr2lib_300ug},
+  note   = {Parameters from doi:10.2147/DDDT.S480189},
 }
 ```
 

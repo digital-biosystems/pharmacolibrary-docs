@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;iclaprim&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iclaprim_Lodise2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Lodise_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iclaprim_Lodise2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Lodise_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # iclaprim
 
@@ -25,7 +25,7 @@ Iclaprim is an investigational trimethoprim derivative antibiotic designed to tr
 
 ## Start here
 
-> **Lodise_2018_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adult patients with complicated skin and skin-structure infections (cSSSI). Patients with BMI &gt; 40 and estimated creatinine clearance &lt; 30 mL/min were excluded from the ASSIST studies. cSSSI severity (severe vs not severe) was retained as a covariate on inter-compartmental clearance Q in the final m, n = 470. [Run it in the simulator](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md)
+> **Lodise_2018_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adult patients with complicated skin and skin-structure infections (cSSSI). Patients with BMI &gt; 40 and estimated creatinine clearance &lt; 30 mL/min were excluded from the ASSIST studies. cSSSI severity (severe vs not severe) was retained as a covariate on inter-compartmental clearance Q in the final m, n = 470. [Run it in the simulator](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Iclaprim is an investigational trimethoprim derivative antibiotic designed to tr
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Lodise_2018_nlmixr2lib](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Lodise TP et al., Pharmacokinetic and Pharmacodynamic Ana…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.01184-17](https://doi.org/10.1128/AAC.01184-17) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Lodise_2018_nlmixr2lib](drugs/drug_iclaprim/Iclaprim_Lodise2018_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Lodise TP et al., Pharmacokinetic and Pharmacodynamic Ana…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.01184-17](https://doi.org/10.1128/AAC.01184-17) |
 
 ## ADME sites
 

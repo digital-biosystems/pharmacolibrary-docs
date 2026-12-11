@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M09A&quot;,&quot;href&quot;:&quot;atc/M09A.md&quot;},{&quot;label&quot;:&quot;eteplirsen&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eteplirsen_Patel2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Patel_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eteplirsen_Patel2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Patel_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # eteplirsen
 
@@ -16,7 +16,7 @@ Eteplirsen is an antisense therapy medication used to treat specific mutations c
 
 ## Start here
 
-> **Patel_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Duchenne muscular dystrophy with a confirmed mutation amenable to exon 51 skipping, n = 157. [Run it in the simulator](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md)
+> **Patel_2025_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Duchenne muscular dystrophy with a confirmed mutation amenable to exon 51 skipping, n = 157. [Run it in the simulator](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@ Eteplirsen is an antisense therapy medication used to treat specific mutations c
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Patel_2025_nlmixr2lib](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Patel Y et al., A Population Pharmacokinetic Model to I…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70001](https://doi.org/10.1002/psp4.70001) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Patel_2025_nlmixr2lib](drugs/drug_eteplirsen/Eteplirsen_Patel2025_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Patel Y et al., A Population Pharmacokinetic Model to I…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70001](https://doi.org/10.1002/psp4.70001) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ reference](drugs/drug_eteplirsen/Eteplirsen_Patel2025_reference.md) | — | 1-compartment (no model) | 1 |  |  |
 
 ## ADME sites

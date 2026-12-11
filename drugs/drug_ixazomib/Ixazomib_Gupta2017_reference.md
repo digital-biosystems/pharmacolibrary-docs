@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;ixazomib&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/&quot;},{&quot;label&quot;:&quot;Gupta_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ixazomib_Gupta2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ixazomib_Gupta2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srimani_2022_platelet_count&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 platelet count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_platelet_count.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srimani_2022_M_protein&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_M_protein.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ixazomib_Gupta2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ixazomib_Gupta2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Gupta_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srimani_2022_platelet_count&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 platelet count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_platelet_count.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srimani_2022_M_protein&quot;,&quot;label&quot;:&quot;Srimani_2022 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ixazomib/pd_Srimani_2022_M_protein.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ixazomib — `Ixazomib_Gupta2017_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3, ka, tlag; parameters in one model only: Q2, Q3, F">Needs review</span>
 
-> model_quarantined: negative parameter value(s): F=-0.55, ka=-0.0003028, Tlag=-5472; t3_topology_template (+1 more).
+> The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.00193, model 0); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 0.0198, model 0) (+4 more).
 
 <div class="pk-model-meta" hidden drug="ixazomib" model-id="Ixazomib_Gupta2017_reference" status="model_quarantined" stale="false" population="adults with multiple myeloma" measured-compound="ixazomib" parameterization="mechanistic" topology="2C"></div>
 
@@ -45,9 +45,42 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ixazomib/Ixazomib_Gupta2017_reference/Ixazomib_Gupta2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3, ka, tlag; parameters in one model only: Q2, Q3, F
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Gupta_2017_ixazomib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gupta_2017_ixazomib.R) (commit `2a61de6bd8`), imported as [`Ixazomib_Gupta2017_nlmixr2lib`](drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.000, AUC ratio 0.000).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0 | 0.001932 | 0 |
+| AUC (mg·h/L) | 0 | 0.01982 | 0 |
+
+<sub>Dose 0.43 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.62 L/h | 1.86 L/h | 0.3333 | ✗ |
+| V1 | 2.62 L | 13.7 L | 0.1912 | ✗ |
+| Q | 3.26 L/h | 5.18 L/h | 0.6293 | ✗ |
+| V2 | 5.73 L | 309 L | 0.0185 | ✗ |
+| Q2 | — | 26.1 L/h | — | nlmixr2lib only |
+| V3 | 5.32 L | 205 L | 0.026 | ✗ |
+| Q3 | 1.65 L/h | — | — | pipeline only |
+| ka | -1.09 1/h | 0.34 1/h | -3.206 | ✗ |
+| tlag | -1.52 h | 0.216667 h | -7.015 | ✗ |
+| F | — | 0.58 | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3, ka, tlag; parameters in one model only: Q2, Q3, F">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +90,9 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 
 ### Reviewer guidance
 
-**model_quarantined: negative parameter value(s): F=-0.55, ka=-0.0003028, Tlag=-5472; t3_topology_template (+1 more).**
+**The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.00193, model 0); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 0.0198, model 0) (+4 more).**
 
-A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — ixazomib: kabs -1.09 1/h, CL 0.62 L/h, V1 2.62 L, Fab -0.55 log F, Q3 1.65 L/h, V2 5.73 L, Q 3.26 L/h, V3 5.32 L, … (+1).
+Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — ixazomib: kabs -1.09 1/h, CL 0.62 L/h, V1 2.62 L, Fab -0.55 log F, Q3 1.65 L/h, V2 5.73 L, Q 3.26 L/h, V3 5.32 L, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ixazomib, the second reading unknown; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -189,12 +222,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1, Q, V2, V3, ka, tlag; parameters in one model only: Q2, Q3, F |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=ixazomib) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.125 (3 of 24 compared fields agree, 19 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.125 | cross-check contradicted by a second reader: verdict disputed; agreement 0.125 (3 of 24 compared fields agree, 19 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 0.01982 | 0 | 0 | this record's Modelica model vs the nlmixr2lib model of the same paper (Gupta_2017_ixazomib) solved in rxode2, same dose 0.43 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 0.001932 | 0 | 0 | this record's Modelica model vs the nlmixr2lib model of the same paper (Gupta_2017_ixazomib) solved in rxode2, same dose 0.43 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_beta | reference | skipped | 9.5 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_beta | reference | skipped | 9.53 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_terminal | reference | skipped | 9.35 |  |  | no simulated metric for this quantity (single reference sim) |

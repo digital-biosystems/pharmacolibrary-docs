@@ -5,9 +5,9 @@
 
 # emicizumab — `Emicizumab_Retout2020_estimate`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, ka; model values that differ from the nlmixr2lib model's: Cl, ka">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 643, model 26.5); x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 643, model 26.5); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 957, model 377) (+3 more).
 
 <div class="pk-model-meta" hidden drug="emicizumab" model-id="Emicizumab_Retout2020_estimate" status="needs_review" stale="false" population="adult and pediatric persons with hemophilia A" measured-compound="emicizumab" parameterization="apparent" topology="1C"></div>
 
@@ -43,9 +43,43 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, ka; model values that differ from the nlmixr2lib model's: Cl, ka
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Retout_2020_emicizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Retout_2020_emicizumab.R) (commit `2a61de6bd8`), imported as [`Emicizumab_Retout2020_nlmixr2lib`](drugs/drug_emicizumab/Emicizumab_Retout2020_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.000, AUC ratio 0.393).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 8.647 | 8.647 | 1 |
+| AUC (mg·h/L) | 376.6 | 957.4 | 0.3933 |
+
+<sub>Dose 105 mg, over 144 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.272 L/h | 0.0113333 L/h | 24 | ✗ |
+| V1 | 10.4 L | 10.4 L | 1 | ✓ |
+| ka | 0.536 1/h | 0.0223333 1/h | 24 | ✗ |
+| F | — | 1 | — | default on the other side |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 7.556e-08 | 3.148e-09 | 24 |
+| ka | 0.0001489 | 6.204e-06 | 24 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, ka; model values that differ from the nlmixr2lib model's: Cl, ka">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +89,9 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 643, model 26.5); x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 643, model 26.5); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 957, model 377) (+3 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — emicizumab: CL/F 0.272 L/h, V/F 10.4 L, kabs 0.536 1/h.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Extracted — emicizumab: CL/F 0.272 L/h, V/F 10.4 L, kabs 0.536 1/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has emicizumab, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -188,6 +222,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, ka; model values that differ from the nlmixr2lib model's: Cl, ka |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=emicizumab) | central.C |  | output must be the measured/analyte compartment |
@@ -197,6 +232,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.2 | cross-check contradicted by a second reader: verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 1 | 0.008647 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
 | T1_cmin_ss | reference | skipped | 2 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 957.4 | 376.6 | 0.3933 | this record's Modelica model vs the nlmixr2lib model of the same paper (Retout_2020_emicizumab) solved in rxode2, same dose 105 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | pass | 8.647 | 8.647 | 1 | this record's Modelica model vs the nlmixr2lib model of the same paper (Retout_2020_emicizumab) solved in rxode2, same dose 105 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_beta | reference | fail | 643.2 | 26.5 | 0.0412 | reported 26.8 days→SI vs simulated h |
 | T1_t_half_beta | reference | fail | 643.2 | 26.5 | 0.0412 | reported 26.8 days→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 38.64 | 26.5 | 0.6857 | reported 1.61 days→SI vs simulated h |
@@ -222,11 +259,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_matlab_simbio.zip" download>Emicizumab_Retout2020_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_sbml.zip" download>Emicizumab_Retout2020_estimate_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_cellml.zip" download>Emicizumab_Retout2020_estimate_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_nlmixr2.zip" download>Emicizumab_Retout2020_estimate_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_nlmixr2.zip" download>Emicizumab_Retout2020_estimate_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

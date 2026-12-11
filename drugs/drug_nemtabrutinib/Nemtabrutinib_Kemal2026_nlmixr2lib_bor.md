@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Nemtabrutinib&quot;,&quot;href&quot;:&quot;drugs/drug_nemtabrutinib/&quot;},{&quot;label&quot;:&quot;Kemal_2026 \u00b7 nlmixr2lib_bor&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nemtabrutinib_Kemal2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kemal_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nemtabrutinib/Nemtabrutinib_Kemal2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nemtabrutinib_Kemal2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kemal_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nemtabrutinib/Nemtabrutinib_Kemal2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Nemtabrutinib" model-id="Nemtabrutinib_Kemal2026_nlmixr2lib_bor" status="needs_review" stale="false" population="" measured-compound="nemtabrutinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Kemal_2026)
+Kemal CC, Zweers TJ, Krekels EHJ, Chatterjee MS. Population Pharmacokinetic Modeling and Exposure-Response Analyses of Nemtabrutinib in Patients With Hematologic Malignancies. CPT: pharmacometrics & systems pharmacology (2026).
+  ·  DOI: [10.1002/psp4.70257](https://doi.org/10.1002/psp4.70257)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kemal_2026_nemtabrutinib_bor`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kemal_2026_nemtabrutinib_bor.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CSS_NEMTA = None, T_TRT = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

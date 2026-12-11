@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;siltuximab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Siltuximab_Nikanjam2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Nikanjam_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Siltuximab_Nikanjam2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Nikanjam_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # siltuximab
 
@@ -16,7 +16,7 @@ It is given by intravenous injection. It is authorised in the European Union for
 
 ## Start here
 
-> **Nikanjam_2019_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled cohort: healthy volunteers (T08, n=141) plus oncology and plasma-cell-disorder patients across renal cell carcinoma (T01), non-Hodgkin's lymphoma / multiple myeloma / Castleman's disease (T03), multicentric Castleman's disease (MCD2001), MGUS / smoldering and active multiple myeloma (SMM1001), n = 460. [Run it in the simulator](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md)
+> **Nikanjam_2019_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Pooled cohort: healthy volunteers (T08, n=141) plus oncology and plasma-cell-disorder patients across renal cell carcinoma (T01), non-Hodgkin's lymphoma / multiple myeloma / Castleman's disease (T03), multicentric Castleman's disease (MCD2001), MGUS / smoldering and active multiple myeloma (SMM1001), n = 460. [Run it in the simulator](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@ It is given by intravenous injection. It is authorised in the European Union for
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Nikanjam_2019_nlmixr2lib](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Nikanjam M et al., Population pharmacokinetics of siltuxim…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03939-7](https://doi.org/10.1007/s00280-019-03939-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Nikanjam_2019_nlmixr2lib](drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Nikanjam M et al., Population pharmacokinetics of siltuxim…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03939-7](https://doi.org/10.1007/s00280-019-03939-7) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [Cao_2013_nlmixr2lib](drugs/drug_siltuximab/Siltuximab_Cao2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Cao (2013) | — |
 
 ## Pharmacodynamics (PD)

@@ -33,6 +33,8 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_metformin r1_metformin fab_metformin cl_metformin kabs_metformin vss_metformin v_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kp1 | Kp | 0.875 |  |
@@ -42,6 +44,8 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 | ka (h−1) | kabs | 0.390 | h−1 |
 | VSS (L/kg) b | Vss | 2.65 | L/kg |
 | apparent volume of distribution is between 63 and | V | 276.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -131,17 +135,18 @@ Without a unit the value cannot be converted, so the model cannot use it. The ch
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_modelica.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_fmi.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab_simbio.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_sbml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_cellml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_nlmixr2.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_modelica.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_fmi.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab_simbio.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_sbml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_cellml.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig/D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_nlmixr2.zip" download>D_11Dimethylbiguanide_Jeong2021_estimate_cv_minipig_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

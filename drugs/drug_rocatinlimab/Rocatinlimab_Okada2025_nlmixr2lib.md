@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Rocatinlimab" model-id="Rocatinlimab_Okada2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="rocatinlimab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Okada_2025)
+Okada H, Liao S, Khouri L, Liao L, Hruska MW, Nagata Y et al. Continuous-Time Markov Population PK/PD Modeling of Longitudinal EASI Categorical Score in Atopic Dermatitis Treated With Rocatinlimab, an Anti-OX40 Monoclonal Antibody. CPT: pharmacometrics & systems pharmacology (2025).
+  ·  DOI: [10.1002/psp4.70069](https://doi.org/10.1002/psp4.70069)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Okada_2025_rocatinlimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Okada_2025_rocatinlimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 44, DIS_HEALTHY = 0, DIS_PSORIASIS = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

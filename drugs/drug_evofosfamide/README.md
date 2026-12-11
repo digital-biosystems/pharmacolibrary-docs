@@ -28,7 +28,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states th302_ec, th302_ic, bripm_ec, bripm_ic…</sub> | [Hong_2019_nlmixr2lib_cellular](drugs/drug_evofosfamide/Evofosfamide_Hong2019_nlmixr2lib_cellular.md) | — | nonlinear / manual (no model) | 0 | Hong (2019) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states th302_ec, th302_ic, bripm_ec, bripm_ic…</sub> | [Hong_2019_nlmixr2lib_cellular](drugs/drug_evofosfamide/Evofosfamide_Hong2019_nlmixr2lib_cellular.md) | — | nonlinear / manual (no model) | 0 | Hong CR et al., An Intratumor Pharmacokinetic/Pharmacod…, Neoplasia (New York, N.Y.) (2019) | [10.1016/j.neo.2018.11.009](https://doi.org/10.1016/j.neo.2018.11.009) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,7 +46,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 12 matched, 8 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

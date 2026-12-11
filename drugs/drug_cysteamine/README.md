@@ -33,7 +33,7 @@ On August 25th 2020, the first ophthalmic solution for cystinosis requiring only
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Belldina_2003_nlmixr2lib](drugs/drug_cysteamine/Cysteamine_Belldina2003_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Belldina EB et al., Steady-state pharmacokinetics and pharm…, British journal of clinical… (2003) | [10.1046/j.1365-2125.2003.01927.x](https://doi.org/10.1046/j.1365-2125.2003.01927.x) |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Berends_2021_nlmixr2lib](drugs/drug_cysteamine/Cysteamine_Berends2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Berends (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Berends_2021_nlmixr2lib](drugs/drug_cysteamine/Cysteamine_Berends2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Berends CL et al., A novel sustained-release cysteamine bi…, Pharmacology research & per… (2021) | [10.1002/prp2.739](https://doi.org/10.1002/prp2.739) |
 
 ## ADME sites
 
@@ -63,7 +63,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 12 matched, 8 returned
+- **PubMed hits:** 26 matched, 22 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

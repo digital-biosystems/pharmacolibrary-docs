@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;tamibarotene&quot;,&quot;href&quot;:&quot;drugs/drug_tamibarotene/&quot;},{&quot;label&quot;:&quot;Azechi_2024 \u00b7 nlmixr2lib_pediatric&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamibarotene_Azechi2024_nlmixr2lib_pediatric&quot;,&quot;label&quot;:&quot;Azechi_2024_nlmixr2lib_pediatric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamibarotene_Azechi2024_nlmixr2lib_pediatric&quot;,&quot;label&quot;:&quot;Azechi_2024_nlmixr2lib_pediatric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # tamibarotene — `Tamibarotene_Azechi2024_nlmixr2lib_pediatric`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="tamibarotene" model-id="Tamibarotene_Azechi2024_nlmixr2lib_pediatric" status="accepted_with_caveats" stale="false" population="" measured-compound="tamibarotene" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="tamibarotene" model-id="Tamibarotene_Azechi2024_nlmixr2lib_pediatric" status="simulated" stale="false" population="" measured-compound="tamibarotene" parameterization="apparent" topology="2C"></div>
 
 ## Citation
-not matched (stem Azechi_2024)
+Azechi T, Fukaya Y, Nitani C, Hara J, Kawamoto H, Taguchi T et al. Population Pharmacokinetics of Tamibarotene in Pediatric and Young Adult Patients with Recurrent or Refractory Solid Tumors. Current oncology (Toronto, Ont.) (2024).
+  ·  DOI: [10.3390/curroncol31110527](https://doi.org/10.3390/curroncol31110527)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Azechi_2024_tamibarotene_pediatric`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Azechi_2024_tamibarotene_pediatric.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 0.995, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -66,7 +67,7 @@ Every fixed effect of `Azechi_2024_tamibarotene_pediatric` as the library estima
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -155,17 +156,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_modelica.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_fmi.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab_simbio.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_sbml.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_cellml.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_nlmixr2.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_modelica.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_fmi.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab_simbio.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_sbml.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_cellml.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric/Tamibarotene_Azechi2024_nlmixr2lib_pediatric_nlmixr2.zip" download>Tamibarotene_Azechi2024_nlmixr2lib_pediatric_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -197,6 +199,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Azechi T, Fukaya Y, Nitani C, Hara J, Kawamoto H, Taguchi T et al. Population Pharmacokinetics of Tamibarotene in Pediatric and Young Adult Patients with Recurrent or Refractory Solid Tumors. Current oncology (Toronto, Ont.) (2024). [doi:10.3390/curroncol31110527](https://doi.org/10.3390/curroncol31110527)
+
 **This record:** Pharmacolibrary, model `Tamibarotene_Azechi2024_nlmixr2lib_pediatric`. <https://pharmacolibrary.github.io/#/drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric>
 
 ```bibtex
@@ -204,6 +208,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Tamibarotene_Azechi2024_nlmixr2lib_pediatric}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric},
+  note   = {Parameters from doi:10.3390/curroncol31110527},
 }
 ```
 

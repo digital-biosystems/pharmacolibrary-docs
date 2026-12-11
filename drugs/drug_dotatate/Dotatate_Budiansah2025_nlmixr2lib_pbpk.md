@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Dotatate" model-id="Dotatate_Budiansah2025_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="dotatate" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Budiansah_2025)
+Budiansah I, Hardiansyah D, Riana A, Pawiro SA, Beer AJ, Glatting G. Accuracy and precision analyses of single-time-point dosimetry utilising physiologically-based pharmacokinetic modelling and non-linear mixed-effects modelling. EJNMMI physics (2025).
+  ·  DOI: [10.1186/s40658-025-00726-7](https://doi.org/10.1186/s40658-025-00726-7)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Budiansah_2025_dotatate_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Budiansah_2025_dotatate_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.73, CRCL = 100, HCT = 0.42, ORGVOL_KIDNEY = None, ORGVOL_LIVER = None, ORGVOL_SPLEEN = None, SEXF = 0, TUMTP_NET = 0, TUM_VOL = None, WT = 71, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

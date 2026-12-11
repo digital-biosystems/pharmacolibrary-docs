@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V03A&quot;,&quot;href&quot;:&quot;atc/V03A.md&quot;},{&quot;label&quot;:&quot;deferiprone&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/&quot;},{&quot;label&quot;:&quot;Bellanti_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Deferiprone_Bellanti2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bellanti_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Deferiprone_Bellanti2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bellanti_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/Deferiprone_Bellanti2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Borella_2022_FERRITIN&quot;,&quot;label&quot;:&quot;Borella_2022 \u00b7 FERRITIN&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/pd_Borella_2022_FERRITIN.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Deferiprone_Bellanti2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bellanti_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Deferiprone_Bellanti2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bellanti_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/Deferiprone_Bellanti2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Borella_2022_FERRITIN&quot;,&quot;label&quot;:&quot;Borella_2022 \u00b7 FERRITIN&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_deferiprone/pd_Borella_2022_FERRITIN.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -38,6 +38,22 @@ Bellanti F, Danhof M, Della Pasqua O. Population pharmacokinetics of deferiprone
 | Gender differences in the apparent volume of distribution | V/F | 20 | % |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_deferiprone/Deferiprone_Bellanti2014_reference/Deferiprone_Bellanti2014_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Bellanti_2014_deferiprone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bellanti_2014_deferiprone.R) (commit `2a61de6bd8`), imported as [`Deferiprone_Bellanti2014_nlmixr2lib`](drugs/drug_deferiprone/Deferiprone_Bellanti2014_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 30.8 L/h | — | nlmixr2lib only |
+| V1 | — | 78.4 L | — | nlmixr2lib only |
+| ka | — | 8.2 1/h | — | nlmixr2lib only |
+| tlag | — | 0.146 h | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefalotin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefalotin_Kuroda2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kuroda_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefalotin_Kuroda2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kuroda_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # cefalotin
 
@@ -25,7 +25,7 @@ Cefalotin is a first-generation cephalosporin antibiotic that treats staphylococ
 
 ## Start here
 
-> **Kuroda_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> healthy, n = 20. [Run it in the simulator](drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md)
+> **Kuroda_2023_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy, n = 20. [Run it in the simulator](drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Cefalotin is a first-generation cephalosporin antibiotic that treats staphylococ
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kuroda_2023_nlmixr2lib](drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, oral | 8 | Kuroda (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kuroda_2023_nlmixr2lib](drugs/drug_cefalotin/Cefalotin_Kuroda2023_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, oral | 8 | Kuroda (2023) | — |
 
 ## ADME sites
 

@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B03X&quot;,&quot;href&quot;:&quot;atc/B03X.md&quot;},{&quot;label&quot;:&quot;roxadustat&quot;,&quot;href&quot;:&quot;drugs/drug_roxadustat/&quot;},{&quot;label&quot;:&quot;Takada_2022_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Roxadustat_Takada2022v2_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takada_2022_2_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_roxadustat/Roxadustat_Takada2022v2_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Roxadustat_Takada2022v2_reference&quot;,&quot;label&quot;:&quot;Takada_2022_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Roxadustat_Takada2022v2_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takada_2022_2_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_roxadustat/Roxadustat_Takada2022v2_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Roxadustat_Takada2022v2_reference&quot;,&quot;label&quot;:&quot;Takada_2022_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # roxadustat — `Roxadustat_Takada2022v2_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--green" title="nlmixr2lib_parameter_note: parameters in one model only: tlag; model values that differ from the nlmixr2lib model's: Tlag · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated. · cross_check_disputed_outweighed_by_nlmixr2lib: see the reviewer checks below">Reproduces with caveats</span> <span class="pk-badge pk-badge--green" title="The nlmixr2lib model of the same paper gives the same curve (some parameters differ)">nlmixr2lib agrees</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="roxadustat" model-id="Roxadustat_Takada2022v2_reference" status="needs_review" stale="false" population="Japanese dialysis-dependent chronic kidney disease patients with anaemia" measured-compound="roxadustat" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="roxadustat" model-id="Roxadustat_Takada2022v2_reference" status="accepted_with_caveats" stale="false" population="Japanese dialysis-dependent chronic kidney disease patients with anaemia" measured-compound="roxadustat" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Takada A, Shibata T, Shiga T, Groenendaal-van de Meent D, Komatsu K. Population pharmacokinetics of roxadustat in Japanese dialysis-dependent chronic kidney disease patients with anaemia. British journal of clinical pharmacology 88(2):787–797 (2022).
@@ -31,8 +29,6 @@ Takada A, Shibata T, Shiga T, Groenendaal-van de Meent D, Komatsu K. Population 
 <figure class="pk-models-diagram"><img src="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference.svg" alt="Roxadustat_Takada2022v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
 <div class="pk-prov-rows" hidden data-keys="cl_f_roxadustat v1_f_roxadustat kabs_roxadustat q_f_roxadustat v2_f_roxadustat t1_2_roxadustat age_ge_65_y_for_cl_roxadustat"></div>
 
 | label | parameter | value | unit |
@@ -49,11 +45,45 @@ Takada A, Shibata T, Shiga T, Groenendaal-van de Meent D, Komatsu K. Population 
 
 ## Caveats
 
+- parameters in one model only: tlag; model values that differ from the nlmixr2lib model's: Tlag
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+- see the reviewer checks below
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Takada_2022_roxadustat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Takada_2022_roxadustat.R) (commit `2a61de6bd8`), imported as [`Roxadustat_Takada2022v2_nlmixr2lib`](drugs/drug_roxadustat/Roxadustat_Takada2022v2_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Agrees, with caveats** — simulations agree (Cmax ratio 1.016, AUC ratio 1.010); parameters on one side only: tlag; model values that differ: Tlag.  
+_Cmax and AUC within 2 %, but a parameter differs, is in one model only, or the templates differ. The record can be "Reproduces with caveats"; the caveat names the parameters._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 1.053 | 1.036 | 1.016 |
+| AUC (mg·h/L) | 21.05 | 20.85 | 1.01 |
+
+<sub>Dose 20 mg, over 72 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.914 L/h | 0.923 L/h | 0.9902 | ✓ |
+| V1 | 14.4 L | 14.6 L | 0.9863 | ✓ |
+| Q | 0.131 L/h | 0.134 L/h | 0.9776 | ✓ |
+| V2 | 2.89 L | 2.89 L | 1 | ✓ |
+| ka | 0.639 h−1 | 0.63 1/h | 1.014 | ✓ |
+| tlag | — | 0.287 h | — | nlmixr2lib only |
+| F | — | 1 | — | default on the other side |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Tlag | 0 | 1033 | 0 |
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.15). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="nlmixr2lib_parameter_note: parameters in one model only: tlag; model values that differ from the nlmixr2lib model's: Tlag · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated. · cross_check_disputed_outweighed_by_nlmixr2lib: see the reviewer checks below">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.15). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,9 +93,9 @@ Takada A, Shibata T, Shiga T, Groenendaal-van de Meent D, Komatsu K. Population 
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Reproduces with caveats; the model does not reproduce the paper's nlmixr2lib agreement note; the covariate scenarios were not simulated (+1 more) (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — roxadustat: CL/F 0.914 L/h, V1/F 14.4 L, kabs 0.639 h−1, Q/F 0.131 L/h, V2/F 2.89 L, t1/2γ 0.287 h.
+Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — roxadustat: CL/F 0.914 L/h, V1/F 14.4 L, kabs 0.639 h−1, Q/F 0.131 L/h, V2/F 2.89 L, t1/2γ 0.287 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has roxadustat, the second reading unknown; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -188,12 +218,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters in one model only: tlag; model values that differ from the nlmixr2lib model's: Tlag |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=roxadustat) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.15 (3 of 20 compared fields agree, 16 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.15 | cross-check contradicted by a second reader: verdict disputed; agreement 0.15 (3 of 20 compared fields agree, 16 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_nlmixr2lib_agreement_auc | reference | pass | 20.85 | 21.05 | 1.01 | this record's Modelica model vs the nlmixr2lib model of the same paper (Takada_2022_roxadustat) solved in rxode2, same dose 20 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | pass | 1.036 | 1.053 | 1.016 | this record's Modelica model vs the nlmixr2lib model of the same paper (Takada_2022_roxadustat) solved in rxode2, same dose 20 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -215,11 +248,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference_matlab_simbio.zip" download>Roxadustat_Takada2022v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference_sbml.zip" download>Roxadustat_Takada2022v2_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference_cellml.zip" download>Roxadustat_Takada2022v2_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference_nlmixr2.zip" download>Roxadustat_Takada2022v2_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference_nlmixr2.zip" download>Roxadustat_Takada2022v2_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

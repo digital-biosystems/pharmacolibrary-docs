@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefaclor&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/&quot;},{&quot;label&quot;:&quot;Jeong_2021 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefaclor_Andrew2008_reference&quot;,&quot;label&quot;:&quot;Andrew_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Andrew2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimate&quot;,&quot;label&quot;:&quot;Jeong_2021_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimates&quot;,&quot;label&quot;:&quot;Jeong_2021_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jeong_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cefaclor_Li2009_reference&quot;,&quot;label&quot;:&quot;Li_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Li2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimate&quot;,&quot;label&quot;:&quot;Jeong_2021_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Andrew2008_reference&quot;,&quot;label&quot;:&quot;Andrew_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Andrew2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_estimates&quot;,&quot;label&quot;:&quot;Jeong_2021_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefaclor_Jeong2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jeong_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cefaclor_Li2009_reference&quot;,&quot;label&quot;:&quot;Li_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefaclor/Cefaclor_Li2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -63,6 +63,29 @@ Every fixed effect of `Jeong_2021_cefaclor` as the library estimates it, under t
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Cefaclor_Jeong2021_estimate`](drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Agrees** — simulations agree (Cmax ratio 1.000, AUC ratio 1.000); 4 shared parameter(s) agree.  
+_Cmax and AUC within 2 % of the nlmixr2lib model's solve, the same template, and every parameter both carry within 5 %. The reviewer counts this as a replication: the record can be "Reproduces"._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 7.073 | 7.071 | 1 |
+| AUC (mg·h/L) | 9.201 | 9.203 | 0.9998 |
+
+<sub>Dose 250 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 27166.883 mL/h | 27.1669 L/h | 1 | ✓ |
+| V1 | 22593.260 mL | 22.5933 L | 1 | ✓ |
+| ka | 5.203 1/h | 5.203 1/h | 1 | ✓ |
+| tlag | 0.245 h | 0.245 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -154,17 +177,18 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_modelica.zip" download>Cefaclor_Jeong2021_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_fmi.zip" download>Cefaclor_Jeong2021_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_matlab.zip" download>Cefaclor_Jeong2021_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_matlab_simbio.zip" download>Cefaclor_Jeong2021_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_sbml.zip" download>Cefaclor_Jeong2021_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_cellml.zip" download>Cefaclor_Jeong2021_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_nlmixr2.zip" download>Cefaclor_Jeong2021_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_modelica.zip" download>Cefaclor_Jeong2021_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_fmi.zip" download>Cefaclor_Jeong2021_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_matlab.zip" download>Cefaclor_Jeong2021_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_matlab_simbio.zip" download>Cefaclor_Jeong2021_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_sbml.zip" download>Cefaclor_Jeong2021_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_cellml.zip" download>Cefaclor_Jeong2021_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_cefaclor/Cefaclor_Jeong2021_nlmixr2lib/Cefaclor_Jeong2021_nlmixr2lib_nlmixr2.zip" download>Cefaclor_Jeong2021_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

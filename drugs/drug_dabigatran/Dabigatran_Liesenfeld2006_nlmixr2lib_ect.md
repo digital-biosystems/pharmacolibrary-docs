@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Dabigatran&quot;,&quot;href&quot;:&quot;drugs/drug_dabigatran/&quot;},{&quot;label&quot;:&quot;Liesenfeld_2006 \u00b7 nlmixr2lib_ect&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dabigatran_Kong2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kong_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dabigatran/Dabigatran_Kong2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dabigatran_Yang2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yang_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dabigatran/Dabigatran_Yang2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dabigatran_Kong2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kong_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dabigatran/Dabigatran_Kong2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dabigatran_Yang2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yang_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dabigatran/Dabigatran_Yang2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Dabigatran" model-id="Dabigatran_Liesenfeld2006_nlmixr2lib_ect" status="needs_review" stale="false" population="" measured-compound="dabigatran" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Liesenfeld_2006)
+Liesenfeld KH, Schäfer HG, Trocóniz IF, Tillmann C, Eriksson BI, Stangier J. Effects of the direct thrombin inhibitor dabigatran on ex vivo coagulation time in orthopaedic surgery patients: a population model analysis. British journal of clinical pharmacology (2006).
+  ·  DOI: [10.1111/j.1365-2125.2006.02667.x](https://doi.org/10.1111/j.1365-2125.2006.02667.x)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Liesenfeld_2006_dabigatran_ECT`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Liesenfeld_2006_dabigatran_ECT.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

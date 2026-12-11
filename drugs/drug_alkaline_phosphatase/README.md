@@ -20,7 +20,7 @@ favorable side-effect profile. AP only acts locally in the colon to reduce the c
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states alp, tbili</sub> | [Ooi_2026_nlmixr2lib_elafibranor_alptb](drugs/drug_alkaline_phosphatase/AlkalinePhosphatase_Ooi2026_nlmixr2lib_elafibranor_alptb.md) | — | nonlinear / manual (no model) | 0 | Ooi (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states alp, tbili</sub> | [Ooi_2026_nlmixr2lib_elafibranor_alptb](drugs/drug_alkaline_phosphatase/AlkalinePhosphatase_Ooi2026_nlmixr2lib_elafibranor_alptb.md) | — | nonlinear / manual (no model) | 0 | Ooi QX et al., Population Pharmacokinetics and Pharmac…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70247](https://doi.org/10.1002/psp4.70247) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +38,7 @@ favorable side-effect profile. AP only acts locally in the colon to reduce the c
 
 ## Coverage
 
-- **PubMed hits:** 199 matched, 10 returned
+- **PubMed hits:** 462 matched, 82 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

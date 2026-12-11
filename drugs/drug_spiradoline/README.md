@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_spiradoline, central_spiradoline</sub> | [Chang_2011_nlmixr2lib_pf04455242_rat](drugs/drug_spiradoline/Spiradoline_Chang2011_nlmixr2lib_pf04455242_rat.md) | — | nonlinear / manual (no model) | 0 | Chang (2011) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_spiradoline, central_spiradoline</sub> | [Chang_2011_nlmixr2lib_pf04455242_rat](drugs/drug_spiradoline/Spiradoline_Chang2011_nlmixr2lib_pf04455242_rat.md) | — | nonlinear / manual (no model) | 0 | Chang C et al., Quantitative PK-PD model-based translat…, The AAPS journal (2011) | [10.1208/s12248-011-9296-3](https://doi.org/10.1208/s12248-011-9296-3) |
 
 ## ADME sites
 
@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 20 matched, 20 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

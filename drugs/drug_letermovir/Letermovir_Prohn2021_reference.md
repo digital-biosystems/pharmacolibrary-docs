@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;letermovir&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/&quot;},{&quot;label&quot;:&quot;Prohn_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Letermovir_Prohn2021_nlmixr2lib_hsct&quot;,&quot;label&quot;:&quot;Prohn_2021_nlmixr2lib_hsct&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Prohn2021_nlmixr2lib_hsct.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Letermovir_Royston2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Royston_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Royston2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Letermovir_Prohn2021_nlmixr2lib_hsct&quot;,&quot;label&quot;:&quot;Prohn_2021_nlmixr2lib_hsct&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Prohn2021_nlmixr2lib_hsct.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Letermovir_Royston2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Royston_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Royston2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -49,6 +49,27 @@ Prohn M, Viberg A, Zhang D, Dykstra K, Davis C, Macha S et al. Population pharma
 | theta_q319_weight | theta_q319_weight | 0.560 |  | 26.4 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_letermovir/Letermovir_Prohn2021_reference/Letermovir_Prohn2021_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Prohn_2021_letermovir_hsct`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Prohn_2021_letermovir_hsct.R) (commit `2a61de6bd8`), imported as [`Letermovir_Prohn2021_nlmixr2lib_hsct`](drugs/drug_letermovir/Letermovir_Prohn2021_nlmixr2lib_hsct.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 4.41 L/h | 4.84 L/h | 0.9112 | ✗ |
+| V1 | 7.45 L | 19.7 L | 0.3782 | ✗ |
+| Q | — | 1.54 L/h | — | nlmixr2lib only |
+| V2 | 25.8 L | 25.8 L | 1 | ✓ |
+| ka | 0.150 1/h | 1.26 1/h | 0.119 | ✗ |
+| tlag | 0.674 h | 0.674 h | 1 | ✓ |
+| F | — | 1 | — | default on the other side |
+| MTT | 1.04 h | — | — | pipeline only |
+| NN | 3.60 | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -5,9 +5,9 @@
 
 # fesoterodine — `Fesoterodine_Sano2023_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: V1; parameters in one model only: CL; model values that differ from the nlmixr2lib model's: Cl, Vd · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
+> The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.00115, model 0.00198); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 0.0159, model 0.0269) (+4 more).
 
 <div class="pk-model-meta" hidden drug="fesoterodine" model-id="Fesoterodine_Sano2023_reference" status="needs_review" stale="false" population="pediatric patients with neurogenic detrusor overactivity or overactive bladder" measured-compound="5-hydroxymethyl tolterodine" parameterization="apparent" topology="1C"></div>
 
@@ -53,11 +53,42 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 
 ## Caveats
 
+- parameters that differ from the nlmixr2lib model by more than 5%: V1; parameters in one model only: CL; model values that differ from the nlmixr2lib model's: Cl, Vd
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Sano_2023_fesoterodine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sano_2023_fesoterodine.R) (commit `2a61de6bd8`), imported as [`Fesoterodine_Sano2023_nlmixr2lib`](drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.721, AUC ratio 1.688).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.00198 | 0.00115 | 1.721 |
+| AUC (mg·h/L) | 0.02687 | 0.01592 | 1.688 |
+
+<sub>Dose 2 mg, over 37 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 120.416 L/h | — | nlmixr2lib only |
+| V1 | 73.7 L | 136.2 L | 0.5411 | ✗ |
+| ka | 0.0902 h−1 | 0.0897 1/h | 1.006 | ✓ |
+| tlag | 0.279 h | 0.285 h | 0.9789 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 1.983e-05 | 3.345e-05 | 0.5929 |
+| Vd | 0.0737 | 0.1362 | 0.5411 |
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: V1; parameters in one model only: CL; model values that differ from the nlmixr2lib model's: Cl, Vd · covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,9 +98,9 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 0.00115, model 0.00198); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 0.0159, model 0.0269) (+4 more).**
 
-The base model was simulated, not the covariate effects the record defines. None of the extracted parameters is fesoterodine's own; they describe 5-hydroxymethyl tolterodine. Extracted — 5-hydroxymethyl tolterodine: CLm/F 71.4 L/h, V/F 73.7 L, kabs 0.0902 h−1, tlag 0.279 h.
+Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. None of the extracted parameters is fesoterodine's own; they describe 5-hydroxymethyl tolterodine. Extracted — 5-hydroxymethyl tolterodine: CLm/F 71.4 L/h, V/F 73.7 L, kabs 0.0902 h−1, tlag 0.279 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-hydroxymethyl tolterodine, the second reading 5-HMT; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -197,6 +228,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: V1; parameters in one model only: CL; model values that differ from the nlmixr2lib model's: Cl, Vd |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=5-hydroxymethyl tolterodine) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
@@ -204,6 +236,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.125 (3 of 24 compared fields agree, 20 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.125 | cross-check contradicted by a second reader: verdict disputed; agreement 0.125 (3 of 24 compared fields agree, 20 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 2.55 | 1.98e-06 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 0.01592 | 0.02687 | 1.688 | this record's Modelica model vs the nlmixr2lib model of the same paper (Sano_2023_fesoterodine) solved in rxode2, same dose 2 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 0.00115 | 0.00198 | 1.721 | this record's Modelica model vs the nlmixr2lib model of the same paper (Sano_2023_fesoterodine) solved in rxode2, same dose 2 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_terminal | reference | pass | 7.73 | 7.683 | 0.9939 | reported 7.73 h→SI vs simulated h |
 
 <details class="legend">
@@ -226,11 +260,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_reference/Fesoterodine_Sano2023_reference_matlab_simbio.zip" download>Fesoterodine_Sano2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_reference/Fesoterodine_Sano2023_reference_sbml.zip" download>Fesoterodine_Sano2023_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_reference/Fesoterodine_Sano2023_reference_cellml.zip" download>Fesoterodine_Sano2023_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_reference/Fesoterodine_Sano2023_reference_nlmixr2.zip" download>Fesoterodine_Sano2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_reference/Fesoterodine_Sano2023_reference_nlmixr2.zip" download>Fesoterodine_Sano2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

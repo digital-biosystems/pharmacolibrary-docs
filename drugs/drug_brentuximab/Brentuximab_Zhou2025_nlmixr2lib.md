@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Brentuximab" model-id="Brentuximab_Zhou2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="brentuximab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Zhou_2025)
+Zhou X, Mould DR, Gore L, Bai X, Gupta N. Optimizing Brentuximab Vedotin Dosing in Pediatric Patients with Advanced Hodgkin Lymphoma: A Population Pharmacokinetic and Exposure-Response Analysis. Clinical pharmacology and therapeutics (2025).
+  ·  DOI: [10.1002/cpt.3629](https://doi.org/10.1002/cpt.3629)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhou_2025_brentuximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhou_2025_brentuximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 40, BSA = 1.8, CONMED_AVD = 0, CREAT = 45.689, TUMSZ = 41, TUMTP_HODGKIN_CLASSICAL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

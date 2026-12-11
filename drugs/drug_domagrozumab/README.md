@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [Tiwari_2020_nlmixr2lib_mmbk](drugs/drug_domagrozumab/Domagrozumab_Tiwari2020_nlmixr2lib_mmbk.md) | — | nonlinear / manual (no model) | 0 | Tiwari (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [Tiwari_2020_nlmixr2lib_mmbk](drugs/drug_domagrozumab/Domagrozumab_Tiwari2020_nlmixr2lib_mmbk.md) | — | nonlinear / manual (no model) | 0 | Tiwari A et al., Comparing Model Performance in Characte…, Clinical and translational… (2020) | [10.1111/cts.12693](https://doi.org/10.1111/cts.12693) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [↳ nlmixr2lib_mmidr2](drugs/drug_domagrozumab/Domagrozumab_Tiwari2020_nlmixr2lib_mmidr2.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [↳ nlmixr2lib_mmidr3](drugs/drug_domagrozumab/Domagrozumab_Tiwari2020_nlmixr2lib_mmidr3.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target</sub> | [↳ nlmixr2lib_qss](drugs/drug_domagrozumab/Domagrozumab_Tiwari2020_nlmixr2lib_qss.md) | — | nonlinear / manual (no model) | 0 |  |  |
@@ -39,7 +39,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 5 matched, 5 returned
+- **PubMed hits:** 7 matched, 7 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

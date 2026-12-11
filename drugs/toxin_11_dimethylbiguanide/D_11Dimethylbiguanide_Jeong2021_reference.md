@@ -31,12 +31,16 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_metformin cl_metformin kabs_metformin v_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life of metformin in erythrocytes | t1/2z | 23.4 | h |
 | exponent of [CL in relation to BW] | CL | 0.75 |  |
 | R2 [for F·ka vs BW] | kabs | 0.54 |  |
 | apparent volume of distribution is between 63 and | V | 276.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_reference/D_11Dimethylbiguanide_Jeong2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

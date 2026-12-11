@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Brepocitinib&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/&quot;},{&quot;label&quot;:&quot;Tsamandouras_2024 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brepocitinib_Hughes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hughes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Hughes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brepocitinib_Maleki2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Maleki_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brepocitinib_Hughes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hughes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Hughes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brepocitinib_Maleki2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Maleki_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Brepocitinib" model-id="Brepocitinib_Tsamandouras2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="brepocitinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Tsamandouras_2024)
+Tsamandouras N, Qiu R, Hughes JH, Sweeney K, Prybylski JP, Banfield C et al. Employing zero-inflated beta distribution in an exposure-response analysis of TYK2/JAK1 inhibitor brepocitinib in patients with plaque psoriasis. Journal of pharmacokinetics and pharmacodynamics (2024).
+  ·  DOI: [10.1007/s10928-024-09901-2](https://doi.org/10.1007/s10928-024-09901-2)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tsamandouras_2024_brepocitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tsamandouras_2024_brepocitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CAV = None, DV = 72, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

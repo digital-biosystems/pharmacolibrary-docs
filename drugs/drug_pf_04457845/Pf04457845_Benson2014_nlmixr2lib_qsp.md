@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="PF-04457845" model-id="Pf04457845_Benson2014_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="pf-04457845" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Benson_2014)
+Benson N, Metelkin E, Demin O, Li GL, Nichols D, van der Graaf PH. A systems pharmacology perspective on the clinical development of Fatty Acid amide hydrolase inhibitors for pain. CPT: pharmacometrics & systems pharmacology (2014).
+  ·  DOI: [10.1038/psp.2013.72](https://doi.org/10.1038/psp.2013.72)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Benson_2014_PF04457845_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Benson_2014_PF04457845_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

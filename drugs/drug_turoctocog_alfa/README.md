@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Tiede_2021_nlmixr2lib](drugs/drug_turoctocog_alfa/TuroctocogAlfa_Tiede2021_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Tiede (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Tiede_2021_nlmixr2lib](drugs/drug_turoctocog_alfa/TuroctocogAlfa_Tiede2021_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Tiede A et al., Factor VIII activity and bleeding risk…, Haematologica (2021) | [10.3324/haematol.2019.241554](https://doi.org/10.3324/haematol.2019.241554) |
 
 ## ADME sites
 
@@ -55,7 +55,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 37 matched, 30 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

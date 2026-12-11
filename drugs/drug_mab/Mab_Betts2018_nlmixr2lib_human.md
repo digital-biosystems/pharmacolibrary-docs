@@ -4,9 +4,9 @@
 
 # mab — `Mab_Betts2018_nlmixr2lib_human`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_human" status="curated_candidate" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mab" model-id="Mab_Betts2018_nlmixr2lib_human" status="simulated" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Betts_2018)
@@ -52,7 +52,7 @@ Every fixed effect of `Betts_2018_mAb_human` as the library estimates it, under 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

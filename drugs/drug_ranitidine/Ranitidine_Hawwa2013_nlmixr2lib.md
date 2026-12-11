@@ -58,6 +58,28 @@ Every fixed effect of `Hawwa_2013_ranitidine` as the library estimates it, under
 | `lvc` | 285 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Ranitidine_Hawwa2013_reference`](drugs/drug_ranitidine/Ranitidine_Hawwa2013_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 100.006, AUC ratio 99.984).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 22.98 | 0.2298 | 100 |
+| AUC (mg·h/L) | 250.8 | 2.509 | 99.98 |
+
+<sub>Dose 300 mg, over 34 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 32.1 l h(-1) | 32.1 L/h | 1 | ✓ |
+| V1 | 285 l | 285 L | 1 | ✓ |
+| ka | 1.31 h(-1) | 1.31 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

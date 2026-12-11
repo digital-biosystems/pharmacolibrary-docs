@@ -27,7 +27,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose_gut, glucose_buffer, glucose_t…</sub> | [Bosch_2024_nlmixr2lib_qsp](drugs/drug_cotadutide/Cotadutide_Bosch2024_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Bosch (2024) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_COTADU…</sub> | [Yu_2024_nlmixr2lib](drugs/drug_cotadutide/Cotadutide_Yu2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yu H et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2024) | [10.1007/s40262-023-01337-0](https://doi.org/10.1007/s40262-023-01337-0) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_COTADU…</sub> | [Yu_2024_nlmixr2lib](drugs/drug_cotadutide/Cotadutide_Yu2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yu (2024) | — |
 
 ## ADME sites
 
@@ -54,7 +54,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 3 matched, 3 returned
+- **PubMed hits:** 7 matched, 7 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Resveratrol&quot;,&quot;href&quot;:&quot;drugs/drug_resveratrol/&quot;},{&quot;label&quot;:&quot;Cerqueira_2025 \u00b7 nlmixr2lib_rat_oral&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Resveratrol_Cerqueira2025_nlmixr2lib_rat_iv&quot;,&quot;label&quot;:&quot;Cerqueira_2025_nlmixr2lib_rat_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_iv.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral&quot;,&quot;label&quot;:&quot;Cerqueira_2025_nlmixr2lib_rat_oral&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Resveratrol_Cerqueira2025_nlmixr2lib_rat_iv&quot;,&quot;label&quot;:&quot;Cerqueira_2025_nlmixr2lib_rat_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_iv.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral&quot;,&quot;label&quot;:&quot;Cerqueira_2025_nlmixr2lib_rat_oral&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Resveratrol — `Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Resveratrol" model-id="Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral" status="curated_candidate" stale="false" population="" measured-compound="resveratrol" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Resveratrol" model-id="Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral" status="simulated" stale="false" population="" measured-compound="resveratrol" parameterization="apparent" topology="2C"></div>
 
 ## Citation
-not matched (stem Cerqueira_2025)
+Cerqueira C, Santos V, Araújo J, Pereira L, Batista F, Soares D et al. Development of a Population Pharmacokinetic Model Characterizing the Tissue Distribution of Resveratrol After Administration by Different Routes and Doses in Rats. Nutrients (2025).
+  ·  DOI: [10.3390/nu17010181](https://doi.org/10.3390/nu17010181)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cerqueira_2025_resveratrol_rat_oral`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cerqueira_2025_resveratrol_rat_oral.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -57,7 +58,7 @@ Every fixed effect of `Cerqueira_2025_resveratrol_rat_oral` as the library estim
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -143,17 +144,18 @@ Every fixed effect of `Cerqueira_2025_resveratrol_rat_oral` as the library estim
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_modelica.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_fmi.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab_simbio.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_sbml.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_cellml.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_nlmixr2.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_modelica.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_fmi.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab_simbio.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_sbml.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_cellml.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_nlmixr2.zip" download>Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -185,6 +187,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Cerqueira C, Santos V, Araújo J, Pereira L, Batista F, Soares D et al. Development of a Population Pharmacokinetic Model Characterizing the Tissue Distribution of Resveratrol After Administration by Different Routes and Doses in Rats. Nutrients (2025). [doi:10.3390/nu17010181](https://doi.org/10.3390/nu17010181)
+
 **This record:** Pharmacolibrary, model `Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral`. <https://pharmacolibrary.github.io/#/drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral>
 
 ```bibtex
@@ -192,6 +196,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_resveratrol/Resveratrol_Cerqueira2025_nlmixr2lib_rat_oral},
+  note   = {Parameters from doi:10.3390/nu17010181},
 }
 ```
 

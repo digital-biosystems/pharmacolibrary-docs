@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Fepixnebart" model-id="Fepixnebart_James2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="fepixnebart" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem James_2025)
+James DE, Bailey J, van der Walt JS, Winkler J, Schoemaker R. Population Pharmacokinetics and Pharmacodynamics of Fepixnebart (LY3016859) and Epiregulin in Patients with Chronic Pain. Clinical pharmacokinetics (2025).
+  ·  DOI: [10.1007/s40262-025-01506-3](https://doi.org/10.1007/s40262-025-01506-3)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`James_2025_fepixnebart`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/James_2025_fepixnebart.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 88, DIS_DPN = 0, DIS_OA = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

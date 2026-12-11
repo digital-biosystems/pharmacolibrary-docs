@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Apramycin" model-id="Apramycin_HernandezLozano2025_nlmixr2lib_mouse" status="needs_review" stale="false" population="" measured-compound="apramycin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem HernandezLozano_2025)
+Hernández-Lozano I, Aranzana-Climent V, Cao S, Matias C, Ulf Hansen J, Liepinsh E et al. Model-informed drug development for antimicrobials: translational pharmacokinetic-pharmacodynamic modelling of apramycin to facilitate prediction of efficacious dose in complicated urinary tract infections. The Journal of antimicrobial chemotherapy (2025).
+  ·  DOI: [10.1093/jac/dkae409](https://doi.org/10.1093/jac/dkae409)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`HernandezLozano_2025_apramycin_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/HernandezLozano_2025_apramycin_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BACT = 0, DOSE_APRAMYCIN_MGKG = 30, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

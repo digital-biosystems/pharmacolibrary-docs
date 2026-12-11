@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Funobactam" model-id="Funobactam_Fratoni2023_nlmixr2lib_mouse" status="needs_review" stale="false" population="" measured-compound="funobactam" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Fratoni_2023)
+Fratoni AJ, Berry AV, Liu X, Chen X, Wu Y, Nicolau DP et al. Imipenem/funobactam (formerly XNW4107) in vivo pharmacodynamics against serine carbapenemase-producing Gram-negative bacteria: a novel modelling approach for time-dependent killing. The Journal of antimicrobial chemotherapy (2023).
+  ·  DOI: [10.1093/jac/dkad242](https://doi.org/10.1093/jac/dkad242)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fratoni_2023_funobactam_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fratoni_2023_funobactam_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

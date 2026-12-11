@@ -27,7 +27,7 @@
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Kuester_2006_PAGE_reference](drugs/drug_matuzumab/Matuzumab_Kuester2006_reference.md) | — | 1-compartment (no model) | 2 | Kuester et al., Population Pharmacokinetic Analysis for…, PAGE (2006) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Kuester_2007_PAGE_reference](drugs/drug_matuzumab/Matuzumab_Kuester2007_reference.md) | — | 1-compartment (no model) | 2 | K. Kuester et al., Matuzumab – A Population Pharmacokineti…, PAGE (2007) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Kuester_2008_nlmixr2lib](drugs/drug_matuzumab/Matuzumab_Kuester2008_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kuester (2008) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Kuester_2008_nlmixr2lib](drugs/drug_matuzumab/Matuzumab_Kuester2008_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kuester K et al., Population pharmacokinetic data analysi…, British journal of cancer (2008) | [10.1038/sj.bjc.6604265](https://doi.org/10.1038/sj.bjc.6604265) |
 
 ## ADME sites
 
@@ -54,7 +54,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 15 matched, 15 returned
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

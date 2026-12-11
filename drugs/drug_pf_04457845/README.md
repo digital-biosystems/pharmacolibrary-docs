@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states aea_brain, oea_brain, pea_brain, lea_b…</sub> | [Benson_2014_nlmixr2lib_qsp](drugs/drug_pf_04457845/Pf04457845_Benson2014_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Benson (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states aea_brain, oea_brain, pea_brain, lea_b…</sub> | [Benson_2014_nlmixr2lib_qsp](drugs/drug_pf_04457845/Pf04457845_Benson2014_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Benson N et al., A systems pharmacology perspective on t…, CPT: pharmacometrics & syst… (2014) | [10.1038/psp.2013.72](https://doi.org/10.1038/psp.2013.72) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -44,7 +44,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 7 matched, 7 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

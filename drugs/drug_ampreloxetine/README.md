@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Ampreloxetine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ampreloxetine_Kanodia2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kanodia_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ampreloxetine_Kanodia2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kanodia_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Ampreloxetine
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Kanodia_2021_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy volunteers (phase I SAD and MAD, n = 68), adults with attention-deficit/hyperactivity disorder (phase II, n = 192) and adults with fibromyalgia (phase II, n = 239)., n = 499. [Run it in the simulator](drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md)
+> **Kanodia_2021_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy volunteers (phase I SAD and MAD, n = 68), adults with attention-deficit/hyperactivity disorder (phase II, n = 192) and adults with fibromyalgia (phase II, n = 239)., n = 499. [Run it in the simulator](drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kanodia_2021_nlmixr2lib](drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Kanodia J et al., Pharmacokinetics of Ampreloxetine, a No…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00918-7](https://doi.org/10.1007/s40262-020-00918-7) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kanodia_2021_nlmixr2lib](drugs/drug_ampreloxetine/Ampreloxetine_Kanodia2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Kanodia J et al., Pharmacokinetics of Ampreloxetine, a No…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00918-7](https://doi.org/10.1007/s40262-020-00918-7) |
 
 ## ADME sites
 
@@ -62,7 +62,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 3 matched, 3 returned
+- **PubMed hits:** 4 matched, 4 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

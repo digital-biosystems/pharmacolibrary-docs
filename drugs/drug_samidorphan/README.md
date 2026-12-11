@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;Samidorphan&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Samidorphan_Sun2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sun_2020_QTcF&quot;,&quot;label&quot;:&quot;Sun_2020 \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/pd_Sun_2020_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Samidorphan_Sun2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sun_2020_QTcF&quot;,&quot;label&quot;:&quot;Sun_2020 \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/pd_Sun_2020_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Samidorphan
 
@@ -25,7 +25,7 @@ Samidorphan is an opioid antagonist primarily used in combination with olanzapin
 
 ## Start here
 
-> **Sun_2021_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy adults (57%) and adults with schizophrenia (43%), n = 521. [Run it in the simulator](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md)
+> **Sun_2021_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy adults (57%) and adults with schizophrenia (43%), n = 521. [Run it in the simulator](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Samidorphan is an opioid antagonist primarily used in combination with olanzapin
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sun_2021_nlmixr2lib](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Sun L et al., Population Pharmacokinetics of Olanzapi…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1911](https://doi.org/10.1002/jcph.1911) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sun_2021_nlmixr2lib](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Sun L et al., Population Pharmacokinetics of Olanzapi…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1911](https://doi.org/10.1002/jcph.1911) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ reference](drugs/drug_samidorphan/Samidorphan_Sun2021_reference.md) | — | 2-compartment (no model) | 6 (+13 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [McDougall_2018_ACoP_2_reference](drugs/drug_samidorphan/Samidorphan_McDougall2018_reference.md) | — | 1-compartment (no model) | 0 | David McDougall et al., A Population Pharmacokinetic Model of S… (2018) | — |
 

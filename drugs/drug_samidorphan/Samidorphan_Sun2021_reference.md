@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;Samidorphan&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/&quot;},{&quot;label&quot;:&quot;Sun_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Samidorphan_Sun2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sun_2020_QTcF&quot;,&quot;label&quot;:&quot;Sun_2020 \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/pd_Sun_2020_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Samidorphan_Sun2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sun_2020_QTcF&quot;,&quot;label&quot;:&quot;Sun_2020 \u00b7 QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_samidorphan/pd_Sun_2020_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -58,6 +58,24 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 | theta_cl_f_sex | theta_cl_f_sex | 0.862 |  | 3.56 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_samidorphan/Samidorphan_Sun2021_reference/Samidorphan_Sun2021_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Sun_2021_samidorphan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2021_samidorphan.R) (commit `2a61de6bd8`), imported as [`Samidorphan_Sun2021_nlmixr2lib`](drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 15.5 L/h | 35.4 L/h | 0.4379 | ✗ |
+| V1 | 656 L | 297 L | 2.209 | ✗ |
+| Q | 6.15 L/h | 12.1 L/h | 0.5083 | ✗ |
+| V2 | 225 L | 124 L | 1.815 | ✗ |
+| ka | — | 6.61 1/h | — | nlmixr2lib only |
+| tlag | 0.323 h | 0.323 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

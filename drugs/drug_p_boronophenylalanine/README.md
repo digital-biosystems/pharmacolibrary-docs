@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: units not convertible (time 'min', dosing 'mg…</sub> | [Kim_2024_nlmixr2lib](drugs/drug_p_boronophenylalanine/PBoronophenylalanine_Kim2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kim (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: units not convertible (time 'min', dosing 'mg…</sub> | [Kim_2024_nlmixr2lib](drugs/drug_p_boronophenylalanine/PBoronophenylalanine_Kim2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kim W et al., PK Modeling of L-4-Boronophenylalanine…, Pharmaceuticals (Basel, Swi… (2024) | [10.3390/ph17030301](https://doi.org/10.3390/ph17030301) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -44,7 +44,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 32 matched, 29 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

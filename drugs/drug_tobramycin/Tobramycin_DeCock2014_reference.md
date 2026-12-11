@@ -1,27 +1,26 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01G&quot;,&quot;href&quot;:&quot;atc/J01G.md&quot;},{&quot;label&quot;:&quot;tobramycin&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/&quot;},{&quot;label&quot;:&quot;DeCock_2014_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tobramycin_Conil2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Conil_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Conil2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_DeHoog2000_reference&quot;,&quot;label&quot;:&quot;DeHoog_2000_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_DeHoog2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Downes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Downes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Downes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Hennig2012_reference&quot;,&quot;label&quot;:&quot;Hennig_2012_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Hennig2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Mateu1994_reference&quot;,&quot;label&quot;:&quot;Mateu_1994_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Mateu1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Smit2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Smit_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Smit2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Standing2008_reference&quot;,&quot;label&quot;:&quot;Standing_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Standing2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Ting2014_nlmixr2lib_inhaled&quot;,&quot;label&quot;:&quot;Ting_2014_nlmixr2lib_inhaled&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Ting2014_nlmixr2lib_inhaled.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Malehorn2026_reference&quot;,&quot;label&quot;:&quot;Malehorn_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tobramycin_Conil2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Conil_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Conil2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_DeHoog2000_reference&quot;,&quot;label&quot;:&quot;DeHoog_2000_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_DeHoog2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Downes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Downes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Downes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Hennig2012_reference&quot;,&quot;label&quot;:&quot;Hennig_2012_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Hennig2012_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Mateu1994_reference&quot;,&quot;label&quot;:&quot;Mateu_1994_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Mateu1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Smit2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Smit_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Smit2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Standing2008_reference&quot;,&quot;label&quot;:&quot;Standing_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Standing2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Ting2014_nlmixr2lib_inhaled&quot;,&quot;label&quot;:&quot;Ting_2014_nlmixr2lib_inhaled&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Ting2014_nlmixr2lib_inhaled.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Malehorn2026_reference&quot;,&quot;label&quot;:&quot;Malehorn_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # tobramycin — `Tobramycin_DeCock2014_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span>
 
-> The paper reports none of the model's key parameters.
+> This record was reviewed on 2026-12-08 08:35 UTC (Rejected), but the paper was screened again on 2026-12-07 22:56 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The paper reports none of the model's key parameters.
 
-<div class="pk-model-meta" hidden drug="tobramycin" model-id="Tobramycin_DeCock2014_reference" status="rejected" stale="false" population="neonates to adults" measured-compound="tobramycin" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="tobramycin" model-id="Tobramycin_DeCock2014_reference" status="rejected" stale="true" population="neonates to adults" measured-compound="" parameterization="" topology=""></div>
 
 ## Citation
 Roosmarijn F.W. De Cock, Karel Allegaert, Janneke M. Brussee, Catherine M.T. Sherwin, Hussain Mulla, Matthijs de Hoog et al. Simultaneous pharmacokinetic modeling of gentamicin, tobramycin and vancomycin clearance from neonates to adults: towards a semi-physiological function for maturation in glomerular filtration. PAGE 23 (2014) (2014).
 
 ## Population and dosing
 
-**Population:** neonates to adults · age group mixed.
+**Population:** neonates to adults.
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** mechanistic.  
+**Structure:** —; no model was built for this record.  
 **Parameters:** 0 extracted.  
 **Availability:** No model was generated from this record.
 
@@ -32,7 +31,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,10 +50,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 <sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
-
-**Interpretation flags:**
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tobramycin
-- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in DeCock_2014_PAGE_metadata.yaml (0 record(s)); values are summary statistics, not a fitted model

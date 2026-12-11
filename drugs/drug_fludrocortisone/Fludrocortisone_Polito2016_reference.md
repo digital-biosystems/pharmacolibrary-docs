@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H02A&quot;,&quot;href&quot;:&quot;atc/H02A.md&quot;},{&quot;label&quot;:&quot;fludrocortisone&quot;,&quot;href&quot;:&quot;drugs/drug_fludrocortisone/&quot;},{&quot;label&quot;:&quot;Polito_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fludrocortisone_Polito2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Polito_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fludrocortisone_Polito2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Polito_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -40,6 +40,22 @@ Polito A, Hamitouche N, Ribot M, Polito A, Laviolle B, Bellissant E et al. Pharm
 | area under the curve of plasma concentrations | AUC | 1.25 | μg h l-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_reference/Fludrocortisone_Polito2016_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Polito_2016_fludrocortisone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Polito_2016_fludrocortisone.R) (commit `2a61de6bd8`), imported as [`Fludrocortisone_Polito2016_nlmixr2lib`](drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 40 l h-1 | 40 L/h | 1 | ✓ |
+| V1 | 78 l | 78 L | 1 | ✓ |
+| ka | — | 0.67 1/h | — | nlmixr2lib only |
+| tlag | 0.65 h | 0.65 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

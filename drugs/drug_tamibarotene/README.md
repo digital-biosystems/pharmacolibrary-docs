@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;tamibarotene&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamibarotene_Azechi2024_nlmixr2lib_pediatric&quot;,&quot;label&quot;:&quot;Azechi_2024_nlmixr2lib_pediatric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamibarotene_Azechi2024_nlmixr2lib_pediatric&quot;,&quot;label&quot;:&quot;Azechi_2024_nlmixr2lib_pediatric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # tamibarotene
 
@@ -27,7 +27,7 @@
 
 ## Start here
 
-> **Azechi_2024_nlmixr2lib_pediatric** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pediatric and young adult patients with histologically confirmed advanced or recurrent solid tumors (sarcomas, blastomas, germ cell tumors, or CNS tumors) qualifying for the phase I dose-escalation study. Malignant lymphoma was excluded by protocol., n = 22. [Run it in the simulator](drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md?tab=Simulation) · [record](drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md)
+> **Azechi_2024_nlmixr2lib_pediatric** — <span class="pk-badge pk-badge--blue">Simulated</span> Pediatric and young adult patients with histologically confirmed advanced or recurrent solid tumors (sarcomas, blastomas, germ cell tumors, or CNS tumors) qualifying for the phase I dose-escalation study. Malignant lymphoma was excluded by protocol., n = 22. [Run it in the simulator](drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md?tab=Simulation) · [record](drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -35,7 +35,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Azechi_2024_nlmixr2lib_pediatric](drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md) | ▶ model + simulator | 2-compartment, oral | 6 | Azechi (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Azechi_2024_nlmixr2lib_pediatric](drugs/drug_tamibarotene/Tamibarotene_Azechi2024_nlmixr2lib_pediatric.md) | ▶ model + simulator | 2-compartment, oral | 6 | Azechi T et al., Population Pharmacokinetics of Tamibaro…, Current oncology (Toronto,… (2024) | [10.3390/curroncol31110527](https://doi.org/10.3390/curroncol31110527) |
 
 ## ADME sites
 
@@ -62,7 +62,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 12 matched, 12 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

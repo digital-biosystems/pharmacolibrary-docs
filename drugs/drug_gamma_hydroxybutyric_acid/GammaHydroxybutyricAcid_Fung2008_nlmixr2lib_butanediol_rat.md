@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="gamma-Hydroxybutyric acid" model-id="GammaHydroxybutyricAcid_Fung2008_nlmixr2lib_butanediol_rat" status="needs_review" stale="false" population="" measured-compound="gamma-hydroxybutyric acid" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Fung_2008)
+Fung HL, Tsou PS, Bulitta JB, Tran DC, Page NA, Soda D et al. Pharmacokinetics of 1,4-butanediol in rats: bioactivation to gamma-hydroxybutyric acid, interaction with ethanol, and oral bioavailability. The AAPS journal (2008).
+  ·  DOI: [10.1208/s12248-007-9006-3](https://doi.org/10.1208/s12248-007-9006-3)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fung_2008_butanediol_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fung_2008_butanediol_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

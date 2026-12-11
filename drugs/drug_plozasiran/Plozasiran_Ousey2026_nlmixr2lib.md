@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="plozasiran" model-id="Plozasiran_Ousey2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="plozasiran" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Ousey_2026)
+Ousey J, Gosselin NH, Ta A, Shi J. Population Pharmacodynamic Modeling of Plozasiran for Treatment of Familial Chylomicronemia Syndrome. Journal of clinical pharmacology (2026).
+  ·  DOI: [10.1002/jcph.70190](https://doi.org/10.1002/jcph.70190)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ousey_2026_plozasiran`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ousey_2026_plozasiran.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at APOC3 = 34, BMI = 25, CONMED_TGLOWER = 0, TRIG = 2048, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

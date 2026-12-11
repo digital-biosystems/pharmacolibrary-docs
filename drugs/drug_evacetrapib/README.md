@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Evacetrapib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Evacetrapib_Friedrich2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Friedrich_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Evacetrapib_Friedrich2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Friedrich_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Evacetrapib
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Friedrich_2014_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adults with hypercholesterolemia or low HDL-C (triglycerides below 400 mg/dL after lipid washout and dietary lead-in); mean baseline LDL-C 144.3, HDL-C 55.1 and triglycerides 139.8 mg/dL., n = 226. [Run it in the simulator](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md)
+> **Friedrich_2014_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adults with hypercholesterolemia or low HDL-C (triglycerides below 400 mg/dL after lipid washout and dietary lead-in); mean baseline LDL-C 144.3, HDL-C 55.1 and triglycerides 139.8 mg/dL., n = 226. [Run it in the simulator](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Friedrich_2014_nlmixr2lib](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Friedrich (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Friedrich_2014_nlmixr2lib](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Friedrich S et al., The pharmacokinetics and pharmacokineti…, CPT: pharmacometrics & syst… (2014) | [10.1038/psp.2013.70](https://doi.org/10.1038/psp.2013.70) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_hdl](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib_hdl.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_ldl](drugs/drug_evacetrapib/Evacetrapib_Friedrich2014_nlmixr2lib_ldl.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
@@ -62,7 +62,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 17 matched, 17 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

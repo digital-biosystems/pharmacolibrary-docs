@@ -19,7 +19,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Kloft_2004_nlmixr2lib](drugs/drug_sibrotuzumab/Sibrotuzumab_Kloft2004_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kloft (2004) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Kloft_2004_nlmixr2lib](drugs/drug_sibrotuzumab/Sibrotuzumab_Kloft2004_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Kloft C et al., Population pharmacokinetics of sibrotuz…, Investigational new drugs (2004) | [10.1023/b:drug.0000006173.72210.1c](https://doi.org/10.1023/b:drug.0000006173.72210.1c) |
 
 ## ADME sites
 
@@ -46,7 +46,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

@@ -28,7 +28,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no typical clearance and central volume in mo…</sub> | [CatalanLatorre_2018_nlmixr2lib_rat](drugs/drug_taurine/Taurine_CatalanLatorre2018_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 4 | CatalanLatorre (2018) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no typical clearance and central volume in mo…</sub> | [CatalanLatorre_2018_nlmixr2lib_rat](drugs/drug_taurine/Taurine_CatalanLatorre2018_nlmixr2lib_rat.md) | — | nonlinear / manual (no model) | 4 | Catalán-Latorre A et al., A preclinical study to model taurine ph…, The British journal of nutr… (2018) | [10.1017/s0007114518000156](https://doi.org/10.1017/s0007114518000156) |
 
 ## ADME sites
 
@@ -58,7 +58,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 496 matched, 116 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

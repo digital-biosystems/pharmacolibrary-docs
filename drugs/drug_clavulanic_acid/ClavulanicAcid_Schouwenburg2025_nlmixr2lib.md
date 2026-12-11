@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Clavulanic acid&quot;,&quot;href&quot;:&quot;drugs/drug_clavulanic_acid/&quot;},{&quot;label&quot;:&quot;Schouwenburg_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ClavulanicAcid_Zhang2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clavulanic_acid/ClavulanicAcid_Zhang2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ClavulanicAcid_Zhang2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clavulanic_acid/ClavulanicAcid_Zhang2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ClavulanicAcid_Grgoire2026_reference&quot;,&quot;label&quot;:&quot;Gr\u00e9goire_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clavulanic_acid/ClavulanicAcid_Grgoire2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ClavulanicAcid_Vegas2021_reference&quot;,&quot;label&quot;:&quot;Vegas_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clavulanic_acid/ClavulanicAcid_Vegas2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,7 @@
 <div class="pk-model-meta" hidden drug="Clavulanic acid" model-id="ClavulanicAcid_Schouwenburg2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="clavulanic acid" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-Schouwenburg S, Keij FM, Tramper-Stranders GA, Kornelisse RF, Reiss IKM, De Cock PAJG et al. A Pooled Population Pharmacokinetic Study of Oral and Intravenous Administration of Clavulanic Acid in Neonates and Infants: Targeting Effective Beta-Lactamase Inhibition. Clinical pharmacology and therapeutics (2025).
+Schouwenburg S, Keij FM, Tramper-Stranders GA, Kornelisse RF, Reiss IKM, De Cock PAJG et al. A Pooled Population Pharmacokinetic Study of Oral and Intravenous Administration of Clavulanic Acid in Neonates and Infants: Targeting Effective Beta-Lactamase Inhibition. Clinical pharmacology and therapeutics 117(1):193–202 (2025).
   ·  DOI: [10.1002/cpt.3423](https://doi.org/10.1002/cpt.3423)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schouwenburg_2025_clavulanicAcid`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schouwenburg_2025_clavulanicAcid.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at PNA = None, WT = 3.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
@@ -48,6 +48,13 @@ Every fixed effect of `Schouwenburg_2025_clavulanicAcid` as the library estimate
 | `lka` | 0.781 | 1/h | log (shown back-transformed) |  |  |
 | `lvc` | 1.88 | L | log (shown back-transformed) |  |  |
 
+
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`ClavulanicAcid_Schouwenburg2025_reference`](drugs/drug_clavulanic_acid/ClavulanicAcid_Schouwenburg2025_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the import kept no rxode2 curve for this nlmixr2lib model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;pamiparib&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/&quot;},{&quot;label&quot;:&quot;Wickramasinghe_2025 \u00b7 unbound_pamiparib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib_unbound&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib_unbound&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -47,6 +47,21 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 | theta_q319_age | theta_q319_age | -0.016 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_unbound_pamiparib/Pamiparib_Wickramasinghe2025_unbound_pamiparib_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Wickramasinghe_2025_pamiparib_unbound`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wickramasinghe_2025_pamiparib_unbound.R) (commit `2a61de6bd8`), imported as [`Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound`](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 163 L/h | 2.62128 L/h | 62.18 | ✗ |
+| V1 | 402 L | 40.3006 L | 9.975 | ✗ |
+| ka | 1.7 h−1 | 1.7 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

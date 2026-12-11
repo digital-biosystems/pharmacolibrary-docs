@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Batefenterol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Batefenterol_Ambery2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ambery_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Batefenterol_Ambery2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ambery_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Batefenterol
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Ambery_2015_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Moderate-to-severe stable COPD: post-bronchodilator FEV1/FVC below 70% and FEV1 30-70% of predicted by NHANES III normative values; current or former smokers aged 40 years or above with at least a 10 pack-year history; diagnosed asthma excluded, n = 47. [Run it in the simulator](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md)
+> **Ambery_2015_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Moderate-to-severe stable COPD: post-bronchodilator FEV1/FVC below 70% and FEV1 30-70% of predicted by NHANES III normative values; current or former smokers aged 40 years or above with at least a 10 pack-year history; diagnosed asthma excluded, n = 47. [Run it in the simulator](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Ambery_2015_nlmixr2lib](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Ambery CL et al., Population Pharmacokinetics and Pharmac…, Drugs in R&D (2015) | [10.1007/s40268-015-0104-x](https://doi.org/10.1007/s40268-015-0104-x) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Ambery_2015_nlmixr2lib](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Ambery CL et al., Population Pharmacokinetics and Pharmac…, Drugs in R&D (2015) | [10.1007/s40268-015-0104-x](https://doi.org/10.1007/s40268-015-0104-x) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_fev1](drugs/drug_batefenterol/Batefenterol_Ambery2015_nlmixr2lib_fev1.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## ADME sites
@@ -61,7 +61,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 2 matched, 2 returned
+- **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

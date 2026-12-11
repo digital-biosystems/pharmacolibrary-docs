@@ -11,8 +11,7 @@
 <div class="pk-model-meta" hidden drug="Cotadutide" model-id="Cotadutide_Yu2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="cotadutide" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-Yu H, Åstrand M, Cheng J, Nitin K, Hamrén B, Khan AA. Population Pharmacokinetic Modeling of Cotadutide: A Dual Agonist Peptide of Glucagon-Like Peptide and Glucagon Receptors Administered to Participants with Type II Diabetes Mellitus, Chronic Kidney Disease, Obesity and Non-Alcoholic Steatohepatitis. Clinical pharmacokinetics (2024).
-  ·  DOI: [10.1007/s40262-023-01337-0](https://doi.org/10.1007/s40262-023-01337-0)
+not matched (stem Yu_2024)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2024_cotadutide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2024_cotadutide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_NASH = 0, DIS_OBESE = 0, DOSE_COTADUTIDE_MG = None, SEXF = 0, T_DOSECHANGE = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

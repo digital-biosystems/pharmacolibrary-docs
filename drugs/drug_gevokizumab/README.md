@@ -18,7 +18,7 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [Cao_2013_nlmixr2lib](drugs/drug_gevokizumab/Gevokizumab_Cao2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Cao (2013) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [Karakitsios_2024_nlmixr2lib](drugs/drug_gevokizumab/Gevokizumab_Karakitsios2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Karakitsios (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [Karakitsios_2024_nlmixr2lib](drugs/drug_gevokizumab/Gevokizumab_Karakitsios2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Karakitsios E et al., A Meta-Analysis Methodology in Stan to…, Pharmaceutics (2024) | [10.3390/pharmaceutics16091129](https://doi.org/10.3390/pharmaceutics16091129) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states plasma, tight, leaky, lymph</sub> | [↳ nlmixr2lib_mbma](drugs/drug_gevokizumab/Gevokizumab_Karakitsios2024_nlmixr2lib_mbma.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Karakitsios_2019_PAGE_reference](drugs/drug_gevokizumab/Gevokizumab_Karakitsios2019_reference.md) | — | 1-compartment (no model) | 0 | Evangelos Karakitsios et al., A methodology to estimate population ph…, PAGE (2019) | — |
 
@@ -47,7 +47,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 6 matched, 6 returned
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured

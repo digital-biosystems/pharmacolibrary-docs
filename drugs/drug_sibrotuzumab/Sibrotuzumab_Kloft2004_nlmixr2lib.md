@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Sibrotuzumab" model-id="Sibrotuzumab_Kloft2004_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="sibrotuzumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Kloft_2004)
+Kloft C, Graefe EU, Tanswell P, Scott AM, Hofheinz R, Amelsberg A et al. Population pharmacokinetics of sibrotuzumab, a novel therapeutic monoclonal antibody, in cancer patients. Investigational new drugs (2004).
+  ·  DOI: [10.1023/b:drug.0000006173.72210.1c](https://doi.org/10.1023/b:drug.0000006173.72210.1c)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kloft_2004_sibrotuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/ddmore/Kloft_2004_sibrotuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

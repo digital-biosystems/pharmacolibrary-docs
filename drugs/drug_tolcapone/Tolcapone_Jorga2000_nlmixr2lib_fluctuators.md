@@ -66,6 +66,31 @@ Every fixed effect of `Jorga_2000_tolcapone_fluctuators` as the library estimate
 | `lvp` | 12 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Tolcapone_Jorga2000_non_fluctuator_model_s_e_of_the_estimate`](drugs/drug_tolcapone/Tolcapone_Jorga2000_non_fluctuator_model_s_e_of_the_estimate.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 5.141, AUC ratio 19.856).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 5.539 | 1.077 | 5.141 |
+| AUC (mg·h/L) | 123.1 | 6.2 | 19.86 |
+
+<sub>Dose 50 mg, over 33 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.3 l h⁻¹ | 4.8 L/h | 0.0625 | ✗ |
+| V1 | 1.5 l | 16 L | 0.0938 | ✗ |
+| Q | 2.4 l h⁻¹ | 5.2 L/h | 0.4615 | ✗ |
+| V2 | 3.1 l | 12 L | 0.2583 | ✗ |
+| ka | 0.2 h⁻¹ | 1.7 1/h | 0.1176 | ✗ |
+| tlag | 0.02 h | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

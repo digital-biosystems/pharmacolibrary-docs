@@ -58,6 +58,28 @@ Every fixed effect of `Cazaubon_2019_mitotane` as the library estimates it, unde
 | `lvc` | 8900 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Mitotane_Cazaubon2019_reference`](drugs/drug_mitotane/Mitotane_Cazaubon2019_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 100.000, AUC ratio 99.998).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 11.77 | 0.1177 | 100 |
+| AUC (mg·h/L) | 1.82e+04 | 182 | 100 |
+
+<sub>Dose 3000 mg, over 4320 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 70 L·day−1 | 2.91667 L/h | 1 | ✓ |
+| V1 | 8900 L | 8900 L | 1 | ✓ |
+| ka | 24 day−1 | 1 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

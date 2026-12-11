@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Lucitanib" model-id="Lucitanib_Liao2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lucitanib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Liao_2022)
+Liao M, Zhou J, Wride K, Lepley D, Cameron T, Sale M et al. Population Pharmacokinetic Modeling of Lucitanib in Patients with Advanced Cancer. European journal of drug metabolism and pharmacokinetics (2022).
+  ·  DOI: [10.1007/s13318-022-00773-w](https://doi.org/10.1007/s13318-022-00773-w)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Liao_2022_lucitanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Liao_2022_lucitanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_TABLET = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

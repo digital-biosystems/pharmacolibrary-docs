@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Indisulam&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Indisulam_Keizer2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Keizer_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Indisulam_Keizer2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Keizer_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Indisulam
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Keizer_2015_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Adult patients with advanced solid tumours enrolled in a phase I dose-escalation trial of indisulam (E7070) in combination with irinotecan (Ryan et al. 2005); the trial supplying the PK data was sponsored by Eisai., n = 34. [Run it in the simulator](drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md)
+> **Keizer_2015_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adult patients with advanced solid tumours enrolled in a phase I dose-escalation trial of indisulam (E7070) in combination with irinotecan (Ryan et al. 2005); the trial supplying the PK data was sponsored by Eisai., n = 34. [Run it in the simulator](drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Keizer_2015_nlmixr2lib](drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Keizer (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Keizer_2015_nlmixr2lib](drugs/drug_indisulam/Indisulam_Keizer2015_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 | Keizer RJ et al., Incorporation of concentration data bel…, Pharmacology research & per… (2015) | [10.1002/prp2.131](https://doi.org/10.1002/prp2.131) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Zandvliet_2005_PAGE_reference](drugs/drug_indisulam/Indisulam_Zandvliet2005_reference.md) | — | 1-compartment (no model) | 1 | A.S. Zandvliet et al., A physiologically based population phar…, PAGE (2005) | — |
 
 ## Pharmacodynamics (PD)
@@ -85,7 +85,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 39 matched, 35 returned
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured

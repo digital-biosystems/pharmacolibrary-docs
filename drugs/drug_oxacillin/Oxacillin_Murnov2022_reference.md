@@ -5,9 +5,9 @@
 
 # oxacillin — `Oxacillin_Murnov2022_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters in one model only: CL, kel; model values that differ from the nlmixr2lib model's: Cl">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.6, model 0.951).
+> The model does not reproduce the paper's terminal half-life (paper 0.6, model 0.951); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 148, model 245) (+2 more).
 
 <div class="pk-model-meta" hidden drug="oxacillin" model-id="Oxacillin_Murnov2022_reference" status="needs_review" stale="false" population="patients with staphylococcal infections" measured-compound="oxacillin" parameterization="mechanistic" topology="1C"></div>
 
@@ -40,9 +40,41 @@ Murínová I, Švidrnoch M, Gucký T, Hlaváč J, Michálek P, Slanař O et al. 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters in one model only: CL, kel; model values that differ from the nlmixr2lib model's: Cl
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Murinova_2022_oxacillin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Murinova_2022_oxacillin.R) (commit `2a61de6bd8`), imported as [`Oxacillin_Murnov2022_nlmixr2lib`](drugs/drug_oxacillin/Oxacillin_Murnov2022_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.039, AUC ratio 1.648).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 168.1 | 161.8 | 1.039 |
+| AUC (mg·h/L) | 244.6 | 148.5 | 1.648 |
+
+<sub>Dose 2000 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 13.4799 L/h | — | nlmixr2lib only |
+| V1 | 11.2 L | 11.2 L | 1 | ✓ |
+| kel | 0.73 h−1 | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 2.271e-06 | 3.744e-06 | 0.6065 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters in one model only: CL, kel; model values that differ from the nlmixr2lib model's: Cl">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,13 +84,13 @@ Murínová I, Švidrnoch M, Gucký T, Hlaváč J, Michálek P, Slanař O et al. 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.6, model 0.951).**
+**The model does not reproduce the paper's terminal half-life (paper 0.6, model 0.951); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 148, model 245) (+2 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — oxacillin: V 11.2 L, kel 0.73 h−1.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. Extracted — oxacillin: V 11.2 L, kel 0.73 h−1.
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -123,6 +155,7 @@ _All readers agree on the compared fields of this record._
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters in one model only: CL, kel; model values that differ from the nlmixr2lib model's: Cl |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_derived_parameters |  | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
 | T3_output_variable |  | pass | C_central (measured=oxacillin) | central.C |  | output must be the measured/analyte compartment |
@@ -130,6 +163,7 @@ _All readers agree on the compared fields of this record._
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 148.5 | 244.6 | 1.648 | this record's Modelica model vs the nlmixr2lib model of the same paper (Murinova_2022_oxacillin) solved in rxode2, same dose 2000 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_beta | reference | fail | 0.6 | 0.9507 | 1.585 | reported 0.6 h→SI vs simulated h |
 
 <details class="legend">
@@ -152,11 +186,11 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_matlab_simbio.zip" download>Oxacillin_Murnov2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_sbml.zip" download>Oxacillin_Murnov2022_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_cellml.zip" download>Oxacillin_Murnov2022_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_nlmixr2.zip" download>Oxacillin_Murnov2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_nlmixr2.zip" download>Oxacillin_Murnov2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

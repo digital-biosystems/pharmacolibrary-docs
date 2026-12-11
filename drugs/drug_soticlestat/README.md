@@ -20,8 +20,8 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, effect, hc24</sub> | [Yin_2023_nlmixr2lib](drugs/drug_soticlestat/Soticlestat_Yin2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yin (2023) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, hc24</sub> | [Yin_2024_nlmixr2lib](drugs/drug_soticlestat/Soticlestat_Yin2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yin (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, effect, hc24</sub> | [Yin_2023_nlmixr2lib](drugs/drug_soticlestat/Soticlestat_Yin2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yin W et al., Population pharmacokinetics, enzyme occ…, Clinical and translational… (2023) | [10.1111/cts.13517](https://doi.org/10.1111/cts.13517) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, hc24</sub> | [Yin_2024_nlmixr2lib](drugs/drug_soticlestat/Soticlestat_Yin2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yin W et al., Population pharmacokinetics, enzyme occ…, Clinical and translational… (2024) | [10.1111/cts.13722](https://doi.org/10.1111/cts.13722) |
 
 ## ADME sites
 
@@ -48,7 +48,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 19 matched, 19 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

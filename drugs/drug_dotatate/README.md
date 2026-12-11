@@ -20,7 +20,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states pv_tumor_tot, pv_liver_tot, pv_spleen_…</sub> | [Budiansah_2025_nlmixr2lib_pbpk](drugs/drug_dotatate/Dotatate_Budiansah2025_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Budiansah (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states pv_tumor_tot, pv_liver_tot, pv_spleen_…</sub> | [Budiansah_2025_nlmixr2lib_pbpk](drugs/drug_dotatate/Dotatate_Budiansah2025_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Budiansah I et al., Accuracy and precision analyses of sing…, EJNMMI physics (2025) | [10.1186/s40658-025-00726-7](https://doi.org/10.1186/s40658-025-00726-7) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +38,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 13 matched, 9 returned
+- **PubMed hits:** 44 matched, 40 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

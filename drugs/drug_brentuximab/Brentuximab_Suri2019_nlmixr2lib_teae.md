@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Brentuximab" model-id="Brentuximab_Suri2019_nlmixr2lib_teae" status="needs_review" stale="false" population="" measured-compound="brentuximab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Suri_2019)
+Suri A, Mould DR, Song G, Collins GP, Endres CJ, Gomez-Navarro J et al. Population Pharmacokinetic Modeling and Exposure-Response Assessment for the Antibody-Drug Conjugate Brentuximab Vedotin in Hodgkin's Lymphoma in the Phase III ECHELON-1 Study. Clinical pharmacology and therapeutics (2019).
+  ·  DOI: [10.1002/cpt.1530](https://doi.org/10.1002/cpt.1530)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Suri_2019_brentuximab_teae`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Suri_2019_brentuximab_teae.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_BV_MMAE = None, CONMED_GCSF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

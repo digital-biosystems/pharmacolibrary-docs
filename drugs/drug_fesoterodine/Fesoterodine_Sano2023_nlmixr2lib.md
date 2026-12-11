@@ -66,6 +66,36 @@ Every fixed effect of `Sano_2023_fesoterodine` as the library estimates it, unde
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Fesoterodine_Sano2023_reference`](drugs/drug_fesoterodine/Fesoterodine_Sano2023_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.721, AUC ratio 1.688).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.00198 | 0.00115 | 1.721 |
+| AUC (mg·h/L) | 0.02687 | 0.01592 | 1.688 |
+
+<sub>Dose 2 mg, over 37 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 120.416 L/h | — | nlmixr2lib only |
+| V1 | 73.7 L | 136.2 L | 0.5411 | ✗ |
+| ka | 0.0902 h−1 | 0.0897 1/h | 1.006 | ✓ |
+| tlag | 0.279 h | 0.285 h | 0.9789 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
+Values of the two built Modelica models that differ (SI units):
+
+| model parameter | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cl | 1.983e-05 | 3.345e-05 | 0.5929 |
+| Vd | 0.0737 | 0.1362 | 0.5411 |
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
@@ -150,17 +180,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_modelica.zip" download>Fesoterodine_Sano2023_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_fmi.zip" download>Fesoterodine_Sano2023_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_matlab.zip" download>Fesoterodine_Sano2023_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_matlab_simbio.zip" download>Fesoterodine_Sano2023_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_sbml.zip" download>Fesoterodine_Sano2023_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_cellml.zip" download>Fesoterodine_Sano2023_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_nlmixr2.zip" download>Fesoterodine_Sano2023_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_modelica.zip" download>Fesoterodine_Sano2023_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_fmi.zip" download>Fesoterodine_Sano2023_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_matlab.zip" download>Fesoterodine_Sano2023_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_matlab_simbio.zip" download>Fesoterodine_Sano2023_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_sbml.zip" download>Fesoterodine_Sano2023_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_cellml.zip" download>Fesoterodine_Sano2023_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_nlmixr2.zip" download>Fesoterodine_Sano2023_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

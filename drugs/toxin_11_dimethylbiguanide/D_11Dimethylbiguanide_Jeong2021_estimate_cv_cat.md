@@ -31,6 +31,8 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_metformin clm_f_metformin equation_variable_metformin cl_metformin fab_metformin kabs_metformin vss_metformin v_f_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kp1 | Kp | 0.405 |  |
@@ -41,6 +43,8 @@ Jeong YS, Jusko WJ. Meta-Assessment of Metformin Absorption and Disposition Phar
 | ka (h−1) | kabs | 0.402 | h−1 |
 | VSS (L/kg) b | Vss | 1.56 | L/kg |
 | Substituting our average values into the popPK model by Bardin et al, the predicted metformin Vd/F was 498.32 L | V/F | 498.32 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_Jeong2021_estimate_cv_cat/D_11Dimethylbiguanide_Jeong2021_estimate_cv_cat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="soticlestat" model-id="Soticlestat_Yin2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="soticlestat" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Yin_2024)
+Yin W, Facius A, Asgharnejad M, Lahu G, Vakilynejad M. Population pharmacokinetics, enzyme occupancy, and pharmacodynamic modeling of soticlestat in patients with developmental and epileptic encephalopathies. Clinical and translational science (2024).
+  ·  DOI: [10.1111/cts.13722](https://doi.org/10.1111/cts.13722)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yin_2024_soticlestat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yin_2024_soticlestat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AAG = 20, AAG_MISSING = 0, AGE = 40, BMI = 23.6, CONMED_EIAED = 0, CRCL = 162.4, DIS_HEALTHY = 0, DOSE = 300, FORM_TABLET = 0, RACE_CHINESE = 0, RACE_JAPANESE = 0, WT = 65.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

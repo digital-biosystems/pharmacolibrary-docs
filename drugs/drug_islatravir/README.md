@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Islatravir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Islatravir_Kinsale2024_nlmixr2lib_rat&quot;,&quot;label&quot;:&quot;Kinsale_2024_nlmixr2lib_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Islatravir_Kinsale2024_nlmixr2lib_rat&quot;,&quot;label&quot;:&quot;Kinsale_2024_nlmixr2lib_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Islatravir
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Kinsale_2024_nlmixr2lib_rat** — <span class="pk-badge pk-badge--green">Reproduces paper</span> healthy adult female rats, n = 72. [Run it in the simulator](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md?tab=Simulation) · [record](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md)
+> **Kinsale_2024_nlmixr2lib_rat** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy adult female rats, n = 72. [Run it in the simulator](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md?tab=Simulation) · [record](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kinsale_2024_nlmixr2lib_rat](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md) | ▶ model + simulator | 2-compartment, oral | 5 | Kinsale TS et al., Pharmacokinetic Modeling to Guide Precl…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020201](https://doi.org/10.3390/pharmaceutics16020201) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kinsale_2024_nlmixr2lib_rat](drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat.md) | ▶ model + simulator | 2-compartment, oral | 5 | Kinsale TS et al., Pharmacokinetic Modeling to Guide Precl…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020201](https://doi.org/10.3390/pharmaceutics16020201) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ first_order_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_first_order_r2.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ higuchi_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_higuchi_r2.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ ritger_peppas_b_r2](drugs/drug_islatravir/Islatravir_Kinsale2024_ritger_peppas_b_r2.md) | — | 1-compartment (no model) | 0 |  |  |

@@ -44,6 +44,20 @@ Every fixed effect of `Shemesh_2020_atezolizumab_aeg34_auc` as the library estim
 | `logit_ref` | 0.4644 |  | logit; inverse logit 0.6141 |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Atezolizumab_Shemesh2020_ttmb_16_mut_mb`](drugs/drug_atezolizumab/Atezolizumab_Shemesh2020_ttmb_16_mut_mb.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the import kept no rxode2 curve for this nlmixr2lib model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.223 mL/day/kg | — | — | pipeline only |
+| V1 | 6.91 L | — | — | pipeline only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

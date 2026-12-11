@@ -2,17 +2,11 @@
  "dose_source": "paper",
  "model_id": "Alogliptin_Dudkowski2017_final_parameter_estimate",
  "molar_masses": {
-  "central.C": 0.33939159999999996,
-  "peripheral.C": 0.33939159999999996
+  "central.C": 0.33939159999999996
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
- "observable_labels": {
-  "central.C": "central compartment",
-  "peripheral.C": "peripheral compartment"
- },
  "observables": [
-  "central.C",
-  "peripheral.C"
+  "central.C"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [

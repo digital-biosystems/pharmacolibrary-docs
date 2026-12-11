@@ -5,9 +5,9 @@
 
 # belzutifan — `Belzutifan_Marathe2023_geometric_mean`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00136, model 0.00085); x1_cross_check.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00136, model 0.00085); the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 1.2, model 0.85) (+4 more).
 
 <div class="pk-model-meta" hidden drug="belzutifan" model-id="Belzutifan_Marathe2023_geometric_mean" status="needs_review" stale="false" population="patients with VHL disease-associated RCC, CNS hemangioblastomas, and pancreatic neuroendocrine tumors" measured-compound="belzutifan" parameterization="apparent" topology="1C"></div>
 
@@ -50,9 +50,37 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean/Belzutifan_Marathe2023_geometric_mean_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Marathe_2023_belzutifan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Marathe_2023_belzutifan.R) (commit `2a61de6bd8`), imported as [`Belzutifan_Marathe2023_nlmixr2lib`](drugs/drug_belzutifan/Belzutifan_Marathe2023_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.710, AUC ratio 0.783).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.8495 | 1.196 | 0.7104 |
+| AUC (mg·h/L) | 16.47 | 21.05 | 0.7826 |
+
+<sub>Dose 120 mg, over 96 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 7.25 L/h | 5.63 L/h | 1.288 | ✗ |
+| V1 | 129.5 L | 85.4 L | 1.516 | ✗ |
+| Q | — | 5.37 L/h | — | nlmixr2lib only |
+| V2 | — | 30.38 L | — | nlmixr2lib only |
+| ka | 2.51 1/h | 2.4 1/h | 1.046 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.815). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.815). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,9 +90,9 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00136, model 0.00085); x1_cross_check.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00136, model 0.00085); the model does not reproduce the paper's nlmixr2lib agreement cmax (paper 1.2, model 0.85) (+4 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUCt, Cmin and Cmax), so that value has no SI equivalent. Extracted — belzutifan: CL/F 7.25 L/h, V/F 130 L, kabs 2.51 1/h, AUCt 16.7 μg∙h/mL, Cmin 307 ng/mL, Cmax 1.36e+03 ng/mL, tmax 1.42 h, t1/2α 2.6 h, … (+2).
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUCt, Cmin and Cmax), so that value has no SI equivalent. Extracted — belzutifan: CL/F 7.25 L/h, V/F 130 L, kabs 2.51 1/h, AUCt 16.7 μg∙h/mL, Cmin 307 ng/mL, Cmax 1.36e+03 ng/mL, tmax 1.42 h, t1/2α 2.6 h, … (+2).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has belzutifan, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -207,6 +235,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2 |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=belzutifan) | central.C |  | output must be the measured/analyte compartment |
@@ -215,6 +244,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.815 (22 of 27 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.815 | cross-check contradicted by a second reader: verdict disputed; agreement 0.815 (22 of 27 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | fail | 0.001363 | 0.0008495 | 0.6233 | reported 1363.0 ng/mL→SI vs simulated kg/m3 |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 21.05 | 16.47 | 0.7826 | this record's Modelica model vs the nlmixr2lib model of the same paper (Marathe_2023_belzutifan) solved in rxode2, same dose 120 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 1.196 | 0.8495 | 0.7104 | this record's Modelica model vs the nlmixr2lib model of the same paper (Marathe_2023_belzutifan) solved in rxode2, same dose 120 mg; pass within 2%, fail beyond 10% |
 | T1_tmax | reference | pass | 1.42 | 1.656 | 1.166 | reported 1.42 h→SI vs simulated h |
 
 <details class="legend">
@@ -237,11 +268,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean/Belzutifan_Marathe2023_geometric_mean_matlab_simbio.zip" download>Belzutifan_Marathe2023_geometric_mean_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean/Belzutifan_Marathe2023_geometric_mean_sbml.zip" download>Belzutifan_Marathe2023_geometric_mean_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean/Belzutifan_Marathe2023_geometric_mean_cellml.zip" download>Belzutifan_Marathe2023_geometric_mean_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean/Belzutifan_Marathe2023_geometric_mean_nlmixr2.zip" download>Belzutifan_Marathe2023_geometric_mean_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean/Belzutifan_Marathe2023_geometric_mean_nlmixr2.zip" download>Belzutifan_Marathe2023_geometric_mean_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

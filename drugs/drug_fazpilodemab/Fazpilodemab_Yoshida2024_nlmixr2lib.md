@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Fazpilodemab" model-id="Fazpilodemab_Yoshida2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="fazpilodemab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Yoshida_2024)
+Yoshida K, Poon V, Dash A, Kunder R, Chinn L, Kågedal M. Simulation-based evaluation of personalized dosing approaches for anti-FGFR/KLB bispecific antibody fazpilodemab. CPT: pharmacometrics & systems pharmacology (2024).
+  ·  DOI: [10.1002/psp4.13111](https://doi.org/10.1002/psp4.13111)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoshida_2024_fazpilodemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoshida_2024_fazpilodemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, OCC = 0, PREV_AE_SCORE = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

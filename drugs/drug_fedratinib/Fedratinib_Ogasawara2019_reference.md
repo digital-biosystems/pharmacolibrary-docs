@@ -1,11 +1,11 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;fedratinib&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/&quot;},{&quot;label&quot;:&quot;Ogasawara_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fedratinib_Ogasawara2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ogasawara_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Ogasawara2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fedratinib_Wu2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Wu2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fedratinib_Ogasawara2019_reference&quot;,&quot;label&quot;:&quot;Ogasawara_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fedratinib_Ogasawara2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ogasawara_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Ogasawara2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fedratinib_Wu2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wu_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Wu2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fedratinib_Ogasawara2019_reference&quot;,&quot;label&quot;:&quot;Ogasawara_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # fedratinib — `Fedratinib_Ogasawara2019_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--green" title="The nlmixr2lib model of the same paper gives the same curve and parameters">nlmixr2lib agrees</span>
 
 > The covariate scenarios were not simulated; t3_topology_template (+1 more).
 
@@ -51,6 +51,31 @@ Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics o
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Ogasawara_2019_fedratinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogasawara_2019_fedratinib.R) (commit `2a61de6bd8`), imported as [`Fedratinib_Ogasawara2019_nlmixr2lib`](drugs/drug_fedratinib/Fedratinib_Ogasawara2019_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Agrees** — simulations agree (Cmax ratio 1.000, AUC ratio 1.000); 6 shared parameter(s) agree.  
+_Cmax and AUC within 2 % of the nlmixr2lib model's solve, the same template, and every parameter both carry within 5 %. The reviewer counts this as a replication: the record can be "Reproduces"._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.2417 | 0.2417 | 1 |
+| AUC (mg·h/L) | 2.156 | 2.156 | 0.9999 |
+
+<sub>Dose 100 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 13.0 L/h | 13 L/h | 1 | ✓ |
+| V1 | 311 L | 311 L | 1 | ✓ |
+| Q | 45.2 L/h | 45.2 L/h | 1 | ✓ |
+| V2 | 1460 L | 1460 L | 1 | ✓ |
+| ka | 1.57 h−1 | 1.57 1/h | 1 | ✓ |
+| tlag | 0.265 h | 0.265 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -192,12 +217,15 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | pass |  |  |  | 6 of 6 shared parameters agree with the nlmixr2lib model |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=fedratinib) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.647 (11 of 17 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.647 | cross-check contradicted by a second reader: verdict disputed; agreement 0.647 (11 of 17 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
+| T1_nlmixr2lib_agreement_auc | reference | pass | 2.156 | 2.156 | 0.9999 | this record's Modelica model vs the nlmixr2lib model of the same paper (Ogasawara_2019_fedratinib) solved in rxode2, same dose 100 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | pass | 0.2417 | 0.2417 | 1 | this record's Modelica model vs the nlmixr2lib model of the same paper (Ogasawara_2019_fedratinib) solved in rxode2, same dose 100 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -212,17 +240,18 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_modelica.zip" download>Fedratinib_Ogasawara2019_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_fmi.zip" download>Fedratinib_Ogasawara2019_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_matlab.zip" download>Fedratinib_Ogasawara2019_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_matlab_simbio.zip" download>Fedratinib_Ogasawara2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_sbml.zip" download>Fedratinib_Ogasawara2019_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_cellml.zip" download>Fedratinib_Ogasawara2019_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_nlmixr2.zip" download>Fedratinib_Ogasawara2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_modelica.zip" download>Fedratinib_Ogasawara2019_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_fmi.zip" download>Fedratinib_Ogasawara2019_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_matlab.zip" download>Fedratinib_Ogasawara2019_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_matlab_simbio.zip" download>Fedratinib_Ogasawara2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_sbml.zip" download>Fedratinib_Ogasawara2019_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_cellml.zip" download>Fedratinib_Ogasawara2019_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_nlmixr2.zip" download>Fedratinib_Ogasawara2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

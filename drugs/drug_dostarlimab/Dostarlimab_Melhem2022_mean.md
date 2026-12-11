@@ -5,9 +5,9 @@
 
 # dostarlimab — `Dostarlimab_Melhem2022_mean`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 2.89, model 1.89); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 1.13e+03, model 1.28e+03) (+3 more).
 
 <div class="pk-model-meta" hidden drug="dostarlimab" model-id="Dostarlimab_Melhem2022_mean" status="needs_review" stale="false" population="patients with advanced solid tumours" measured-compound="dostarlimab" parameterization="mechanistic" topology="1C"></div>
 
@@ -45,9 +45,36 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Melhem_2022_dostarlimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Melhem_2022_dostarlimab.R) (commit `2a61de6bd8`), imported as [`Dostarlimab_Melhem2022_nlmixr2lib`](drugs/drug_dostarlimab/Dostarlimab_Melhem2022_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.654, AUC ratio 1.134).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 1.887 | 2.886 | 0.6538 |
+| AUC (mg·h/L) | 1276 | 1126 | 1.134 |
+
+<sub>Dose 10 mg, over 2520 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 0.179 L day−1 | 0.00852357 L/h | 0.875 | ✗ |
+| V1 | 5.3 L | 3.46276 L | 1.531 | ✗ |
+| Q | — | 0.0227917 L/h | — | nlmixr2lib only |
+| V2 | — | 2.1 L | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.211). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="nlmixr2lib_parameter_note: parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.211). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +84,9 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**The model does not reproduce the paper's nlmixr2lib agreement cmax (paper 2.89, model 1.89); the model does not reproduce the paper's nlmixr2lib agreement auc (paper 1.13e+03, model 1.28e+03) (+3 more).**
 
-A reported unit could not be converted (Cmin, Cmax and AUC), so that value has no SI equivalent. Extracted — dostarlimab: Cmin 61.6 mg L −1, Cmax 216 mg L −1, AUC 8.38e+04 mg*h L −1, CL 0.179 L day−1, V 5.3 L.
+Simulated as the paper dosed it, the model's nlmixr2lib agreement cmax differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement auc differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's nlmixr2lib agreement note differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmin, Cmax and AUC), so that value has no SI equivalent. Extracted — dostarlimab: Cmin 61.6 mg L −1, Cmax 216 mg L −1, AUC 8.38e+04 mg*h L −1, CL 0.179 L day−1, V 5.3 L.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of auc: this record has 83800.0, the second reading none; it also differs on 14 more fields. That field does not shape the model.
 
@@ -175,6 +202,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | fail |  |  |  | parameters that differ from the nlmixr2lib model by more than 5%: CL, V1; parameters in one model only: Q, V2 |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=dostarlimab) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
@@ -201,6 +229,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T1_cmin_ss | reference | skipped | 0.0451 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_nlmixr2lib_agreement_auc | reference | fail | 1126 | 1276 | 1.134 | this record's Modelica model vs the nlmixr2lib model of the same paper (Melhem_2022_dostarlimab) solved in rxode2, same dose 10 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | fail | 2.886 | 1.887 | 0.6538 | this record's Modelica model vs the nlmixr2lib model of the same paper (Melhem_2022_dostarlimab) solved in rxode2, same dose 10 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_alpha | reference | skipped | 1.51 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_beta | reference | pass | 564 | 492.6 | 0.8733 | reported 23.5 days→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 564 | 492.6 | 0.8733 | reported 23.5 days→SI vs simulated h |
@@ -225,11 +255,11 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_matlab_simbio.zip" download>Dostarlimab_Melhem2022_mean_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_sbml.zip" download>Dostarlimab_Melhem2022_mean_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_cellml.zip" download>Dostarlimab_Melhem2022_mean_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_nlmixr2.zip" download>Dostarlimab_Melhem2022_mean_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_nlmixr2.zip" download>Dostarlimab_Melhem2022_mean_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

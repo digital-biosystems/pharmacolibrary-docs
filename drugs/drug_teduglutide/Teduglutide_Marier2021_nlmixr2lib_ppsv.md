@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A16A&quot;,&quot;href&quot;:&quot;atc/A16A.md&quot;},{&quot;label&quot;:&quot;teduglutide&quot;,&quot;href&quot;:&quot;drugs/drug_teduglutide/&quot;},{&quot;label&quot;:&quot;Marier_2021 \u00b7 nlmixr2lib_ppsv&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Teduglutide_Marier2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Marier_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teduglutide/Teduglutide_Marier2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teduglutide_Marier2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Marier_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teduglutide/Teduglutide_Marier2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Teduglutide_Marier2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Marier_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teduglutide/Teduglutide_Marier2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Teduglutide_Marier2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Marier_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_teduglutide/Teduglutide_Marier2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -46,6 +46,13 @@ Every fixed effect of `Marier_2021_teduglutide_ppsv` as the library estimates it
 | `emax` | -5.76 | L/week | as estimated |  |
 | `let50` | 168 | day | log (shown back-transformed) | yes |
 
+
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Teduglutide_Marier2021_adults_0_05_mg_kg`](drugs/drug_teduglutide/Teduglutide_Marier2021_adults_0_05_mg_kg.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the import kept no rxode2 curve for this nlmixr2lib model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

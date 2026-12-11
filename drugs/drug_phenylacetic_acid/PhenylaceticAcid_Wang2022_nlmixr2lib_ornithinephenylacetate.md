@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Phenylacetic acid" model-id="PhenylaceticAcid_Wang2022_nlmixr2lib_ornithinephenylacetate" status="needs_review" stale="false" population="" measured-compound="phenylacetic acid" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Wang_2022)
+Wang X, Vilchez RA. Population Pharmacokinetic Analysis to Assist Dose Selection of the L-Ornithine Salt of Phenylacetic Acid. Clinical pharmacokinetics (2022).
+  ·  DOI: [10.1007/s40262-021-01075-1](https://doi.org/10.1007/s40262-021-01075-1)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2022_ornithinePhenylacetate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2022_ornithinePhenylacetate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90, HEPIMP_MOD = 0, HEPIMP_SEV = 0, SEXF = 0, WT = 83, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

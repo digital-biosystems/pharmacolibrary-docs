@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Ombitasvir&quot;,&quot;href&quot;:&quot;drugs/drug_ombitasvir/&quot;},{&quot;label&quot;:&quot;Mensing_2017 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ombitasvir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ombitasvir_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Ombitasvir — `Ombitasvir_Mensing2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Ombitasvir" model-id="Ombitasvir_Mensing2017_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="ombitasvir" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Ombitasvir" model-id="Ombitasvir_Mensing2017_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="ombitasvir" parameterization="apparent" topology="1C"></div>
 
 ## Citation
-not matched (stem Mensing_2017)
+Mensing S, Eckert D, Sharma S, Polepally AR, Khatri A, Podsadecki TJ et al. Population pharmacokinetics of paritaprevir, ombitasvir, dasabuvir, ritonavir and ribavirin in hepatitis C virus genotype 1 infection: analysis of six phase III trials. British journal of clinical pharmacology (2017).
+  ·  DOI: [10.1111/bcp.13138](https://doi.org/10.1111/bcp.13138)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mensing_2017_ombitasvir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mensing_2017_ombitasvir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -53,7 +54,7 @@ Every fixed effect of `Mensing_2017_ombitasvir` as the library estimates it, und
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -134,17 +135,18 @@ Every fixed effect of `Mensing_2017_ombitasvir` as the library estimates it, und
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_modelica.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_fmi.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_matlab.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_matlab_simbio.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_sbml.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_cellml.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_nlmixr2.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_modelica.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_fmi.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_matlab.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_matlab_simbio.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_sbml.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_cellml.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib/Ombitasvir_Mensing2017_nlmixr2lib_nlmixr2.zip" download>Ombitasvir_Mensing2017_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -173,6 +175,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Mensing S, Eckert D, Sharma S, Polepally AR, Khatri A, Podsadecki TJ et al. Population pharmacokinetics of paritaprevir, ombitasvir, dasabuvir, ritonavir and ribavirin in hepatitis C virus genotype 1 infection: analysis of six phase III trials. British journal of clinical pharmacology (2017). [doi:10.1111/bcp.13138](https://doi.org/10.1111/bcp.13138)
+
 **This record:** Pharmacolibrary, model `Ombitasvir_Mensing2017_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib>
 
 ```bibtex
@@ -180,6 +184,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Ombitasvir_Mensing2017_nlmixr2lib}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_ombitasvir/Ombitasvir_Mensing2017_nlmixr2lib},
+  note   = {Parameters from doi:10.1111/bcp.13138},
 }
 ```
 

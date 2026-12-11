@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Lysergic acid diethylamide&quot;,&quot;href&quot;:&quot;drugs/drug_lysergic_acid_diethylamide/&quot;},{&quot;label&quot;:&quot;Holze_2021 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;LysergicAcidDiethylamide_Dolder2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dolder_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lysergic_acid_diethylamide/LysergicAcidDiethylamide_Dolder2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;LysergicAcidDiethylamide_Dolder2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dolder_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lysergic_acid_diethylamide/LysergicAcidDiethylamide_Dolder2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Lysergic acid diethylamide" model-id="LysergicAcidDiethylamide_Holze2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lysergic acid diethylamide" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Holze_2021)
+Holze F, Liechti ME, Hutten NRPW, Mason NL, Dolder PC, Theunissen EL et al. Pharmacokinetics and Pharmacodynamics of Lysergic Acid Diethylamide Microdoses in Healthy Participants. Clinical pharmacology and therapeutics (2021).
+  ·  DOI: [10.1002/cpt.2057](https://doi.org/10.1002/cpt.2057)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Holze_2021_lysergide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Holze_2021_lysergide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_LYSERGIDE_UG = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

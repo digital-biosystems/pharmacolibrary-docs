@@ -28,7 +28,7 @@
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Claret_2014_nlmixr2lib_os_nonevaluable](drugs/drug_motesanib/Motesanib_Claret2014_nlmixr2lib_os_nonevaluable.md) | — | nonlinear / manual (no model) | 0 | Claret (2014) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states tumor_size</sub> | [↳ nlmixr2lib_tumorsize_os](drugs/drug_motesanib/Motesanib_Claret2014_nlmixr2lib_tumorsize_os.md) | — | nonlinear / manual (no model) | 0 |  |  |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_m4</sub> | [Gosselin_2015_nlmixr2lib](drugs/drug_motesanib/Motesanib_Gosselin2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Gosselin (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_m4</sub> | [Gosselin_2015_nlmixr2lib](drugs/drug_motesanib/Motesanib_Gosselin2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Gosselin NH et al., Population pharmacokinetic modeling of…, Clinical pharmacology in dr… (2015) | [10.1002/cpdd.196](https://doi.org/10.1002/cpdd.196) |
 
 ## ADME sites
 
@@ -55,7 +55,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 24 matched, 24 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

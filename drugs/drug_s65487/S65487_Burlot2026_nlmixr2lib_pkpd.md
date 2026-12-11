@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="S65487" model-id="S65487_Burlot2026_nlmixr2lib_pkpd" status="needs_review" stale="false" population="" measured-compound="s65487" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Burlot_2026)
+Burlot C, Riglet F, Romagnoli M, Leconte A, Delmas A, Schmitt A et al. PK and PK/PD Modeling of Bcl2 Inhibitor S65487 in Patients With AML and Investigation of Nonlinearity With Microdosing. CPT: pharmacometrics & systems pharmacology (2026).
+  ·  DOI: [10.1002/psp4.70288](https://doi.org/10.1002/psp4.70288)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Burlot_2026_S65487_pkpd`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Burlot_2026_S65487_pkpd.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_S65487_003 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

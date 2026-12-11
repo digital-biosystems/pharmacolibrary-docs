@@ -4,9 +4,9 @@
 
 # Cipepofol — `Cipepofol_Wang2026_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Cipepofol" model-id="Cipepofol_Wang2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="cipepofol" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="Cipepofol" model-id="Cipepofol_Wang2026_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="cipepofol" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 not matched (stem Wang_2026)
@@ -61,7 +61,7 @@ Every fixed effect of `Wang_2026_ciprofol` as the library estimates it, under th
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

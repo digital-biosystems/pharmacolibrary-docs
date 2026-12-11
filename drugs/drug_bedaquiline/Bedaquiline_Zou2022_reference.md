@@ -5,7 +5,7 @@
 
 # bedaquiline — `Bedaquiline_Zou2022_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="The nlmixr2lib model of the same paper gives the same curve and parameters">nlmixr2lib agrees</span>
 
 > The model does not reproduce the paper's peak concentration (Cmax).
 
@@ -40,6 +40,28 @@ Zou J, Chen S, Rao W, Fu L, Zhang J, Liao Y et al. Population Pharmacokinetic Mo
 | Vc/F (L) | V/F | 227 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference/Bedaquiline_Zou2022_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Zou_2022_bedaquiline`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zou_2022_bedaquiline.R) (commit `2a61de6bd8`), imported as [`Bedaquiline_Zou2022_nlmixr2lib`](drugs/drug_bedaquiline/Bedaquiline_Zou2022_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Agrees** — simulations agree (Cmax ratio 1.000, AUC ratio 1.000); 3 shared parameter(s) agree.  
+_Cmax and AUC within 2 % of the nlmixr2lib model's solve, the same template, and every parameter both carry within 5 %. The reviewer counts this as a replication: the record can be "Reproduces"._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.3275 | 0.3275 | 1 |
+| AUC (mg·h/L) | 18.51 | 18.52 | 0.9998 |
+
+<sub>Dose 86 mg, over 192 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 4.54 L/h | 4.54 L/h | 1 | ✓ |
+| V1 | 227 L | 227 L | 1 | ✓ |
+| ka | 0.447 h−1 | 0.447 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -141,6 +163,7 @@ _All readers agree on the compared fields of this record._
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | pass |  |  |  | 3 of 3 shared parameters agree with the nlmixr2lib model |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=bedaquiline) | central.C |  | output must be the measured/analyte compartment |
@@ -157,6 +180,8 @@ _All readers agree on the compared fields of this record._
 | T1_cmax | reference | skipped |  | 0.0003275 |  | the transcribed record carries no number for this value |
 | T1_cmin_ss | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_nlmixr2lib_agreement_auc | reference | pass | 18.52 | 18.51 | 0.9998 | this record's Modelica model vs the nlmixr2lib model of the same paper (Zou_2022_bedaquiline) solved in rxode2, same dose 86 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | pass | 0.3275 | 0.3275 | 1 | this record's Modelica model vs the nlmixr2lib model of the same paper (Zou_2022_bedaquiline) solved in rxode2, same dose 86 mg; pass within 2%, fail beyond 10% |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -178,11 +203,11 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference/Bedaquiline_Zou2022_reference_matlab_simbio.zip" download>Bedaquiline_Zou2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference/Bedaquiline_Zou2022_reference_sbml.zip" download>Bedaquiline_Zou2022_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference/Bedaquiline_Zou2022_reference_cellml.zip" download>Bedaquiline_Zou2022_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference/Bedaquiline_Zou2022_reference_nlmixr2.zip" download>Bedaquiline_Zou2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference/Bedaquiline_Zou2022_reference_nlmixr2.zip" download>Bedaquiline_Zou2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

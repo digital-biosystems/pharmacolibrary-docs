@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Lysergic acid diethylamide&quot;,&quot;href&quot;:&quot;drugs/drug_lysergic_acid_diethylamide/&quot;},{&quot;label&quot;:&quot;Dolder_2017 \u00b7 nlmixr2lib_dbp&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;LysergicAcidDiethylamide_Dolder2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dolder_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lysergic_acid_diethylamide/LysergicAcidDiethylamide_Dolder2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;LysergicAcidDiethylamide_Dolder2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dolder_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lysergic_acid_diethylamide/LysergicAcidDiethylamide_Dolder2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Lysergic acid diethylamide" model-id="LysergicAcidDiethylamide_Dolder2017_nlmixr2lib_dbp" status="needs_review" stale="false" population="" measured-compound="lysergic acid diethylamide" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Dolder_2017)
+Dolder PC, Schmid Y, Steuer AE, Kraemer T, Rentsch KM, Hammann F et al. Pharmacokinetics and Pharmacodynamics of Lysergic Acid Diethylamide in Healthy Subjects. Clinical pharmacokinetics (2017).
+  ·  DOI: [10.1007/s40262-017-0513-9](https://doi.org/10.1007/s40262-017-0513-9)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dolder_2017_lysergide_dbp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dolder_2017_lysergide_dbp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_HIGH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

@@ -1,17 +1,16 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Brepocitinib&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/&quot;},{&quot;label&quot;:&quot;Maleki_2024 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brepocitinib_Hughes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hughes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Hughes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brepocitinib_Maleki2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Maleki_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brepocitinib_Hughes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hughes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Hughes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brepocitinib_Maleki2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Maleki_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Brepocitinib — `Brepocitinib_Maleki2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Brepocitinib" model-id="Brepocitinib_Maleki2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="brepocitinib" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Brepocitinib" model-id="Brepocitinib_Maleki2024_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="brepocitinib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
-Maleki F, Clark E, Banfield C, Byon W, Nicholas T. Population pharmacokinetic modeling of oral brepocitinib in healthy volunteers and patients with immuno-inflammatory diseases. CPT: pharmacometrics & systems pharmacology (2024).
-  ·  DOI: [10.1002/psp4.13100](https://doi.org/10.1002/psp4.13100)
+not matched (stem Maleki_2024)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Maleki_2024_brepocitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Maleki_2024_brepocitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AST = 22, DIS_HEALTHY = 0, DIS_UC = 0, DOSE_HIGH = 0, FORM_TABLET = 0, RACE_ASIAN = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -80,7 +79,7 @@ Every fixed effect of `Maleki_2024_brepocitinib` as the library estimates it, un
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -167,17 +166,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_modelica.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_fmi.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_matlab.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_matlab_simbio.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_sbml.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_cellml.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_nlmixr2.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_modelica.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_fmi.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_matlab.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_matlab_simbio.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_sbml.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_cellml.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_nlmixr2.zip" download>Brepocitinib_Maleki2024_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -209,8 +209,6 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
-**Source paper** (the parameters are its): Maleki F, Clark E, Banfield C, Byon W, Nicholas T. Population pharmacokinetic modeling of oral brepocitinib in healthy volunteers and patients with immuno-inflammatory diseases. CPT: pharmacometrics & systems pharmacology (2024). [doi:10.1002/psp4.13100](https://doi.org/10.1002/psp4.13100)
-
 **This record:** Pharmacolibrary, model `Brepocitinib_Maleki2024_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib>
 
 ```bibtex
@@ -218,7 +216,6 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Brepocitinib_Maleki2024_nlmixr2lib}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib},
-  note   = {Parameters from doi:10.1002/psp4.13100},
 }
 ```
 

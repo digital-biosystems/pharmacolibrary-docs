@@ -30,7 +30,7 @@ Brensocatib was approved by the US FDA on August 12, 2025, for use in adults and
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3</sub> | [Usansky_2026_nlmixr2lib](drugs/drug_brensocatib/Brensocatib_Usansky2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Usansky (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3</sub> | [Usansky_2026_nlmixr2lib](drugs/drug_brensocatib/Brensocatib_Usansky2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Usansky H et al., Population Pharmacokinetic Analysis of…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70340](https://doi.org/10.1002/psp4.70340) |
 
 ## ADME sites
 
@@ -69,7 +69,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 6 matched, 6 returned
+- **PubMed hits:** 9 matched, 9 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

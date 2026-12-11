@@ -1,7 +1,7 @@
 <div class="pk-crumbs" data-crumbs='[{"label":"Curator queue","href":"review/README.md"},{"label":"Refused by engineer"}]'></div>
 
 
-## Refused by engineer (1735) · rows 1–1200 of 1735
+## Refused by engineer (1739) · rows 1–1200 of 1739
 
 The engineer built the model and refused to ship it: core or peripheral parameters would come from library defaults, or a rate, volume, fraction or delay is negative. The extraction needs correcting before the record can be modelled.
 
@@ -239,6 +239,8 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Storelli_2024 · initial_value_hvs](/drugs/toxin_atorvastatin/Atorvastatin_Storelli2024_initial_value_hvs.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [avelumab](/drugs/drug_avelumab/) | [Vugmeyster_2022 · reference](/drugs/drug_avelumab/Avelumab_Vugmeyster2022_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
 | [Avibactam](/drugs/drug_avibactam/) | [SanzCodina_2023_PAGE · reference](/drugs/drug_avibactam/Avibactam_SanzCodina2023_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [Avibactam](/drugs/drug_avibactam/) | [Xie_2025 · base_model_run_1_estimate](/drugs/drug_avibactam/Avibactam_Xie2025_base_model_run_1_estimate.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | disputed |
+| [Avibactam](/drugs/drug_avibactam/) | [Xie_2025 · estimate](/drugs/drug_avibactam/Avibactam_Xie2025_estimate.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s) | disputed |
 | [azathioprine](/drugs/drug_azathioprine/) | [el-Yazigi_1993 · reference](/drugs/drug_azathioprine/Azathioprine_elYazigi1993_reference.md) | the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); core parameter(s) left to base-class default: Cl | disputed |
 | [Azelaic Acid](/drugs/toxin_azelaic_acid/) | [Bertuzzi_1991 · reference](/drugs/toxin_azelaic_acid/AzelaicAcid_Bertuzzi1991_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
 | [azithromycin](/drugs/drug_azithromycin/) | [Methaneethorn_2025 · reference](/drugs/drug_azithromycin/Azithromycin_Methaneethorn2025_reference.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
@@ -315,6 +317,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [cefotaxime](/drugs/drug_cefotaxime/) | [Shang_2022 · reference](/drugs/drug_cefotaxime/Cefotaxime_Shang2022_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [cefoxitin](/drugs/drug_cefoxitin/) | [A_2011_PAGE · reference](/drugs/drug_cefoxitin/Cefoxitin_A2011_reference.md) | core parameter(s) left to base-class default: Cl | partial |
 | [ceftazidime](/drugs/drug_ceftazidime/) | [SanzCodina_2023_PAGE · reference](/drugs/drug_ceftazidime/Ceftazidime_SanzCodina2023_reference.md) | peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp | disputed |
+| [Ceftolozane](/drugs/drug_ceftolozane/) | [Butragueño-Laiseca_2020 · non_hemodialyzed_hemodialyzed](/drugs/drug_ceftolozane/Ceftolozane_ButragueoLaiseca2020_non_hemodialyzed_hemodialyz.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Alasmari_2023 · input_value](/drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_input_value.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Alasmari_2023 · reported_value](/drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_reported_value.md) | core parameter(s) left to base-class default: Cl | partial |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Nel_2026 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Nel2026_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
@@ -327,6 +330,7 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Cetirizine](/drugs/toxin_cetirizine/) | [Melander_2025 · reference](/drugs/toxin_cetirizine/Cetirizine_Melander2025_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Cetirizine](/drugs/toxin_cetirizine/) | [Tillement_2003 · reference](/drugs/toxin_cetirizine/Cetirizine_Tillement2003_reference.md) | core parameter(s) left to base-class default: Cl | disputed |
 | [Chloramphenicol](/drugs/toxin_chloramphenicol/) | [Song_2010 · reference](/drugs/toxin_chloramphenicol/Chloramphenicol_Song2010_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [Chloramphenicol succinate](/drugs/drug_chloramphenicol_succinate/) | [Brown_1984 · reference](/drugs/drug_chloramphenicol_succinate/ChloramphenicolSuccinate_Brown1984_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [Chlordecone](/drugs/toxin_chlordecone/) | [Fourcot_2020 · creole_mean_se](/drugs/toxin_chlordecone/Chlordecone_Fourcot2020_creole_mean_se.md) | core parameter(s) left to base-class default: Vd | partial |
 | [Chlordecone](/drugs/toxin_chlordecone/) | [Fourcot_2020 · large_white_mean_se](/drugs/toxin_chlordecone/Chlordecone_Fourcot2020_large_white_mean_se.md) | core parameter(s) left to base-class default: Vd | partial |
 | [Chlordecone](/drugs/toxin_chlordecone/) | [Fourcot_2021 · reference](/drugs/toxin_chlordecone/Chlordecone_Fourcot2021_reference.md) | core parameter(s) left to base-class default: Tb[1] | partial |
@@ -1203,9 +1207,5 @@ The engineer built the model and refused to ship it: core or peripheral paramete
 | [Ochratoxin A](/drugs/toxin_ochratoxin_a/) | [Zhu_2024 · value_of_ota](/drugs/toxin_ochratoxin_a/OchratoxinA_Zhu2024_value_of_ota.md) | core parameter(s) left to base-class default: Cl, Vd | partial |
 | [olanzapine](/drugs/drug_olanzapine/) | [HernándezMitre_2024_PAGE · reference](/drugs/drug_olanzapine/Olanzapine_HernndezMitre2024PAGE_reference.md) | the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s) | disputed |
 | [Olanzapine](/drugs/toxin_olanzapine/) | [Li_2018 · reference](/drugs/toxin_olanzapine/Olanzapine_Li2018_reference.md) | core parameter(s) left to base-class default: Vd | unchecked |
-| [Olanzapine](/drugs/toxin_olanzapine/) | [Sun_2020 · reference](/drugs/toxin_olanzapine/Olanzapine_Sun2020_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
-| [Olmesartan](/drugs/drug_olmesartan/) | [Kodati_2017 · reference](/drugs/drug_olmesartan/Olmesartan_Kodati2017_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
-| [Olmesartan](/drugs/drug_olmesartan/) | [Son_2014_PAGE · reference](/drugs/drug_olmesartan/Olmesartan_Son2014_reference.md) | core parameter(s) left to base-class default: Vd | partial |
-| [olmesartan medoxomil](/drugs/drug_olmesartan_medoxomil/) | [Kodati_2017 · reference](/drugs/drug_olmesartan_medoxomil/OlmesartanMedoxomil_Kodati2017_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 
 <p class="pnote">Continued on <a href="#/review/refused-2">refused-2</a></p>

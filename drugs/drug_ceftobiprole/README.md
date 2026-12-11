@@ -26,7 +26,7 @@ Ceftobiprole is a fifth-generation cephalosporin antibiotic used to treat hospit
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="no"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Cojutti_2023_nlmixr2lib](drugs/drug_ceftobiprole/Ceftobiprole_Cojutti2023_nlmixr2lib.md) | — | 3-compartment (no model) | 6 | Cojutti PG et al., Population Pharmacokinetic and Pharmaco…, Microorganisms (2023) | [10.3390/microorganisms11122964](https://doi.org/10.3390/microorganisms11122964) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="no"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Cojutti_2023_nlmixr2lib](drugs/drug_ceftobiprole/Ceftobiprole_Cojutti2023_nlmixr2lib.md) | — | 3-compartment (no model) | 6 | Cojutti PG et al., Population Pharmacokinetic and Pharmaco…, Microorganisms (2023) | [10.3390/microorganisms11122964](https://doi.org/10.3390/microorganisms11122964) |
 
 ## Pharmacodynamics (PD)
 

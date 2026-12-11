@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Thrombomodulin Alfa&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mouksassi_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mouksassi_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Thrombomodulin Alfa
 
@@ -18,7 +18,7 @@
 
 ## Start here
 
-> **Mouksassi_2015_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled: 24 normal healthy volunteers (Phase I single-dose study) and 368 adults with sepsis and suspected disseminated intravascular coagulation (Phase IIb randomized, double-blind, placebo-controlled study; the 368 are the ART-123-treated subset with plasma samples out of 750 randomized). Patients, n = 392. [Run it in the simulator](drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md)
+> **Mouksassi_2015_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Pooled: 24 normal healthy volunteers (Phase I single-dose study) and 368 adults with sepsis and suspected disseminated intravascular coagulation (Phase IIb randomized, double-blind, placebo-controlled study; the 368 are the ART-123-treated subset with plasma samples out of 750 randomized). Patients, n = 392. [Run it in the simulator](drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Mouksassi_2015_nlmixr2lib](drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Mouksassi (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Mouksassi_2015_nlmixr2lib](drugs/drug_thrombomodulin_alfa/ThrombomodulinAlfa_Mouksassi2015_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Mouksassi MS et al., Population pharmacokinetic analysis of…, Clinical pharmacology in dr… (2015) | [10.1002/cpdd.163](https://doi.org/10.1002/cpdd.163) |
 
 ## ADME sites
 
@@ -54,7 +54,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 8 matched, 8 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

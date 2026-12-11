@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D05A&quot;,&quot;href&quot;:&quot;atc/D05A.md&quot;},{&quot;label&quot;:&quot;methoxsalen&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/&quot;},{&quot;label&quot;:&quot;Billard_1995 \u00b7 nlmixr2lib_blood&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methoxsalen_Billard1995_nlmixr2lib_blood&quot;,&quot;label&quot;:&quot;Billard_1995_nlmixr2lib_blood&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methoxsalen_Billard1995_nlmixr2lib_plasma&quot;,&quot;label&quot;:&quot;Billard_1995_nlmixr2lib_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_plasma.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methoxsalen_Billard1995_nlmixr2lib_blood&quot;,&quot;label&quot;:&quot;Billard_1995_nlmixr2lib_blood&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methoxsalen_Billard1995_nlmixr2lib_plasma&quot;,&quot;label&quot;:&quot;Billard_1995_nlmixr2lib_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_plasma.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # methoxsalen — `Methoxsalen_Billard1995_nlmixr2lib_blood`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="methoxsalen" model-id="Methoxsalen_Billard1995_nlmixr2lib_blood" status="accepted_with_caveats" stale="false" population="" measured-compound="methoxsalen" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="methoxsalen" model-id="Methoxsalen_Billard1995_nlmixr2lib_blood" status="simulated" stale="false" population="" measured-compound="methoxsalen" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 not matched (stem Billard_1995)
@@ -69,7 +69,7 @@ Every fixed effect of `Billard_1995_methoxsalen_blood` as the library estimates 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -154,17 +154,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_modelica.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_fmi.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_3C.fmu" download>PK_3C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_matlab.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_matlab_simbio.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_sbml.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_cellml.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_nlmixr2.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_modelica.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_fmi.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_3C.fmu" download>PK_3C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_matlab.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_matlab_simbio.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_sbml.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_cellml.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_methoxsalen/Methoxsalen_Billard1995_nlmixr2lib_blood/Methoxsalen_Billard1995_nlmixr2lib_blood_nlmixr2.zip" download>Methoxsalen_Billard1995_nlmixr2lib_blood_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

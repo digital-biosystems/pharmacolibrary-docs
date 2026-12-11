@@ -65,6 +65,28 @@ Every fixed effect of `Ruehs_2021_vericiguat` as the library estimates it, under
 | `lvc` | 34.3 | L | log (shown back-transformed) |  |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Vericiguat_Ruehs2021_reference`](drugs/drug_vericiguat/Vericiguat_Ruehs2021_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 1.744, AUC ratio 0.877).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.02946 | 0.01689 | 1.744 |
+| AUC (mg·h/L) | 0.9435 | 1.076 | 0.8766 |
+
+<sub>Dose 1.25 mg, over 120 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 1.3 L/h | 1.19522 L/h | 1.088 | ✗ |
+| V1 | 38.9 L | 34.3 L | 1.134 | ✗ |
+| ka | 1.5 1/h | 0.0482734 1/h | 31.07 | ✗ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

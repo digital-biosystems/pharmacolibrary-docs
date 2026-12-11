@@ -59,6 +59,22 @@ Every fixed effect of `Muntau_2017_sapropterin` as the library estimates it, und
 | `lvc` | 3870 | L | log (shown back-transformed) |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Sapropterin_Muntau2017_reference`](drugs/drug_sapropterin/Sapropterin_Muntau2017_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 2789 L/h | 10.76 L/h | 259.2 | ✗ |
+| V1 | 3870 L | 14.9789 L | 258.4 | ✗ |
+| ka | 0.234 1/h | 0.234 1/h | 1 | ✓ |
+| tlag | 0.342 h | 0.342 h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

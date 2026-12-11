@@ -62,6 +62,23 @@ Every fixed effect of `Suleiman_2018_risankizumab` as the library estimates it, 
 | `lvp` | 3.43 | L | log (shown back-transformed) |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Risankizumab_Suleiman2019v2_reference`](drugs/drug_risankizumab/Risankizumab_Suleiman2019v2_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Not comparable** — the pipeline's record has no simulated Modelica model.  
+_No comparison of the curves: the pipeline's record has no simulated model, the import kept no rxode2 curve, the routes or the typical subjects' body weights differ, or the paper's DOI does not match._
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | — | 0.0125 L/h | — | nlmixr2lib only |
+| V1 | 5.66 L | 5.66 L | 1 | ✓ |
+| Q | 0.33 L/day | 0.01375 L/h | 1 | ✓ |
+| V2 | 3.43 L | 3.43 L | 1 | ✓ |
+| ka | 0.18 day-1 | 0.0075 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>

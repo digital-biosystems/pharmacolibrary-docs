@@ -4,12 +4,13 @@
 
 # Taranabant — `Taranabant_Li2010_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Taranabant" model-id="Taranabant_Li2010_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="taranabant" parameterization="apparent" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="Taranabant" model-id="Taranabant_Li2010_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="taranabant" parameterization="apparent" topology="3C"></div>
 
 ## Citation
-not matched (stem Li_2010)
+Li XS, Nielsen J, Cirincione B, Li H, Addy C, Wagner J et al. Development of a population pharmacokinetic model for taranabant, a cannibinoid-1 receptor inverse agonist. The AAPS journal (2010).
+  ·  DOI: [10.1208/s12248-010-9212-2](https://doi.org/10.1208/s12248-010-9212-2)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2010_taranabant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2010_taranabant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 39, BMI = 31.5, CRCL = 80.6, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -70,7 +71,7 @@ Every fixed effect of `Li_2010_taranabant` as the library estimates it, under th
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

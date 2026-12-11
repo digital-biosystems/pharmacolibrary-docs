@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Apricoxib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Apricoxib_Kastrissios2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kastrissios_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Apricoxib_Kastrissios2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kastrissios_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Apricoxib
 
@@ -25,7 +25,7 @@
 
 ## Start here
 
-> **Kastrissios_2006_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> healthy adult volunteers, n = 104. [Run it in the simulator](drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md)
+> **Kastrissios_2006_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy adult volunteers, n = 104. [Run it in the simulator](drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kastrissios_2006_nlmixr2lib](drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Kastrissios (2006) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Kastrissios_2006_nlmixr2lib](drugs/drug_apricoxib/Apricoxib_Kastrissios2006_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Kastrissios (2006) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cumhaz</sub> | [Rohatagi_2008_nlmixr2lib](drugs/drug_apricoxib/Apricoxib_Rohatagi2008_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Rohatagi (2008) | — |
 
 ## ADME sites

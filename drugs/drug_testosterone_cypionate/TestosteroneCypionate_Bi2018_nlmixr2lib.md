@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Testosterone cypionate" model-id="TestosteroneCypionate_Bi2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="testosterone cypionate" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Bi_2018)
+Bi Y, Perry PJ, Ellerby M, Murry DJ. Population Pharmacokinetic/Pharmacodynamic Modeling of Depot Testosterone Cypionate in Healthy Male Subjects. CPT: pharmacometrics & systems pharmacology (2018).
+  ·  DOI: [10.1002/psp4.12287](https://doi.org/10.1002/psp4.12287)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bi_2018_testosteroneCypionate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bi_2018_testosteroneCypionate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, ALB_BASE = None, T4 = 7.4, WT = 82.2, WT_BASE = 85, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

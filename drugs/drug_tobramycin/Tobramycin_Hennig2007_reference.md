@@ -1,46 +1,37 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01G&quot;,&quot;href&quot;:&quot;atc/J01G.md&quot;},{&quot;label&quot;:&quot;tobramycin&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/&quot;},{&quot;label&quot;:&quot;Hennig_2007_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tobramycin_Conil2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Conil_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Conil2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_DeHoog2000_reference&quot;,&quot;label&quot;:&quot;DeHoog_2000_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_DeHoog2000_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Downes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Downes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Downes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Hennig2012_reference&quot;,&quot;label&quot;:&quot;Hennig_2012_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Hennig2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Mateu1994_reference&quot;,&quot;label&quot;:&quot;Mateu_1994_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Mateu1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Smit2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Smit_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Smit2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Standing2008_reference&quot;,&quot;label&quot;:&quot;Standing_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Standing2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Ting2014_nlmixr2lib_inhaled&quot;,&quot;label&quot;:&quot;Ting_2014_nlmixr2lib_inhaled&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Ting2014_nlmixr2lib_inhaled.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Malehorn2026_reference&quot;,&quot;label&quot;:&quot;Malehorn_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tobramycin_Conil2010_nlmixr2lib&quot;,&quot;label&quot;:&quot;Conil_2010_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Conil2010_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_DeHoog2000_reference&quot;,&quot;label&quot;:&quot;DeHoog_2000_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_DeHoog2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Downes2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Downes_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Downes2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Hennig2012_reference&quot;,&quot;label&quot;:&quot;Hennig_2012_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Hennig2012_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Mateu1994_reference&quot;,&quot;label&quot;:&quot;Mateu_1994_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Mateu1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Smit2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Smit_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Smit2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Standing2008_reference&quot;,&quot;label&quot;:&quot;Standing_2008_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Standing2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Ting2014_nlmixr2lib_inhaled&quot;,&quot;label&quot;:&quot;Ting_2014_nlmixr2lib_inhaled&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Ting2014_nlmixr2lib_inhaled.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tobramycin_Malehorn2026_reference&quot;,&quot;label&quot;:&quot;Malehorn_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # tobramycin — `Tobramycin_Hennig2007_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
 
-> Only volume was extracted — no clearance.
+> This record was reviewed on 2026-12-08 08:35 UTC (Needs review), but the paper was screened again on 2026-12-08 06:32 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. Only volume was extracted — no clearance.
 
-<div class="pk-model-meta" hidden drug="tobramycin" model-id="Tobramycin_Hennig2007_reference" status="needs_review" stale="false" population="paediatric cystic fibrosis patients" measured-compound="tobramycin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="tobramycin" model-id="Tobramycin_Hennig2007_reference" status="needs_review" stale="true" population="paediatric cystic fibrosis patients" measured-compound="" parameterization="" topology=""></div>
 
 ## Citation
 S. Hennig, R. Norris, C. M. J. Kirkpatrick. Tobramycin in paediatric CF patients – TCI or “One dose fits all”. PAGE 16 (2007) (2007).
 
 ## Population and dosing
 
-**Population:** paediatric cystic fibrosis patients · condition cystic fibrosis · age group mixed · n = 35.
+**Population:** paediatric cystic fibrosis patients.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Structure:** —; no model was built for this record.  
+**Parameters:** 0 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_tobramycin q_tobramycin v2_tobramycin"></div>
-
-| label | parameter | value | unit |
-|---|---|---|---|
-| volume of central compartment (Vc) | V1 | 18.7 | L/70 kg |
-| inter-compartmental clearance | Q | 0.393 | L/h |
-| volume of peripheral compartment | V2 | 1.32 | L |
-
-<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tobramycin/Tobramycin_Hennig2007_reference/Tobramycin_Hennig2007_reference_provenance.json" list="off"></dbs-provenance></details>
+_No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,25 +49,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 <sub>reviewed by rule template (no LLM)</sub>
 
-### All parameter columns
-
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| volume of central compartment (Vc) | `Q63` · V1 | 18.7 | L/70 kg | 0.0187 | m3 | l/70kg | boundary_compartment (0.9) | Hennig_2007_PAGE:abstract |
-| inter-compartmental clearance | `Q30` · Q | 0.393 | L/h | 1.092e-07 | m3/s | l/h | llm_confirmed (0.6) | Hennig_2007_PAGE:abstract |
-| volume of peripheral compartment | `Q64` · V2 | 1.32 | L | 0.00132 | m3 | l | boundary_compartment (0.9) | Hennig_2007_PAGE:abstract |
-
-<details class="legend">
-<summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
-</details>
-
 ## Departures & gaps
-
-**Interpretation flags:**
-- dropped unlinked row (NIL): 'clearance of central compartment (CL)' — extend the ontology if this is a real PK parameter (source ['Hennig_2007_PAGE:abstract'])
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tobramycin
-- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Hennig_2007_PAGE_metadata.yaml (9 record(s)); values are summary statistics, not a fitted model

@@ -1,12 +1,16 @@
 <div class="pk-crumbs" data-crumbs='[{"label":"Curator queue","href":"review/README.md"},{"label":"Refused by engineer"}]'></div>
 
 
-## Refused by engineer (1735) · rows 1201–1735 of 1735
+## Refused by engineer (1739) · rows 1201–1739 of 1739
 
 The engineer built the model and refused to ship it: core or peripheral parameters would come from library defaults, or a rate, volume, fraction or delay is negative. The extraction needs correcting before the record can be modelled.
 
 | Drug | Record | Reason | Second reading |
 |---|---|---|---|
+| [Olanzapine](/drugs/toxin_olanzapine/) | [Sun_2020 · reference](/drugs/toxin_olanzapine/Olanzapine_Sun2020_reference.md) | core parameter(s) left to base-class default: Cl | unchecked |
+| [Olmesartan](/drugs/drug_olmesartan/) | [Kodati_2017 · reference](/drugs/drug_olmesartan/Olmesartan_Kodati2017_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
+| [Olmesartan](/drugs/drug_olmesartan/) | [Son_2014_PAGE · reference](/drugs/drug_olmesartan/Olmesartan_Son2014_reference.md) | core parameter(s) left to base-class default: Vd | partial |
+| [olmesartan medoxomil](/drugs/drug_olmesartan_medoxomil/) | [Kodati_2017 · reference](/drugs/drug_olmesartan_medoxomil/OlmesartanMedoxomil_Kodati2017_reference.md) | core parameter(s) left to base-class default: Cl, Vd | disputed |
 | [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_10_mg_olopatadine_oral_tablet](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_10_mg_olopatadine_oral_t.md) | core parameter(s) left to base-class default: Tb[1] | unchecked |
 | [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_10_mg_olopatadine_oral_tablet1](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_10_mg_olopatadine_oral_t.md) | core parameter(s) left to base-class default: Tb[1] | confirmed |
 | [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · multiple_dose_olopatadine_0_77](/drugs/toxin_olopatadine/Olopatadine_Meier2017_multiple_dose_olopatadine_0_77.md) | core parameter(s) left to base-class default: Tb[1] | confirmed |

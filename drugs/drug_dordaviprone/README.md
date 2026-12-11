@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Dordaviprone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dordaviprone_Jaiswal2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jaiswal_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dordaviprone_Jaiswal2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jaiswal_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Dordaviprone
 
@@ -27,7 +27,7 @@
 
 ## Start here
 
-> **Jaiswal_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy participants. The paper argues the same magnitudes of change would apply to the target H3 K27M-mutant glioma population, but no patient data were used in model development or verification., n = 15. [Run it in the simulator](drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md)
+> **Jaiswal_2025_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy participants. The paper argues the same magnitudes of change would apply to the target H3 K27M-mutant glioma population, but no patient data were used in model development or verification., n = 15. [Run it in the simulator](drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -35,7 +35,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Jaiswal_2025_nlmixr2lib](drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Jaiswal S et al., Assessing Cytochrome P450 Drug Interact…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70093](https://doi.org/10.1002/psp4.70093) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Jaiswal_2025_nlmixr2lib](drugs/drug_dordaviprone/Dordaviprone_Jaiswal2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Jaiswal S et al., Assessing Cytochrome P450 Drug Interact…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70093](https://doi.org/10.1002/psp4.70093) |
 
 ## ADME sites
 

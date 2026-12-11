@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G03A&quot;,&quot;href&quot;:&quot;atc/G03A.md&quot;},{&quot;label&quot;:&quot;drospirenone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Drospirenone_Reif2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Reif_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Drospirenone_Reif2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Reif_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # drospirenone
 
@@ -25,7 +25,7 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 
 ## Start here
 
-> **Reif_2013_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> healthy young women using combined oral contraception, n = 1096. [Run it in the simulator](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md)
+> **Reif_2013_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy young women using combined oral contraception, n = 1096. [Run it in the simulator](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Reif_2013_nlmixr2lib](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Reif S et al., Characterisation of the pharmacokinetic…, The journal of family plann… (2013) | [10.1136/jfprhc-2012-100397](https://doi.org/10.1136/jfprhc-2012-100397) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Reif_2013_nlmixr2lib](drugs/drug_drospirenone/Drospirenone_Reif2013_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Reif S et al., Characterisation of the pharmacokinetic…, The journal of family plann… (2013) | [10.1136/jfprhc-2012-100397](https://doi.org/10.1136/jfprhc-2012-100397) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [↳ reference](drugs/drug_drospirenone/Drospirenone_Reif2013_reference.md) | held back | 3-compartment, oral | 10 |  |  |
 
 ## Pharmacodynamics (PD)

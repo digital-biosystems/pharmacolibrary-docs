@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Ginisortamab" model-id="Ginisortamab_Wong2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ginisortamab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Wong_2026)
+Wong YC, Chavarro LR, Jones P, Egging D, Ungphakorn W, Valle M et al. A dose-finding population pharmacokinetic/pharmacodynamic model of ginisortamab, an anti-gremlin-1 monoclonal antibody, in patients with solid tumours. British journal of clinical pharmacology (2026).
+  ·  DOI: [10.1002/bcp.70567](https://doi.org/10.1002/bcp.70567)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wong_2026_ginisortamab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wong_2026_ginisortamab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

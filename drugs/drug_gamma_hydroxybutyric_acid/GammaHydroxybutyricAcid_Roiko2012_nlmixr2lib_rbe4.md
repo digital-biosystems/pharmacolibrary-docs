@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="gamma-Hydroxybutyric acid" model-id="GammaHydroxybutyricAcid_Roiko2012_nlmixr2lib_rbe4" status="needs_review" stale="false" population="" measured-compound="gamma-hydroxybutyric acid" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Roiko_2012)
+Roiko SA, Felmlee MA, Morris ME. Brain uptake of the drug of abuse γ-hydroxybutyric acid in rats. Drug metabolism and disposition: the biological fate of chemicals (2012).
+  ·  DOI: [10.1124/dmd.111.041749](https://doi.org/10.1124/dmd.111.041749)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Roiko_2012_ghb_rbe4`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Roiko_2012_ghb_rbe4.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

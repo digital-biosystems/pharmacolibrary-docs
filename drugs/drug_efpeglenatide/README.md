@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Efpeglenatide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efpeglenatide_Choi2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Choi_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efpeglenatide_Choi2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Choi_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Efpeglenatide
 
@@ -16,7 +16,7 @@
 
 ## Start here
 
-> **Choi_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Type 2 diabetes mellitus (293 participants, 58.84%) or non-diabetic obesity (205 participants, 41.16%), n = 498. [Run it in the simulator](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md)
+> **Choi_2025_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Type 2 diabetes mellitus (293 participants, 58.84%) or non-diabetic obesity (205 participants, 41.16%), n = 498. [Run it in the simulator](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Choi_2025_nlmixr2lib](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Choi S et al., Population pharmacokinetics of efpeglen…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1715585](https://doi.org/10.3389/fphar.2025.1715585) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Choi_2025_nlmixr2lib](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Choi S et al., Population pharmacokinetics of efpeglen…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1715585](https://doi.org/10.3389/fphar.2025.1715585) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_reference.md) | — | 2-compartment (no model) | 4 |  |  |
 
 ## Pharmacodynamics (PD)

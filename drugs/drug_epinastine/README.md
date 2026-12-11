@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R06A&quot;,&quot;href&quot;:&quot;atc/R06A.md&quot;},{&quot;label&quot;:&quot;epinastine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Epinastine_Sarashina2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sarashina_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Epinastine_Sarashina2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sarashina_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # epinastine
 
@@ -25,7 +25,7 @@ It is given as eye drops for ocular symptoms and can also be taken orally as tab
 
 ## Start here
 
-> **Sarashina_2005_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> 62 healthy adult volunteers (all male) plus 62 paediatric atopic dermatitis patients (38 male, 24 female)., n = 124. [Run it in the simulator](drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md)
+> **Sarashina_2005_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> 62 healthy adult volunteers (all male) plus 62 paediatric atopic dermatitis patients (38 male, 24 female)., n = 124. [Run it in the simulator](drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ It is given as eye drops for ocular symptoms and can also be taken orally as tab
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sarashina_2005_nlmixr2lib](drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Sarashina A et al., Population pharmacokinetics of epinasti…, British journal of clinical… (2005) | [10.1111/j.1365-2125.2005.2250](https://doi.org/10.1111/j.1365-2125.2005.2250) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sarashina_2005_nlmixr2lib](drugs/drug_epinastine/Epinastine_Sarashina2005_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Sarashina A et al., Population pharmacokinetics of epinasti…, British journal of clinical… (2005) | [10.1111/j.1365-2125.2005.2250](https://doi.org/10.1111/j.1365-2125.2005.2250) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_epinastine/Epinastine_Sarashina2005_reference.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jang_2025_reference](drugs/drug_epinastine/Epinastine_Jang2025_reference.md) | — | 1-compartment (no model) | 0 | Jang JH et al., Population modeling of pharmacokinetic…, Naunyn-Schmiedeberg's archi… (2025) | [10.1007/s00210-025-04299-1](https://doi.org/10.1007/s00210-025-04299-1) |
 

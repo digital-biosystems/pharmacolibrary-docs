@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="cysteamine" model-id="Cysteamine_Berends2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="cysteamine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Berends_2021)
+Berends CL, Pagan L, van Esdonk MJ, Klarenbeek NB, Bergmann KR, Moerland M et al. A novel sustained-release cysteamine bitartrate formulation for the treatment of cystinosis: Pharmacokinetics and safety in healthy male volunteers. Pharmacology research & perspectives (2021).
+  ·  DOI: [10.1002/prp2.739](https://doi.org/10.1002/prp2.739)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Berends_2021_cysteamine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Berends_2021_cysteamine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_CYSTEAMINE_DELAYED_RELEASE = 0, FORM_CYSTEAMINE_SUSTAINED_RELEASE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

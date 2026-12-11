@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Gemcabene" model-id="Gemcabene_Mandema2005_nlmixr2lib_mbma" status="needs_review" stale="false" population="" measured-compound="gemcabene" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Mandema_2005)
+Mandema JW, Hermann D, Wang W, Sheiner T, Milad M, Bakker-Arkema R et al. Model-based development of gemcabene, a new lipid-altering agent. The AAPS journal (2005).
+  ·  DOI: [10.1208/aapsj070352](https://doi.org/10.1208/aapsj070352)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mandema_2005_gemcabene_mbma`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/Mandema_2005_gemcabene_mbma.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ATORVASTATIN_DOSE = 0, CONMED_EZT_DOSE = 0, CONMED_GEMCABENE_DOSE = 0, CONMED_LOV_DOSE = 0, CONMED_PRV_DOSE = 0, CONMED_RSV_DOSE = 0, CONMED_SMV_DOSE = 0, REGION_EUROPE = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

@@ -4,9 +4,9 @@
 
 # ceftobiprole — `Ceftobiprole_Cojutti2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="ceftobiprole" model-id="Ceftobiprole_Cojutti2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="ceftobiprole" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="ceftobiprole" model-id="Ceftobiprole_Cojutti2023_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="ceftobiprole" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Cojutti PG, Giuliano S, Pascale R, Angelini J, Tascini C, Viale P et al. Population Pharmacokinetic and Pharmacodynamic Analysis for Maximizing the Effectiveness of Ceftobiprole in the Treatment of Severe Methicillin-Resistant Staphylococcal Infections. Microorganisms 11(12) (2023).
@@ -63,7 +63,7 @@ Every fixed effect of `Cojutti_2023_ceftobiprole` as the library estimates it, u
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Miridesap" model-id="Miridesap_Sahota2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="miridesap" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Sahota_2015)
+Sahota T, Berges A, Barton S, Cookson L, Zamuner S, Richards D. Target Mediated Drug Disposition Model of CPHPC in Patients with Systemic Amyloidosis. CPT: pharmacometrics & systems pharmacology (2015).
+  ·  DOI: [10.1002/psp4.15](https://doi.org/10.1002/psp4.15)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sahota_2015_miridesap`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sahota_2015_miridesap.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DIS_AMYLOID_LIVER = 0, DIS_AMYLOID_LOAD = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

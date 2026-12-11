@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Finafloxacin" model-id="Finafloxacin_Taubert2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="finafloxacin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Taubert_2018)
+Taubert M, Lückermann M, Vente A, Dalhoff A, Fuhr U. Population Pharmacokinetics of Finafloxacin in Healthy Volunteers and Patients with Complicated Urinary Tract Infections. Antimicrobial agents and chemotherapy (2018).
+  ·  DOI: [10.1128/aac.02328-17](https://doi.org/10.1128/aac.02328-17)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Taubert_2018_finafloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Taubert_2018_finafloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.81, DIS_HEALTHY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

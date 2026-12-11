@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Okada_2025_nlmixr2lib](drugs/drug_rocatinlimab/Rocatinlimab_Okada2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Okada (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Okada_2025_nlmixr2lib](drugs/drug_rocatinlimab/Rocatinlimab_Okada2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Okada H et al., Continuous-Time Markov Population PK/PD…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70069](https://doi.org/10.1002/psp4.70069) |
 
 ## ADME sites
 
@@ -44,7 +44,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

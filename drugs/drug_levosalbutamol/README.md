@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Levosalbutamol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levosalbutamol_Jaworowicz2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jaworowicz_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levosalbutamol_Jaworowicz2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jaworowicz_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Levosalbutamol
 
@@ -28,7 +28,7 @@
 
 ## Start here
 
-> **Jaworowicz_2006_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adult and pediatric asthma, n = 632. [Run it in the simulator](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md)
+> **Jaworowicz_2006_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Adult and pediatric asthma, n = 632. [Run it in the simulator](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,8 +36,8 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Jaworowicz_2006_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Jaworowicz (2006) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_r_enant, peripheral1_r_enant,…</sub> | [Vet_2020_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Vet2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Vet (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Jaworowicz_2006_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Jaworowicz (2006) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_r_enant, peripheral1_r_enant,…</sub> | [Vet_2020_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Vet2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Vet NJ et al., Population Pharmacokinetics of Intraven…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00811-y](https://doi.org/10.1007/s40262-019-00811-y) |
 
 ## ADME sites
 
@@ -68,7 +68,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 774 matched, 99 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

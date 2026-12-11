@@ -26,9 +26,9 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_kpd, effect</sub> | [Shoji_2017_nlmixr2lib_oc](drugs/drug_fosdagrocorat/Fosdagrocorat_Shoji2017_nlmixr2lib_oc.md) | — | nonlinear / manual (no model) | 0 | Shoji (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_kpd, effect</sub> | [Shoji_2017_nlmixr2lib_oc](drugs/drug_fosdagrocorat/Fosdagrocorat_Shoji2017_nlmixr2lib_oc.md) | — | nonlinear / manual (no model) | 0 | Shoji S et al., Dissociated Agonist of Glucocorticoid R…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12201](https://doi.org/10.1002/psp4.12201) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_kpd, effect</sub> | [↳ nlmixr2lib_p1np](drugs/drug_fosdagrocorat/Fosdagrocorat_Shoji2017_nlmixr2lib_p1np.md) | — | nonlinear / manual (no model) | 0 |  |  |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_noxide</sub> | [Weatherley_2018_nlmixr2lib](drugs/drug_fosdagrocorat/Fosdagrocorat_Weatherley2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Weatherley (2018) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_noxide</sub> | [Weatherley_2018_nlmixr2lib](drugs/drug_fosdagrocorat/Fosdagrocorat_Weatherley2018_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Weatherley B et al., Population Pharmacokinetics of Fosdagro…, Clinical and translational… (2018) | [10.1111/cts.12515](https://doi.org/10.1111/cts.12515) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,7 +46,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 6 matched, 6 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

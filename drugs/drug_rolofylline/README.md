@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_m1trans, peripheral1_m1trans,…</sub> | [Stroh_2013_nlmixr2lib](drugs/drug_rolofylline/Rolofylline_Stroh2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Stroh (2013) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_m1trans, peripheral1_m1trans,…</sub> | [Stroh_2013_nlmixr2lib](drugs/drug_rolofylline/Rolofylline_Stroh2013_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Stroh M et al., Simultaneous pharmacokinetic model for…, The AAPS journal (2013) | [10.1208/s12248-012-9443-5](https://doi.org/10.1208/s12248-012-9443-5) |
 
 ## ADME sites
 
@@ -53,7 +53,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 6 matched, 6 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

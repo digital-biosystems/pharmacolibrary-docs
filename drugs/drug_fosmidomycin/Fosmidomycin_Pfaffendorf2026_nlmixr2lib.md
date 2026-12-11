@@ -1,16 +1,17 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Fosmidomycin&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/&quot;},{&quot;label&quot;:&quot;Pfaffendorf_2026 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fosmidomycin_NaBangchang2007_nlmixr2lib_combination&quot;,&quot;label&quot;:&quot;NaBangchang_2007_nlmixr2lib_combination&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/Fosmidomycin_NaBangchang2007_nlmixr2lib_combination.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosmidomycin_NaBangchang2007_nlmixr2lib_monotherapy&quot;,&quot;label&quot;:&quot;NaBangchang_2007_nlmixr2lib_monotherapy&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/Fosmidomycin_NaBangchang2007_nlmixr2lib_monotherapy.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosmidomycin_Pfaffendorf2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Pfaffendorf_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fosmidomycin_NaBangchang2007_nlmixr2lib_combination&quot;,&quot;label&quot;:&quot;NaBangchang_2007_nlmixr2lib_combination&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/Fosmidomycin_NaBangchang2007_nlmixr2lib_combination.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosmidomycin_NaBangchang2007_nlmixr2lib_monotherapy&quot;,&quot;label&quot;:&quot;NaBangchang_2007_nlmixr2lib_monotherapy&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/Fosmidomycin_NaBangchang2007_nlmixr2lib_monotherapy.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosmidomycin_Pfaffendorf2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Pfaffendorf_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Fosmidomycin — `Fosmidomycin_Pfaffendorf2026_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Fosmidomycin" model-id="Fosmidomycin_Pfaffendorf2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="fosmidomycin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Fosmidomycin" model-id="Fosmidomycin_Pfaffendorf2026_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="fosmidomycin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
-not matched (stem Pfaffendorf_2026)
+Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika AA et al. Population pharmacokinetics of fosmidomycin and clindamycin in combination with artesunate for uncomplicated Plasmodium falciparum malaria in Gabonese children and adults. Malaria journal (2026).
+  ·  DOI: [10.1186/s12936-026-05872-6](https://doi.org/10.1186/s12936-026-05872-6)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pfaffendorf_2026_fosmidomycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pfaffendorf_2026_fosmidomycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BODYTEMP = 37.1, WT = 29.05, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -63,7 +64,7 @@ Every fixed effect of `Pfaffendorf_2026_fosmidomycin` as the library estimates i
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -147,17 +148,18 @@ The base model was simulated, not the covariate effects the record defines.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_modelica.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_fmi.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab_simbio.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_sbml.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_cellml.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_nlmixr2.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_modelica.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_fmi.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab_simbio.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_sbml.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_cellml.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib/Fosmidomycin_Pfaffendorf2026_nlmixr2lib_nlmixr2.zip" download>Fosmidomycin_Pfaffendorf2026_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface
@@ -186,6 +188,8 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
+**Source paper** (the parameters are its): Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika AA et al. Population pharmacokinetics of fosmidomycin and clindamycin in combination with artesunate for uncomplicated Plasmodium falciparum malaria in Gabonese children and adults. Malaria journal (2026). [doi:10.1186/s12936-026-05872-6](https://doi.org/10.1186/s12936-026-05872-6)
+
 **This record:** Pharmacolibrary, model `Fosmidomycin_Pfaffendorf2026_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib>
 
 ```bibtex
@@ -193,6 +197,7 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Fosmidomycin_Pfaffendorf2026_nlmixr2lib}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_fosmidomycin/Fosmidomycin_Pfaffendorf2026_nlmixr2lib},
+  note   = {Parameters from doi:10.1186/s12936-026-05872-6},
 }
 ```
 

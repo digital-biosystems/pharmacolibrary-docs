@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Parkinson_2025_nlmixr2lib](drugs/drug_balcinrenone/Balcinrenone_Parkinson2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Parkinson (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: modelled infusion duration or rate</sub> | [Parkinson_2025_nlmixr2lib](drugs/drug_balcinrenone/Balcinrenone_Parkinson2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Parkinson J et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01572-7](https://doi.org/10.1007/s40262-025-01572-7) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Sundell_2025_nlmixr2lib_qtcf](drugs/drug_balcinrenone/Balcinrenone_Sundell2025_nlmixr2lib_qtcf.md) | — | nonlinear / manual (no model) | 0 | Sundell (2025) | — |
 
 ## ADME sites
@@ -54,7 +54,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 2 matched, 2 returned
+- **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

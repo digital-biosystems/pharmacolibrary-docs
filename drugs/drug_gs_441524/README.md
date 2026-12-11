@@ -26,8 +26,8 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 106.9%…</sub> | [Sukeishi_2022_nlmixr2lib_remdesivir](drugs/drug_gs_441524/Gs441524_Sukeishi2022_nlmixr2lib_remdesivir.md) | — | nonlinear / manual (no model) | 2 | Sukeishi (2022) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_gs704277, peripheral1_gs704277…</sub> | [Zhang_2025_nlmixr2lib_remdesivir](drugs/drug_gs_441524/Gs441524_Zhang2025_nlmixr2lib_remdesivir.md) | — | nonlinear / manual (no model) | 0 | Zhang (2025) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 106.9%…</sub> | [Sukeishi_2022_nlmixr2lib_remdesivir](drugs/drug_gs_441524/Gs441524_Sukeishi2022_nlmixr2lib_remdesivir.md) | — | nonlinear / manual (no model) | 2 | Sukeishi A et al., Population pharmacokinetic modeling of…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12736](https://doi.org/10.1002/psp4.12736) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_gs704277, peripheral1_gs704277…</sub> | [Zhang_2025_nlmixr2lib_remdesivir](drugs/drug_gs_441524/Gs441524_Zhang2025_nlmixr2lib_remdesivir.md) | — | nonlinear / manual (no model) | 0 | Zhang S et al., Pharmacokinetic simulations for remdesi…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1488961](https://doi.org/10.3389/fphar.2025.1488961) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_gs704277, peripheral1_gs704277…</sub> | [↳ nlmixr2lib_remdesivir_esrd](drugs/drug_gs_441524/Gs441524_Zhang2025_nlmixr2lib_remdesivir_esrd.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 <details class="legend">
@@ -46,7 +46,7 @@
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 90 matched, 84 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

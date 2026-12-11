@@ -4,9 +4,9 @@
 
 # peginterferon beta-1a — `PeginterferonBeta1a_Hu2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="peginterferon beta-1a" model-id="PeginterferonBeta1a_Hu2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="peginterferon beta-1a" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="peginterferon beta-1a" model-id="PeginterferonBeta1a_Hu2017_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="peginterferon beta-1a" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Hu X, Hang Y, Cui Y, Zhang J, Liu S, Seddighzadeh A et al. Population-Based Pharmacokinetic and Exposure-Efficacy Analyses of Peginterferon Beta-1a in Patients With Relapsing Multiple Sclerosis. Journal of clinical pharmacology 57(8):1005–1016 (2017).
@@ -57,7 +57,7 @@ Every fixed effect of `Hu_2017_peginterferon_beta_1a` as the library estimates i
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

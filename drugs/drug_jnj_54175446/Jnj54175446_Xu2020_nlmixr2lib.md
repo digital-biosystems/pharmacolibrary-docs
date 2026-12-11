@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="JNJ-54175446" model-id="Jnj54175446_Xu2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="jnj-54175446" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Xu_2020)
+Xu Y, Miao X, Ravenstijn P, Hijzen A, Schmidt ME, Nandy P et al. Translational Model-Informed Dose Selection for a Human Positron Emission Tomography Imaging Study of JNJ-54175446, a P2X7 Receptor Antagonist. Clinical and translational science (2020).
+  ·  DOI: [10.1111/cts.12711](https://doi.org/10.1111/cts.12711)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Xu_2020_jnj54175446`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Xu_2020_jnj54175446.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_JNJ54175446_MG = 150, FED = 0, FED_HIGHFAT = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

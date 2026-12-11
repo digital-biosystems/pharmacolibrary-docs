@@ -26,7 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states occ_daao, dserine</sub> | [Yoneyama_2020_nlmixr2lib_human](drugs/drug_luvadaxistat/Luvadaxistat_Yoneyama2020_nlmixr2lib_human.md) | — | nonlinear / manual (no model) | 0 | Yoneyama (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states occ_daao, dserine</sub> | [Yoneyama_2020_nlmixr2lib_human](drugs/drug_luvadaxistat/Luvadaxistat_Yoneyama2020_nlmixr2lib_human.md) | — | nonlinear / manual (no model) | 0 | Yoneyama T et al., Mechanistic Multilayer Quantitative Mod…, Pharmaceutical research (2020) | [10.1007/s11095-020-02893-x](https://doi.org/10.1007/s11095-020-02893-x) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states occ_daao, dserine</sub> | [↳ nlmixr2lib_mouse](drugs/drug_luvadaxistat/Luvadaxistat_Yoneyama2020_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## ADME sites
@@ -54,7 +54,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 45 matched, 33 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

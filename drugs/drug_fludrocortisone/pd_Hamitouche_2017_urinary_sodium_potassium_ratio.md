@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H02A&quot;,&quot;href&quot;:&quot;atc/H02A.md&quot;},{&quot;label&quot;:&quot;fludrocortisone&quot;,&quot;href&quot;:&quot;drugs/drug_fludrocortisone/&quot;},{&quot;label&quot;:&quot;Hamitouche_2017 \u00b7 PD urinary sodium/potassium ratio&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fludrocortisone_Polito2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Polito_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fludrocortisone_Polito2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Polito_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # urinary sodium/potassium ratio — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span>
@@ -105,16 +105,17 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_modelica.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_matlab.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_sbml.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_cellml.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_cellml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_modelica.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_matlab.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_sbml.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r/Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_cellml.zip" download>Fludrocortisone_Hamitouche2017_PD_urinary_sodium_potassium_r_cellml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## How to cite

@@ -39,7 +39,7 @@ _not available_
 
 ## Coverage
 
-- **PubMed hits:** 18 matched, 19 returned
+- **PubMed hits:** 20 matched, 21 returned
 - **screened:** 2  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True

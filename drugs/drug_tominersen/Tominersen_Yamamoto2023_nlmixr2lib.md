@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Tominersen" model-id="Tominersen_Yamamoto2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tominersen" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Yamamoto_2023)
+Yamamoto Y, Sanwald Ducray P, Björnsson M, Smart K, Grimsey P, Vatakuti S et al. Development of a population pharmacokinetic model to characterize the pharmacokinetics of intrathecally administered tominersen in cerebrospinal fluid and plasma. CPT: pharmacometrics & systems pharmacology (2023).
+  ·  DOI: [10.1002/psp4.13001](https://doi.org/10.1002/psp4.13001)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yamamoto_2023_tominersen`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yamamoto_2023_tominersen.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 49, CSF_TPRO = 0.35, SEXF = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

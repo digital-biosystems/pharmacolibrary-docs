@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Hydroxyurea&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/&quot;},{&quot;label&quot;:&quot;Paule_2009_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hydroxyurea_Sabo2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sabo_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/Hydroxyurea_Sabo2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydroxyurea_Lezzar2017_reference&quot;,&quot;label&quot;:&quot;Lezzar_2017_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/Hydroxyurea_Lezzar2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Paule_2009_PAGE_HbF&quot;,&quot;label&quot;:&quot;Paule_2009_PAGE \u00b7 HbF%&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/pd_Paule_2009_PAGE_HbF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hydroxyurea_Sabo2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sabo_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/Hydroxyurea_Sabo2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydroxyurea_Lezzar2017_reference&quot;,&quot;label&quot;:&quot;Lezzar_2017_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/Hydroxyurea_Lezzar2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Paule_2009_PAGE_HbF&quot;,&quot;label&quot;:&quot;Paule_2009_PAGE \u00b7 HbF%&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyurea/pd_Paule_2009_PAGE_HbF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Hydroxyurea — `Hydroxyurea_Paule2009_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--neutral">None</span> <span class="pk-badge pk-badge--stale">stale</span>
 
-> parameter(s) whose unit cannot belong to their code left out: 'apparent Vperif.' 50 L ≠ Q3.
+> This record was reviewed on 2026-12-08 05:43 UTC (Needs review), but the paper was screened again on 2026-12-08 04:23 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks.
 
-<div class="pk-model-meta" hidden drug="Hydroxyurea" model-id="Hydroxyurea_Paule2009_reference" status="needs_review" stale="false" population="adults with sickle cell anemia" measured-compound="hydroxyurea" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Hydroxyurea" model-id="Hydroxyurea_Paule2009_reference" status="" stale="true" population="adults with sickle cell anemia" measured-compound="hydroxyurea" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Ines Paule, Hind Sassi, Anoosha Habibi, Dora Bachir, Frédéric Galactéros, Pascal Girard et al. Population Pharmacokinetics and Pharmacodynamics of Hydroxyurea in Sickle Cell Anemia Patients, In Silico Comparison of Two Dosing Regimens. PAGE 18 (2009) (2009).
@@ -26,7 +26,7 @@ Ines Paule, Hind Sassi, Anoosha Habibi, Dora Bachir, Frédéric Galactéros, Pas
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "not captured": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_hydroxyurea v_hydroxyurea kabs_hydroxyurea"></div>
 
@@ -40,7 +40,7 @@ Ines Paule, Hind Sassi, Anoosha Habibi, Dora Bachir, Frédéric Galactéros, Pas
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.6). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral">None</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.6). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -112,21 +112,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
 </details>
 
-
-**Scholar closed-form checks:**
-
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Paule_2009_PAGE:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Paule_2009_PAGE:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Paule_2009_PAGE:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.95 | ['Paule_2009_PAGE:abstract'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.95 L/h | ['Paule_2009_PAGE:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 3.5 L | ['Paule_2009_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

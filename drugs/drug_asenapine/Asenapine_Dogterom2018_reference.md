@@ -5,7 +5,7 @@
 
 # asenapine — `Asenapine_Dogterom2018_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="The nlmixr2lib model of the same paper gives the same curve and parameters">nlmixr2lib agrees</span>
 
 > The model does not reproduce the paper's terminal half-life (paper 16, model 9.33); t3_topology_template (+1 more).
 
@@ -44,6 +44,30 @@ Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. 
 | KA (hours)b | kabs | 2.98 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_provenance.json" list="off"></dbs-provenance></details>
+
+## Compared with the nlmixr2lib model
+
+nlmixr2lib has a published model of the same paper, [`Dogterom_2018_asenapine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dogterom_2018_asenapine.R) (commit `2a61de6bd8`), imported as [`Asenapine_Dogterom2018_nlmixr2lib`](drugs/drug_asenapine/Asenapine_Dogterom2018_nlmixr2lib.md). This record's Modelica model is compared with that model solved in rxode2 (same dose and pulse), and the parameters both carry are compared value by value.
+
+**Verdict: Agrees** — simulations agree (Cmax ratio 0.999, AUC ratio 1.000); 5 shared parameter(s) agree.  
+_Cmax and AUC within 2 % of the nlmixr2lib model's solve, the same template, and every parameter both carry within 5 %. The reviewer counts this as a replication: the record can be "Reproduces"._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.000311 | 0.000311 | 0.9988 |
+| AUC (mg·h/L) | 0.002619 | 0.00262 | 0.9996 |
+
+<sub>Dose 1 mg, over 24 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 296 L/h | 296 L/h | 1 | ✓ |
+| V1 | 2740 L | 2740 L | 1 | ✓ |
+| Q | 120 L/h | 120 L/h | 1 | ✓ |
+| V2 | 2490 L | 2490 L | 1 | ✓ |
+| ka | 2.98 1/h | 2.98 1/h | 1 | ✓ |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -161,6 +185,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T1_nlmixr2lib_agreement_note |  | pass |  |  |  | 5 of 5 shared parameters agree with the nlmixr2lib model |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=asenapine) | C_central |  | output must be the measured/analyte compartment |
@@ -175,6 +200,8 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
 | T1_cmax | reference | skipped |  | 3.107e-07 |  | the transcribed record carries no number for this value |
+| T1_nlmixr2lib_agreement_auc | reference | pass | 0.00262 | 0.002619 | 0.9996 | this record's Modelica model vs the nlmixr2lib model of the same paper (Dogterom_2018_asenapine) solved in rxode2, same dose 1 mg; pass within 2%, fail beyond 10% |
+| T1_nlmixr2lib_agreement_cmax | reference | pass | 0.000311 | 0.000311 | 0.9988 | this record's Modelica model vs the nlmixr2lib model of the same paper (Dogterom_2018_asenapine) solved in rxode2, same dose 1 mg; pass within 2%, fail beyond 10% |
 | T1_t_half_terminal | reference | fail | 16 | 9.331 | 0.5832 | reported 16.0 hours→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 32 | 9.331 | 0.2916 | reported 32.0 hours→SI vs simulated h |
 | T1_t_half_terminal | reference | skipped |  | 9.331 |  | the transcribed record carries no number for this value |
@@ -193,17 +220,18 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_modelica.zip" download>Asenapine_Dogterom2018_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_fmi.zip" download>Asenapine_Dogterom2018_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_matlab.zip" download>Asenapine_Dogterom2018_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_matlab_simbio.zip" download>Asenapine_Dogterom2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_sbml.zip" download>Asenapine_Dogterom2018_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_cellml.zip" download>Asenapine_Dogterom2018_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_nlmixr2.zip" download>Asenapine_Dogterom2018_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_modelica.zip" download>Asenapine_Dogterom2018_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_fmi.zip" download>Asenapine_Dogterom2018_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_matlab.zip" download>Asenapine_Dogterom2018_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_matlab_simbio.zip" download>Asenapine_Dogterom2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_sbml.zip" download>Asenapine_Dogterom2018_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_cellml.zip" download>Asenapine_Dogterom2018_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_nlmixr2.zip" download>Asenapine_Dogterom2018_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
 </div></div>
 
 ## Model interface

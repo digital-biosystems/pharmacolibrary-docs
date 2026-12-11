@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Efzofitimod&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efzofitimod_Walker2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Walker_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Efzofitimod_Walker2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Walker_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Efzofitimod
 
@@ -16,7 +16,7 @@
 
 ## Start here
 
-> **Walker_2023_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Healthy volunteers (Phase 1, n = 24) and patients with pulmonary sarcoidosis on oral corticosteroids (Phase 1b/2a, n = 25), n = 49. [Run it in the simulator](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md)
+> **Walker_2023_nlmixr2lib** — <span class="pk-badge pk-badge--blue">Simulated</span> Healthy volunteers (Phase 1, n = 24) and patients with pulmonary sarcoidosis on oral corticosteroids (Phase 1b/2a, n = 25), n = 49. [Run it in the simulator](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -24,7 +24,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Walker_2023_nlmixr2lib](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Walker (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Walker_2023_nlmixr2lib](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, IV | 6 | Walker G et al., Exposure-response analyses of efzofitim…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1258236](https://doi.org/10.3389/fphar.2023.1258236) |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_fvcpp](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib_fvcpp.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_fvcpp_mcid](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib_fvcpp_mcid.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_ksqlung](drugs/drug_efzofitimod/Efzofitimod_Walker2023_nlmixr2lib_ksqlung.md) | — | nonlinear / manual (no model) | 0 |  |  |
@@ -56,7 +56,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Coverage
 
-- **PubMed hits:** 1 matched, 1 returned
+- **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 6  ·  extracted 1  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured

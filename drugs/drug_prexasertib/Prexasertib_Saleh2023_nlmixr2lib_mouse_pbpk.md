@@ -11,7 +11,8 @@
 <div class="pk-model-meta" hidden drug="Prexasertib" model-id="Prexasertib_Saleh2023_nlmixr2lib_mouse_pbpk" status="needs_review" stale="false" population="" measured-compound="prexasertib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Saleh_2023)
+Saleh MAA, Gülave B, Campagne O, Stewart CF, Elassaiss-Schaap J, de Lange ECM. Using the LeiCNS-PK3.0 Physiologically-Based Pharmacokinetic Model to Predict Brain Extracellular Fluid Pharmacokinetics in Mice. Pharmaceutical research (2023).
+  ·  DOI: [10.1007/s11095-023-03554-5](https://doi.org/10.1007/s11095-023-03554-5)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Saleh_2023_prexasertib_mouse_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Saleh_2023_prexasertib_mouse_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

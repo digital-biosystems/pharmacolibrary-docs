@@ -111,7 +111,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 06:26 | 0:05 | 10/1/0 | 4/0/0 | 1/0/5 | 3,871/97 | einfracz / qwen3.8-27b | 63 | 44/27 | 26/37 | 0 |
+| 2026-12-10 14:47 | 0:07 | 10/1/0 | 4/0/0 | 1/0/5 | 16,801/182 | einfracz / qwen3.8-27b | 64 | 44/27 | 26/38 | 0 |
 
 ## Coverage
 
@@ -196,7 +196,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Morris_2018 | irrelevant | 0 | 0 | The paper is a clinical study analyzing the rate of serum sodium correction (clinical efficacy) and does not report any pharmacokinetic parameters such as clearance, volume of distribution, or half-life for tolvaptan. |
 | popPK | Oka_2021 | irrelevant | 0 | 0 | This is a clinical outcomes study assessing renal function and diuretic dosing, not a pharmacokinetic study, so no disposition parameters are reported. |
 | popPK | Onogawa_2011 | irrelevant | 1 | 0 | The study investigates hemodynamic and diuretic efficacy in dogs but does not report quantitative pharmacokinetic parameters (e.g., clearance, volume of distribution) for tolvaptan. |
-| popPK | Oruc_2026 | irrelevant | 0 | 0 | The study is a clinical retrospective analysis of inflammatory markers and kidney volume progression in ADPKD patients and contains no pharmacokinetic parameters or population-PK modeling for tolvaptan. |
+| popPK | Oruc_2026 | irrelevant | 0 | 0 | The study evaluates clinical outcomes (kidney volume, inflammatory markers) in ADPKD patients and does not report any pharmacokinetic parameters (CL, V, t1/2, etc.) for tolvaptan. |
+| PGx | Oruc_2026 | not_relevant | 0 | 0 | The study evaluates the clinical efficacy of tolvaptan on kidney volume and inflammatory markers in ADPKD patients, but does not report any pharmacogenomic associations or gene-variant effects on pharmacokinetics or pharmacodynamics. |
 | popPK | Otsuka_2013 | irrelevant | 1 | 0 | The study reports clinical efficacy endpoints (urine volume, osmolality) but contains no pharmacokinetic parameters (CL, V, ka) for tolvaptan. |
 | popPK | Pan_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of AB-38b, using tolvaptan only as an internal standard. |
 | PD | Perrone_2020 | not_relevant | 2 | 1 | The paper is a clinical trial comparing formulations that reports group-level mean changes in efficacy endpoints (TKV, urine volume) but does not provide individual subject concentration data or fit a pharmacodynamic model to derive numeric PD parameters like Emax or EC50. |

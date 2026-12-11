@@ -63,6 +63,31 @@ Every fixed effect of `Feillet_2008_sapropterin` as the library estimates it, un
 | `lvp` | 4240 | L | log (shown back-transformed) |
 
 
+## Compared with the nlmixr2lib model
+
+This pipeline also extracted this paper: record [`Sapropterin_Feillet2008_reference`](drugs/drug_sapropterin/Sapropterin_Feillet2008_reference.md). Its Modelica model is compared with this nlmixr2lib model's rxode2 solve.
+
+**Verdict: Disagrees** — simulations differ by more than 10% (Cmax ratio 0.004, AUC ratio 0.001).  
+_Cmax or AUC differs by more than 10 %. The record needs review: either this pipeline's extraction or the nlmixr2lib model is wrong, or they describe different subjects._
+
+| | this pipeline | nlmixr2lib | ratio |
+|---|---|---|---|
+| Cmax (mg/L) | 0.005973 | 1.355 | 0.0044 |
+| AUC (mg·h/L) | 0.0476 | 45.81 | 0.001 |
+
+<sub>Dose 100 mg, over 34 h; pass within 2%, fail beyond 10%.</sub>
+
+| parameter | this pipeline | nlmixr2lib | ratio | |
+|---|---|---|---|---|
+| CL | 2100 L/h/70 kg | 8.34728 L/h | 251.6 | ✗ |
+| V1 | 8350 L/70 kg | 33.1904 L | 251.6 | ✗ |
+| Q | — | 3.42636 L/h | — | nlmixr2lib only |
+| V2 | — | 16.8536 L | — | nlmixr2lib only |
+| ka | — | 0.518 1/h | — | nlmixr2lib only |
+| tlag | — | 0.275 h | — | nlmixr2lib only |
+
+<sub>Typical values as printed; compared in SI units within 5%. Apparent (CL/F) and plain (CL) values are one row; a central volume numbered V2 (NONMEM) is V1 here.</sub>
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
 **Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
