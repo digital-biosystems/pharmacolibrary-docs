@@ -1,17 +1,18 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;carprofen&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/&quot;},{&quot;label&quot;:&quot;Munn_2024 \u00b7 nlmixr2lib_moxidectincorrected&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Carprofen_Bonjak2021_reference&quot;,&quot;label&quot;:&quot;Bo\u0161njak_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/Carprofen_Bonjak2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carprofen_Corum2022_reference&quot;,&quot;label&quot;:&quot;Corum_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/Carprofen_Corum2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carprofen_Corum2025_reference&quot;,&quot;label&quot;:&quot;Corum_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/Carprofen_Corum2025_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carprofen_McKellar1991_reference&quot;,&quot;label&quot;:&quot;McKellar_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/Carprofen_McKellar1991_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carprofen_Stock2016_reference&quot;,&quot;label&quot;:&quot;Stock_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/Carprofen_Stock2016_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carprofen_Uney2023_reference&quot;,&quot;label&quot;:&quot;Uney_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carprofen/Carprofen_Uney2023_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # carprofen — `Carprofen_Munn2024_nlmixr2lib_moxidectincorrected`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
 > No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="carprofen" model-id="Carprofen_Munn2024_nlmixr2lib_moxidectincorrected" status="needs_review" stale="false" population="" measured-compound="carprofen" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-Munn R, Whittem T. Moxidectin is a candidate for use as an in vivo internal standard in pharmacokinetic studies, as demonstrated with use in simultaneous tissue cage and ultrafiltration fluid collection. Frontiers in veterinary science (2024).
+Munn R, Whittem T. Moxidectin is a candidate for use as an in vivo internal standard in pharmacokinetic studies, as demonstrated with use in simultaneous tissue cage and ultrafiltration fluid collection. Frontiers in veterinary science 11:1332974 (2024).
   ·  DOI: [10.3389/fvets.2024.1332974](https://doi.org/10.3389/fvets.2024.1332974)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Munn_2024_carprofen_moxidectinCorrected`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Munn_2024_carprofen_moxidectinCorrected.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
@@ -21,6 +22,8 @@ Munn R, Whittem T. Moxidectin is a candidate for use as an in vivo internal stan
 **Population:** Healthy (veterinary clinical examination plus routine haematology and biochemistry before enrolment) · condition Healthy (veterinary clinical examination plus routine haematology and biochemistry before enrolment) · n = 8.
 
 **Dosing:** iv.
+
+> **Species: sheep.** This record comes from an animal study (sheep), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
@@ -51,7 +54,7 @@ Every fixed effect of `Munn_2024_carprofen_moxidectinCorrected` as the library e
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

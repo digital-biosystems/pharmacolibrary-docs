@@ -94,7 +94,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 22:13 | 0:04 | 8/6/0 | 8/0/0 | 0/0/0 | 3,776/94 | einfracz / qwen3.8-27b | 27 | 3/21 | 27/0 | 0 |
+| 2026-12-11 18:52 | 0:06 | 8/6/0 | 8/0/0 | 0/0/0 | 16,219/197 | einfracz / qwen3.8-27b | 27 | 3/21 | 26/1 | 0 |
 
 ## Coverage
 
@@ -141,7 +141,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Mojica_2025 | irrelevant | 0 | 0 | The study focuses on the impact of tebipenem pivoxil and CS319 on gut microbiota in mice, and ertapenem is only mentioned as a comparator in a clinical trial; no PK parameters for ertapenem are reported. |
 | popPK | Murray_2025 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of cefazolin, not ertapenem (which is only mentioned as a comparator in the introduction). |
 | popPK | Rusu_2026 | irrelevant | 0 | 0 | This is a review paper on the medicinal chemistry of pyrrolidine scaffolds in antibiotics; it mentions ertapenem's structure and general properties but does not report specific quantitative PK parameter values (CL, V, etc.) for ertapenem. |
-| popPK | Sadouki_2025 | irrelevant | 0 | 0 | The paper is an in-vitro pharmacodynamic study of meropenem, gentamicin, and ciprofloxacin; ertapenem is only used as an internal standard for LC-MS/MS and no PK parameters for ertapenem are reported. |
+| popPK | Sadouki_2025 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic time-kill assay involving meropenem, gentamicin, and ciprofloxacin; ertapenem is only mentioned as an internal standard for the LC-MS/MS assay, not as the subject drug. |
+| PGx | Sadouki_2025 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions between meropenem, ciprofloxacin, and gentamicin in an in-vitro model and does not mention ertapenem or any pharmacogenomic factors. |
 | popPK | Schmidt_2008 | irrelevant | 0 | 0 | The study is an in-vitro investigation of protein binding and antimicrobial activity, lacking quantitative pharmacokinetic disposition parameters (CL, V, etc.) for ertapenem. |
 | popPK | Schubert_2012 | irrelevant | 1 | 0 | This is an in vitro PK/PD study measuring antibiotic activity (CFU reduction) rather than reporting quantitative disposition parameters (CL, V, half-life) for the drug itself. |
 | PGx | Seo_2017 | not_relevant | 1 | 1 | The paper is a clinical trial comparing antibiotic efficacy; the 'genotypes' mentioned are bacterial resistance markers, not host pharmacogenomic variants affecting ertapenem PK/PD. |

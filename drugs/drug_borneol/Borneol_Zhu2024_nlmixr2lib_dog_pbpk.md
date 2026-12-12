@@ -4,14 +4,15 @@
 
 # Borneol — `Borneol_Zhu2024_nlmixr2lib_dog_pbpk`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
 > No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Borneol" model-id="Borneol_Zhu2024_nlmixr2lib_dog_pbpk" status="needs_review" stale="false" population="" measured-compound="borneol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Zhu_2024)
+Zhu X, Kong W, Wang Z, Liu X, Liu L. Prediction of SPT-07A Pharmacokinetics in Rats, Dogs, and Humans Using a Physiologically-Based Pharmacokinetic Model and In Vitro Data. Pharmaceutics 16(12) (2024).
+  ·  DOI: [10.3390/pharmaceutics16121596](https://doi.org/10.3390/pharmaceutics16121596)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2024_borneol_dog_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2024_borneol_dog_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -20,6 +21,8 @@ not matched (stem Zhu_2024)
 **Population:** Healthy beagle dogs (kinetic study; no disease model) · condition Healthy beagle dogs (kinetic study; no disease model) · n = 6.
 
 **Dosing:** iv.
+
+> **Species: human + animal.** The paper reports both human and animal data; check which group this record describes before reading it as human pharmacology (read from the LLM relevance screen, p(non-human) 0.50).
 
 ## Model
 
@@ -88,7 +91,7 @@ Every fixed effect of `Zhu_2024_borneol_dog_pbpk` as the library estimates it, u
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

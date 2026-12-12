@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Wenker_2024_nlmixr2lib](drugs/drug_piperacillin_tazobactam/PiperacillinTazobactam_Wenker2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wenker (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Wenker_2024_nlmixr2lib](drugs/drug_piperacillin_tazobactam/PiperacillinTazobactam_Wenker2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wenker SAM et al., Defining the pharmacokinetic/pharmacody…, JAC-antimicrobial resistance (2024) | [10.1093/jacamr/dlae036](https://doi.org/10.1093/jacamr/dlae036) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -25,11 +25,11 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 05:46 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 3,761/118 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-11 18:26 | 0:48 | 1/0/0 | 0/0/0 | 0/0/0 | 25,668/186 | einfracz / qwen3.8-27b | 1 | 0/1 | 0/1 | 0 |
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 538 matched, 96 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
@@ -38,6 +38,8 @@
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Beijer_2025 | relevant | 5 | 2 | The study applies a pre-existing population PK model for piperacillin to new data but reports individual concentration outcomes (Cmin, Cmax) rather than explicit population parameter estimates (CL, V, Q) in the provided text, with model details deferred to supplementary material. |
+| PGx | Beijer_2025 | not_relevant | 0 | 0 | The study investigates renal function (eGFR/ARC) as a determinant of PK, but does not report any genetic variants or genotypes. |
 | popPK | Musuamba_2008_PAGE_2 | relevant | 3 | 1 | The paper describes a population PK model for piperacillin/tazobactam in humans, but no quantitative parameter values (CL, V, etc.) are reported in the provided abstract evidence, likely residing in the full text or tables not included here. |
 | popPK | Thibault_2015_ACoP | irrelevant | 3 | 0 | This is a simulation study that does not report original quantitative PK parameter estimates (CL, V) for piperacillin-tazobactam, but rather simulates dosing using published data. |
 

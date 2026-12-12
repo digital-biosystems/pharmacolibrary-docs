@@ -135,7 +135,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 05:21 | 0:06 | 14/1/0 | 27/0/0 | 0/0/2 | 2,755/28 | einfracz / qwen3.8-27b | 20 | 4/16 | 17/3 | 0 |
+| 2026-12-11 14:27 | 0:30 | 14/1/0 | 27/0/0 | 0/0/2 | 10,030/175 | einfracz / qwen3.8-27b | 21 | 5/16 | 17/4 | 0 |
 
 ## Coverage
 
@@ -160,7 +160,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Sarhan_2025.pdf` | Sarhan N et al., Effect of Pharmacogenetics on Renal Out…, Pharmaceutics (2025) | pgx | 5 | [10.3390/pharmaceutics17080959](https://doi.org/10.3390/pharmaceutics17080959) | [40870982](https://www.ncbi.nlm.nih.gov/pubmed/40870982) | metadata signals extractable PGX data (SLC5A2) |
 | `Yang_2023.pdf` | Yang L et al., Case report: Gitelman syndrome with dia…, Medicine (2023) | pgx | 5 | [10.1097/MD.0000000000033959](https://doi.org/10.1097/MD.0000000000033959) | [37327293](https://www.ncbi.nlm.nih.gov/pubmed/37327293) | metadata signals extractable PGX data (SLC12A3) |
 
-<sub>queue written 2026-12-08 02:46 UTC</sub>
+<sub>queue written 2026-12-11 14:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -190,6 +190,8 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kroonen_2020 | irrelevant | 0 | 0 | no_text gate: only 129 chars of text extracted (&lt; 400) |
 | PD | Kroonen_2020 | not_relevant | 0 | 0 | The provided text is only the title of the paper and does not contain the full text, results, or any numeric PD parameters required to assess the exposure-response relationship. |
 | popPK | Lu_2014_ACoP | relevant | 8 | 0 | The paper describes a systems pharmacology model that integrates a dapagliflozin PK model, but the specific numeric PK parameter values (CL, V, etc.) are not present in the provided text. |
+| popPK | Minatoguchi_2024 | irrelevant | 0 | 0 | This is a clinical case report on the efficacy of dapagliflozin for renal protection in ADPKD, not a pharmacokinetic study, and contains no PK parameters (CL, V, ka, etc.). |
+| PGx | Minatoguchi_2024 | not_relevant | 0 | 0 | The paper is a clinical case report describing the efficacy of dapagliflozin in ADPKD, with no mention of genetic variants or pharmacogenomic analysis affecting PK/PD. |
 | PGx | Okada_2020 | not_relevant | 2 | 5 | The paper investigates the effect of UGT1A9 expression levels (knockdown/overexpression) on the pharmacodynamic effect (cell adhesion) of dapagliflozin, but it does not report a specific human gene variant/genotype or its effect on standard PK/PD parameters in a pharmacogenomic context. |
 | PGx | Pattanawongsa_2015 | not_relevant | 0 | 0 | The paper investigates in vitro UGT enzyme inhibition by dapagliflozin to assess drug-drug interaction potential, but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Pereira_2018 | not_relevant | 0 | 0 | The paper reports a pharmacogenomic association with bodyweight loss (a clinical outcome), not with a pharmacokinetic or pharmacodynamic parameter of dapagliflozin. |

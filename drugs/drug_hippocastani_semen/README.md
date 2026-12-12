@@ -100,7 +100,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:14 | 14:10 | 0/0/0 | 0/0/0 | 4/7/27 | 980,834/23,447 | einfracz / qwen3.8-27b | 171 | 18/146 | 159/12 | 0 |
+| 2026-12-11 18:18 | 0:27 | 0/0/0 | 0/0/0 | 4/7/27 | 18,482/159 | einfracz / qwen3.8-27b | 172 | 19/146 | 159/13 | 0 |
 
 ## Coverage
 
@@ -111,7 +111,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ## Full-text requests
 
-_147 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_146 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
@@ -125,7 +125,6 @@ _147 abstract-screened relevant papers lack full text. Retrieve via the DOI, sav
 | `Elazab_2026.pdf` | Elazab ST et al., Tylvalosin pharmacokinetics, tissue res…, Naunyn-Schmiedeberg's archi… (2026) | pd | 5 | [10.1007/s00210-026-05074-6](https://doi.org/10.1007/s00210-026-05074-6) | [41670690](https://www.ncbi.nlm.nih.gov/pubmed/41670690) | metadata signals extractable PD data (PK/PD) |
 | `Eryavuz_2026.pdf` | Eryavuz Onmaz D et al., LC-MS/MS-Based Monitoring of Pregabalin…, Biomedical chromatography :… (2026) | pd | 5 | [10.1002/bmc.70539](https://doi.org/10.1002/bmc.70539) | [42394231](https://www.ncbi.nlm.nih.gov/pubmed/42394231) | metadata signals extractable PD data (Exposure-Response) |
 | `Esmaeili_2022.pdf` | Esmaeili T et al., Rivaroxaban population pharmacokinetic…, Journal of clinical pharmac… (2022) | pd | 5 | [10.1111/jcpt.13673](https://doi.org/10.1111/jcpt.13673) | [35504629](https://www.ncbi.nlm.nih.gov/pubmed/35504629) | metadata signals extractable PD data (pharmacodynamicmodel) |
-| `Feng_2025.pdf` | Feng C et al., Population pharmacokinetics and pharmac…, European journal of clinica… (2025) | pd | 5 | [10.1007/s00228-025-03910-x](https://doi.org/10.1007/s00228-025-03910-x) | [40884551](https://www.ncbi.nlm.nih.gov/pubmed/40884551) | metadata signals extractable PD data (PK/PD) |
 | `He_2024.pdf` | He J et al., Determination of vancomycin and meropen…, Journal of mass spectrometr… (2024) | pd | 5 | [10.1002/jms.5041](https://doi.org/10.1002/jms.5041) | [38751321](https://www.ncbi.nlm.nih.gov/pubmed/38751321) | metadata signals extractable PD data (PK/PD) |
 | `Kim_2024.pdf` | Kim H et al., A Phase I, Open-Label, Sequential, Sing…, Advances in therapy (2024) | pd | 5 | [10.1007/s12325-024-02890-1](https://doi.org/10.1007/s12325-024-02890-1) | [38833144](https://www.ncbi.nlm.nih.gov/pubmed/38833144) | metadata signals extractable PD data (PK/PD) |
 | `Love_2015.pdf` | Love EJ et al., Pharmacokinetic-pharmacodynamic modelli…, Veterinary anaesthesia and… (2015) | pd | 5 | [10.1111/vaa.12165](https://doi.org/10.1111/vaa.12165) | [24735059](https://www.ncbi.nlm.nih.gov/pubmed/24735059) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -263,7 +262,7 @@ _147 abstract-screened relevant papers lack full text. Retrieve via the DOI, sav
 | `Xie_1995.pdf` | Xie HG et al., High-performance liquid chromatographic…, Journal of chromatography.… (1995) | pgx | 5 | [10.1016/0378-4347(95)00065-q](https://doi.org/10.1016/0378-4347(95)00065-q) | [7550968](https://www.ncbi.nlm.nih.gov/pubmed/7550968) | metadata signals extractable PGX data (CYP2C19) |
 | `Ye_2024.pdf` | Ye Z et al., CYP3A4 and CYP2C19 genetic polymorphism…, Biomedicine & pharmacothera… (2024) | pgx | 5 | [10.1016/j.biopha.2024.116421](https://doi.org/10.1016/j.biopha.2024.116421) | [38719708](https://www.ncbi.nlm.nih.gov/pubmed/38719708) | metadata signals extractable PGX data (CYP3A4) |
 
-<sub>queue written 2026-10-07 15:06 UTC</sub>
+<sub>queue written 2026-12-11 18:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -378,7 +377,9 @@ _147 abstract-screened relevant papers lack full text. Retrieve via the DOI, sav
 | PGx | Fanta_2010 | not_relevant | 0 | 0 | The paper studies cyclosporine pharmacokinetics, not hippocastani_semen. |
 | popPK | Farias_2009 | irrelevant | 0 | 0 | no_text gate: only 101 chars of text extracted (&lt; 400) |
 | PD | Farias_2009 | not_relevant | 0 | 0 | The paper studies sodium anacardate from cashew nut shell liquid, not Hippocastani semen, and does not report PD parameters for the target drug. |
+| popPK | Feng_2025 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for meropenem, not hippocastani_semen. |
 | PD | Feng_2025 | not_relevant | 0 | 0 | The paper focuses on meropenem, not Hippocastani semen. |
+| PGx | Feng_2025 | not_relevant | 0 | 0 | The study focuses on meropenem and investigates the effect of renal impairment and CRRT on pharmacokinetics; it does not contain information about the drug 'hippocastani_semen' or any gene variants. |
 | PGx | Fernández-Santander_2013 | not_relevant | 0 | 0 | The paper studies Tamoxifen, not hippocastani_semen (horse chestnut extract), so it is not relevant to the specified drug. |
 | PGx | Fisher_1988 | not_relevant | 0 | 0 | The paper discusses the genetics of pulmonary surfactant protein SP-C, not a pharmacogenomic effect on the PK/PD of a drug named 'hippocastani_semen'. |
 | popPK | Fiuza_2026 | irrelevant | 0 | 0 | The paper investigates the in vitro antiparasitic activity of plant extracts, not the pharmacokinetics of hippocastani_semen. |

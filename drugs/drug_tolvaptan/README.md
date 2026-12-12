@@ -111,12 +111,12 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 14:47 | 0:07 | 10/1/0 | 4/0/0 | 1/0/5 | 16,801/182 | einfracz / qwen3.8-27b | 64 | 44/27 | 26/38 | 0 |
+| 2026-12-11 17:41 | 0:59 | 10/1/0 | 4/0/0 | 1/0/5 | 20,728/188 | einfracz / qwen3.8-27b | 72 | 48/31 | 25/47 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 224 matched, 163 returned
-- **screened:** 50  ·  **relevant:** 20
+- **screened:** 50  ·  **relevant:** 19
 - **records:** 11  ·  extracted 0  ·  needs review 10  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -124,6 +124,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Agavriloaei_2026 | irrelevant | 0 | 0 | The study evaluates urinary biomarkers and disease progression in ADPKD patients treated with tolvaptan, but does not report any pharmacokinetic parameters (CL, V, Ka, etc.) for tolvaptan. |
+| PGx | Agavriloaei_2026 | not_relevant | 0 | 0 | The paper evaluates urinary biomarkers of tubular injury in ADPKD patients but does not report any pharmacogenomic effects of gene variants on the pharmacokinetic or pharmacodynamic parameters of tolvaptan. |
 | popPK | Ahluwalia_2015 | irrelevant | 0 | 0 | This is a clinical outcome study focusing on cognition, quality of life, and MRI changes, and does not report pharmacokinetic parameters such as clearance, volume, or half-life for tolvaptan. |
 | PGx | Akutsu_2020 | not_relevant | 0 | 0 | The paper reports the development and validation of an analytical method for measuring tolvaptan enantiomers, not a pharmacogenomic effect on PK/PD parameters. |
 | PGx | Akutsu_2022 | not_relevant | 8 | 3 | The study reports a significant association between CYP3A5 genotype and tolvaptan metabolite ratios, but it does not report a fitted quantitative effect size (theta) or precise PK parameter changes attributable to the genotype in the provided abstract text. |
@@ -138,6 +140,10 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PD | Bhatt_2014 | not_relevant | 2 | 1 | The paper is a qualitative review of pharmacokinetic and pharmacodynamic properties and drug interactions, lacking specific numeric PD parameters or extractable concentration-effect curves in the provided text. |
 | PGx | Bhatt_2014 | not_relevant | 0 | 0 | The paper is a general review of PK/PD properties and drug interactions (CYP3A4, P-gp) but does not report pharmacogenomic effects of genetic variants on tolvaptan parameters. |
 | popPK | Boertien_2015 | irrelevant | 1 | 0 | The study focuses on pharmacodynamic efficacy (renal hemodynamics, TKV) and does not report quantitative pharmacokinetic parameters (CL, V, ka) for tolvaptan. |
+| popPK | Bogdan_2026 | irrelevant | 0 | 0 | This is a clinical safety and tolerability study of tolvaptan in ADPKD patients that reports dosing, discontinuation rates, and clinical outcomes, but contains no pharmacokinetic parameters (CL, V, ka, etc.). |
+| PGx | Bogdan_2026 | not_relevant | 0 | 0 | The paper describes real-world clinical outcomes, safety, and efficacy of tolvaptan in a general ADPKD population, without mentioning any pharmacogenomic studies, gene variants, or genetic influence on PK/PD parameters. |
+| popPK | Bondanelli_2023 | irrelevant | 0 | 0 | The paper is a clinical efficacy and safety study reporting plasma sodium levels, not a pharmacokinetic study reporting disposition parameters (CL, V, ka, etc.) for tolvaptan. |
+| PGx | Bondanelli_2023 | not_relevant | 0 | 0 | The paper evaluates the long-term efficacy and safety of low-dose tolvaptan in SIADH patients but does not investigate the influence of genetic variants on pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Bou_2026 | not_relevant | 0 | 0 | The paper is a review of SGLT2 inhibitors in ADPKD and does not report pharmacogenomic effects on the PK/PD of tolvaptan. |
 | popPK | Bulloch_2010 | irrelevant | 0 | 0 | The text is a qualitative review summary without specific quantitative pharmacokinetic parameters (e.g., CL, V, ka). |
 | popPK | Castro-Suárez_2020 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for nimotuzumab, not tolvaptan (which is only mentioned in the introduction). |
@@ -159,6 +165,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Gaglio_2012 | irrelevant | 0 | 0 | The paper is a clinical review focusing on the treatment of hyponatremia with tolvaptan and does not report any pharmacokinetic parameters (CL, V, ka, etc.). |
 | popPK | Gansevoort_2019 | irrelevant | 0 | 0 | The paper analyzes biomarker (copeptin) associations with clinical outcomes (kidney volume, eGFR) and contains no pharmacokinetic parameters (CL, V, t1/2, etc.) for tolvaptan. |
 | popPK | Garg_2018 | irrelevant | 0 | 0 | The study reports efficacy and safety outcomes (sodium levels, urine output) but contains no pharmacokinetic parameters (CL, V, Ka, etc.). |
+| popPK | Gokcay_2026 | irrelevant | 0 | 0 | The study is a retrospective observational cohort analyzing the correlation between geographic/climatic factors and tolvaptan tolerability/outcomes, reporting no pharmacokinetic parameters (CL, V, t1/2, etc.). |
+| PGx | Gokcay_2026 | not_relevant | 0 | 0 | The study investigates geographic and climatic influences on tolvaptan tolerability, not the effect of genetic variants on PK/PD parameters. |
 | PD | Golestaneh_2004 | not_relevant | 1 | 0 | The text is a narrative review discussing mechanisms of diuretic resistance and the general efficacy of vaptans, but it does not report any specific numeric PD parameters (e.g., Emax, EC50) or exposure-response data for tolvaptan. |
 | popPK | Gopinath_2013 | irrelevant | 0 | 0 | The paper is a clinical case report describing the therapeutic use of tolvaptan for hyponatremia, not a study reporting pharmacokinetic disposition parameters or models. |
 | popPK | Groothof_2025 | irrelevant | 0 | 0 | This is a perspective article discussing clinical trial bias and kidney function markers, containing no original pharmacokinetic parameter estimates (CL, V, ka, etc.) for tolvaptan. |
@@ -172,6 +180,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Hiramatsu_2015 | irrelevant | 0 | 0 | This is a clinical efficacy study examining residual renal function and volume control, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Honda_2024 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between rifampicin and tolvaptan, not a pharmacogenomic effect based on a gene variant or genotype. |
 | popPK | Ikeda_2019 | irrelevant | 0 | 0 | The study analyzes diuretic efficacy and physiological correlates (urine volume, free-water clearance) in CHF patients, but does not report population pharmacokinetic parameters (CL, V, ka, t1/2) for tolvaptan. |
+| popPK | Imamura_2026 | irrelevant | 0 | 0 | This is a narrative review of tolvaptan's clinical efficacy in heart failure, not a pharmacokinetic study, and it does not report quantitative PK parameters (CL, V, ka, etc.). |
+| PGx | Imamura_2026 | not_relevant | 0 | 0 | The paper is a review of tolvaptan's clinical evidence and regulatory status in heart failure; it does not report any pharmacogenomic effects on PK or PD parameters. |
 | popPK | Irazabal_2011 | irrelevant | 0 | 0 | The study reports renal clearance of endogenous markers (creatinine, uric acid, PAH, iothalamate) to assess kidney function, but does not provide quantitative population-PK parameters (CL, V, ka) for tolvaptan itself. |
 | popPK | Irazabal_2016 | irrelevant | 0 | 0 | This is a clinical efficacy study of tolvaptan for ADPKD reporting disease progression endpoints (TKV, eGFR), not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | PGx | Kawaratani_2021 | not_relevant | 4 | 5 | The paper reports a genetic variant (SVEP1) associated with clinical treatment response (efficacy/outcome) to tolvaptan, but it does not report the variant's effect on a specific pharmacokinetic or pharmacodynamic parameter (e.g., AUC, Cmax, receptor binding, specific biomarker change). |
@@ -184,6 +194,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Lica-Miler_2026 | irrelevant | 2 | 0 | The paper is a narrative review of the vaptan class that discusses tolvaptan's clinical applications and general pharmacokinetic characteristics but does not report original quantitative disposition parameters (e.g., specific CL, V, or Q values). |
 | PGx | Lica-Miler_2026 | not_relevant | 2 | 1 | The paper is a narrative review that mentions CYP3A5/SVEP1 polymorphisms as potential sources of variability, but the provided text and tables do not contain specific data, fitted effect sizes, or quantitative PK/PD parameter changes associated with these genotypes for tolvaptan. |
 | popPK | Ma_2024 | irrelevant | 0 | 0 | The paper describes a bioanalytical method for quantifying tolvaptan as a metabolite of OPC-61815, not a pharmacokinetic study reporting disposition parameters for tolvaptan itself. |
+| popPK | Makabe_2026 | irrelevant | 0 | 0 | The paper is an observational clinical study on the association between uric acid ratios and renal outcomes in ADPKD patients taking tolvaptan; it does not report pharmacokinetic parameters (CL, V, t1/2, ka) for tolvaptan. |
+| PGx | Makabe_2026 | not_relevant | 0 | 0 | The study investigates physiological biomarkers (uric acid ratio, eGFR) associated with tolvaptan therapy but contains no data on gene variants or genetic polymorphisms affecting pharmacokinetics or pharmacodynamics. |
 | popPK | Marshall_2026 | irrelevant | 0 | 0 | This is a clinical outcome study (eGFR slope) with no pharmacokinetic parameters reported. |
 | popPK | Mekahli_2023 | irrelevant | 1 | 0 | The paper is a clinical efficacy trial reporting pharmacodynamic and safety outcomes (urine osmolality, TKV, AEs) and mentions sparse PK sampling in methods, but does not report any quantitative PK parameter values (CL, V, t1/2). |
 | PD | Mekahli_2023 | not_relevant | 0 | 0 | The paper is a clinical trial report focusing on efficacy (kidney volume, eGFR) and safety; it does not report a pharmacodynamic model, exposure-response analysis, or numeric PD parameters (e.g., Emax, EC50) for tolvaptan. |
@@ -214,6 +226,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PD | Shoaf_2012_3 | not_relevant | 0 | 0 | The provided text consists of the title, abstract, and methods sections of a PK interaction study, containing no results, data, or numeric PD parameters for tolvaptan. |
 | PGx | Shoaf_2017_2 | not_relevant | 0 | 0 | The paper reports tolvaptan PK/PD (plasma concentrations, urine osmolality suppression) and dose-tolerability in ADPKD subjects, but contains no gene variant, genotype, or pharmacogenomic phenotype affecting any PK or PD parameter. |
 | popPK | Shoaf_2020 | irrelevant | 0 | 0 | The study is a safety post-hoc analysis of drug-drug interactions (statin use) and does not report quantitative pharmacokinetic parameters (CL, V, etc.) for tolvaptan. |
+| popPK | Shoaf_2025 | relevant | 4 | 7 | The study reports non-compartmental PK parameters (AUC, Cmax) but does not explicitly report clearance (CL), volume of distribution (V), or half-life derived from a population or compartmental model. |
+| PGx | Shoaf_2025 | not_relevant | 0 | 0 | The study characterizes general PK/PD in adolescents without investigating gene variants or pharmacogenomics. |
 | popPK | Slizgi_2016 | irrelevant | 0 | 0 | The paper is an in vitro mechanistic study focusing on transporter inhibition and cell accumulation, not a pharmacokinetic study reporting systemic disposition parameters like clearance, volume, or half-life. |
 | popPK | Takada_2018 | irrelevant | 0 | 0 | The paper reports on the clinical efficacy of tolvaptan in diabetic renal failure (diuretic effects) but does not contain pharmacokinetic data or quantitative disposition parameters. |
 | popPK | Thajudeen_2016 | irrelevant | 2 | 0 | This is a clinical review of tolvaptan's management of hyponatremia in cancer patients; it mentions a general half-life range (6-8 hours) but provides no specific quantitative population PK parameters like clearance, volume, or intercompartmental clearance for tolvaptan. |
@@ -238,6 +252,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Veeraveedu_2007 | irrelevant | 1 | 0 | The study is a pharmacodynamic/physiological study assessing the effects of tolvaptan on urine output and water clearance in rats with heart failure, and it does not report quantitative pharmacokinetic parameters (such as clearance, volume, or half-life) for tolvaptan. |
 | popPK | Veeraveedu_2008 | irrelevant | 0 | 0 | The study focuses on the diuretic and renal effects of tolvaptan in rats, not on quantitative pharmacokinetic parameters such as clearance, volume of distribution, or half-life. |
 | popPK | Vidic_2019 | irrelevant | 0 | 0 | The paper is a clinical outcomes study focusing on urine output and sodium levels, reporting no pharmacokinetic parameters (CL, V, ka, etc.) for tolvaptan. |
+| popPK | Wang_2026 | irrelevant | 0 | 0 | This is a clinical efficacy and safety study for hyponatremia that reports changes in serum sodium and fluid balance, but does not contain pharmacokinetic disposition parameters (CL, V, ka, etc.) for tolvaptan. |
+| PGx | Wang_2026 | not_relevant | 0 | 0 | The study reports general clinical efficacy of tolvaptan but does not contain pharmacogenomic analysis or data on the effects of specific genotypes on PK/PD parameters. |
 | popPK | Wilk_2023 | irrelevant | 0 | 0 | The study is a computational in-silico analysis of gene expression for drug repurposing and does not report any quantitative pharmacokinetic parameters (CL, V, etc.) for tolvaptan. |
 | PD | Wilk_2023 | not_relevant | 0 | 0 | The paper is an in-silico transcriptomic analysis for drug repurposing and does not report any pharmacokinetic or pharmacodynamic data, exposure-response relationships, or numeric PD parameters for tolvaptan. |
 | PGx | Wilk_2023 | not_relevant | 0 | 0 | The paper discusses drug repurposing candidates for ADPKD and mentions tolvaptan's background, but it does not report any pharmacogenomic analysis of how genetic variants affect the PK or PD parameters of tolvaptan itself. |
@@ -254,6 +270,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | PGx | pasted_20261113_1313 | not_relevant | 0 | 0 | No gene variant, genotype, or phenotype effects on tolvaptan PK/PD are reported; covariates are limited to concentration, water intake rate, and concomitant diuretics. |
 | popPK | unknown_2021 | irrelevant | 0 | 0 | no_text gate: only 85 chars of text extracted (&lt; 400) |
 | PD | unknown_2021 | not_relevant | 0 | 0 | The provided text is only a header for conference abstracts and contains no specific data, models, or parameters for tolvaptan. |
+| popPK | Şahin_2025 | irrelevant | 0 | 0 | The paper is a clinical cohort study evaluating inflammatory and renal function markers, not a pharmacokinetic study reporting disposition parameters like clearance or volume for tolvaptan. |
+| PGx | Şahin_2025 | not_relevant | 0 | 0 | The study investigates the clinical efficacy and anti-inflammatory effects of tolvaptan in ADPKD patients, but it does not report any pharmacogenomic data or effects of gene variants on the drug's pharmacokinetics or pharmacodynamics. |
 
 
 </details>

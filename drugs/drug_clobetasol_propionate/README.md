@@ -28,6 +28,7 @@ The ophthalmic suspension of clobetasol propionate is indicated for the treatmen
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | clobetasol propionate | parent | 466.97 | C25H32ClFO5 | DrugBank | [32798](https://pubchem.ncbi.nlm.nih.gov/compound/32798) | Duong_2025 |
+| clobetasol_propionate | metabolite | 466.97 | C25H32ClFO5 | DrugBank | [32798](https://pubchem.ncbi.nlm.nih.gov/compound/32798) | Duong_2026 |
 
 ## Start here
 
@@ -40,6 +41,11 @@ The ophthalmic suspension of clobetasol propionate is indicated for the treatmen
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Duong_2025_nlmixr2lib](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, IV | 2 | Duong (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Bodenlenz_2016_reference](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Bodenlenz2016_reference.md) | — | 1-compartment (no model) | 0 | Bodenlenz M et al., Kinetics of Clobetasol-17-Propionate in…, Pharmaceutical research (2016) | [10.1007/s11095-016-1960-y](https://doi.org/10.1007/s11095-016-1960-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Duong_2026_lesional](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2026_lesional.md) | — | 1-compartment (no model) | 1 | Duong JK et al., Evaluation of the Effect of Clobetasol…, Dermatology (Basel, Switzer… (2026) | [10.1159/000549781](https://doi.org/10.1159/000549781) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ non_lesional](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2026_non_lesional.md) | — | 1-compartment (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ normal](drugs/drug_clobetasol_propionate/ClobetasolPropionate_Duong2026_normal.md) | — | 1-compartment (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [van_2024_reference](drugs/drug_clobetasol_propionate/ClobetasolPropionate_van2024_reference.md) | — | 1-compartment (no model) | 0 | van Osdol WW et al., Predicting Human Dermal Drug Concentrat…, AAPS PharmSciTech (2024) | [10.1208/s12249-024-02740-x](https://doi.org/10.1208/s12249-024-02740-x) |
 
 ## ADME sites
 
@@ -67,13 +73,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 08:19 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,691/78 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-11 22:08 | 5:20 | 1/5/0 | 0/0/0 | 0/0/0 | 80,971/24,323 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 15 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 0
+- **records:** 6  ·  extracted 1  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -97,4 +103,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclobetasol_propionate%5D&amp;body=Drug%3A%20clobetasol_propionate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clobetasol_propionate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-11 22:04 UTC</sub>

@@ -90,7 +90,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:48 | 0:01 | 22/1/0 | 1/1/0 | 0/0/0 | 4,012/103 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 1 |
+| 2026-12-11 18:30 | 0:36 | 22/1/0 | 1/1/0 | 0/0/0 | 18,093/158 | einfracz / qwen3.8-27b | 12 | 0/12 | 10/2 | 1 |
 
 ## Coverage
 
@@ -98,16 +98,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 23  ·  extracted 13  ·  needs review 9  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Larson_2017_ACoP.pdf` | Kajal B. Larson et al., Ceftolozane/Tazobactam Dose Selection f… (2017) | popPK | 8 |  |  | The paper reports a population PK model for tazobactam in humans, but specific numeric parameter values (CL, V, Q, etc.) are not listed in the provided abstract/evidence. |
-
-<sub>queue written 2026-12-08 03:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -119,6 +109,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Anon_2014_ACoP_2 | irrelevant | 0 | 0 | no_text gate: only 240 chars of text extracted (&lt; 400) |
 | popPK | Assefa_2024 | irrelevant | 1 | 0 | The paper is a systematic review of PK/PD targets (efficacy indices like fT&gt;CT) and does not report pharmacokinetic disposition parameters (clearance, volume, half-life) for tazobactam. |
 | popPK | Benítez-Cano_2026 | relevant | 7 | 2 | The study is a population PK trial for tazobactam (as part of ceftolozane/tazobactam) in humans, but the specific numeric PK parameters (CL, V, Q) are likely in the supplementary material or tables not provided, with only AUC and penetration ratios visible in the text. |
+| popPK | Buendía_2025 | irrelevant | 0 | 0 | The study is a cost-effectiveness analysis and does not report pharmacokinetic parameters for tazobactam. |
+| PGx | Buendía_2025 | not_relevant | 0 | 0 | The paper is a cost-effectiveness analysis comparing ceftolozane/tazobactam and meropenem, containing no pharmacogenomic data or genetic variants. |
 | popPK | Cho_2015 | irrelevant | 2 | 0 | This is a general drug monograph/review focusing on ceftolozane, and while it mentions that a two-compartment model describes tazobactam's PK, it does not report specific quantitative parameter values (CL, V, etc.) in the provided text. |
 | popPK | Cojutti_2025 | irrelevant | 1 | 0 | The study performs population PK modeling exclusively for ceftolozane, explicitly stating that only ceftolozane concentrations were modeled, while tazobactam concentrations were measured but not used for parameter estimation. |
 | popPK | Dheyriat_2022 | irrelevant | 0 | 0 | The study is a PK/PD simulation evaluating dosage regimens, not a primary study reporting quantitative disposition parameters for tazobactam. |
@@ -140,6 +132,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Principe_2022 | irrelevant | 0 | 0 | The paper is a review of new beta-lactam/beta-lactamase inhibitor combinations and does not report quantitative population pharmacokinetic parameters for tazobactam as the subject drug, mentioning it only as part of comparator regimens like piperacillin-tazobactam or in the context of new inhibitors like enmetazobactam. |
 | popPK | Rando_2024 | irrelevant | 1 | 1 | The paper is a systematic review without original extracted numeric parameter values in the provided evidence. |
 | popPK | Roberts_2025 | irrelevant | 4 | 0 | The study reports a population PK model for piperacillin and meropenem, and while tazobactam concentrations were measured and mentioned, the text focuses on piperacillin parameters and does not provide specific quantitative disposition parameter values (CL, V, Q) for tazobactam itself in the main text. |
+| popPK | Shadravan_2026 | irrelevant | 0 | 0 | The paper is a clinical trial protocol for treating ventilator-associated pneumonia with antibiotic combinations and does not report pharmacokinetic parameters for tazobactam. |
+| PGx | Shadravan_2026 | not_relevant | 0 | 0 | The paper is a clinical trial protocol evaluating antibiotic regimens for pneumonia and contains no data on pharmacogenomics or PK/PD parameters for tazobactam. |
 | popPK | Shen_2023 | irrelevant | 0 | 0 | The paper is a review article discussing general principles of PK/PD modeling and referencing other drugs' data, without providing original quantitative PK parameter values for tazobactam. |
 | popPK | Sun_2025 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for piperacillin, not tazobactam, despite the combination product being used. |
 | popPK | Tseng_2026 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters exclusively for piperacillin, not tazobactam. |

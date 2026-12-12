@@ -1,0 +1,66 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Berahyaluronidase alfa&quot;}]"></div>
+
+# Berahyaluronidase alfa
+
+- **generic name:** Berahyaluronidase alfa
+- **ATC codes:** none (no WHO ATC code)
+- **DrugBank:** [DB22790](https://go.drugbank.com/drugs/DB22790) · **PubChem:** none
+- **groups:** approved, investigational
+
+## About
+
+**Description.** Berahyaluronidase alfa is a recombinant variant of human hyaluronidase designed to enhance dispersion and permeation of subcutaneously co-administered drugs. It is used in a fixed-dose combination with [pembrolizumab] for subcutaneous injection. This combination was approved by the US FDA in September 2025 and is indicated for various solid tumors in adults and pediatric patients 12 years and older, offering a subcutaneous option for indications previously only available via intravenous administration, including melanoma, non-small cell lung cancer, and urothelial cancer.[L54021,L54026]
+
+**Indication.** Berahyaluronidase alfa is an endoglycosidase administered in combination with [pembrolizumab] - under the brand name Keytruda QLEX - in order to improve pembrolizumab's subcutaneous absorption. Keytruda QLEX is indicated across most solid tumor indications for intravenous Keytruda.[L54021,L54026]
+
+<p><small>Source: <a href="https://go.drugbank.com/drugs/DB22790">DrugBank DB22790</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
+
+## popPK records
+
+_not available_
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=berahyaluronidase_alfa).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: Hyaluronan (degradation).</sub>
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+<details class="pk-pipeline"><summary>Pipeline details</summary>
+
+## Extraction summary
+
+| extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11 14:56 | 0:56 | 0/0/0 | 0/0/0 | 0/0/0 | 12,745/885 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+
+## Coverage
+
+- **PubMed hits:** 5 matched, 5 returned
+- **screened:** 0  ·  **relevant:** 0
+- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **scholar-agent fallback query used:** True
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Cohen_2025 | irrelevant | 2 | 0 | The study reports pharmacokinetic parameters (bioavailability, absorption rate) for pembrolizumab, not for berahyaluronidase alfa, which serves as a co-administered excipient/enzyme. |
+| popPK | Jung_2026 | irrelevant | 0 | 0 | The study evaluates berahyaluronidase alfa as an excipient/enhancer for the absorption of the antibody-drug conjugate ALT-P7, rather than reporting the pharmacokinetic parameters of berahyaluronidase alfa itself. |
+| popPK | Song_2025 | irrelevant | 1 | 0 | The study reports pharmacokinetic parameters for the active drug pembrolizumab, not for the excipient berahyaluronidase alfa, which is a co-administered enzyme. |
+| popPK | Xu_2026 | irrelevant | 0 | 0 | The paper is a narrative review of oncology antibodies where berahyaluronidase alfa is used as a delivery co-administered agent, not the subject drug for which PK parameters are reported. |
+
+
+</details>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bberahyaluronidase_alfa%5D&amp;body=Drug%3A%20berahyaluronidase_alfa%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_berahyaluronidase_alfa%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary</sub>

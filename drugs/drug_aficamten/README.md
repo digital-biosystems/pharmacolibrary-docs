@@ -23,7 +23,7 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| aficamten | parent | 337.383 | C18H19N5O2 | DrugBank | — | Lutz_2026, Xu_2025 |
+| aficamten | parent | 337.383 | C18H19N5O2 | DrugBank | — | Lutz_2026, Xu_2025, Xu_2025_2 |
 
 ## Start here
 
@@ -35,9 +35,15 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Xu_2025_nlmixr2lib](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Xu (2025) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Lutz_2026_nlmixr2lib_lvef](drugs/drug_aficamten/Aficamten_Lutz2026_nlmixr2lib_lvef.md) | — | nonlinear / manual (no model) | 0 | Lutz JD et al., Towards a Quantitative Understanding of…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70237](https://doi.org/10.1002/psp4.70237) |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_lvot_gradient_valsalva](drugs/drug_aficamten/Aficamten_Lutz2026_nlmixr2lib_lvot_gradient_valsalva.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Xu_2025_nlmixr2lib](drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Xu D et al., Toward a Quantitative Understanding of…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70099](https://doi.org/10.1002/psp4.70099) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Lutz_2026_nlmixr2lib_lvef](drugs/drug_aficamten/Aficamten_Lutz2026_nlmixr2lib_lvef.md) | — | nonlinear / manual (no model) | 0 | Lutz JD et al., Towards a Quantitative Understanding of…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70237](https://doi.org/10.1002/psp4.70237) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_lvot_gradient_valsalva](drugs/drug_aficamten/Aficamten_Lutz2026_nlmixr2lib_lvot_gradient_valsalva.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Xu_2025_2_mild_renal_impairment](drugs/drug_aficamten/Aficamten_Xu2025v2_mild_renal_impairment.md) | — | 1-compartment (no model) | 3 | Xu D et al., Effect of Hepatic Impairment or Renal I…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01481-9](https://doi.org/10.1007/s40262-025-01481-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ moderate_renal_impairment](drugs/drug_aficamten/Aficamten_Xu2025v2_moderate_renal_impairment.md) | — | 1-compartment (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ normal_renal_function](drugs/drug_aficamten/Aficamten_Xu2025v2_normal_renal_function.md) | — | 1-compartment (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ pk_parametera](drugs/drug_aficamten/Aficamten_Xu2025v2_pk_parametera.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference_normal_hepatic_function](drugs/drug_aficamten/Aficamten_Xu2025v2_reference_normal_hepatic_function.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ test_moderate_hepatic_impairment](drugs/drug_aficamten/Aficamten_Xu2025v2_test_moderate_hepatic_impairment.md) | — | 1-compartment (no model) | 0 |  |  |
 
 ## ADME sites
 
@@ -65,13 +71,13 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 3/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-12 00:09 | 8:40 | 3/6/0 | 0/0/0 | 0/0/0 | 123,355/33,948 | einfracz / qwen3.8-27b | 7 | 4/3 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 9 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 7  ·  **relevant:** 0
+- **records:** 9  ·  extracted 1  ·  needs review 2  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 
@@ -79,4 +85,4 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baficamten%5D&amp;body=Drug%3A%20aficamten%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aficamten%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-12 00:03 UTC</sub>

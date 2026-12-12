@@ -29,7 +29,8 @@ Bamlanivimab in combination with etesevimab is used to treat mild to moderate co
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ete, peripheral1_ete, virus, t…</sub> | [Chigutsa_2021_nlmixr2lib_etesevimab](drugs/drug_bamlanivimab/Bamlanivimab_Chigutsa2021_nlmixr2lib_etesevimab.md) | — | nonlinear / manual (no model) | 0 | Chigutsa E et al., Population Pharmacokinetics and Pharmac…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2420](https://doi.org/10.1002/cpt.2420) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Chen_2021_reference](drugs/drug_bamlanivimab/Bamlanivimab_Chen2021_reference.md) | — | 1-compartment (no model) | 1 | Chen P et al., First-in-Human Study of Bamlanivimab in…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2405](https://doi.org/10.1002/cpt.2405) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ete, peripheral1_ete, virus, t…</sub> | [Chigutsa_2021_nlmixr2lib_etesevimab](drugs/drug_bamlanivimab/Bamlanivimab_Chigutsa2021_nlmixr2lib_etesevimab.md) | — | nonlinear / manual (no model) | 0 | Chigutsa E et al., Population Pharmacokinetics and Pharmac…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2420](https://doi.org/10.1002/cpt.2420) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -43,34 +44,27 @@ Bamlanivimab in combination with etesevimab is used to treat mild to moderate co
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 11:35 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,512/77 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 1 |
+| 2026-12-11 19:22 | 6:32 | 2/0/0 | 0/0/0 | 0/0/0 | 98,217/12,942 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 1
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Knab_2021_PAGE.pdf` | Timothy Knab et al., A Physiologically-based Pharmacokinetic…, PAGE (2021) | popPK | 6 |  |  | The paper describes a PBPK modeling approach for bamlanivimab but does not provide specific numeric population PK parameter estimates (CL, V) in the extracted text, relying instead on simulation and general dose predictions. |
-
-<sub>queue written 2026-12-07 11:35 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Ernest_2022 | irrelevant | 2 | 0 | The study is a PK/PD analysis of symptom resolution and viral load, and while it mentions using a two-compartment PK model for bamlanivimab, the specific numeric PK parameter estimates (CL, V, etc.) are not reported in the provided text or tables (they are cited as coming from a separate previous study or are used only as covariates). |
+| popPK | Gomari_2023 | irrelevant | 0 | 0 | This is a computational biology study focusing on the structural properties of the SARS-CoV-2 Spike protein and antibody design via Rosetta, containing no pharmacokinetic data. |
 | popPK | Knab_2021_PAGE | irrelevant | 6 | 0 | The paper describes a PBPK modeling approach for bamlanivimab but does not provide specific numeric population PK parameter estimates (CL, V) in the extracted text, relying instead on simulation and general dose predictions. |
+| popPK | Ks_2023 | irrelevant | 0 | 0 | This is a molecular docking and dynamics study of antibody binding affinity, not a pharmacokinetic study. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbamlanivimab%5D&amp;body=Drug%3A%20bamlanivimab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bamlanivimab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-11 19:17 UTC</sub>

@@ -89,12 +89,12 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:39 | 0:10 | 18/1/0 | 4/0/0 | 0/0/0 | 6,666/1,389 | einfracz / qwen3.8-27b | 10 | 2/8 | 10/0 | 0 |
+| 2026-12-11 18:36 | 0:52 | 18/1/0 | 4/0/0 | 0/0/0 | 31,837/944 | einfracz / qwen3.8-27b | 11 | 3/8 | 10/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 71 matched, 20 returned
-- **screened:** 9  ·  **relevant:** 9
+- **screened:** 10  ·  **relevant:** 10
 - **records:** 19  ·  extracted 2  ·  needs review 16  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -113,6 +113,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Onita_2025 | relevant | 10 | 2 | This is a population PK study of sulbactam in humans, but the specific numeric parameter estimates (CL, V, Q) are explicitly stated to be in Table S1 (Supplementary Material), which is not provided in the evidence; only derived PD breakpoint MICs and comparisons to other studies' values are present. |
 | popPK | Soto_2012_PAGE | irrelevant | 2 | 0 | The study describes a population PK model for sulbactam in humans, but the evidence text does not contain any quantitative numeric parameter values (e.g., specific CL, V, or Q estimates), stating only that they are similar to previously reported values. |
 | popPK | Soutric_2006 | irrelevant | 2 | 0 | This is a review article that summarizes literature but does not present original quantitative PK parameter values for sulbactam in the provided evidence. |
+| PGx | Zhu_2022 | not_relevant | 0 | 0 | The paper presents a physiologically based pharmacokinetic (PBPK) modeling study of sulbactam in adults and pediatrics, but it does not investigate or report on any gene variants, genotypes, or pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters. |
 
 
 </details>

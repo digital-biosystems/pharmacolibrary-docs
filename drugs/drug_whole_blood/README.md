@@ -31,14 +31,21 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 0/1/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-11 18:48 | 0:34 | 0/1/0 | 0/0/0 | 0/0/0 | 21,874/158 | einfracz / qwen3.8-27b | 23 | 0/1 | 22/1 | 0 |
 
 ## Coverage
 
-- **PubMed hits:** 0 matched, 0 returned
+- **PubMed hits:** 48452 matched, 119 returned
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Yang_2024_2 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for meropenem, not for the subject drug 'whole_blood'. |
+| PGx | Yang_2024_2 | not_relevant | 0 | 0 | The paper reports a PBPK/PD modeling study for meropenem in critically ill patients and does not discuss or quantify any pharmacogenomic effects (gene variants) on pharmacokinetics or pharmacodynamics. |
 
 
 </details>

@@ -39,7 +39,7 @@ Escherichia coli is classified as an antidiarrheal microorganism used for diarrh
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 19:52 | 20:56 | 8/1/0 | 0/0/0 | 0/0/0 | 734,636/30,227 | ollama / qwen3.8:27b-mtp-q8_0 | 63 | 4/62 | 62/1 | 0 |
+| 2026-12-11 18:52 | 0:13 | 8/1/0 | 0/0/0 | 0/0/0 | 24,931/2,552 | einfracz / qwen3.8-27b | 63 | 4/62 | 61/2 | 0 |
 
 ## Coverage
 
@@ -69,7 +69,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Uno_2017.pdf` | Uno T et al., Metabolism of 7-ethoxycoumarin, flavano…, Biopharmaceutics & drug dis… (2017) | pgx | 5 | [10.1002/bdd.2090](https://doi.org/10.1002/bdd.2090) | [28758225](https://www.ncbi.nlm.nih.gov/pubmed/28758225) | metadata signals extractable PGX data (CYP2C9) |
 | `Uno_2018.pdf` | Uno T et al., Metabolism of steroids by cytochrome P4…, Biopharmaceutics & drug dis… (2018) | pgx | 5 | [10.1002/bdd.2153](https://doi.org/10.1002/bdd.2153) | [30098040](https://www.ncbi.nlm.nih.gov/pubmed/30098040) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-10-04 19:38 UTC</sub>
+<sub>queue written 2026-12-11 18:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -183,7 +183,8 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Risch_2024 | not_relevant | 0 | 0 | The paper describes antimicrobial resistance mechanisms in bacteria (E. coli) involving gene mutations, which is not a pharmacogenomic effect on a PK/PD parameter in a human host. |
 | popPK | Rohani_2023 | irrelevant | 0 | 0 | no_text gate: only 79 chars of text extracted (&lt; 400) |
 | PGx | Rudd_1987 | not_relevant | 0 | 0 | The paper investigates the genetic regulation of the his operon by DNA supercoiling and gyrA mutations in bacteria, not the pharmacokinetics or pharmacodynamics of a drug in a host organism. |
-| popPK | Sadouki_2025 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic time-kill assay of antibiotics against E. coli, not a pharmacokinetic study of E. coli as a drug. |
+| popPK | Sadouki_2025 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic time-kill assay investigating antibiotic interactions against Escherichia coli as a pathogen, not a pharmacokinetic study of Escherichia coli as a drug. |
+| PGx | Sadouki_2025 | not_relevant | 0 | 0 | The paper studies pharmacodynamic drug-drug interactions of antibiotics against E. coli and does not report pharmacogenomic effects of human gene variants on PK/PD parameters. |
 | PGx | Sagitov_1993 | not_relevant | 0 | 0 | The paper studies the mechanism of RNA polymerase mutations in E. coli and does not report pharmacokinetic or pharmacodynamic parameters of a drug. |
 | popPK | Sang_2015 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for the drug enrofloxacin (and its metabolite ciprofloxacin) in broilers, not for Escherichia coli, which is the target pathogen. |
 | PGx | Sanmugam_2024 | not_relevant | 0 | 0 | The paper describes the fabrication and antibacterial efficacy of a silver nanocomposite bandage, not a pharmacogenomic study of a drug's PK/PD parameters. |

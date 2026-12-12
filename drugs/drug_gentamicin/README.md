@@ -187,7 +187,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 10:25 | 0:01 | 108/7/0 | 3/0/0 | 0/0/0 | 805/68 | einfracz / qwen3.8-27b | 16 | 2/6 | 8/0 | 0 |
+| 2026-12-11 19:45 | 0:30 | 108/7/0 | 3/0/0 | 0/0/0 | 15,592/157 | einfracz / qwen3.8-27b | 17 | 2/7 | 8/1 | 0 |
 
 ## Coverage
 
@@ -195,16 +195,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 17  ·  **relevant:** 16
 - **records:** 115  ·  extracted 24  ·  needs review 82  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Weber_1992_PAGE.pdf` | Willi Weber et al., Population Kinetics of Gentamicin in Ne…, PAGE (1992) | popPK | 9 |  |  | The paper reports a population PK model for gentamicin in neonates, but no specific numeric parameter values (CL, V, etc.) are present in the provided text. |
-
-<sub>queue written 2026-12-08 10:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -253,6 +243,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Nielsen_2008_PAGE | relevant | 10 | 2 | The paper describes a population PK model for gentamicin in neonates, but the specific numeric parameter values (CL, V, Q) are not explicitly listed in the provided abstract text. |
 | popPK | Ratcliffe_2026_PAGE | relevant | 5 | 2 | The study reports qualitative performance metrics (prediction errors) for gentamicin clearance scaling methods in pediatric patients but does not provide specific numeric PK parameter values (CL, V, etc.) in the evidence. |
 | popPK | RodríguezBáez_2026_PAGE | irrelevant | 2 | 0 | This is a methodological study on the impact of body weight normalization on parameter precision, focusing on simulation statistics (RSE/RRMSE) rather than reporting the actual quantitative gentamicin PK parameter values (CL, V) as the primary result. |
+| popPK | Sadouki_2025 | irrelevant | 0 | 0 | The paper reports in-vitro pharmacodynamic (PD) parameters (EMax, IC50) rather than pharmacokinetic (PK) disposition parameters for gentamicin. |
+| PGx | Sadouki_2025 | not_relevant | 0 | 0 | The paper investigates in-vitro drug-drug pharmacodynamic interactions without any assessment of genetic variants or patient-specific pharmacogenomic factors. |
 | popPK | Schmulenson_2018_PAGE | relevant | 7 | 2 | The paper applies a PBPK model to gentamicin (a paradigm compound) to assess CKD impact, which is relevant PK modeling, but the specific quantitative parameter values (CL, V) are not listed in the evidence, only predictive performance metrics. |
 | popPK | Schöning_2026_PAGE | irrelevant | 4 | 0 | The paper describes a methodology for covariate imputation in PopPK models for gentamicin and aminoglycosides, but it does not provide the specific quantitative parameter values (CL, V, etc.) in the evidence, only qualitative comparisons and references to published literature. |
 | popPK | Standing_2011_PAGE | irrelevant | 1 | 0 | The paper is a simulation study using a gentamicin model derived from an external dataset (reference [2]), and no quantitative PK parameters (CL, V, etc.) for gentamicin are reported in the evidence. |

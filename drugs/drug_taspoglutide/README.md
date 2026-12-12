@@ -32,9 +32,8 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Li_2015_FPG](drugs/drug_taspoglutide/pd_Li_2015_FPG.md) | FPG ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015) | [10.1016/j.jsps.2014.11.008](https://doi.org/10.1016/j.jsps.2014.11.008) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Li_2015_HbA1c](drugs/drug_taspoglutide/pd_Li_2015_HbA1c.md) | HbA1c ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015) | [10.1016/j.jsps.2014.11.008](https://doi.org/10.1016/j.jsps.2014.11.008) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Li_2015_2_WT](drugs/drug_taspoglutide/pd_Li_2015_2_WT.md) | body weight loss ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., The efficacy of placebo-adjusted taspog…, Die Pharmazie (2015) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Li_2015_FPG](drugs/drug_taspoglutide/pd_Li_2015_FPG.md) | fasting plasma glucose ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015) | [10.1016/j.jsps.2014.11.008](https://doi.org/10.1016/j.jsps.2014.11.008) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Li_2015_2_WT](drugs/drug_taspoglutide/pd_Li_2015_2_WT.md) | WT loss ← taspoglutide · direct Emax (saturable) effect | — | Li HQ et al., The efficacy of placebo-adjusted taspog…, Die Pharmazie (2015) | — |
 
 ## ADME sites
 
@@ -57,23 +56,40 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-08-26 21:26 | 4:18 | 1/0/0 | 0/3/0 | 0/0/0 | 111,915/1,286 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 1/2 | 2/0 | 0 |
+| 2026-12-12 03:24 | 1:41 | 1/0/0 | 2/0/0 | 0/0/0 | 51,372/8,678 | einfracz / qwen3.8-27b | 2 | 1/2 | 2/0 | 0 |
 
 ## Coverage
 
-- **PubMed hits:** 11 matched, 11 returned
-- **screened:** 0  ·  **relevant:** 0
+- **PubMed hits:** 16 matched, 16 returned
+- **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Kapitza_2009.pdf` | Kapitza C et al., Pharmacokinetic and pharmacodynamic pro…, Diabetic medicine : a journ… (2009) | popPK | 10 | [10.1111/j.1464-5491.2009.02854.x](https://doi.org/10.1111/j.1464-5491.2009.02854.x) | [19929995](https://pubmed.ncbi.nlm.nih.gov/19929995) | The study is a primary PK study for taspoglutide in humans, but the abstract only describes general trends (time to peak, duration) and lacks specific numeric values for CL, V, or half-life. |
+| `Giraudon_2017.pdf` | Giraudon M et al., Effect of varying degrees of renal impa…, Diabetes, obesity & metabol… (2017) | popPK | 9 | [10.1111/dom.12850](https://doi.org/10.1111/dom.12850) | [27981717](https://pubmed.ncbi.nlm.nih.gov/27981717) | The paper reports quantitative PK parameters (AUClast, Cmax) and their percent changes for taspoglutide in a single-dose study, although specific model parameters (CL, V) are not explicitly listed. |
+
+<sub>queue written 2026-12-12 03:23 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Bogman_2019 | irrelevant | 0 | 0 | The study assesses the impact of taspoglutide on the pharmacokinetics of other drugs (lisinopril, warfarin, etc.) rather than reporting quantitative disposition parameters (CL, V, etc.) for taspoglutide itself. |
+| popPK | Böttger_2018 | irrelevant | 1 | 0 | This is an in-vitro mechanistic study of prodrug release kinetics in mouse serum, not a pharmacokinetic study reporting disposition parameters like clearance or volume for taspoglutide. |
+| popPK | Christensen_2010 | irrelevant | 0 | 0 | This is a review article summarizing GLP-1 agonists, and the provided evidence contains no quantitative PK parameter values for taspoglutide. |
+| popPK | Heinig_2011 | irrelevant | 2 | 0 | The paper describes an analytical LC-MS/MS method for taspoglutide and does not report any pharmacokinetic parameter values (CL, V, ka, t1/2). |
 | popPK | Kalra_2016 | irrelevant | 0 | 0 | The paper is a general review of GLP-1 receptor agonists that mentions taspoglutide only in the search terms and does not provide any quantitative pharmacokinetic parameters for it. |
 | PD | Kalra_2016 | not_relevant | 1 | 0 | The paper is a narrative review of GLP-1 receptor agonists that summarizes clinical trial outcomes (efficacy/safety) but does not report specific pharmacokinetic/pharmacodynamic modeling or numeric PD parameters (e.g., Emax, EC50) for taspoglutide. |
+| popPK | Kapitza_2009 | relevant | 10 | 2 | The study is a primary PK study for taspoglutide in humans, but the abstract only describes general trends (time to peak, duration) and lacks specific numeric values for CL, V, or half-life. |
 | popPK | Li_2015 | irrelevant | 2 | 1 | The paper is a pharmacodynamic (PD) model-based meta-analysis focusing on efficacy (FPG/HbA1c) rather than pharmacokinetic (PK) disposition parameters like clearance or volume. |
 | popPK | Li_2015_2 | irrelevant | 2 | 0 | The study is a pharmacodynamic (PD) model of body weight loss, not a pharmacokinetic (PK) study, and does not report quantitative disposition parameters like clearance or volume for taspoglutide. |
+| popPK | Sebokova_2010 | irrelevant | 3 | 0 | The paper reports in vitro stability, receptor binding, and in vivo pharmacodynamic (insulin secretion) data, but provides no quantitative systemic pharmacokinetic parameters (CL, V, ka, etc.) for taspoglutide. |
 
 
 </details>

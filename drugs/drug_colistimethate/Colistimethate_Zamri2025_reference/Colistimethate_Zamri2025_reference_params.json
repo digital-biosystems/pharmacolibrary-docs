@@ -1,0 +1,41 @@
+{
+ "dose_source": "library default",
+ "model_id": "Colistimethate_Zamri2025_reference",
+ "molar_masses": {
+  "central.C": 1.155455,
+  "peripheral.C": 1.155455
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "parameters": {
+  "Cl": 1.925e-05,
+  "F": 1.0,
+  "MM": 1.155455,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00017285714285714287,
+  "VdpPerKg": 0.00017571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.216666666666667e-06,
+  "k21": 2.216666666666667e-06,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2006.964118537101
+ },
+ "reference_peaks": {
+  "central.C": 0.0005258518198631121
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

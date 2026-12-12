@@ -1,7 +1,7 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Taspoglutide&quot;,&quot;href&quot;:&quot;drugs/drug_taspoglutide/&quot;},{&quot;label&quot;:&quot;Li_2015 \u00b7 PD FPG&quot;}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Taspoglutide&quot;,&quot;href&quot;:&quot;drugs/drug_taspoglutide/&quot;},{&quot;label&quot;:&quot;Li_2015 \u00b7 PD fasting plasma glucose&quot;}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# FPG — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+# fasting plasma glucose — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -13,7 +13,7 @@
 
 ## Record summary
 
-**As extracted:** Taspoglutide (measured concentrations) drives FPG (in mmol/l): direct Emax (saturable) effect.
+**As extracted:** Taspoglutide (measured concentrations) drives fasting plasma glucose (in mmol/l): direct Emax (saturable) effect.
 
 **Model:** No model was generated from this record.
 
@@ -25,7 +25,7 @@
 - **model family:** `emax`
 - **driver:** `conc_no_pk`
 - **tier:** population
-- **effect:** inhibition/unknown
+- **effect:** inhibition/proportional
 
 ## Citation
 Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical journa… (2015)
@@ -34,16 +34,13 @@ Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical j
 ## Parameters
 | role | label (paper) | Q-code · name | value | unit | link | source |
 |---|---|---|---|---|---|---|
-| PK (driver) | Pmax_F(mmol/l)e — Estimate | `Q32` ·  | -0.371 |  | llm | t0010:row1:col1 |
-| PK (driver) | Kp_F (1/week)e — Estimate | `Q358` ·  | 0.781 |  | llm | t0010:row2:col1 |
-| PK (driver) | Dmax_F (mmol/l) — Estimate | `Q32` ·  | -2.39 | mmol/l | llm | t0010:row3:col1 |
-| PK (driver) | Dmax_F (mmol/l) — R.S.E (%) | `Q32` ·  | 6 | mmol/l | llm | t0010:row3:col2 |
-| PK (driver) | Dmax_F (mmol/l) — ITVd (%) | `Q32` ·  | 24.8 | mmol/l | llm | t0010:row3:col3 |
-| PD (effect) | IC50_F (pmol/l) — Estimate | `Q322` ·  | 25.3 | pmol/l | llm | t0010:row4:col1 |
-| PD (effect) | IC50_F (pmol/l) — R.S.E (%) | `Q322` ·  | 0 | pmol/l | llm | t0010:row4:col2 |
-| PD (effect) | IC50_F (pmol/l) — ITVd (%) | `Q322` ·  | 5.43 | pmol/l | llm | t0010:row4:col3 |
-| PK (driver) | Kdrug_F (1/week) — Estimate | `Q358` ·  | 2.0 |  | llm | t0010:row5:col1 |
-| PK (driver) | Kdrug_F (1/week) — ITVd (%) | `Q358` ·  | 12.5 |  | llm | t0010:row5:col3 |
+| — | Pmax_F | `Q100` ·  | -0.371 | mmol/l | nil | Li_2015:pdv3 |
+| — | Kp_F | `Q100` ·  | 0.781 | 1/week | nil | Li_2015:pdv3 |
+| PD (effect) | Dmax_F | `Q323` ·  | -2.39 | mmol/l | llm | Li_2015:pdv3 |
+| PD (effect) | IC50_F | `Q322` ·  | 25.3 | pmol/l | llm | Li_2015:pdv3 |
+| — | Kdrug_F | `Q100` ·  | 2.0 | 1/week | nil | Li_2015:pdv3 |
+| — | b | `Q100` ·  | 0.194 |  | nil | Li_2015:pdv3 |
+| — | c | `Q100` ·  | 0.182 |  | nil | Li_2015:pdv3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -52,28 +49,18 @@ Li HQ et al., Utilization of model-based meta-analysi…, Saudi pharmaceutical j
 
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (8/20 fields) | 12 |
+| `gpt-oss-120b` | not confirmed | 0.75 (6/8 fields) | 2 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `effect_form` | unknown | proportional | mismatch |
-| `gpt-oss-120b` | `parameters[Q322]` | 0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q324]` |  | 0.194 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q326]` |  | 12.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q32]` |  | 29.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q32]` | 6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q358]` | 0.781 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q358]` | 2.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q358]` | 12.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q410]` |  | 0.781 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q410]` |  | 37.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[Q47]` |  | 2.0 | only_one_extracted |
+| `gpt-oss-120b` | `effect_form` | proportional | additive | mismatch |
+| `gpt-oss-120b` | `parameters[Q324]` |  | -0.371 | only_one_extracted |
 
 </details>
 
@@ -85,9 +72,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

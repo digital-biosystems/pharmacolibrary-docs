@@ -105,24 +105,14 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 03:23 | 0:21 | 21/2/0 | 14/0/0 | 0/0/0 | 5,042/2,545 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-11 18:32 | 0:21 | 21/2/0 | 14/0/0 | 0/0/0 | 31,677/1,000 | einfracz / qwen3.8-27b | 4 | 1/3 | 2/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 142 matched, 20 returned
-- **screened:** 7  ·  **relevant:** 7
+- **screened:** 8  ·  **relevant:** 8
 - **records:** 23  ·  extracted 5  ·  needs review 16  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Bouchene_2012_PAGE.pdf` | Salim Bouchene et al., Whole Body Physiologically-Based Pharma…, PAGE (2012) | popPK | 10 |  |  | The paper reports a quantitative PBPK model for colistin in humans, with specific numeric values for clearance and volume of distribution provided in the results section. |
-
-<sub>queue written 2026-12-08 00:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -142,11 +132,14 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Phee_2015_PAGE | irrelevant | 0 | 0 | The paper is a mechanistic PK/PD study of colistin-fusidic acid synergy using in vitro and invertebrate (G. mellonella) models, and it explicitly states that "Published PK models were used" rather than reporting new quantitative disposition parameters (CL, V, etc.) for colistin in this work. |
 | popPK | PillayfuentesLorente_2026_PAGE | relevant | 8 | 2 | The paper describes a simulation study using a population PK model for colistin in neonates but does not report the specific numeric parameter values (clearance, volume) for the colistin model, only relative bias and RSE of sampling strategies. |
 | popPK | Rognås_2021_PAGE | irrelevant | 0 | 0 | The study models the effect of colistin on serum creatinine (pharmacodynamics/toxicity) rather than the pharmacokinetic disposition parameters (CL, V, Q, etc.) of colistin itself, which were derived from a previously published model. |
+| popPK | Shadravan_2026 | irrelevant | 0 | 0 | This is a clinical trial protocol for VAP treatment efficacy and safety, not a pharmacokinetic study, and contains no PK parameters (CL, V, t1/2) for colistin. |
+| PGx | Shadravan_2026 | not_relevant | 0 | 0 | The paper is a clinical trial protocol comparing antibiotic regimens for pneumonia and contains no pharmacogenomic data or analysis of genotype effects on PK/PD. |
 | popPK | Sun_2025 | relevant | 10 | 0 | The paper describes a population PK model for colistin sulfate in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Sörensson_2022_PAGE | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic (morphological) study of bacteria and does not report population pharmacokinetic disposition parameters (CL, V, etc.) for colistin in a biological host. |
 | popPK | Zabidi_2021 | irrelevant | 2 | 0 | This is a systematic review that discusses discrepancies in PK parameters but does not provide original quantitative values or a specific population PK model in the provided evidence. |
 | popPK | Zamri_2025 | irrelevant | 2 | 3 | This is a systematic review summarizing ranges from other studies rather than reporting original quantitative PK parameters or a specific population PK model for colistin. |
 | popPK | Zhao_2019_PAGE | irrelevant | 0 | 0 | This is an in vitro in silico PKPD study of antibiotic combination effects, not a pharmacokinetic study of colistin disposition in a host. |
+| PGx | Zhu_2022 | not_relevant | 0 | 0 | The paper describes a PBPK model for colistin in pediatrics but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 
 
 </details>

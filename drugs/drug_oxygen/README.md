@@ -46,7 +46,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:05 | 0:04 | 0/0/0 | 0/1/0 | 0/0/0 | 3,808/149 | einfracz / qwen3.8-27b | 8 | 2/6 | 7/1 | 0 |
+| 2026-12-11 18:18 | 0:21 | 0/0/0 | 0/1/0 | 0/0/0 | 27,111/1,128 | einfracz / qwen3.8-27b | 9 | 3/6 | 7/2 | 0 |
 
 ## Coverage
 
@@ -79,6 +79,8 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 | popPK | Lavrinenko_2022 | irrelevant | 0 | 0 | This is a biophysical model of hemoglobin oxygenation (Hill/Adair curve fitting), not a pharmacokinetic study of oxygen disposition; no CL/V/ka/population-PK parameters are reported. |
 | popPK | Lavrinenko_2023 | irrelevant | 0 | 0 | This is a review of mathematical models for oxygen binding to hemoglobin (biochemistry/physics), not a pharmacokinetic study of oxygen disposition in a biological system. |
 | PGx | Lavrinenko_2023 | not_relevant | 0 | 0 | The paper reviews mathematical models of oxygen binding to hemoglobin and does not report any pharmacogenomic effects (gene variants) on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Ronchi_2027 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of the drug VC108, not oxygen; oxygen (mpO2) is the pharmacodynamic endpoint. |
+| PGx | Ronchi_2027 | not_relevant | 0 | 0 | The paper investigates pharmacogenomic effects (sex/body weight) on the PK of the drug VC108, not on the PK/PD of oxygen itself, and does not report gene variants affecting oxygen parameters. |
 | popPK | Suga_1990 | irrelevant | 0 | 0 | The paper is a review of cardiac mechanics and energetics concepts (Emax, PVA) and does not report pharmacokinetic parameters for oxygen. |
 | PGx | Suga_1990 | not_relevant | 0 | 0 | The paper reviews cardiac mechanics and energetics (Emax, PVA) and is unrelated to pharmacogenomics or oxygen pharmacokinetics. |
 | popPK | Thompson_2012 | irrelevant | 0 | 0 | The paper is a review of hydroxocobalamin for cyanide poisoning, not a study of oxygen pharmacokinetics. |

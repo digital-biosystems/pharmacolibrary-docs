@@ -12,7 +12,7 @@
 <div class="pk-model-meta" hidden drug="aficamten" model-id="Aficamten_Lutz2026_nlmixr2lib_lvot_gradient_valsalva" status="needs_review" stale="false" population="" measured-compound="aficamten" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-Lutz JD, Wada R, Jacoby DL, Heitner SB, Kupfer S, German P. Towards a Quantitative Understanding of Aficamten Clinical Pharmacology: Pharmacokinetic-Cardiodynamic Modeling to Support Safety and Efficacy. CPT: pharmacometrics & systems pharmacology (2026).
+Lutz JD, Wada R, Jacoby DL, Heitner SB, Kupfer S, German P. Towards a Quantitative Understanding of Aficamten Clinical Pharmacology: Pharmacokinetic-Cardiodynamic Modeling to Support Safety and Efficacy. CPT: pharmacometrics & systems pharmacology 15(5):e70237 (2026).
   ·  DOI: [10.1002/psp4.70237](https://doi.org/10.1002/psp4.70237)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lutz_2026_aficamten_lvot_gradient_valsalva`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lutz_2026_aficamten_lvot_gradient_valsalva.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CAV = None, LVOT_GRADIENT_VALSALVA_BL = 90, READ_SITE = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)

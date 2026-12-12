@@ -1,0 +1,47 @@
+{
+ "dose_source": "paper",
+ "model_id": "Meropenem_GarcaOrueta2026_estimates_rse_piperacillin",
+ "molar_masses": {
+  "C_central": 0.383463,
+  "C_peripheral1": 0.383463
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  231.0,
+  700.0,
+  7000.0
+ ],
+ "parameters": {
+  "Cl": 1.3888888888888888e-07,
+  "F": 1.0,
+  "MM": 0.383463,
+  "Tlag": 0.0,
+  "VdPerKg": 4.5714285714285716e-05,
+  "VdpPerKg": 1.9999999999999998e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.000231,
+  "k12": 1.4166666666666668e-07,
+  "k21": 1.4166666666666668e-07,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 11074.9795595457
+ },
+ "reference_peaks": {
+  "C_central": 0.03543460583562406
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

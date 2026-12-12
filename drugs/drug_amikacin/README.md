@@ -159,7 +159,7 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 10:24 | 0:02 | 46/9/0 | 14/0/0 | 5/0/2 | 976/71 | einfracz / qwen3.8-27b | 44 | 45/1 | 26/18 | 1 |
+| 2026-12-11 18:55 | 0:18 | 46/9/0 | 14/0/0 | 5/0/2 | 24,042/160 | einfracz / qwen3.8-27b | 45 | 45/2 | 26/19 | 1 |
 
 ## Coverage
 
@@ -167,16 +167,6 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 - **screened:** 25  ·  **relevant:** 22
 - **records:** 55  ·  extracted 18  ·  needs review 28  ·  rejected 9  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Laffont_1993_PAGE.pdf` | A. Laffont et al., Multicenter Study Of Amikacyn PK From P…, PAGE (1993) | popPK | 10 |  |  | The paper describes a population PK study for amikacin in humans using a one-compartment model, but no specific numeric parameter values (CL, V) are provided in the evidence. |
-
-<sub>queue written 2026-12-08 10:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -208,6 +198,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Farnia_2016 | irrelevant | 0 | 0 | This is a microbiological/molecular susceptibility study of Mycobacterium simiae, not a pharmacokinetic study; amikacin is a testing agent, not a subject of PK modeling. |
 | PGx | Farnia_2016 | not_relevant | 0 | 0 | The study evaluates molecular drug susceptibility of Mycobacterium simiae to antibiotics, not the effect of human genetic variants on amikacin pharmacokinetics or pharmacodynamics. |
 | PGx | Feng_2013 | not_relevant | 0 | 0 | Reports diagnostic accuracy for detecting amikacin resistance, not effects of genotype on amikacin PK or PD parameters. |
+| popPK | Fooladfar_2026 | irrelevant | 0 | 0 | This is an in-vitro antimicrobial susceptibility study (MIC determination) for P. aeruginosa, not a pharmacokinetic study reporting disposition parameters for amikacin. |
+| PGx | Fooladfar_2026 | not_relevant | 0 | 0 | The study investigates antimicrobial susceptibility and synergy against P. aeruginosa, not the effect of human host genotypes on amikacin PK/PD parameters. |
 | popPK | Friedland_2003 | irrelevant | 0 | 0 | The paper reports antimicrobial susceptibility and resistance patterns (MICs) of bacteria to amikacin, not pharmacokinetic parameters (CL, V, half-life) of amikacin in a biological system. |
 | PGx | Friedland_2003 | not_relevant | 0 | 0 | The paper reports antimicrobial susceptibility patterns (resistance rates) of bacterial isolates to amikacin and other drugs, not pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters in humans. |
 | popPK | Halwani_2007 | irrelevant | 0 | 0 | The study is an in-vitro investigation of liposomal drug delivery and antibacterial efficacy (MICs, time-kill, membrane fusion) rather than a pharmacokinetic study reporting disposition parameters like clearance or volume. |
