@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 94 mg oral (L01EF01)",
+ "model_id": "Palbociclib_Royer2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4475328
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.6194444444444444e-05,
+  "F": 1.0,
+  "MM": 0.4475328,
+  "Tlag": 2368.8,
+  "VdPerKg": 0.022571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 9.4e-05,
+  "ka": 5.1944444444444446e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 41555.11022044088
+ },
+ "reference_peaks": {
+  "C_central": 3.992096805759868e-05
+ },
+ "stop_time": 432000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

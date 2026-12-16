@@ -1,0 +1,75 @@
+{
+ "dose_source": "paper",
+ "model_id": "D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg",
+ "molar_masses": {
+  "retainedFraction": 0.371524
+ },
+ "note": "Values for the shared TK_Retention_1.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "retainedFraction"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  140.0,
+  630.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 126.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 146.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 175.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 215.0
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.3
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.5
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.7
+   },
+   {
+    "source": "Cho_2012:other_prose",
+    "value_si": 13.9
+   }
+  ]
+ },
+ "parameters": {
+  "A[1]": 1.0,
+  "MM": 0.371524,
+  "Tb[1]": 42120.00000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00014
+ },
+ "reference_peak_times": {
+  "retainedFraction": 519.438877755511
+ },
+ "reference_peaks": {
+  "retainedFraction": 0.9962303900513904
+ },
+ "stop_time": 259200.0,
+ "template": "TK_Retention_1",
+ "template_fmu": "TK_Retention_1.fmu",
+ "title": "Body burden simulated by the retention function",
+ "y_axis": {
+  "display_unit": "%",
+  "factor": 0.01,
+  "label": "retained fraction of the intake"
+ }
+}

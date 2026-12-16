@@ -1,0 +1,69 @@
+{
+ "model_id": "Risperidone_Huang2024_PD_panss",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 90.1,
+  "EC50": 6.21527777778e-11,
+  "Emax": -0.661,
+  "exposure_per_s": 1.15740740741e-11,
+  "gamma": 1.31
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 90.1,
+  "6.215277777777777e-11": 89.7695
+ },
+ "stop_time": 54.0,
+ "subtitle": "PANSS total score (PANSS) against dose",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Dose–response simulated by the PD model",
+ "units": {
+  "E0": {
+   "display_only": true,
+   "display_unit": "",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "EC50": {
+   "display_only": false,
+   "display_unit": "mg/day",
+   "factor": 1.1574074074074074e-11,
+   "si_unit": "kg/s"
+  },
+  "Emax": {
+   "display_only": true,
+   "display_unit": "",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "exposure": {
+   "display_only": false,
+   "display_unit": "mg/day",
+   "factor": 1.1574074074074074e-11,
+   "si_unit": "kg/s"
+  },
+  "gamma": {
+   "display_only": true,
+   "display_unit": "",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "response_unit": ""
+ },
+ "x_axis": {
+  "display_unit": "mg/day",
+  "factor": 1.1574074074074074e-11,
+  "label": "dose",
+  "per_s": 1.15740740741e-11,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "",
+  "factor": 1.0,
+  "label": "PANSS total score (PANSS)"
+ }
+}

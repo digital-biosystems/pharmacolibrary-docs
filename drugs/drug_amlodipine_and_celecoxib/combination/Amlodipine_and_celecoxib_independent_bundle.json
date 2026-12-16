@@ -1,0 +1,126 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Amlodipine_and_celecoxib_independent",
+ "combination": "drug_amlodipine_and_celecoxib",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 200.0,
+   "dose_note": "WHO ATC DDD 200 mg oral (M01AH01)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_celecoxib",
+   "drugbank_id": "DB00482",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Celecoxib_Shi2008_reference",
+   "molar_mass_kg_per_mol": 0.381372,
+   "name": "celecoxib",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_celecoxib/Celecoxib_Shi2008_reference",
+   "paramsurl": "drugs/drug_amlodipine_and_celecoxib/combination/Celecoxib_Shi2008_reference_params.json",
+   "population": "review reference",
+   "record_key": "Shi_2008::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "amlodipine and celecoxib",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "amlodipine",
+    "drug_b": "celecoxib",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C8",
+    "drug_a": "amlodipine",
+    "drug_b": "celecoxib",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2D6",
+    "drug_a": "amlodipine",
+    "drug_b": "celecoxib",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C9",
+    "drug_a": "amlodipine",
+    "drug_b": "celecoxib",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "amlodipine",
+    "drug_b": "celecoxib",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: review reference vs virtual healthy adults",
+  "doses not from the product label: amlodipine paper, celecoxib component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, CYP2C8, CYP2C9, CYP2D6, CYP3A4",
+  "needs review: celecoxib"
+ ],
+ "weight_kg": 70.0
+}

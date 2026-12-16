@@ -1,0 +1,112 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Codeine_and_paracetamol_independent",
+ "combination": "drug_codeine_and_paracetamol",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 100.0,
+   "dose_note": "WHO ATC DDD 100 mg oral (R05DA04)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_codeine",
+   "drugbank_id": "DB00318",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Codeine_KuKanich2016_reference",
+   "molar_mass_kg_per_mol": 0.29936419999999997,
+   "name": "codeine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_codeine/Codeine_KuKanich2016_reference",
+   "paramsurl": "drugs/drug_codeine_and_paracetamol/combination/Codeine_KuKanich2016_reference_params.json",
+   "population": "review reference",
+   "record_key": "KuKanich_2016::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Codeine_Guay1988_reference",
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 7,
+   "dose_mg": 350.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_paracetamol",
+   "drugbank_id": null,
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Paracetamol_Brown1998_reference",
+   "molar_mass_kg_per_mol": 0.151165,
+   "name": "paracetamol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_paracetamol/Paracetamol_Brown1998_reference",
+   "paramsurl": "drugs/drug_codeine_and_paracetamol/combination/Paracetamol_Brown1998_reference_params.json",
+   "population": "febrile children",
+   "record_key": "Brown_1998::reference",
+   "review_status": "curated_candidate",
+   "route": "oral",
+   "runner_up": "Paracetamol_Imaizumi2017_reference",
+   "selection_reason": "ranked first: curated_candidate, febrile children, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "codeine and paracetamol",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2D6",
+    "drug_a": "codeine",
+    "drug_b": "paracetamol",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP3A4",
+    "drug_a": "codeine",
+    "drug_b": "paracetamol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inducer",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: febrile children vs review reference",
+  "doses not from the product label: codeine component_ddd, paracetamol paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2D6, CYP3A4",
+  "needs review: codeine"
+ ],
+ "weight_kg": 70.0
+}

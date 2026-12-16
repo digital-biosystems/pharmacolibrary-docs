@@ -1,0 +1,41 @@
+{
+ "dose_source": "WHO ATC DDD 1000 mg oral (P01BC02)",
+ "model_id": "Mefloquine_Jullien2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.37831220000000004,
+  "C_peripheral1": 0.37831220000000004
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "parameters": {
+  "Cl": 3.1388888888888887e-07,
+  "F": 1.0,
+  "MM": 0.37831220000000004,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0038714285714285717,
+  "VdpPerKg": 0.004914285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "k12": 3.9722222222222224e-07,
+  "k21": 3.9722222222222224e-07,
+  "ka": 4.527777777777778e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 68092.43250672446
+ },
+ "reference_peaks": {
+  "C_central": 0.003103795668797033
+ },
+ "stop_time": 3628800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

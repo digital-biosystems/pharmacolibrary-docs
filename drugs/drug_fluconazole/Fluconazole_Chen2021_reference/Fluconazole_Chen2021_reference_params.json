@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 200 mg oral (J02AC01)",
+ "model_id": "Fluconazole_Chen2021_reference",
+ "molar_masses": {
+  "C_central": 0.3062708
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.5222222222222225e-07,
+  "F": 87.5,
+  "MM": 0.3062708,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00055,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "ka": 0.0007472222222222223,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6766.597570712407
+ },
+ "reference_peaks": {
+  "C_central": 0.4358629231066713
+ },
+ "stop_time": 604800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

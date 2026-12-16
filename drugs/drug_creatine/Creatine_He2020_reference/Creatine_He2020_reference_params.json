@@ -1,0 +1,45 @@
+{
+ "dose_source": "paper",
+ "model_id": "Creatine_He2020_reference",
+ "molar_masses": {
+  "central.C": 0.211114,
+  "peripheral.C": 0.211114
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  500.0,
+  1000.0,
+  2000.0
+ ],
+ "parameters": {
+  "Cl": 2.2166666666666666e-05,
+  "F": 1.0,
+  "MM": 0.211114,
+  "VdPerKg": 0.00011742857142857145,
+  "VdpPerKg": 4.142857142857142e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0005,
+  "k12": 2.2666666666666673e-06,
+  "k21": 2.2666666666666673e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.000000066202
+ },
+ "reference_peaks": {
+  "central.C": 0.02868119090133601
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

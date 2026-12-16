@@ -1,0 +1,28 @@
+{
+ "dose_source": "library default",
+ "model_id": "MatrixM_Kwack2026_pkgpt_agent",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 7.758333333333334e-07,
+  "F": 0.9,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0012900000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 0.0004416666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 9492.622289373114
+ },
+ "reference_peaks": {
+  "central.C": 0.0009216902463176429
+ },
+ "stop_time": 432000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

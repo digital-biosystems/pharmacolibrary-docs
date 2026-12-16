@@ -1,0 +1,41 @@
+{
+ "dose_source": "WHO ATC DDD 33 mg oral (L01EX01)",
+ "model_id": "Sunitinib_Wang2020_nlmixr2lib_ast",
+ "molar_masses": {
+  "C_central": 0.3984738,
+  "C_peripheral1": 0.3984738
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "parameters": {
+  "Cl": 6.6944444444444455e-06,
+  "F": 1.0,
+  "MM": 0.3984738,
+  "Tlag": 2304.0,
+  "VdPerKg": 0.015285714285714286,
+  "VdpPerKg": 0.0009114285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3.3e-05,
+  "k12": 7.777777777777778e-08,
+  "k21": 7.777777777777778e-08,
+  "ka": 0.00010555555555555555,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 31164.00000000016
+ },
+ "reference_peaks": {
+  "C_central": 2.577363971226223e-05
+ },
+ "stop_time": 604800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

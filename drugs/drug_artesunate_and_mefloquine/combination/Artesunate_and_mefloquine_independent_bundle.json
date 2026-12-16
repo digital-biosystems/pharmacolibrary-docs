@@ -1,0 +1,71 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Artesunate_and_mefloquine_independent",
+ "combination": "drug_artesunate_and_mefloquine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 1000.0,
+   "dose_note": "WHO ATC DDD 1000 mg oral (P01BC02)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_mefloquine",
+   "drugbank_id": "DB00358",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Mefloquine_Rattanapunya2015_reference",
+   "molar_mass_kg_per_mol": 0.37831220000000004,
+   "name": "mefloquine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference",
+   "paramsurl": "drugs/drug_artesunate_and_mefloquine/combination/Mefloquine_Rattanapunya2015_reference_params.json",
+   "population": "review reference",
+   "record_key": "Rattanapunya_2015::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "artesunate and mefloquine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "ABCB1",
+    "drug_a": "artesunate",
+    "drug_b": "mefloquine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "doses not from the product label: artesunate component_ddd, mefloquine component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1",
+  "needs review: mefloquine"
+ ],
+ "weight_kg": 70.0
+}

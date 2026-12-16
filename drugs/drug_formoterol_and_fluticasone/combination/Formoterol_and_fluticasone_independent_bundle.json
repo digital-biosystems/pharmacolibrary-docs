@@ -1,0 +1,56 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Formoterol_and_fluticasone_independent",
+ "combination": "drug_formoterol_and_fluticasone",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 0.16,
+   "dose_note": "WHO ATC DDD 0.16 mg oral (R03CC15)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_formoterol",
+   "drugbank_id": "DB00983",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Formoterol_Back2020_reference",
+   "molar_mass_kg_per_mol": 0.3444049,
+   "name": "formoterol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_formoterol/Formoterol_Back2020_reference",
+   "paramsurl": "drugs/drug_formoterol_and_fluticasone/combination/Formoterol_Back2020_reference_params.json",
+   "population": "review reference",
+   "record_key": "Back_2020::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 147600.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "formoterol and fluticasone",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 147600.0,
+ "warnings": [
+  "population differs: healthy volunteers vs review reference",
+  "doses not from the product label: formoterol component_ddd, fluticasone paper",
+  "needs review: formoterol, fluticasone"
+ ],
+ "weight_kg": 70.0
+}

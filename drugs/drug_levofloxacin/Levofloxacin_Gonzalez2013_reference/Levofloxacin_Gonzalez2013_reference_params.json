@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 500 mg oral (J01MA12)",
+ "model_id": "Levofloxacin_Gonzalez2013_reference",
+ "molar_masses": {
+  "C_central": 0.3613675
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.225e-06,
+  "F": 1.0,
+  "MM": 0.3613675,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0012627142857142856,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0005,
+  "ka": 0.0007472222222222223,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4620.878124076563
+ },
+ "reference_peaks": {
+  "C_central": 0.004842515605984553
+ },
+ "stop_time": 100800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

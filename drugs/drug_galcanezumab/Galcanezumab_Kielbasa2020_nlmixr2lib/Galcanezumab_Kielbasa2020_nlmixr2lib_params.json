@@ -1,0 +1,28 @@
+{
+ "dose_source": "library default",
+ "model_id": "Galcanezumab_Kielbasa2020_nlmixr2lib",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.1805555555555555e-09,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00010471428571428573,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 5.527777777777778e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 559955.1102204409
+ },
+ "reference_peaks": {
+  "C_central": 0.01155363312168951
+ },
+ "stop_time": 12700800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

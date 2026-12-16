@@ -1,0 +1,57 @@
+{
+ "model_id": "Febuxostat_Sun2015_PD_sua_cfb",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "EC50": 4.13e-05,
+  "Emax": -0.0712,
+  "exposure_per_s": 1e-06,
+  "gamma": 1.0
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "4.1299999999999994e-05": -0.03559999999999999
+ },
+ "stop_time": 420.0,
+ "subtitle": "Serum Uric Acid (sUA) change from baseline (CFB) (sUA CFB) against dose",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Dose–response simulated by the PD model",
+ "units": {
+  "EC50": {
+   "display_only": false,
+   "display_unit": "mg",
+   "factor": 1e-06,
+   "si_unit": "kg"
+  },
+  "Emax": {
+   "display_only": false,
+   "display_unit": "mg/dL",
+   "factor": 0.009999999999999998,
+   "si_unit": "kg/m3"
+  },
+  "exposure": {
+   "display_only": false,
+   "display_unit": "mg",
+   "factor": 1e-06,
+   "si_unit": "kg"
+  },
+  "response_unit": "mg/dL"
+ },
+ "x_axis": {
+  "display_unit": "mg",
+  "factor": 1e-06,
+  "label": "dose",
+  "per_s": 1e-06,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "mg/dL",
+  "factor": 0.009999999999999998,
+  "label": "Serum Uric Acid (sUA) change from baseline (CFB) (sUA CFB)"
+ }
+}

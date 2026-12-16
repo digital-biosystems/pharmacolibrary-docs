@@ -1,0 +1,56 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (J04BA02)",
+ "model_id": "Dapsone_Gatti1996_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.248301
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Gatti_1996:discussion_prose",
+    "value_si": 1.42
+   },
+   {
+    "source": "Gatti_1996:discussion_prose",
+    "value_si": 1.52
+   },
+   {
+    "source": "Gatti_1996:discussion_prose",
+    "value_si": 0.84
+   },
+   {
+    "source": "Gatti_1996:discussion_prose",
+    "value_si": 0.9
+   },
+   {
+    "source": "Gatti_1996:discussion_prose",
+    "value_si": 3.7
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 5.083333333333334e-07,
+  "F": 1.0,
+  "MM": 0.248301,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0009942857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "ka": 0.0002545111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 14811.79247652592
+ },
+ "reference_peaks": {
+  "C_central": 0.0006468221802045321
+ },
+ "stop_time": 518400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

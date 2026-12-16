@@ -1,0 +1,124 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Codeine_and_ibuprofen_independent",
+ "combination": "drug_codeine_and_ibuprofen",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 100.0,
+   "dose_note": "WHO ATC DDD 100 mg oral (R05DA04)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_codeine",
+   "drugbank_id": "DB00318",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Codeine_KuKanich2016_reference",
+   "molar_mass_kg_per_mol": 0.29936419999999997,
+   "name": "codeine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_codeine/Codeine_KuKanich2016_reference",
+   "paramsurl": "drugs/drug_codeine_and_ibuprofen/combination/Codeine_KuKanich2016_reference_params.json",
+   "population": "review reference",
+   "record_key": "KuKanich_2016::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Codeine_Guay1988_reference",
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 7,
+   "dose_mg": 1000.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_ibuprofen",
+   "drugbank_id": "DB01050",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Ibuprofen_Morse2022_estimate",
+   "molar_mass_kg_per_mol": 0.2062808,
+   "name": "ibuprofen",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_ibuprofen/Ibuprofen_Morse2022_estimate",
+   "paramsurl": "drugs/drug_codeine_and_ibuprofen/combination/Ibuprofen_Morse2022_estimate_params.json",
+   "population": "healthy adults",
+   "record_key": "Morse_2022::estimate",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Ibuprofen_Morse2022_sh",
+   "selection_reason": "ranked first: needs_review, healthy adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "codeine and ibuprofen",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "codeine",
+    "drug_b": "ibuprofen",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "UGT2B7",
+    "drug_a": "codeine",
+    "drug_b": "ibuprofen",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "UGT2B4",
+    "drug_a": "codeine",
+    "drug_b": "ibuprofen",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: healthy adults vs review reference",
+  "doses not from the product label: codeine component_ddd, ibuprofen paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP3A4, UGT2B4, UGT2B7",
+  "needs review: codeine, ibuprofen"
+ ],
+ "weight_kg": 70.0
+}

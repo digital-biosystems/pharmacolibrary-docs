@@ -1,0 +1,43 @@
+{
+ "dose_source": "WHO ATC DDD 300 mg oral (N03AB02)",
+ "model_id": "Phenytoin_Alvariza2016_reference",
+ "molar_masses": {
+  "C_M1": 0.268272,
+  "C_central": 0.252268
+ },
+ "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "p-hydroxy-phenytoin",
+  "C_central": "phenytoin"
+ },
+ "observables": [
+  "C_central",
+  "C_M1"
+ ],
+ "parameters": {
+  "CL1": 0.0,
+  "CLm1": 2.8055555555555557e-05,
+  "F": 1.0,
+  "MW": 0.252268,
+  "MW_m1": 0.268272,
+  "Tlag": 0.0,
+  "Vd1": 0.0618,
+  "Vd1m1": 2.45,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "ka": 0.00010777777777777778,
+  "q1_m11": 3.75e-07
+ },
+ "reference_peak_times": {
+  "C_M1": 128474.5490981964,
+  "C_central": 28686.12558632613
+ },
+ "reference_peaks": {
+  "C_M1": 3.361396801288372e-05,
+  "C_central": 0.004088690478423319
+ },
+ "stop_time": 604800.0,
+ "template": "PK_3M_9C",
+ "template_fmu": "PK_3M_9C.fmu"
+}

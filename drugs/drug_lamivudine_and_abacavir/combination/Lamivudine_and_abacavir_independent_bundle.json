@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Lamivudine_and_abacavir_independent",
+ "combination": "drug_lamivudine_and_abacavir",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 50.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_lamivudine",
+   "drugbank_id": "DB00709",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Lamivudine_Chandasana2024v2_reference",
+   "molar_mass_kg_per_mol": 0.229256,
+   "name": "lamivudine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_reference",
+   "paramsurl": "drugs/drug_lamivudine_and_abacavir/combination/Lamivudine_Chandasana2024v2_reference_params.json",
+   "population": "virologically suppressed adults living with HIV-1",
+   "record_key": "Chandasana_2024_2::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, virologically suppressed adults living with HIV-1, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 9,
+   "dose_mg": 600.0,
+   "dose_note": "WHO ATC DDD 600 mg oral (J05AF06)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_abacavir",
+   "drugbank_id": "DB01048",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Abacavir_Fauchet2014_reference",
+   "molar_mass_kg_per_mol": 0.2863323,
+   "name": "abacavir",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_abacavir/Abacavir_Fauchet2014_reference",
+   "paramsurl": "drugs/drug_lamivudine_and_abacavir/combination/Abacavir_Fauchet2014_reference_params.json",
+   "population": "HIV-infected pregnant and nonpregnant women",
+   "record_key": "Fauchet_2014::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Abacavir_Jullien2005_reference",
+   "selection_reason": "ranked first: simulated, HIV-infected pregnant and nonpregnant women, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "lamivudine and abacavir",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: HIV-infected pregnant and nonpregnant women vs virologically suppressed adults living with HIV-1",
+  "doses not from the product label: lamivudine paper, abacavir component_ddd",
+  "needs review: lamivudine"
+ ],
+ "weight_kg": 70.0
+}

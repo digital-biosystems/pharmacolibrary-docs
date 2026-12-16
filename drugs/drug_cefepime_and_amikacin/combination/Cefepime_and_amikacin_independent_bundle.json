@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Cefepime_and_amikacin_independent",
+ "combination": "drug_cefepime_and_amikacin",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 4000.0,
+   "dose_note": "WHO ATC DDD 4000 mg parenteral (J01DE01)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_cefepime",
+   "drugbank_id": "DB01413",
+   "metaurl": "assets/fmu/PK_1C.vr.json",
+   "model_id": "Cefepime_Valadez2025_reference",
+   "molar_mass_kg_per_mol": 0.48056099999999996,
+   "name": "cefepime",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_cefepime/Cefepime_Valadez2025_reference",
+   "paramsurl": "drugs/drug_cefepime_and_amikacin/combination/Cefepime_Valadez2025_reference_params.json",
+   "population": "review reference",
+   "record_key": "Valadez_2025::reference",
+   "review_status": "needs_review",
+   "route": "iv",
+   "runner_up": "Cefepime_Principe2022_reference",
+   "selection_reason": "ranked first: needs_review, review reference, iv",
+   "start_offset_s": 0,
+   "stop_time_s": 93600.0,
+   "template": "PK_1C",
+   "template_fmu": "PK_1C.fmu",
+   "wasmurl": "assets/fmu/PK_1C.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 3,
+   "dose_mg": 1050.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_amikacin",
+   "drugbank_id": "DB00479",
+   "metaurl": "assets/fmu/PK_2C.vr.json",
+   "model_id": "Amikacin_Severino2023_reference",
+   "molar_mass_kg_per_mol": 0.5856024999999999,
+   "name": "amikacin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_amikacin/Amikacin_Severino2023_reference",
+   "paramsurl": "drugs/drug_cefepime_and_amikacin/combination/Amikacin_Severino2023_reference_params.json",
+   "population": "newborns with suspected sepsis",
+   "record_key": "Severino_2023::reference",
+   "review_status": "simulated",
+   "route": "iv",
+   "runner_up": "Amikacin_Alqahtani2018_base",
+   "selection_reason": "ranked first: simulated, newborns with suspected sepsis, iv",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_2C",
+   "template_fmu": "PK_2C.fmu",
+   "wasmurl": "assets/fmu/PK_2C.js"
+  }
+ ],
+ "generic_name": "cefepime and amikacin",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "iv",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: newborns with suspected sepsis vs review reference",
+  "doses not from the product label: cefepime component_ddd, amikacin paper",
+  "needs review: cefepime"
+ ],
+ "weight_kg": 70.0
+}

@@ -1,0 +1,72 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Telmisartan_amlodipine_and_hydrochlorothiazide_independent",
+ "combination": "drug_telmisartan_amlodipine_and_hydrochlorothiazide",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 6,
+   "dose_mg": 80.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_telmisartan",
+   "drugbank_id": "DB00966",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Telmisartan_Chae2018_reference",
+   "molar_mass_kg_per_mol": 0.5146168999999999,
+   "name": "telmisartan",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_telmisartan/Telmisartan_Chae2018_reference",
+   "paramsurl": "drugs/drug_telmisartan_amlodipine_and_hydrochlorothiazide/combination/Telmisartan_Chae2018_reference_params.json",
+   "population": "healthy adults",
+   "record_key": "Chae_2018::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Telmisartan_Ieiri2011_reference",
+   "selection_reason": "ranked first: needs_review, healthy adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 345600.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "telmisartan, amlodipine and hydrochlorothiazide",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "ABCB1",
+    "drug_a": "amlodipine",
+    "drug_b": "telmisartan",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 345600.0,
+ "warnings": [
+  "population differs: healthy adults vs review reference vs virtual healthy adults",
+  "doses not from the product label: telmisartan paper, amlodipine paper, hydrochlorothiazide component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1",
+  "needs review: telmisartan, hydrochlorothiazide"
+ ],
+ "weight_kg": 70.0
+}

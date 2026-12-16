@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 100 mg oral (N03AA02)",
+ "model_id": "Phenobarbital_Lanner2004_reference",
+ "molar_masses": {
+  "C_central": 0.2322353
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.3888888888888885e-09,
+  "F": 0.61,
+  "MM": 0.2322353,
+  "Tlag": 0.0,
+  "VdPerKg": 2.7142857142857144e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 0.0005555555555555556,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 10736.34835796184
+ },
+ "reference_peaks": {
+  "C_central": 0.03151671886802761
+ },
+ "stop_time": 2419200.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

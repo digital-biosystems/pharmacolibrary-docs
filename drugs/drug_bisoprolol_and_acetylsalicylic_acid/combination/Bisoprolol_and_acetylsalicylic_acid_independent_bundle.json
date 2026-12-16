@@ -1,0 +1,101 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Bisoprolol_and_acetylsalicylic_acid_independent",
+ "combination": "drug_bisoprolol_and_acetylsalicylic_acid",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 3,
+   "dose_mg": 0.625,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_bisoprolol",
+   "drugbank_id": "DB00612",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Bisoprolol_Momilovi2019_reference",
+   "molar_mass_kg_per_mol": 0.325443,
+   "name": "bisoprolol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_bisoprolol/Bisoprolol_Momilovi2019_reference",
+   "paramsurl": "drugs/drug_bisoprolol_and_acetylsalicylic_acid/combination/Bisoprolol_Momilovi2019_reference_params.json",
+   "population": "patients with acute coronary syndrome",
+   "record_key": "Momčilović_2019::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Bisoprolol_Cvan2016_reference",
+   "selection_reason": "ranked first: needs_review, patients with acute coronary syndrome, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 2419200.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 100.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_acetylsalicylic_acid",
+   "drugbank_id": "DB00945",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "AcetylsalicylicAcid_Koh2025_reference",
+   "molar_mass_kg_per_mol": 0.1801574,
+   "name": "acetylsalicylic acid",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference",
+   "paramsurl": "drugs/drug_bisoprolol_and_acetylsalicylic_acid/combination/AcetylsalicylicAcid_Koh2025_reference_params.json",
+   "population": "healthy Korean adults",
+   "record_key": "Koh_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "AcetylsalicylicAcid_Shi2008_reference",
+   "selection_reason": "ranked first: needs_review, healthy Korean adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "bisoprolol and acetylsalicylic acid",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "ABCB1",
+    "drug_a": "acetylsalicylic_acid",
+    "drug_b": "bisoprolol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inducer",
+     "modulator",
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 604800.0,
+ "warnings": [
+  "population differs: healthy Korean adults vs patients with acute coronary syndrome",
+  "doses not from the product label: bisoprolol paper, acetylsalicylic acid paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1",
+  "needs review: bisoprolol, acetylsalicylic acid"
+ ],
+ "weight_kg": 70.0
+}

@@ -1,0 +1,177 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Lamivudine_abacavir_and_dolutegravir_independent",
+ "combination": "drug_lamivudine_abacavir_and_dolutegravir",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 50.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_lamivudine",
+   "drugbank_id": "DB00709",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Lamivudine_Chandasana2024v2_reference",
+   "molar_mass_kg_per_mol": 0.229256,
+   "name": "lamivudine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_reference",
+   "paramsurl": "drugs/drug_lamivudine_abacavir_and_dolutegravir/combination/Lamivudine_Chandasana2024v2_reference_params.json",
+   "population": "virologically suppressed adults living with HIV-1",
+   "record_key": "Chandasana_2024_2::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, virologically suppressed adults living with HIV-1, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 9,
+   "dose_mg": 600.0,
+   "dose_note": "WHO ATC DDD 600 mg oral (J05AF06)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_abacavir",
+   "drugbank_id": "DB01048",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Abacavir_Fauchet2014_reference",
+   "molar_mass_kg_per_mol": 0.2863323,
+   "name": "abacavir",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_abacavir/Abacavir_Fauchet2014_reference",
+   "paramsurl": "drugs/drug_lamivudine_abacavir_and_dolutegravir/combination/Abacavir_Fauchet2014_reference_params.json",
+   "population": "HIV-infected pregnant and nonpregnant women",
+   "record_key": "Fauchet_2014::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Abacavir_Jullien2005_reference",
+   "selection_reason": "ranked first: simulated, HIV-infected pregnant and nonpregnant women, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 50.0,
+   "dose_note": "WHO ATC DDD 50 mg oral (J05AJ03)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_dolutegravir",
+   "drugbank_id": "DB08930",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Dolutegravir_Kengo2023_reference",
+   "molar_mass_kg_per_mol": 0.4193788,
+   "name": "dolutegravir",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_dolutegravir/Dolutegravir_Kengo2023_reference",
+   "paramsurl": "drugs/drug_lamivudine_abacavir_and_dolutegravir/combination/Dolutegravir_Kengo2023_reference_params.json",
+   "population": "adults with tuberculosis and HIV",
+   "record_key": "Kengo_2023::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, adults with tuberculosis and HIV, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 93600.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "lamivudine, abacavir and dolutegravir",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "SLC22A6",
+    "drug_a": "dolutegravir",
+    "drug_b": "lamivudine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCG2",
+    "drug_a": "dolutegravir",
+    "drug_b": "lamivudine",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "SLC22A2",
+    "drug_a": "dolutegravir",
+    "drug_b": "lamivudine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "dolutegravir",
+    "drug_b": "lamivudine",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "UGT1A1",
+    "drug_a": "abacavir",
+    "drug_b": "dolutegravir",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: HIV-infected pregnant and nonpregnant women vs adults with tuberculosis and HIV vs virologically suppressed adults living with HIV-1",
+  "doses not from the product label: lamivudine paper, abacavir component_ddd, dolutegravir component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, ABCG2, SLC22A2, SLC22A6, UGT1A1",
+  "needs review: lamivudine, dolutegravir"
+ ],
+ "weight_kg": 70.0
+}

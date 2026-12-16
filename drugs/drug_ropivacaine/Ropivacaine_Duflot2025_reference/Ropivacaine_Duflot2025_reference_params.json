@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ropivacaine_Duflot2025_reference",
+ "molar_masses": {
+  "C_central": 0.2744011
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.414583333333334e-06,
+  "F": 0.9,
+  "MM": 0.2744011,
+  "Tlag": 0.0,
+  "VdPerKg": 0.002017857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 5.1666666666666664e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 22682.16432865732
+ },
+ "reference_peaks": {
+  "C_central": 0.0002701100444938893
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

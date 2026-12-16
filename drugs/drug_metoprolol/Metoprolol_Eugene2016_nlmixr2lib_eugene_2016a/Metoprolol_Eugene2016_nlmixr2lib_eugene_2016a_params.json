@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 150 mg oral (C07AB02)",
+ "model_id": "Metoprolol_Eugene2016_nlmixr2lib_eugene_2016a",
+ "molar_masses": {
+  "C_central": 0.2673639
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.9087222222222223e-05,
+  "F": 1.0,
+  "MM": 0.2673639,
+  "Tlag": 1688.3999999999999,
+  "VdPerKg": 0.0005428571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00015,
+  "ka": 6.527777777777778e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5584.153344274081
+ },
+ "reference_peaks": {
+  "C_central": 0.0002673970173118998
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

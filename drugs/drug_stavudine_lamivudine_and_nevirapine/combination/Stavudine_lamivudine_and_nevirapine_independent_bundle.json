@@ -1,0 +1,138 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Stavudine_lamivudine_and_nevirapine_independent",
+ "combination": "drug_stavudine_lamivudine_and_nevirapine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 3,
+   "dose_mg": 30.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_stavudine",
+   "drugbank_id": "DB00649",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Stavudine_Sinxadi2010_reference",
+   "molar_mass_kg_per_mol": 0.2242133,
+   "name": "stavudine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_stavudine/Stavudine_Sinxadi2010_reference",
+   "paramsurl": "drugs/drug_stavudine_lamivudine_and_nevirapine/combination/Stavudine_Sinxadi2010_reference_params.json",
+   "population": "HIV-1 infected African adults on stavudine",
+   "record_key": "Sinxadi_2010::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Stavudine_Panhard2007_reference",
+   "selection_reason": "ranked first: simulated, HIV-1 infected African adults on stavudine, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 1728000.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 50.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_lamivudine",
+   "drugbank_id": "DB00709",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Lamivudine_Chandasana2024v2_reference",
+   "molar_mass_kg_per_mol": 0.229256,
+   "name": "lamivudine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_reference",
+   "paramsurl": "drugs/drug_stavudine_lamivudine_and_nevirapine/combination/Lamivudine_Chandasana2024v2_reference_params.json",
+   "population": "virologically suppressed adults living with HIV-1",
+   "record_key": "Chandasana_2024_2::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, virologically suppressed adults living with HIV-1, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 400.0,
+   "dose_note": "WHO ATC DDD 400 mg oral (J05AG01)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_nevirapine",
+   "drugbank_id": "DB00238",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Nevirapine_Mustafa2016_reference",
+   "molar_mass_kg_per_mol": 0.26629790000000003,
+   "name": "nevirapine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_nevirapine/Nevirapine_Mustafa2016_reference",
+   "paramsurl": "drugs/drug_stavudine_lamivudine_and_nevirapine/combination/Nevirapine_Mustafa2016_reference_params.json",
+   "population": "Malaysian HIV-infected patients",
+   "record_key": "Mustafa_2016::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, Malaysian HIV-infected patients, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 345600.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "stavudine, lamivudine and nevirapine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "SLC22A6",
+    "drug_a": "lamivudine",
+    "drug_b": "stavudine",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "SLC22A1",
+    "drug_a": "lamivudine",
+    "drug_b": "nevirapine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 604800.0,
+ "warnings": [
+  "population differs: HIV-1 infected African adults on stavudine vs Malaysian HIV-infected patients vs virologically suppressed adults living with HIV-1",
+  "doses not from the product label: stavudine paper, lamivudine paper, nevirapine component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): SLC22A1, SLC22A6",
+  "needs review: lamivudine, nevirapine"
+ ],
+ "weight_kg": 70.0
+}

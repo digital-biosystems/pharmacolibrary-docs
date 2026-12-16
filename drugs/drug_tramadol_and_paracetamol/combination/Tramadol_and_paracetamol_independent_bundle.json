@@ -1,0 +1,125 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Tramadol_and_paracetamol_independent",
+ "combination": "drug_tramadol_and_paracetamol",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 300.0,
+   "dose_note": "WHO ATC DDD 300 mg oral (N02AX02)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_tramadol",
+   "drugbank_id": "DB00193",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Tramadol_Bao2023_reference",
+   "molar_mass_kg_per_mol": 0.263381,
+   "name": "tramadol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_tramadol/Tramadol_Bao2023_reference",
+   "paramsurl": "drugs/drug_tramadol_and_paracetamol/combination/Tramadol_Bao2023_reference_params.json",
+   "population": "review reference",
+   "record_key": "Bao_2023::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 7,
+   "dose_mg": 350.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_paracetamol",
+   "drugbank_id": "DB00316",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Paracetamol_Brown1998_reference",
+   "molar_mass_kg_per_mol": 0.151165,
+   "name": "paracetamol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_paracetamol/Paracetamol_Brown1998_reference",
+   "paramsurl": "drugs/drug_tramadol_and_paracetamol/combination/Paracetamol_Brown1998_reference_params.json",
+   "population": "febrile children",
+   "record_key": "Brown_1998::reference",
+   "review_status": "curated_candidate",
+   "route": "oral",
+   "runner_up": "Paracetamol_Imaizumi2017_reference",
+   "selection_reason": "ranked first: curated_candidate, febrile children, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "tramadol and paracetamol",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "UGT1A1",
+    "drug_a": "paracetamol",
+    "drug_b": "tramadol",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2D6",
+    "drug_a": "paracetamol",
+    "drug_b": "tramadol",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP3A4",
+    "drug_a": "paracetamol",
+    "drug_b": "tramadol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inducer",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: febrile children vs review reference",
+  "doses not from the product label: tramadol component_ddd, paracetamol paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2D6, CYP3A4, UGT1A1",
+  "needs review: tramadol"
+ ],
+ "weight_kg": 70.0
+}

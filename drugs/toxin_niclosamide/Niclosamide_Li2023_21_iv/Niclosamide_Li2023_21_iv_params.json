@@ -1,0 +1,62 @@
+{
+ "dose_source": "library default",
+ "model_id": "Niclosamide_Li2023_21_iv",
+ "molar_masses": {
+  "retainedFraction": 0.327117
+ },
+ "note": "Values for the shared TK_Retention_1.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "retainedFraction"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Li_2023:other_prose",
+    "value_si": 3.3199999999999996e-06
+   },
+   {
+    "source": "Li_2023:other_prose",
+    "value_si": 0.003646
+   },
+   {
+    "source": "Li_2023:other_prose",
+    "value_si": 1.739e-05
+   },
+   {
+    "source": "Li_2023:other_prose",
+    "value_si": 0.00021356999999999998
+   },
+   {
+    "source": "Li_2023:other_prose",
+    "value_si": 2.1e-05
+   },
+   {
+    "source": "Li_2023:other_prose",
+    "value_si": 0.0033569999999999997
+   }
+  ]
+ },
+ "parameters": {
+  "A[1]": 1.0,
+  "MM": 0.327117,
+  "Tb[1]": 16560.0,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05
+ },
+ "reference_peak_times": {
+  "retainedFraction": 173.1462925851703
+ },
+ "reference_peaks": {
+  "retainedFraction": 0.9976368283320743
+ },
+ "stop_time": 86400.0,
+ "template": "TK_Retention_1",
+ "template_fmu": "TK_Retention_1.fmu",
+ "title": "Body burden simulated by the retention function",
+ "y_axis": {
+  "display_unit": "%",
+  "factor": 0.01,
+  "label": "retained fraction of the intake"
+ }
+}

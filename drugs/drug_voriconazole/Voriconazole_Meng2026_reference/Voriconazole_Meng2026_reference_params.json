@@ -1,0 +1,44 @@
+{
+ "dose_source": "paper",
+ "model_id": "Voriconazole_Meng2026_reference",
+ "molar_masses": {
+  "C_central": 0.34931049999999997,
+  "C_peripheral1": 0.34931049999999997
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  280.0,
+  420.0
+ ],
+ "parameters": {
+  "Cl": 9.666666666666666e-07,
+  "F": 1.0,
+  "MM": 0.34931049999999997,
+  "VdPerKg": 0.0006471428571428571,
+  "VdpPerKg": 0.0018857142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00028,
+  "k12": 6.722222222222222e-06,
+  "k21": 6.722222222222222e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662073
+ },
+ "reference_peaks": {
+  "C_central": 0.005879339810625123
+ },
+ "stop_time": 165600.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

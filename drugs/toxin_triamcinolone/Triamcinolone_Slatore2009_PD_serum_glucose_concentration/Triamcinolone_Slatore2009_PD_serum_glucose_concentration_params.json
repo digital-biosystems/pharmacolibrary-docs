@@ -1,0 +1,49 @@
+{
+ "model_id": "Triamcinolone_Slatore2009_PD_serum_glucose_concentration",
+ "note": "Values for the shared PD_LinearSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "exposure_per_s": 1e-09,
+  "slope": 0.0182
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "1e-09": 1.82e-11
+ },
+ "stop_time": 1000.0,
+ "subtitle": "serum glucose concentration against dose",
+ "template": "PD_LinearSweep",
+ "template_fmu": "PD_LinearSweep.fmu",
+ "title": "Dose–response simulated by the PD model",
+ "units": {
+  "exposure": {
+   "display_only": false,
+   "display_unit": "microg",
+   "factor": 1e-09,
+   "si_unit": "kg"
+  },
+  "response_unit": "mg/dL",
+  "slope": {
+   "display_only": false,
+   "display_unit": "mg/dL",
+   "factor": 0.009999999999999998,
+   "si_unit": "kilogram / meter ** 3"
+  }
+ },
+ "x_axis": {
+  "display_unit": "microg",
+  "factor": 1e-09,
+  "label": "dose",
+  "per_s": 1e-09,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "mg/dL",
+  "factor": 1.0,
+  "label": "serum glucose concentration"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "dose_source": "WHO ATC DDD 25 mg parenteral (L04AG04)",
+ "model_id": "Belimumab_Struemper2013_reference",
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.5462962962962966e-09,
+  "F": 1.0,
+  "VdPerKg": 7.571428571428571e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662061
+ },
+ "reference_peaks": {
+  "C_central": 0.00471630133987043
+ },
+ "stop_time": 8467200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

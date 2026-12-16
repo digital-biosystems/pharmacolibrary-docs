@@ -1,0 +1,30 @@
+{
+ "dose_source": "library default",
+ "model_id": "Tazobactam_CohenWolkowiez2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.300291
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.755805555555556e-10,
+  "F": 1.0,
+  "MM": 0.300291,
+  "VdPerKg": 1.1717571428571429e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662039
+ },
+ "reference_peaks": {
+  "C_central": 0.01219002772046674
+ },
+ "stop_time": 7862400.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

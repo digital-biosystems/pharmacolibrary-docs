@@ -1,0 +1,63 @@
+{
+ "model_id": "Paracetamol_Allegaert2013_PD_lnps",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 4.15,
+  "EC50": 2.07,
+  "Emax": -4.15,
+  "exposure_per_s": 1.0,
+  "gamma": 1.0
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 4.15,
+  "2.07": 2.075
+ },
+ "stop_time": 21.0,
+ "subtitle": "Leuven Neonatal Pain Score, LNPS (LNPS) against paracetamol concentration",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "E0": {
+   "display_only": true,
+   "display_unit": "pain units",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "EC50": {
+   "display_only": true,
+   "display_unit": "mgÁl À1",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "Emax": {
+   "display_only": true,
+   "display_unit": "pain units",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "exposure": {
+   "display_only": true,
+   "display_unit": "mgÁl À1",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "response_unit": "pain units"
+ },
+ "x_axis": {
+  "display_unit": "mgÁl À1",
+  "factor": 1.0,
+  "label": "paracetamol concentration",
+  "per_s": 1.0,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "pain units",
+  "factor": 1.0,
+  "label": "Leuven Neonatal Pain Score, LNPS (LNPS)"
+ }
+}

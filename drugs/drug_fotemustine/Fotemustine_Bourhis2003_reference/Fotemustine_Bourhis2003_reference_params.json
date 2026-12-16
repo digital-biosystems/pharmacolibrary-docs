@@ -1,0 +1,30 @@
+{
+ "dose_source": "library default",
+ "model_id": "Fotemustine_Bourhis2003_reference",
+ "molar_masses": {
+  "C_central": 0.31568999999999997
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.3722222222222222e-05,
+  "F": 1.0,
+  "MM": 0.31568999999999997,
+  "VdPerKg": 0.0003071428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662089
+ },
+ "reference_peaks": {
+  "C_central": 0.0003401802296295902
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

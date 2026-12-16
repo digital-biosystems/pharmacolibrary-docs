@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 1 mg oral (N05CD06)",
+ "model_id": "Lormetazepam_le2024_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.335185
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 4.028916666666666e-06,
+  "F": 1.0,
+  "MM": 0.335185,
+  "Tlag": 0.0,
+  "VdPerKg": 0.002961514285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-06,
+  "ka": 0.001771611111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 3116.633266533066
+ },
+ "reference_peaks": {
+  "central.C": 4.584348517906826e-06
+ },
+ "stop_time": 259200.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

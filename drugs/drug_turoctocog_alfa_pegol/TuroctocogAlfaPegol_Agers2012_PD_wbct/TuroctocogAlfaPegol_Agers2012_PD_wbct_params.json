@@ -1,0 +1,63 @@
+{
+ "model_id": "TuroctocogAlfaPegol_Agers2012_PD_wbct",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 2340.0,
+  "EC50": 9.79718050663e-24,
+  "Emax": -0.022721472,
+  "exposure_per_s": 1.66053906892e-21,
+  "gamma": 1.0
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 2340.0,
+  "9.797180506627999e-24": 2339.988639264
+ },
+ "stop_time": 0.059,
+ "subtitle": "whole blood clotting time (WBCT) against turoctocog alfa pegol concentration",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "E0": {
+   "display_only": false,
+   "display_unit": "min",
+   "factor": 60.0,
+   "si_unit": "s"
+  },
+  "EC50": {
+   "display_only": false,
+   "display_unit": "U mL−1",
+   "factor": 1.6605390689199999e-21,
+   "si_unit": "kg/m3"
+  },
+  "Emax": {
+   "display_only": false,
+   "display_unit": "na",
+   "factor": 0.0315576,
+   "si_unit": "s"
+  },
+  "exposure": {
+   "display_only": false,
+   "display_unit": "U mL−1",
+   "factor": 1.6605390689199999e-21,
+   "si_unit": "kg/m3"
+  },
+  "response_unit": "min"
+ },
+ "x_axis": {
+  "display_unit": "U mL−1",
+  "factor": 1.6605390689199999e-21,
+  "label": "turoctocog alfa pegol concentration",
+  "per_s": 1.66053906892e-21,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "min",
+  "factor": 60.0,
+  "label": "whole blood clotting time (WBCT)"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "dose_source": "WHO ATC DDD 800 mg oral (J05AJ01)",
+ "model_id": "Raltegravir_Narongchartsopon2024_reference",
+ "molar_masses": {
+  "C_M1": 0.6205470000000001,
+  "C_central": 0.4444163
+ },
+ "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "raltegravir glucuronide",
+  "C_central": "raltegravir"
+ },
+ "observables": [
+  "C_central",
+  "C_M1"
+ ],
+ "parameters": {
+  "CL1": 1.1055000000000003e-05,
+  "CLm1": 2.188888888888889e-07,
+  "F": 18.0,
+  "MW": 0.4444163,
+  "MW_m1": 0.6205470000000001,
+  "Tlag": 0.0,
+  "Vd1": 0.066,
+  "Vd1m1": 0.00033800000000000003,
+  "Vd2": 0.1,
+  "Vd2m1": 0.000447,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0008,
+  "ka": 0.00025,
+  "q12": 2.777777777777778e-06,
+  "q1_m11": 1.116666666666667e-07,
+  "q21": 2.777777777777778e-06,
+  "qm11_m12": 1.4583333333333335e-06,
+  "qm12_m11": 1.4583333333333335e-06
+ },
+ "reference_peak_times": {
+  "C_M1": 8579.453723224102,
+  "C_central": 4761.087413582532
+ },
+ "reference_peaks": {
+  "C_M1": 0.04833390415069177,
+  "C_central": 0.08745723310826573
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3M_9C",
+ "template_fmu": "PK_3M_9C.fmu"
+}

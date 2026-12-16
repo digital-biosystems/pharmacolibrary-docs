@@ -1,0 +1,30 @@
+{
+ "dose_source": "library default",
+ "model_id": "Plitidepsin_NaldaMolina2007_reference",
+ "molar_masses": {
+  "C_central": 1.110357
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.0416666666666667e-06,
+  "F": 1.0,
+  "MM": 1.110357,
+  "VdPerKg": 0.014314285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662095
+ },
+ "reference_peaks": {
+  "C_central": 9.976925838473235e-06
+ },
+ "stop_time": 5443200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

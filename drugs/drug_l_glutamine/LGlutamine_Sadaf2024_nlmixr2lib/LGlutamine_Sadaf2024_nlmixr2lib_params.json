@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "LGlutamine_Sadaf2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.14614449999999998
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.1805555555555554e-05,
+  "F": 1.0,
+  "MM": 0.14614449999999998,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0007471428571428571,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 0.00025277777777777777,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3420.221764686603
+ },
+ "reference_peaks": {
+  "C_central": 0.0005355886033589835
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

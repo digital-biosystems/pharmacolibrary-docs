@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 1800 mg oral (J05AE01)",
+ "model_id": "Saquinavir_von2009_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.6708407999999999
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.677777777777778e-05,
+  "F": 1.0,
+  "MM": 0.6708407999999999,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0018,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0018,
+  "ka": 5.833333333333333e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 11397.46771179815
+ },
+ "reference_peaks": {
+  "C_central": 0.003288173630630067
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

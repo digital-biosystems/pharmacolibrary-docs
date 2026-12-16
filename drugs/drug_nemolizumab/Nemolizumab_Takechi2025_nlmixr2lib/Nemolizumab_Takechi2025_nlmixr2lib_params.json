@@ -1,0 +1,28 @@
+{
+ "dose_source": "library default",
+ "model_id": "Nemolizumab_Takechi2025_nlmixr2lib",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.447136111111111e-07,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00012057142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 6.342583333333333e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 92789.2494042895
+ },
+ "reference_peaks": {
+  "C_central": 0.002444518417734479
+ },
+ "stop_time": 691200.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

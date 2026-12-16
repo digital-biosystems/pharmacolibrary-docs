@@ -1,0 +1,40 @@
+{
+ "dose_source": "WHO ATC DDD 1000 mg oral (J01DC04)",
+ "model_id": "Cefaclor_Jeong2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.367807
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Jeong_2021:results_prose",
+    "value_si": 0.00787
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 7.546361111111111e-06,
+  "F": 1.0,
+  "MM": 0.367807,
+  "Tlag": 882.0,
+  "VdPerKg": 0.0003227614285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "ka": 0.0014452777777777777,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2586.735807889052
+ },
+ "reference_peaks": {
+  "C_central": 0.02829325857392108
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

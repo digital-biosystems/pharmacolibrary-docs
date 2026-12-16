@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "TetraarsenicTetrasulfide_Zhang2021_nlmixr2lib_indigo",
+ "molar_masses": {
+  "C_central": 0.42793000000000003
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 0.00038333333333333334,
+  "F": 1.0,
+  "MM": 0.42793000000000003,
+  "Tlag": 0.0,
+  "VdPerKg": 0.10114285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 3.611111111111111e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 53329.05811623247
+ },
+ "reference_peaks": {
+  "C_central": 7.763717800349141e-07
+ },
+ "stop_time": 950400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

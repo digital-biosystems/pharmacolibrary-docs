@@ -1,0 +1,100 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Rivaroxaban_and_acetylsalicylic_acid_independent",
+ "combination": "drug_rivaroxaban_and_acetylsalicylic_acid",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 10,
+   "dose_mg": 10.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_rivaroxaban",
+   "drugbank_id": "DB06228",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Rivaroxaban_Liu2022_sequential_modeling",
+   "molar_mass_kg_per_mol": 0.43588099999999996,
+   "name": "rivaroxaban",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_rivaroxaban/Rivaroxaban_Liu2022_sequential_modeling",
+   "paramsurl": "drugs/drug_rivaroxaban_and_acetylsalicylic_acid/combination/Rivaroxaban_Liu2022_sequential_modeling_params.json",
+   "population": "Chinese patients with non-valvular atrial fibrillation",
+   "record_key": "Liu_2022::sequential_modeling",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Rivaroxaban_Liu2022_simultaneous_modeling",
+   "selection_reason": "ranked first: simulated, Chinese patients with non-valvular atrial fibrillation, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 118800.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 100.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_acetylsalicylic_acid",
+   "drugbank_id": "DB00945",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "AcetylsalicylicAcid_Koh2025_reference",
+   "molar_mass_kg_per_mol": 0.1801574,
+   "name": "acetylsalicylic acid",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference",
+   "paramsurl": "drugs/drug_rivaroxaban_and_acetylsalicylic_acid/combination/AcetylsalicylicAcid_Koh2025_reference_params.json",
+   "population": "healthy Korean adults",
+   "record_key": "Koh_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "AcetylsalicylicAcid_Shi2008_reference",
+   "selection_reason": "ranked first: needs_review, healthy Korean adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "rivaroxaban and acetylsalicylic acid",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "ABCB1",
+    "drug_a": "acetylsalicylic_acid",
+    "drug_b": "rivaroxaban",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inducer",
+     "modulator",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 118800.0,
+ "warnings": [
+  "population differs: Chinese patients with non-valvular atrial fibrillation vs healthy Korean adults",
+  "doses not from the product label: rivaroxaban paper, acetylsalicylic acid paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1",
+  "needs review: acetylsalicylic acid"
+ ],
+ "weight_kg": 70.0
+}

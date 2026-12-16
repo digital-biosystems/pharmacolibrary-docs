@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 1500 mg parenteral (N03AG01)",
+ "model_id": "ValproicAcid_Rodrigues2017_reference",
+ "molar_masses": {
+  "C_central": 0.1442114
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.866666666666667e-07,
+  "F": 1.0,
+  "MM": 0.1442114,
+  "VdPerKg": 0.00018857142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0015,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662114
+ },
+ "reference_peaks": {
+  "C_central": 0.1131556305777991
+ },
+ "stop_time": 259200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

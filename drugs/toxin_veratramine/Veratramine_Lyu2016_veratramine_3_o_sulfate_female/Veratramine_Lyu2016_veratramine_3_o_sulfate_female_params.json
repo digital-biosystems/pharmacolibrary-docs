@@ -1,0 +1,70 @@
+{
+ "dose_source": "library default",
+ "model_id": "Veratramine_Lyu2016_veratramine_3_o_sulfate_female",
+ "molar_masses": {
+  "retainedFraction": 0.409614
+ },
+ "note": "Values for the shared TK_Retention_1.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "retainedFraction"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 5.11e-05
+   },
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 4.33e-06
+   },
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 8.81e-06
+   },
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 1.37e-05
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 3.8799999999999994e-05
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 4.2099999999999995e-06
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 9.879999999999999e-05
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 0.000148
+   }
+  ]
+ },
+ "parameters": {
+  "A[1]": 1.0,
+  "MM": 0.409614,
+  "Tb[1]": 27180.0,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05
+ },
+ "reference_peak_times": {
+  "retainedFraction": 274.1482965931864
+ },
+ "reference_peaks": {
+  "retainedFraction": 0.9972751149751985
+ },
+ "stop_time": 136800.0,
+ "template": "TK_Retention_1",
+ "template_fmu": "TK_Retention_1.fmu",
+ "title": "Body burden simulated by the retention function",
+ "y_axis": {
+  "display_unit": "%",
+  "factor": 0.01,
+  "label": "retained fraction of the intake"
+ }
+}

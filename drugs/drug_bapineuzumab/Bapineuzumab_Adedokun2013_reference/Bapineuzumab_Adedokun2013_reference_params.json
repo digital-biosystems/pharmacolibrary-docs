@@ -1,0 +1,26 @@
+{
+ "dose_source": "library default",
+ "model_id": "Bapineuzumab_Adedokun2013_reference",
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.967592592592593e-09,
+  "F": 1.0,
+  "VdPerKg": 4.471428571428571e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662105
+ },
+ "reference_peaks": {
+  "C_central": 0.003194285742388446
+ },
+ "stop_time": 6048000.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

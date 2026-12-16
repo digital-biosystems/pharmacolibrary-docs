@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Cefixime_and_azithromycin_independent",
+ "combination": "drug_cefixime_and_azithromycin",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 400.0,
+   "dose_note": "WHO ATC DDD 400 mg oral (J01DD08)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_cefixime",
+   "drugbank_id": "DB00671",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Cefixime_AlmelaFerrer2026_reference",
+   "molar_mass_kg_per_mol": 0.45344999999999996,
+   "name": "cefixime",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_cefixime/Cefixime_AlmelaFerrer2026_reference",
+   "paramsurl": "drugs/drug_cefixime_and_azithromycin/combination/Cefixime_AlmelaFerrer2026_reference_params.json",
+   "population": "review reference",
+   "record_key": "Almela-Ferrer_2026::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: simulated, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 300.0,
+   "dose_note": "WHO ATC DDD 300 mg oral (J01FA10)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_azithromycin",
+   "drugbank_id": "DB00207",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Azithromycin_Zhang2024_reference",
+   "molar_mass_kg_per_mol": 0.7489845,
+   "name": "azithromycin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_azithromycin/Azithromycin_Zhang2024_reference",
+   "paramsurl": "drugs/drug_cefixime_and_azithromycin/combination/Azithromycin_Zhang2024_reference_params.json",
+   "population": "children under 6 years old",
+   "record_key": "Zhang_2024::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Azithromycin_Benn2017_reference",
+   "selection_reason": "ranked first: needs_review, children under 6 years old, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 518400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "cefixime and azithromycin",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 518400.0,
+ "warnings": [
+  "population differs: children under 6 years old vs review reference",
+  "doses not from the product label: cefixime component_ddd, azithromycin component_ddd",
+  "needs review: azithromycin"
+ ],
+ "weight_kg": 70.0
+}

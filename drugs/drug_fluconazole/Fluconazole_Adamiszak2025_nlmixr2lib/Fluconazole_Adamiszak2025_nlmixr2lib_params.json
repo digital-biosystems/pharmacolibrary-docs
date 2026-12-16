@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 200 mg parenteral (J02AC01)",
+ "model_id": "Fluconazole_Adamiszak2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.3062708
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.4444444444444444e-07,
+  "F": 1.0,
+  "MM": 0.3062708,
+  "VdPerKg": 0.0014867142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662043
+ },
+ "reference_peaks": {
+  "C_central": 0.00191987651604376
+ },
+ "stop_time": 1123200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

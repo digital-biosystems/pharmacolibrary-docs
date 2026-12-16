@@ -1,0 +1,30 @@
+{
+ "dose_source": "paper",
+ "model_id": "Azd7442_Zhang2025_study_d8850c00005_japan_phase_1",
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  600.0
+ ],
+ "parameters": {
+  "Cl": 4.731481481481482e-10,
+  "F": 1.0,
+  "VdPerKg": 6.857142857142857e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662135
+ },
+ "reference_peaks": {
+  "central.C": 0.124996303614562
+ },
+ "stop_time": 15552000.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

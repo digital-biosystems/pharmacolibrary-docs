@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 1500 mg oral (J04AK01)",
+ "model_id": "Pyrazinamide_Wijk2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.1231127
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.2444444444444445e-06,
+  "F": 1.0,
+  "MM": 0.1231127,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0005914285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0015,
+  "ka": 0.000525,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6147.482373176899
+ },
+ "reference_peaks": {
+  "C_central": 0.03044717208962387
+ },
+ "stop_time": 122400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

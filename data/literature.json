@@ -1,0 +1,53 @@
+{
+ "drugs": {
+  "abstract": 92756,
+  "fulltext": 23637,
+  "not_relevant": 63446,
+  "papers": 96282,
+  "pdf": 25217,
+  "pubmed": 129191,
+  "pubmed_hits": 3691860,
+  "relevant": 16390,
+  "relevant_pd": 7734,
+  "relevant_pgx": 2477,
+  "relevant_pk": 6874,
+  "scored": 79836,
+  "scored_pd": 21332,
+  "scored_pgx": 28994,
+  "scored_pk": 61596
+ },
+ "total": {
+  "abstract": 192679,
+  "fulltext": 49309,
+  "not_relevant": 136177,
+  "papers": 197813,
+  "pdf": 55326,
+  "pubmed": 226970,
+  "pubmed_hits": 4857902,
+  "relevant": 24396,
+  "relevant_pd": 7950,
+  "relevant_pgx": 4452,
+  "relevant_pk": 12892,
+  "scored": 160573,
+  "scored_pd": 21802,
+  "scored_pgx": 43478,
+  "scored_pk": 129792
+ },
+ "toxins": {
+  "abstract": 118951,
+  "fulltext": 30665,
+  "not_relevant": 87181,
+  "papers": 121096,
+  "pdf": 35309,
+  "pubmed": 121253,
+  "pubmed_hits": 1166042,
+  "relevant": 9379,
+  "relevant_pd": 218,
+  "relevant_pgx": 2524,
+  "relevant_pk": 6772,
+  "scored": 96560,
+  "scored_pd": 611,
+  "scored_pgx": 22127,
+  "scored_pk": 76288
+ }
+}

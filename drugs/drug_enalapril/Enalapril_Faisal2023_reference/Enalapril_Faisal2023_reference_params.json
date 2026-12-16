@@ -1,0 +1,43 @@
+{
+ "dose_source": "WHO ATC DDD 10 mg oral (C09AA02)",
+ "model_id": "Enalapril_Faisal2023_reference",
+ "molar_masses": {
+  "C_M1": 0.348399,
+  "central.C": 0.3764467
+ },
+ "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "enalaprilat",
+  "C_central": "enalapril"
+ },
+ "observables": [
+  "central.C",
+  "C_M1"
+ ],
+ "parameters": {
+  "CL1": 0.0,
+  "CLm1": 2.9166666666666664e-07,
+  "F": 1.0,
+  "MW": 0.3764467,
+  "MW_m1": 0.348399,
+  "Tlag": 0.0,
+  "Vd1": 0.07909999999999999,
+  "Vd1m1": 0.605,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "ka": 0.001388888888888889,
+  "q1_m11": 1.4049999999999999e-06
+ },
+ "reference_peak_times": {
+  "C_M1": 209853.3066132265,
+  "central.C": 3593.871385142407
+ },
+ "reference_peaks": {
+  "C_M1": 1.383310221442175e-05,
+  "central.C": 0.0001194376097031239
+ },
+ "stop_time": 259200.0,
+ "template": "PK_3M_9C",
+ "template_fmu": "PK_3M_9C.fmu"
+}

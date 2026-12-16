@@ -1,0 +1,112 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Rosuvastatin_and_fimasartan_independent",
+ "combination": "drug_rosuvastatin_and_fimasartan",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 4,
+   "dose_mg": 10.0,
+   "dose_note": "WHO ATC DDD 10 mg oral (C10AA07)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_rosuvastatin",
+   "drugbank_id": "DB01098",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Rosuvastatin_Aoyama2010_reference",
+   "molar_mass_kg_per_mol": 0.481538,
+   "name": "rosuvastatin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_rosuvastatin/Rosuvastatin_Aoyama2010_reference",
+   "paramsurl": "drugs/drug_rosuvastatin_and_fimasartan/combination/Rosuvastatin_Aoyama2010_reference_params.json",
+   "population": "review reference",
+   "record_key": "Aoyama_2010::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Rosuvastatin_Macpherson2016_final",
+   "selection_reason": "ranked first: simulated, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 120.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_fimasartan",
+   "drugbank_id": "DB09279",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Fimasartan_Kim2014v2_estimate",
+   "molar_mass_kg_per_mol": 0.5016499999999999,
+   "name": "fimasartan",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_fimasartan/Fimasartan_Kim2014v2_estimate",
+   "paramsurl": "drugs/drug_rosuvastatin_and_fimasartan/combination/Fimasartan_Kim2014v2_estimate_params.json",
+   "population": "patients with renal impairment and healthy volunteers",
+   "record_key": "Kim_2014_2::estimate",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, patients with renal impairment and healthy volunteers, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "rosuvastatin and fimasartan",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "SLCO1B1",
+    "drug_a": "fimasartan",
+    "drug_b": "rosuvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCG2",
+    "drug_a": "fimasartan",
+    "drug_b": "rosuvastatin",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: patients with renal impairment and healthy volunteers vs review reference",
+  "doses not from the product label: rosuvastatin component_ddd, fimasartan paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCG2, SLCO1B1",
+  "needs review: fimasartan"
+ ],
+ "weight_kg": 70.0
+}

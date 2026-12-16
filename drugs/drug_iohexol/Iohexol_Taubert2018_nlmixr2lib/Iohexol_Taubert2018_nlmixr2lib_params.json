@@ -1,0 +1,45 @@
+{
+ "dose_source": "library default",
+ "model_id": "Iohexol_Taubert2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.8211379,
+  "C_peripheral1": 0.8211379,
+  "C_peripheral2": 0.8211379
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
+ ],
+ "parameters": {
+  "Cl": 9.555555555555556e-07,
+  "F": 1.0,
+  "MM": 0.8211379,
+  "VdPerKg": 9.142857142857143e-05,
+  "Vdp2PerKg": 4.657142857142857e-05,
+  "VdpPerKg": 7.757142857142857e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 9.583333333333334e-07,
+  "k13": 3.3333333333333333e-06,
+  "k21": 9.583333333333334e-07,
+  "k31": 3.3333333333333333e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662014
+ },
+ "reference_peaks": {
+  "C_central": 0.001270069642485947
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

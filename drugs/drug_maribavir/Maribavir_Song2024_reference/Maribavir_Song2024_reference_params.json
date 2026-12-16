@@ -1,0 +1,69 @@
+{
+ "dose_source": "paper",
+ "model_id": "Maribavir_Song2024_reference",
+ "molar_masses": {
+  "central.C": 0.37623,
+  "peripheral.C": 0.37623
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  100.0,
+  200.0,
+  400.0,
+  800.0,
+  1200.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Song_2024:other_prose",
+    "value_si": 31.0
+   },
+   {
+    "source": "Song_2024:other_prose",
+    "value_si": 25.0
+   },
+   {
+    "source": "Song_2024:other_prose",
+    "value_si": 38.0
+   },
+   {
+    "source": "Song_2024:other_prose",
+    "value_si": 310.1
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.047222222222222e-06,
+  "F": 1.0,
+  "MM": 0.37623,
+  "Tlag": 975.6,
+  "VdPerKg": 0.00026571428571428574,
+  "VdpPerKg": 0.00012371428571428573,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.5222222222222225e-07,
+  "k21": 2.5222222222222225e-07,
+  "ka": 9.333333333333334e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 14043.86692201793
+ },
+ "reference_peaks": {
+  "central.C": 0.002298809199150367
+ },
+ "stop_time": 97200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

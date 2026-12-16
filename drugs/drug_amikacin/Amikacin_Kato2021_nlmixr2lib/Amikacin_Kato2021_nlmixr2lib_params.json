@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 1000 mg parenteral (J01GB06)",
+ "model_id": "Amikacin_Kato2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.5856024999999999
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.181475e-06,
+  "F": 1.0,
+  "MM": 0.5856024999999999,
+  "VdPerKg": 0.00025714285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662079
+ },
+ "reference_peaks": {
+  "C_central": 0.05447581779733152
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

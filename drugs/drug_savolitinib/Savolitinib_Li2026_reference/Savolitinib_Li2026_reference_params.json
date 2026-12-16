@@ -1,0 +1,48 @@
+{
+ "dose_source": "library default",
+ "model_id": "Savolitinib_Li2026_reference",
+ "molar_masses": {
+  "C_central": 0.34537
+ },
+ "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "M2",
+  "C_central": "savolitinib"
+ },
+ "observables": [
+  "C_central",
+  "C_M1"
+ ],
+ "parameters": {
+  "CL1": 0.0,
+  "CLm1": 1.9e-05,
+  "F": 1.0,
+  "MW": 0.34537,
+  "MW_m1": 0.0,
+  "Tlag": 0.0,
+  "Vd1": 0.14400000000000002,
+  "Vd1m1": 0.02,
+  "Vd2": 0.015300000000000001,
+  "Vd2m1": 0.274,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 0.00020611111111111112,
+  "q12": 4.333333333333334e-07,
+  "q1_m11": 8.722222222222222e-06,
+  "q21": 4.333333333333334e-07,
+  "qm11_m12": 2.505555555555556e-06,
+  "qm12_m11": 2.505555555555556e-06
+ },
+ "reference_peak_times": {
+  "C_M1": 9835.920989259408,
+  "C_central": 8657.314629258517
+ },
+ "reference_peaks": {
+  "C_M1": 0.0001666733568026179,
+  "C_central": 0.000411432143347096
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3M_9C",
+ "template_fmu": "PK_3M_9C.fmu"
+}

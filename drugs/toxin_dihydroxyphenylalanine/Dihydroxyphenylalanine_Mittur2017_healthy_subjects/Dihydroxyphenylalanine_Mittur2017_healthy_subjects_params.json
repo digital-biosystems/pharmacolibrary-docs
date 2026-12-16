@@ -1,0 +1,146 @@
+{
+ "dose_source": "paper",
+ "model_id": "Dihydroxyphenylalanine_Mittur2017_healthy_subjects",
+ "note": "Values for the shared TK_Retention_1.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "retainedFraction"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  390.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.001686
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.002424
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.002936
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.003058
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.0037029999999999997
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.004967
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.00187
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.0023309999999999997
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.003935
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.0014529999999999999
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.002105
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.002493
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.003038
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 1.5
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 3.2
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.003227
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.0041659999999999996
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.002209
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.003057
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.000793
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.000873
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.000991
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.000799
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.0006309999999999999
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.001509
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.001148
+   },
+   {
+    "source": "Mittur_2017:other_prose",
+    "value_si": 0.000917
+   }
+  ]
+ },
+ "parameters": {
+  "A[1]": 1.0,
+  "Tb[1]": 6120.0,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00039
+ },
+ "reference_peak_times": {
+  "retainedFraction": 173.1462925851703
+ },
+ "reference_peaks": {
+  "retainedFraction": 0.9936235735007652
+ },
+ "stop_time": 86400.0,
+ "template": "TK_Retention_1",
+ "template_fmu": "TK_Retention_1.fmu",
+ "title": "Body burden simulated by the retention function",
+ "y_axis": {
+  "display_unit": "%",
+  "factor": 0.01,
+  "label": "retained fraction of the intake"
+ }
+}

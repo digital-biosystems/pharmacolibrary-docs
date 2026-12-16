@@ -1,0 +1,41 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (N06AB06)",
+ "model_id": "Sertraline_GandaraMireles2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.30623,
+  "C_peripheral1": 0.30623
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "parameters": {
+  "Cl": 1.6583333333333334e-05,
+  "F": 1.0,
+  "MM": 0.30623,
+  "Tlag": 1080.0,
+  "VdPerKg": 0.017142857142857144,
+  "VdpPerKg": 0.019285714285714288,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 4.472222222222222e-05,
+  "k21": 4.472222222222222e-05,
+  "ka": 0.00019444444444444443,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 11773.94789579158
+ },
+ "reference_peaks": {
+  "C_central": 2.657860422777151e-05
+ },
+ "stop_time": 345600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

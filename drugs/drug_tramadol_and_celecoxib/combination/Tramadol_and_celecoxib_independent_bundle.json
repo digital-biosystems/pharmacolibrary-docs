@@ -1,0 +1,111 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Tramadol_and_celecoxib_independent",
+ "combination": "drug_tramadol_and_celecoxib",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 300.0,
+   "dose_note": "WHO ATC DDD 300 mg oral (N02AX02)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_tramadol",
+   "drugbank_id": "DB00193",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Tramadol_Bao2023_reference",
+   "molar_mass_kg_per_mol": 0.263381,
+   "name": "tramadol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_tramadol/Tramadol_Bao2023_reference",
+   "paramsurl": "drugs/drug_tramadol_and_celecoxib/combination/Tramadol_Bao2023_reference_params.json",
+   "population": "review reference",
+   "record_key": "Bao_2023::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 200.0,
+   "dose_note": "WHO ATC DDD 200 mg oral (M01AH01)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_celecoxib",
+   "drugbank_id": "DB00482",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Celecoxib_Shi2008_reference",
+   "molar_mass_kg_per_mol": 0.381372,
+   "name": "celecoxib",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_celecoxib/Celecoxib_Shi2008_reference",
+   "paramsurl": "drugs/drug_tramadol_and_celecoxib/combination/Celecoxib_Shi2008_reference_params.json",
+   "population": "review reference",
+   "record_key": "Shi_2008::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "tramadol and celecoxib",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2D6",
+    "drug_a": "celecoxib",
+    "drug_b": "tramadol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP3A4",
+    "drug_a": "celecoxib",
+    "drug_b": "tramadol",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "doses not from the product label: tramadol component_ddd, celecoxib component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2D6, CYP3A4",
+  "needs review: tramadol, celecoxib"
+ ],
+ "weight_kg": 70.0
+}

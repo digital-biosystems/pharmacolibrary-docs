@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 250 mg parenteral (L04AD01)",
+ "model_id": "Ciclosporin_Back2019_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 1.202635
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.916666666666666e-06,
+  "F": 1.0,
+  "MM": 1.202635,
+  "VdPerKg": 0.0031142857142857144,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00025,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662046
+ },
+ "reference_peaks": {
+  "C_central": 0.001137502088107275
+ },
+ "stop_time": 129600.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

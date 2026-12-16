@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg oral (J01MA16)",
+ "model_id": "Gatifloxacin_Smythe2013_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.37539409999999995
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.1333333333333335e-06,
+  "F": 1.0,
+  "MM": 0.37539409999999995,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0020142857142857146,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "ka": 0.0011472222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3884.691386640085
+ },
+ "reference_peaks": {
+  "C_central": 0.002623262590923248
+ },
+ "stop_time": 162000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

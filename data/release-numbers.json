@@ -1,0 +1,67 @@
+{
+ "git_commit": "be4eb15ba525bb63a18bf22c0c3e66d10e55177c",
+ "git_tag": "v26.11-rc22",
+ "numbers": {
+  "drugs": 1773,
+  "drugs_with_record_rows": 2185,
+  "models": {
+   "by_kind": {
+    "pd": 722,
+    "pgx": 6,
+    "pk": 1523,
+    "quarantined": 351
+   },
+   "drugs_with_models": 767,
+   "generated_modelica": 2602
+  },
+  "papers": 5407,
+  "parameters": {
+   "counted": 25504,
+   "counted_by_website": 25504,
+   "rows": 37243
+  },
+  "pd": {
+   "counted": 5319,
+   "other": 0,
+   "rejected": 959
+  },
+  "pgx": {
+   "counted": 569,
+   "other": 2790,
+   "rejected": 15
+  },
+  "pk": {
+   "counted": 3448,
+   "other": 22,
+   "rejected": 2720
+  },
+  "record_rows": {
+   "pd": 6278,
+   "pgx": 3375,
+   "pk": 6173
+  },
+  "record_rows_by_kind": {
+   "pd": {
+    "counted": 5319,
+    "other": 0,
+    "rejected": 959,
+    "unlisted": 0
+   },
+   "pgx": {
+    "counted": 570,
+    "other": 2790,
+    "rejected": 15,
+    "unlisted": 0
+   },
+   "pk": {
+    "counted": 3448,
+    "other": 2,
+    "rejected": 2720,
+    "unlisted": 3
+   }
+  },
+  "scope": "drugs"
+ },
+ "snapshot_date": "2026-12-03",
+ "version": "26.11"
+}

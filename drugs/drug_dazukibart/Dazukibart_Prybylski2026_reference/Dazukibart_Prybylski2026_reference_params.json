@@ -1,0 +1,41 @@
+{
+ "dose_source": "paper",
+ "model_id": "Dazukibart_Prybylski2026_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  150.0,
+  600.0
+ ],
+ "parameters": {
+  "Cl": 1.8694444444444444e-09,
+  "F": 73.1,
+  "Tlag": 0.0,
+  "VdPerKg": 4.357142857142857e-05,
+  "VdpPerKg": 3.6428571428571423e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00015,
+  "k12": 5.444444444444444e-09,
+  "k21": 5.444444444444444e-09,
+  "ka": 2.9444444444444445e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 510556.5492818393
+ },
+ "reference_peaks": {
+  "central.C": 1.654008896437877
+ },
+ "stop_time": 6048000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

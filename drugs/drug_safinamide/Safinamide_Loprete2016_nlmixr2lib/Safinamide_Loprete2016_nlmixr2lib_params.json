@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 75 mg oral (N04BD03)",
+ "model_id": "Safinamide_Loprete2016_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.302349
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.972222222222222e-07,
+  "F": 1.0,
+  "MM": 0.302349,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0017142857142857142,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 7.5e-05,
+  "ka": 0.00016166666666666665,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 19738.67735470942
+ },
+ "reference_peaks": {
+  "C_central": 0.0005321335062080526
+ },
+ "stop_time": 518400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

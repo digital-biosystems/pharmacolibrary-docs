@@ -1,0 +1,84 @@
+Pharmacolibrary Explorer (this website and its repository)
+
+Copyright (c) 2025–2026
+VITO NV (Flemish Institute for Technological Research);
+Charles University, First Faculty of Medicine
+
+Authors:
+  Tomáš Kulhánek (VITO; Charles University, First Faculty of Medicine)
+  Gökhan Ertaylan, Simon Denil, Burakcan Izmirli (VITO)
+
+This repository is under two licences, plus exclusions:
+
+1. Code: BSD 3-Clause License (text below). This covers the site's own source code:
+   index.html, assets/js/, assets/css/, scripts/, tests/, tools/, sync-to-pages.sh and the
+   other program files written for this project.
+
+2. Content: Creative Commons Attribution 4.0 International (CC BY 4.0), full text in
+   licenses/CC-BY-4.0.txt, https://creativecommons.org/licenses/by/4.0/. This covers the
+   project's own content: the authored and generated pages (drugs/, toxins/, atc/, ledger/,
+   review/ and the other Markdown pages), the extracted records, parameter files, model files,
+   diagrams and the data files in data/, except the material listed in 3d. Attribute as "Pharmacolibrary
+   (https://pharmacolibrary.github.io/)" and cite the paper named on the home page.
+
+3. Not covered by either licence. These keep their owners' terms:
+
+   a. ATC codes, ATC class names and Defined Daily Doses (DDD): WHO Collaborating Centre for
+      Drug Statistics Methodology, Oslo, Norway, ATC/DDD Index, https://atcddd.fhi.no/.
+      They are used under the Centre's terms (https://atcddd.fhi.no/copyright_disclaimer/):
+      use requires a reference to the Centre, copying and distribution for commercial purposes
+      is not allowed, and changing or manipulating the material is not allowed.
+
+   b. Third-party software redistributed here, listed in THIRD_PARTY_NOTICES.md with its
+      licence. This includes the simulation templates models/fmu/*.fmu and assets/fmu/*.js,
+      which are GPL-3.0, and the vendored web libraries (MIT).
+
+   c. Other third-party material reproduced or quoted on the pages, under the terms its source
+      sets, as noted where it appears: excerpts from Wikipedia (CC BY-SA 4.0), DrugBank open data (section 4),
+      EMA medicine information, T3DB toxin data (free for non-commercial use with attribution),
+      ClinPGx/PharmGKB, CPIC and DPWG guideline content, PubMed and Crossref bibliographic
+      metadata, and text, tables or figures from published papers (each under its paper's
+      licence).
+
+   d. Third-party data in the databases in data/. The other tables of these files are content
+      under section 2.
+      - ClinPGx/PharmGKB (CC BY-SA 4.0, https://www.clinpgx.org/): in data/adme-<hash>.sqlite,
+        the rows of adme_actor whose evidence starts with 'clinpgx_'; in
+        data/knowledge-<hash>.sqlite, the passages of kind 'guideline' and 'clinical'.
+      - Guideline recommendations quoted from CPIC (CC0 1.0), DPWG and other guideline
+        bodies, through ClinPGx (CC BY-SA 4.0): the table adme_pgx_guideline. The column
+        source names the guideline body.
+      - ChEMBL (CC BY-SA 3.0 Unported, https://www.ebi.ac.uk/chembl/): in
+        data/adme-<hash>.sqlite, the rows of adme_actor whose evidence is 'chembl_metabolism'
+        or 'chembl_mechanism'. The column source names the ChEMBL release.
+      - Paper abstracts in data/knowledge-<hash>.sqlite (passages of kind 'abstract'): each
+        under the licence in its column license. Only abstracts under a Creative Commons
+        licence or in the public domain are included.
+      The rows of adme_actor whose evidence is 'fda_ddi' come from the FDA's table of
+      substrates, inhibitors and inducers, a work of the U.S. Government in the public domain;
+      the column source names the table they are from. They are content under section 2.
+
+4. DrugBank. This site holds no content from DrugBank's full database
+   (https://go.drugbank.com/releases/latest), whose terms do not allow redistribution. It uses
+   DrugBank's open data only: DrugBank identifiers, names and synonyms, and the molar masses
+   and formulas of its structure data, which DrugBank releases under CC0 1.0. Brand names are
+   the European Medicines Agency's medicine names. The drug-to-enzyme, drug-to-transporter and
+   drug-to-target rows that DrugBank's full database used to supply now come from the FDA's
+   drug-interaction tables and from ChEMBL (section 3d).
+
+The data are research data extracted by software from published papers. They are not
+clinically validated and must not be used for dosing decisions.
+
+-------------------------------------------------------------------------------------------
+
+The BSD 3-Clause License
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

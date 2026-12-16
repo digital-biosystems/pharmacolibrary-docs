@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 5.4 mg parenteral (C10AX14)",
+ "model_id": "Alirocumab_Djebli2016_reference",
+ "molar_masses": {
+  "C_central": 0.218053
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.037037037037037e-09,
+  "F": 1.0,
+  "MM": 0.218053,
+  "VdPerKg": 4.514285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5.4e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662078
+ },
+ "reference_peaks": {
+  "C_central": 0.001708530326859914
+ },
+ "stop_time": 5443200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

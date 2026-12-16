@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 4000 mg parenteral (J01DD02)",
+ "model_id": "Ceftazidime_Launay2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.5465760000000001
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.6228472222222222e-06,
+  "F": 1.0,
+  "MM": 0.5465760000000001,
+  "VdPerKg": 0.001257142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.004,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662116
+ },
+ "reference_peaks": {
+  "C_central": 0.04520399617834123
+ },
+ "stop_time": 259200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

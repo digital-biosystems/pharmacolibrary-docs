@@ -1,0 +1,100 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;interferon beta-1a&quot;}]"></div>
+
+# interferon beta-1a
+
+- **generic name:** interferon beta-1a
+- **ATC codes:** `L03AB07`
+- **DrugBank:** [DB00060](https://go.drugbank.com/drugs/DB00060) · **PubChem:** none
+
+## About
+
+Interferon beta-1a is an immunomodulating agent used to treat various forms of multiple sclerosis.
+
+<small>Summary written by `qwen3.8-27b` from [Wikidata Q2450337](https://www.wikidata.org/wiki/Q2450337), [Wikipedia](https://en.wikipedia.org/wiki/Interferon_beta-1a?oldid=1375120943) (CC BY-SA 4.0) and the WHO ATC classification; not checked by a person.</small>
+
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| neopterin triphosphate | metabolite | — (mass units only) | — | — | — | — |
+
+## popPK records
+
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="monkey" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Mager_2003_reference](drugs/drug_interferon_beta_1a/InterferonBeta1a_Mager2003_reference.md) | — | parent + metabolite (no model) | 1 | Mager DE et al., Receptor-mediated pharmacokinetics and…, The Journal of pharmacology… (2003) | [10.1124/jpet.103.049502](https://doi.org/10.1124/jpet.103.049502) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Salmon_1996_reference](drugs/drug_interferon_beta_1a/InterferonBeta1a_Salmon1996_reference.md) | — | 1-compartment (no model) | 0 | Salmon P et al., Pharmacokinetics and pharmacodynamics o…, Journal of interferon & cyt… (1996) | [10.1089/jir.1996.16.759](https://doi.org/10.1089/jir.1996.16.759) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span> | [Hu_2012_PAGE_NEO](drugs/drug_interferon_beta_1a/pd_Hu_2012_PAGE_NEO.md) | neopterin ← interferon_beta_1a · stimulation effect | — | X. Hu et al., Comparison of Tolerance Models for Neop…, PAGE (2012) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mager_2002_neopterin](drugs/drug_interferon_beta_1a/pd_Mager_2002_neopterin.md) | neopterin ← interferon_beta_1a · indirect response — drug stimulates the production of neopterin | — | Mager DE et al., Receptor-mediated pharmacokinetic/pharm…, Pharmaceutical research (2002) | [10.1023/a:1020468902694](https://doi.org/10.1023/a:1020468902694) |
+
+## ADME sites
+
+Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=interferon_beta_1a).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IFNAR1 (target), IFNAR2 (target).</sub>
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+<details class="pk-pipeline"><summary>Pipeline details</summary>
+
+## Extraction summary
+
+| extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 08:29 | 0:00 | 0/2/0 | 2/0/0 | 0/0/0 | 1,012/72 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+
+## Coverage
+
+- **PubMed hits:** 16 matched, 16 returned
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Glatt_2002_PAGE.pdf` | Sophie Glatt et al., Pooled PK analysis of Interferon-beta-1…, PAGE (2002) | popPK | 7 |  |  | The paper describes a population PK analysis of interferon_beta_1a in humans, but the specific numeric parameter values are stated to be presented in a poster and are not included in the text. |
+
+<sub>queue written 2026-12-08 08:29 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Brearley_2007 | irrelevant | 2 | 0 | The study describes PK profiles but the provided evidence contains no numeric parameter values (only qualitative descriptions of variability and similarity). |
+| popPK | Chekka_2025 | irrelevant | 0 | 0 | The study reports pharmacodynamic (PD) biomarkers (protein expression changes) rather than pharmacokinetic (PK) disposition parameters (CL, V, etc.) for interferon_beta_1a. |
+| popPK | David_2012 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of fingolimod, with interferon_beta_1a serving only as a comparator agent in efficacy studies. |
+| popPK | Glatt_2002_PAGE | relevant | 7 | 2 | The paper describes a population PK analysis of interferon_beta_1a in humans, but the specific numeric parameter values are stated to be presented in a poster and are not included in the text. |
+| popPK | Hu_2011 | irrelevant | 3 | 0 | The study is a preclinical evaluation in non-human primates (Rhesus monkeys) and provides no specific numeric parameter values in the evidence. |
+| popPK | Kolind_2022 | irrelevant | 0 | 0 | The paper is a myelin water imaging (MRI) study evaluating demyelination outcomes and does not report any pharmacokinetic parameters for interferon_beta_1a. |
+| popPK | Liang_2005 | irrelevant | 0 | 0 | The paper focuses on statistical methods for gene expression microarray data, not pharmacokinetic disposition parameters for interferon_beta_1a. |
+| popPK | Mager_2002 | relevant | 10 | 2 | The paper describes a quantitative PK/PD model for interferon-beta 1a in humans, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided evidence text, only model characteristics like F=0.33 and Smax are mentioned. |
+| popPK | Mehanna_2025 | irrelevant | 0 | 0 | The study is a pharmacodynamic biomarker discovery (miRNA sequencing) paper, not a pharmacokinetic study, and reports no PK parameters such as clearance, volume, or half-life for the drug itself. |
+| popPK | Rogge_1998 | relevant | 8 | 2 | The paper reports qualitative PK parameters (Cmax, Tmax, AUC) for interferon beta-1a in humans, but lacks quantitative disposition parameters like clearance or volume, and the available AUC/Cmax values are activity-based rather than concentration-based. |
+| popPK | Savic_2017 | irrelevant | 0 | 0 | The study focuses on the population PK of cladribine, with interferon_beta_1a used only as a co-administered agent in a drug-drug interaction study. |
+| popPK | Scheinin_2022 | relevant | 8 | 2 | The paper is a PK bioequivalence study for interferon_beta_1a, but the specific quantitative parameter values are not present in the provided text. |
+| popPK | Varhaug_2018 | irrelevant | 0 | 0 | The study is a biomarker investigation for multiple sclerosis and does not report pharmacokinetic parameters (CL, V, ka, etc.) for interferon-beta 1a. |
+
+
+</details>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binterferon_beta_1a%5D&amp;body=Drug%3A%20interferon_beta_1a%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_interferon_beta_1a%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-06 23:04 UTC</sub>

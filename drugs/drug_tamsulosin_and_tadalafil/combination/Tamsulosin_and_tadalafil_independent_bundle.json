@@ -1,0 +1,98 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Tamsulosin_and_tadalafil_independent",
+ "combination": "drug_tamsulosin_and_tadalafil",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 0.1,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_tamsulosin",
+   "drugbank_id": "DB00706",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Tamsulosin_Tsuda2010_reference",
+   "molar_mass_kg_per_mol": 0.408512,
+   "name": "tamsulosin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference",
+   "paramsurl": "drugs/drug_tamsulosin_and_tadalafil/combination/Tamsulosin_Tsuda2010_reference_params.json",
+   "population": "paediatric patients with neuropathic and non-neuropathic bladder",
+   "record_key": "Tsuda_2010::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, paediatric patients with neuropathic and non-neuropathic bladder, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 10.0,
+   "dose_note": "WHO ATC DDD 10 mg oral (G04BE08)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_tadalafil",
+   "drugbank_id": "DB00820",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Tadalafil_Kohno2014_reference",
+   "molar_mass_kg_per_mol": 0.389404,
+   "name": "tadalafil",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_tadalafil/Tadalafil_Kohno2014_reference",
+   "paramsurl": "drugs/drug_tamsulosin_and_tadalafil/combination/Tadalafil_Kohno2014_reference_params.json",
+   "population": "children with pulmonary arterial hypertension",
+   "record_key": "Kohno_2014::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, children with pulmonary arterial hypertension, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 158400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "tamsulosin and tadalafil",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "tadalafil",
+    "drug_b": "tamsulosin",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: children with pulmonary arterial hypertension vs paediatric patients with neuropathic and non-neuropathic bladder",
+  "doses not from the product label: tamsulosin paper, tadalafil component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP3A4",
+  "needs review: tamsulosin, tadalafil"
+ ],
+ "weight_kg": 70.0
+}

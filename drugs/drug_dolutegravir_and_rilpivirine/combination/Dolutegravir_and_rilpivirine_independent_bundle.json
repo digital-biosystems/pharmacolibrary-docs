@@ -1,0 +1,99 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Dolutegravir_and_rilpivirine_independent",
+ "combination": "drug_dolutegravir_and_rilpivirine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 50.0,
+   "dose_note": "WHO ATC DDD 50 mg oral (J05AJ03)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_dolutegravir",
+   "drugbank_id": "DB08930",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Dolutegravir_Kengo2023_reference",
+   "molar_mass_kg_per_mol": 0.4193788,
+   "name": "dolutegravir",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_dolutegravir/Dolutegravir_Kengo2023_reference",
+   "paramsurl": "drugs/drug_dolutegravir_and_rilpivirine/combination/Dolutegravir_Kengo2023_reference_params.json",
+   "population": "adults with tuberculosis and HIV",
+   "record_key": "Kengo_2023::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, adults with tuberculosis and HIV, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 93600.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "dolutegravir and rilpivirine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "dolutegravir",
+    "drug_b": "rilpivirine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inducer",
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCG2",
+    "drug_a": "dolutegravir",
+    "drug_b": "rilpivirine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "dolutegravir",
+    "drug_b": "rilpivirine",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 604800.0,
+ "warnings": [
+  "population differs: adults with tuberculosis and HIV vs people with HIV in routine clinical care",
+  "doses not from the product label: dolutegravir component_ddd, rilpivirine component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, ABCG2, CYP3A4",
+  "needs review: dolutegravir, rilpivirine"
+ ],
+ "weight_kg": 70.0
+}

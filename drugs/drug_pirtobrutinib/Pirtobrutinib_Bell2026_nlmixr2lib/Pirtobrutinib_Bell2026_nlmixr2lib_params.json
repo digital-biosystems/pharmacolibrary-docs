@@ -1,0 +1,41 @@
+{
+ "dose_source": "WHO ATC DDD 200 mg oral (L01EL05)",
+ "model_id": "Pirtobrutinib_Bell2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.479436,
+  "C_peripheral1": 0.479436
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "parameters": {
+  "Cl": 5.611111111111111e-07,
+  "F": 0.9,
+  "MM": 0.479436,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0004685714285714285,
+  "VdpPerKg": 0.0002785714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "k12": 2.327777777777778e-06,
+  "k21": 2.327777777777778e-06,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 14059.86962874111
+ },
+ "reference_peaks": {
+  "C_central": 0.002934129188434703
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

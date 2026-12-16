@@ -1,0 +1,38 @@
+{
+ "dose_source": "paper",
+ "model_id": "Mesalazine_Cuffari2016_nonmem_estimates",
+ "molar_masses": {
+  "central.C": 0.1531354
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  2100.0,
+  4200.0,
+  7000.0
+ ],
+ "parameters": {
+  "Cl": 2.3777777777777777e-05,
+  "F": 1.0,
+  "MM": 0.1531354,
+  "Tlag": 18360.0,
+  "VdPerKg": 0.0015571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0021,
+  "ka": 9.277777777777778e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 33910.65080981009
+ },
+ "reference_peaks": {
+  "central.C": 0.0007121388880304251
+ },
+ "stop_time": 345600.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 300 mg oral (N05AH02)",
+ "model_id": "Clozapine_Han2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.326823
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.222222222222222e-06,
+  "F": 1.0,
+  "MM": 0.326823,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0044,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "ka": 0.00036111111111111115,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8159.519038076152
+ },
+ "reference_peaks": {
+  "C_central": 0.000791056263780751
+ },
+ "stop_time": 140400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

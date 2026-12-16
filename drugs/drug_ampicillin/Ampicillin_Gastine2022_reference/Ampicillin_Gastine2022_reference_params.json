@@ -1,0 +1,47 @@
+{
+ "dose_source": "paper",
+ "model_id": "Ampicillin_Gastine2022_reference",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  3500.0,
+  7000.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Gastine_2022:results_prose",
+    "value_si": 0.01
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.9138888888888886e-06,
+  "F": 1.0,
+  "VdPerKg": 0.00037714285714285714,
+  "VdpPerKg": 9.557142857142859e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0035,
+  "k12": 2.6555555555555554e-07,
+  "k21": 2.6555555555555554e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662002
+ },
+ "reference_peaks": {
+  "central.C": 0.1293489598979448
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

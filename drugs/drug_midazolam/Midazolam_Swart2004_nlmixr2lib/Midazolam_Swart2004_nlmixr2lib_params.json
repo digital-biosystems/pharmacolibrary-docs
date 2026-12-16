@@ -1,0 +1,39 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg parenteral (N05CD08)",
+ "model_id": "Midazolam_Swart2004_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.325767,
+  "C_peripheral1": 0.325767
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "parameters": {
+  "Cl": 3.138888888888889e-06,
+  "F": 1.0,
+  "MM": 0.325767,
+  "VdPerKg": 0.00010214285714285714,
+  "VdpPerKg": 0.0060550000000000005,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "k12": 1.1333333333333332e-05,
+  "k21": 1.1333333333333332e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662117
+ },
+ "reference_peaks": {
+  "C_central": 0.001217627220680527
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

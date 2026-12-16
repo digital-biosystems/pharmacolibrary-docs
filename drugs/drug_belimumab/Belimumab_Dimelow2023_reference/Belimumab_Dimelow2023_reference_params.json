@@ -1,0 +1,26 @@
+{
+ "dose_source": "WHO ATC DDD 25 mg parenteral (L04AG04)",
+ "model_id": "Belimumab_Dimelow2023_reference",
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.2337962962962963e-09,
+  "F": 1.0,
+  "VdPerKg": 7.914285714285713e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662162
+ },
+ "reference_peaks": {
+  "C_central": 0.004512089558750236
+ },
+ "stop_time": 345600.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

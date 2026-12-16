@@ -1,0 +1,28 @@
+{
+ "dose_source": "WHO ATC DDD 280 mg oral (P01BE03)",
+ "model_id": "Artesunate_Permala2016_reference",
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.0222222222222221e-05,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0007071428571428571,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00028,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6233.266533066132
+ },
+ "reference_peaks": {
+  "C_central": 0.001683659356921022
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -1,0 +1,43 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg oral (N05AX12)",
+ "model_id": "Aripiprazole_BandnVilar2023PAGE_reference",
+ "molar_masses": {
+  "C_M1": 0.446372,
+  "central.C": 0.448385
+ },
+ "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "dehydroaripiprazole",
+  "C_central": "aripiprazole"
+ },
+ "observables": [
+  "central.C",
+  "C_M1"
+ ],
+ "parameters": {
+  "CL1": 0.0,
+  "CLm1": 9.833333333333334e-07,
+  "F": 1.0,
+  "MW": 0.448385,
+  "MW_m1": 0.446372,
+  "Tlag": 0.0,
+  "Vd1": 0.275,
+  "Vd1m1": 0.0286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "ka": 1.4583333333333332e-07,
+  "q1_m11": 2.713888888888889e-07
+ },
+ "reference_peak_times": {
+  "C_M1": 2304060.000000034,
+  "central.C": 2275260.000000014
+ },
+ "reference_peaks": {
+  "C_M1": 1.589573259069988e-06,
+  "central.C": 5.78589141404627e-06
+ },
+ "stop_time": 3628800.0,
+ "template": "PK_3M_9C",
+ "template_fmu": "PK_3M_9C.fmu"
+}

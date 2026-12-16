@@ -1,0 +1,62 @@
+{
+ "dose_source": "library default",
+ "model_id": "LysergicAcidDiethylamide_Hampsey2026_erne_et_al",
+ "molar_masses": {
+  "retainedFraction": 0.32344
+ },
+ "note": "Values for the shared TK_Retention_1.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "retainedFraction"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Hampsey_2026:other_prose",
+    "value_si": 1.73e-06
+   },
+   {
+    "source": "Hampsey_2026:other_prose",
+    "value_si": 0.000298
+   },
+   {
+    "source": "Hampsey_2026:other_prose",
+    "value_si": 5.94e-06
+   },
+   {
+    "source": "Hampsey_2026:other_prose",
+    "value_si": 0.16
+   },
+   {
+    "source": "Hampsey_2026:other_prose",
+    "value_si": 1.29e-05
+   },
+   {
+    "source": "Hampsey_2026:other_prose",
+    "value_si": 0.03
+   }
+  ]
+ },
+ "parameters": {
+  "A[1]": 1.0,
+  "MM": 0.32344,
+  "Tb[1]": 1152.0,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05
+ },
+ "reference_peak_times": {
+  "retainedFraction": 173.1462925851703
+ },
+ "reference_peaks": {
+  "retainedFraction": 0.9667232099132249
+ },
+ "stop_time": 86400.0,
+ "template": "TK_Retention_1",
+ "template_fmu": "TK_Retention_1.fmu",
+ "title": "Body burden simulated by the retention function",
+ "y_axis": {
+  "display_unit": "%",
+  "factor": 0.01,
+  "label": "retained fraction of the intake"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "dose_source": "library default",
+ "model_id": "Acetaminophen_Weber2015_reference",
+ "molar_masses": {
+  "C_central": 0.151165
+ },
+ "note": "Values for the shared PK_3M_9C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "acetaminophen-glucuronide",
+  "C_M2": "acetaminophen-sulfate",
+  "C_central": "acetaminophen"
+ },
+ "observables": [
+  "C_central",
+  "C_M1",
+  "C_M2"
+ ],
+ "parameters": {
+  "CL1": 4.444444444444452e-07,
+  "CLm1": 2.263888888888889e-06,
+  "CLm2": 1.9444444444444444e-06,
+  "F": 1.0,
+  "MW": 0.151165,
+  "MW_m1": 0.0,
+  "MW_m2": 0.0,
+  "Vd1": 0.0782,
+  "Vd1m1": 0.0495,
+  "Vd1m2": 0.0285,
+  "adminCount": 1.0,
+  "adminMass": 0.0,
+  "infusionDuration": 600.0,
+  "infusionMass": 1e-05,
+  "q1_m11": 7.222222222222224e-07,
+  "q1_m21": 3.583333333333333e-06
+ },
+ "reference_peak_times": {
+  "C_M1": 19219.23847695391,
+  "C_M2": 15929.45891783567,
+  "C_central": 660.0000000662069
+ },
+ "reference_peaks": {
+  "C_M1": 1.293498327573377e-05,
+  "C_M2": 9.177077524186517e-05,
+  "C_central": 0.0001255750896052915
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3M_9C",
+ "template_fmu": "PK_3M_9C.fmu"
+}

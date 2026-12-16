@@ -1,0 +1,32 @@
+{
+ "dose_source": "library default",
+ "model_id": "Ethion_Mosha1990_reference",
+ "molar_masses": {
+  "central.C": 0.384459
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 0.04107016666666667,
+  "F": 20.0,
+  "MM": 0.384459,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0094,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "ka": 1.925408834888737e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 707.2036246653312
+ },
+ "reference_peaks": {
+  "central.C": 9.32979356233011e-07
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

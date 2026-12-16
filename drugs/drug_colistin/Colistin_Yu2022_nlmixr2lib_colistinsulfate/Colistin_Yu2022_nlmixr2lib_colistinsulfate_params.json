@@ -1,0 +1,30 @@
+{
+ "dose_source": "library default",
+ "model_id": "Colistin_Yu2022_nlmixr2lib_colistinsulfate",
+ "molar_masses": {
+  "C_central": 1.155455
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.2194444444444444e-07,
+  "F": 1.0,
+  "MM": 1.155455,
+  "VdPerKg": 0.0002957142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662099
+ },
+ "reference_peaks": {
+  "C_central": 0.0004801496303163806
+ },
+ "stop_time": 172800.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

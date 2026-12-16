@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg oral (J05AB06)",
+ "model_id": "Ganciclovir_Acosta2007_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.25523060000000003
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.055555555555555e-08,
+  "F": 0.536,
+  "MM": 0.25523060000000003,
+  "Tlag": 0.0,
+  "VdPerKg": 1.642857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "ka": 0.00016416666666666665,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 12294.43936641073
+ },
+ "reference_peaks": {
+  "C_central": 0.9179358026826796
+ },
+ "stop_time": 118800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -1,0 +1,44 @@
+{
+ "dose_source": "paper",
+ "model_id": "Iohexol_sberg2020_reference",
+ "molar_masses": {
+  "central.C": 0.8211379,
+  "peripheral.C": 0.8211379
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  600.0,
+  3235.0
+ ],
+ "parameters": {
+  "Cl": 7.222222222222224e-07,
+  "F": 1.0,
+  "MM": 0.8211379,
+  "VdPerKg": 0.00015657142857142858,
+  "VdpPerKg": 0.00013485714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "k12": 2.6222222222222225e-06,
+  "k21": 2.6222222222222225e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662008
+ },
+ "reference_peaks": {
+  "central.C": 0.05021670543634581
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}
