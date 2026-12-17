@@ -38,12 +38,15 @@ _not available_
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=calcitriol).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=calcitriol).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 
-<sub>Actors without a tissue in the table: 24R-Hydroxylase (substrate), CYP3A (substrate), VDR (target).</sub>
+<sub>Actors without a tissue in the table: 24R-Hydroxylase (substrate), VDR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

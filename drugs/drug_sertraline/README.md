@@ -91,7 +91,8 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2B6` inhibitor, `CYP2C19` metabolism | FDA table |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | liver | `CYP2B6` inhibitor/substrate, `CYP2C19` inhibitor/metabolism/substrate, `CYP2D6` inhibitor | FDA table |
 | — | brain | `SLC6A4` inhibitor | ChEMBL mechanism |
 | — | platelet | `SLC6A4` inhibitor | ChEMBL mechanism |
 

@@ -119,10 +119,10 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `COMT` target, `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `COMT` target, `CYP2D6` inhibitor/metabolism | PGx paper |
 | metabolism | kidney | `COMT` target, `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `COMT` target, `CYP2B6` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
+| metabolism | liver | `COMT` target, `CYP2B6` metabolism, `CYP2D6` inhibitor/metabolism, `CYP3A4` inhibitor/metabolism/substrate, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
 
 <sub>Actors without a tissue in the table: CYP3A (metabolism), OPRD1 (target), OPRM1 (target), PDYN (target), SLC6A3 (transport).</sub>
 

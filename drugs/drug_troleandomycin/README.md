@@ -23,8 +23,9 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-
-<sub>Actors without a tissue in the table: CYP3A4/5 (inhibitor).</sub>
+| metabolism | kidney | `CYP3A5` inhibitor | FDA table |
+| metabolism | liver | `CYP3A4` inhibitor, `CYP3A5` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

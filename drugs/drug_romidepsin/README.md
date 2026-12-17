@@ -45,6 +45,16 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
+| metabolism | kidney | `CYP3A5` substrate | not captured |
+| metabolism | liver | `CYP2B6` substrate, `CYP2C19` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
+| metabolism | lung | `CYP1A1` substrate | not captured |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` substrate, `CYP3A5` substrate | not captured |
+| excretion | kidney | `ABCB1` substrate, `SLC22A2` inhibitor, `SLC22A6` inhibitor | not captured |
+| excretion | liver | `ABCB1` substrate, `ABCB11` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: HDAC1 (inhibitor), HDAC10 (inhibitor), HDAC11 (inhibitor), HDAC2 (inhibitor), HDAC3 (inhibitor), HDAC4 (inhibitor), HDAC5 (inhibitor), HDAC6 (inhibitor), HDAC7 (inhibitor), HDAC8 (inhibitor), HDAC9 (inhibitor).</sub>
 

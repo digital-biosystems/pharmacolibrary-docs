@@ -68,6 +68,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | not captured |
 
 <sub>Actors without a tissue in the table: TP53 (unknown), TTN (unknown), TUBA1A (inhibitor), TUBA1B (inhibitor), TUBA1C (inhibitor), TUBA3C (inhibitor), TUBA3E (inhibitor), TUBA4A (inhibitor), TUBB (inhibitor), TUBB1 (inhibitor), TUBB2A (inhibitor), TUBB2B (inhibitor), TUBB3 (inhibitor), TUBB4A (inhibitor), TUBB4B (inhibitor), TUBB6 (inhibitor), TUBB8 (inhibitor).</sub>
 

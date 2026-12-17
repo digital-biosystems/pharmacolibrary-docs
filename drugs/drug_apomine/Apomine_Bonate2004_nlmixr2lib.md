@@ -11,7 +11,7 @@
 <div class="pk-model-meta" hidden drug="Apomine" model-id="Apomine_Bonate2004_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="apomine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-Bonate PL, Floret S, Bentzen C. Population pharmacokinetics of APOMINE: a meta-analysis in cancer patients and healthy males. British journal of clinical pharmacology (2004).
+Bonate PL, Floret S, Bentzen C. Population pharmacokinetics of APOMINE: a meta-analysis in cancer patients and healthy males. British journal of clinical pharmacology 58(2):142–155 (2004).
   ·  DOI: [10.1111/j.1365-2125.2004.02111.x](https://doi.org/10.1111/j.1365-2125.2004.02111.x)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bonate_2004_apomine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bonate_2004_apomine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_CANCER = 0, FED = 0, MIX_HIGH_VP = 0, MIX_LAGGED_ABS = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)

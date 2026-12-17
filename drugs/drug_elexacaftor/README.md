@@ -60,6 +60,16 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: CFTR (target).</sub>
 

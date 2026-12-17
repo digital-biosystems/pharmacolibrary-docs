@@ -41,7 +41,7 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C9` substrate | FDA table |
+| metabolism | liver | `CYP2C9` inhibitor/substrate | FDA table |
 
 <sub>Actors without a tissue in the table: ABCC8 (blocker), KCNJ11 (blocker).</sub>
 

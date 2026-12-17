@@ -43,7 +43,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP1A2` metabolism | PGx paper |
+| metabolism | liver | `CYP1A2` metabolism/substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: ADORA2A (target), ADORA2B (target), PDE10A (inhibitor), PDE1A (inhibitor), PDE1B (inhibitor), PDE1C (inhibitor), PDE2A (inhibitor), PDE3A (inhibitor), PDE3B (inhibitor), PDE4A (inhibitor), PDE4B (inhibitor), PDE4C (inhibitor), PDE4D (inhibitor), PDE5A (inhibitor), PDE6A (inhibitor), PDE6B (inhibitor), PDE6C (inhibitor), PDE6D (inhibitor), PDE6G (inhibitor), PDE6H (inhibitor), PDE7A (inhibitor), PDE7B (inhibitor), PDE8A (inhibitor), PDE8B (inhibitor), PDE9A (inhibitor).</sub>
 

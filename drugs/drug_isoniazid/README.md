@@ -115,12 +115,12 @@ Isoniazid is an antituberculous antibiotic used mainly to treat tuberculosis, in
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=isoniazid).
+Tissue mappings from paper-derived PGx genes and ChEMBL metabolism data. Compare drugs in [Sites & interactions](sites?drugs=isoniazid).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2E1` substrate, `NAT2` metabolism/substrate | ChEMBL metabolism |
-| metabolism | small intestine | `NAT2` metabolism/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2E1` substrate, `NAT2` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `NAT2` metabolism/substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: AMIDASE (substrate).</sub>
 

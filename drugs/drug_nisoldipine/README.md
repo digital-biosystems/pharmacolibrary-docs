@@ -46,6 +46,8 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: CACNA1C (blocker), CACNA1D (blocker), CACNA1F (blocker), CACNA1S (blocker), Cytochrome P450s (substrate).</sub>
 

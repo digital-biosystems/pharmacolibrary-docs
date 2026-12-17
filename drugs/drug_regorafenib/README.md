@@ -71,6 +71,14 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | testis | `ABCG2` inhibitor | not captured |
+| metabolism | kidney | `UGT1A9` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inhibitor/substrate, `UGT1A1` inhibitor, `UGT1A9` inhibitor/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` inhibitor | not captured |
+| excretion | liver | `ABCG2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ABL1 (inhibitor), BRAF (inhibitor), DDR2 (inhibitor), EPHA2 (inhibitor), FGFR1 (inhibitor), FGFR2 (inhibitor), FLT1 (inhibitor), FLT4 (inhibitor), FRK (inhibitor), KDR (inhibitor), KIT (inhibitor), MAPK11 (inhibitor), NTRK1 (inhibitor), OATP1B2 (transport), PDGFRA (inhibitor), PDGFRB (inhibitor), RAF1 (inhibitor), RET (inhibitor), TEK (inhibitor).</sub>
 

@@ -93,7 +93,9 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2B6` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` inducer | not captured |
+| metabolism | liver | `CYP2B6` inducer/metabolism/substrate, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer | PGx paper |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

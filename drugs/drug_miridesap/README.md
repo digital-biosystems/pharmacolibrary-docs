@@ -6,13 +6,6 @@
 - **ATC codes:** none (no WHO ATC code)
 - **DrugBank:** [DB13087](https://go.drugbank.com/drugs/DB13087) · **PubChem:** [CID 125516](https://pubchem.ncbi.nlm.nih.gov/compound/125516)
 - **molar mass:** 340.376 g/mol (C16H24N2O6) — DrugBank
-- **groups:** investigational
-
-## About
-
-**Description.** Miridesap has been used in trials studying the prevention of HIV and treatment of AL amyloidosis.
-
-<p><small>Source: <a href="https://go.drugbank.com/drugs/DB13087">DrugBank DB13087</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
 ## Molecular properties
 
@@ -27,22 +20,23 @@
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, target_peripheral, compl…</sub> | [NA_NA_miridesap_nlmixr2lib_na_na](drugs/drug_miridesap/Miridesap_NANAmiridesap_nlmixr2lib_na_na.md) | — | nonlinear / manual (no model) | 0 | NA_NA_miridesap | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, target_peripheral, compl…</sub> | [Sahota_2015_nlmixr2lib](drugs/drug_miridesap/Miridesap_Sahota2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sahota T et al., Target Mediated Drug Disposition Model…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.15](https://doi.org/10.1002/psp4.15) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states total_target, target_peripheral, compl…</sub> | [Sahota_2015_nlmixr2lib](drugs/drug_miridesap/Miridesap_Sahota2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Sahota T et al., Target Mediated Drug Disposition Model…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.15](https://doi.org/10.1002/psp4.15) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sahota_2012_PAGE_SAP](drugs/drug_miridesap/pd_Sahota_2012_PAGE_SAP.md) | serum amyloid P component ← CPHPC · target-mediated drug disposition | — | Tarjinder Sahota et al., A mechanistic PK/PD model to predict th…, PAGE (2012) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Sahota_2015_SAP](drugs/drug_miridesap/pd_Sahota_2015_SAP.md) | serum amyloid P ← CPHPC · target-mediated drug disposition | — | Sahota T et al., Target Mediated Drug Disposition Model…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.15](https://doi.org/10.1002/psp4.15) |
 
 ## ADME sites
 
-Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=miridesap).
+Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=miridesap).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 
-<sub>Actors without a tissue in the table: APCS (modulator).</sub>
+<sub>Actors without a tissue in the table: APCS (other).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,21 +50,39 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 01:23 | 0:01 | 2/0/0 | 1/0/0 | 0/0/0 | 3,801/105 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-15 19:01 | 7:56 | 2/0/0 | 1/1/0 | 0/0/0 | 108,361/35,131 | einfracz / qwen3.8-27b | 4 | 4/0 | 4/0 | 0 |
 
 ## Coverage
 
-- **PubMed hits:** 7 matched, 7 returned
-- **screened:** 0  ·  **relevant:** 0
+- **PubMed hits:** 13 matched, 13 returned
+- **screened:** 4  ·  **relevant:** 0
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
-- **scholar-agent fallback query used:** not captured
+- **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Ino_2019.pdf` | Ino H et al., Evaluation of the Safety, Tolerability,…, Clinical pharmacology in dr… (2019) | popPK | 10 | [10.1002/cpdd.631](https://doi.org/10.1002/cpdd.631) | [30556959](https://pubmed.ncbi.nlm.nih.gov/30556959) | The study is a Phase 1 PK study of miridesap in humans, but the provided evidence contains only qualitative descriptions of exposure (AUC, Cmax) and PD effects, with no specific numeric parameter values (CL, V, t1/2, etc.) listed. |
+
+<sub>queue written 2026-12-15 18:57 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Berges_2012_PAGE | irrelevant | 0 | 0 | The paper describes a PK/PD model for amyloidosis treatment involving CPHPC and an anti-SAP antibody, and does not mention miridesap or report any pharmacokinetic parameters for it. |
+| popPK | Bodin_2010 | irrelevant | 0 | 0 | The paper describes a therapeutic antibody treatment for amyloidosis in mice and does not involve the drug miridesap or its pharmacokinetics. |
+| popPK | Ino_2019 | relevant | 10 | 0 | The study is a Phase 1 PK study of miridesap in humans, but the provided evidence contains only qualitative descriptions of exposure (AUC, Cmax) and PD effects, with no specific numeric parameter values (CL, V, t1/2, etc.) listed. |
+| popPK | Kolstoe_2010 | irrelevant | 0 | 0 | The paper discusses drug targets for amyloidosis and does not mention miridesap or report any pharmacokinetic parameters. |
+| popPK | Richards_2015 | irrelevant | 0 | 0 | The paper describes a clinical trial for amyloidosis treatment using CPHPC and anti-SAP antibodies, and does not involve the drug miridesap. |
+| popPK | Richards_2018 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics and efficacy of the antibody dezamizumab, with miridesap serving only as a prerequisite SAP-depleting agent without reported quantitative PK parameters (CL, V, etc.) for miridesap itself. |
+| popPK | Richards_2020 | relevant | 9 | 4 | The paper reports quantitative PK parameters (bioavailability, Ka, AUC) for miridesap (via prodrug GSK294) in rats, dogs, and humans, but specific clearance and volume values are likely in supplementary tables or figures not fully provided. |
 | popPK | Sahota_2012_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of CPHPC and SAP, not the drug miridesap. |
+| popPK | Sahota_2015 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for CPHPC (GSK2315698), not miridesap. |
+| popPK | Wechalekar_2022 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for dezamizumab, while miridesap is used only as a co-administered agent for SAP depletion without specific PK modeling or quantitative disposition parameters reported for it. |
 
 
 </details>

@@ -39,6 +39,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2E1` inhibitor, `CYP3A4` inducer | not captured |
+| metabolism | small intestine | `CYP3A4` inducer | not captured |
 
 <sub>Actors without a tissue in the table: SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker).</sub>
 

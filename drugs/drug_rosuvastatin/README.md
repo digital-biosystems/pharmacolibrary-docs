@@ -93,9 +93,10 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 | distribution | blood-brain barrier | `ABCG2` substrate | FDA table |
 | distribution | mammary gland | `ABCG2` substrate | FDA table |
 | distribution | testis | `ABCG2` substrate | FDA table |
+| metabolism | liver | `CYP2C9` substrate, `SLCO1B1` substrate, `SLCO1B3` substrate | FDA table |
 | excretion | liver | `ABCG2` substrate | FDA table |
 
-<sub>Actors without a tissue in the table: HMGCR (inhibitor), OATP1B1 (transport), SLCO1B1, SLCO1B3 (substrate).</sub>
+<sub>Actors without a tissue in the table: HMGCR (inhibitor), OATP1B1 (transport).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

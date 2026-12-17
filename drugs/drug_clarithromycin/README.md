@@ -57,10 +57,17 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL metabolism dat
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP3A4` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | FDA table |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | FDA table |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
-<sub>Actors without a tissue in the table: CYP3A (inhibitor).</sub>
+<sub>Actors without a tissue in the table: PGP (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

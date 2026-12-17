@@ -29,6 +29,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 | — | brain | `SLC6A4` inhibitor | ChEMBL mechanism |
 | — | platelet | `SLC6A4` inhibitor | ChEMBL mechanism |
 

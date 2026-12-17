@@ -42,8 +42,11 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP2C8` inhibitor/substrate, `CYP2D6` substrate, `CYP3A4` inhibitor, `UGT1A1` substrate, `UGT1A3` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor, `UGT1A1` substrate | not captured |
 
-<sub>Actors without a tissue in the table: CFB (inhibitor).</sub>
+<sub>Actors without a tissue in the table: CFB (inhibitor), UGT1A8 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

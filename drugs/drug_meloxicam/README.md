@@ -80,6 +80,7 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2C9` substrate | not captured |
 
 <sub>Actors without a tissue in the table: PTGS2 (inhibitor).</sub>
 

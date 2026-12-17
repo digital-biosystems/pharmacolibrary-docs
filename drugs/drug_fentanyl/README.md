@@ -209,8 +209,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | metabolism | blood | `BCHE` metabolism | PGx paper |
 | metabolism | brain | `COMT` metabolism, `CYP2D6` metabolism | PGx paper |
 | metabolism | kidney | `COMT` metabolism, `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `BCHE` metabolism, `CES1` metabolism, `COMT` metabolism, `CYP2B6` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
+| metabolism | liver | `BCHE` metabolism, `CES1` metabolism, `COMT` metabolism, `CYP2B6` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC3` transport | PGx paper |
 | excretion | small intestine | `ABCC3` transport | PGx paper |

@@ -29,6 +29,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2C8` inducer/inhibitor, `CYP3A4` inducer | not captured |
+| metabolism | small intestine | `CYP3A4` inducer | not captured |
 
 <sub>Actors without a tissue in the table: RXRA (target), RXRB (target), RXRG (target).</sub>
 

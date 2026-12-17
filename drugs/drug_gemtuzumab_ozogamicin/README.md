@@ -46,6 +46,10 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2A6` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: CD33 (binder).</sub>
 

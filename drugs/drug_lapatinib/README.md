@@ -62,18 +62,20 @@ Lapatinib is a dual tyrosine kinase inhibitor used to treat HER2-positive breast
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=lapatinib).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=lapatinib).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCG2` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCG2` transport | PGx paper |
-| distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | testis | `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor/substrate | not captured |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate/transport | PGx paper |
 | metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
-| excretion | liver | `ABCG2` transport | PGx paper |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C8` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| excretion | kidney | `ABCB1` inhibitor/substrate | not captured |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` inhibitor, `ABCG2` inhibitor/substrate/transport | PGx paper |
 
 <sub>Actors without a tissue in the table: EGFR (inhibitor), EGFR (target), ERBB2 (inhibitor).</sub>
 

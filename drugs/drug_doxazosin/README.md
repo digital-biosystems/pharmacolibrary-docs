@@ -105,7 +105,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2C9` safety_allele, `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` substrate | not captured |
+| metabolism | liver | `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` substrate, `CYP3A5` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | not captured |
 | excretion | liver | `ABCC3` transport | PGx paper |
 | excretion | small intestine | `ABCC3` transport | PGx paper |
 

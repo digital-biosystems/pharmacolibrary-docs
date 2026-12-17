@@ -57,6 +57,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2A6` inhibitor/substrate, `CYP2C19` inhibitor, `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 | — | adipose tissue | `CYP19A1` inhibitor | ChEMBL mechanism |
 | — | ovary | `CYP19A1` inhibitor | ChEMBL mechanism |
 | — | testis | `CYP19A1` inhibitor | ChEMBL mechanism |

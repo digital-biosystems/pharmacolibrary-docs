@@ -49,9 +49,10 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `COMT` metabolism, `CYP2D6` formation | PGx paper |
+| metabolism | brain | `COMT` metabolism, `CYP2D6` formation/substrate | PGx paper |
 | metabolism | kidney | `COMT` metabolism | PGx paper |
-| metabolism | liver | `COMT` metabolism, `CYP2D6` formation | PGx paper |
+| metabolism | liver | `COMT` metabolism, `CYP2B6` substrate, `CYP2C19` substrate, `CYP2D6` formation/substrate, `CYP3A4` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: OPRD1 (target), OPRK1 (target), OPRM1 (target).</sub>
 

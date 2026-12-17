@@ -101,7 +101,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2B6` metabolism | PGx paper |
+| metabolism | liver | `CYP2B6` metabolism/substrate, `CYP3A4` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: GRIN1 (modulator), GRIN2A (modulator), GRIN2B (modulator), GRIN2C (modulator), GRIN2D (modulator), GRIN3A (modulator), GRIN3B (modulator).</sub>
 

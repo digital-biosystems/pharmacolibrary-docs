@@ -56,14 +56,16 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCG2` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` transport | PGx paper |
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | testis | `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` transport | PGx paper |
 | metabolism | brain | `COMT` target, `CYP2D6` metabolism | PGx paper |
 | metabolism | kidney | `COMT` target | PGx paper |
 | metabolism | liver | `COMT` target, `CYP2C9` safety_allele, `CYP2D6` metabolism | PGx paper |
-| excretion | liver | `ABCG2` transport | PGx paper |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` transport | PGx paper |
 
 <sub>Actors without a tissue in the table: DAT1 (SLC6A3) (target), DRD2 (target).</sub>
 

@@ -1352,10 +1352,10 @@ Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL 
 |---|---|---|---|
 | distribution | blood | `SLC29A1` transport | PGx paper |
 | distribution | liver | `SLC29A1` transport | PGx paper |
-| metabolism | blood | `DPYD` safety_allele, `TPMT` safety_allele | PGx paper |
+| metabolism | blood | `DPYD` safety_allele/substrate, `TPMT` safety_allele | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CES1` formation, `CES2` metabolism, `CYP2A6` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A5` metabolism, `DPYD` safety_allele, `GSTP1` metabolism, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
+| metabolism | liver | `CES1` formation, `CES2` metabolism, `CYP2A6` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C9` inhibitor/safety_allele, `CYP2D6` metabolism, `CYP3A5` metabolism, `DPYD` safety_allele/substrate, `GSTP1` metabolism, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
 | metabolism | lung | `GSTP1` metabolism | PGx paper |
 | metabolism | small intestine | `CES2` metabolism, `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
 

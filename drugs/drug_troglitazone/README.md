@@ -33,6 +33,7 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| excretion | liver | `ABCB11` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: PPARG (target).</sub>
 

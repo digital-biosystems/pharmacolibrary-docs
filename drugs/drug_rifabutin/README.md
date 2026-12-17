@@ -57,8 +57,9 @@ Tissue mappings from ChEMBL metabolism data. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-
-<sub>Actors without a tissue in the table: CYP3A (substrate).</sub>
+| metabolism | kidney | `CYP3A5` inducer/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate | ChEMBL metabolism |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -49,6 +49,15 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
+| metabolism | kidney | `UGT1A9` substrate | not captured |
+| metabolism | liver | `UGT1A1` substrate, `UGT1A9` substrate | not captured |
+| metabolism | small intestine | `UGT1A1` substrate | not captured |
+| excretion | kidney | `ABCB1` substrate | not captured |
+| excretion | liver | `ABCB1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: GUCY1A1 (activator), GUCY1A2 (activator), GUCY1B1 (activator), GUCY1B2 (activator).</sub>
 

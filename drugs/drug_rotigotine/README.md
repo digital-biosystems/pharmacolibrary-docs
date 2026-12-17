@@ -31,6 +31,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `UGT1A9` substrate | not captured |
+| metabolism | liver | `UGT1A9` substrate, `UGT2B15` substrate | not captured |
 
 <sub>Actors without a tissue in the table: DRD2 (target), DRD3 (target), DRD4 (target).</sub>
 

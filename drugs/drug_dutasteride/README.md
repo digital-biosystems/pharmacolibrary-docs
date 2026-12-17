@@ -65,9 +65,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
 | distribution | testis | `ABCG2` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `SLC22A1` transport | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP2D6` metabolism, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism/substrate, `SLC22A1` transport | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism/substrate | PGx paper |
 | excretion | liver | `ABCG2` transport | PGx paper |
 | — | liver | `SRD5A1` inhibitor | ChEMBL mechanism |
 | — | prostate gland | `SRD5A1` inhibitor, `SRD5A2` inhibitor | ChEMBL mechanism |

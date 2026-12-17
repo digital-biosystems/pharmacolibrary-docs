@@ -74,9 +74,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` unknown | PGx paper |
-| metabolism | liver | `CYP3A4` metabolism, `CYP3A5` unknown, `NAT2` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` unknown, `NAT2` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` substrate/unknown | PGx paper |
+| metabolism | liver | `CYP3A4` metabolism/substrate, `CYP3A5` substrate/unknown, `NAT2` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` substrate/unknown, `NAT2` metabolism | PGx paper |
 
 <sub>Actors without a tissue in the table: GABRA1 (modulator), GABRA2 (modulator), GABRA3 (modulator), GABRA4 (modulator), GABRA5 (modulator), GABRA6 (modulator), GABRB1 (modulator), GABRB2 (modulator), GABRB3 (modulator), GABRD (modulator), GABRE (modulator), GABRG1 (modulator), GABRG2 (modulator), GABRG3 (modulator), GABRP (modulator), GABRQ (modulator).</sub>
 

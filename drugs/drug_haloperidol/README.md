@@ -70,9 +70,15 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate | ChEMBL metabolism |
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `CYP3A4` substrate | ChEMBL metabolism |
 | metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: Carbonyl reductase (substrate), DRD2 (target), DRD3 (target), DRD4 (target), HTR2A (target), UGT (substrate).</sub>
 

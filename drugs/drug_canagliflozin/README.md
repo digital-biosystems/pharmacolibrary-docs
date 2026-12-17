@@ -65,9 +65,18 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `UGT1A9` metabolism | PGx paper |
-| metabolism | liver | `UGT1A9` metabolism | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | not captured |
+| distribution | placenta | `ABCB1` inhibitor/substrate | not captured |
+| distribution | testis | `ABCB1` inhibitor/substrate | not captured |
+| metabolism | kidney | `UGT1A9` metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inhibitor/substrate, `UGT1A9` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` substrate | not captured |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCC2` substrate | not captured |
 | — | kidney | `SLC5A2` inhibitor | ChEMBL mechanism |
+
+<sub>Actors without a tissue in the table: UGT2B4 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

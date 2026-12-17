@@ -62,7 +62,7 @@ Prednisone is a glucocorticoid steroid used to manage inflammation and immune re
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=prednisone).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=prednisone).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|

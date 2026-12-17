@@ -102,8 +102,10 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `UGT1A1` metabolism | PGx paper |
-| metabolism | small intestine | `UGT1A1` metabolism | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `UGT1A1` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` metabolism/substrate | PGx paper |
+| excretion | kidney | `SLC47A1` inhibitor | not captured |
+| excretion | liver | `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: TOP1 (inhibitor).</sub>
 

@@ -45,9 +45,10 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| excretion | kidney | `SLC22A2` inhibitor | FDA table |
+| excretion | kidney | `SLC22A2` inhibitor, `SLC47A1` inhibitor, `SLC47A2` inhibitor | FDA table |
+| excretion | liver | `SLC47A1` inhibitor | FDA table |
 
-<sub>Actors without a tissue in the table: HRH2 (target), SLC47A1, SLC47A2 (inhibitor).</sub>
+<sub>Actors without a tissue in the table: HRH2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

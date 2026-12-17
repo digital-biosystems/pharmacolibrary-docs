@@ -37,7 +37,7 @@ and they are not advice for dosing or prescribing.
       <button class="pkq-btn" id="pks-share">Copy comparison link</button>
       <span class="pkq-meta" id="pks-meta"></span>
     </p>
-    <div class="pks-evkey"><span><i class="e3"></i>DrugBank actor</span><span><i class="e2"></i>PGx paper</span><span><i class="e1"></i>DrugBank ADME</span><span><i class="e0"></i>No evidence</span><span><i class="dot">⊣</i>Perpetrator colour; ⊣ inhibition · ↑ induction</span><span><span class="shade"><b></b><b></b><b></b><b></b></span>Shade: 0 · 1 · 2 · ≥3 drug or pharmacogene effects per site</span></div>
+    <div class="pks-evkey"><span><i class="e3"></i>Site evidence (any source; the table below names it)</span><span><i class="e0"></i>No evidence</span><span><i class="dot">⊣</i>Perpetrator colour; ⊣ inhibition · ↑ induction</span><span><span class="shade"><b></b><b></b><b></b><b></b></span>Shade: 0 · 1 · 2 · ≥3 drug or pharmacogene effects per site</span></div>
     <div class="pks-view-controls">
       <button type="button" class="pkq-btn" id="pks-view-toggle" aria-expanded="false" aria-controls="pks-views">Show all sections</button>
     </div>
@@ -84,12 +84,12 @@ and they are not advice for dosing or prescribing.
     <table>
       <tr><th>Table</th><th>Content</th></tr>
       <tr><td><code>adme_drug</code></td><td>Drugs with curated actors, ADME text, or extracted records (~11k).</td></tr>
-      <tr><td><code>adme_actor</code></td><td>DrugBank enzymes, transporters, carriers, and targets with drug roles; paper-derived PGx genes with citations.</td></tr>
+      <tr><td><code>adme_actor</code></td><td>Enzymes, transporters and targets with drug roles from the FDA drug-interaction tables (public domain) and ChEMBL (CC BY-SA 3.0); ClinPGx gene–drug annotations (CC BY-SA 4.0); paper-derived PGx genes with citations.</td></tr>
       <tr><td><code>adme_site</code></td><td>Curated actor–process–tissue/cell mappings; UBERON tissue identifiers (~75 ADME genes).</td></tr>
-      <tr><td><code>adme_text</code></td><td>Sites explicitly supported by DrugBank ADME text, identified by an LLM; keyword-based mappings where text assessment is unavailable.</td></tr>
+      <tr><td><code>adme_text</code></td><td>Sites stated in ADME prose (empty in the public build, which holds no DrugBank prose).</td></tr>
     </table>
-    <h3>Evidence tiers</h3>
-    <p>Tiers: mapped DrugBank actor (3), paper-derived PGx gene (2), text-derived site (1). These categories do not establish clinical relevance: potency and fraction metabolised are unavailable, and tissue mappings describe the protein rather than a study-specific observation. Unmapped actors remain in tables but are excluded from tissue maps.</p>
+    <h3>Evidence</h3>
+    <p>A cell is coloured when any source maps an actor of the drug to that process and tissue; all sources share one colour, and the shade counts the drug and pharmacogene effects acting there. These categories do not establish clinical relevance: potency and fraction metabolised are unavailable, and tissue mappings describe the protein rather than a study-specific observation. Unmapped actors remain in tables but are excluded from tissue maps.</p>
     <h3>Comparison links</h3>
     <p>Example: <code>#/sites?drugs=tolvaptan,telmisartan,hydrochlorothiazide</code>. Source logic: <code>pharmacolib.adme_sites</code>; database export: <code>pharmacolib.export.adme_sqlite</code>.</p>
     </div>

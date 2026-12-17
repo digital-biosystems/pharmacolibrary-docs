@@ -44,6 +44,11 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | testis | `ABCG2` inhibitor | not captured |
+| excretion | liver | `ABCG2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: SMO (inhibitor).</sub>
 

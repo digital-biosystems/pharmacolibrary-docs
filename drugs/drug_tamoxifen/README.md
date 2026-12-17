@@ -656,20 +656,20 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=tamoxifen).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=tamoxifen).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCC2` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | brain | `CYP2D6` formation/substrate | ChEMBL metabolism |
+| absorption | small intestine | `ABCB1` inhibitor/transport, `ABCC2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor/transport | PGx paper |
+| distribution | testis | `ABCB1` inhibitor/transport | PGx paper |
+| metabolism | brain | `CYP2D6` formation/substrate | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism, `CYP4F2` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C9` metabolism, `CYP2D6` formation/substrate, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `CYP4F2` metabolism, `SULT1A1` metabolism, `UGT1A4` metabolism, `UGT2B15` metabolism, `UGT2B17` metabolism, `UGT2B7` metabolism | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `SULT1A1` metabolism, `UGT2B17` metabolism, `UGT2B7` metabolism | ChEMBL metabolism |
-| excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
-| excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
+| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C9` metabolism, `CYP2D6` formation/substrate, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `CYP4F2` metabolism, `SULT1A1` metabolism, `UGT1A4` metabolism, `UGT2B15` metabolism, `UGT2B17` metabolism, `UGT2B7` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `SULT1A1` metabolism, `UGT2B17` metabolism, `UGT2B7` metabolism | PGx paper |
+| excretion | kidney | `ABCB1` inhibitor/transport, `ABCC2` transport | PGx paper |
+| excretion | liver | `ABCB1` inhibitor/transport, `ABCC2` transport | PGx paper |
 | — | adipose tissue | `CYP19A1` metabolism | PGx paper |
 | — | ovary | `CYP19A1` metabolism | PGx paper |
 | — | testis | `CYP19A1` metabolism | PGx paper |

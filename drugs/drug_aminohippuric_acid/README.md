@@ -47,7 +47,7 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| excretion | kidney | `SLC22A6` substrate | FDA table |
+| excretion | kidney | `SLC22A6` inhibitor/substrate | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

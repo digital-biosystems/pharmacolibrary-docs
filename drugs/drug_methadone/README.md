@@ -84,6 +84,15 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP2B6` substrate, `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `ABCB1` substrate | not captured |
+| excretion | liver | `ABCB1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: Cytochrome P450s (substrate), OPRM1 (target).</sub>
 

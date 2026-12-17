@@ -106,16 +106,18 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport, `SLCO1A2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor/transport, `ABCC2` transport, `SLC28A2` transport, `SLCO1A2` transport | PGx paper |
 | distribution | blood | `SLC29A1` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport, `SLCO1A2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/transport, `SLCO1A2` transport | PGx paper |
 | distribution | liver | `SLC29A1` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor/transport | PGx paper |
+| distribution | testis | `ABCB1` inhibitor/transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2C8` metabolism, `CYP2D6` metabolism, `SLCO1B1` transport | PGx paper |
-| excretion | kidney | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport | PGx paper |
-| excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP2C8` metabolism, `CYP2D6` metabolism, `CYP3A4` inhibitor, `CYP3A5` inhibitor, `SLCO1B1` transport | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
+| excretion | kidney | `ABCB1` inhibitor/transport, `ABCC2` transport, `SLC28A2` transport | PGx paper |
+| excretion | liver | `ABCB1` inhibitor/transport, `ABCC2` transport | PGx paper |
 
 <sub>Actors without a tissue in the table: CYP3A (metabolism), G6PD (safety_allele), IRF6 (safety_allele), ITPA (safety_allele), SLC28A3 (transport).</sub>
 

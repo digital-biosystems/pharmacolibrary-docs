@@ -139,13 +139,13 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | kidney | `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A5` metabolism, `EPHX1` metabolism, `UGT1A4` metabolism, `UGT1A6` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism, `UGT1A6` metabolism, `UGT2B7` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` inducer/metabolism, `UGT2B7` metabolism | FDA table |
+| metabolism | liver | `CYP1A2` inducer/metabolism, `CYP2B6` inducer, `CYP2C19` inducer/metabolism, `CYP2C8` metabolism, `CYP2C9` inducer/safety_allele, `CYP2D6` metabolism, `CYP3A4` inducer/substrate, `CYP3A5` inducer/metabolism, `EPHX1` metabolism, `UGT1A4` metabolism, `UGT1A6` metabolism, `UGT2B7` metabolism | FDA table |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer/metabolism, `UGT1A6` metabolism, `UGT2B7` metabolism | FDA table |
 | excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
 
-<sub>Actors without a tissue in the table: CYP3A (inducer), HLA-A (safety_allele), HLA-B (safety_allele), HNF4A (metabolism), PRRT2 (target), PXR (metabolism), SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN1A (target), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker).</sub>
+<sub>Actors without a tissue in the table: HLA-A (safety_allele), HLA-B (safety_allele), HNF4A (metabolism), PRRT2 (target), PXR (metabolism), SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN1A (target), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

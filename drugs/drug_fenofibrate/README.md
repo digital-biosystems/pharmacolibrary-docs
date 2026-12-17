@@ -72,7 +72,7 @@ Fenofibrate is a fibrate medication used to treat high cholesterol and related l
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=fenofibrate).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=fenofibrate).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|

@@ -71,15 +71,15 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP3A5` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
-| excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport | PGx paper |
+| absorption | small intestine | `ABCB1` substrate/transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport | PGx paper |
+| distribution | placenta | `ABCB1` substrate/transport | PGx paper |
+| distribution | testis | `ABCB1` substrate/transport | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` metabolism/substrate, `UGT1A3` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism/substrate | PGx paper |
+| excretion | kidney | `ABCB1` substrate/transport | PGx paper |
+| excretion | liver | `ABCB1` substrate/transport | PGx paper |
 
 <sub>Actors without a tissue in the table: OPRM1 (target).</sub>
 

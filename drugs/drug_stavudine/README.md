@@ -74,7 +74,7 @@ Stavudine is a nucleoside reverse transcriptase inhibitor used to treat HIV infe
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=stavudine).
+Tissue mappings from paper-derived PGx genes and ChEMBL metabolism data. Compare drugs in [Sites & interactions](sites?drugs=stavudine).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|

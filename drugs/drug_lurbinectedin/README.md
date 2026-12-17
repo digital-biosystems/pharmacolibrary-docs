@@ -73,9 +73,9 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP3A5` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` metabolism/substrate, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism/substrate | PGx paper |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -10,7 +10,7 @@
 <div class="pk-model-meta" hidden drug="Dutogliptin" model-id="Dutogliptin_Marier2014_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="dutogliptin" parameterization="apparent" topology="2C"></div>
 
 ## Citation
-Marier JF, Mouksassi MS, Gosselin NH, Li J. Population pharmacokinetic analysis of dutogliptin, a selective dipeptidyl peptidase-4 inhibitor. Clinical pharmacology in drug development (2014).
+Marier JF, Mouksassi MS, Gosselin NH, Li J. Population pharmacokinetic analysis of dutogliptin, a selective dipeptidyl peptidase-4 inhibitor. Clinical pharmacology in drug development 3(4):297–304 (2014).
   ·  DOI: [10.1002/cpdd.87](https://doi.org/10.1002/cpdd.87)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Marier_2014_dutogliptin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Marier_2014_dutogliptin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, FORM_DUTOGLIPTIN_ECCAPSULE = 0, FORM_TABLET = 0, RACE_BLACK = 0, RACE_OTHER = 0, WT = 82.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
@@ -163,16 +163,16 @@ The base model was simulated, not the covariate effects the record defines.
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_modelica.zip" download>Dutogliptin_Marier2014_nlmixr2lib_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_fmi.zip" download>Dutogliptin_Marier2014_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_matlab.zip" download>Dutogliptin_Marier2014_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_fmi.zip" download>Dutogliptin_Marier2014_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_matlab.zip" download>Dutogliptin_Marier2014_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_matlab_simbio.zip" download>Dutogliptin_Marier2014_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_sbml.zip" download>Dutogliptin_Marier2014_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_cellml.zip" download>Dutogliptin_Marier2014_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_sbml.zip" download>Dutogliptin_Marier2014_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_cellml.zip" download>Dutogliptin_Marier2014_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib/Dutogliptin_Marier2014_nlmixr2lib_nlmixr2.zip" download>Dutogliptin_Marier2014_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-10).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-15).</p>
 </div></div>
 
 ## Model interface
@@ -204,7 +204,7 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
-**Source paper** (the parameters are its): Marier JF, Mouksassi MS, Gosselin NH, Li J. Population pharmacokinetic analysis of dutogliptin, a selective dipeptidyl peptidase-4 inhibitor. Clinical pharmacology in drug development (2014). [doi:10.1002/cpdd.87](https://doi.org/10.1002/cpdd.87)
+**Source paper** (the parameters are its): Marier JF, Mouksassi MS, Gosselin NH, Li J. Population pharmacokinetic analysis of dutogliptin, a selective dipeptidyl peptidase-4 inhibitor. Clinical pharmacology in drug development 3(4):297–304 (2014). [doi:10.1002/cpdd.87](https://doi.org/10.1002/cpdd.87)
 
 **This record:** Pharmacolibrary, model `Dutogliptin_Marier2014_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib>
 

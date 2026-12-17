@@ -110,9 +110,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` metabolism, `UGT1A9` metabolism | PGx paper |
-| metabolism | liver | `CYP3A5` metabolism, `SLCO1B1` transport, `UGT1A9` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism, `UGT1A9` metabolism, `UGT2B7` inhibitor | PGx paper |
+| metabolism | liver | `CYP3A5` metabolism, `SLCO1B1` transport, `UGT1A9` metabolism, `UGT2B7` inhibitor | PGx paper |
+| metabolism | small intestine | `CYP3A5` metabolism, `UGT2B7` inhibitor | PGx paper |
 
 <sub>Actors without a tissue in the table: IMPDH1 (inhibitor), IMPDH2 (inhibitor), MPR2 (unknown).</sub>
 

@@ -124,8 +124,9 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CES1` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `SLCO1B1` transport, `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `UGT1A1` safety_allele | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CES1` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2D6` metabolism, `CYP3A4` inhibitor/metabolism, `CYP3A5` inhibitor, `SLCO1B1` inhibitor/transport, `SLCO1B3` inhibitor, `UGT1A1` inhibitor/safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism, `CYP3A5` inhibitor, `UGT1A1` inhibitor/safety_allele | PGx paper |
 | excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
 

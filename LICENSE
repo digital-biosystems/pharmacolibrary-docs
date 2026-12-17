@@ -49,14 +49,26 @@ This repository is under two licences, plus exclusions:
         bodies, through ClinPGx (CC BY-SA 4.0): the table adme_pgx_guideline. The column
         source names the guideline body.
       - ChEMBL (CC BY-SA 3.0 Unported, https://www.ebi.ac.uk/chembl/): in
-        data/adme-<hash>.sqlite, the rows of adme_actor whose evidence is 'chembl_metabolism'
-        or 'chembl_mechanism'. The column source names the ChEMBL release.
+        data/adme-<hash>.sqlite, the rows of adme_actor whose evidence is 'chembl_metabolism',
+        'chembl_mechanism' or 'chembl_activity'. The column source names the ChEMBL release;
+        for 'chembl_activity' it also names the assay and the measured value.
       - Paper abstracts in data/knowledge-<hash>.sqlite (passages of kind 'abstract'): each
         under the licence in its column license. Only abstracts under a Creative Commons
         licence or in the public domain are included.
-      The rows of adme_actor whose evidence is 'fda_ddi' come from the FDA's table of
-      substrates, inhibitors and inducers, a work of the U.S. Government in the public domain;
-      the column source names the table they are from. They are content under section 2.
+      The following rows of adme_actor place no condition on this site, and are content under
+      section 2. The column source names, for each, where the row came from.
+      - 'fda_ddi': the FDA's table of substrates, inhibitors and inducers, a work of the U.S.
+        Government in the public domain.
+      - 'openfda_label' and 'openfda_label_llm': statements read from the prose of FDA product
+        labels through openFDA (CC0 1.0 Universal, https://open.fda.gov/license/). The
+        'openfda_label_llm' rows were read by a language model, which the column source names.
+      - 'rxclass': the mechanism-of-action classes of RxClass (https://mor.nlm.nih.gov/RxClass/),
+        from MED-RT and FDASPL, works of the U.S. Government in the public domain. The U.S.
+        National Library of Medicine asks that this notice accompany its data: "This product
+        uses publicly available data from the U.S. National Library of Medicine (NLM), National
+        Institutes of Health, Department of Health and Human Services; NLM is not responsible
+        for the product and does not endorse or recommend this or any other product." RxClass's
+        SNOMED CT content, which needs a licence, is not used.
 
 4. DrugBank. This site holds no content from DrugBank's full database
    (https://go.drugbank.com/releases/latest), whose terms do not allow redistribution. It uses
@@ -64,7 +76,8 @@ This repository is under two licences, plus exclusions:
    and formulas of its structure data, which DrugBank releases under CC0 1.0. Brand names are
    the European Medicines Agency's medicine names. The drug-to-enzyme, drug-to-transporter and
    drug-to-target rows that DrugBank's full database used to supply now come from the FDA's
-   drug-interaction tables and from ChEMBL (section 3d).
+   drug-interaction tables, the FDA's product labels through openFDA, RxClass, ChEMBL and
+   ClinPGx (section 3d).
 
 The data are research data extracted by software from published papers. They are not
 clinically validated and must not be used for dosing decisions.

@@ -80,7 +80,7 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2A6` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2A6` inhibitor/substrate | ChEMBL metabolism |
 
 <sub>Actors without a tissue in the table: Aldehyde Oxidase (substrate), CHRNA4 (target), CHRNB2 (target), CYP2A13 (substrate), Cytochrome P450s (substrate), UDP-GLUCURONOSYLTRANSFERASES (substrate), amine N-methyl transferase (substrate), flavin containing monooxygenase 3 (substrate).</sub>
 

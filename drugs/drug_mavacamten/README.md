@@ -53,6 +53,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2B6` inducer, `CYP2C19` inducer/substrate, `CYP2C8` inducer, `CYP2C9` inducer/substrate, `CYP3A4` inducer/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | not captured |
 
 <sub>Actors without a tissue in the table: MYH6 (inhibitor), MYH7 (inhibitor), MYH7B (inhibitor), MYL2 (inhibitor), MYL3 (inhibitor), MYL4 (inhibitor), MYL7 (inhibitor).</sub>
 

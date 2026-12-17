@@ -160,14 +160,14 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport, `SLCO2B1` inhibitor | PGx paper |
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CES1` formation, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `NAT2` metabolism, `SLCO1B1` transport, `SLCO1B3` transport, `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism, `NAT2` metabolism, `UGT1A1` safety_allele | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor/metabolism/substrate | PGx paper |
+| metabolism | liver | `CES1` formation, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` inhibitor/metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/metabolism/substrate, `NAT2` metabolism, `SLCO1B1` inhibitor/transport, `SLCO1B3` inhibitor/transport, `SLCO2B1` inhibitor, `UGT1A1` inhibitor/safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/metabolism/substrate, `NAT2` metabolism, `UGT1A1` inhibitor/safety_allele | PGx paper |
 | excretion | kidney | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
 

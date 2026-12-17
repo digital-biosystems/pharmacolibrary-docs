@@ -50,10 +50,10 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `SLCO1B1` transport | PGx paper |
+| metabolism | liver | `SLCO1B1` inhibitor/substrate/transport, `SLCO1B3` substrate | FDA table |
 | excretion | kidney | `SLC22A8` substrate | FDA table |
 
-<sub>Actors without a tissue in the table: HMGCR (inhibitor), OATP1B1 (transport), SLCO1B1, SLCO1B3 (substrate).</sub>
+<sub>Actors without a tissue in the table: HMGCR (inhibitor), OATP1B1 (transport).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

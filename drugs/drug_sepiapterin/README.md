@@ -37,11 +37,11 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCG2` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCG2` transport | PGx paper |
-| distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | testis | `ABCG2` transport | PGx paper |
-| excretion | liver | `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | testis | `ABCG2` inhibitor/substrate/transport | PGx paper |
+| excretion | liver | `ABCG2` inhibitor/substrate/transport | PGx paper |
 
 <sub>Actors without a tissue in the table: PAH (target).</sub>
 

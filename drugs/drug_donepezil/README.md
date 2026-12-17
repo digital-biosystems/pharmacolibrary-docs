@@ -119,10 +119,10 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | blood | `BCHE` target | PGx paper |
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism/substrate | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `BCHE` target, `CYP1A2` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `BCHE` target, `CYP1A2` metabolism, `CYP2D6` metabolism/substrate, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 

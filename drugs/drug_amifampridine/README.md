@@ -49,6 +49,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `NAT2` substrate | not captured |
+| metabolism | small intestine | `NAT2` substrate | not captured |
 
 <sub>Actors without a tissue in the table: KCNA1 (blocker), KCNA10 (blocker), KCNA2 (blocker), KCNA3 (blocker), KCNA4 (blocker), KCNA5 (blocker), KCNA6 (blocker), KCNA7 (blocker), KCNB1 (blocker), KCNB2 (blocker), KCNC1 (blocker), KCNC2 (blocker), KCNC3 (blocker), KCNC4 (blocker), KCND1 (blocker), KCND2 (blocker), KCND3 (blocker), KCNF1 (blocker), KCNG1 (blocker), KCNG2 (blocker), KCNG3 (blocker), KCNG4 (blocker), KCNH1 (blocker), KCNH2 (blocker), KCNH3 (blocker), KCNH4 (blocker), KCNH5 (blocker), KCNH6 (blocker), KCNH7 (blocker), KCNH8 (blocker), KCNQ1 (blocker), KCNQ2 (blocker), KCNQ3 (blocker), KCNQ4 (blocker), KCNQ5 (blocker), KCNS1 (blocker), KCNS2 (blocker), KCNS3 (blocker), KCNV1 (blocker), KCNV2 (blocker).</sub>
 

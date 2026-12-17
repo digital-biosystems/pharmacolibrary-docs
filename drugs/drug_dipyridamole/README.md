@@ -44,6 +44,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 |---|---|---|---|
 | distribution | blood | `SLC29A1` inhibitor | ChEMBL mechanism |
 | distribution | liver | `SLC29A1` inhibitor | ChEMBL mechanism |
+| excretion | kidney | `ABCC4` inhibitor | not captured |
+| excretion | liver | `ABCC4` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: PDE10A (inhibitor), PDE1A (inhibitor), PDE1B (inhibitor), PDE1C (inhibitor), PDE2A (inhibitor), PDE3A (inhibitor), PDE3B (inhibitor), PDE4A (inhibitor), PDE4B (inhibitor), PDE4C (inhibitor), PDE4D (inhibitor), PDE5A (inhibitor), PDE6A (inhibitor), PDE6B (inhibitor), PDE6C (inhibitor), PDE6D (inhibitor), PDE6G (inhibitor), PDE6H (inhibitor), PDE7A (inhibitor), PDE7B (inhibitor), PDE8A (inhibitor), PDE8B (inhibitor), PDE9A (inhibitor).</sub>
 

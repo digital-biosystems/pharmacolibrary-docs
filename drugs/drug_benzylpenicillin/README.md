@@ -64,9 +64,7 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| excretion | kidney | `SLC22A8` substrate | FDA table |
-
-<sub>Actors without a tissue in the table: SLC22A6, SLC22A8 (inhibitor).</sub>
+| excretion | kidney | `SLC22A6` inhibitor, `SLC22A8` inhibitor/substrate | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -73,6 +73,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP1A2` inhibitor/substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: BMX (inhibitor), BTK (inhibitor), ITK (inhibitor), JAK3 (inhibitor), TEC (inhibitor), TXK (inhibitor).</sub>
 

@@ -59,7 +59,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | blood | `BCHE` inhibitor/target | PGx paper |
-| metabolism | liver | `BCHE` inhibitor/target | PGx paper |
+| metabolism | liver | `BCHE` inhibitor/target, `CYP1A2` inhibitor | PGx paper |
 | — | blood | `ACHE` inhibitor | ChEMBL mechanism |
 | — | neuromuscular junction | `ACHE` inhibitor | ChEMBL mechanism |
 

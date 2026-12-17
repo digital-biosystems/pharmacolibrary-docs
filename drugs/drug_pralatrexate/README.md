@@ -30,6 +30,13 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCC2` inhibitor/substrate, `ABCG2` substrate | not captured |
+| distribution | blood-brain barrier | `ABCG2` substrate | not captured |
+| distribution | mammary gland | `ABCG2` substrate | not captured |
+| distribution | testis | `ABCG2` substrate | not captured |
+| excretion | kidney | `ABCC2` inhibitor/substrate | not captured |
+| excretion | liver | `ABCC2` inhibitor/substrate, `ABCC3` inhibitor/substrate, `ABCG2` substrate | not captured |
+| excretion | small intestine | `ABCC3` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: DHFR (inhibitor).</sub>
 

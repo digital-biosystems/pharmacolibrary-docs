@@ -60,8 +60,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | blood | `TPMT` metabolism | PGx paper |
-| metabolism | liver | `TPMT` metabolism | PGx paper |
+| metabolism | blood | `TPMT` metabolism/substrate | PGx paper |
+| metabolism | liver | `TPMT` metabolism/substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: PPAT (inhibitor).</sub>
 

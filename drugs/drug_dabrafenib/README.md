@@ -50,8 +50,18 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` inhibitor/substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` inhibitor/substrate | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate, `ABCG2` inhibitor/substrate | not captured |
+| metabolism | kidney | `CYP3A5` inducer | not captured |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2B6` inducer, `CYP2C19` inducer, `CYP2C8` inducer/substrate, `CYP2C9` inducer/inhibitor, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer | not captured |
+| excretion | kidney | `ABCB1` substrate, `SLC22A2` inhibitor, `SLC22A6` inhibitor, `SLC22A8` inhibitor | not captured |
+| excretion | liver | `ABCB1` substrate, `ABCG2` inhibitor/substrate | not captured |
 
-<sub>Actors without a tissue in the table: BRAF (inhibitor).</sub>
+<sub>Actors without a tissue in the table: BRAF (inhibitor), CYP2C (inducer).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

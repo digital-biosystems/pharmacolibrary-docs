@@ -96,7 +96,7 @@ This non-steroidal anti-inflammatory drug treats pain, fever, and inflammation w
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=acetylsalicylic_acid).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=acetylsalicylic_acid).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -104,8 +104,8 @@ Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL 
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | liver | `CYP2C19` formation, `UGT1A6` metabolism/substrate | ChEMBL metabolism |
-| metabolism | small intestine | `UGT1A6` metabolism/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2C19` formation, `UGT1A6` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `UGT1A6` metabolism/substrate | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 

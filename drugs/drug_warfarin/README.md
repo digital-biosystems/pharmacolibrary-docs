@@ -282,7 +282,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
 | metabolism | kidney | `CYP4F2` formation | PGx paper |
-| metabolism | liver | `CYP2C19` formation, `CYP2C9` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP4F2` formation, `SLCO1B1` transport | PGx paper |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C19` formation, `CYP2C9` metabolism/substrate, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP4F2` formation, `SLCO1B1` transport | PGx paper |
 | metabolism | small intestine | `CYP3A4` metabolism | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |

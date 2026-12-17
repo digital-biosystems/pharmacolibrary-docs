@@ -64,16 +64,19 @@ Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data a
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` inhibitor | FDA table |
-| distribution | blood-brain barrier | `ABCB1` inhibitor | FDA table |
-| distribution | placenta | `ABCB1` inhibitor | FDA table |
-| distribution | testis | `ABCB1` inhibitor | FDA table |
-| metabolism | liver | `CYP3A4` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
-| excretion | kidney | `ABCB1` inhibitor | FDA table |
-| excretion | liver | `ABCB1` inhibitor | FDA table |
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor, `ABCG2` inhibitor | FDA table |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCC1` inhibitor, `ABCG2` inhibitor | FDA table |
+| distribution | lung | `ABCC1` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor/substrate | FDA table |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | FDA table |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `SLC10A1` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | ChEMBL metabolism |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` inhibitor | FDA table |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` inhibitor, `ABCC2` inhibitor, `ABCG2` inhibitor | FDA table |
 
-<sub>Actors without a tissue in the table: CYP3A9 (substrate), PPIA (modulator), SLCO1B1, SLCO1B3 (inhibitor).</sub>
+<sub>Actors without a tissue in the table: CYP3A9 (substrate), PPIA (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

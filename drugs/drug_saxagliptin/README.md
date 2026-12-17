@@ -54,9 +54,15 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
 | metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
 | metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 | metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| excretion | kidney | `ABCB1` substrate | not captured |
+| excretion | liver | `ABCB1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: DPP4 (inhibitor).</sub>
 

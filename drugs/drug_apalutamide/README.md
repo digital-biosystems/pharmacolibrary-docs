@@ -35,6 +35,15 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/substrate, `ABCG2` inducer | not captured |
+| distribution | blood-brain barrier | `ABCB1` inducer/substrate, `ABCG2` inducer | not captured |
+| distribution | mammary gland | `ABCG2` inducer | not captured |
+| distribution | placenta | `ABCB1` inducer/substrate | not captured |
+| distribution | testis | `ABCB1` inducer/substrate, `ABCG2` inducer | not captured |
+| metabolism | liver | `CYP2B6` inducer/inhibitor, `CYP2C19` inducer, `CYP2C8` substrate, `CYP2C9` inducer, `CYP3A4` inducer/substrate, `SLCO1B1` inducer | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | not captured |
+| excretion | kidney | `ABCB1` inducer/substrate, `SLC22A2` inhibitor, `SLC22A8` inhibitor | not captured |
+| excretion | liver | `ABCB1` inducer/substrate, `ABCG2` inducer | not captured |
 | — | prostate gland | `AR` target | ChEMBL mechanism |
 
 <details class="legend">

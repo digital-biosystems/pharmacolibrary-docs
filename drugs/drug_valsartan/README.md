@@ -69,13 +69,13 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport | PGx paper |
+| absorption | small intestine | `ABCB1` transport, `ABCC2` substrate | PGx paper |
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | liver | `CYP2C9` safety_allele, `SLC22A1` transport, `SLCO1B1` transport, `SLCO1B3` transport | PGx paper |
-| excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport | PGx paper |
+| metabolism | liver | `CYP2C9` safety_allele/substrate, `SLC22A1` transport, `SLCO1B1` substrate/transport, `SLCO1B3` transport | PGx paper |
+| excretion | kidney | `ABCB1` transport, `ABCC2` substrate | PGx paper |
+| excretion | liver | `ABCB1` transport, `ABCC2` substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: ACE (target), AGT (target), AGTR1 (target).</sub>
 

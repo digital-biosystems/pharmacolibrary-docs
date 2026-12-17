@@ -108,8 +108,17 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP3A4` metabolism, `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `UGT1A1` safety_allele | PGx paper |
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | not captured |
+| distribution | mammary gland | `ABCG2` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | not captured |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor, `UGT1A1` inhibitor/safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor, `UGT1A1` inhibitor/safety_allele | PGx paper |
+| excretion | kidney | `ABCB1` substrate | not captured |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | not captured |
 
 <sub>Actors without a tissue in the table: CSF1R (inhibitor), FGFR1 (inhibitor), FGFR3 (inhibitor), FLT1 (inhibitor), FLT4 (inhibitor), HLA-B (safety_allele), ITK (inhibitor), KDR (inhibitor), KIT (inhibitor), LCK (inhibitor), PDGFRA (inhibitor), PDGFRB (inhibitor).</sub>
 

@@ -50,9 +50,17 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` inhibitor | ChEMBL mechanism |
-| metabolism | liver | `CYP3A4` inhibitor, `CYP3A5` inhibitor, `CYP3A7` inhibitor | ChEMBL mechanism |
-| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | ChEMBL mechanism |
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `CYP3A7` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor, `SLC47A1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor, `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: CYP3A43 (inhibitor).</sub>
 

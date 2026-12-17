@@ -54,6 +54,7 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 | distribution | blood-brain barrier | `ABCG2` substrate | FDA table |
 | distribution | mammary gland | `ABCG2` substrate | FDA table |
 | distribution | testis | `ABCG2` substrate | FDA table |
+| metabolism | liver | `SLC22A1` inhibitor | not captured |
 | excretion | liver | `ABCG2` substrate | FDA table |
 
 <sub>Actors without a tissue in the table: ADRA1A (target), ADRA1B (target), ADRA1D (target).</sub>

@@ -23,6 +23,14 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | testis | `ABCG2` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inducer | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` inducer, `CYP2C19` inducer, `CYP2C8` inducer, `CYP2C9` inducer, `CYP3A4` inducer, `CYP3A5` inducer, `UGT1A4` inducer | not captured |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | not captured |
+| excretion | liver | `ABCG2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: IDH1 (inhibitor), IDH2 (inhibitor).</sub>
 

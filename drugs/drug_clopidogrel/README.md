@@ -216,7 +216,7 @@ Clopidogrel is a thienopyridine antiplatelet medication used to treat conditions
 
 ## ADME sites
 
-Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=clopidogrel).
+Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=clopidogrel).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -227,9 +227,9 @@ Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, 
 | distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
 | metabolism | blood | `TPMT` safety_allele | PGx paper |
 | metabolism | brain | `CYP2D6` formation | PGx paper |
-| metabolism | kidney | `CYP4F2` metabolism | PGx paper |
-| metabolism | liver | `CES1` metabolism, `CYP1A2` metabolism, `CYP2B6` formation/inhibitor, `CYP2C19` formation, `CYP2C8` inhibitor, `CYP2C9` safety_allele, `CYP2D6` formation, `CYP3A4` formation, `CYP4F2` metabolism, `SLCO1B1` transport, `TPMT` safety_allele | FDA table |
-| metabolism | small intestine | `CYP3A4` formation | PGx paper |
+| metabolism | kidney | `CYP3A5` substrate, `CYP4F2` metabolism | PGx paper |
+| metabolism | liver | `CES1` metabolism/substrate, `CYP1A2` metabolism/substrate, `CYP2B6` formation/inhibitor/substrate, `CYP2C19` formation/substrate, `CYP2C8` inhibitor, `CYP2C9` inhibitor/safety_allele, `CYP2D6` formation, `CYP3A4` formation/substrate, `CYP3A5` substrate, `CYP4F2` metabolism, `SLCO1B1` transport, `TPMT` safety_allele | FDA table |
+| metabolism | small intestine | `CYP3A4` formation/substrate, `CYP3A5` substrate | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCG2` transport | PGx paper |
 

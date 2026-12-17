@@ -1,8 +1,9 @@
 /* ── sites page ────────────────────────────────────────────────────────────
    Only the /sites route uses these (pk-sites.js + the ADME database, fetched by the
-   plugin below and never on any other page). Evidence tiers use distinct, darker hues —
-   cyan (DrugBank ADME), azure (PGx paper), violet (DrugBank actor). Interaction dots
-   retain the fixed categorical drug colours from pk-sites.js. */
+   plugin below and never on any other page). Every source of site evidence uses one colour
+   (--pks-ev3), shaded by the number of drug and pharmacogene effects at the site;
+   --pks-ev1/--pks-ev2 are no longer used by the heat map. Interaction dots retain the fixed
+   categorical drug colours from pk-sites.js. */
 :root { --pks-ev0: #f1f0eb; --pks-ev1: #55bec4; --pks-ev2: #559de0; --pks-ev3: #9878d9;
   --pks-kid1: #f0a3a3; --pks-kid2: #d94a4a; --pks-kid3: #a3201f;   /* the kidney's and the blood's own ramp on the body */
   --pks-warn: #b4530f; --pks-organ: #e6e4dd; --pks-organ-line: #b9b5aa; --pks-body: #f3f2ed; }
@@ -139,7 +140,13 @@ table.pks-pgx td i { display: inline-block; width: 10px; height: 10px; border-ra
 .pks-body .arrow { fill: none; stroke-width: 2; marker-end: url(#pks-ah); }
 .pks-detailbox h4 { margin: 0 0 6px; font-size: 14px; } .pks-detailbox h4.warn { color: var(--pks-warn); margin-top: 12px; }
 .pks-detail { border-collapse: collapse; width: 100%; font-size: 12.5px; }
-.pks-detail td, .pks-detail th { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--pk-line, #e2e8f0); vertical-align: top; }
+.pks-detail td, .pks-detail th { text-align: left; padding: 2px 6px; line-height: 1.1; border-bottom: 1px solid var(--pk-line, #e2e8f0); vertical-align: top; }
+/* beside the anatomogram: tissues on one line, the title holds the whole list */
+.pks-detail td.pks-tissues { max-width: 9em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: help; }
+.pks-detail .pks-role { padding: 0 4px; margin: 0 2px 1px 0; }
+.pks-role.pks-more { cursor: help; }
+.pks-untissued { margin: 6px 0 0; line-height: 1.35; }
+.pks-untissued .mono { font-size: 11.5px; }
 .pks-detail th { color: var(--pk-muted, #475569); font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
 .mono { font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
 .pks-role { display: inline-block; padding: 1px 6px; border-radius: 4px; background: var(--pk-surface-2, #f1f5f9); font-size: 11px; margin-right: 3px; }
@@ -149,10 +156,14 @@ table.pks-pgx td i { display: inline-block; width: 10px; height: 10px; border-ra
 .pks-row .who { font-weight: 600; white-space: nowrap; }
 .pks-row .who i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
 .pks-row .warn, .pks-detailbox .warn { color: var(--pks-warn); }
-.pks-tbl { border-collapse: collapse; font-size: 12px; }
-.pks-tbl td, .pks-tbl th { border-bottom: 1px solid var(--pk-line, #e2e8f0); padding: 4px 6px; text-align: left; white-space: nowrap; }
+.pks-tbl { border-collapse: collapse; font-size: 12px; line-height: 0.9; }
+.pks-tbl td, .pks-tbl th { border-bottom: 1px solid var(--pk-line, #e2e8f0); padding: 2px 6px; text-align: left; white-space: nowrap; }
 .pks-tbl .pks-quote { display: inline-block; max-width: 26em; overflow: hidden; text-overflow: ellipsis;
   vertical-align: bottom; color: var(--pk-muted, #475569); font-style: italic; cursor: help; }
+/* the evidence table's actor column: a long name ends in an ellipsis, its title shows it whole */
+.pks-tbl .pks-actor { display: inline-block; max-width: 16em; overflow: hidden; text-overflow: ellipsis; line-height: 1;
+  vertical-align: bottom; }
+.pks-tbl .pks-actor:hover { cursor: help; }
 .pks-empty, .pks-meta { color: var(--pk-muted, #64748b); font-size: 12.5px; }
 /* keyboard arrival on the views bar (pk-tablist.js moves focus among the tabs) */
 .pks .pk-tabbar button:focus-visible { outline: 2px solid var(--pks-page, #fff); outline-offset: -2px; }

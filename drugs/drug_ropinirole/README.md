@@ -44,6 +44,7 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP1A2` substrate | not captured |
 
 <sub>Actors without a tissue in the table: DRD2 (target), DRD3 (target), DRD4 (target).</sub>
 

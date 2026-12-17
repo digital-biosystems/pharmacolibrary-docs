@@ -7,13 +7,6 @@
 - **ATC codes:** none (no WHO ATC code)
 - **DrugBank:** [DB11723](https://go.drugbank.com/drugs/DB11723) · **PubChem:** [CID 11253490](https://pubchem.ncbi.nlm.nih.gov/compound/11253490)
 - **molar mass:** 241.1 g/mol (C10H20BN3O3) — DrugBank
-- **groups:** investigational
-
-## About
-
-**Description.** Dutogliptin has been investigated for the treatment of Diabetes Mellitus, Type II.
-
-<p><small>Source: <a href="https://go.drugbank.com/drugs/DB11723">DrugBank DB11723</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
 ## Molecular properties
 
@@ -33,16 +26,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Marier_2014_nlmixr2lib](drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Marier JF et al., Population pharmacokinetic analysis of…, Clinical pharmacology in dr… (2014) | [10.1002/cpdd.87](https://doi.org/10.1002/cpdd.87) |
-
-## ADME sites
-
-Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dutogliptin).
-
-| process | tissue | actors (role) | evidence |
-|---|---|---|---|
-
-<sub>Actors without a tissue in the table: DPP4 (inhibitor).</sub>
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Marier_2014_nlmixr2lib](drugs/drug_dutogliptin/Dutogliptin_Marier2014_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Marier JF et al., Population pharmacokinetic analysis of…, Clinical pharmacology in dr… (2014) | [10.1002/cpdd.87](https://doi.org/10.1002/cpdd.87) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,12 +40,12 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 1/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-15 17:28 | 0:21 | 1/0/0 | 0/0/0 | 0/0/0 | 2,458/693 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 0  ·  **relevant:** 0
+- **screened:** 1  ·  **relevant:** 0
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 

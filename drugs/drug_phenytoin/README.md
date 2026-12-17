@@ -73,8 +73,12 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` inducer | not captured |
+| metabolism | kidney | `CYP3A5` inducer | FDA table |
+| metabolism | liver | `CYP1A2` inducer, `CYP2B6` inducer, `CYP2C19` inducer/substrate, `CYP2C8` inducer, `CYP2C9` inducer/inhibitor/substrate, `CYP2D6` inducer, `CYP3A4` inducer, `CYP3A5` inducer | FDA table |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | FDA table |
 
-<sub>Actors without a tissue in the table: CYP3A (inducer), SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker).</sub>
+<sub>Actors without a tissue in the table: SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

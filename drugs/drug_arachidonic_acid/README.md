@@ -33,6 +33,7 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ADRA2A (target), PEAR1 (target), PTGS1 (metabolism), TBXA2R (target).</sub>
 

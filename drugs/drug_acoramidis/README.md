@@ -23,6 +23,10 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `UGT1A9` substrate, `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP2C9` inhibitor, `UGT1A1` substrate, `UGT1A9` substrate, `UGT2B7` substrate | not captured |
+| metabolism | small intestine | `UGT1A1` substrate, `UGT2B7` substrate | not captured |
+| excretion | kidney | `SLC22A6` inhibitor/substrate, `SLC22A8` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: TTR (other).</sub>
 

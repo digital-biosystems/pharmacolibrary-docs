@@ -94,16 +94,21 @@ Dolutegravir is an antiretroviral medication used to treat HIV infection. It is 
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dolutegravir).
+Tissue mappings from paper-derived PGx genes and ChEMBL metabolism data. Compare drugs in [Sites & interactions](sites?drugs=dolutegravir).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `UGT1A9` substrate | ChEMBL metabolism |
-| metabolism | liver | `UGT1A1` safety_allele/substrate, `UGT1A3` substrate, `UGT1A9` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `UGT1A1` safety_allele/substrate | ChEMBL metabolism |
-| excretion | kidney | `SLC22A2` transport | PGx paper |
+| absorption | small intestine | `ABCG2` substrate | not captured |
+| distribution | blood-brain barrier | `ABCG2` substrate | not captured |
+| distribution | mammary gland | `ABCG2` substrate | not captured |
+| distribution | testis | `ABCG2` substrate | not captured |
+| metabolism | kidney | `CYP3A5` substrate, `UGT1A9` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` safety_allele/substrate, `UGT1A3` substrate, `UGT1A9` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` safety_allele/substrate | PGx paper |
+| excretion | kidney | `SLC22A2` inhibitor/transport, `SLC22A8` inhibitor, `SLC47A1` inhibitor | PGx paper |
+| excretion | liver | `ABCG2` substrate, `SLC47A1` inhibitor | not captured |
 
-<sub>Actors without a tissue in the table: CYP3A (substrate), NR1I2 (transport).</sub>
+<sub>Actors without a tissue in the table: NR1I2 (transport).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

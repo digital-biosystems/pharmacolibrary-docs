@@ -66,12 +66,15 @@ Budesonide is a glucocorticoid steroid used to treat asthma, obstructive lung di
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=budesonide).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=budesonide).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 
-<sub>Actors without a tissue in the table: CYP3A (substrate), NR3C1 (target), SUMF1 (target).</sub>
+<sub>Actors without a tissue in the table: NR3C1 (target), SUMF1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

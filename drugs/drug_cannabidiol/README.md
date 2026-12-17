@@ -84,11 +84,11 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | absorption | small intestine | `SLC15A1` transport | PGx paper |
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `AOX1` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP3A5` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism, `UGT1A9` inhibitor/substrate, `UGT2B7` inhibitor/substrate | PGx paper |
+| metabolism | liver | `AOX1` metabolism, `CYP1A2` inhibitor, `CYP2B6` inducer/inhibitor, `CYP2C19` inhibitor/metabolism/substrate, `CYP2C8` inhibitor, `CYP2C9` inhibitor/safety_allele, `CYP3A4` substrate, `CYP3A5` metabolism, `UGT1A9` inhibitor/substrate, `UGT2B7` inhibitor/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism, `UGT2B7` inhibitor/substrate | PGx paper |
 
-<sub>Actors without a tissue in the table: ABCC5 (transport), ABP1 (metabolism), CNR1 (modulator).</sub>
+<sub>Actors without a tissue in the table: ABCC5 (transport), ABP1 (metabolism), CNR1 (modulator), UGT1A7 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

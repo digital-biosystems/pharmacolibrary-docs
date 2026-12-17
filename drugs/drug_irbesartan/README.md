@@ -73,6 +73,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2C9` substrate | not captured |
+| excretion | liver | `ABCB11` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: AGTR1 (target), KNG1 (unknown).</sub>
 

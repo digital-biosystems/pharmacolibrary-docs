@@ -64,8 +64,10 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `XDH` inhibitor | ChEMBL mechanism |
-| metabolism | small intestine | `XDH` inhibitor | ChEMBL mechanism |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `UGT1A9` substrate, `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2D6` inhibitor, `UGT1A1` substrate, `UGT1A3` substrate, `UGT1A9` substrate, `UGT2B7` substrate, `XDH` inhibitor | ChEMBL mechanism |
+| metabolism | small intestine | `UGT1A1` substrate, `UGT2B7` substrate, `XDH` inhibitor | ChEMBL mechanism |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

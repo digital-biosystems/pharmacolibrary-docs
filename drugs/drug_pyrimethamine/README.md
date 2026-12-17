@@ -45,8 +45,8 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-
-<sub>Actors without a tissue in the table: SLC47A1, SLC47A2 (inhibitor).</sub>
+| excretion | kidney | `SLC47A1` inhibitor, `SLC47A2` inhibitor | FDA table |
+| excretion | liver | `SLC47A1` inhibitor | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -64,6 +64,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2B6` inducer/substrate, `CYP2C19` substrate, `CYP2C9` substrate, `CYP3A4` inducer/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | not captured |
 
 <sub>Actors without a tissue in the table: GRIN1 (modulator), GRIN2A (modulator), GRIN2B (modulator), GRIN2C (modulator), GRIN2D (modulator), GRIN3A (modulator), GRIN3B (modulator).</sub>
 

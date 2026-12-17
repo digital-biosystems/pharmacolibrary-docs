@@ -154,8 +154,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | liver | `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `UGT1A1` safety_allele | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `UGT1A1` safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` safety_allele | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 

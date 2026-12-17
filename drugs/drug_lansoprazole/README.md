@@ -58,7 +58,10 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` substrate | FDA table |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inducer/substrate | not captured |
+| metabolism | liver | `CYP1A2` inducer, `CYP2C19` substrate, `CYP2D6` inhibitor, `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate | FDA table |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate | not captured |
 
 <sub>Actors without a tissue in the table: ATP4A (inhibitor), ATP4B (inhibitor).</sub>
 

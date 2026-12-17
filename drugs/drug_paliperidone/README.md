@@ -85,8 +85,15 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | not captured |
+| distribution | placenta | `ABCB1` inhibitor/substrate | not captured |
+| distribution | testis | `ABCB1` inhibitor/substrate | not captured |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2D6` metabolism | PGx paper |
+| metabolism | liver | `CYP2D6` metabolism, `CYP3A4` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor/substrate | not captured |
+| excretion | liver | `ABCB1` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: DRD2 (target), HTR2A (target).</sub>
 

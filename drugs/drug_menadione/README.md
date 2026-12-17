@@ -46,7 +46,7 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `NQO1` metabolism | PGx paper |
+| metabolism | liver | `AOX1` inhibitor, `NQO1` metabolism | PGx paper |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -80,6 +80,9 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `SLC22A2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker), UGT (substrate).</sub>
 

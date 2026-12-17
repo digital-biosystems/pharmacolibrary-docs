@@ -1,0 +1,38 @@
+{
+ "dose_source": "paper",
+ "model_id": "HumanImmunoglobulinG_Fokkink2022_final",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  28000.0
+ ],
+ "parameters": {
+  "Cl": 3.240740740740741e-09,
+  "F": 1.0,
+  "VdPerKg": 4.1e-05,
+  "VdpPerKg": 3.785714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.028,
+  "k12": 2.8935185185185185e-09,
+  "k21": 2.8935185185185185e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662016
+ },
+ "reference_peaks": {
+  "central.C": 9.74984515446932
+ },
+ "stop_time": 3628800.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

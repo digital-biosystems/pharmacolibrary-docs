@@ -47,6 +47,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2C19` inhibitor/substrate, `CYP2C8` inhibitor, `CYP2C9` inhibitor/substrate, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: ESR1 (modulator), ESR2 (modulator).</sub>
 

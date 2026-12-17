@@ -60,6 +60,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` inducer/inhibitor, `UGT1A9` inhibitor, `UGT2B7` inhibitor | not captured |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C8` inhibitor, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor, `UGT1A1` inducer, `UGT1A4` inducer, `UGT1A9` inhibitor, `UGT2B7` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor, `UGT1A1` inducer, `UGT2B7` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: GRIA1 (target), GRIA2 (target), GRIA3 (target), GRIA4 (target).</sub>
 

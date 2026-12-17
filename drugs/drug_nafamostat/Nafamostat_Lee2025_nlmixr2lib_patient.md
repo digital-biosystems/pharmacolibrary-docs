@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Nafamostat&quot;,&quot;href&quot;:&quot;drugs/drug_nafamostat/&quot;},{&quot;label&quot;:&quot;Lee_2025 \u00b7 nlmixr2lib_patient&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nafamostat_Oh2022_reference&quot;,&quot;label&quot;:&quot;Oh_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nafamostat/Nafamostat_Oh2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -11,7 +12,8 @@
 <div class="pk-model-meta" hidden drug="Nafamostat" model-id="Nafamostat_Lee2025_nlmixr2lib_patient" status="needs_review" stale="false" population="" measured-compound="nafamostat" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Lee_2025)
+Lee S, Kim J, Lee B. Dose response of nafamostat mesylate for anticoagulation monitoring in pediatric critical care during continuous venovenous hemodiafiltration. Scientific reports 15(1):44847 (2025).
+  ·  DOI: [10.1038/s41598-025-28308-8](https://doi.org/10.1038/s41598-025-28308-8)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lee_2025_nafamostat_patient`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lee_2025_nafamostat_patient.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at Q_ECMO_GAS = 3.75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 

@@ -69,8 +69,11 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport | PGx paper |
+| metabolism | kidney | `CYP3A5` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `SLC22A1` inhibitor/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | not captured |
+| excretion | kidney | `ABCB1` transport, `SLC22A2` substrate, `SLC47A1` inhibitor | PGx paper |
+| excretion | liver | `ABCB1` transport, `SLC47A1` inhibitor | PGx paper |
 
 <sub>Actors without a tissue in the table: ADRA2A (target), ADRA2B (target), ADRA2C (target).</sub>
 

@@ -31,6 +31,7 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `SLCO1B1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: PPIA (inhibitor).</sub>
 

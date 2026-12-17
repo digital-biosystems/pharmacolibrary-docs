@@ -49,7 +49,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` metabolism | PGx paper |
+| metabolism | liver | `CYP2C19` metabolism/substrate, `CYP3A4` substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: ATP4A (inhibitor), ATP4A (target), ATP4B (inhibitor).</sub>
 

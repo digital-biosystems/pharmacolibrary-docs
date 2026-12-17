@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Levosalbutamol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levosalbutamol_Jaworowicz2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jaworowicz_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levosalbutamol_Jaworowicz2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jaworowicz_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Levosalbutamol_Walsh2023_reference&quot;,&quot;label&quot;:&quot;Walsh_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levosalbutamol/Levosalbutamol_Walsh2023_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 # Levosalbutamol
 
@@ -20,7 +20,8 @@ _Introductory text not cached; see the linked source._
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| levosalbutamol | parent | 239.311 | C13H21NO3 | DrugBank | [123600](https://pubchem.ncbi.nlm.nih.gov/compound/123600) | Jaworowicz_2006, Vet_2020 |
+| levosalbutamol (R-salbutamol) | parent | 239.311 | C13H21NO3 | DrugBank | [123600](https://pubchem.ncbi.nlm.nih.gov/compound/123600) | Jaworowicz_2006, Marques_2024, Marques_2024_2, Vet_2020, Walsh_2023 |
+| salbutamol | metabolite | 239.315 | C13H21NO3 | PubChem | [2083](https://pubchem.ncbi.nlm.nih.gov/compound/2083) | Marques_2024, Marques_2024_2, Walsh_2023 |
 
 ## Start here
 
@@ -33,7 +34,10 @@ _Introductory text not cached; see the linked source._
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Jaworowicz_2006_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Jaworowicz2006_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Jaworowicz (2006) | — |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_r_enant, peripheral1_r_enant,…</sub> | [Vet_2020_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Vet2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Vet NJ et al., Population Pharmacokinetics of Intraven…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00811-y](https://doi.org/10.1007/s40262-019-00811-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Marques_2024_2_reference](drugs/drug_levosalbutamol/Levosalbutamol_Marques2024v2_reference.md) | held back | 2-compartment, oral | 4 | Marques L et al., Toward Personalized Salbutamol Therapy:…, Pharmaceutics (2024) | [10.3390/pharmaceutics16070881](https://doi.org/10.3390/pharmaceutics16070881) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Walsh_2023_reference](drugs/drug_levosalbutamol/Levosalbutamol_Walsh2023_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Walsh S et al., Optimising intravenous salbutamol in ch…, Archives of disease in chil… (2023) | [10.1136/archdischild-2022-324008](https://doi.org/10.1136/archdischild-2022-324008) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Marques_2024_reference](drugs/drug_levosalbutamol/Levosalbutamol_Marques2024_reference.md) | — | 2-compartment (no model) | 4 | Marques L et al., Improving Individualized Salbutamol Tre…, Pharmaceutics (2024) | [10.3390/pharmaceutics17010039](https://doi.org/10.3390/pharmaceutics17010039) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_r_enant, peripheral1_r_enant,…</sub> | [Vet_2020_nlmixr2lib](drugs/drug_levosalbutamol/Levosalbutamol_Vet2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Vet NJ et al., Population Pharmacokinetics of Intraven…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00811-y](https://doi.org/10.1007/s40262-019-00811-y) |
 
 ## ADME sites
 
@@ -56,13 +60,13 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 2/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-16 12:38 | 23:41 | 5/0/0 | 0/0/0 | 0/0/0 | 172,073/49,210 | einfracz / kimi-k3.1-pro | 16 | 13/3 | 16/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 774 matched, 99 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 16  ·  **relevant:** 0
+- **records:** 5  ·  extracted 3  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 
@@ -70,4 +74,4 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevosalbutamol%5D&amp;body=Drug%3A%20levosalbutamol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levosalbutamol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-16 12:21 UTC</sub>

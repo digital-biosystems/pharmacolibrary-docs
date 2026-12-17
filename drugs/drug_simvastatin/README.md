@@ -153,20 +153,20 @@ Simvastatin is a statin used to lower cholesterol and reduce the risk of heart d
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=simvastatin).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=simvastatin).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCG2` transport, `SLCO2B1` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor/transport, `ABCG2` transport, `SLCO2B1` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/transport, `ABCG2` transport | PGx paper |
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor/transport | PGx paper |
+| distribution | testis | `ABCB1` inhibitor/transport, `ABCG2` transport | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism, `CYP4F2` metabolism | PGx paper |
-| metabolism | liver | `CYP2C19` formation, `CYP2C9` safety_allele, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `CYP4F2` metabolism, `NAT2` metabolism, `SLCO1B1` transport, `SLCO2B1` transport | ChEMBL metabolism |
+| metabolism | liver | `CYP2C19` formation, `CYP2C9` safety_allele, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `CYP4F2` metabolism, `NAT2` metabolism, `SLCO1B1` inhibitor/substrate/transport, `SLCO2B1` transport | PGx paper |
 | metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `NAT2` metabolism | ChEMBL metabolism |
-| excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| excretion | kidney | `ABCB1` inhibitor/transport | PGx paper |
+| excretion | liver | `ABCB1` inhibitor/transport, `ABCG2` transport | PGx paper |
 
 <sub>Actors without a tissue in the table: ADRA2C (target), ADRB1 (target), APOB (target), APOE (target), BCRP (transport), HMGCR (inhibitor), HMGCR (target), LDLR (target), MTHFR (safety_allele), NOS3 (target), NR1H2 (target), OATP (transport), PPARA (target), SELENOP (target), SOD2 (target), VKORC1 (target).</sub>
 

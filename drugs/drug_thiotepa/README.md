@@ -46,7 +46,8 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2B6` inhibitor | FDA table |
+| metabolism | liver | `CYP2B6` inhibitor/substrate, `CYP3A4` substrate | FDA table |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

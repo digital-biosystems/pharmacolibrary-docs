@@ -56,7 +56,7 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` substrate | FDA table |
-| metabolism | liver | `CYP2D6` substrate | FDA table |
+| metabolism | liver | `CYP2D6` substrate, `SLC22A1` inhibitor | FDA table |
 
 <sub>Actors without a tissue in the table: SLC6A2 (inhibitor).</sub>
 

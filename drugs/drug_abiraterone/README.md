@@ -59,13 +59,22 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `SLCO1B1` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 | — | adrenal gland | `CYP17A1` inhibitor | ChEMBL mechanism |
 | — | liver | `SRD5A1` inhibitor | ChEMBL mechanism |
 | — | prostate gland | `AR` target, `SRD5A1` inhibitor, `SRD5A2` inhibitor | ChEMBL mechanism |
 | — | skin | `SRD5A1` inhibitor | ChEMBL mechanism |
 | — | testis | `CYP17A1` inhibitor | ChEMBL mechanism |
 
-<sub>Actors without a tissue in the table: SRD5A3 (inhibitor).</sub>
+<sub>Actors without a tissue in the table: SRD5A3 (inhibitor), SULT2A1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

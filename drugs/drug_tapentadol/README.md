@@ -81,7 +81,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP2C19` metabolism/substrate, `CYP2C9` substrate, `CYP2D6` substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: OPRM1 (target), SLC6A2 (inhibitor).</sub>
 

@@ -174,10 +174,10 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | blood | `DPYD` safety_allele, `TPMT` safety_allele | PGx paper |
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism/substrate | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `DPYD` safety_allele, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
+| metabolism | liver | `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism/substrate, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `DPYD` safety_allele, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 

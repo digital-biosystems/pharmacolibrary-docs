@@ -48,8 +48,8 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate | ChEMBL metabolism |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `CYP3A4` substrate | ChEMBL metabolism |
 | metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
 
 <sub>Actors without a tissue in the table: HDAC1 (inhibitor), HDAC10 (inhibitor), HDAC11 (inhibitor), HDAC2 (inhibitor), HDAC3 (inhibitor), HDAC4 (inhibitor), HDAC5 (inhibitor), HDAC6 (inhibitor), HDAC7 (inhibitor), HDAC8 (inhibitor), HDAC9 (inhibitor), P450 reductase (substrate).</sub>

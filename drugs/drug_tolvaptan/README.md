@@ -85,9 +85,15 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor/metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/metabolism/substrate, `SLCO1B1` inhibitor, `UGT1A1` safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/metabolism/substrate, `UGT1A1` safety_allele | PGx paper |
+| excretion | kidney | `ABCB1` substrate, `SLC22A8` inhibitor | not captured |
+| excretion | liver | `ABCB1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: AVPR2 (target), PKD1 (target), PKD2 (target), SVEP1 (unknown).</sub>
 

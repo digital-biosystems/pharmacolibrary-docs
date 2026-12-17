@@ -56,8 +56,8 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP1A2` substrate, `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` substrate, `SULT1E1` substrate, `UGT1A1` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` substrate | ChEMBL metabolism |
+| metabolism | liver | `AOX1` inhibitor, `CYP1A2` substrate, `CYP2B6` inhibitor, `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` substrate, `SULT1A1` inhibitor, `SULT1E1` substrate, `UGT1A1` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` substrate, `SULT1A1` inhibitor, `UGT1A1` substrate | ChEMBL metabolism |
 
 <sub>Actors without a tissue in the table: ESR1 (target).</sub>
 

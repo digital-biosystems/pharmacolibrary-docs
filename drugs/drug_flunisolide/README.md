@@ -34,8 +34,11 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 
-<sub>Actors without a tissue in the table: CYP3A (substrate), NR3C1 (target).</sub>
+<sub>Actors without a tissue in the table: NR3C1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

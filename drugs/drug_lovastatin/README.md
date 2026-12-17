@@ -32,7 +32,7 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate, `SLCO1B1` substrate | ChEMBL metabolism |
 | metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
 
 <sub>Actors without a tissue in the table: HMGCR (inhibitor).</sub>

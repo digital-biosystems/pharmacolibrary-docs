@@ -59,8 +59,16 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` inhibitor | FDA table |
-| metabolism | liver | `CYP2D6` inhibitor | FDA table |
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | FDA table |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | not captured |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ADRB3 (target).</sub>
 

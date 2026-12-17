@@ -56,8 +56,11 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `MAOB` inhibitor | ChEMBL mechanism |
+| metabolism | brain | `CYP2D6` inhibitor, `MAOB` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
 | metabolism | platelet | `MAOB` inhibitor | ChEMBL mechanism |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -47,6 +47,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` inducer | not captured |
+| metabolism | liver | `CYP2B6` inducer, `CYP2C19` inducer, `CYP2C8` substrate, `CYP2C9` inducer, `CYP3A4` inducer/substrate, `CYP3A5` inducer | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer | not captured |
 | — | prostate gland | `AR` target | ChEMBL mechanism |
 
 <details class="legend">

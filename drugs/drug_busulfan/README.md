@@ -109,7 +109,7 @@ Busulfan is an alkyl sulfonate antineoplastic drug used to treat leukemias, poly
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=busulfan).
+Tissue mappings from paper-derived PGx genes and ChEMBL metabolism data. Compare drugs in [Sites & interactions](sites?drugs=busulfan).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|

@@ -53,8 +53,18 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C9` substrate, `CYP3A4` inducer/inhibitor/substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
+| metabolism | lung | `CYP1A1` substrate | not captured |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` inducer/inhibitor/substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor, `SLC22A2` inhibitor, `SLC22A6` inhibitor, `SLC47A1` inhibitor, `SLC47A2` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor, `SLC47A1` inhibitor | not captured |
 
-<sub>Actors without a tissue in the table: ADORA2A (target).</sub>
+<sub>Actors without a tissue in the table: ADORA2A (target), CYP2C18 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

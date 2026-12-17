@@ -45,11 +45,12 @@ Ticlopidine is an antiplatelet medication from the thienopyridine group used to 
 
 ## ADME sites
 
-Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=ticlopidine).
+Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=ticlopidine).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2B6` inhibitor/substrate, `CYP2C19` formation/inhibitor | FDA table |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | liver | `CYP2B6` inhibitor/substrate, `CYP2C19` formation/inhibitor, `CYP2D6` inhibitor | FDA table |
 
 <sub>Actors without a tissue in the table: CYP2B4 (substrate), P2RY12 (target).</sub>
 

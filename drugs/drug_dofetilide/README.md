@@ -78,6 +78,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 | excretion | kidney | `SLC47A1` transport | PGx paper |
 | excretion | liver | `SLC47A1` transport | PGx paper |
 

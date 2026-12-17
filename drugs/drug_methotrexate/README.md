@@ -235,7 +235,7 @@ Methotrexate is an antimetabolite and immunosuppressant used to treat cancers an
 
 ## ADME sites
 
-Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=methotrexate).
+Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=methotrexate).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|

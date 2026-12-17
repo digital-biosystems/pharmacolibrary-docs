@@ -29,6 +29,10 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor/substrate | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2B6` substrate, `CYP2C19` inhibitor, `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | not captured |
 | — | adrenal gland | `CYP11B1` inhibitor | ChEMBL mechanism |
 
 <details class="legend">

@@ -43,8 +43,11 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate, `CYP4F2` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `CYP4F2` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | not captured |
 
-<sub>Actors without a tissue in the table: S1PR1 (binder), S1PR1 (target), S1PR2 (binder), S1PR2 (target), S1PR3 (binder), S1PR3 (target), S1PR4 (binder), S1PR4 (target), S1PR5 (binder), S1PR5 (target).</sub>
+<sub>Actors without a tissue in the table: CYP4F (substrate), S1PR1 (binder), S1PR1 (target), S1PR2 (binder), S1PR2 (target), S1PR3 (binder), S1PR3 (target), S1PR4 (binder), S1PR4 (target), S1PR5 (binder), S1PR5 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

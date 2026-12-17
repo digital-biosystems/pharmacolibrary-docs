@@ -64,8 +64,16 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-
-<sub>Actors without a tissue in the table: CYP3A (inhibitor), CYP3A4/5 (inhibitor).</sub>
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | FDA table |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | FDA table |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

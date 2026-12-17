@@ -161,7 +161,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | metabolism | blood | `BCHE` metabolism | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `BCHE` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `BCHE` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele/substrate, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
 | metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
 
 <sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target), CACNA1S (safety_allele), MC1R (target), OPRM1 (target), PTGS1 (inhibitor), PTGS1 (target), PTGS2 (inhibitor), PTGS2 (target), RYR1 (safety_allele).</sub>

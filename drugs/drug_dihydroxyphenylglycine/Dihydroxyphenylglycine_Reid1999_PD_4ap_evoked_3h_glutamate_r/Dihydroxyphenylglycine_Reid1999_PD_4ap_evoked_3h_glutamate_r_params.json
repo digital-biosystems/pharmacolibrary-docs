@@ -1,0 +1,57 @@
+{
+ "model_id": "Dihydroxyphenylglycine_Reid1999_PD_4ap_evoked_3h_glutamate_r",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "EC50": 0.0016,
+  "Emax": 147.61,
+  "exposure_per_s": 0.001,
+  "gamma": 1.0
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "0.0015999999999999999": 73.805
+ },
+ "stop_time": 16.0,
+ "subtitle": "4AP-evoked [3H]glutamate release against DHPG concentration",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "EC50": {
+   "display_only": false,
+   "display_unit": "microM",
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
+  },
+  "Emax": {
+   "display_only": true,
+   "display_unit": "% control",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "exposure": {
+   "display_only": false,
+   "display_unit": "microM",
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
+  },
+  "response_unit": "% control"
+ },
+ "x_axis": {
+  "display_unit": "microM",
+  "factor": 0.0009999999999999998,
+  "label": "DHPG concentration",
+  "per_s": 0.001,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "% control",
+  "factor": 1.0,
+  "label": "4AP-evoked [3H]glutamate release"
+ }
+}

@@ -209,7 +209,7 @@ Tacrolimus is an immunosuppressive macrolide used to prevent organ rejection and
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=tacrolimus).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=tacrolimus).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -217,9 +217,9 @@ Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL 
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | kidney | `CYP3A5` transport | PGx paper |
-| metabolism | liver | `CYP3A4` metabolism/substrate, `CYP3A5` transport, `CYP3A7` metabolism, `SLCO1B1` transport | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` transport | ChEMBL metabolism |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate/transport | PGx paper |
+| metabolism | liver | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/substrate/transport, `CYP3A7` metabolism, `SLCO1B1` transport | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/substrate/transport | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 

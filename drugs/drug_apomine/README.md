@@ -6,13 +6,6 @@
 - **ATC codes:** none (no WHO ATC code)
 - **DrugBank:** [DB12276](https://go.drugbank.com/drugs/DB12276) · **PubChem:** [CID 176405](https://pubchem.ncbi.nlm.nih.gov/compound/176405)
 - **molar mass:** 562.665 g/mol (C28H52O7P2) — DrugBank
-- **groups:** investigational
-
-## About
-
-**Description.** Apomine has been used in trials studying the treatment of Osteoporosis and Unspecified Adult Solid Tumor, Protocol Specific.
-
-<p><small>Source: <a href="https://go.drugbank.com/drugs/DB12276">DrugBank DB12276</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
 ## Molecular properties
 
@@ -26,16 +19,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl)</sub> | [Bonate_2004_nlmixr2lib](drugs/drug_apomine/Apomine_Bonate2004_nlmixr2lib.md) | — | nonlinear / manual (no model) | 5 | Bonate PL et al., Population pharmacokinetics of APOMINE:…, British journal of clinical… (2004) | [10.1111/j.1365-2125.2004.02111.x](https://doi.org/10.1111/j.1365-2125.2004.02111.x) |
-
-## ADME sites
-
-Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=apomine).
-
-| process | tissue | actors (role) | evidence |
-|---|---|---|---|
-
-<sub>Actors without a tissue in the table: NR1H4 (target).</sub>
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl)</sub> | [Bonate_2004_nlmixr2lib](drugs/drug_apomine/Apomine_Bonate2004_nlmixr2lib.md) | — | nonlinear / manual (no model) | 5 | Bonate PL et al., Population pharmacokinetics of APOMINE:…, British journal of clinical… (2004) | [10.1111/j.1365-2125.2004.02111.x](https://doi.org/10.1111/j.1365-2125.2004.02111.x) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,14 +33,31 @@ Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Comp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 1/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-15 17:25 | 2:06 | 1/0/0 | 0/0/0 | 0/0/0 | 33,743/8,347 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
-- **PubMed hits:** 2 matched, 2 returned
-- **screened:** 0  ·  **relevant:** 0
+- **PubMed hits:** 5 matched, 5 returned
+- **screened:** 2  ·  **relevant:** 2
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Bonate_2004.pdf` | Bonate PL et al., Population pharmacokinetics of APOMINE:…, British journal of clinical… (2004) | popPK | 10 | [10.1111/j.1365-2125.2004.02111.x](https://doi.org/10.1111/j.1365-2125.2004.02111.x) | [15255796](https://pubmed.ncbi.nlm.nih.gov/15255796) | The paper reports a population pharmacokinetic model for apomine with specific numeric values for clearance, volume of distribution, and half-life in the abstract. |
+| `Alberts_2001.pdf` | Alberts DS et al., Phase I pharmacokinetic trial and corre…, Clinical cancer research :… (2001) | popPK | 8 |  | [11350890](https://pubmed.ncbi.nlm.nih.gov/11350890) | The study reports quantitative PK parameters (Cmax, AUC, t1/2) for apomine in humans, but lacks specific clearance (CL) or volume (V) values. |
+
+<sub>queue written 2026-12-15 17:24 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| PGx | Bonate_2004 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics of apomine but does not investigate or report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 
 
 </details>

@@ -123,12 +123,13 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 |---|---|---|---|
 | absorption | small intestine | `ABCC2` transport | PGx paper |
 | distribution | blood | `ORM1` unknown | PGx paper |
-| metabolism | liver | `SLCO1B3` transport, `UGT1A1` safety_allele, `UGT1A3` metabolism | PGx paper |
-| metabolism | small intestine | `UGT1A1` safety_allele | PGx paper |
+| metabolism | heart | `CYP2J2` inhibitor | not captured |
+| metabolism | liver | `CYP2C19` inhibitor, `SLCO1B1` inhibitor/substrate, `SLCO1B3` inhibitor/substrate/transport, `UGT1A1` safety_allele, `UGT1A3` metabolism | FDA table |
+| metabolism | small intestine | `CYP2J2` inhibitor, `UGT1A1` safety_allele | PGx paper |
 | excretion | kidney | `ABCC2` transport | PGx paper |
 | excretion | liver | `ABCC2` transport | PGx paper |
 
-<sub>Actors without a tissue in the table: AGTR1 (target), CD36 (target), GNB3 (target), PRKCH (target), SLCO1B1, SLCO1B3 (substrate).</sub>
+<sub>Actors without a tissue in the table: AGTR1 (target), CD36 (target), GNB3 (target), PRKCH (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

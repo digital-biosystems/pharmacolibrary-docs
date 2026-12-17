@@ -51,10 +51,11 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2C8` substrate, `CYP2D6` substrate, `CYP3A4` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2C8` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 
-<sub>Actors without a tissue in the table: 3A5 (substrate), HSP90AA1 (inhibitor), HSP90AB1 (inhibitor).</sub>
+<sub>Actors without a tissue in the table: HSP90AA1 (inhibitor), HSP90AB1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

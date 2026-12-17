@@ -57,6 +57,14 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor/substrate | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | not captured |
+| distribution | testis | `ABCG2` inhibitor/substrate | not captured |
+| metabolism | kidney | `UGT1A9` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` inhibitor, `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP3A4` substrate, `SLCO1B1` substrate, `UGT1A1` inhibitor, `UGT1A9` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` inhibitor | not captured |
+| excretion | liver | `ABCG2` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: ACVR1 (inhibitor), JAK1 (inhibitor), JAK2 (inhibitor).</sub>
 

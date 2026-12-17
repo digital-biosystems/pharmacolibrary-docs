@@ -100,6 +100,7 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 | metabolism | kidney | `UGT2B7` metabolism | PGx paper |
 | metabolism | liver | `UGT2B7` metabolism | PGx paper |
 | metabolism | small intestine | `UGT2B7` metabolism | PGx paper |
+| excretion | kidney | `SLC22A2` substrate | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

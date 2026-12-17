@@ -73,8 +73,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2C19` metabolism, `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP2C19` metabolism, `CYP2D6` inhibitor/metabolism/substrate | PGx paper |
 | — | brain | `SLC6A4` inhibitor | ChEMBL mechanism |
 | — | platelet | `SLC6A4` inhibitor | ChEMBL mechanism |
 

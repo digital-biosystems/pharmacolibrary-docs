@@ -31,6 +31,14 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | testis | `ABCG2` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inducer/inhibitor/substrate | not captured |
+| metabolism | liver | `CYP1A2` inducer, `CYP2B6` inducer, `CYP2C19` inducer/inhibitor/substrate, `CYP2C8` inducer/inhibitor/substrate, `CYP2C9` inducer/inhibitor/substrate, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/substrate | not captured |
+| excretion | liver | `ABCG2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ARAF (inhibitor), BRAF (inhibitor), RAF1 (inhibitor).</sub>
 

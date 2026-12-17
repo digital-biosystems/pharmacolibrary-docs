@@ -64,7 +64,7 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
 | metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2A6` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2A6` substrate, `CYP2B6` substrate, `CYP2C19` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 | metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 | — | brain | `SLC6A4` inhibitor | ChEMBL mechanism |
 | — | platelet | `SLC6A4` inhibitor | ChEMBL mechanism |

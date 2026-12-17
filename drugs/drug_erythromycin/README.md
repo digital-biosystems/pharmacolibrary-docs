@@ -49,10 +49,9 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL metabolism dat
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP3A4` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
-
-<sub>Actors without a tissue in the table: CYP3A (inhibitor).</sub>
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | FDA table |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

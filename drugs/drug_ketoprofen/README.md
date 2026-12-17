@@ -93,7 +93,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
 | metabolism | liver | `CYP1A2` metabolism, `CYP2B6` metabolism, `CYP2D6` metabolism | PGx paper |
-| excretion | kidney | `ABCB1` transport | PGx paper |
+| excretion | kidney | `ABCB1` transport, `SLC22A6` inhibitor | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 
 <sub>Actors without a tissue in the table: PTGS1 (inhibitor), PTGS2 (inhibitor).</sub>

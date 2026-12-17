@@ -89,15 +89,15 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` substrate/transport | FDA table |
-| distribution | blood-brain barrier | `ABCB1` substrate/transport | FDA table |
-| distribution | placenta | `ABCB1` substrate/transport | FDA table |
-| distribution | testis | `ABCB1` substrate/transport | FDA table |
+| absorption | small intestine | `ABCB1` inhibitor/substrate/transport | FDA table |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate/transport | FDA table |
+| distribution | placenta | `ABCB1` inhibitor/substrate/transport | FDA table |
+| distribution | testis | `ABCB1` inhibitor/substrate/transport | FDA table |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
 | metabolism | liver | `CYP3A5` metabolism | PGx paper |
 | metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
-| excretion | kidney | `ABCB1` substrate/transport | FDA table |
-| excretion | liver | `ABCB1` substrate/transport | FDA table |
+| excretion | kidney | `ABCB1` inhibitor/substrate/transport | FDA table |
+| excretion | liver | `ABCB1` inhibitor/substrate/transport | FDA table |
 
 <sub>Actors without a tissue in the table: MDR1 (transport), TUBA1A (inhibitor), TUBA1B (inhibitor), TUBA1C (inhibitor), TUBA3C (inhibitor), TUBA3E (inhibitor), TUBA4A (inhibitor), TUBB (inhibitor), TUBB1 (inhibitor), TUBB2A (inhibitor), TUBB2B (inhibitor), TUBB3 (inhibitor), TUBB4A (inhibitor), TUBB4B (inhibitor), TUBB6 (inhibitor), TUBB8 (inhibitor).</sub>
 

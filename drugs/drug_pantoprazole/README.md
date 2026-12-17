@@ -63,6 +63,13 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | testis | `ABCG2` inhibitor | not captured |
+| metabolism | liver | `CYP2C19` substrate | not captured |
+| excretion | kidney | `SLC47A1` inhibitor | not captured |
+| excretion | liver | `ABCG2` inhibitor, `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ATP4A (inhibitor), ATP4B (inhibitor).</sub>
 

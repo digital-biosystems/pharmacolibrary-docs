@@ -23,6 +23,7 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2C9` inhibitor, `NQO1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: VKORC1 (inhibitor).</sub>
 

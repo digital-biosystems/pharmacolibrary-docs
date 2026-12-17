@@ -91,9 +91,9 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| metabolism | kidney | `CYP3A5` formation | PGx paper |
-| metabolism | liver | `CYP3A5` formation | PGx paper |
-| metabolism | small intestine | `CYP3A5` formation | PGx paper |
+| metabolism | kidney | `CYP3A5` formation/substrate | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` formation/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` formation/substrate | PGx paper |
 | excretion | kidney | `ABCB1` transport, `ABCC2` transport, `ABCC4` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC2` transport, `ABCC3` transport, `ABCC4` transport, `ABCG2` transport | PGx paper |
 | excretion | small intestine | `ABCC3` transport | PGx paper |

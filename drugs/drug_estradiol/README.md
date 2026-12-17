@@ -40,6 +40,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `AOX1` inhibitor, `SULT1A1` inhibitor | not captured |
+| metabolism | small intestine | `SULT1A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ESR1 (target).</sub>
 

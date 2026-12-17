@@ -81,8 +81,11 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP3A4` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor | not captured |
+| metabolism | liver | `CYP3A4` inhibitor/metabolism, `CYP3A5` inhibitor | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism, `CYP3A5` inhibitor | PGx paper |
+| excretion | kidney | `SLC47A1` inhibitor | not captured |
+| excretion | liver | `SLC47A1` inhibitor | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

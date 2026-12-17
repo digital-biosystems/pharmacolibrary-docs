@@ -58,18 +58,19 @@ Exemestane is an aromatase inhibitor used to treat breast cancer.
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=exemestane).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=exemestane).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` formation | PGx paper |
-| metabolism | liver | `CYP1A2` formation, `CYP2B6` substrate, `CYP2C19` formation, `CYP2C8` formation, `CYP2C9` safety_allele, `CYP2D6` formation, `CYP3A4` metabolism, `UGT2B17` metabolism | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` metabolism, `UGT2B17` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP1A2` formation, `CYP2B6` substrate, `CYP2C19` formation, `CYP2C8` formation, `CYP2C9` safety_allele, `CYP2D6` formation, `CYP3A4` metabolism/substrate, `CYP3A5` substrate, `UGT2B17` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` substrate, `UGT2B17` metabolism | ChEMBL metabolism |
 | — | adipose tissue | `CYP19A1` inhibitor | ChEMBL mechanism |
 | — | ovary | `CYP19A1` inhibitor | ChEMBL mechanism |
 | — | testis | `CYP19A1` inhibitor | ChEMBL mechanism |
 
-<sub>Actors without a tissue in the table: CYP1A (substrate), CYP3A (substrate), CYP4A11 (substrate), GPR160 (target), LY75 (target).</sub>
+<sub>Actors without a tissue in the table: CYP1A (substrate), CYP4A11 (substrate), GPR160 (target), LY75 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -60,6 +60,14 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor, `SLC22A2` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ACVR1 (target), EGFR (inhibitor), EPHA1 (inhibitor), EPHA10 (inhibitor), EPHA2 (inhibitor), EPHA3 (inhibitor), EPHA4 (inhibitor), EPHA5 (inhibitor), EPHA6 (inhibitor), EPHA7 (inhibitor), EPHA8 (inhibitor), EPHB1 (inhibitor), EPHB2 (inhibitor), EPHB3 (inhibitor), EPHB4 (inhibitor), EPHB6 (inhibitor), ERBB2 (inhibitor), ERBB3 (inhibitor), ERBB4 (inhibitor), FLT1 (inhibitor), FLT4 (inhibitor), KDR (inhibitor), PTK6 (inhibitor), RET (inhibitor), SRC (inhibitor), TEK (inhibitor).</sub>
 

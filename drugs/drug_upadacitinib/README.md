@@ -99,6 +99,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP2D6` inhibitor/substrate, `CYP3A4` inducer/substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | not captured |
 
 <sub>Actors without a tissue in the table: JAK1 (inhibitor), JAK2 (inhibitor), JAK3 (inhibitor), TYK2 (inhibitor).</sub>
 

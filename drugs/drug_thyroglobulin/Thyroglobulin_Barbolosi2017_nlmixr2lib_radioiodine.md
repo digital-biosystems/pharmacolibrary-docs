@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Thyroglobulin&quot;,&quot;href&quot;:&quot;drugs/drug_thyroglobulin/&quot;},{&quot;label&quot;:&quot;Barbolosi_2017 \u00b7 nlmixr2lib_radioiodine&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thyroglobulin_Gu2020_reference&quot;,&quot;label&quot;:&quot;Gu_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thyroglobulin/Thyroglobulin_Gu2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -11,7 +12,7 @@
 <div class="pk-model-meta" hidden drug="Thyroglobulin" model-id="Thyroglobulin_Barbolosi2017_nlmixr2lib_radioiodine" status="needs_review" stale="false" population="" measured-compound="thyroglobulin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
-Barbolosi D, Summer I, Meille C, Serre R, Kelly A, Zerdoud S et al. Modeling therapeutic response to radioiodine in metastatic thyroid cancer: a proof-of-concept study for individualized medicine. Oncotarget (2017).
+Barbolosi D, Summer I, Meille C, Serre R, Kelly A, Zerdoud S et al. Modeling therapeutic response to radioiodine in metastatic thyroid cancer: a proof-of-concept study for individualized medicine. Oncotarget 8(24):39167-39176 (2017).
   ·  DOI: [10.18632/oncotarget.16637](https://doi.org/10.18632/oncotarget.16637)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Barbolosi_2017_radioiodine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Barbolosi_2017_radioiodine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MIX_FAST_GROW = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)

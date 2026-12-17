@@ -30,6 +30,15 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2D6` substrate, `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: DRD2 (target), DRD3 (target), DRD4 (target), HTR2A (target), HTR2C (target).</sub>
 

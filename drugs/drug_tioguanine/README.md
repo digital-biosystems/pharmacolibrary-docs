@@ -56,12 +56,12 @@ Tioguanine is an antimetabolite purine analogue used to treat acute myeloid leuk
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=tioguanine).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=tioguanine).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | blood | `TPMT` safety_allele/substrate | ChEMBL metabolism |
-| metabolism | liver | `TPMT` safety_allele/substrate | ChEMBL metabolism |
+| metabolism | blood | `TPMT` safety_allele/substrate | PGx paper |
+| metabolism | liver | `TPMT` safety_allele/substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: Cellular Kinases (substrate), Guanine deaminase (substrate), HGPRT (substrate), IMPDH1 (inhibitor), IMPDH2 (inhibitor), NUDT15 (safety_allele), Xanthine Oxidase which is converted from Xanthine Dehydrogenase (substrate).</sub>
 

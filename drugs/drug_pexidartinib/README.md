@@ -46,6 +46,12 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `SLCO2B1` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inducer/substrate | not captured |
+| metabolism | liver | `CYP2B6` inducer/inhibitor, `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `SLCO2B1` inhibitor, `UGT1A1` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer/substrate, `UGT1A1` inhibitor | not captured |
+| excretion | kidney | `SLC47A1` inhibitor, `SLC47A2` inhibitor | not captured |
+| excretion | liver | `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: CSF1R (inhibitor), FLT3 (inhibitor), KIT (inhibitor).</sub>
 

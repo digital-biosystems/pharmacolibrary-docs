@@ -24,6 +24,7 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `MAOB` inhibitor | ChEMBL mechanism |
+| metabolism | liver | `CYP1A2` substrate | not captured |
 | metabolism | platelet | `MAOB` inhibitor | ChEMBL mechanism |
 
 <details class="legend">

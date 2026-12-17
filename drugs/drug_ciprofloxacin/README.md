@@ -174,7 +174,7 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
 | distribution | testis | `ABCG2` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `GSTP1` metabolism | PGx paper |
+| metabolism | liver | `CYP1A2` inhibitor/metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `GSTP1` metabolism | PGx paper |
 | metabolism | lung | `GSTP1` metabolism | PGx paper |
 | metabolism | small intestine | `CYP3A4` metabolism | PGx paper |
 | excretion | kidney | `ABCC2` transport | PGx paper |

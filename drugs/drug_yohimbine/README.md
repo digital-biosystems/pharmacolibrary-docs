@@ -53,8 +53,8 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism | PGx paper |
+| metabolism | liver | `CYP2D6` inhibitor/metabolism | PGx paper |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

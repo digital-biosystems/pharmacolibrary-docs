@@ -65,7 +65,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `SLC28A2` inhibitor | not captured |
 | metabolism | liver | `CYP2C19` formation | PGx paper |
+| excretion | kidney | `SLC28A2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ADORA1 (target), ADORA2A (target), ADORA2B (target), ADORA3 (target), ADRA2A (target), ITGA2 (target), P2Y12 (target), PEAR1 (target), PTGS1 (target), TBXA2R (target).</sub>
 

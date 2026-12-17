@@ -105,14 +105,15 @@ Efavirenz is a non-nucleoside reverse transcriptase inhibitor used to treat HIV/
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=efavirenz).
+Tissue mappings from paper-derived PGx genes and ChEMBL metabolism data. Compare drugs in [Sites & interactions](sites?drugs=efavirenz).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP2A6` substrate, `CYP2B6` metabolism/substrate, `CYP2C8` substrate, `CYP3A5` metabolism | ChEMBL metabolism |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inducer/inhibitor/metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2A6` substrate, `CYP2B6` inducer/metabolism/substrate, `CYP2C19` inhibitor, `CYP2C8` substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/metabolism/substrate | PGx paper |
 | metabolism | lung | `CYP1A1` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP1A1` substrate, `CYP3A5` metabolism | ChEMBL metabolism |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/metabolism/substrate | PGx paper |
 
 <sub>Actors without a tissue in the table: MDR1 (transport).</sub>
 

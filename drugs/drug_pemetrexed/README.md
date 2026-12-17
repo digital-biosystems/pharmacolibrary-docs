@@ -100,10 +100,11 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP3A5` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism | PGx paper |
+| excretion | kidney | `SLC22A8` substrate | not captured |
 
-<sub>Actors without a tissue in the table: BHMT (metabolism), DHFR (inhibitor), DHFR (target), ERCC1 (unknown), FOLR3 (target), FPGS (target), GART (inhibitor), GGH (target), MTHFR (safety_allele), MTRR (safety_allele), SLC19A1 (transport), TS (target), TYMS (inhibitor), TYMS (target).</sub>
+<sub>Actors without a tissue in the table: BHMT (metabolism), DHFR (inhibitor), DHFR (target), ERCC1 (unknown), FOLR3 (target), FPGS (target), GART (inhibitor), GGH (target), MTHFR (safety_allele), MTRR (safety_allele), SLC19A1 (transport), SLC22A11 (substrate), TS (target), TYMS (inhibitor), TYMS (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

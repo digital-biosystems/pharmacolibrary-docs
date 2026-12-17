@@ -65,6 +65,11 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2D6` substrate, `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `SLC22A2` inhibitor, `SLC47A1` inhibitor, `SLC47A2` inhibitor | not captured |
+| excretion | liver | `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: HTR3A (target).</sub>
 

@@ -36,7 +36,9 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `NQO1` target | PGx paper |
+| metabolism | brain | `COMT` inhibitor | not captured |
+| metabolism | kidney | `COMT` inhibitor | not captured |
+| metabolism | liver | `COMT` inhibitor, `NQO1` target | PGx paper |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

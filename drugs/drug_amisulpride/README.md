@@ -69,6 +69,14 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | not captured |
+| distribution | mammary gland | `ABCG2` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | not captured |
+| metabolism | liver | `SLC22A1` substrate | not captured |
+| excretion | kidney | `ABCB1` substrate, `SLC47A1` inhibitor/substrate, `SLC47A2` inhibitor/substrate | not captured |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate, `SLC47A1` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: DRD2 (target), DRD3 (target), HTR1A (target), HTR1B (target), HTR1D (target), HTR1E (target), HTR1F (target), HTR2A (target), HTR2B (target), HTR2C (target), HTR3A (target), HTR3B (target), HTR3C (target), HTR3D (target), HTR3E (target), HTR4 (target), HTR5A (target), HTR6 (target), HTR7 (target).</sub>
 

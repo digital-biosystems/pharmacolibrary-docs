@@ -38,7 +38,15 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` metabolism | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` inducer/inhibitor/substrate, `CYP2B6` inducer/inhibitor, `CYP2C19` inhibitor/metabolism/substrate, `CYP2C8` inhibitor, `CYP3A4` inducer/inhibitor/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

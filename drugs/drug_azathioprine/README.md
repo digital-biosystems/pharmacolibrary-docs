@@ -149,7 +149,7 @@ Azathioprine is an immunosuppressive medication used to treat autoimmune disease
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=azathioprine).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=azathioprine).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -157,10 +157,10 @@ Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL 
 | distribution | blood-brain barrier | `ABCG2` transport | PGx paper |
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
 | distribution | testis | `ABCG2` transport | PGx paper |
-| metabolism | blood | `BCHE` metabolism, `TPMT` safety_allele/substrate | ChEMBL metabolism |
+| metabolism | blood | `BCHE` metabolism, `TPMT` safety_allele/substrate | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `BCHE` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A5` metabolism, `GSTM1` metabolism, `NAT2` metabolism, `SLCO1B1` transport, `TPMT` safety_allele/substrate, `UGT1A1` safety_allele | ChEMBL metabolism |
+| metabolism | liver | `BCHE` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A5` metabolism, `GSTM1` metabolism, `NAT2` metabolism, `SLCO1B1` transport, `TPMT` safety_allele/substrate, `UGT1A1` safety_allele | PGx paper |
 | metabolism | small intestine | `CYP3A5` metabolism, `NAT2` metabolism, `UGT1A1` safety_allele | PGx paper |
 | excretion | liver | `ABCG2` transport | PGx paper |
 

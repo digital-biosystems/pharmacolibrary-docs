@@ -5,13 +5,6 @@
 - **generic name:** CSL-689
 - **ATC codes:** none (no WHO ATC code)
 - **DrugBank:** [DB17726](https://go.drugbank.com/drugs/DB17726) · **PubChem:** none
-- **groups:** investigational
-
-## About
-
-**Description.** CSL689 is a recombinant fusion protein linking coagulation factor VIIa with albumin (rVIIa-FP).
-
-<p><small>Source: <a href="https://go.drugbank.com/drugs/DB17726">DrugBank DB17726</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
 ## popPK records
 
@@ -29,30 +22,31 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 05:15 | 0:02 | 0/0/0 | 0/0/0 | 0/0/0 | 1,211/63 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-14 14:05 | 2:51 | 0/0/0 | 0/0/0 | 0/0/0 | 48,265/1,726 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
-- **PubMed hits:** 4 matched, 4 returned
-- **screened:** 0  ·  **relevant:** 0
+- **PubMed hits:** 11 matched, 16 returned
+- **screened:** 1  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
-- **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zhang_2018_ACoP_5.pdf` | Ying Zhang et al., The development of population pharmacok… (2018) | popPK | 8 |  |  | The paper describes a population PK model for CSL689 but provides no numeric parameter values (CL, V, etc.) in the extracted evidence. |
-
-<sub>queue written 2026-12-08 05:15 UTC</sub>
+- **scholar-agent fallback query used:** True
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Bensen-Kennedy_2013 | irrelevant | 0 | 0 | The paper discusses factor VIII and factor VIIa products for hemophilia, not the drug csl_689. |
+| popPK | Chase_2012 | irrelevant | 0 | 0 | no_text gate: only 31 chars of text extracted (&lt; 400) |
+| popPK | Fokkink_2022 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for Intravenous Immunoglobulin (IVIg), not for the drug csl_689. |
+| popPK | Golor_2013 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rVIIa-FP (a recombinant fusion protein), not the drug csl_689. |
+| popPK | Gorkom_2020 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rVIIa-FP (a factor VII fusion protein), not the drug csl_689. |
+| popPK | Hanzel_2022 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for vedolizumab, not csl_689. |
+| popPK | Négrier_2016 | irrelevant | 0 | 0 | The paper discusses the pharmacokinetics of rVIIa-FP (recombinant factor VIIa-albumin fusion protein), not csl_689. |
+| popPK | Schulte_2014 | irrelevant | 0 | 0 | The paper is a review of haemophilia product development (Factor VIII/IX) and does not mention csl_689 or provide any pharmacokinetic parameters for it. |
 | popPK | Zhang_2018_ACoP_5 | irrelevant | 8 | 0 | The paper describes a population PK model for CSL689 but provides no numeric parameter values (CL, V, etc.) in the extracted evidence. |
+| popPK | Zollner_2014 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rFVIIa and rVIIa-FP (recombinant factor VIIa), not the drug csl_689. |
+| popPK | unknown_2023 | irrelevant | 0 | 0 | no_text gate: only 16 chars of text extracted (&lt; 400) |
+| popPK | van_2026 | irrelevant | 0 | 0 | The paper is a systematic review of immunoglobulin pharmacokinetics and does not mention or report data for the drug csl_689. |
 
 
 </details>

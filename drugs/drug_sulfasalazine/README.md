@@ -39,11 +39,11 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCG2` substrate | FDA table |
+| absorption | small intestine | `ABCG2` substrate, `SLCO2B1` inhibitor | FDA table |
 | distribution | blood-brain barrier | `ABCG2` substrate | FDA table |
 | distribution | mammary gland | `ABCG2` substrate | FDA table |
 | distribution | testis | `ABCG2` substrate | FDA table |
-| metabolism | liver | `NAT2` metabolism | PGx paper |
+| metabolism | liver | `NAT2` metabolism, `SLC10A1` inhibitor, `SLCO1B1` inhibitor, `SLCO2B1` inhibitor | PGx paper |
 | metabolism | small intestine | `NAT2` metabolism | PGx paper |
 | excretion | liver | `ABCG2` substrate | FDA table |
 

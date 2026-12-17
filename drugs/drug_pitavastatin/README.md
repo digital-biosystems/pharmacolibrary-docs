@@ -37,8 +37,11 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP2C9` substrate, `SLCO1B1` substrate, `SLCO1B3` substrate, `UGT1A3` substrate, `UGT2B7` substrate | FDA table |
+| metabolism | small intestine | `UGT2B7` substrate | not captured |
 
-<sub>Actors without a tissue in the table: HMGCR (inhibitor), SLCO1B1, SLCO1B3 (substrate).</sub>
+<sub>Actors without a tissue in the table: HMGCR (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

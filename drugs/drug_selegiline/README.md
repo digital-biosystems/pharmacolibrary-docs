@@ -44,10 +44,11 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` metabolism, `MAOB` inhibitor | PGx paper |
-| metabolism | liver | `CYP2B6` formation, `CYP2D6` metabolism, `CYP3A4` formation | PGx paper |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism, `MAOB` inhibitor | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP2A6` substrate, `CYP2B6` formation/substrate, `CYP2C9` substrate, `CYP2D6` inhibitor/metabolism, `CYP3A4` formation/inhibitor/substrate, `CYP3A5` inhibitor/substrate | PGx paper |
 | metabolism | platelet | `MAOB` inhibitor | ChEMBL mechanism |
-| metabolism | small intestine | `CYP3A4` formation | PGx paper |
+| metabolism | small intestine | `CYP3A4` formation/inhibitor/substrate, `CYP3A5` inhibitor/substrate | PGx paper |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -174,17 +174,17 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `ABCG2` transport, `SLCO2B1` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` substrate/transport, `ABCC2` substrate/transport, `ABCG2` substrate/transport, `SLCO2B1` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport, `ABCG2` substrate/transport | PGx paper |
+| distribution | mammary gland | `ABCG2` substrate/transport | PGx paper |
+| distribution | placenta | `ABCB1` substrate/transport | PGx paper |
+| distribution | testis | `ABCB1` substrate/transport, `ABCG2` substrate/transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | kidney | `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `POR` metabolism, `SLC22A1` transport, `SLCO1B1` transport, `SLCO1B3` transport, `SLCO2B1` transport, `UGT1A1` safety_allele, `UGT1A3` metabolism, `UGT1A4` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
-| excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
-| excretion | liver | `ABCB1` transport, `ABCC2` transport, `ABCG2` transport | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism, `SLC22A7` substrate, `UGT2B7` metabolism | PGx paper |
+| metabolism | liver | `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `POR` metabolism, `SLC22A1` transport, `SLC22A7` substrate, `SLCO1B1` inhibitor/substrate/transport, `SLCO1B3` inhibitor/substrate/transport, `SLCO2B1` transport, `UGT1A1` safety_allele, `UGT1A3` metabolism, `UGT1A4` metabolism, `UGT2B7` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
+| excretion | kidney | `ABCB1` substrate/transport, `ABCC2` substrate/transport | PGx paper |
+| excretion | liver | `ABCB1` substrate/transport, `ABCC2` substrate/transport, `ABCG2` substrate/transport | PGx paper |
 
 <sub>Actors without a tissue in the table: ABCA1 (transport), APOA5 (unknown), APOB (target), CETP (unknown), CYP7A1 (metabolism), HMGCR (inhibitor), HMGCR (target), LDLR (target), MTHFR (safety_allele), NOS3 (target), NR1H2 (target), PCSK9 (target), SELENOP (target), SOD2 (target).</sub>
 

@@ -1,18 +1,19 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;robenacoxib&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/&quot;},{&quot;label&quot;:&quot;Pelligand_2016 \u00b7 nlmixr2lib_cat&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Robenacoxib_Pelligand2015_reference&quot;,&quot;label&quot;:&quot;Pelligand_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Robenacoxib_Pelligand2012_intravenous&quot;,&quot;label&quot;:&quot;Pelligand_2012_intravenous&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/Robenacoxib_Pelligand2012_intravenous.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Robenacoxib_Pelligand2012_oral&quot;,&quot;label&quot;:&quot;Pelligand_2012_oral&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/Robenacoxib_Pelligand2012_oral.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Robenacoxib_Pelligand2012_subcutaneous&quot;,&quot;label&quot;:&quot;Pelligand_2012_subcutaneous&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/Robenacoxib_Pelligand2012_subcutaneous.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Robenacoxib_Pelligand2015_reference&quot;,&quot;label&quot;:&quot;Pelligand_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_robenacoxib/Robenacoxib_Pelligand2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # robenacoxib — `Robenacoxib_Pelligand2016_nlmixr2lib_cat`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM popPK screen).">cat</span>
 
 > No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="robenacoxib" model-id="Robenacoxib_Pelligand2016_nlmixr2lib_cat" status="needs_review" stale="false" population="" measured-compound="robenacoxib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
-not matched (stem Pelligand_2016)
+Pelligand L, Soubret A, King JN, Elliott J, Mochel JP. Modeling of Large Pharmacokinetic Data Using Nonlinear Mixed-Effects: A Paradigm Shift in Veterinary Pharmacology. A Case Study With Robenacoxib in Cats. CPT: pharmacometrics & systems pharmacology 5(11):625–635 (2016).
+  ·  DOI: [10.1002/psp4.12141](https://doi.org/10.1002/psp4.12141)
 
 > **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pelligand_2016_robenacoxib_cat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pelligand_2016_robenacoxib_cat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ANESTH_GA = 0, ROUTE_IV = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
@@ -21,6 +22,8 @@ not matched (stem Pelligand_2016)
 **Population:** 47 healthy conscious laboratory cats (seven CRA drug-development studies) plus 36 clinical cats admitted for elective ovariohysterectomy and sampled perioperatively under general anaesthesia · condition 47 healthy conscious laboratory cats (seven CRA drug-development studies) plus 36 clinical cats admitted for elective ovariohysterectomy and sampled perioperatively under general anaesthesia · n = 83.
 
 **Dosing:** oral.
+
+> **Species: cat.** This record comes from an animal study (cat), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM popPK screen).
 
 ## Model
 
@@ -52,7 +55,7 @@ Every fixed effect of `Pelligand_2016_robenacoxib_cat` as the library estimates 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM popPK screen).">cat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

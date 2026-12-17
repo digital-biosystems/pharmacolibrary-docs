@@ -51,12 +51,12 @@ Tissue mappings from the FDA's drug-interaction tables and paper-derived PGx gen
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | liver | `CES2` metabolism, `SLCO1B1` transport | PGx paper |
+| metabolism | liver | `CES2` metabolism, `SLCO1B1` inhibitor/transport, `SLCO1B3` inhibitor | FDA table |
 | metabolism | small intestine | `CES2` metabolism | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport, `ABCB11` inhibitor | PGx paper |
 
-<sub>Actors without a tissue in the table: AADAC (metabolism), SLCO1B1, SLCO1B3 (inhibitor).</sub>
+<sub>Actors without a tissue in the table: AADAC (metabolism).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

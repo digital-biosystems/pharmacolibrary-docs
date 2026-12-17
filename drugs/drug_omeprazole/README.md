@@ -172,7 +172,7 @@ This proton-pump inhibitor manages acid-related conditions such as gastroesophag
 
 ## ADME sites
 
-Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=omeprazole).
+Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=omeprazole).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -181,7 +181,7 @@ Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, 
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP1A2` inducer/metabolism, `CYP2C19` metabolism/substrate, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` substrate, `NAT2` metabolism, `UGT1A1` safety_allele | FDA table |
+| metabolism | liver | `CYP1A2` inducer/metabolism, `CYP2C19` inhibitor/metabolism/substrate, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` substrate, `NAT2` metabolism, `UGT1A1` safety_allele | FDA table |
 | metabolism | small intestine | `CYP3A4` substrate, `NAT2` metabolism, `UGT1A1` safety_allele | ChEMBL metabolism |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |

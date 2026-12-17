@@ -103,6 +103,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2A6` substrate, `CYP2C19` substrate, `CYP2D6` substrate, `CYP2E1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: ADRA2A (target), ADRA2B (target), ADRA2C (target).</sub>
 

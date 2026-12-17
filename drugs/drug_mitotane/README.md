@@ -69,7 +69,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` metabolism, `SLCO1B1` transport, `SLCO1B3` transport | PGx paper |
+| metabolism | kidney | `CYP3A5` inducer | not captured |
+| metabolism | liver | `CYP2C19` metabolism, `CYP3A4` inducer, `CYP3A5` inducer, `SLCO1B1` transport, `SLCO1B3` transport | PGx paper |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | not captured |
 | — | adrenal gland | `CYP11B1` inhibitor | ChEMBL mechanism |
 
 <sub>Actors without a tissue in the table: CYP11A1 (inhibitor).</sub>

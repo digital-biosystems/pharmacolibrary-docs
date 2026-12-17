@@ -76,7 +76,13 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` metabolism | PGx paper |
+| absorption | small intestine | `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | testis | `ABCG2` inhibitor | not captured |
+| metabolism | liver | `CYP1A2` inducer, `CYP2C19` metabolism, `CYP2C8` inhibitor | PGx paper |
+| excretion | kidney | `SLC22A8` inhibitor | not captured |
+| excretion | liver | `ABCG2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: DHODH (inhibitor).</sub>
 

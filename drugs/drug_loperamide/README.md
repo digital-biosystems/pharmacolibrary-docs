@@ -61,8 +61,9 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 | distribution | blood-brain barrier | `ABCB1` substrate | FDA table |
 | distribution | placenta | `ABCB1` substrate | FDA table |
 | distribution | testis | `ABCB1` substrate | FDA table |
-| metabolism | liver | `CYP3A4` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CES2` inhibitor, `CYP2B6` substrate, `CYP2C8` substrate, `CYP2D6` substrate, `CYP3A4` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `CES2` inhibitor, `CYP3A4` metabolism/substrate | PGx paper |
 | excretion | kidney | `ABCB1` substrate | FDA table |
 | excretion | liver | `ABCB1` substrate | FDA table |
 

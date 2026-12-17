@@ -48,9 +48,15 @@ Tissue mappings from ChEMBL metabolism data. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2C9` substrate, `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| absorption | small intestine | `ABCB1` inducer | not captured |
+| distribution | blood-brain barrier | `ABCB1` inducer | not captured |
+| distribution | placenta | `ABCB1` inducer | not captured |
+| distribution | testis | `ABCB1` inducer | not captured |
+| metabolism | kidney | `CYP3A5` inducer/inhibitor/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP2C9` substrate, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/substrate | ChEMBL metabolism |
+| excretion | kidney | `ABCB1` inducer | not captured |
+| excretion | liver | `ABCB1` inducer | not captured |
 
 <sub>Actors without a tissue in the table: Cytochrome P450s (substrate).</sub>
 

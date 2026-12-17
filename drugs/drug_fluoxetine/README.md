@@ -46,8 +46,9 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` inhibitor | FDA table |
-| metabolism | liver | `CYP2D6` inhibitor | FDA table |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | FDA table |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP2D6` inhibitor/substrate, `CYP3A4` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor | not captured |
 | — | brain | `SLC6A4` inhibitor | ChEMBL mechanism |
 | — | platelet | `SLC6A4` inhibitor | ChEMBL mechanism |
 

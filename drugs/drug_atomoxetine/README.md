@@ -123,10 +123,10 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | blood | `DPYD` safety_allele, `TPMT` safety_allele | PGx paper |
-| metabolism | brain | `COMT` unknown, `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `COMT` unknown, `CYP2D6` inhibitor/metabolism/substrate | PGx paper |
 | metabolism | kidney | `COMT` unknown, `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `COMT` unknown, `CYP1A2` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `DPYD` safety_allele, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
+| metabolism | liver | `COMT` unknown, `CYP1A2` metabolism, `CYP2B6` metabolism, `CYP2C19` metabolism/substrate, `CYP2C9` safety_allele, `CYP2D6` inhibitor/metabolism/substrate, `CYP3A4` inhibitor/metabolism, `CYP3A5` metabolism, `DPYD` safety_allele, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism, `CYP3A5` metabolism, `UGT1A1` safety_allele | PGx paper |
 
 <sub>Actors without a tissue in the table: ADRA2A (target), DBH (target), DRD4 (target), F5 (FACTOR V LEIDEN) (target), HLA-B (safety_allele), NUDT15 (safety_allele), SLC6A2 (NET) (target), SLC6A2 (inhibitor), SLC6A2 (target), SNAP25 (target), VKORC1 (target).</sub>
 

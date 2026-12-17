@@ -91,10 +91,11 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP3A4` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | ChEMBL metabolism |
 
-<sub>Actors without a tissue in the table: 3A5 (substrate), TUBA1A (inhibitor), TUBA1A (other), TUBA1B (inhibitor), TUBA1B (other), TUBA1C (inhibitor), TUBA1C (other), TUBA3C (inhibitor), TUBA3C (other), TUBA3E (inhibitor), TUBA3E (other), TUBA4A (inhibitor), TUBA4A (other), TUBB (inhibitor), TUBB (other), TUBB1 (inhibitor), TUBB1 (other), TUBB2A (inhibitor), TUBB2A (other), TUBB2B (inhibitor), TUBB2B (other), TUBB3 (inhibitor), TUBB3 (other), TUBB4A (inhibitor), TUBB4A (other), TUBB4B (inhibitor), TUBB4B (other), TUBB6 (inhibitor), TUBB6 (other), TUBB8 (inhibitor), TUBB8 (other).</sub>
+<sub>Actors without a tissue in the table: TUBA1A (inhibitor), TUBA1A (other), TUBA1B (inhibitor), TUBA1B (other), TUBA1C (inhibitor), TUBA1C (other), TUBA3C (inhibitor), TUBA3C (other), TUBA3E (inhibitor), TUBA3E (other), TUBA4A (inhibitor), TUBA4A (other), TUBB (inhibitor), TUBB (other), TUBB1 (inhibitor), TUBB1 (other), TUBB2A (inhibitor), TUBB2A (other), TUBB2B (inhibitor), TUBB2B (other), TUBB3 (inhibitor), TUBB3 (other), TUBB4A (inhibitor), TUBB4A (other), TUBB4B (inhibitor), TUBB4B (other), TUBB6 (inhibitor), TUBB6 (other), TUBB8 (inhibitor), TUBB8 (other).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

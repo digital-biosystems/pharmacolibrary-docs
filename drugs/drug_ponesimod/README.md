@@ -63,8 +63,12 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | heart | `CYP2J2` substrate | not captured |
+| metabolism | kidney | `CYP3A5` substrate, `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` substrate, `UGT2B7` substrate | not captured |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` substrate, `UGT2B7` substrate | not captured |
 
-<sub>Actors without a tissue in the table: S1PR1 (target).</sub>
+<sub>Actors without a tissue in the table: CYP4F12 (substrate), CYP4F3 (substrate), S1PR1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

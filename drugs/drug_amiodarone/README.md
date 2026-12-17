@@ -84,9 +84,16 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2C8` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2A6` inhibitor, `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor/metabolism/substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor/metabolism, `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/substrate | PGx paper |
+| excretion | kidney | `ABCB1` inhibitor, `SLC22A2` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: KCNH2 (blocker).</sub>
 

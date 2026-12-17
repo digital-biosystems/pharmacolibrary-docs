@@ -60,7 +60,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` formation | PGx paper |
-| metabolism | liver | `CYP2D6` formation | PGx paper |
+| metabolism | liver | `CYP2C9` inducer, `CYP2D6` formation, `CYP3A4` inducer/inhibitor | PGx paper |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: OPRD1 (target), OPRK1 (target), OPRM1 (target).</sub>
 

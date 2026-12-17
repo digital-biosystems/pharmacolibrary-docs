@@ -114,15 +114,17 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| metabolism | liver | `NAT2` metabolism | PGx paper |
-| metabolism | small intestine | `NAT2` metabolism | PGx paper |
-| excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor/substrate/transport, `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate/transport, `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate/transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor/substrate/transport | PGx paper |
+| distribution | testis | `ABCB1` inhibitor/substrate/transport, `ABCG2` inhibitor/substrate/transport | PGx paper |
+| metabolism | heart | `CYP2J2` substrate | not captured |
+| metabolism | kidney | `CYP3A5` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `NAT2` metabolism | PGx paper |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `NAT2` metabolism | PGx paper |
+| excretion | kidney | `ABCB1` inhibitor/substrate/transport | PGx paper |
+| excretion | liver | `ABCB1` inhibitor/substrate/transport, `ABCG2` inhibitor/substrate/transport | PGx paper |
 
 <sub>Actors without a tissue in the table: F10 (inhibitor), UNKNOWN (unknown).</sub>
 

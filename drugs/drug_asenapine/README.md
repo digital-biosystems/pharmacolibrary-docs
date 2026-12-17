@@ -56,6 +56,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP1A2` substrate, `CYP2D6` inhibitor/substrate, `UGT1A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: DRD2 (target), HTR2A (target).</sub>
 

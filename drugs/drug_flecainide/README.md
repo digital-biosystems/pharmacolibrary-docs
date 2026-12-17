@@ -62,6 +62,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP2D6` substrate | not captured |
 
 <sub>Actors without a tissue in the table: SCN5A (blocker).</sub>
 

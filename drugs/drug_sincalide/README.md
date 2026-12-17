@@ -28,8 +28,9 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `SLCO1B1` substrate, `SLCO1B3` substrate | FDA table |
 
-<sub>Actors without a tissue in the table: CCKAR (target), SLCO1B1, SLCO1B3 (substrate).</sub>
+<sub>Actors without a tissue in the table: CCKAR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

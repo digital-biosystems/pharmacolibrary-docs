@@ -48,6 +48,13 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` substrate | not captured |
+| distribution | blood-brain barrier | `ABCG2` substrate | not captured |
+| distribution | mammary gland | `ABCG2` substrate | not captured |
+| distribution | testis | `ABCG2` substrate | not captured |
+| metabolism | liver | `CYP2C8` substrate | not captured |
+| excretion | kidney | `SLC22A8` substrate | not captured |
+| excretion | liver | `ABCG2` substrate | not captured |
 
 <sub>Actors without a tissue in the table: EGLN1 (inhibitor), EGLN2 (inhibitor), EGLN3 (inhibitor), P4HTM (inhibitor).</sub>
 

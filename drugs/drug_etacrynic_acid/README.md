@@ -23,6 +23,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `GSTP1` inhibitor | not captured |
+| metabolism | lung | `GSTP1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: SLC12A1 (inhibitor).</sub>
 

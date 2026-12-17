@@ -96,7 +96,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | liver | `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `EPHX1` metabolism | PGx paper |
+| metabolism | liver | `CYP1A2` metabolism, `CYP2C19` inhibitor/metabolism, `CYP2C9` safety_allele/substrate, `CYP3A4` substrate, `EPHX1` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 | excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
 

@@ -31,10 +31,11 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | heart | `CYP2J2` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP3A4` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` substrate | ChEMBL metabolism |
+| metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
 
-<sub>Actors without a tissue in the table: 3A5 (substrate), F2R (target).</sub>
+<sub>Actors without a tissue in the table: F2R (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -41,6 +41,16 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCC2` substrate, `ABCG2` inhibitor/substrate | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | not captured |
+| distribution | testis | `ABCG2` inhibitor/substrate | not captured |
+| metabolism | heart | `CYP2J2` substrate | not captured |
+| metabolism | kidney | `CYP3A5` inducer, `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP2C8` substrate, `CYP3A4` inducer, `CYP3A5` inducer, `SLCO1B1` inducer, `SLCO1B3` inducer, `UGT1A3` substrate, `UGT1A4` substrate, `UGT2B7` substrate | not captured |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` inducer, `CYP3A5` inducer, `UGT2B7` substrate | not captured |
+| excretion | kidney | `ABCC2` substrate | not captured |
+| excretion | liver | `ABCB11` inhibitor, `ABCC2` substrate, `ABCG2` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: PPARA (target), PPARD (target).</sub>
 

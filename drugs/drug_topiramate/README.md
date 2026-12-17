@@ -90,6 +90,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `CYP3A5` inducer | not captured |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP3A4` inducer, `CYP3A5` inducer | not captured |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | not captured |
 
 <sub>Actors without a tissue in the table: CA2 (inhibitor), CA4 (inhibitor), DPW_PGS (target), GABRA1 (target), GABRA2 (target), GABRA3 (target), GABRA4 (target), GABRA5 (target), GABRA6 (target), GABRB1 (target), GABRB2 (target), GABRB3 (target), GABRD (target), GABRE (target), GABRG1 (target), GABRG2 (target), GABRG3 (target), GABRP (target), GABRQ (target), GRIA1 (target), GRIA2 (target), GRIA3 (target), GRIA4 (target), GRIK1 (target), GRIK2 (target), GRIK3 (target), GRIK4 (target), GRIK5 (target), PAU_PGS (target), SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker), THR_PGS (target), TR_PGS (target).</sub>
 

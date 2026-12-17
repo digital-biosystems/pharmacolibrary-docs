@@ -40,6 +40,10 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | kidney | `CYP3A5` substrate, `UGT1A9` substrate, `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP2B6` substrate, `CYP2C19` substrate, `CYP2D6` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A3` substrate, `UGT1A6` substrate, `UGT1A9` substrate, `UGT2B7` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A6` substrate, `UGT2B7` substrate | not captured |
 
 <sub>Actors without a tissue in the table: GABRA1 (modulator), GABRA2 (modulator), GABRA3 (modulator), GABRA4 (modulator), GABRA5 (modulator), GABRA6 (modulator), GABRB1 (modulator), GABRB2 (modulator), GABRB3 (modulator), GABRD (modulator), GABRE (modulator), GABRG1 (modulator), GABRG2 (modulator), GABRG3 (modulator), GABRP (modulator), GABRQ (modulator).</sub>
 

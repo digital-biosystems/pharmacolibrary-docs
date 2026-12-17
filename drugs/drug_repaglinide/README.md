@@ -51,7 +51,7 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C8` substrate | FDA table |
+| metabolism | liver | `CYP2C8` substrate, `SLCO1B1` substrate | FDA table |
 
 <sub>Actors without a tissue in the table: ABCC8 (blocker), KCNJ11 (blocker), OATP1B1 (transport).</sub>
 

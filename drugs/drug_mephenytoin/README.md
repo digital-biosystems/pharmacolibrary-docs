@@ -49,7 +49,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism | PGx paper |
+| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` inhibitor/metabolism, `CYP2C8` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism | PGx paper |
 
 <sub>Actors without a tissue in the table: CYP2C18 (metabolism), SCN10A (blocker), SCN11A (blocker), SCN1A (blocker), SCN2A (blocker), SCN3A (blocker), SCN4A (blocker), SCN5A (blocker), SCN7A (blocker), SCN8A (blocker), SCN9A (blocker).</sub>
 

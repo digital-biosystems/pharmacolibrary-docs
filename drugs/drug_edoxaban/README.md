@@ -84,19 +84,19 @@ Edoxaban is a direct factor Xa inhibitor used to treat atrial fibrillation and p
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=edoxaban).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=edoxaban).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport | PGx paper |
+| absorption | small intestine | `ABCB1` substrate/transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport | PGx paper |
+| distribution | placenta | `ABCB1` substrate/transport | PGx paper |
+| distribution | testis | `ABCB1` substrate/transport | PGx paper |
 | metabolism | kidney | `CYP3A5` substrate | ChEMBL metabolism |
-| metabolism | liver | `CES1` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `SLCO1B1` transport | ChEMBL metabolism |
+| metabolism | liver | `CES1` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `SLCO1B1` transport | PGx paper |
 | metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | ChEMBL metabolism |
-| excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport | PGx paper |
+| excretion | kidney | `ABCB1` substrate/transport | PGx paper |
+| excretion | liver | `ABCB1` substrate/transport | PGx paper |
 
 <sub>Actors without a tissue in the table: F10 (inhibitor).</sub>
 

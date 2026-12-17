@@ -41,6 +41,17 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | kidney | `CYP3A5` inducer, `UGT1A9` substrate, `UGT2B7` substrate | not captured |
+| metabolism | liver | `CYP1A2` inhibitor/substrate, `CYP2B6` inducer/inhibitor/substrate, `CYP2C19` inhibitor/substrate, `CYP2C8` inhibitor/substrate, `CYP2C9` inhibitor/substrate, `CYP2D6` substrate, `CYP3A4` inducer/substrate, `CYP3A5` inducer, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `UGT1A1` inhibitor/substrate, `UGT1A3` substrate, `UGT1A4` substrate, `UGT1A9` substrate, `UGT2B15` substrate, `UGT2B7` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` inducer, `UGT1A1` inhibitor/substrate, `UGT2B7` substrate | not captured |
+| excretion | kidney | `ABCB1` inhibitor, `SLC22A2` inhibitor, `SLC22A6` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: IDH2 (inhibitor).</sub>
 

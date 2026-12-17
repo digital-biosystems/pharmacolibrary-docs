@@ -63,6 +63,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `SLC22A1` substrate | not captured |
+| excretion | kidney | `SLC22A2` substrate, `SLC22A6` substrate, `SLC22A8` substrate | not captured |
 
 <sub>Actors without a tissue in the table: DCK (metabolism), POLA1 (inhibitor), POLA2 (inhibitor), POLD1 (inhibitor), POLD2 (inhibitor), POLD3 (inhibitor), POLD4 (inhibitor), POLE (inhibitor), POLE2 (inhibitor), POLE3 (inhibitor), PRIM1 (inhibitor), PRIM2 (inhibitor), RRM1 (inhibitor), RRM2 (inhibitor), RRM2B (inhibitor).</sub>
 

@@ -49,6 +49,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | absorption | ileum | `SLC10A2` inhibitor | ChEMBL mechanism |
+| metabolism | liver | `CYP3A4` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inhibitor | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

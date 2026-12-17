@@ -121,7 +121,7 @@ Montelukast is a leukotriene receptor antagonist used to maintain control of ast
 
 ## ADME sites
 
-Tissue mappings from the FDA's drug-interaction tables, ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=montelukast).
+Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=montelukast).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|

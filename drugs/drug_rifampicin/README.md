@@ -117,9 +117,9 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C19` inducer, `CYP2C8` inducer, `CYP2C9` inducer | FDA table |
-
-<sub>Actors without a tissue in the table: CYP3A4/5 (inducer), SLCO1B1, SLCO1B3 (inhibitor).</sub>
+| metabolism | kidney | `CYP3A5` inducer | FDA table |
+| metabolism | liver | `CYP2C19` inducer, `CYP2C8` inducer, `CYP2C9` inducer, `CYP3A4` inducer, `CYP3A5` inducer, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

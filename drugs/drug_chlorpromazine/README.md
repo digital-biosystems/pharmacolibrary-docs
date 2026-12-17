@@ -41,8 +41,8 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP1A2` substrate, `CYP2D6` substrate | ChEMBL metabolism |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | ChEMBL metabolism |
+| metabolism | liver | `AOX1` inhibitor, `CYP1A2` substrate, `CYP2D6` inhibitor/substrate | ChEMBL metabolism |
 
 <sub>Actors without a tissue in the table: DRD2 (target), DRD3 (target), DRD4 (target), HTR2A (target).</sub>
 

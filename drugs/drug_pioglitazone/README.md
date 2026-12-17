@@ -81,7 +81,10 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C8` metabolism | PGx paper |
+| metabolism | liver | `CYP2C8` metabolism/substrate, `CYP3A4` substrate | PGx paper |
+| metabolism | lung | `CYP1A1` substrate | not captured |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` substrate | not captured |
+| excretion | liver | `ABCB11` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ADORA1 (target), LPL (unknown), PPARG (target).</sub>
 

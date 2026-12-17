@@ -109,10 +109,10 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| metabolism | brain | `COMT` target, `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `COMT` target, `CYP2D6` metabolism/substrate | PGx paper |
 | metabolism | kidney | `COMT` target, `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `COMT` target, `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism | PGx paper |
+| metabolism | liver | `COMT` target, `CYP1A2` metabolism, `CYP2C19` metabolism, `CYP2D6` metabolism/substrate, `CYP3A4` metabolism/substrate, `CYP3A5` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` metabolism | PGx paper |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCG2` transport | PGx paper |
 

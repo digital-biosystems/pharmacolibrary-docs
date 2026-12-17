@@ -64,6 +64,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | not captured |
+| metabolism | liver | `CYP2A6` substrate, `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `UGT1A1` substrate | not captured |
+| metabolism | small intestine | `UGT1A1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: ADRB2 (target).</sub>
 

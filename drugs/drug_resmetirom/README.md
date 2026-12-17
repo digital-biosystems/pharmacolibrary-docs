@@ -37,6 +37,13 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCG2` inhibitor/substrate | not captured |
+| distribution | blood-brain barrier | `ABCG2` inhibitor/substrate | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | not captured |
+| distribution | testis | `ABCG2` inhibitor/substrate | not captured |
+| metabolism | liver | `CYP2C8` inhibitor/substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | not captured |
+| excretion | kidney | `SLC22A8` inhibitor | not captured |
+| excretion | liver | `ABCG2` inhibitor/substrate | not captured |
 
 <sub>Actors without a tissue in the table: PNPLA3 (target), THRB (target).</sub>
 

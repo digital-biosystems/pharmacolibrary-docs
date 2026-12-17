@@ -48,9 +48,9 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | kidney | `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `CYP2A6` metabolism, `CYP2C19` metabolism, `CYP2E1` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | small intestine | `UGT2B7` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` inducer/inhibitor, `UGT2B7` metabolism | PGx paper |
+| metabolism | liver | `CYP2A6` metabolism, `CYP2B6` inducer/inhibitor, `CYP2C19` inhibitor/metabolism, `CYP2C8` inducer, `CYP2E1` metabolism, `CYP3A4` inducer/inhibitor, `CYP3A5` inducer/inhibitor, `UGT2B7` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor, `CYP3A5` inducer/inhibitor, `UGT2B7` metabolism | PGx paper |
 
 <sub>Actors without a tissue in the table: GABRA1 (modulator), GABRA2 (modulator), GABRA3 (modulator), GABRA4 (modulator), GABRA5 (modulator), GABRA6 (modulator), GABRB1 (modulator), GABRB2 (modulator), GABRB3 (modulator), GABRD (modulator), GABRE (modulator), GABRG1 (modulator), GABRG2 (modulator), GABRG3 (modulator), GABRP (modulator), GABRQ (modulator), SCN10A (inhibitor), SCN11A (inhibitor), SCN1A (inhibitor), SCN2A (inhibitor), SCN3A (inhibitor), SCN4A (inhibitor), SCN5A (inhibitor), SCN7A (inhibitor), SCN8A (inhibitor), SCN9A (inhibitor).</sub>
 

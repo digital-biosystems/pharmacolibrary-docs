@@ -30,6 +30,8 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: GABRA1 (modulator), GABRA2 (modulator), GABRA3 (modulator), GABRA4 (modulator), GABRA5 (modulator), GABRA6 (modulator), GABRB1 (modulator), GABRB2 (modulator), GABRB3 (modulator), GABRD (modulator), GABRE (modulator), GABRG1 (modulator), GABRG2 (modulator), GABRG3 (modulator), GABRP (modulator), GABRQ (modulator).</sub>
 

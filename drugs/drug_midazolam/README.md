@@ -273,13 +273,13 @@ Tissue mappings from the FDA's drug-interaction tables, paper-derived PGx genes 
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | blood | `BCHE` metabolism | PGx paper |
 | metabolism | brain | `COMT` metabolism, `CYP2D6` metabolism | PGx paper |
-| metabolism | kidney | `COMT` metabolism, `CYP3A5` metabolism, `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `BCHE` metabolism, `COMT` metabolism, `CYP2C19` metabolism, `CYP2D6` metabolism, `CYP3A4` metabolism, `CYP3A5` metabolism, `NAT2` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism, `CYP3A5` metabolism, `NAT2` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | PGx paper |
+| metabolism | kidney | `COMT` metabolism, `CYP3A5` metabolism/substrate, `UGT2B7` metabolism | FDA table |
+| metabolism | liver | `BCHE` metabolism, `COMT` metabolism, `CYP2C19` metabolism, `CYP2D6` metabolism, `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` metabolism/substrate, `NAT2` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` metabolism/substrate, `NAT2` metabolism, `UGT1A1` safety_allele, `UGT2B7` metabolism | FDA table |
 | excretion | kidney | `ABCB1` transport | PGx paper |
 | excretion | liver | `ABCB1` transport | PGx paper |
 
-<sub>Actors without a tissue in the table: BETA-ADRENERGIC RECEPTOR (target), CARDIAC CHANNEL GENES (target), CYP3A (substrate), CYP450 ISOENZYMES (metabolism), GABRA1 (modulator), GABRA2 (modulator), GABRA3 (modulator), GABRA4 (modulator), GABRA5 (modulator), GABRA6 (modulator), GABRB1 (modulator), GABRB2 (modulator), GABRB3 (modulator), GABRD (modulator), GABRE (modulator), GABRG1 (modulator), GABRG2 (modulator), GABRG3 (modulator), GABRP (modulator), GABRQ (modulator), HLA ALLELES (safety_allele), MC1R (target), OPIOID RECEPTOR (OPRM1) (target), OPRM1 (target), PXR (metabolism), RYR1/CACNA1S (safety_allele), VKORC1 (target).</sub>
+<sub>Actors without a tissue in the table: BETA-ADRENERGIC RECEPTOR (target), CARDIAC CHANNEL GENES (target), CYP450 ISOENZYMES (metabolism), GABRA1 (modulator), GABRA2 (modulator), GABRA3 (modulator), GABRA4 (modulator), GABRA5 (modulator), GABRA6 (modulator), GABRB1 (modulator), GABRB2 (modulator), GABRB3 (modulator), GABRD (modulator), GABRE (modulator), GABRG1 (modulator), GABRG2 (modulator), GABRG3 (modulator), GABRP (modulator), GABRQ (modulator), HLA ALLELES (safety_allele), MC1R (target), OPIOID RECEPTOR (OPRM1) (target), OPRM1 (target), PXR (metabolism), RYR1/CACNA1S (safety_allele), VKORC1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

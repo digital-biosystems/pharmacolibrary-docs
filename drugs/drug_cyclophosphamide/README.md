@@ -684,17 +684,17 @@ Cyclophosphamide is an alkylating agent used for treating various cancers and au
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cyclophosphamide).
+Tissue mappings from paper-derived PGx genes and ChEMBL metabolism data. Compare drugs in [Sites & interactions](sites?drugs=cyclophosphamide).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
 | metabolism | blood | `GSTT1` substrate | ChEMBL metabolism |
-| metabolism | kidney | `CYP3A5` metabolism/substrate | ChEMBL metabolism |
+| metabolism | kidney | `CYP3A5` metabolism/substrate | PGx paper |
 | metabolism | liver | `CYP2A6` substrate, `CYP2B6` metabolism/substrate, `CYP2C19` metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP3A4` substrate, `CYP3A5` metabolism/substrate, `GSTM1` substrate, `GSTP1` substrate, `GSTT1` substrate | ChEMBL metabolism |
 | metabolism | lung | `GSTP1` substrate | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism/substrate | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism/substrate | PGx paper |
 
-<sub>Actors without a tissue in the table: 3A5 (substrate), ADH (substrate), AKR1 (substrate), ALDH1A1 (substrate), ALDH3A1 (substrate), ALDH5A1 (substrate), CYP2C18 (substrate), GST1A1 (substrate), NQO2 (unknown), Serum albumin (non-enzymatic process) (substrate), aldehyde dehydrogenases (substrate), don't know which one specifically (substrate).</sub>
+<sub>Actors without a tissue in the table: ADH (substrate), AKR1 (substrate), ALDH1A1 (substrate), ALDH3A1 (substrate), ALDH5A1 (substrate), CYP2C18 (substrate), GST1A1 (substrate), NQO2 (unknown), Serum albumin (non-enzymatic process) (substrate), aldehyde dehydrogenases (substrate), don't know which one specifically (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

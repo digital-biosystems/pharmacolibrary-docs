@@ -7,13 +7,6 @@
 - **ATC codes:** none (no WHO ATC code)
 - **DrugBank:** [DB15353](https://go.drugbank.com/drugs/DB15353) · **PubChem:** none
 - **molar mass:** 324.31 g/mol (C9H16N4O7S) — DrugBank
-- **groups:** investigational
-
-## About
-
-**Description.** Nacubactam is under investigation in clinical trial NCT03174795 (A Study to Investigate the Pharmacokinetics of RO7079901 and Meropenem in Participants With a Complicated Urinary Tract Infection).
-
-<p><small>Source: <a href="https://go.drugbank.com/drugs/DB15353">DrugBank DB15353</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
 ## Molecular properties
 
@@ -47,12 +40,12 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 05:56 | 0:25 | 1/0/0 | 0/0/0 | 0/0/0 | 7,035/3,146 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-15 15:40 | 4:39 | 1/0/0 | 0/0/0 | 0/0/0 | 28,130/33,994 | einfracz / qwen3.8-27b | 8 | 6/2 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 18 matched, 18 returned
-- **screened:** 1  ·  **relevant:** 1
+- **screened:** 9  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 

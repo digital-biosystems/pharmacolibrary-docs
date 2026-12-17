@@ -38,6 +38,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2C9` inhibitor/substrate, `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
 
 <sub>Actors without a tissue in the table: ABCC8 (blocker), KCNJ11 (blocker), MTNR1B (safety_allele), NOS1AP (target), PPARD (target).</sub>
 

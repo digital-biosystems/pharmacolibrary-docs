@@ -37,10 +37,12 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 | distribution | blood-brain barrier | `ABCB1` inhibitor | FDA table |
 | distribution | placenta | `ABCB1` inhibitor | FDA table |
 | distribution | testis | `ABCB1` inhibitor | FDA table |
+| metabolism | brain | `CYP2D6` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor, `CYP4F2` inhibitor | FDA table |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `CYP4F2` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | FDA table |
 | excretion | kidney | `ABCB1` inhibitor | FDA table |
-| excretion | liver | `ABCB1` inhibitor | FDA table |
-
-<sub>Actors without a tissue in the table: CYP3A4/5 (inhibitor).</sub>
+| excretion | liver | `ABCB1` inhibitor, `ABCB11` inhibitor | FDA table |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

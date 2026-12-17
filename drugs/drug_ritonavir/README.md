@@ -71,10 +71,16 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` substrate | ChEMBL metabolism |
-| metabolism | kidney | `CYP3A5` inhibitor/substrate | ChEMBL metabolism |
-| metabolism | liver | `CYP2D6` substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `CYP3A7` inhibitor | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | ChEMBL metabolism |
+| absorption | small intestine | `ABCB1` inhibitor, `SLCO2B1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | ChEMBL metabolism |
+| metabolism | kidney | `CYP3A5` inducer/inhibitor/substrate | ChEMBL metabolism |
+| metabolism | liver | `CYP1A2` inducer, `CYP2B6` inducer, `CYP2C19` inducer, `CYP2C9` inducer/inhibitor, `CYP2D6` inhibitor/substrate, `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/substrate, `CYP3A7` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `SLCO2B1` inhibitor, `UGT1A1` inhibitor | ChEMBL metabolism |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `CYP3A5` inducer/inhibitor/substrate, `UGT1A1` inhibitor | ChEMBL metabolism |
+| excretion | kidney | `ABCB1` inhibitor, `SLC47A1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor, `ABCB11` inhibitor, `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: CYP3A43 (inhibitor).</sub>
 

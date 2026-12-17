@@ -64,7 +64,7 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C8` metabolism, `CYP2C9` safety_allele | PGx paper |
+| metabolism | liver | `CYP2C8` metabolism/substrate, `CYP2C9` safety_allele | PGx paper |
 
 <sub>Actors without a tissue in the table: CAMK2D (target), GNG2 (target), PFAS (target), PTGIR (target).</sub>
 

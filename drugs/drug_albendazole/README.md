@@ -79,6 +79,7 @@ Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interact
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP1A2` inducer | not captured |
 
 <sub>Actors without a tissue in the table: SKN-1 (unknown), UGT-22 (metabolism).</sub>
 

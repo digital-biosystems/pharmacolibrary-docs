@@ -40,6 +40,7 @@ Tissue mappings from ChEMBL metabolism data and ChEMBL drug mechanisms. Compare 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | liver | `CYP2B6` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ESTERASE (substrate), P2RY12 (target), P450 (substrate).</sub>
 

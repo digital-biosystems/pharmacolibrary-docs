@@ -116,7 +116,7 @@ Diclofenac is a non-steroidal anti-inflammatory drug used to manage pain and inf
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=diclofenac).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=diclofenac).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -125,9 +125,9 @@ Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL 
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
 | metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | kidney | `UGT2B7` metabolism | PGx paper |
-| metabolism | liver | `CYP1A2` metabolism, `CYP2B6` substrate, `CYP2C19` metabolism/substrate, `CYP2C8` metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP2D6` metabolism, `CYP3A4` substrate, `SLCO1B1` transport, `UGT2B7` metabolism | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate, `UGT2B7` metabolism | ChEMBL metabolism |
+| metabolism | kidney | `UGT2B7` metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP1A2` metabolism, `CYP2B6` substrate, `CYP2C19` metabolism/substrate, `CYP2C8` metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP2D6` metabolism, `CYP3A4` substrate, `SLCO1B1` transport, `UGT2B7` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT2B7` metabolism/substrate | ChEMBL metabolism |
 | excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
 | excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
 

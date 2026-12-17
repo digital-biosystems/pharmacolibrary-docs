@@ -1077,20 +1077,20 @@ Doxorubicin is an anthracycline antibiotic chemotherapy drug used to treat vario
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=doxorubicin).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=doxorubicin).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `ABCG2` transport | PGx paper |
-| distribution | blood-brain barrier | `ABCB1` transport, `ABCG2` transport | PGx paper |
+| absorption | small intestine | `ABCB1` inhibitor/substrate/transport, `ABCC2` transport, `ABCG2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate/transport, `ABCG2` transport | PGx paper |
 | distribution | mammary gland | `ABCG2` transport | PGx paper |
-| distribution | placenta | `ABCB1` transport | PGx paper |
-| distribution | testis | `ABCB1` transport, `ABCG2` transport | PGx paper |
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2D6` metabolism, `CYP3A4` metabolism | PGx paper |
-| metabolism | small intestine | `CYP3A4` metabolism | PGx paper |
-| excretion | kidney | `ABCB1` transport, `ABCC2` transport | PGx paper |
-| excretion | liver | `ABCB1` transport, `ABCC2` transport, `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor/substrate/transport | PGx paper |
+| distribution | testis | `ABCB1` inhibitor/substrate/transport, `ABCG2` transport | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism/substrate | PGx paper |
+| metabolism | liver | `CYP2D6` metabolism/substrate, `CYP3A4` metabolism/substrate | PGx paper |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate | PGx paper |
+| excretion | kidney | `ABCB1` inhibitor/substrate/transport, `ABCC2` transport | PGx paper |
+| excretion | liver | `ABCB1` inhibitor/substrate/transport, `ABCC2` transport, `ABCG2` transport | PGx paper |
 
 <sub>Actors without a tissue in the table: ABCB4 (transport), ABCB5 (transport), ABCC10 (transport), ABCC5 (transport), ABCC9 (transport), BCL2 (target), CBR1 (metabolism), CBR3 (metabolism), CELF4 (target), CRB1 (metabolism), CRB3 (metabolism), Carbonyl reductase [NADPH] 1 (substrate), GULP1 (unknown), HFE (target), MYH7 (target), NOS3 (target), PXR (transport), RAC2 (target), RARG (target), RLIP76 (transport), SLC22A16 (transport), SLC22A17 (transport), SLC28A1 (transport), SLC28A3 (transport), SOLUTE CARRIER TRANSPORTERS (SLC) (transport), TOP2A (inhibitor), UNKNOWN (transport).</sub>
 

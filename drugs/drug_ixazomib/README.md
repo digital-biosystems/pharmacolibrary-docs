@@ -76,6 +76,14 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate | not captured |
+| metabolism | small intestine | `CYP3A4` substrate | not captured |
+| excretion | kidney | `ABCB1` substrate | not captured |
+| excretion | liver | `ABCB1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: ADRM1 (inhibitor), PSMA1 (inhibitor), PSMA2 (inhibitor), PSMA3 (inhibitor), PSMA4 (inhibitor), PSMA5 (inhibitor), PSMA6 (inhibitor), PSMA7 (inhibitor), PSMA8 (inhibitor), PSMB1 (inhibitor), PSMB10 (inhibitor), PSMB11 (inhibitor), PSMB2 (inhibitor), PSMB3 (inhibitor), PSMB4 (inhibitor), PSMB5 (inhibitor), PSMB6 (inhibitor), PSMB7 (inhibitor), PSMB8 (inhibitor), PSMB9 (inhibitor), PSMC1 (inhibitor), PSMC2 (inhibitor), PSMC3 (inhibitor), PSMC4 (inhibitor), PSMC5 (inhibitor), PSMC6 (inhibitor), PSMD1 (inhibitor), PSMD11 (inhibitor), PSMD12 (inhibitor), PSMD13 (inhibitor), PSMD14 (inhibitor), PSMD2 (inhibitor), PSMD3 (inhibitor), PSMD4 (inhibitor), PSMD6 (inhibitor), PSMD7 (inhibitor), PSMD8 (inhibitor), SEM1 (inhibitor).</sub>
 

@@ -69,6 +69,15 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inhibitor | not captured |
+| distribution | mammary gland | `ABCG2` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inducer/inhibitor/substrate | not captured |
+| distribution | testis | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inhibitor | not captured |
+| metabolism | liver | `CYP2B6` inducer, `CYP3A4` inducer/inhibitor/substrate, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `UGT1A1` inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor/substrate, `UGT1A1` inhibitor | not captured |
+| excretion | kidney | `ABCB1` inducer/inhibitor/substrate, `SLC22A2` inhibitor, `SLC22A8` inhibitor, `SLC47A1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inhibitor, `SLC47A1` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: PARP1 (inhibitor), PARP2 (inhibitor), PARP3 (inhibitor).</sub>
 

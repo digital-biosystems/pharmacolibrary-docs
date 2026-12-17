@@ -63,8 +63,8 @@ Tissue mappings from paper-derived PGx genes and ChEMBL drug mechanisms. Compare
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | brain | `CYP2D6` metabolism | PGx paper |
-| metabolism | liver | `CYP2D6` metabolism | PGx paper |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism | PGx paper |
+| metabolism | liver | `CYP2D6` inhibitor/metabolism | PGx paper |
 
 <sub>Actors without a tissue in the table: ABCB1A/B (transport), DRD2 (target), HTR3A (target), HTR4 (target).</sub>
 

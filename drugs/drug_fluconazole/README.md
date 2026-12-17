@@ -76,9 +76,15 @@ Tissue mappings from the FDA's drug-interaction tables. Compare drugs in [Sites 
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C9` inhibitor | FDA table |
-
-<sub>Actors without a tissue in the table: CYP3A (inhibitor).</sub>
+| absorption | small intestine | `ABCB1` inhibitor | not captured |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | not captured |
+| distribution | placenta | `ABCB1` inhibitor | not captured |
+| distribution | testis | `ABCB1` inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` inhibitor | FDA table |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inhibitor, `CYP3A5` inhibitor | FDA table |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | FDA table |
+| excretion | kidney | `ABCB1` inhibitor | not captured |
+| excretion | liver | `ABCB1` inhibitor | not captured |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

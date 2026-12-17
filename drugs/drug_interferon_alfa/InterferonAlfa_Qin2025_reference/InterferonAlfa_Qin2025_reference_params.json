@@ -1,0 +1,41 @@
+{
+ "dose_source": "paper",
+ "model_id": "InterferonAlfa_Qin2025_reference",
+ "molar_masses": {
+  "central.C": 0.447529
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  0.05,
+  0.09,
+  0.1,
+  0.27,
+  0.3,
+  0.5
+ ],
+ "parameters": {
+  "Cl": 2.0916666666666667e-07,
+  "F": 0.9,
+  "MM": 0.447529,
+  "Tlag": 0.0,
+  "VdPerKg": 4.7e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5.0000000000000004e-08,
+  "ka": 4.9999999999999996e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 18007.21442885771
+ },
+ "reference_peaks": {
+  "central.C": 4.44040933625069e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

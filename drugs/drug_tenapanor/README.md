@@ -30,6 +30,10 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `SLCO2B1` inducer/inhibitor | not captured |
+| metabolism | kidney | `CYP3A5` substrate | not captured |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate, `SLCO2B1` inducer/inhibitor | not captured |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | not captured |
 
 <sub>Actors without a tissue in the table: SLC9A3 (inhibitor).</sub>
 

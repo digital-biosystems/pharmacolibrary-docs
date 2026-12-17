@@ -36,6 +36,9 @@ Tissue mappings from ChEMBL drug mechanisms. Compare drugs in [Sites & interacti
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| metabolism | kidney | `SLC22A7` inhibitor | not captured |
+| metabolism | liver | `SLC22A7` inhibitor, `SLCO1B1` inhibitor | not captured |
+| excretion | kidney | `SLC22A8` inhibitor | not captured |
 
 <sub>Actors without a tissue in the table: ACLY (inhibitor).</sub>
 

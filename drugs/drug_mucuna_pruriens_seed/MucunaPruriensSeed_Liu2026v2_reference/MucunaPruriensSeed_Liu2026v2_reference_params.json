@@ -1,0 +1,36 @@
+{
+ "dose_source": "library default",
+ "model_id": "MucunaPruriensSeed_Liu2026v2_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
+ "observables": [
+  "central.C",
+  "peripheral.C"
+ ],
+ "parameters": {
+  "Cl": 1.861111111111111e-05,
+  "F": 1.0,
+  "Tlag": 565.2,
+  "VdPerKg": 0.003457142857142857,
+  "VdpPerKg": 0.005371428571428571,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.194444444444445e-06,
+  "k21": 9.194444444444445e-06,
+  "ka": 0.0014583333333333334,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2849.080484792224
+ },
+ "reference_peaks": {
+  "central.C": 0.0003320125853531903
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

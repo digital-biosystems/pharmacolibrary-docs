@@ -71,7 +71,7 @@ It is widely used and is listed as an essential medicine by the World Health Org
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=losartan).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=losartan).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
@@ -79,10 +79,10 @@ Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL 
 | distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
 | distribution | placenta | `ABCB1` transport | PGx paper |
 | distribution | testis | `ABCB1` transport | PGx paper |
-| metabolism | liver | `CYP2C9` safety_allele/substrate, `CYP3A4` substrate, `POR` metabolism | ChEMBL metabolism |
+| metabolism | liver | `CYP2C9` safety_allele/substrate, `CYP3A4` substrate, `POR` metabolism, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor | PGx paper |
 | metabolism | small intestine | `CYP3A4` substrate | ChEMBL metabolism |
 | excretion | kidney | `ABCB1` transport | PGx paper |
-| excretion | liver | `ABCB1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport, `ABCB11` inhibitor | PGx paper |
 
 <sub>Actors without a tissue in the table: ADRB1 (target), AGTR1 (target), UGT (substrate).</sub>
 

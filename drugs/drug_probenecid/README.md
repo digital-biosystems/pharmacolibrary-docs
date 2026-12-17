@@ -34,9 +34,9 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| excretion | kidney | `SLC22A6` inhibitor, `SLC22A8` inhibitor | ChEMBL mechanism |
+| excretion | kidney | `SLC22A6` inhibitor, `SLC22A8` inhibitor | FDA table |
 
-<sub>Actors without a tissue in the table: SLC22A11 (inhibitor), SLC22A6, SLC22A8 (inhibitor).</sub>
+<sub>Actors without a tissue in the table: SLC22A11 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
