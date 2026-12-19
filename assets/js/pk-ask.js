@@ -121,20 +121,29 @@
   // ── lexicon ──────────────────────────────────────────────────────────────────────────────
   function lexiconFromRows(rows) {
     var lex = { drug: {}, drugName: {}, ambiguous: {}, known: {}, param: {}, gene: {}, words: [] };
+    // A name several entries share goes to the best of them: a medicine with an ATC code (0),
+    // then one without (1), then a toxin (2). Without this the last row won, and the toxin
+    // entries (toxin_ibuprofen) sort after the medicines (drug_ibuprofen). A drug row is
+    // [slug, name] or [slug, name, is_toxin, atc_codes].
+    var rank = {};
+    function rk(slug) { return slug in rank ? rank[slug] : 1; }
     (rows.drugs || []).forEach(function (r) {
       var n = norm(r[1]);
       lex.drugName[r[0]] = r[1];
-      if (n) lex.drug[n] = r[0];
+      rank[r[0]] = r.length > 2 ? (r[2] ? 2 : (r[3] ? 0 : 1)) : (/^toxin_/.test(r[0]) ? 2 : 0);
+      if (n && (!(n in lex.drug) || rank[r[0]] < rk(lex.drug[n]))) lex.drug[n] = r[0];
     });
-    // an alias (a brand, a salt's synonym) naming several drugs is offered as a choice
+    // an alias (a brand, a salt's synonym) naming several drugs is offered as a choice; an alias
+    // of a better-ranked entry takes the name from a worse one ('aspirin': the medicine
+    // acetylsalicylic acid, not the toxin entry named Aspirin)
     var alias = {};
     (rows.aliases || []).forEach(function (r) {
       var n = norm(r[0]);
-      if (n && !(n in lex.drug)) (alias[n] = alias[n] || []).push(r[1]);
+      if (n && (!(n in lex.drug) || rk(r[1]) < rk(lex.drug[n]))) (alias[n] = alias[n] || []).push(r[1]);
     });
     Object.keys(alias).forEach(function (n) {
       if (alias[n].length === 1) lex.drug[n] = alias[n][0];
-      else lex.ambiguous[n] = alias[n];
+      else { delete lex.drug[n]; lex.ambiguous[n] = alias[n]; }
     });
     FAMILIES.forEach(function (f) {
       f.words.forEach(function (w) { lex.param[norm(w)] = { codes: f.codes, label: f.label }; });
@@ -169,7 +178,10 @@
       try { var r = db.exec(sql); return r[0] ? r[0].values : []; } catch (e) { return []; }
     }
     return lexiconFromRows({
-      drugs: col("SELECT slug, generic_name FROM drug"),
+      drugs: (function () {
+        var r = col("SELECT slug, generic_name, is_toxin, COALESCE(atc_codes, '') FROM drug");
+        return r.length ? r : col("SELECT slug, generic_name FROM drug");   // a database before is_toxin
+      })(),
       known: col("SELECT label, detail, href FROM search_doc WHERE kind = 'drug' AND href LIKE 'atc/%'"),
       aliases: col("SELECT alias, slug FROM drug_alias"),
       qcodes: col("SELECT parameter_id, name, synonyms FROM qcode"),
